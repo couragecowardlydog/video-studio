@@ -7,6 +7,7 @@ import os
 
 from .. import ai
 from . import length, plugins
+from .team.critic import blockers
 from .team.script import full_text, lint, words
 
 
@@ -15,14 +16,16 @@ def gate(name, ok, value=None, threshold=None, severity="block", detail=""):
             "detail": detail}
 
 
-def script_gates(draft, review, playbook, min_score, word_range=None):
+def script_gates(draft, review, playbook, min_score, word_range=None, arbitration_band=0.0):
     problems = lint(draft.get("beats", []), word_range or length.word_range(playbook))
     n = words(draft.get("beats", []))
     lo, hi = length.gate_word_range()
     out = [
         gate("script.lint", not problems, len(problems), 0, detail="; ".join(problems[:5])),
         gate("script.words", lo <= n <= hi, n, [lo, hi], detail="publishable range for the target platforms"),
-        gate("script.critic_score", review["weighted"] >= min_score, review["weighted"], min_score),
+        _critic_gate(review, min_score, arbitration_band),
+        gate("script.blockers", not blockers(review), len(blockers(review)), 0,
+             detail="; ".join(i["problem"] for i in blockers(review))[:300]),
         gate("script.factuality", not review.get("unsupported_claims"), len(review.get("unsupported_claims", [])), 0,
              detail="; ".join(review.get("unsupported_claims", [])[:3])),
     ]
@@ -34,6 +37,17 @@ def script_gates(draft, review, playbook, min_score, word_range=None):
     except ai.AIError as e:
         out.append(gate("script.moderation", False, "error", None, severity="warn", detail=str(e)[:200]))
     return out
+
+
+def _critic_gate(review, min_score, band):
+    """Pass at the bar, or just under it when the producer broke a writer/critic deadlock with "ship"."""
+    ruling = review.get("arbitration") or {}
+    if review["weighted"] >= min_score:
+        return gate("script.critic_score", True, review["weighted"], min_score)
+    shipped = (ruling.get("decision") == "ship" and review["weighted"] >= min_score - band
+               and review["scores"].get("factuality", 0) >= 7)
+    return gate("script.critic_score", shipped, review["weighted"], min_score,
+                detail=f"producer {ruling['decision']}: {ruling.get('reason', '')}" if ruling else "")
 
 
 def alignment_ratio(build_dir):

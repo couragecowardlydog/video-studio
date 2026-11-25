@@ -17,9 +17,9 @@ DEFAULTS = {
                  "metrics": "jsonl", "runtime": "openai_agents"},
     # Extra trace destinations besides the local trace.jsonl (which is always written).
     "trace_exporters": ["openai"],
-    # Which shorts.ai role powers each crew member.
-    "crew_roles": {"showrunner": "creative", "writer": "creative", "critic": "judge", "director": "fast",
-                   "sound": "fast", "evolver": "judge", "engineer": "code"},
+    # Which shorts.ai role powers each crew member (models + prices per role live in ai.json).
+    "crew_roles": {"showrunner": "editorial", "producer": "editorial", "writer": "creative", "critic": "judge",
+                   "director": "craft", "sound": "craft", "evolver": "judge", "engineer": "code"},
     # Vendor-neutral voice personas -> voice ids of the configured speech provider.
     "voices": {"openai": {"authoritative": "cedar", "warm": "marin", "storyteller": "ballad",
                           "energetic": "verse", "playful": "coral"}},
@@ -35,8 +35,12 @@ DEFAULTS = {
     "playbooks_dir": "shorts/studio/playbooks",
     # Unit economics guardrails, enforced per run (the ai registry still enforces the daily cap).
     "run_budget_usd": 0.60,
+    # Writers' room (negotiation.py): at most max_revisions writer/critic rounds; stop early when a round
+    # gains less than min_revision_gain; a clean near miss within arbitration_band goes to the producer.
     "max_revisions": 2,
+    "min_revision_gain": 0.2,
     "min_critic_score": 7.0,
+    "arbitration_band": 0.75,
     # Publishing limits (seconds). The runtime ceiling is the smallest max_s across target_platforms.
     # Instagram allows longer Reels, but ones over 3 min are not recommended to non-followers;
     # Facebook's Reels publishing API accepts 3-90 s (manual uploads have no cap).

@@ -173,3 +173,19 @@ class MusicTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FootageSelectionTests(unittest.TestCase):
+    def test_near_black_clip_loses_to_a_less_relevant_lit_one(self):
+        from shorts import footage
+        clips = {"dark.mp4": 31.5, "lit.mp4": 90.0}
+        items = [{"url": f"https://pexels.com/video/{p[:-4]}-{n}", "path": p, "query": "bus window", "author": "a"}
+                 for n, p in enumerate(clips)]
+        analysis = lambda path, _: {"duration": 6.0, "samples": [{"t": t / 6, "motion": 0.02, "luma": clips[path]}
+                                                                 for t in range(36)]}
+        timeline = [{"index": 0, "kind": "hook", "shots": [{"queries": ["bus window"], "frames": 60}]}]
+        with patch.object(footage.pexels, "fetch", return_value=items), \
+                patch.object(footage.pexels, "match", side_effect=lambda q, url: 3 if "dark" in url else 1), \
+                patch.object(footage, "analyze", side_effect=analysis):
+            footage.select({}, timeline, "key", "/tmp")
+        self.assertEqual(timeline[0]["shots"][0]["clip"], "lit.mp4")

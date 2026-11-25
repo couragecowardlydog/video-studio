@@ -24,7 +24,9 @@ genuine value, and an emotional arc that fits the subject. You refuse rage-bait 
 Choose exactly ONE topic from the candidates and frame it:
 - archetype: the storytelling playbook that fits the subject AND the emotion it should leave.
   Catalog: {json.dumps(catalog, indent=1)}
-- angle: the specific, non-obvious way in (not a summary). One sentence.
+- angle: the specific, non-obvious way in - something a viewer could NOT get from the headline itself:
+  a consequence, a hidden number, a human stake, a counter-intuitive link. One sentence. The angle
+  decides the story's novelty; the writer can only sharpen it.
 - audience_value: what the viewer gains by the end (understanding, reassurance, wonder, a take to share).
 - emotion: the dominant feeling to build toward.
 - why_now: why this matters today, from the headlines.

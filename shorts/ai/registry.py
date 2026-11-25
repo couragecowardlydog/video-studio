@@ -25,16 +25,21 @@ DEFAULTS = {
     "search_cache": "build/ai_search_cache",
     "providers": {"openai": {"api_key_env": "OPENAI_API_KEY"}},
     "roles": {
-        "fast": {"provider": "openai", "model": "gpt-5-mini", "reasoning": "low"},
-        "smart": {"provider": "openai", "model": "gpt-5", "reasoning": "medium"},
+        # Right model for the job at the right price (see docs/STUDIO.md "Models"): small repeatable
+        # work on the cheapest tier, the one-shot editorial calls on the stronger one. gpt-5/gpt-5-mini
+        # shut down on 2026-12-11.
+        "fast": {"provider": "openai", "model": "gpt-6-luna", "reasoning": "low"},
+        "smart": {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "medium"},
         "embed": {"provider": "openai", "model": "text-embedding-3-small"},
         # Conversational speech models perform a script like a voice actor; /audio/speech TTS models
         # (gpt-4o-mini-tts) are deprecated and shut down on 2027-01-06.
         "speech": {"provider": "openai", "model": "gpt-realtime-2.1-mini"},
-        "search": {"provider": "openai", "model": "gpt-5-mini", "max_calls_per_run": 3, "cache_hours": 12},
-        # Studio roles: a different model family judges than writes, to limit self-preference bias.
-        "creative": {"provider": "openai", "model": "gpt-6.1-terra", "reasoning": "medium"},
-        "judge": {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "low"},
+        "search": {"provider": "openai", "model": "gpt-6-luna", "max_calls_per_run": 3, "cache_hours": 12},
+        # Studio roles. A different model judges than writes, to limit self-preference bias.
+        "creative": {"provider": "openai", "model": "gpt-6.1-terra", "reasoning": "medium"},   # writer
+        "judge": {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "low"},           # critic, evolver
+        "editorial": {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "medium"},    # showrunner, producer
+        "craft": {"provider": "openai", "model": "gpt-6.1-terra", "reasoning": "low"},         # director, sound
         "code": {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "medium"},
         "image": {"provider": "openai", "model": "gpt-image-2.6-flare", "size": "1024x1536", "quality": "medium"},
         "moderation": {"provider": "openai", "model": "omni-moderation-latest"},
@@ -54,6 +59,7 @@ DEFAULTS = {
         "openai:gpt-6-luna": {"input": 0.10, "cached_input": 0.01, "output": 0.50},
         "openai:gpt-6.1-terra": {"input": 1.00, "cached_input": 0.05, "output": 5.0},
         "openai:gpt-6.2-sol": {"input": 2.00, "cached_input": 0.10, "output": 10.0},
+        "openai:gpt-6.2-astra": {"input": 8.00, "cached_input": 0.40, "output": 40.0},
         "openai:gpt-5.6-luna": {"input": 0.20, "cached_input": 0.02, "output": 1.20},
         "openai:gpt-image-2.6-flare": {"input": 5.0, "output": 30.0},     # text in, image tokens out
         "openai:omni-moderation-latest": {},                              # free

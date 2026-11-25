@@ -22,6 +22,17 @@ def write_report(m, run_dir):
             lines += ["", "Final scores: " + ", ".join(f"{k} {v}" for k, v in review["scores"].items())]
         if review.get("summary"):
             lines += ["", f"Critic: {review['summary']}"]
+        room = m.get("negotiation") or {}
+        if room:
+            lines += ["", f"Writers' room: **{room['result']}** after {room['revisions']} revision(s)"]
+            for t in room.get("transcript", []):
+                lines.append(f"- round {t['round']} (gain {t['gain']:+.2f}), angle: {t['angle'] or '-'}")
+                lines += [f"  - writer {r['decision']} {r['id']}: {r['reason']}" for r in t["responses"]
+                          if r["decision"] == "push_back"]
+                lines += [f"  - critic {r['decision']} {r['id']}: {r['reason']}" for r in t["rulings"]]
+            if room.get("arbitration"):
+                a = room["arbitration"]
+                lines.append(f"- producer: **{a['decision']}** - {a['reason']} (impact: {a.get('expected_impact', '')})")
         lines.append("")
     if m.get("gates"):
         lines += ["## Gates", "", "| gate | result | value | threshold |", "|---|---|---|---|"]

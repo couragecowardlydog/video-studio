@@ -40,8 +40,11 @@ def answers():
                   "headline_ids": [0, 1], "suitability": 8, "target_duration_s": 40, "risks": [], "ticker": "",
                   "skip": False},
         "script": copy.deepcopy(SCRIPT),
-        "review": {"scores": dict(GOOD_SCORES), "issues": [], "unsupported_claims": [], "strongest_moment": "turn",
-                   "summary": "solid"},
+        "review": {"scores": dict(GOOD_SCORES), "issues": [], "rulings": [], "unsupported_claims": [],
+                   "strongest_moment": "turn", "ship_condition": "", "summary": "solid"},
+        "revision": {"responses": [{"id": "n1", "decision": "accept", "reason": ""}], "angle": "salt vs lithium",
+                     "script": copy.deepcopy(SCRIPT)},
+        "ruling": {"decision": "ship", "reason": "clear value; open notes are polish", "expected_impact": "knows why"},
         "edit_plan": {"beats": [{"index": 2, "kind": "text", "montage": False, "captions": True, "emphasis": [],
                                  "pause_before": 0, "ambience": "",
                                  "shots": [{"query": "car assembly line", "at": ""},
@@ -74,7 +77,10 @@ class FakeAI(ai.Provider):
 
     def generate(self, model, prompt, **kw):
         FakeAI.calls.append(kw.get("schema_name"))
-        data = copy.deepcopy(FakeAI.answers[kw["schema_name"]])
+        answer = FakeAI.answers[kw["schema_name"]]
+        if isinstance(answer, list):            # a scripted sequence of turns; the last one repeats
+            answer = answer.pop(0) if len(answer) > 1 else answer[0]
+        data = copy.deepcopy(answer)
         return ai.TextResult(text=json.dumps(data), data=data, usage=ai.Usage(input_tokens=1000, output_tokens=100))
 
     def image(self, model, prompt, **kw):
@@ -140,8 +146,7 @@ class StudioTestBase(unittest.TestCase):
         FakeRenderer.calls, FakeProbe.report = 0, GOOD_MEDIA
         fake = {"provider": "fake", "model": "f-1"}
         ai.configure({"ledger": os.path.join(self.tmp, "usage.jsonl"), "daily_budget_usd": 100,
-                      "roles": {r: dict(fake) for r in ("fast", "smart", "creative", "judge", "speech", "image",
-                                                         "moderation", "code")},
+                      "roles": {r: dict(fake) for r in ai.registry.DEFAULTS["roles"]},
                       "prices": {"fake:f-1": {"input": 1.0, "output": 10.0}}})
         self.configure()
 
@@ -200,12 +205,13 @@ class CrewRunTest(StudioTestBase):
         self.assertNotIn("thumbnail", m)
         self.assertNotIn("image", FakeAI.calls)
 
-    def test_weak_script_is_revised_then_rejected_before_any_render_spend(self):
+    def test_weak_script_stops_at_stalemate_and_is_rejected_before_any_render_spend(self):
         FakeAI.answers["review"]["scores"] = {k: 4 for k in playbook.RUBRIC}
         m = self.run_crew()
         self.assertEqual(m["status"], "rejected_script")
-        self.assertEqual(len(m["writing_attempts"]), 3)
-        self.assertEqual(FakeAI.calls.count("script"), 3)
+        self.assertEqual(m["negotiation"]["result"], "stalemate")      # a round that gained nothing ends the talk
+        self.assertEqual(FakeAI.calls.count("script") + FakeAI.calls.count("revision"), 2)
+        self.assertNotIn("ruling", FakeAI.calls)                         # far below the bar: no arbitration
         self.assertEqual(FakeRenderer.calls, 0)
 
     def test_run_budget_aborts_before_render(self):
@@ -223,6 +229,77 @@ class CrewRunTest(StudioTestBase):
         m = self.run_crew(render=False)
         self.assertEqual(m["status"], "planned")
         self.assertTrue(m["export_errors"])
+
+
+class WritersRoomTest(StudioTestBase):
+    def review(self, score, factuality=None, **extra):
+        scores = {k: score for k in playbook.RUBRIC}
+        if factuality is not None:
+            scores["factuality"] = factuality
+        return {**answers()["review"], "scores": scores, **extra}
+
+    def test_writer_pushes_back_critic_concedes_and_they_reach_consensus(self):
+        note = {"id": "n1", "beat": 3, "criterion": "hook", "severity": "major", "problem": "drop the outlet name",
+                "fix": "say 'forty percent cheaper' without Bloomberg"}
+        FakeAI.answers["review"] = [self.review(6, issues=[note]),
+                                    self.review(8, rulings=[{"id": "n1", "decision": "concede",
+                                                             "reason": "attribution is required"}])]
+        FakeAI.answers["revision"]["responses"] = [{"id": "n1", "decision": "push_back",
+                                                    "reason": "the number needs its source"}]
+        m = self.run_crew()
+        self.assertEqual(m["status"], "delivered", m.get("reason"))
+        room = m["negotiation"]
+        self.assertEqual((room["result"], room["revisions"]), ("consensus", 1))
+        self.assertEqual(room["transcript"][0]["rulings"][0]["decision"], "concede")
+        self.assertNotIn("ruling", FakeAI.calls)
+        report = open(os.path.join(memory.run_dir(m["run_id"]), "report.md")).read()
+        self.assertIn("writer push_back n1: the number needs its source", report)
+
+    def test_clean_near_miss_goes_to_the_producer_once(self):
+        self.configure(arbitration_band=1.0)
+        for ruling, status in (("ship", "delivered"), ("kill", "rejected_script")):
+            with self.subTest(ruling=ruling):
+                FakeAI.answers, FakeAI.calls = answers(), []
+                FakeAI.answers["review"] = self.review(6, factuality=8)
+                FakeAI.answers["ruling"]["decision"] = ruling
+                m = self.run_crew()
+                self.assertEqual(m["status"], status, m.get("reason"))
+                self.assertEqual(FakeAI.calls.count("ruling"), 1)
+                gate = next(g for g in m["gates"] if g["gate"] == "script.critic_score")
+                self.assertEqual((gate["ok"], gate["detail"].split(":")[0]), (ruling == "ship", f"producer {ruling}"))
+
+    def test_near_miss_with_a_hard_failure_is_never_arbitrated(self):
+        self.configure(arbitration_band=1.0)
+        FakeAI.answers["review"] = self.review(6, factuality=8, unsupported_claims=["40% cheaper by 2027"])
+        m = self.run_crew()
+        self.assertEqual(m["status"], "rejected_script")
+        self.assertNotIn("ruling", FakeAI.calls)
+
+    def test_a_blocker_note_is_never_delivered_whatever_the_score(self):
+        blocker = {"id": "n1", "beat": 2, "criterion": "clarity", "severity": "blocker",
+                   "problem": "viewers will think the cars ship today", "fix": "say next year"}
+        FakeAI.answers["review"] = self.review(9, issues=[blocker])
+        m = self.run_crew()
+        self.assertEqual(m["status"], "rejected_script")
+        self.assertIn("script.blockers", memory.runs()[-1]["gates_failed"])
+
+    def test_a_clean_revision_beats_a_higher_scoring_draft_with_a_hard_failure(self):
+        self.configure(arbitration_band=1.0)
+        FakeAI.answers["review"] = [self.review(9, unsupported_claims=["invented 2027 date"]),
+                                    self.review(6, factuality=8)]
+        m = self.run_crew()
+        self.assertFalse(m["review"].get("unsupported_claims"))          # the clean draft is kept
+        self.assertTrue(m["negotiation"]["transcript"][0]["fixed_hard_failures"])
+        self.assertEqual(FakeAI.calls.count("ruling"), 1)                # and it reaches the producer
+        self.assertEqual(m["status"], "delivered", m.get("reason"))
+
+    def test_turns_are_bounded_even_when_every_round_improves(self):
+        FakeAI.answers["review"] = [self.review(s) for s in (4, 5, 6, 6, 6)]
+        m = self.run_crew()
+        self.assertEqual(m["negotiation"]["result"], "exhausted")
+        turns = sum(FakeAI.calls.count(k) for k in ("script", "revision", "review", "ruling"))
+        self.assertLessEqual(turns, 2 + 2 * plugins.config()["max_revisions"] + 1)
+        self.assertEqual(m["review"]["weighted"], 6.0)                # the best draft is kept
 
 
 class LengthTest(StudioTestBase):

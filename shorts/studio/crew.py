@@ -1,4 +1,4 @@
-"""The crew run: trend -> brief -> script <-> critique -> edit plan -> sound -> story -> render -> QA -> deliver.
+"""The crew run: trend -> brief -> writers' room (negotiated script) -> edit plan -> sound -> story -> render -> QA -> deliver.
 
 Every stage is a traced span with its own cost; the run is aborted as early (and cheaply) as possible:
 weak topics stop before writing, weak scripts stop before TTS/rendering, and the projected cost of
@@ -15,15 +15,13 @@ import uuid
 
 from .. import ai, telemetry
 from ..core import ROOT
-from . import length, memory, playbook, plugins, qa
-from .team import assembler, critic as critic_mod, director as director_mod, sound as sound_mod
-from .team.critic import Critic
+from . import length, memory, negotiation, playbook, plugins, qa
+from .team import assembler, director as director_mod, sound as sound_mod
 from .team.designer import design
 from .team.director import Director
 from .team.script import words
 from .team.showrunner import Showrunner
 from .team.sound import SoundDesigner
-from .team.writer import Writer
 
 THUMB_USD = 0.06
 
@@ -123,31 +121,19 @@ def _stages(tracer, m, topic, archetype, render, region, rng, log):
         f"{budget_words[1]} words (platform max {length.platform_bounds()[1]}s)")
     _budget(tracer)
 
-    log("3/8 Writer <-> Critic")
+    log("3/8 Writers' room: writer <-> critic (bounded), producer breaks deadlocks")
     with tracer.span("stage.writing", archetype=pb["archetype"]) as s:
-        best, feedback, attempts = None, None, []
-        for attempt in range(cfg["max_revisions"] + 1):
-            # Always revise the best draft so far, so a weaker rewrite can never become the base.
-            draft = Writer().run(tracer, pb, brief, headlines, previous=best and best[1], feedback=feedback,
-                                 seconds=seconds, word_range=budget_words)
-            review = Critic().run(tracer, pb, brief, headlines, draft, word_range=budget_words)
-            attempts.append({"attempt": attempt + 1, "weighted": review["weighted"], "lint": len(review["lint"]),
-                             "unsupported": len(review.get("unsupported_claims", [])), "scores": review["scores"]})
-            log(f"    draft {attempt + 1}: {review['weighted']:.2f}/10, {len(review['lint'])} lint, "
-                f"{len(review.get('unsupported_claims', []))} unsupported, {words(draft['beats'])} words")
-            rank = review["weighted"] - 2 * (review["verdict"] == "revise")
-            if best is None or rank > best[0]:
-                best = (rank, draft, review)
-            if review["verdict"] == "ok" and review["weighted"] >= cfg["min_critic_score"]:
-                break
-            feedback = critic_mod.feedback(best[2])
-            _budget(tracer, what="revision")
-        _, draft, review = best
-        s.set(attempts=len(attempts), weighted=review["weighted"])
-    m.update(script=draft, review=review, writing_attempts=attempts)
+        room = negotiation.negotiate(tracer, pb, brief, headlines, seconds, budget_words, cfg,
+                                     before_turn=lambda what: _budget(tracer, what=what), log=log)
+        draft, review = room.draft, room.review
+        if room.arbitration:
+            review = {**review, "arbitration": room.arbitration}
+        s.set(attempts=len(room.attempts), weighted=review["weighted"], result=room.result,
+              arbitration=(room.arbitration or {}).get("decision"))
+    m.update(script=draft, review=review, writing_attempts=room.attempts, negotiation=room.summary)
 
     with tracer.span("stage.script_qa") as s:
-        gates = qa.script_gates(draft, review, pb, cfg["min_critic_score"], budget_words)
+        gates = qa.script_gates(draft, review, pb, cfg["min_critic_score"], budget_words, cfg["arbitration_band"])
         m["gates"] += gates
         s.set(failed=[g["gate"] for g in qa.failures(gates)])
     if not qa.passed(gates):
@@ -252,7 +238,9 @@ def _finish(tracer, m, run_dir, log):
         "topic": (m.get("brief") or {}).get("topic"), "archetype": (m.get("playbook") or {}).get("archetype"),
         "playbook_version": (m.get("playbook") or {}).get("version"), "slot": (m.get("playbook") or {}).get("slot"),
         "critic_weighted": review.get("weighted"), "critic_scores": review.get("scores"),
-        "revisions": len(m.get("writing_attempts", [])), "gates_failed": [g["gate"] for g in qa.failures(m["gates"])],
+        "revisions": len(m.get("writing_attempts", [])),
+        "negotiation": (m.get("negotiation") or {}).get("result"),
+        "arbitration": ((m.get("negotiation") or {}).get("arbitration") or {}).get("decision"), "gates_failed": [g["gate"] for g in qa.failures(m["gates"])],
         "cost_usd": m["cost_usd"], "cost_by_stage": by_stage, "duration_s": (m.get("media") or {}).get("duration_s"),
         "video": m.get("video"), "story_path": m.get("story_path"), "errors": m["errors"]})
     log(f"\n{m['status'].upper()}  cost ${m['cost_usd']:.4f}  {m.get('reason') or ''}")

@@ -5,9 +5,10 @@ agents. Each trend type gets its own storytelling, editing and sound playbook. E
 (quality gates, cost, traces), and the crew improves its own playbooks over time.
 
 ```
-trend ─► Showrunner ─► Writer ⇄ Critic ─► Director ─► Sound designer ─► Assembler ─► Renderer ─► QA gates ─► Thumbnail
-          (archetype)   (≤3 drafts)        (edit plan)  (voice/music/sfx)  (story JSON)  (existing    (measured)   (image model)
-                                                                                         pipeline)
+trend ─► Showrunner ─► Writers' room ─► Director ─► Sound designer ─► Assembler ─► Renderer ─► QA gates ─► Thumbnail
+          (archetype,   writer ⇄ critic     (edit plan)  (voice/music/sfx)  (story JSON)  (existing    (measured)   (image model)
+           angle)       ≤2 rounds, producer                                               pipeline)
+                        breaks deadlocks
 ```
 
 ## Commands
@@ -108,6 +109,87 @@ and retakes once below 90%. Local alignment (`media.narration_alignment` ≥ 85%
 The `voices.openai` personas map to Realtime voices: `cedar`, `marin`, `ballad`, `verse` and `coral`.
 `nova` is not available on Realtime.
 
+## Writers' room (bounded negotiation)
+
+`shorts/studio/negotiation.py`. The writer and the critic negotiate instead of the critic dictating
+rewrites. The protocol, not the agents, decides how long they talk:
+
+1. **Draft:** the writer drafts from the brief.
+2. **Review:** the critic scores against the rubric. It gives at most 3 prioritised notes, each with
+   an id, a severity (`blocker` only for factual, legal or comprehension failures) and an exact fix,
+   plus the single change that would make it ship.
+3. **Respond:** the writer answers every note. It either accepts the note and fixes the script
+   surgically, or pushes back with a reason (for example, the fix needs a fact that isn't in the
+   headlines, or would drop an attribution). It may sharpen the angle using only facts from the
+   headlines. It always revises the best draft so far.
+4. **Rule:** the critic sees its previous review and the responses. It concedes or holds each
+   push-back, then re-scores starting from its previous scores, so scores move because the draft
+   changed rather than because of sampling noise.
+5. Steps 3–4 repeat at most `max_revisions` (2) times. They stop early on **consensus**, or on
+   **stalemate**: a round that gains less than `min_revision_gain` (0.2) ends the talk, unless it
+   fixed a hard failure; a round that introduces one also ends it. A clean draft always outranks a
+   higher-scoring draft with a hard failure.
+6. **Arbitrate (once, only for clean near misses):** if there is no consensus but the best draft is
+   within `arbitration_band` (0.75) of the bar, the producer makes one ship/kill call on audience
+   impact. A near miss counts as clean when it has no lint problems, no unsupported claims, no blocker
+   notes and factuality ≥ 7. It cannot ask for another rewrite.
+
+The worst case is 2 + 2 × `max_revisions` + 1 = 7 agent turns. Hard failures (lint, unsupported
+claims, blocker notes, moderation) can never be overruled. The full exchange (push-backs, rulings, angle, gain per
+round, producer ruling) is stored in `run.json` under `negotiation` and shown in `report.md`.
+
+**Why not free-form Agents SDK handoffs?** The OpenAI Agents SDK supports two multi-agent patterns:
+
+- **Handoffs:** a specialist takes over the conversation.
+- **Agents as tools:** a manager calls specialists as bounded helpers.
+
+`max_turns` caps a run, but neither pattern is a negotiation. Two agents handing off to each other
+would end only at `max_turns`, with no notion of progress, consensus or cost. So the protocol lives in
+code as a small state machine. Each turn is still an agent run through the `AgentRuntime` port, which
+is the Agents SDK by default: turns show up in OpenAI Traces, and the protocol keeps working on any
+other runtime.
+
+**Why the old loop kept rejecting.** In five live runs, scores oscillated between rewrites (for
+example 6.92 → 6.52). The critic re-scored every draft from scratch, the writer rewrote everything to
+satisfy five or more notes, and novelty stayed at 5 because the brief's angle was a headline summary
+the writer couldn't change. Meanwhile the critic prompt said "most drafts are 5–6" with a 7.0 bar.
+The critic now scores against explicit anchors (5 = headline summary, 7 = publishable), the
+showrunner must find an angle the headline itself doesn't give, and the writer may sharpen it.
+
+## Models: right model for the job, at the right price
+
+Each crew member uses an `ai.json` role, so the model behind it is a config change. These are the
+defaults, measured on live runs in November 2026 (prices per 1M input/output tokens):
+
+| Role | Model | Used by | Why |
+|---|---|---|---|
+| `editorial` | `gpt-6.2-sol` medium ($2/$10) | showrunner, producer | One high-leverage call each: topic, angle, ship/kill. ~$0.015 per run. |
+| `creative` | `gpt-6.1-terra` medium ($1/$5) | writer | Bake-off below: same quality as Sol/Astra at 1/2–1/5 the cost. |
+| `judge` | `gpt-6.2-sol` low ($2/$10) | critic, evolver | A different model from the writer (limits self-preference). Agreed with an Astra judge within ~0.3 at 1/4 the cost. |
+| `craft` | `gpt-6.1-terra` low ($1/$5) | director, sound designer | Rule-heavy structured plans that need taste (voice direction, shot choice). Terra is also the visual-reasoning tier, for a future frame-level visual QA. |
+| `code` | `gpt-6.2-sol` medium | engineer | OpenAI's recommended tier for bug fixes in an existing codebase. |
+| `fast`, `search` | `gpt-6-luna` low ($0.10/$0.50) | utilities, scout web search | Small, repeatable jobs; web search verified. |
+| `smart` | `gpt-6.2-sol` medium | legacy `python -m shorts --auto` | Replaces `gpt-5`. |
+| `speech` | `gpt-realtime-2.1-mini` | narration | See "Voice" above. |
+| `image` | `gpt-image-2.6-flare` medium | thumbnail | ~$0.035 per thumbnail. |
+| `embed`, `moderation` | `text-embedding-3-small`, `omni-moderation-latest` | memory, script gate | Cheapest that work; moderation is free. |
+
+`gpt-5` and `gpt-5-mini` shut down on 2026-12-11; nothing uses them any more.
+
+**Writer bake-off** (two briefs from rejected runs; each draft scored by both a Sol and an Astra critic):
+
+| Writer | Cost per draft | Latency | Score (Sol / Astra judge) |
+|---|---|---|---|
+| `gpt-6.1-terra` medium | $0.0095 | ~27 s | 5.96–6.00 / 5.96 |
+| `gpt-6.2-sol` medium | $0.016 | ~22 s | 5.88–6.16 / 5.88–6.17 |
+| `gpt-6.2-astra` low | $0.048 | ~14 s | 5.80–6.33 / 6.04–6.88 |
+
+No writer model fixed the scores: novelty stayed at about 5 for all of them. The bottleneck was the
+angle and the review process, which is why the writers' room exists. Astra is the fastest and its
+best draft scored highest, but at 5× Terra's cost it isn't worth it by default. To try it, set
+`roles.creative.model` to `gpt-6.2-astra` with `"reasoning": "low"`. For non-urgent evolver or batch
+work, OpenAI's background requests are 30–40% cheaper.
+
 ## Quality gates (nothing broken ships)
 
 `shorts/studio/qa.py`. Any failing *block* gate stops delivery.
@@ -116,8 +198,9 @@ The `voices.openai` personas map to Realtime voices: `cedar`, `marin`, `ballad`,
 |---|---|---|
 | Script (before any TTS spend) | lint (hook first, end last, one turn, cues spoken, numbers as words) | 0 problems |
 | | words (writer budget enforced by lint; this gate is the publishable range) | derived from platform window |
-| | critic weighted score | ≥ 7.0 |
+| | critic weighted score | ≥ 7.0, or ≥ 6.25 if the producer ruled "ship" on a clean near miss |
 | | unsupported claims | 0 |
+| | critic blocker notes (factual, legal, comprehension) | 0 |
 | | moderation (`omni-moderation-latest`, free) | not flagged |
 | Media (measured with ffprobe/ffmpeg) | has audio / has video | required |
 | | mean loudness | ≥ −40 dB |
@@ -165,12 +248,12 @@ Observed in live runs, November 2026:
 
 | Stage | Cost |
 |---|---|
-| Showrunner | ~$0.003–0.008 |
-| Writer + critic (3 rounds) | ~$0.06–0.07 |
-| Director + sound | ~$0.004 |
+| Showrunner (Sol) | ~$0.015 |
+| Writers' room (1–3 drafts, 1–3 reviews, ≤1 producer ruling) | ~$0.02–0.08 |
+| Director + sound (Terra) | ~$0.01 |
 | TTS (`gpt-realtime-2.1-mini`) | ~$0.025 per narrated minute |
 | Thumbnail (medium quality) | ~$0.035 |
-| **Delivered video total** | **~$0.12–0.13** |
+| **Delivered video total** | **~$0.06–0.13** (consensus on draft 1 ≈ $0.06; two revision rounds ≈ $0.13) |
 
 ## Self-evolution
 
@@ -243,7 +326,8 @@ adapters in exactly this way.
 `studio.json` (or `$STUDIO_CONFIG`) overrides the defaults in `shorts/studio/plugins.py`:
 
 - `crew_roles` (which `ai.json` role powers each agent)
-- `run_budget_usd`, `max_revisions`, `min_critic_score`
+- `run_budget_usd`, `min_critic_score`
+- writers' room: `max_revisions`, `min_revision_gain`, `arbitration_band`
 - `gates`, `explore_rate`, `thumbnail`
 - `platforms`, `target_platforms`, `duration_headroom_s` (runtime ceiling)
 - paths: `runs_dir`, `memory`, `evolution_dir`, `stories_dir`, `output_dir`

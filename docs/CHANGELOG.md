@@ -1,5 +1,27 @@
 # Changelog
 
+## Writers' room, model roles, version control
+
+- The writer and the critic now negotiate in a bounded writers' room (`shorts/studio/negotiation.py`).
+  - The critic gives at most 3 prioritised notes with ids; the writer accepts each or pushes back
+    with a reason; the critic concedes or holds and re-scores from its previous scores.
+  - It stops on consensus, on stalemate (a round gaining less than 0.2), or after `max_revisions`.
+  - The producer makes one ship/kill call on clean near misses within `arbitration_band`.
+  - Worst case is 7 agent turns. The transcript is in `run.json` (`negotiation`) and in `report.md`.
+- The critic now scores against explicit anchors (5 = headline summary, 7 = publishable) instead of
+  "most drafts are 5–6". The showrunner must find an angle the headline doesn't already give.
+- `Writer.run` no longer takes `previous` / `feedback`; revisions go through `Rewrite`
+  (schema `revision`). `critic.feedback()` items now carry note ids and severities.
+- New model roles:
+  - `editorial` (`gpt-6.2-sol` medium): showrunner and producer.
+  - `craft` (`gpt-6.1-terra` low): director and sound designer.
+  - `fast`, `search` and `smart` moved off `gpt-5` / `gpt-5-mini`, which shut down on 2026-12-11.
+  - Added `gpt-6.2-astra` pricing. Writer bake-off results are in [STUDIO.md](STUDIO.md).
+- Footage selection now heavily penalises near-black windows (mean luma under 40), so a dark clip only
+  wins when nothing else is available, however well its title matches. This fixes the `media.black_frames`
+  failures where Pexels returned night footage for daylight queries.
+- The project is now a git repository; `.gitignore` excludes `.env`, `.venv`, `media/`, `build/` and `output/`.
+
 ## Story-driven length and performed narration
 
 - No fixed ~45 s length. Playbooks have an evolvable `story.duration_s` window and `story.wpm`; the

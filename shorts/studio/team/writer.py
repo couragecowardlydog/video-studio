@@ -56,10 +56,33 @@ Use ONLY facts in the supplied headlines and attribute them. Never invent number
 Every beat must earn the next one: open loops, pay them off, land the turn, end on a real question.
 {CRAFT}"""
 
-    def run(self, tracer, playbook, brief, headlines, previous=None, feedback=None, seconds=None, word_range=None):
-        payload = {"brief": brief, "headlines": headlines}
-        if previous:
-            payload.update(previous_draft=previous, editor_feedback=feedback,
-                           task="Rewrite the draft to fix every feedback item while keeping what works.")
+    def run(self, tracer, playbook, brief, headlines, seconds=None, word_range=None):
+        return self.ask(tracer, json.dumps({"brief": brief, "headlines": headlines}, indent=1), playbook=playbook,
+                        seconds=seconds, word_range=word_range)
+
+
+REVISION = """You are now in the edit room with your editor. Answer EVERY note by id:
+- "accept": fix it in the script.
+- "push_back": keep your version and give a concrete reason the editor can rule on - e.g. the fix needs
+  a fact not in the headlines, drops a required attribution, or breaks a beat that works. Never push
+  back on lint or unsupported-claim notes; those are hard failures.
+Revise surgically: change only the beats the accepted notes touch and keep the strongest moment.
+If a note says the angle is a headline summary, you may sharpen the brief's angle - only with facts in
+the headlines. Return the angle you used."""
+
+
+class Rewrite(Writer):
+    """The writer's turn in the negotiation: responses to the critic's notes plus the revised script."""
+    schema_name = "revision"
+
+    def schema(self, **_):
+        return obj(responses=arr(obj(id=S, decision=enum(["accept", "push_back"]), reason=S)), angle=S,
+                   script=SCRIPT)
+
+    def instructions(self, **ctx):
+        return f"{super().instructions(**ctx)}\n\n{REVISION}"
+
+    def run(self, tracer, playbook, brief, headlines, draft, notes, seconds=None, word_range=None):
+        payload = {"brief": brief, "headlines": headlines, "your_draft": draft, "editor_notes": notes}
         return self.ask(tracer, json.dumps(payload, indent=1), playbook=playbook, seconds=seconds,
                         word_range=word_range)

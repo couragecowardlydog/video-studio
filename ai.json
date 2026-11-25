@@ -4,10 +4,14 @@
     "openai": {"api_key_env": "OPENAI_API_KEY", "timeout": 300, "retries": 3}
   },
   "roles": {
-    "fast":   {"provider": "openai", "model": "gpt-5-mini", "reasoning": "low"},
-    "smart":  {"provider": "openai", "model": "gpt-5", "reasoning": "medium"},
-    "embed":  {"provider": "openai", "model": "text-embedding-3-small"},
-    "speech": {"provider": "openai", "model": "gpt-realtime-2.1-mini"},
-    "search": {"provider": "openai", "model": "gpt-5-mini", "max_calls_per_run": 3, "cache_hours": 12}
+    "fast":      {"provider": "openai", "model": "gpt-6-luna", "reasoning": "low"},
+    "smart":     {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "medium"},
+    "embed":     {"provider": "openai", "model": "text-embedding-3-small"},
+    "speech":    {"provider": "openai", "model": "gpt-realtime-2.1-mini"},
+    "search":    {"provider": "openai", "model": "gpt-6-luna", "max_calls_per_run": 3, "cache_hours": 12},
+    "creative":  {"provider": "openai", "model": "gpt-6.1-terra", "reasoning": "medium"},
+    "judge":     {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "low"},
+    "editorial": {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "medium"},
+    "craft":     {"provider": "openai", "model": "gpt-6.1-terra", "reasoning": "low"}
   }
 }

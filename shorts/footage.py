@@ -7,6 +7,7 @@ import sys
 from .core import BG, FPS, GRADE, H, ROOT, W, key, log, probe_duration, run
 from .providers import pexels
 
+DARK_LUMA = 40        # mean YAVG below this renders as a near-black screen
 TARGET_LUMA = 100     # signalstats YAVG most shots are matched towards
 MOTION = 0.06         # slow push-in/pull-out amount per shot
 PUNCH = 0.12          # extra zoom on an emphasis word
@@ -56,7 +57,9 @@ def best_window(a, dur, used, min_start=0.0):
             luma = sum(x.get("luma", 120) for x in win) / len(win)
             score = min(motion, 0.04) * 25
             score -= 4 if max((x.get("motion", 0) for x in win[1:]), default=0) > 0.3 else 0   # internal cut
-            score -= 1.5 if luma < 30 else 0
+            # Near-black stretches stay black even after the gamma lift and fail the black-frames gate:
+            # a last resort, whatever their relevance.
+            score -= 8.0 if luma < DARK_LUMA else (1.5 if luma < 55 else 0)
             if best is None or score > best[0]:
                 best = (score, s, 1.0, luma)
         s += 0.25

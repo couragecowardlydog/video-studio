@@ -1,7 +1,10 @@
-"""Critic: an editor-in-chief that scores a script against the archetype rubric and lists fixes.
+"""Critic: an editor-in-chief that scores a script against the archetype rubric and gives notes.
 
-The LLM gives per-criterion scores; the weighted score and the ship decision are computed in code
-(playbook rubric_weights), and deterministic lint problems always force a revision.
+The LLM gives per-criterion scores and at most a few prioritised notes; the weighted score and the
+ship decision are computed in code (playbook rubric_weights). Deterministic lint problems, unsupported
+claims and blocker notes always force a revision. In the writers' room (negotiation.py) the critic
+also rules on the writer's push-backs and re-scores against its own previous review, so scores move
+because the draft changed, not because of sampling noise.
 """
 import json
 
@@ -10,6 +13,10 @@ from ..playbook import RUBRIC
 from . import I, Member, S, arr, enum, obj
 from .script import lint
 
+SEVERITIES = ["blocker", "major", "minor"]
+NOTE = obj(id=S, beat=I, criterion=enum(RUBRIC), severity=enum(SEVERITIES), problem=S, fix=S)
+RULING = obj(id=S, decision=enum(["concede", "hold"]), reason=S)
+
 
 class Critic(Member):
     key = "critic"
@@ -17,14 +24,15 @@ class Critic(Member):
     schema_name = "review"
 
     def schema(self, **_):
-        return obj(scores=obj(**{k: I for k in RUBRIC}),
-                   issues=arr(obj(beat=I, problem=S, fix=S)),
-                   unsupported_claims=arr(S), strongest_moment=S, summary=S)
+        return obj(scores=obj(**{k: I for k in RUBRIC}), issues=arr(NOTE), rulings=arr(RULING),
+                   unsupported_claims=arr(S), strongest_moment=S, ship_condition=S, summary=S)
 
     def instructions(self, playbook=None, **_):
         return f"""You are a demanding editor-in-chief for short-form video. You have watched millions of Shorts and
-know exactly where viewers swipe away. Score this {playbook['archetype']} script 0-10 per criterion
-(10 = best you have seen this year; 7 = publishable; be strict, most drafts are 5-6):
+know exactly where viewers swipe away. Score this {playbook['archetype']} script 0-10 per criterion against
+these anchors: 3 = viewers swipe away; 5 = a competent headline summary, nothing the headline didn't
+already say; 7 = publishable - a viewer who stops watches to the end and gets real value; 9 = the best
+you have seen this year. Score what is on the page; don't default to the middle.
 - hook: would a scrolling viewer stop in the first 2 seconds?
 - clarity: could a 15-year-old retell it?
 - emotional_arc: does it build the intended feeling ({playbook['story']['tone']}) and land the turn?
@@ -33,13 +41,31 @@ know exactly where viewers swipe away. Score this {playbook['archetype']} script
 - factuality: every claim traceable to the supplied headlines, attributed, no invented numbers.
 - pacing: no dead beats; each line earns the next.
 - cta: the closing question invites genuine comments.
-List concrete issues with the beat index and an exact rewrite suggestion. List any claims not
-supported by the headlines in unsupported_claims (exact text)."""
+Notes (issues): at most 3 blocker/major notes plus up to 2 minor ones, ordered by impact on the audience.
+Each note has a short id ("n1", "n2"...; reuse the id when the same problem persists), the beat index,
+the criterion it lifts, and an exact rewrite suggestion. "blocker" is ONLY for a factual, legal or
+comprehension failure; a weak line is "major". Too many notes make rewrites worse - prioritise.
+ship_condition: the single change that would make you ship this script ("" if it ships as is).
+List claims not supported by the headlines in unsupported_claims (exact text).
+If previous_script, previous_review and writer_responses are supplied, you are re-reviewing a revision:
+- rule on every note the writer pushed back on: "concede" if the reason is sound (accuracy and
+  attribution beat punchiness; a fix that would need facts not in the headlines is not a fix), else "hold".
+- start from your previous scores and change a criterion only where the script changed it.
+Otherwise return rulings as []."""
 
-    def run(self, tracer, playbook, brief, headlines, draft, word_range=None):
-        prompt = json.dumps({"brief": brief, "headlines": headlines, "script": draft}, indent=1)
-        review = self.ask(tracer, prompt, playbook=playbook)
+    def run(self, tracer, playbook, brief, headlines, draft, word_range=None, previous=None, responses=None):
+        payload = {"brief": brief, "headlines": headlines, "script": draft}
+        if previous:
+            draft_before, review_before = previous
+            payload.update(previous_script=draft_before,
+                           previous_review={k: review_before.get(k) for k in ("scores", "issues", "ship_condition")},
+                           writer_responses=responses or [])
+        review = self.ask(tracer, json.dumps(payload, indent=1), playbook=playbook)
         return score(review, playbook, draft, word_range)
+
+
+def blockers(review):
+    return [i for i in review.get("issues", []) if i.get("severity") == "blocker"]
 
 
 def score(review, playbook, draft, word_range=None):
@@ -50,15 +76,25 @@ def score(review, playbook, draft, word_range=None):
     weighted = sum(scores[k] * weights[k] for k in RUBRIC) / total
     problems = lint(draft.get("beats", []), word_range or length.word_range(playbook))
     review = {**review, "scores": scores, "weighted": round(weighted, 2), "lint": problems}
-    review["verdict"] = "revise" if problems or review.get("unsupported_claims") else "ok"
+    review["verdict"] = "revise" if problems or review.get("unsupported_claims") or blockers(review) else "ok"
     return review
 
 
+def notes(review):
+    """The notes the writer must answer, hard failures first. Each has an id the critic can rule on."""
+    out = [{"id": f"lint{i + 1}", "severity": "blocker", "problem": p, "fix": "fix it (renderer contract)"}
+           for i, p in enumerate(review["lint"])]
+    out += [{"id": f"fact{i + 1}", "severity": "blocker", "problem": f"unsupported claim: {c}",
+             "fix": "remove it or attribute it to a supplied headline"}
+            for i, c in enumerate(review.get("unsupported_claims", []))]
+    rank = {s: n for n, s in enumerate(SEVERITIES)}
+    out += sorted(review.get("issues", []), key=lambda i: rank.get(i.get("severity"), 3))
+    return out
+
+
 def feedback(review):
-    """Compact, actionable feedback for the writer."""
-    items = [f"[lint] {p}" for p in review["lint"]]
-    items += [f"[unsupported claim - remove or attribute] {c}" for c in review.get("unsupported_claims", [])]
-    items += [f"[beat {i['beat']}] {i['problem']} -> {i['fix']}" for i in review.get("issues", [])]
+    """Compact, human-readable notes (reports and the evolver)."""
+    items = [f"[{n['id']} {n.get('severity', '')}] {n['problem']} -> {n['fix']}" for n in notes(review)]
     low = [k for k, v in review["scores"].items() if v < 7]
     if low:
         items.append(f"Weak criteria to lift: {', '.join(low)}. Keep: {review.get('strongest_moment', '')}")
