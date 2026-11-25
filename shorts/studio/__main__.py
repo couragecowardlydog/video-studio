@@ -23,6 +23,14 @@ def _cmd_report(a):
     return 0
 
 
+def _cmd_runs(a):
+    for r in memory.folders(a.limit):
+        cost = f"${r['cost_usd']:.3f}" if r["cost_usd"] is not None else "-"
+        video = os.path.relpath(r["video"], plugins.path(".")) if r["video"] else "-"
+        print(f"{r['run_id']:<28} {r['status']:<17} {cost:>7}  {(r['title'] or '-')[:44]:<44}  {video}")
+    return 0
+
+
 def _cmd_stats(_):
     print(json.dumps(economics.summary(), indent=2))
     return 0
@@ -93,6 +101,9 @@ def main(argv=None):
     r.set_defaults(fn=_cmd_run)
     sub.add_parser("report", help="print a run report").add_argument("run_id")
     sub.choices["report"].set_defaults(fn=_cmd_report)
+    rs = sub.add_parser("runs", help="list run folders (runs/<run_id>/), newest first")
+    rs.add_argument("--limit", type=int)
+    rs.set_defaults(fn=_cmd_runs)
     sub.add_parser("stats", help="unit economics across runs").set_defaults(fn=_cmd_stats)
     e = sub.add_parser("evolve", help="judge challengers, propose new ones, write code proposals")
     e.add_argument("--no-propose", action="store_true", help="selection + code proposals only (no LLM spend)")

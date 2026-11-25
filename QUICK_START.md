@@ -12,10 +12,11 @@ export PEXELS_API_KEY="your-api-key"
 
 ### Step 2: Run Pipeline
 ```bash
-python -m shorts stories/auto_thanksgiving_storm_travel_2026.json
+python -m shorts stories/sandisk.json
 ```
 
-Output appears in: `output/auto_thanksgiving_storm_travel_2026.mp4`
+Output appears in a new run folder, `runs/<run_id>/video.mp4` (the path is printed at the start).
+`python -m shorts.studio runs` lists every run with its status and video.
 
 ## 📊 What You Get
 
@@ -96,7 +97,7 @@ Before running pipeline:
 - [ ] `.venv/bin/activate` sourced
 
 After generation:
-- [ ] Video generated in `output/`
+- [ ] Video generated in `runs/<run_id>/video.mp4`
 - [ ] Duration matches story beats
 - [ ] Audio present (check with QuickTime)
 - [ ] All text overlays visible
@@ -126,7 +127,7 @@ After generation:
 ## ✨ Example Outputs
 
 Generated test videos:
-- `output/auto_thanksgiving_storm_travel_2026.mp4` (49.4s)
-- `output/auto_microsoft_code_red_outage.mp4` (varies)
+- `runs/20261125-130649-auto/video.mp4` (Thanksgiving storm travel, 49.4s)
+- `runs/20261124-230702-auto/video.mp4` (Microsoft code red outage)
 
 All ready to watch in QuickTime with full audio stack!

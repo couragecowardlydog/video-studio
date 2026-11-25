@@ -1,5 +1,19 @@
 # Changelog
 
+## One folder per run
+
+- Everything a run produces now lives in `runs/<run_id>/` (layout in `shorts/runs.py`): `video.mp4`
+  (`rejected.mp4` if a QA gate failed), preview, contact sheet, credits, thumbnail, `story.json`,
+  `run.json`, `report.md`, `trace.jsonl` and a `build/` folder of intermediates.
+  Previously a run was split across `stories/`, `output/`, `output/rejected/`, `build/<name>/` and
+  `build/studio/runs/`.
+- `python -m shorts` takes `--run-dir` (default: a new run id) instead of `--out-dir`; `shorts.auto` and the
+  studio crew both render into their run folder. The `Renderer` port is now `render(story_path, run_dir)`.
+- Studio state moved to `runs/memory.jsonl` and `runs/metrics.jsonl`; `stories_dir` and `output_dir`
+  config keys are gone. `stories/` now only holds hand-written input stories.
+- New `python -m shorts.studio runs` lists run folders, newest first, with status, cost, title and video.
+- Existing runs were migrated in place; renders made before the studio got run ids from their file time.
+
 ## Writers' room, model roles, version control
 
 - The writer and the critic now negotiate in a bounded writers' room (`shorts/studio/negotiation.py`).

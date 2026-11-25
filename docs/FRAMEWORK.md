@@ -172,7 +172,7 @@ class Provider:
 cd /Users/vivekanandan.sakthivelu/Workspace/2.\ Personal/Video-editing
 .venv/bin/python -m shorts.auto              # pick trend, write story, render
 .venv/bin/python -m shorts.auto --no-render  # stop after story.json
-.venv/bin/python -m shorts stories/NAME.json # render an existing story
+.venv/bin/python -m shorts stories/NAME.json # render an existing story into runs/<new id>/
 .venv/bin/python -m shorts.ai --ping         # test all roles (5 small calls)
 ```
 
@@ -182,10 +182,21 @@ cd /Users/vivekanandan.sakthivelu/Workspace/2.\ Personal/Video-editing
 - `stories/sandisk.json`: template for music + sound + data series
 
 ### Outputs
-- **Story**: `stories/auto_<slug>.json`
-- **Video**: `output/auto_<slug>.mp4` + contact sheet + credits
-- **Build cache**: `build/<slug>/` (shots, alignment, timeline, graphics frames)
-- **AI log**: `build/ai_usage.jsonl` (one JSON row per API call)
+Each render writes one folder (layout defined in `shorts/runs.py`):
+
+```
+runs/<run_id>/                    one folder per run (run id = YYYYMMDD-HHMMSS-xxxx)
+  video.mp4                       the deliverable (rejected.mp4 instead if a QA gate failed)
+  preview.mp4  contact.jpg  credits.txt  thumbnail.png
+  story.json                      the story that was rendered
+  run.json  report.md  trace.jsonl   studio runs: manifest, readable report, spans
+  build/                          intermediates: narration, shots, timeline, alignment
+runs/memory.jsonl                 index of studio runs (also: python -m shorts.studio runs)
+stories/                          hand-written input stories only (e.g. sandisk.json)
+media/  build/                    shared caches: stock clips, clip analysis, AI spend ledger
+```
+
+- **AI log**: `build/ai_usage.jsonl` (one JSON row per API call, tagged with `run_id`)
 
 ---
 

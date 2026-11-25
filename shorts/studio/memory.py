@@ -32,6 +32,24 @@ def run_dir(run_id):
     return os.path.join(plugins.path(plugins.config()["runs_dir"]), run_id)
 
 
+def folders(limit=None):
+    """Every run folder, newest first: id, status, title, cost and the video it holds (if any)."""
+    root = plugins.path(plugins.config()["runs_dir"])
+    out = []
+    for rid in sorted(os.listdir(root) if os.path.isdir(root) else [], reverse=True)[:limit]:
+        d = os.path.join(root, rid)
+        if not os.path.isdir(d):
+            continue
+        m = manifest(rid) or {}
+        story = os.path.join(d, "story.json")
+        title = ((m.get("script") or {}).get("title") or (m.get("brief") or {}).get("topic")
+                 or (plugins.read_json(story).get("title") if os.path.exists(story) else None))
+        video = next((f for f in ("video.mp4", "rejected.mp4") if os.path.exists(os.path.join(d, f))), None)
+        out.append({"run_id": rid, "status": m.get("status") or ("rendered" if video else "-"), "title": title,
+                    "cost_usd": m.get("cost_usd"), "video": os.path.join(d, video) if video else None})
+    return out
+
+
 def manifest(run_id):
     path = os.path.join(run_dir(run_id), "run.json")
     return plugins.read_json(path) if os.path.exists(path) else None

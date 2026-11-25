@@ -66,10 +66,24 @@ export PEXELS_API_KEY="..."
 
 ### 2. Generate Video
 ```bash
-python -m shorts stories/auto_thanksgiving_storm_travel_2026.json
+python -m shorts stories/sandisk.json          # render a hand-written story
+python -m shorts.studio run                    # or: let the agent crew pick a trend and make one
+python -m shorts.studio runs                   # list runs, newest first, with status and video
 ```
 
-Output: `output/auto_thanksgiving_storm_travel_2026.mp4` (49.4s)
+Every render gets its own folder:
+
+```
+runs/<run_id>/                    one folder per run (run id = YYYYMMDD-HHMMSS-xxxx)
+  video.mp4                       the deliverable (rejected.mp4 instead if a QA gate failed)
+  preview.mp4  contact.jpg  credits.txt  thumbnail.png
+  story.json                      the story that was rendered
+  run.json  report.md  trace.jsonl   studio runs: manifest, readable report, spans
+  build/                          intermediates: narration, shots, timeline, alignment
+runs/memory.jsonl                 index of studio runs (also: python -m shorts.studio runs)
+stories/                          hand-written input stories only (e.g. sandisk.json)
+media/  build/                    shared caches: stock clips, clip analysis, AI spend ledger
+```
 
 ### 3. Watch in QuickTime
 Video opens automatically with full audio stack (narration + music + SFX).
@@ -194,14 +208,14 @@ Pipeline was breaking on audio integration when TTS word alignment failed.
 ## 🎬 Example Outputs
 
 ### Generated Test Videos
-- `output/auto_thanksgiving_storm_travel_2026.mp4` (49.4s)
+- `runs/20261125-130649-auto/video.mp4` (Thanksgiving storm travel, 49.4s)
   - 8 beats, 16 shots
   - Narration: 114/116 words matched
   - Music: Adaptive per narrative act
   - SFX: 2 cues (whoosh, impact)
   - **Status**: ✅ Ready in QuickTime
 
-- `output/auto_microsoft_code_red_outage.mp4` (varies)
+- `runs/20261124-230702-auto/video.mp4` (Microsoft code red outage)
   - Full production stack
   - **Status**: ✅ Ready
 
@@ -246,7 +260,7 @@ Pipeline was breaking on audio integration when TTS word alignment failed.
 → Pipeline automatically retries with repair loop. Check alignment.json for which words were estimated.
 
 ### "No audio in output"
-→ Verify OPENAI_API_KEY is set, check build/*/vo*.wav files exist.
+→ Verify OPENAI_API_KEY is set, check the run's `build/` folder for the narration audio.
 
 ### "Wrong footage"
 → Update `queries` array in beat definitions or check PEXELS_API_KEY and API quota.
@@ -267,8 +281,8 @@ python -m pytest tests/ -v
 
 ### Pipeline Test
 ```bash
-python -m shorts stories/auto_thanksgiving_storm_travel_2026.json --out-dir output/
-ffprobe output/auto_thanksgiving_storm_travel_2026.mp4
+python -m shorts stories/sandisk.json --run-dir runs/manual-check
+ffprobe runs/manual-check/video.mp4
 ```
 
 **Expected output**: 49.4s H.264 video with AAC stereo audio, all layers rendered.

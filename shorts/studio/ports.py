@@ -61,8 +61,8 @@ class Renderer:
     def __init__(self, options=None):
         self.options = options or {}
 
-    def render(self, story_path, out_dir):
-        """Render a story JSON file to a video. Returns RenderResult."""
+    def render(self, story_path, run_dir):
+        """Render a story JSON file into run_dir using the `shorts.runs` layout. Returns RenderResult."""
         raise NotImplementedError
 
 

@@ -106,15 +106,13 @@ class FakeRenderer(Renderer):
     name = "fake"
     calls = 0
 
-    def render(self, story_path, out_dir):
+    def render(self, story_path, run_dir):
         FakeRenderer.calls += 1
-        name = os.path.splitext(os.path.basename(story_path))[0]
-        build = os.path.join(os.path.dirname(out_dir), "build", name)
+        build = os.path.join(run_dir, "build")
         os.makedirs(build, exist_ok=True)
-        os.makedirs(out_dir, exist_ok=True)
         with open(os.path.join(build, "alignment.json"), "w") as f:
             json.dump({"matched_words": 98, "total_words": 100}, f)
-        video = os.path.join(out_dir, f"{name}.mp4")
+        video = os.path.join(run_dir, "video.mp4")
         with open(video, "wb") as f:
             f.write(b"mp4")
         env = telemetry.child_env()
@@ -156,9 +154,7 @@ class StudioTestBase(unittest.TestCase):
                             "metrics": "jsonl"},
                "trace_exporters": [], "options": {"jsonl": {"path": t("metrics.jsonl")}},
                "voices": {"fake": {"warm": "v-warm", "authoritative": "v-auth"}},
-               "runs_dir": t("runs"), "memory": t("memory.jsonl"), "evolution_dir": t("evolution"),
-               "stories_dir": t("stories"), "output_dir": t("output"), "explore_rate": 0.0}
-        os.makedirs(t("stories"), exist_ok=True)
+               "runs_dir": t("runs"), "memory": t("memory.jsonl"), "evolution_dir": t("evolution"), "explore_rate": 0.0}
         plugins.configure({**cfg, **over})
 
     def tearDown(self):
@@ -194,6 +190,11 @@ class CrewRunTest(StudioTestBase):
         self.assertTrue(any("not in vo order" in n for n in m["notes"]))
         self.assertTrue(os.path.exists(os.path.join(memory.run_dir(m["run_id"]), "report.md")))
         self.assertEqual(memory.runs()[-1]["status"], "delivered")
+        run_dir = memory.run_dir(m["run_id"])                       # one folder holds the whole run
+        for p in (m["story_path"], m["video"], m["thumbnail"]):
+            self.assertEqual(os.path.dirname(p), run_dir)
+        self.assertEqual(sorted(os.listdir(run_dir)), ["build", "report.md", "run.json", "story.json",
+                                                       "thumbnail.png", "trace.jsonl", "video.mp4"])
 
     def test_silent_video_is_never_delivered(self):
         FakeProbe.report = MediaReport(**{**vars(GOOD_MEDIA), "has_audio": False, "audio_mean_db": -120,
@@ -201,9 +202,12 @@ class CrewRunTest(StudioTestBase):
         m = self.run_crew()
         self.assertEqual(m["status"], "failed_qa")
         self.assertIn("media.has_audio", memory.runs()[-1]["gates_failed"])
-        self.assertIn(os.sep + "rejected" + os.sep, m["video"])
+        self.assertEqual(m["video"], os.path.join(memory.run_dir(m["run_id"]), "rejected.mp4"))
+        self.assertFalse(os.path.exists(os.path.join(memory.run_dir(m["run_id"]), "video.mp4")))
         self.assertNotIn("thumbnail", m)
         self.assertNotIn("image", FakeAI.calls)
+        listed = memory.folders()[0]
+        self.assertEqual((listed["run_id"], listed["status"], listed["video"]), (m["run_id"], "failed_qa", m["video"]))
 
     def test_weak_script_stops_at_stalemate_and_is_rejected_before_any_render_spend(self):
         FakeAI.answers["review"]["scores"] = {k: 4 for k in playbook.RUBRIC}

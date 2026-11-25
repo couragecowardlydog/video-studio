@@ -3,17 +3,16 @@
 Every stage is a traced span with its own cost; the run is aborted as early (and cheaply) as possible:
 weak topics stop before writing, weak scripts stop before TTS/rendering, and the projected cost of
 rendering is checked against the run budget before any audio is generated. A video is delivered only
-if every blocking QA gate passes; otherwise it is moved to output/rejected/.
+if every blocking QA gate passes; otherwise it is renamed rejected.mp4.
+Everything a run produces stays in its own folder, runs/<run_id>/ (see shorts/runs.py).
 """
 import datetime
 import json
 import os
 import random
 import re
-import shutil
-import uuid
 
-from .. import ai, telemetry
+from .. import ai, runs, telemetry
 from ..core import ROOT
 from . import length, memory, negotiation, playbook, plugins, qa
 from .team import assembler, director as director_mod, sound as sound_mod
@@ -62,7 +61,7 @@ def _candidates(topic, region, limit):
 def run(topic=None, archetype=None, render=True, region=None, seed=None, log=print):
     cfg = plugins.config()
     region = region or cfg["region"]
-    run_id = f"{datetime.datetime.now():%Y%m%d-%H%M%S}-{uuid.uuid4().hex[:4]}"
+    run_id = runs.new_id()
     run_dir = memory.run_dir(run_id)
     exporters, skipped = plugins.exporters()
     rng = random.Random(seed)
@@ -159,8 +158,9 @@ def _stages(tracer, m, topic, archetype, render, region, rng, log):
     with tracer.span("stage.assemble") as s:
         meta = {"run_id": m["run_id"], "playbook_version": pb["version"], "playbook_slot": slot}
         story = assembler.build(draft, beats, sound_plan, brief, meta, data)
-        name = f"studio_{_slug(draft['title'])}_{m['run_id'][-4:]}"
-        story_path = os.path.join(plugins.path(cfg["stories_dir"]), f"{name}.json")
+        name = _slug(draft["title"])
+        files = runs.paths(memory.run_dir(m["run_id"]))
+        story_path = files["story"]
         with open(story_path, "w") as f:
             json.dump(story, f, indent=2)
         s.set(story=os.path.relpath(story_path, ROOT), beats=len(beats))
@@ -175,9 +175,8 @@ def _stages(tracer, m, topic, archetype, render, region, rng, log):
     _budget(tracer, tts + (THUMB_USD if cfg["thumbnail"] else 0), "render + thumbnail")
 
     log("7/8 Render (narration, footage, graphics, mix)")
-    out_dir = plugins.path(cfg["output_dir"])
     with tracer.span("stage.render") as s:
-        result = plugins.get("renderer").render(story_path, out_dir)
+        result = plugins.get("renderer").render(story_path, memory.run_dir(m["run_id"]))
         for row in ai.registry.ledger_rows(m["run_id"]):
             if row.get("span") == "stage.render":
                 telemetry.record_usage(row)
@@ -199,18 +198,15 @@ def _stages(tracer, m, topic, archetype, render, region, rng, log):
     for g in gates:
         log(f"    {'PASS' if g['ok'] else 'FAIL'}  {g['gate']:<28} {g['value']}")
     if not qa.passed(gates):
-        rejected = os.path.join(out_dir, "rejected")
-        os.makedirs(rejected, exist_ok=True)
-        dest = os.path.join(rejected, os.path.basename(result.video_path))
         if os.path.exists(result.video_path):
-            shutil.move(result.video_path, dest)
-        m["video"] = dest
+            os.replace(result.video_path, files["rejected"])
+        m["video"] = files["rejected"]
         raise RunAborted("failed_qa", "; ".join(f"{g['gate']}={g['value']}" for g in qa.failures(gates)))
 
     if cfg["thumbnail"] and plan.get("thumbnail_prompt"):
         with tracer.span("stage.thumbnail"):
             try:
-                m["thumbnail"] = design(tracer, plan["thumbnail_prompt"], os.path.join(out_dir, f"{name}_thumb.png"))
+                m["thumbnail"] = design(tracer, plan["thumbnail_prompt"], files["thumbnail"])
             except ai.AIError as e:
                 m["notes"].append(f"thumbnail failed: {e}")
     m["status"] = "delivered"

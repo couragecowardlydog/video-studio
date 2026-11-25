@@ -26,12 +26,11 @@ DEFAULTS = {
     "thumbnail": True,
     "evolution_dir": "evolution",
     "explore_rate": 0.25,
-    "options": {"jsonl": {"path": "build/studio/metrics.jsonl"}},
+    "options": {"jsonl": {"path": "runs/metrics.jsonl"}},
     "region": "US",
-    "runs_dir": "build/studio/runs",
-    "stories_dir": "stories",
-    "output_dir": "output",
-    "memory": "build/studio/memory.jsonl",
+    # One folder per run (layout in shorts/runs.py); memory.jsonl is the index of all runs.
+    "runs_dir": "runs",
+    "memory": "runs/memory.jsonl",
     "playbooks_dir": "shorts/studio/playbooks",
     # Unit economics guardrails, enforced per run (the ai registry still enforces the daily cap).
     "run_budget_usd": 0.60,

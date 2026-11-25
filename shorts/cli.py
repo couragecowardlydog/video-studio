@@ -2,9 +2,10 @@
 import argparse
 import json
 import os
+import shutil
 import sys
 
-from . import compose, footage, narration, output, sound, story as story_mod, timeline as timeline_mod
+from . import compose, footage, narration, output, runs, sound, story as story_mod, timeline as timeline_mod
 from .core import FPS, ROOT, env, load_env, log, probe_duration
 from .providers import market
 
@@ -71,18 +72,22 @@ def narrate(story, build):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("story")
-    p.add_argument("--out-dir", default=os.path.join(ROOT, "output"))
+    p.add_argument("--run-dir", help="folder for everything this render produces (default: runs/<new run id>/)")
     p.add_argument("--allow-silent", action="store_true",
                    help="render without narration if it fails (default: abort instead of shipping a silent video)")
     args = p.parse_args()
 
     load_env()
     story = story_mod.load(args.story)
-    name = os.path.splitext(os.path.basename(args.story))[0]
-    build = os.path.join(ROOT, "build", name)
-    analysis = os.path.join(ROOT, "build", "analysis")
-    for d in (build, analysis, args.out_dir):
+    run_dir = os.path.abspath(args.run_dir or os.path.join(runs.RUNS_DIR, runs.new_id()))
+    files = runs.paths(run_dir)
+    build = files["build"]
+    analysis = os.path.join(ROOT, "build", "analysis")     # shared clip-analysis cache
+    for d in (build, analysis):
         os.makedirs(d, exist_ok=True)
+    if os.path.abspath(args.story) != files["story"]:
+        shutil.copyfile(args.story, files["story"])
+    log(f"Run folder: {os.path.relpath(run_dir, ROOT)}")
 
     vo, vo_path = None, None
     if story.get("narration"):
@@ -103,7 +108,7 @@ def main():
 
     log("5/7 Graphics + captions + grain")
     graphics, events, lower_thirds_info = compose.build_graphics(story, timeline, data)
-    out = os.path.join(args.out_dir, f"{name}.mp4")
+    out = files["video"]
     sounds = []
     if vo:
         silent = os.path.join(build, "graphics.mp4")
@@ -117,7 +122,7 @@ def main():
     else:
         compose.render(video, story, timeline, total, out, build, graphics)
     log("7/7 Contact sheet + credits")
-    output.preview(out, os.path.join(args.out_dir, f"{name}_preview.mp4"))
-    output.contact_sheet(out, timeline, os.path.join(args.out_dir, f"{name}_contact.jpg"))
-    output.credits(story, timeline, os.path.join(args.out_dir, f"{name}_credits.txt"), sounds, data_sources)
+    output.preview(out, files["preview"])
+    output.contact_sheet(out, timeline, files["contact"])
+    output.credits(story, timeline, files["credits"], sounds, data_sources)
     log(f"\nDone: {out} ({probe_duration(out):.2f}s)")

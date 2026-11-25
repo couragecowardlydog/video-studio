@@ -1,6 +1,6 @@
 """Trend -> story JSON -> video, end to end, with multi-layer composition.
 
-    .venv/bin/python -m shorts.auto            # pick today's US trend, write stories/auto_<slug>.json, render
+    .venv/bin/python -m shorts.auto            # pick today's US trend, write runs/<run_id>/story.json, render there
 
 Discovery is free (Google Trends RSS + Google News RSS); the `smart` AI role chooses the topic and
 writes the story from the fetched headlines only. All 5 layers (narrative, visual, audio, text, pacing)
@@ -17,7 +17,7 @@ import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 
-from . import ai
+from . import ai, runs
 from .core import ROOT, load_env, log
 from .layers import LayerOrchestrator
 
@@ -156,7 +156,9 @@ def main():
     draft = result.data
     log(f"    chose: {draft['topic']} -- {draft['reason']}")
     story = to_story(draft)
-    path = os.path.join(ROOT, "stories", f"auto_{re.sub(r'[^a-z0-9_]', '', draft['slug'].lower())[:40]}.json")
+    run_dir = os.path.join(runs.RUNS_DIR, runs.new_id())
+    os.makedirs(run_dir, exist_ok=True)
+    path = runs.paths(run_dir)["story"]
     with open(path, "w") as f:
         json.dump(story, f, indent=2)
     log(f"    wrote {os.path.relpath(path, ROOT)} ({len(story['beats'])} beats, with multi-layer composition)")
@@ -168,7 +170,7 @@ def main():
     if args.no_render:
         return
     log("C/3 Render")
-    sys.exit(subprocess.call([sys.executable, "-m", "shorts", path], cwd=ROOT))
+    sys.exit(subprocess.call([sys.executable, "-m", "shorts", path, "--run-dir", run_dir], cwd=ROOT))
 
 
 if __name__ == "__main__":

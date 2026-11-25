@@ -2,7 +2,8 @@
 
     .venv/bin/python -m shorts stories/sandisk.json
 
-Stages (all cached under build/<story>/):
+Everything a render produces goes to runs/<run_id>/ (video.mp4, preview, contact sheet, credits,
+story.json, build/ intermediates); see shorts/runs.py. Stages:
   narration  TTS take (ai.json speech role) -> word alignment -> pause edit (tightened gaps, deliberate beats)
   timeline   cuts on VO line onsets and on chosen words; montages; punch-ins on emphasis words
   footage    Pexels clips, best window per shot, exposure matched, push-in/pull-out motion,

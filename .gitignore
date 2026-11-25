@@ -11,6 +11,7 @@ __pycache__/
 # Generated media and build artefacts (large, reproducible)
 media/
 build/
+runs/
 output/
 render.log
 *.log

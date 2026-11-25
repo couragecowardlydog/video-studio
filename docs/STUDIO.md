@@ -210,14 +210,17 @@ work, OpenAI's background requests are 30–40% cheaper.
 | | black frames | ≤ 5% |
 | | narration alignment (script words heard in audio) | ≥ 85% |
 
-Videos that fail QA are moved to `output/rejected/` and get no thumbnail. The base renderer also
+Videos that fail QA are renamed `rejected.mp4` inside their run folder and get no thumbnail. The base renderer also
 no longer ships silent videos: if narration fails, `python -m shorts` now aborts unless you pass
 `--allow-silent`.
 
 ## Observability
 
-Each run writes `build/studio/runs/<run_id>/`:
+Each run writes everything to one folder, `runs/<run_id>/`:
 
+- `video.mp4` (or `rejected.mp4`), `preview.mp4`, `contact.jpg`, `credits.txt`, `thumbnail.png`
+- `story.json`: the assembled story the renderer consumed
+- `build/`: render intermediates (narration take, shots, timeline, `alignment.json`)
 - `trace.jsonl`: one span per stage and agent call, with duration, cost, tokens, attributes, errors and tracebacks
 - `run.json`: the full manifest (brief, every draft score, final script, edit and sound plans, gates, media report, cost by stage)
 - `report.md`: a readable summary
@@ -330,6 +333,6 @@ adapters in exactly this way.
 - writers' room: `max_revisions`, `min_revision_gain`, `arbitration_band`
 - `gates`, `explore_rate`, `thumbnail`
 - `platforms`, `target_platforms`, `duration_headroom_s` (runtime ceiling)
-- paths: `runs_dir`, `memory`, `evolution_dir`, `stories_dir`, `output_dir`
+- paths: `runs_dir` (default `runs`), `memory` (`runs/memory.jsonl`), `evolution_dir`
 - `code_evolution`: engineer boundaries, sandbox contents, test command and limits (defaults in
   `shorts/studio/engineer.py`)

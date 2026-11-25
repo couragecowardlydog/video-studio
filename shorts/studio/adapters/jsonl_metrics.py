@@ -15,7 +15,7 @@ class JsonlMetrics(MetricsStore):
     name = "jsonl"
 
     def _path(self):
-        return plugins.path(self.options.get("path", "build/studio/metrics.jsonl"))
+        return plugins.path(self.options.get("path", "runs/metrics.jsonl"))
 
     def record(self, run_id, metrics):
         path = self._path()
