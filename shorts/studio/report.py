@@ -40,6 +40,12 @@ def write_report(m, run_dir):
                   f"{json.dumps(g['value'], default=str)} | {json.dumps(g['threshold'], default=str)} |"
                   for g in m["gates"]]
         lines.append("")
+    fs = m.get("footage")
+    if fs:
+        lines += ["## Footage", "", f"{fs['judged']}/{fs['shots']} shots judged from preview frames; "
+                  f"mean fit {fs['mean_fit']}, lowest {fs['min_fit']} (0-10)."]
+        lines += [f"- off-topic: '{x['query']}' fit {x['fit']} - {x['why']}" for x in fs["misses"]]
+        lines.append("")
     lines += ["## Spans", "", "| span | status | seconds | cost $ | calls |", "|---|---|---|---|---|"]
     for sp in telemetry.load_trace(run_dir):
         lines.append(f"| {sp['name']} | {sp['status']} | {sp['duration_s']} | {sp['cost_usd']:.4f} | {sp['ai_calls']} |")

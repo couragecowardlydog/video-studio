@@ -3,10 +3,14 @@ import json
 import math
 import os
 import sys
+import time
 
+from . import footage_judge
 from .core import BG, FPS, GRADE, H, ROOT, W, key, log, probe_duration, run
 from .providers import pexels
 
+LOW_FIT = 4           # judged 0-3: off-topic, a last resort
+DOWNLOADS_PER_SHOT = 3
 DARK_LUMA = 40        # mean YAVG below this renders as a near-black screen
 TARGET_LUMA = 100     # signalstats YAVG most shots are matched towards
 MOTION = 0.06         # slow push-in/pull-out amount per shot
@@ -71,9 +75,51 @@ def _clip_id(item):
 
 
 def relevance(item, rank):
-    """How literally a clip matches its query (title words) plus a small search-rank prior."""
+    """Vision fit (0-10) when the judge saw the clip, else literal title overlap; plus a small rank prior."""
+    if item.get("fit") is not None:
+        return 0.7 * (item["fit"] - 5) - (3.0 if item["fit"] < LOW_FIT else 0) - 0.1 * rank
     overlap = pexels.match(item["query"], item["url"])
     return 2.0 * overlap - (1.5 if overlap == 0 else 0) - 0.3 * rank
+
+
+def _pools(story, jobs, api_key, cache_root, analysis_dir, banned):
+    """Per shot: search every query, judge the candidates from their preview frames, download the best few."""
+    topic = story.get("title", "")
+    beats = story.get("beats", [])
+    for job in jobs:
+        tl, shot = job["tl"], job["shot"]
+        seen, cands = set(), []
+        for q in shot["queries"]:
+            for c in pexels.search(q, api_key, cache_root, log=log):
+                if c["id"] not in seen and str(c["id"]) not in banned:
+                    seen.add(c["id"])
+                    cands.append(c)
+        line = beats[tl["index"]].get("vo", "") if tl["index"] < len(beats) else ""
+        job.update(cands=cands, topic=topic, line=line, query=" / ".join(shot["queries"]))
+    t = time.time()
+    verdicts = footage_judge.rate(jobs, cache_root, os.path.join(analysis_dir, "judge"))
+    judged = sum(v is not None for v in verdicts)
+    if jobs:
+        log(f"    footage judge: {judged}/{len(jobs)} shots scored from preview frames ({time.time() - t:.1f}s)")
+    for job, scores in zip(jobs, verdicts):
+        if scores:
+            order = sorted(job["cands"], key=lambda c: (-scores.get(c["id"], {"fit": -1})["fit"], c["rank"]))
+        else:
+            order = pexels.title_order(job["cands"])
+        items = []
+        for c in order:
+            if len(items) >= DOWNLOADS_PER_SHOT:
+                break
+            item = pexels.download(c, cache_root, log=log)
+            if item:
+                v = (scores or {}).get(c["id"], {})
+                items.append({**item, "fit": v.get("fit"), "why": v.get("why")})
+        job["pool"] = items
+        job["judged"] = "vision" if scores else "title"
+        best = items[0] if items else None
+        log(f"    '{job['query']}': {len(job['cands'])} candidates -> "
+            + (f"{pexels.title(best)} ({'fit ' + str(best['fit']) if best['fit'] is not None else 'title match'})"
+               if best else "none"))
 
 
 def select(story, timeline, api_key, analysis_dir):
@@ -82,6 +128,10 @@ def select(story, timeline, api_key, analysis_dir):
     usage, by_beat = {}, {}
     loop_shot = timeline[-1]["shots"][-1] if story.get("loop") and timeline[-1]["kind"] == "end" else None
     hook_shot = timeline[0]["shots"][0] if loop_shot else None
+    jobs = [{"tl": tl, "shot": shot} for tl in timeline for shot in tl["shots"]
+            if shot["queries"] is not None and shot is not loop_shot]
+    _pools(story, jobs, api_key, cache_root, analysis_dir, banned)
+    pools = {id(j["shot"]): j for j in jobs}
 
     for tl in timeline:
         prev = by_beat.get(tl["index"] - 1, set())
@@ -91,10 +141,8 @@ def select(story, timeline, api_key, analysis_dir):
                 continue
             if shot is loop_shot:
                 continue
-            pool = []
-            for q in shot["queries"]:
-                pool += [(it, rank) for rank, it in enumerate(pexels.fetch(q, api_key, cache_root, log=log, exclude=banned))]
-            pool = [(i, r) for i, r in pool if _clip_id(i) not in banned]
+            job = pools[id(shot)]
+            pool = [(item, rank) for rank, item in enumerate(job["pool"]) if _clip_id(item) not in banned]
             if not pool:
                 sys.exit(f"No footage for beat {tl['index'] + 1}: {shot['queries']}")
             dur = shot["frames"] / FPS
@@ -116,13 +164,14 @@ def select(story, timeline, api_key, analysis_dir):
             usage.setdefault(item["url"], []).append((s, s + dur * speed))
             by_beat.setdefault(tl["index"], set()).add(item["url"])
             shot.update({"clip": item["path"], "in": round(s, 3), "speed": round(speed, 3), "luma": round(luma, 1),
-                         "query": item["query"], "credit": {"author": item["author"], "url": item["url"]}})
+                         "query": item["query"], "credit": {"author": item["author"], "url": item["url"]},
+                         "fit": item.get("fit"), "why": item.get("why"), "judged": job["judged"]})
 
     if loop_shot:
         # The end shot is the stretch of the hook clip just before the hook's in-point,
         # so the last frame flows straight into the first one when the Short loops.
         d = loop_shot["frames"] / FPS
-        loop_shot.update({k: hook_shot[k] for k in ("clip", "speed", "query", "credit", "luma")})
+        loop_shot.update({k: hook_shot.get(k) for k in ("clip", "speed", "query", "credit", "luma", "fit", "why", "judged")})
         loop_shot["in"] = round(hook_shot["in"] - d, 3)
         loop_shot["motion"] = "loop"
         hook_shot["motion"] = "loop"

@@ -34,6 +34,10 @@ HINTS = {
     "media.narration_alignment": "Script words missing from audio. Check TTS pronunciation (digits, acronyms) "
                                  "and shorts/align.py matching.",
     "media.black_frames": "Near-black video. Usually dark stock picks (night sky, space) - steer the director prompt (shorts/studio/team/director.py) toward bright, high-contrast shot queries; if a shot is truly missing, check fallbacks in shorts/footage.py.",
+    "footage.relevance": "Stock clips judged off-topic for their line. Read footage_misses in runs/memory.jsonl: "
+                         "if queries are long or literalise a metaphor, tighten the query rules in "
+                         "shorts/studio/team/director.py; if good clips exist but lose, tune relevance() in "
+                         "shorts/footage.py.",
     "media.resolution": "Wrong output size. Check compose/export settings.",
     "render.ok": "Renderer crashed. See render_log_tail in run.json.",
     "script.lint": "Writer keeps violating the contract. Tighten CRAFT rules in shorts/studio/team/writer.py "
@@ -138,13 +142,14 @@ def evidence(archetype, runs=None, limit=12):
     for r in runs:
         mf = memory.manifest(r["run_id"]) or {}
         issues += [i["problem"] for i in (mf.get("review") or {}).get("issues", [])][:4]
+    misses = [x for r in runs for x in r.get("footage_misses") or []][-10:]
     gates = defaultdict(int)
     for r in runs:
         for g in r.get("gates_failed") or []:
             gates[g] += 1
     return {"runs": len(runs), "statuses": [r["status"] for r in runs],
             "mean_rubric": {k: round(statistics.mean(v), 2) for k, v in crit.items()},
-            "critic_issues": issues[-20:], "gate_failures": dict(gates)}
+            "critic_issues": issues[-20:], "gate_failures": dict(gates), "footage_misses": misses}
 
 
 def propose_challenger(archetype, tracer, runs=None):
@@ -176,7 +181,7 @@ def code_proposals(runs=None, min_count=2):
     runs = memory.runs() if runs is None else runs
     clusters = defaultdict(list)
     for r in runs:
-        for g in r.get("gates_failed") or []:
+        for g in (r.get("gates_failed") or []) + (r.get("gates_warned") or []):
             clusters[g].append(r)
         for e in r.get("errors") or []:
             sig = re.sub(r"\d+", "N", (e.get("error") or "")[:80])

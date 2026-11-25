@@ -143,6 +143,15 @@ class OpenAIParsingTest(unittest.TestCase):
         with patch.object(self.provider, "_post", return_value=bad), self.assertRaises(ai.AIError):
             self.provider.generate("m", "x", schema={"type": "object"})
 
+    def test_images_are_sent_as_input_images_with_the_prompt(self):
+        ok = {"output": [{"type": "message", "content": [{"type": "output_text", "text": "fine"}]}]}
+        with patch.object(self.provider, "_post", return_value=ok) as post:
+            self.provider.generate("m", "rate these", images=[b"\xff\xd8jpeg"], image_detail="high")
+        text, image = post.call_args[0][1]["input"][0]["content"]
+        self.assertEqual(text, {"type": "input_text", "text": "rate these"})
+        self.assertEqual(image["detail"], "high")
+        self.assertTrue(image["image_url"].startswith("data:image/jpeg;base64,"))
+
     def test_conversational_speech_retakes_a_paraphrase_and_bills_audio_tokens(self):
         script = "Three hundred million people watched. Tell me below."
         pcm = b"\x00\x01" * 24000

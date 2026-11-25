@@ -23,6 +23,7 @@ from .team.showrunner import Showrunner
 from .team.sound import SoundDesigner
 
 THUMB_USD = 0.06
+FOOTAGE_JUDGE_USD = 0.02     # ~$0.0005 per judged shot, with headroom
 
 
 class RunAborted(Exception):
@@ -141,7 +142,7 @@ def _stages(tracer, m, topic, archetype, render, region, rng, log):
     log("4/8 Director: edit plan")
     data = assembler.chart_data(brief.get("ticker"))
     with tracer.span("stage.direction", chart=bool(data)) as s:
-        plan = Director().run(tracer, pb, draft["beats"], has_chart=bool(data))
+        plan = Director().run(tracer, pb, draft["beats"], has_chart=bool(data), lessons=memory.footage_lessons())
         beats, notes = director_mod.apply(assembler.clean_beats(draft["beats"]), plan, pb, has_chart=bool(data))
         s.set(dropped=len(notes), shots=sum(len(b.get("shots", [])) for b in beats))
     m["notes"] += notes
@@ -172,7 +173,7 @@ def _stages(tracer, m, topic, archetype, render, region, rng, log):
 
     minutes = words(beats) / length.wpm(pb)
     tts = minutes * ai.registry.speech_cost_per_minute() * 1.5     # headroom for a retake / pickups
-    _budget(tracer, tts + (THUMB_USD if cfg["thumbnail"] else 0), "render + thumbnail")
+    _budget(tracer, tts + FOOTAGE_JUDGE_USD + (THUMB_USD if cfg["thumbnail"] else 0), "render + thumbnail")
 
     log("7/8 Render (narration, footage, graphics, mix)")
     with tracer.span("stage.render") as s:
@@ -192,6 +193,8 @@ def _stages(tracer, m, topic, archetype, render, region, rng, log):
     with tracer.span("stage.media_qa") as s:
         report = plugins.get("probe").inspect(result.video_path)
         gates = qa.media_gates(report, result.build_dir)
+        m["footage"] = qa.footage(result.build_dir)
+        gates.append(qa.footage_gate(m["footage"]))
         m["gates"] += gates
         m["media"] = vars(report)
         s.set(failed=[g["gate"] for g in qa.failures(gates)])
@@ -237,6 +240,9 @@ def _finish(tracer, m, run_dir, log):
         "revisions": len(m.get("writing_attempts", [])),
         "negotiation": (m.get("negotiation") or {}).get("result"),
         "arbitration": ((m.get("negotiation") or {}).get("arbitration") or {}).get("decision"), "gates_failed": [g["gate"] for g in qa.failures(m["gates"])],
+        "gates_warned": [g["gate"] for g in qa.warnings(m["gates"])],
+        "footage_misses": (m.get("footage") or {}).get("misses", []),
+        "footage_mean_fit": (m.get("footage") or {}).get("mean_fit"),
         "cost_usd": m["cost_usd"], "cost_by_stage": by_stage, "duration_s": (m.get("media") or {}).get("duration_s"),
         "video": m.get("video"), "story_path": m.get("story_path"), "errors": m["errors"]})
     log(f"\n{m['status'].upper()}  cost ${m['cost_usd']:.4f}  {m.get('reason') or ''}")

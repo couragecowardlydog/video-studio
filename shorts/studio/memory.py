@@ -28,6 +28,17 @@ def recent_topics(limit=20):
     return [r["topic"] for r in runs()[-limit:] if r.get("topic")]
 
 
+def footage_lessons(limit=8, runs_back=20):
+    """Recent stock-footage queries the footage judge found off-topic, newest first (director learns from them)."""
+    out, seen = [], set()
+    for r in reversed(runs()[-runs_back:]):
+        for x in r.get("footage_misses") or []:
+            if x.get("query") and x["query"] not in seen:
+                seen.add(x["query"])
+                out.append(x)
+    return out[:limit]
+
+
 def run_dir(run_id):
     return os.path.join(plugins.path(plugins.config()["runs_dir"]), run_id)
 

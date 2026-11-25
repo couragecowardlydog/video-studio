@@ -1,20 +1,28 @@
-"""Pexels video search + download with a per-query cache (media/pexels/<query>/)."""
+"""Pexels video search + download, cached per query (media/pexels/<query>/).
+
+search() returns candidates with their preview frames and costs one API request (Pexels allows
+200/hour); download() fetches only the clips that are actually going to be used.
+"""
 import json
 import os
 import re
+import time
 import urllib.parse
 import urllib.request
 
 UA = "StoryShorts/1.0"
-API = "https://api.pexels.com/videos/search"
+BROWSER_UA = "Mozilla/5.0 StoryShorts/1.0"     # images.pexels.com rejects non-browser user agents
+API = "https://api.pexels.com/v1/videos/search"
+SEARCH_TTL_S = 7 * 86400
 
 
 def _slug(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")[:50]
 
 
-def _api(query, key, orientation, per_page):
-    params = urllib.parse.urlencode({"query": query, "orientation": orientation, "per_page": per_page})
+def _api(query, key, per_page):
+    # No orientation filter: one request covers both; size=medium is Full HD or better.
+    params = urllib.parse.urlencode({"query": query, "per_page": per_page, "size": "medium"})
     req = urllib.request.Request(f"{API}?{params}", headers={"Authorization": key, "User-Agent": UA})
     with urllib.request.urlopen(req, timeout=30) as r:
         return json.load(r).get("videos", [])
@@ -60,52 +68,64 @@ def match(query, video_or_url):
     return len(q & words(title(video_or_url))) / max(1, len(q))
 
 
-def fetch(query, key, cache_root, count=3, min_seconds=4, max_seconds=40, log=print, exclude=()):
-    """Up to `count` downloaded clips for `query` (cached), most literal title matches first.
-
-    Both orientations are searched; candidates are ranked by how literally their title matches
-    the query (Pexels' own ranking is loose), then portrait before landscape, then search rank.
-    """
+def search(query, key, cache_root, per_page=30, min_seconds=4, max_seconds=40, log=print):
+    """Usable candidates for `query` in Pexels' order: metadata and preview frames, nothing downloaded."""
     folder = os.path.join(cache_root, _slug(query))
-    manifest = os.path.join(folder, "manifest.json")
-    if os.path.exists(manifest):
-        with open(manifest) as f:
-            data = json.load(f)
-        if isinstance(data, dict) and data.get("v") == 2:
-            return [i for i in data["items"] if os.path.exists(i["path"]) and str(i["id"]) not in exclude]
-
+    cache = os.path.join(folder, "search.json")
+    if os.path.exists(cache) and time.time() - os.path.getmtime(cache) < SEARCH_TTL_S:
+        with open(cache) as f:
+            return json.load(f)
+    try:
+        videos = _api(query, key, per_page)
+    except Exception as e:
+        log(f"    search failed '{query}': {e}")
+        return []
+    out = []
+    for v in videos:
+        if not min_seconds <= v.get("duration", 0) <= max_seconds:
+            continue
+        portrait = v.get("height", 0) > v.get("width", 0)
+        f = _pick_file(v, portrait)
+        if not f:
+            continue
+        out.append({"id": v["id"], "query": query, "url": v.get("url"), "rank": len(out),
+                    "author": v.get("user", {}).get("name", "Unknown"), "duration": v["duration"],
+                    "portrait": portrait, "width": f["width"], "height": f["height"], "link": f["link"],
+                    "pictures": [p["picture"] for p in v.get("video_pictures", [])]})
     os.makedirs(folder, exist_ok=True)
-    cands = []
-    for o, orientation in enumerate(("portrait", "landscape")):
+    with open(cache, "w") as f:
+        json.dump(out, f, indent=1)
+    return out
+
+
+def download(cand, cache_root, log=print):
+    """The candidate as a local clip item (cached), or None if the download fails."""
+    folder = os.path.join(cache_root, _slug(cand["query"]))
+    os.makedirs(folder, exist_ok=True)
+    path = os.path.join(folder, f"{cand['id']}.mp4")
+    if not os.path.exists(path):
         try:
-            videos = _api(query, key, orientation, 15)
+            _download(cand["link"], path)
         except Exception as e:
-            log(f"    search failed '{query}' ({orientation}): {e}")
-            continue
-        for rank, v in enumerate(videos):
-            if not min_seconds <= v.get("duration", 0) <= max_seconds or str(v["id"]) in exclude:
-                continue
-            f = _pick_file(v, orientation == "portrait")
-            if f:
-                cands.append((-match(query, v), o, rank, v, f))
-    seen, items = set(), []
-    for _, _, _, v, f in sorted(cands, key=lambda c: c[:3]):
-        if len(items) >= count:
-            break
-        if v["id"] in seen:
-            continue
-        seen.add(v["id"])
-        path = os.path.join(folder, f"{v['id']}.mp4")
-        if not os.path.exists(path):
-            try:
-                _download(f["link"], path)
-            except Exception as e:
-                log(f"    download failed {v['id']}: {e}")
-                continue
-        items.append({"id": v["id"], "path": path, "query": query, "url": v.get("url"),
-                      "author": v.get("user", {}).get("name", "Unknown"),
-                      "width": f["width"], "height": f["height"], "duration": v["duration"]})
-    log(f"    '{query}': {len(items)} clip(s), best: {title(items[0]) if items else '-'}")
-    with open(manifest, "w") as f:
-        json.dump({"v": 2, "items": items}, f, indent=2)
-    return items
+            log(f"    download failed {cand['id']}: {e}")
+            return None
+    return {k: cand[k] for k in ("id", "query", "url", "author", "width", "height", "duration")} | {"path": path}
+
+
+def preview(url, cache_root):
+    """A candidate's preview frame (JPEG bytes), cached."""
+    path = os.path.join(cache_root, "_previews", _slug(urllib.parse.urlsplit(url).path) + ".jpg")
+    if not os.path.exists(path):
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        req = urllib.request.Request(url, headers={"User-Agent": BROWSER_UA})
+        with urllib.request.urlopen(req, timeout=30) as r:
+            data = r.read()
+        with open(path, "wb") as f:
+            f.write(data)
+    with open(path, "rb") as f:
+        return f.read()
+
+
+def title_order(cands):
+    """Fallback ranking when nothing can look at the clips: literal title match, portrait, search rank."""
+    return sorted(cands, key=lambda c: (-match(c["query"], c), not c["portrait"], c["rank"]))

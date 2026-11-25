@@ -1,5 +1,18 @@
 # Changelog
 
+## Footage judged before download
+
+- Stock clips are now chosen by looking at them. Pexels preview frames for each shot are scored 0–10 by
+  a new `vision` AI role (`gpt-6-luna`), and only the best 3 per shot are downloaded. On 12 real shots,
+  the pick's average fit went from 3.7 to 8.2, at ~$0.0005 per shot.
+- The AI port's `generate()` takes `images=` (vendor-neutral); the OpenAI adapter sends them as
+  `input_image`. The ledger is now thread-safe.
+- Pexels moves to the `v1/videos/search` endpoint: one request per query, metadata separate from download
+  (`pexels.search()` / `pexels.download()` replace `pexels.fetch()`).
+- New warn-only gate `footage.relevance`, a Footage section in `report.md`, and `footage_misses` in run
+  memory. The director's prompt shows recent misses, and the evolver gets them as evidence and code proposals.
+- Director query rules: 2–4 words, subject first, no mood/lighting/camera words, no literal metaphors.
+
 ## One folder per run
 
 - Everything a run produces now lives in `runs/<run_id>/` (layout in `shorts/runs.py`): `video.mp4`

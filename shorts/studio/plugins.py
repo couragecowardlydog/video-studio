@@ -51,7 +51,9 @@ DEFAULTS = {
     # duration and word counts come from the platform window (see studio/length.py).
     "gates": {"min_duration_s": 15, "width": 1080, "height": 1920,
               "min_audio_mean_db": -40, "max_silent_ratio": 0.35, "max_black_ratio": 0.05,
-              "min_alignment_ratio": 0.85},
+              "min_alignment_ratio": 0.85,
+              # Warn-only: shots the footage judge scored below this are logged as lessons, not blocked.
+              "min_footage_fit": 5},
 }
 
 def read_json(path):

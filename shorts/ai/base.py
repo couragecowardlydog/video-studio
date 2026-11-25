@@ -88,7 +88,8 @@ class Provider:
         self.options = options
 
     def generate(self, model, prompt, *, system=None, schema=None, schema_name="result",
-                 max_output_tokens=None, reasoning=None):
+                 max_output_tokens=None, reasoning=None, images=None, image_detail="auto"):
+        """`images`: optional JPEG/PNG bytes shown to the model with the prompt (vision)."""
         raise Unsupported(f"{self.name}: text generation")
 
     def embed(self, model, texts, *, dimensions=None):

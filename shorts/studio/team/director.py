@@ -24,8 +24,12 @@ class Director(Member):
     def schema(self, **_):
         return PLAN
 
-    def instructions(self, playbook=None, has_chart=False, **_):
+    def instructions(self, playbook=None, has_chart=False, lessons=(), **_):
         e = playbook["edit"]
+        learned = "".join(f"\n  - \"{x['query']}\" got fit {x['fit']}/10 ({x.get('why') or 'off-topic'})"
+                          for x in lessons or [])
+        if learned:
+            learned = "\n  Recent queries whose stock footage was judged off-topic - do not repeat them:" + learned
         return f"""You are a short-form video director/editor. Plan the edit for a vertical 9:16 documentary Short.
 Archetype: {playbook['archetype']}. Rhythm: {e['rhythm']} (average shot ~{e['avg_shot_s']}s,
 at most {e['max_shots_per_beat']} shots per beat). Graphics language: {e['graphics']}
@@ -33,8 +37,11 @@ Preferred beat formats: {e['preferred_kinds']}. Montage (fast cuts) suits: {e['m
 For each beat (keep the same index and order):
 - kind: keep the writer's kind unless another format clearly tells it better.
   {"'chart' is allowed for ONE beat about the share price (real data exists)." if has_chart else "Do not use 'chart'."}
-- shots: 1-{e['max_shots_per_beat']} shots. Each has a concrete stock-footage query (Pexels vocabulary,
-  no brands/people names) and 'at' = the exact word(s) of the vo where that shot cuts in ("" for the first).
+- shots: 1-{e['max_shots_per_beat']} shots. Each has a stock-footage query and 'at' = the exact word(s) of
+  the vo where that shot cuts in ("" for the first). Queries: 2-4 words, the visible subject first plus at
+  most one visual qualifier ("headphones on table", "tour bus highway"); Pexels vocabulary, no brands or
+  people names, no mood/lighting/camera words. Show the story's own world: never film a metaphor literally
+  (a "birthday" image in a space story still needs space footage).{learned}
   Cut on meaning: a new noun, a number, a contrast word ("but", "now").
   Shots must read on a phone: favour bright, lit, high-contrast subjects. Avoid near-black queries
   ("starry sky", "night sky", "dark room") - stock versions render as a black screen; ask for
@@ -46,9 +53,9 @@ For each beat (keep the same index and order):
 - ambience: a short room-tone/ambience search that fits the beat ("" for none).
 thumbnail_prompt: a vivid, text-free 9:16 image prompt for the cover (no real people, no logos)."""
 
-    def run(self, tracer, playbook, beats, has_chart=False):
+    def run(self, tracer, playbook, beats, has_chart=False, lessons=()):
         prompt = json.dumps({"beats": [{"index": i, **b} for i, b in enumerate(beats)]}, indent=1)
-        return self.ask(tracer, prompt, playbook=playbook, has_chart=has_chart)
+        return self.ask(tracer, prompt, playbook=playbook, has_chart=has_chart, lessons=lessons)
 
 
 def apply(beats, plan, playbook, has_chart=False):

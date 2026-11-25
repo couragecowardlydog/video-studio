@@ -105,11 +105,15 @@ class FakeRenderer(Renderer):
     """Behaves like the real subprocess: writes video + alignment and meters TTS straight to the ledger."""
     name = "fake"
     calls = 0
+    timeline = None
 
     def render(self, story_path, run_dir):
         FakeRenderer.calls += 1
         build = os.path.join(run_dir, "build")
         os.makedirs(build, exist_ok=True)
+        if FakeRenderer.timeline:
+            with open(os.path.join(build, "timeline.json"), "w") as f:
+                json.dump(FakeRenderer.timeline, f)
         with open(os.path.join(build, "alignment.json"), "w") as f:
             json.dump({"matched_words": 98, "total_words": 100}, f)
         video = os.path.join(run_dir, "video.mp4")
@@ -141,7 +145,7 @@ class StudioTestBase(unittest.TestCase):
         for port, cls in (("trends", FakeTrends), ("renderer", FakeRenderer), ("probe", FakeProbe)):
             plugins.register(port, "fake", cls)
         FakeAI.answers, FakeAI.calls = answers(), []
-        FakeRenderer.calls, FakeProbe.report = 0, GOOD_MEDIA
+        FakeRenderer.calls, FakeRenderer.timeline, FakeProbe.report = 0, None, GOOD_MEDIA
         fake = {"provider": "fake", "model": "f-1"}
         ai.configure({"ledger": os.path.join(self.tmp, "usage.jsonl"), "daily_budget_usd": 100,
                       "roles": {r: dict(fake) for r in ai.registry.DEFAULTS["roles"]},
@@ -208,6 +212,19 @@ class CrewRunTest(StudioTestBase):
         self.assertNotIn("image", FakeAI.calls)
         listed = memory.folders()[0]
         self.assertEqual((listed["run_id"], listed["status"], listed["video"]), (m["run_id"], "failed_qa", m["video"]))
+
+    def test_off_topic_footage_is_delivered_but_remembered_for_the_director(self):
+        shot = lambda q, fit, why: {"clip": f"{q}.mp4", "query": q, "fit": fit, "why": why, "judged": "vision"}
+        FakeRenderer.timeline = [{"index": 0, "shots": [shot("salt flats", 8, "white salt flats")]},
+                                 {"index": 1, "shots": [shot("birthday candles", 2, "cake with candles")]}]
+        m = self.run_crew()
+        self.assertEqual(m["status"], "delivered", m.get("reason"))
+        gate = next(g for g in m["gates"] if g["gate"] == "footage.relevance")
+        self.assertEqual((gate["ok"], gate["severity"], gate["value"]), (False, "warn", 2))
+        self.assertEqual(memory.runs()[-1]["gates_warned"], ["footage.relevance"])
+        self.assertEqual(memory.footage_lessons(), [{"query": "birthday candles", "fit": 2, "why": "cake with candles"}])
+        prompt = director.Director().instructions(playbook=playbook.load("explainer"), lessons=memory.footage_lessons())
+        self.assertIn('"birthday candles" got fit 2/10', prompt)
 
     def test_weak_script_stops_at_stalemate_and_is_rejected_before_any_render_spend(self):
         FakeAI.answers["review"]["scores"] = {k: 4 for k in playbook.RUBRIC}

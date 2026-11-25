@@ -176,16 +176,36 @@ if __name__ == "__main__":
 
 
 class FootageSelectionTests(unittest.TestCase):
-    def test_near_black_clip_loses_to_a_less_relevant_lit_one(self):
+    def _select(self, clips, verdict, query="bus window"):
+        """clips: {name: mean luma}. verdict: judge scores {name: fit}, or None when the judge is unavailable."""
         from shorts import footage
-        clips = {"dark.mp4": 31.5, "lit.mp4": 90.0}
-        items = [{"url": f"https://pexels.com/video/{p[:-4]}-{n}", "path": p, "query": "bus window", "author": "a"}
-                 for n, p in enumerate(clips)]
-        analysis = lambda path, _: {"duration": 6.0, "samples": [{"t": t / 6, "motion": 0.02, "luma": clips[path]}
-                                                                 for t in range(36)]}
-        timeline = [{"index": 0, "kind": "hook", "shots": [{"queries": ["bus window"], "frames": 60}]}]
-        with patch.object(footage.pexels, "fetch", return_value=items), \
-                patch.object(footage.pexels, "match", side_effect=lambda q, url: 3 if "dark" in url else 1), \
+        cands = [{"id": n, "query": query, "url": f"https://pexels.com/video/{name}-{n}", "rank": n, "portrait": True,
+                  "author": "a", "width": 1080, "height": 1920, "duration": 6, "link": name}
+                 for n, name in enumerate(clips)]
+        download = lambda c, *a, **k: {"id": c["id"], "query": query, "url": c["url"], "author": "a",
+                                       "path": c["link"] + ".mp4"}
+        analysis = lambda path, _: {"duration": 6.0, "samples": [{"t": t / 6, "motion": 0.02,
+                                                                  "luma": clips[path[:-4]]} for t in range(36)]}
+        scores = None if verdict is None else {n: {"fit": verdict[name], "why": name}
+                                                for n, name in enumerate(clips)}
+        timeline = [{"index": 0, "kind": "hook", "shots": [{"queries": [query], "frames": 60}]}]
+        with patch.object(footage.pexels, "search", return_value=cands), \
+                patch.object(footage.pexels, "download", side_effect=download) as dl, \
+                patch.object(footage.footage_judge, "rate", return_value=[scores]), \
                 patch.object(footage, "analyze", side_effect=analysis):
             footage.select({}, timeline, "key", "/tmp")
-        self.assertEqual(timeline[0]["shots"][0]["clip"], "lit.mp4")
+        return timeline[0]["shots"][0], [c.args[0]["link"] for c in dl.call_args_list]
+
+    def test_near_black_clip_loses_to_a_less_relevant_lit_one(self):
+        shot, _ = self._select({"bus-window-dark": 31.5, "lit": 90.0}, None)
+        self.assertEqual(shot["clip"], "lit.mp4")
+        self.assertEqual(shot["judged"], "title")
+
+    def test_judged_fit_beats_title_words_and_only_the_best_are_downloaded(self):
+        # "lemon-slices-bus-window" matches the query's words but the judge saw lemons, not a bus.
+        clips = {"lemon-slices-bus-window": 90.0, "coach-interior": 90.0, "meh-1": 90.0, "meh-2": 90.0}
+        shot, downloaded = self._select(clips, {"lemon-slices-bus-window": 1, "coach-interior": 9, "meh-1": 5,
+                                                "meh-2": 4})
+        self.assertEqual(shot["clip"], "coach-interior.mp4")
+        self.assertEqual((shot["fit"], shot["judged"]), (9, "vision"))
+        self.assertNotIn("lemon-slices-bus-window", downloaded)

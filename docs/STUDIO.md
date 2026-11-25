@@ -168,6 +168,7 @@ defaults, measured on live runs in November 2026 (prices per 1M input/output tok
 | `judge` | `gpt-6.2-sol` low ($2/$10) | critic, evolver | A different model from the writer (limits self-preference). Agreed with an Astra judge within ~0.3 at 1/4 the cost. |
 | `craft` | `gpt-6.1-terra` low ($1/$5) | director, sound designer | Rule-heavy structured plans that need taste (voice direction, shot choice). Terra is also the visual-reasoning tier, for a future frame-level visual QA. |
 | `code` | `gpt-6.2-sol` medium | engineer | OpenAI's recommended tier for bug fixes in an existing codebase. |
+| `vision` | `gpt-6-luna` low, detail high ($0.10/$0.50) | footage judge | Scores stock-clip preview frames per shot, ~$0.0005 a shot. In a 12-shot test it re-scored itself within ±0.8 and picked the same top clip as Terra at 1/7 the price. |
 | `fast`, `search` | `gpt-6-luna` low ($0.10/$0.50) | utilities, scout web search | Small, repeatable jobs; web search verified. |
 | `smart` | `gpt-6.2-sol` medium | legacy `python -m shorts --auto` | Replaces `gpt-5`. |
 | `speech` | `gpt-realtime-2.1-mini` | narration | See "Voice" above. |
@@ -209,10 +210,36 @@ work, OpenAI's background requests are 30–40% cheaper.
 | | resolution | 1080×1920 |
 | | black frames | ≤ 5% |
 | | narration alignment (script words heard in audio) | ≥ 85% |
+| Footage (warn only) | `footage.relevance`: lowest footage-judge fit of any shot | ≥ 5 / 10 |
 
 Videos that fail QA are renamed `rejected.mp4` inside their run folder and get no thumbnail. The base renderer also
 no longer ships silent videos: if narration fails, `python -m shorts` now aborts unless you pass
 `--allow-silent`.
+
+## Footage: judged before download
+
+Picking stock clips by title words picked lemons for "headphones on bright table" and cups for
+headphones, because Pexels titles are loose and its `tags` field is always empty. Now
+(`shorts/footage.py`, `shorts/footage_judge.py`, `shorts/providers/pexels.py`):
+
+1. **Search wide, cheaply.** One Pexels v1 request per query (`per_page=30`, `size=medium`, both
+   orientations), cached for 7 days. Pexels allows 200 requests an hour.
+2. **Look before downloading.** Each shot's candidates (up to 24) are drawn as one numbered grid of 3
+   preview frames each and scored 0–10 by the `vision` role against the story title, the beat's line and
+   the query. All shots are judged in parallel, and judgments are cached in `build/analysis/judge/`.
+3. **Download only the best 3** per shot. Selection then ranks fit above window quality: fit < 4 is a last
+   resort. Each shot's `fit`, `why` and `judged` (`vision` or `title`) are written to `timeline.json`.
+4. **Never block, always learn.** Off-topic picks (fit < 5) raise the warn-only `footage.relevance` gate.
+   They are listed in `report.md` and saved as `footage_misses` in `runs/memory.jsonl`. The director's
+   prompt then shows the recent misses ("do not repeat them"), and the evolver sees them as playbook
+   evidence and as code proposals.
+5. **Fallback.** If there is no vision provider, the budget is spent or a call fails, ranking falls back
+   to title words; a render never fails because of the judge.
+
+The director also writes 2–4 word, subject-first queries now, and never films a metaphor literally.
+In a test on 12 real shots, the pick's average fit was 3.7/10 with title matching and 8.2/10 with
+short queries plus the judge. A live re-render of the Black Friday story judged 15 shots for $0.007
+(mean fit 7.9, lowest 6).
 
 ## Observability
 

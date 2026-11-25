@@ -61,6 +61,10 @@ def _audio_usage(u, in_key, out_key):
                  audio_output_tokens=audio_out)
 
 
+def _mime(data):
+    return "image/png" if data[:8] == b"\x89PNG\r\n\x1a\n" else "image/jpeg"
+
+
 def clean_url(url):
     """Drop tracking parameters (OpenAI appends utm_source=openai) so one article has one URL."""
     parts = urllib.parse.urlsplit(url)
@@ -129,8 +133,13 @@ class OpenAIProvider(Provider):
         return "".join(text), annotations
 
     def generate(self, model, prompt, *, system=None, schema=None, schema_name="result",
-                 max_output_tokens=None, reasoning=None):
-        body = {"model": model, "input": prompt, "store": False}
+                 max_output_tokens=None, reasoning=None, images=None, image_detail="auto"):
+        content = prompt
+        if images:
+            content = [{"role": "user", "content": [{"type": "input_text", "text": prompt}] + [
+                {"type": "input_image", "detail": image_detail,
+                 "image_url": f"data:{_mime(img)};base64,{base64.b64encode(img).decode()}"} for img in images]}]
+        body = {"model": model, "input": content, "store": False}
         if system:
             body["instructions"] = system
         if schema:

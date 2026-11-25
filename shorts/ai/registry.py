@@ -13,6 +13,7 @@ import datetime
 import hashlib
 import json
 import os
+import threading
 
 from .. import telemetry
 from ..core import ROOT
@@ -40,6 +41,9 @@ DEFAULTS = {
         "judge": {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "low"},           # critic, evolver
         "editorial": {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "medium"},    # showrunner, producer
         "craft": {"provider": "openai", "model": "gpt-6.1-terra", "reasoning": "low"},         # director, sound
+        # Footage judge: scores stock-clip preview frames against the line they illustrate. Luna matched
+        # Terra's top picks in a 12-shot bake-off at ~1/7 of the price (~$0.0005 per shot).
+        "vision": {"provider": "openai", "model": "gpt-6-luna", "reasoning": "low", "detail": "high"},
         "code": {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "medium"},
         "image": {"provider": "openai", "model": "gpt-image-2.6-flare", "size": "1024x1536", "quality": "medium"},
         "moderation": {"provider": "openai", "model": "omni-moderation-latest"},
@@ -68,6 +72,7 @@ DEFAULTS = {
 
 PROVIDERS = {"openai": OpenAIProvider}
 AUDIO_TOKENS_PER_SECOND = 20   # rough planning figure; actual usage is always metered from the response
+_ledger_lock = threading.Lock()
 _state = {"config": None, "providers": {}, "search_calls": 0}
 
 
@@ -194,7 +199,7 @@ def _record(role, provider, model, operation, usage):
     row = {"ts": datetime.datetime.now().isoformat(timespec="seconds"), "role": role, "provider": provider,
            "model": model, "operation": operation, **vars(usage), "est_cost_usd": round(cost, 6),
            "run_id": telemetry.current_run_id(), "span": telemetry.current_span_name()}
-    with open(path, "a") as f:
+    with _ledger_lock, open(path, "a") as f:     # the footage judge meters calls from worker threads
         f.write(json.dumps(row) + "\n")
     telemetry.record_usage(row)
     return cost
@@ -222,6 +227,8 @@ class Role:
     def generate(self, prompt, **kwargs):
         self._guard()
         kwargs.setdefault("reasoning", self.settings.get("reasoning"))
+        if kwargs.get("images") and "detail" in self.settings:
+            kwargs.setdefault("image_detail", self.settings["detail"])
         return self._done("generate", self.provider.generate(self.model, prompt, **kwargs))
 
     def embed(self, texts, **kwargs):

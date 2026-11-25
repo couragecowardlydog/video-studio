@@ -83,6 +83,34 @@ def media_gates(report, build_dir=None):
     ]
 
 
+def footage(build_dir):
+    """Footage-judge results from the render's timeline: every judged shot, and the misses below the bar."""
+    path = os.path.join(build_dir or "", "timeline.json")
+    if not os.path.exists(path):
+        return None
+    shots = [s for tl in plugins.read_json(path) for s in tl["shots"] if s.get("clip")]
+    fits = [s["fit"] for s in shots if s.get("fit") is not None]
+    bar = plugins.config()["gates"]["min_footage_fit"]
+    misses = list({s.get("query"): {"query": s.get("query"), "fit": s["fit"], "why": s.get("why")} for s in shots
+                   if s.get("fit") is not None and s["fit"] < bar}.values())
+    return {"shots": len(shots), "judged": len(fits), "mean_fit": round(sum(fits) / len(fits), 2) if fits else None,
+            "min_fit": min(fits) if fits else None, "misses": misses}
+
+
+def footage_gate(summary):
+    """Non-blocking: off-topic footage is recorded for the director to learn from, never held back."""
+    bar = plugins.config()["gates"]["min_footage_fit"]
+    if not summary or not summary["judged"]:
+        return gate("footage.relevance", True, "not judged", bar, severity="warn",
+                    detail="vision judge unavailable; clips were picked by title words")
+    return gate("footage.relevance", not summary["misses"], summary["min_fit"], bar, severity="warn",
+                detail="; ".join(f"'{x['query']}' fit {x['fit']}: {x['why']}" for x in summary["misses"])[:300])
+
+
+def warnings(gates):
+    return [x for x in gates if not x["ok"] and x["severity"] == "warn"]
+
+
 def passed(gates):
     return all(x["ok"] for x in gates if x["severity"] == "block")
 

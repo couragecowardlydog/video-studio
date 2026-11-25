@@ -12,6 +12,7 @@
     "creative":  {"provider": "openai", "model": "gpt-6.1-terra", "reasoning": "medium"},
     "judge":     {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "low"},
     "editorial": {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "medium"},
-    "craft":     {"provider": "openai", "model": "gpt-6.1-terra", "reasoning": "low"}
+    "craft":     {"provider": "openai", "model": "gpt-6.1-terra", "reasoning": "low"},
+    "vision":    {"provider": "openai", "model": "gpt-6-luna", "reasoning": "low", "detail": "high"}
   }
 }
