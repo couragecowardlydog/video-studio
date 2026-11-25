@@ -1,0 +1,84 @@
+{
+  "archetype": "awe_wonder",
+  "version": 1,
+  "parent": null,
+  "description": "Science, space, nature, engineering marvels. Job: make the viewer feel small and curious.",
+  "signals": [
+    "discover",
+    "nasa",
+    "telescope",
+    "species",
+    "record",
+    "ancient",
+    "breakthrough"
+  ],
+  "story": {
+    "framework": "Mystery box: impossible-sounding fact -> scale it to human size -> how we know -> the bigger question.",
+    "structure": [
+      "hook: an astonishing fact framed as a riddle",
+      "title: the discovery",
+      "beats: scale comparisons the viewer can feel (to everyday objects)",
+      "turn: the implication nobody expected",
+      "end: open wonder question"
+    ],
+    "hook_patterns": [
+      "Something [scale] just [verb], and nobody saw it coming.",
+      "There's a [thing] out there that shouldn't exist."
+    ],
+    "tone": "hushed wonder building to exhilaration",
+    "values": "viewer learns one mind-bending fact they will repeat to a friend",
+    "rules": [
+      "Translate every big number into a human-scale comparison",
+      "Credit the institution behind the finding"
+    ],
+    "avoid": [
+      "overclaiming ('proves', 'solves') when headlines say 'suggests'",
+      "jargon without translation"
+    ],
+    "duration_s": [
+      40,
+      120
+    ],
+    "wpm": 140
+  },
+  "edit": {
+    "rhythm": "slow-build",
+    "avg_shot_s": 3.4,
+    "max_shots_per_beat": 2,
+    "preferred_kinds": [
+      "text",
+      "stat"
+    ],
+    "montage_beats": [],
+    "captions": true,
+    "graphics": "minimal text, big scale stat cards; let footage breathe with slow push-ins"
+  },
+  "sound": {
+    "voice_persona": "storyteller",
+    "voice_direction": "Intimate, wonder-struck documentary narrator; ~140 wpm; soft at the start, swelling at the turn.",
+    "music_query": "cinematic ambient wonder",
+    "music_gain_db": -14,
+    "drop_at_turn": false,
+    "max_pause": 0.7,
+    "sfx": {
+      "whoosh": "airy whoosh",
+      "hit": "deep boom cinematic",
+      "riser": "cinematic riser",
+      "drop": "deep sub boom"
+    },
+    "by_kind": {
+      "title": "hit"
+    },
+    "ambience": "wind ambience"
+  },
+  "rubric_weights": {
+    "hook": 2.0,
+    "clarity": 1.5,
+    "emotional_arc": 2.0,
+    "value": 1.5,
+    "novelty": 1.5,
+    "factuality": 2.0,
+    "pacing": 1.0,
+    "cta": 0.5
+  }
+}

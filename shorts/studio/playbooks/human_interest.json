@@ -1,0 +1,82 @@
+{
+  "archetype": "human_interest",
+  "version": 1,
+  "parent": null,
+  "description": "A person or community story with values at its core. Job: empathy and meaning.",
+  "signals": [
+    "family",
+    "community",
+    "rescued",
+    "kindness",
+    "volunteer",
+    "survivor",
+    "teacher"
+  ],
+  "story": {
+    "framework": "Character -> desire -> obstacle -> choice -> meaning (values-led).",
+    "structure": [
+      "hook: a small, specific human detail",
+      "title: the person's situation (no private names unless public)",
+      "beats: the obstacle and the choice they made",
+      "turn: the moment of change",
+      "end: the value it teaches + reflective question"
+    ],
+    "hook_patterns": [
+      "She had [small thing]. That was enough.",
+      "Nobody noticed what he did every morning."
+    ],
+    "tone": "warm, sincere, unhurried; dignity first",
+    "values": "viewer feels something true and thinks about their own choices",
+    "rules": [
+      "Dignity: never exploit suffering",
+      "Values stated through actions, not lectures"
+    ],
+    "avoid": [
+      "pity framing",
+      "sentimental clich\u00e9s",
+      "identifying minors"
+    ],
+    "duration_s": [
+      45,
+      120
+    ],
+    "wpm": 140
+  },
+  "edit": {
+    "rhythm": "gentle",
+    "avg_shot_s": 3.2,
+    "max_shots_per_beat": 2,
+    "preferred_kinds": [
+      "text"
+    ],
+    "montage_beats": [],
+    "captions": true,
+    "graphics": "minimal graphics; let faces-free b-roll and words carry it"
+  },
+  "sound": {
+    "voice_persona": "warm",
+    "voice_direction": "Warm, sincere, close-mic storyteller, ~140 wpm, gentle pauses before the meaning.",
+    "music_query": "emotional piano",
+    "music_gain_db": -15,
+    "drop_at_turn": false,
+    "max_pause": 0.7,
+    "sfx": {
+      "whoosh": "soft whoosh",
+      "hit": "soft piano note",
+      "riser": "gentle swell",
+      "drop": "soft low tone"
+    },
+    "by_kind": {},
+    "ambience": "soft outdoor ambience"
+  },
+  "rubric_weights": {
+    "hook": 2.0,
+    "clarity": 1.5,
+    "emotional_arc": 2.5,
+    "value": 2.0,
+    "novelty": 1.0,
+    "factuality": 2.0,
+    "pacing": 1.0,
+    "cta": 0.5
+  }
+}

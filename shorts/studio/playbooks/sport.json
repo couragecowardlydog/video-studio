@@ -1,0 +1,89 @@
+{
+  "archetype": "sport",
+  "version": 1,
+  "parent": null,
+  "description": "Matches, records, transfers, comebacks. Job: stakes, rivalry, the human moment.",
+  "signals": [
+    "win",
+    "beat",
+    "final",
+    "record",
+    "transfer",
+    "season",
+    "championship",
+    "coach"
+  ],
+  "story": {
+    "framework": "Hero's moment: stakes -> the struggle -> the decisive moment -> what it means for history.",
+    "structure": [
+      "hook: the decisive moment in present tense",
+      "title: the matchup/record",
+      "beats: stakes and history (one stat that shows rarity)",
+      "turn: the underdog / hidden factor",
+      "end: prediction question"
+    ],
+    "hook_patterns": [
+      "With [time] left, [moment].",
+      "Nobody has done this in [N] years."
+    ],
+    "tone": "rising adrenaline, commentator energy, respect for athletes",
+    "values": "viewer understands why this moment is historic",
+    "rules": [
+      "Use only scores/records present in headlines",
+      "Frame rarity with a comparison"
+    ],
+    "avoid": [
+      "using team logos or athlete names in footage queries",
+      "trash talk"
+    ],
+    "duration_s": [
+      30,
+      90
+    ],
+    "wpm": 175
+  },
+  "edit": {
+    "rhythm": "fast",
+    "avg_shot_s": 1.4,
+    "max_shots_per_beat": 3,
+    "preferred_kinds": [
+      "stat",
+      "text"
+    ],
+    "montage_beats": [
+      "hook",
+      "turn"
+    ],
+    "captions": true,
+    "graphics": "big stat cards for records; montage on the decisive moment"
+  },
+  "sound": {
+    "voice_persona": "energetic",
+    "voice_direction": "Sports commentator energy, ~175 wpm, building intensity toward the turn, proud close.",
+    "music_query": "epic sports drums",
+    "music_gain_db": -13,
+    "drop_at_turn": true,
+    "max_pause": 0.35,
+    "sfx": {
+      "whoosh": "fast whoosh",
+      "hit": "stadium impact",
+      "riser": "drum riser",
+      "drop": "crowd cheer"
+    },
+    "by_kind": {
+      "title": "hit",
+      "stat": "hit"
+    },
+    "ambience": "stadium crowd ambience"
+  },
+  "rubric_weights": {
+    "hook": 2.5,
+    "clarity": 1.5,
+    "emotional_arc": 1.8,
+    "value": 1.5,
+    "novelty": 1.0,
+    "factuality": 2.0,
+    "pacing": 1.0,
+    "cta": 0.5
+  }
+}

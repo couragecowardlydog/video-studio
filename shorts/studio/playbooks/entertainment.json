@@ -1,0 +1,88 @@
+{
+  "archetype": "entertainment",
+  "version": 1,
+  "parent": null,
+  "description": "Pop culture, celebrity projects, viral moments, games, film. Job: delight and spark debate.",
+  "signals": [
+    "trailer",
+    "album",
+    "box office",
+    "season",
+    "viral",
+    "celebrity",
+    "game"
+  ],
+  "story": {
+    "framework": "Gossip-to-insight: the moment -> why everyone cares -> the surprising behind-the-scenes number -> pick a side.",
+    "structure": [
+      "hook: the moment everyone is talking about",
+      "title: playful framing",
+      "beats: fast context with one surprising stat",
+      "turn: the angle fans missed",
+      "end: polarizing but kind question"
+    ],
+    "hook_patterns": [
+      "Everyone's talking about [moment]. But look at this.",
+      "Nobody expected [X] to [Y]."
+    ],
+    "tone": "playful, witty, energetic; never mean",
+    "values": "viewer gets an insider-feeling fact and an opinion to share",
+    "rules": [
+      "No rumours about private lives",
+      "Keep jokes about the work, not the person"
+    ],
+    "avoid": [
+      "snark at individuals",
+      "spoilers without warning"
+    ],
+    "duration_s": [
+      25,
+      75
+    ],
+    "wpm": 170
+  },
+  "edit": {
+    "rhythm": "punchy",
+    "avg_shot_s": 1.6,
+    "max_shots_per_beat": 3,
+    "preferred_kinds": [
+      "text",
+      "stat"
+    ],
+    "montage_beats": [
+      "hook",
+      "title"
+    ],
+    "captions": true,
+    "graphics": "bold captions with frequent emphasis punch-ins; quick cuts on key words"
+  },
+  "sound": {
+    "voice_persona": "energetic",
+    "voice_direction": "Upbeat, smiling, conversational creator voice; ~170 wpm; playful emphasis.",
+    "music_query": "upbeat pop groove",
+    "music_gain_db": -14,
+    "drop_at_turn": true,
+    "max_pause": 0.35,
+    "sfx": {
+      "whoosh": "quick swoosh",
+      "hit": "pop hit",
+      "riser": "fun riser",
+      "drop": "bass drop"
+    },
+    "by_kind": {
+      "title": "hit",
+      "stat": "hit"
+    },
+    "ambience": ""
+  },
+  "rubric_weights": {
+    "hook": 2.5,
+    "clarity": 1.5,
+    "emotional_arc": 1.2,
+    "value": 1.5,
+    "novelty": 1.0,
+    "factuality": 2.0,
+    "pacing": 1.5,
+    "cta": 0.5
+  }
+}

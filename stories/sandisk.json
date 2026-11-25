@@ -1,0 +1,296 @@
+{
+  "title": "SanDisk: Boom or Bubble?",
+  "description": "The AI memory boom made SanDisk a Wall Street star. Then it lost half its value in a month. Bubble, or the backbone of AI?\n\nSources: Zacks (Nov 24, 2026), Trefis (Nov 10, 2026), Reuters (Nov 20, 2026), Yahoo Finance.\n#SanDisk #AI #StockMarket #Nvidia #Tech #Shorts",
+  "loop": true,
+  "exclude": [
+    39890727,
+    40409469,
+    5849632,
+    4708340,
+    28709421
+  ],
+  "narration": {
+    "provider": "openai",
+    "model": "gpt-4o-mini-tts",
+    "voice": "cedar",
+    "instructions": "Calm, low, authoritative investigative documentary delivery. Neutral American accent, crisp names and numbers, measured at about 150 words per minute. Quiet curiosity at the opening, controlled momentum through the growth figures, cooler and heavier after the reversal. Restrained tension, never horror, hype, or salesmanship. Use short natural pauses at punctuation and a longer pause before the final question. Deliver the final three-word invitation warmly, without dropping it. Read every line of the input exactly, including all currency words and the final invitation.",
+    "max_pause": 0.45
+  },
+  "music": {
+    "id": 529381,
+    "gain_db": -13,
+    "start": 0,
+    "end_at": null,
+    "loop": false,
+    "fade_out": 2.2,
+    "drop_at_turn": true,
+    "note": "Unpretentious Reveal (no drums), Drakensson (CC0): restrained electronic technology bed"
+  },
+  "sound": {
+    "roles": {
+      "whoosh": [
+        {
+          "id": 683096,
+          "gain_db": -11
+        },
+        {
+          "id": 60013,
+          "gain_db": -13
+        }
+      ],
+      "hit": [
+        {
+          "id": 701308,
+          "gain_db": -14
+        },
+        {
+          "id": 648534,
+          "gain_db": -16
+        }
+      ],
+      "riser": [
+        {
+          "id": 110218,
+          "gain_db": -11
+        }
+      ],
+      "drop": [
+        {
+          "id": 59540,
+          "gain_db": -9
+        }
+      ]
+    },
+    "by_kind": {
+      "title": "whoosh",
+      "headline": "whoosh"
+    },
+    "ambience_gain_db": -24
+  },
+  "data": {
+    "sndk": {
+      "provider": "yahoo",
+      "symbol": "SNDK",
+      "range": "1y",
+      "prefix": "$",
+      "decimals": 2,
+      "title": "SanDisk share price (USD)",
+      "note": "Adjusted for stock splits · Source: Yahoo Finance"
+    }
+  },
+  "beats": [
+    {
+      "kind": "hook",
+      "text": "Every answer AI gives you has to live somewhere.",
+      "vo": "Every answer AI gives you... has to live somewhere.",
+      "shots": [
+        {
+          "query": "woman using smartphone at night"
+        },
+        {
+          "queries": [
+            "database server",
+            "server cables"
+          ],
+          "at": "has to live"
+        }
+      ],
+      "ambience": {
+        "id": 349689
+      }
+    },
+    {
+      "kind": "title",
+      "kicker": "Wall Street · November 2026",
+      "text": "SanDisk: Boom or Bubble?",
+      "vo": "One company cashed in. But is it a bubble?",
+      "queries": [
+        "new york stock exchange",
+        "wall street"
+      ],
+      "ambience": {
+        "id": 567387
+      }
+    },
+    {
+      "kind": "text",
+      "kicker": "The company",
+      "vo": "SanDisk makes flash memory. The chips inside your phone... and now, inside AI.",
+      "shots": [
+        {
+          "query": "memory card"
+        },
+        {
+          "query": "smartphone in hand",
+          "at": "The chips"
+        },
+        {
+          "queries": [
+            "hard drive storage",
+            "server cables"
+          ],
+          "at": "and now"
+        }
+      ],
+      "emphasis": [
+        "inside AI"
+      ],
+      "ambience": {
+        "id": 135097
+      }
+    },
+    {
+      "kind": "stat",
+      "kicker": "Fiscal Q1 2027",
+      "value": "$4.8B",
+      "value_cue": "Four point eight billion dollars",
+      "label": "Data-center sales in a single quarter",
+      "source": "Zacks",
+      "vo": "Four point eight billion dollars, from data centers alone.",
+      "queries": [
+        "database server",
+        "data storage hard drives"
+      ],
+      "emphasis": [
+        "data centers alone"
+      ],
+      "ambience": {
+        "id": 646682
+      }
+    },
+    {
+      "kind": "stat",
+      "kicker": "In one year",
+      "value": "+1,682%",
+      "value_cue": "sixteen hundred percent",
+      "label": "Data-center growth, driven by AI demand",
+      "source": "Zacks",
+      "vo": "Up more than sixteen hundred percent in a year.",
+      "queries": [
+        "server cables",
+        "fiber optic",
+        "circuit board",
+        "hard drive storage"
+      ],
+      "montage": true,
+      "emphasis": [
+        "sixteen hundred percent"
+      ],
+      "ambience": {
+        "id": 646682
+      }
+    },
+    {
+      "kind": "chart",
+      "series": "sndk",
+      "until": "peak",
+      "vo": "In June, the stock hit a record high.",
+      "marks": [
+        {
+          "type": "point",
+          "at": "peak",
+          "label": "Record high"
+        },
+        {
+          "type": "change",
+          "from": "first",
+          "to": "peak",
+          "label": "since November 2025"
+        }
+      ]
+    },
+    {
+      "kind": "text",
+      "kicker": "The catch",
+      "source": "Zacks",
+      "turn": true,
+      "vo": "But memory got expensive. Consumer sales fell thirty-nine percent.",
+      "shots": [
+        {
+          "queries": [
+            "electronics store",
+            "shopping for smartphone"
+          ]
+        },
+        {
+          "query": "price tag",
+          "at": "Consumer sales"
+        }
+      ],
+      "emphasis": [
+        "thirty-nine percent"
+      ],
+      "ambience": {
+        "id": 316781
+      }
+    },
+    {
+      "kind": "chart",
+      "series": "sndk",
+      "until": "2026-11-05",
+      "vo": "On November fifth, it lost twenty-two percent... in a single day.",
+      "marks": [
+        {
+          "type": "change",
+          "from": "2026-11-04",
+          "to": "2026-11-05",
+          "label": "in a single day",
+          "cue": "twenty-two"
+        }
+      ]
+    },
+    {
+      "kind": "chart",
+      "series": "sndk",
+      "until": "last",
+      "vo": "Within a month, it lost half its value. Nearly three quarters, from its peak.",
+      "marks": [
+        {
+          "type": "change",
+          "from": "2026-10-23",
+          "to": "last",
+          "label": "in one month",
+          "cue": "half"
+        },
+        {
+          "type": "change",
+          "from": "peak",
+          "to": "last",
+          "label": "from the June record",
+          "cue": "three quarters"
+        }
+      ]
+    },
+    {
+      "kind": "headline",
+      "kicker": "Chip sector on edge",
+      "source": "Reuters",
+      "date": "Nov 20, 2026",
+      "text": "SEC probes Nvidia's accounting",
+      "highlight": "SEC probes",
+      "highlight_cue": "the SEC",
+      "vo": "And days ago, Reuters reported the SEC is probing Nvidia's accounting.",
+      "queries": [
+        "newspaper",
+        "office building night"
+      ],
+      "ambience": {
+        "id": 203306
+      }
+    },
+    {
+      "kind": "end",
+      "text": "Bubble, or the backbone of AI?",
+      "cta": "What do you think? Comment below.",
+      "cta_cue": "Tell me below",
+      "vo": "So... bubble, or the backbone of AI? Tell me below.",
+      "pause_before": 0.8,
+      "queries": [
+        "city lights aerial night"
+      ],
+      "ambience": {
+        "id": 567387
+      }
+    }
+  ]
+}

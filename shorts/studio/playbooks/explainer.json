@@ -1,0 +1,89 @@
+{
+  "archetype": "explainer",
+  "version": 1,
+  "parent": null,
+  "description": "Business, tech, money, policy. Job: make a complex system click.",
+  "signals": [
+    "stock",
+    "earnings",
+    "ai",
+    "chip",
+    "rate",
+    "policy",
+    "price",
+    "market",
+    "tariff"
+  ],
+  "story": {
+    "framework": "Problem -> mechanism -> numbers -> twist -> so-what for you (DW documentary style).",
+    "structure": [
+      "hook: curiosity gap about everyday life, no topic name",
+      "title: the company/policy as a question",
+      "beats: how it works in one analogy; 1-2 attributed stats",
+      "turn: the counter-evidence",
+      "end: implication for the viewer + question"
+    ],
+    "hook_patterns": [
+      "Every time you [daily action], [hidden system] gets paid.",
+      "This [number] explains why [thing] costs more."
+    ],
+    "tone": "restrained investigative documentary",
+    "values": "viewer can explain the mechanism to someone else",
+    "rules": [
+      "One analogy maximum, make it concrete",
+      "Every number attributed",
+      "Write numbers in words in vo"
+    ],
+    "avoid": [
+      "financial advice",
+      "jargon without a 5-word translation"
+    ],
+    "duration_s": [
+      40,
+      120
+    ],
+    "wpm": 150
+  },
+  "edit": {
+    "rhythm": "steady",
+    "avg_shot_s": 2.4,
+    "max_shots_per_beat": 3,
+    "preferred_kinds": [
+      "stat",
+      "chart",
+      "headline"
+    ],
+    "montage_beats": [],
+    "captions": true,
+    "graphics": "price chart when a ticker exists; stat cards; headline cards for sources"
+  },
+  "sound": {
+    "voice_persona": "authoritative",
+    "voice_direction": "Calm, low, authoritative investigative documentary delivery, ~150 wpm, cooler after the turn.",
+    "music_query": "minimal electronic documentary",
+    "music_gain_db": -13,
+    "drop_at_turn": true,
+    "max_pause": 0.5,
+    "sfx": {
+      "whoosh": "whoosh transition",
+      "hit": "subtle hit",
+      "riser": "tension riser",
+      "drop": "sub drop"
+    },
+    "by_kind": {
+      "title": "whoosh",
+      "headline": "whoosh"
+    },
+    "ambience": "office room tone"
+  },
+  "rubric_weights": {
+    "hook": 2.0,
+    "clarity": 2.0,
+    "emotional_arc": 1.2,
+    "value": 2.0,
+    "novelty": 1.0,
+    "factuality": 2.0,
+    "pacing": 1.0,
+    "cta": 0.5
+  }
+}

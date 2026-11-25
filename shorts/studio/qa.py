@@ -1,0 +1,77 @@
+"""Quality gates. A run is deliverable only if every `block` gate passes. All values are measured.
+
+Script gates run before any money is spent on TTS/rendering; media gates run on the actual file.
+"""
+import json
+import os
+
+from .. import ai
+from . import length, plugins
+from .team.script import full_text, lint, words
+
+
+def gate(name, ok, value=None, threshold=None, severity="block", detail=""):
+    return {"gate": name, "ok": bool(ok), "value": value, "threshold": threshold, "severity": severity,
+            "detail": detail}
+
+
+def script_gates(draft, review, playbook, min_score, word_range=None):
+    problems = lint(draft.get("beats", []), word_range or length.word_range(playbook))
+    n = words(draft.get("beats", []))
+    lo, hi = length.gate_word_range()
+    out = [
+        gate("script.lint", not problems, len(problems), 0, detail="; ".join(problems[:5])),
+        gate("script.words", lo <= n <= hi, n, [lo, hi], detail="publishable range for the target platforms"),
+        gate("script.critic_score", review["weighted"] >= min_score, review["weighted"], min_score),
+        gate("script.factuality", not review.get("unsupported_claims"), len(review.get("unsupported_claims", [])), 0,
+             detail="; ".join(review.get("unsupported_claims", [])[:3])),
+    ]
+    try:
+        m = ai.moderator().moderate(full_text(draft))
+        out.append(gate("script.moderation", not m.flagged, m.categories, [], detail=", ".join(m.categories)))
+    except ai.Unsupported:
+        out.append(gate("script.moderation", True, "unsupported", None, severity="warn"))
+    except ai.AIError as e:
+        out.append(gate("script.moderation", False, "error", None, severity="warn", detail=str(e)[:200]))
+    return out
+
+
+def alignment_ratio(build_dir):
+    path = os.path.join(build_dir or "", "alignment.json")
+    if not os.path.exists(path):
+        return None
+    a = plugins.read_json(path)
+    return a["matched_words"] / max(1, a["total_words"])
+
+
+def media_gates(report, build_dir=None):
+    g = plugins.config()["gates"]
+    _, max_s = length.platform_bounds()
+    ratio = alignment_ratio(build_dir)
+    return [
+        gate("media.exists", report.exists),
+        gate("media.has_video", report.has_video),
+        gate("media.has_audio", report.has_audio, detail="no audio stream: video would ship silent"),
+        gate("media.audio_level", report.audio_mean_db >= g["min_audio_mean_db"], round(report.audio_mean_db, 1),
+             g["min_audio_mean_db"], detail="mean volume (dB)"),
+        gate("media.silence", report.silent_ratio <= g["max_silent_ratio"], round(report.silent_ratio, 3),
+             g["max_silent_ratio"], detail="fraction of runtime below -45 dB"),
+        gate("media.duration", g["min_duration_s"] <= report.duration_s <= max_s,
+             round(report.duration_s, 2), [g["min_duration_s"], max_s],
+             detail=f"publishable on {', '.join(plugins.config()['target_platforms'])}"),
+        gate("media.resolution", (report.width, report.height) == (g["width"], g["height"]),
+             f"{report.width}x{report.height}", f"{g['width']}x{g['height']}"),
+        gate("media.black_frames", report.black_ratio <= g["max_black_ratio"], round(report.black_ratio, 3),
+             g["max_black_ratio"]),
+        gate("media.narration_alignment", ratio is not None and ratio >= g["min_alignment_ratio"],
+             None if ratio is None else round(ratio, 3), g["min_alignment_ratio"],
+             detail="share of script words found in the narration audio"),
+    ]
+
+
+def passed(gates):
+    return all(x["ok"] for x in gates if x["severity"] == "block")
+
+
+def failures(gates):
+    return [x for x in gates if not x["ok"] and x["severity"] == "block"]

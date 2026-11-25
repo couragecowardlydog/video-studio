@@ -1,0 +1,18 @@
+{
+  "_comment": "Copy to studio.json (or point $STUDIO_CONFIG at it). Only keys you set override the defaults in shorts/studio/plugins.py.",
+  "adapters": {"trends": "google_trends", "renderer": "shorts_pipeline", "probe": "ffmpeg", "metrics": "jsonl",
+               "runtime": "openai_agents"},
+  "trace_exporters": ["openai"],
+  "crew_roles": {"showrunner": "creative", "writer": "creative", "critic": "judge", "director": "fast",
+                 "sound": "fast", "evolver": "judge", "engineer": "code"},
+  "target_platforms": ["youtube_shorts", "instagram_reels", "facebook_reels"],
+  "platforms": {"youtube_shorts": {"min_s": 1, "max_s": 180}, "instagram_reels": {"min_s": 3, "max_s": 180},
+                "facebook_reels": {"min_s": 3, "max_s": 90}, "tiktok": {"min_s": 3, "max_s": 600}},
+  "run_budget_usd": 0.60,
+  "max_revisions": 2,
+  "min_critic_score": 7.0,
+  "explore_rate": 0.25,
+  "thumbnail": true,
+  "code_evolution": {"allowed_paths": ["shorts/", "storyteller.py"], "max_files": 6, "max_changed_lines": 250,
+                     "max_turns": 4, "max_cost_usd": 0.50}
+}

@@ -1,0 +1,251 @@
+# Studio: a self-evolving creative crew
+
+`python -m shorts.studio` turns a trending topic into a finished vertical Short using a crew of AI
+agents. Each trend type gets its own storytelling, editing and sound playbook. Every run is measured
+(quality gates, cost, traces), and the crew improves its own playbooks over time.
+
+```
+trend ─► Showrunner ─► Writer ⇄ Critic ─► Director ─► Sound designer ─► Assembler ─► Renderer ─► QA gates ─► Thumbnail
+          (archetype)   (≤3 drafts)        (edit plan)  (voice/music/sfx)  (story JSON)  (existing    (measured)   (image model)
+                                                                                         pipeline)
+```
+
+## Commands
+
+| Command | What it does |
+|---|---|
+| `python -m shorts.studio run` | Full run: discover a trend, then deliver a video or reject it with reasons |
+| `run --topic "…" --archetype explainer` | Cover a given topic, optionally forcing an archetype |
+| `run --no-render` | Stop after the story JSON. No TTS or render spend, useful for testing playbooks cheaply |
+| `report <run_id>` | Print the human-readable report for a run |
+| `stats` | Unit economics across all runs |
+| `metrics <run_id> --views N --avg-view-pct P` | Record audience results, which then drive evolution |
+| `evolve [--no-propose] [--code]` | Judge challengers, propose new ones, write code-fix proposals; `--code` also has the engineer draft patches |
+| `fix <proposal.md>` | Engineer agent: proposal → bounded patch + new regression test, proven red → green in a sandbox |
+| `patch list \| show <id> \| apply <id> \| reject <id>` | Review engineer patches; `apply` re-runs the suite and rolls back on failure |
+| `playbooks` | Champion and challenger version for each archetype |
+
+## Archetypes (playbooks)
+
+`shorts/studio/playbooks/*.json` ship 7 seeds: `breaking_news`, `alert_panic`, `awe_wonder`,
+`entertainment`, `sport`, `explainer`, `human_interest`. Each playbook covers:
+
+- **story**: framework, structure, hook patterns, tone, values, rules, things to avoid, runtime window
+  (`duration_s`) and speaking rate (`wpm`)
+- **edit**: rhythm, average shot length, shots per beat, preferred beat kinds, montage, captions, graphics
+- **sound**: voice persona and direction, music query and gain, drop at the turn, pauses (0.2–1.0 s), SFX palette
+- **rubric_weights**: how the critic's scores are weighted for this archetype. For example, factuality
+  dominates in `alert_panic` and emotional arc dominates in `awe_wonder`.
+
+The LLM agents propose. Deterministic code then validates everything against the renderer
+contract before anything is rendered:
+
+- `director.apply` drops cut cues that are not spoken in order and charts without real data.
+- `sound.clamp` enforces gain, pause and keyword-query limits, and keeps per-line stress words only
+  when they are actually spoken in that line.
+- `assembler.validate` runs the renderer's own story loader.
+
+## Story length (no fixed cap)
+
+The story decides its length; the publishing platforms set the ceiling (`shorts/studio/length.py`).
+
+1. Each playbook suggests a runtime window (`story.duration_s`, e.g. sport 30–90 s, explainer 40–120 s)
+   and a speaking rate (`story.wpm`). Both are evolvable.
+2. The showrunner picks `target_duration_s` for the specific story ("a single sharp fact lands in
+   25–40 s; a layered explainer may need 60–120 s").
+3. The target is clamped to the playbook window and to the shortest `max_s` across
+   `target_platforms`, minus `duration_headroom_s` (6 s) for the intro/outro tail.
+4. The writer, the critic's lint and the script gates use the word budget derived from that target
+   (seconds × wpm ± 15%). The `media.duration` gate checks the platform ceiling.
+
+Platform limits (`platforms` in `studio.json`):
+
+| Platform | Max | Notes |
+|---|---|---|
+| YouTube Shorts | 180 s | |
+| Instagram Reels | 180 s | Longer uploads are allowed (the API accepts up to 15 min), but Reels over 3 min aren't recommended to non-followers |
+| Facebook Reels | 90 s | The Reels publishing API accepts 3–90 s; manual uploads have no cap |
+| TikTok | 600 s | Not targeted by default |
+
+The default targets are YouTube, Instagram and Facebook, so the ceiling is 90 s. Drop
+`facebook_reels` from `target_platforms` to allow stories up to 3 minutes. The music bed is fetched
+at least as long as the narration plus an 8 s tail; when the library has no such track, a shorter
+one is looped.
+
+## Voice: performed, not read
+
+The `speech` role defaults to **`gpt-realtime-2.1-mini`**, a speech-to-speech conversational model.
+It performs the script like a voice actor instead of reading it. `gpt-4o-mini-tts`, `tts-1` and
+`tts-1-hd` are deprecated and shut down on **2027-01-06**.
+
+Direction is dynamic per video and per line:
+
+- The sound designer (voice director) writes a structured brief: `character`, `affect`, `tone`,
+  `pacing`, `emotional_arc`, `emphasis`, `breath_and_pauses`. It also writes a `delivery` for every
+  beat: `emotion`, `pace` (`slow`, `measured`, `conversational` or `brisk`), up to two `stress`
+  words, and an acting `note`.
+- The assembler writes `beats[].delivery` into the story JSON. Hand-written stories can use it too.
+- `narration.performance()` composes a vendor-neutral prompt from the role, the delivery rules, the
+  voice direction and line-by-line direction. Any `speech` provider receives it as `instructions`.
+- The writer writes for the ear: contractions, short clauses, and punctuation used as breath.
+
+The OpenAI adapter routes by model family:
+
+- `gpt-realtime*` uses the Realtime WebSocket.
+- `gpt-audio*` uses Chat Completions audio.
+- Anything else uses `/audio/speech`.
+
+Conversational models can paraphrase or add a preamble. The adapter therefore adds a "narration
+engine" guard, compares the model's transcript with the script (missing and added words both count),
+and retakes once below 90%. Local alignment (`media.narration_alignment` ≥ 85%) still applies.
+
+| Speech model | Measured cost | Notes |
+|---|---|---|
+| `gpt-realtime-2.1-mini` (default) | ~$0.025 per narrated minute | ~20 audio tokens/s at $20 per 1M |
+| `gpt-audio-1.5` | ~$0.08 per minute | Not deprecated; set `roles.speech.model` |
+| `gpt-4o-mini-tts` | ~$0.015 per minute | Deprecated; flatter delivery |
+
+The `voices.openai` personas map to Realtime voices: `cedar`, `marin`, `ballad`, `verse` and `coral`.
+`nova` is not available on Realtime.
+
+## Quality gates (nothing broken ships)
+
+`shorts/studio/qa.py`. Any failing *block* gate stops delivery.
+
+| Stage | Gate | Default |
+|---|---|---|
+| Script (before any TTS spend) | lint (hook first, end last, one turn, cues spoken, numbers as words) | 0 problems |
+| | words (writer budget enforced by lint; this gate is the publishable range) | derived from platform window |
+| | critic weighted score | ≥ 7.0 |
+| | unsupported claims | 0 |
+| | moderation (`omni-moderation-latest`, free) | not flagged |
+| Media (measured with ffprobe/ffmpeg) | has audio / has video | required |
+| | mean loudness | ≥ −40 dB |
+| | silent share | ≤ 35% |
+| | duration | 15 s – platform ceiling (90 s by default) |
+| | resolution | 1080×1920 |
+| | black frames | ≤ 5% |
+| | narration alignment (script words heard in audio) | ≥ 85% |
+
+Videos that fail QA are moved to `output/rejected/` and get no thumbnail. The base renderer also
+no longer ships silent videos: if narration fails, `python -m shorts` now aborts unless you pass
+`--allow-silent`.
+
+## Observability
+
+Each run writes `build/studio/runs/<run_id>/`:
+
+- `trace.jsonl`: one span per stage and agent call, with duration, cost, tokens, attributes, errors and tracebacks
+- `run.json`: the full manifest (brief, every draft score, final script, edit and sound plans, gates, media report, cost by stage)
+- `report.md`: a readable summary
+
+The same spans are exported to the **OpenAI Traces dashboard** (platform.openai.com/traces),
+grouped by run id, through `OpenAITraceExporter`. Exporters are plugins, and a failing exporter is
+recorded in `export_errors` but never breaks a run. Set `"trace_exporters": []` to stay local only,
+or register your own (Langfuse, OTel, …) with `plugins.register_exporter`.
+
+TTS runs inside the renderer subprocess. The run id and span are passed down through the
+`STUDIO_RUN_ID` / `STUDIO_SPAN` env vars, so subprocess costs are attributed to the `render` stage.
+
+## Unit economics
+
+Every AI call is metered in `build/ai_usage.jsonl` (tagged with `run_id` and `span`) and rolled up
+per span. Guards, cheapest first:
+
+1. Weak topics stop after the showrunner (about $0.003).
+2. Weak scripts stop before TTS or rendering.
+3. A projected render-plus-thumbnail cost is checked against `run_budget_usd` before any audio is generated.
+4. The registry's `daily_budget_usd` (in `ai.json`) caps the whole day.
+
+`stats` reports cost per delivered video, cost per video minute, waste (spend on undelivered runs),
+cost by stage and archetype, the most frequent gate failures, and cost per 1k views once you record
+metrics.
+
+Observed in live runs, November 2026:
+
+| Stage | Cost |
+|---|---|
+| Showrunner | ~$0.003–0.008 |
+| Writer + critic (3 rounds) | ~$0.06–0.07 |
+| Director + sound | ~$0.004 |
+| TTS (`gpt-realtime-2.1-mini`) | ~$0.025 per narrated minute |
+| Thumbnail (medium quality) | ~$0.035 |
+| **Delivered video total** | **~$0.12–0.13** |
+
+## Self-evolution
+
+`python -m shorts.studio evolve` runs three loops:
+
+1. **Selection.** Champion vs challenger per archetype. With `explore_rate` probability a run uses the
+   challenger. Fitness is audience retention when recorded (`avg_view_pct`), otherwise the critic
+   score; QA failures score 0. After ≥3 challenger runs, the challenger is promoted if it beats the
+   champion by 0.3, and retired if it is 0.3 worse or after 10 runs without a clear result.
+2. **Variation.** The evolver agent reads recent evidence (weak rubric criteria, critic issues, gate
+   failures) and proposes 1–4 playbook changes with a hypothesis. Changes are limited to
+   `playbook.MUTABLE` and must pass `playbook.validate`. Anything else is refused and logged.
+3. **Repair.** Recurring gate failures and span errors are clustered into
+   `evolution/proposals/*.md`, with evidence and a hypothesis. The engineer agent then turns them
+   into code (below). Proposals the playbook evolver owns (`script.critic_score`) are skipped.
+
+Every decision is appended to `evolution/journal.jsonl`.
+
+### Code evolution (engineer agent)
+
+`python -m shorts.studio fix evolution/proposals/<name>.md` (or `evolve --code` for all code-owned
+proposals without a validated patch) runs `shorts/studio/engineer.py`:
+
+1. **Investigate.** The engineer gets the proposal, an index of editable files and the files the
+   proposal names. It may ask to read more files (up to 4 per turn) before writing a patch, or
+   decline when the problem is not a code bug.
+2. **Patch, test first.** A patch is exact find/replace edits plus one new
+   `tests/test_evolved_<name>.py` regression test.
+3. **Boundaries** (`code_evolution` in `studio.json`) are enforced in code, not in the prompt:
+   - edits only under `allowed_paths` (default `shorts/`, `storyteller.py`), Python files only
+   - `protected_paths` can never be edited: `qa.py` (delivery gates), `plugins.py` (gate thresholds),
+     `engineer.py` (these rules), `ai.json`, `studio.json`, `.env`
+   - existing tests are read-only, and tests can only be added, so the suite can only grow
+   - limits: `max_files` 6, `max_changed_lines` 250, `max_turns` 4, `max_cost_usd` $0.50 per proposal
+4. **Validate in a sandbox.** The code is copied to a temp directory with API keys removed from the
+   environment. The new test must **fail** on current code (red), then the new test and the
+   **full existing suite** must pass with the fix (green). Failures are fed back to the engineer for
+   another attempt, up to `max_turns`.
+5. **Review.** Results go to `evolution/patches/<id>/`: `README.md` (summary, root cause, risk, cost,
+   attempts, diff), `patch.diff`, `patch.json`, `trace.jsonl`. Your working tree is not touched.
+6. **Apply on request.** `patch apply <id>` only accepts `validated` patches. It refuses if any target
+   file changed since validation, re-runs the full suite in place, and restores the original files
+   if it fails (`rolled_back`).
+
+The test runner is configurable (`code_evolution.test_command`, e.g. pytest), and the engineer runs
+on the `code` AI role (`ai.json`), so neither is tied to a vendor.
+
+## Swapping vendors
+
+The studio code depends only on ports (`shorts/studio/ports.py`) and on the `shorts.ai` role registry.
+
+| Concern | Port | Default adapter | Swap by |
+|---|---|---|---|
+| LLM, TTS, image, moderation, search | `shorts.ai` roles | OpenAI | `ai.json` role → provider/model, or `AI_ROLE_<ROLE>=provider:model` |
+| Agent execution | `AgentRuntime` | `openai_agents` (falls back to `registry`) | `studio.json` `adapters.runtime` |
+| Trend discovery | `TrendSource` | `google_trends` | `adapters.trends` |
+| Rendering | `Renderer` | `shorts_pipeline` (subprocess) | `adapters.renderer` |
+| Media inspection | `MediaProbe` | `ffmpeg` | `adapters.probe` |
+| Audience metrics | `MetricsStore` | `jsonl` | `adapters.metrics` (for example a YouTube Analytics adapter) |
+| Trace export | exporter hooks | `openai` | `trace_exporters` |
+| Voices | personas → voice ids | `voices.openai` | add `voices.<provider>` |
+| Voice direction | `beats[].delivery` + `narration.performance()` | plain-text instructions | any provider that accepts instructions |
+
+To add a vendor, subclass the port, call `plugins.register("<port>", "<name>", Cls)`, and set the name
+in `studio.json` (see `studio.example.json`). `tests/test_studio.py` runs the whole crew on fake
+adapters in exactly this way.
+
+## Configuration
+
+`studio.json` (or `$STUDIO_CONFIG`) overrides the defaults in `shorts/studio/plugins.py`:
+
+- `crew_roles` (which `ai.json` role powers each agent)
+- `run_budget_usd`, `max_revisions`, `min_critic_score`
+- `gates`, `explore_rate`, `thumbnail`
+- `platforms`, `target_platforms`, `duration_headroom_s` (runtime ceiling)
+- paths: `runs_dir`, `memory`, `evolution_dir`, `stories_dir`, `output_dir`
+- `code_evolution`: engineer boundaries, sandbox contents, test command and limits (defaults in
+  `shorts/studio/engineer.py`)

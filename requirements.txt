@@ -1,0 +1,6 @@
+pillow>=11
+faster-whisper>=1.1
+numpy
+# Optional: studio crew runs agents via the OpenAI Agents SDK and exports traces to the
+# platform.openai.com Traces dashboard. Without it the studio falls back to the built-in registry runtime.
+openai-agents>=0.26

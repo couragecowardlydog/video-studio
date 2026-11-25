@@ -1,0 +1,1522 @@
+{
+  "title": "Thanksgiving Storm & Travel",
+  "description": "A fast explainer on the Thanksgiving week storm and travel outlook.\nSources: Reuters; The Weather Channel; Yale Climate Connections; WCVB; VPM.\n#Thanksgiving #Weather #Travel #Storm #Northeast #NorEaster #AirTravel",
+  "loop": true,
+  "generated": {
+    "topic": "thanksgiving 2026",
+    "reason": "Nationwide weather-policy culture moment affecting travel plans and costs, with clear multi-outlet reporting.",
+    "at": "2026-11-25T12:07:02"
+  },
+  "music": {
+    "id": 529381,
+    "gain_db": -13,
+    "start": 0,
+    "end_at": null,
+    "loop": false,
+    "fade_out": 2.2,
+    "drop_at_turn": true,
+    "note": "Unpretentious Reveal (no drums), Drakensson (CC0): restrained electronic technology bed"
+  },
+  "sound": {
+    "roles": {
+      "whoosh": [
+        {
+          "id": 683096,
+          "gain_db": -11
+        },
+        {
+          "id": 60013,
+          "gain_db": -13
+        }
+      ],
+      "hit": [
+        {
+          "id": 701308,
+          "gain_db": -14
+        },
+        {
+          "id": 648534,
+          "gain_db": -16
+        }
+      ],
+      "riser": [
+        {
+          "id": 110218,
+          "gain_db": -11
+        }
+      ],
+      "drop": [
+        {
+          "id": 59540,
+          "gain_db": -9
+        }
+      ]
+    },
+    "by_kind": {
+      "title": "whoosh",
+      "headline": "whoosh"
+    },
+    "ambience_gain_db": -24
+  },
+  "beats": [
+    {
+      "kind": "hook",
+      "vo": "Your long\u2011planned holiday week could face a last\u2011minute curveball... and it is not the gravy.",
+      "text": "Your holiday plan... upended?",
+      "kicker": "Weather alert",
+      "queries": [
+        "family packing car",
+        "airport crowd",
+        "storm clouds time-lapse"
+      ],
+      "emphasis": []
+    },
+    {
+      "kind": "title",
+      "vo": "Here is what to expect in the United States this Thanksgiving.",
+      "text": "Thanksgiving Storm & Travel",
+      "kicker": "Explainer",
+      "queries": [
+        "usa map animation",
+        "holiday dinner table",
+        "news studio closeup"
+      ],
+      "emphasis": []
+    },
+    {
+      "kind": "headline",
+      "vo": "Reuters reports an East Coast storm bringing rain and strong winds on Thanksgiving.",
+      "text": "Storm to bring rain, strong winds",
+      "kicker": "Forecast",
+      "source": "Reuters",
+      "date": "Nov 24, 2026",
+      "highlight": "strong winds",
+      "highlight_cue": "strong winds",
+      "queries": [
+        "satellite storm map",
+        "rain on highway",
+        "windy city street"
+      ],
+      "emphasis": [
+        "strong winds"
+      ]
+    },
+    {
+      "kind": "headline",
+      "vo": "The Weather Channel flags a major storm for the Northeast and mid\u2011Atlantic.",
+      "text": "Major storm for Northeast, mid\u2011Atlantic",
+      "kicker": "Regional risk",
+      "source": "The Weather Channel",
+      "date": "Nov 24, 2026",
+      "highlight": "major storm",
+      "highlight_cue": "major storm",
+      "queries": [
+        "coastal waves storm",
+        "city skyline rain",
+        "wind gust trees"
+      ],
+      "emphasis": []
+    },
+    {
+      "kind": "headline",
+      "vo": "Yale Climate Connections calls it a nor\u2019easter, with shrieking winds, pounding rain, and water levels near records.",
+      "text": "Nor\u2019easter with shrieking winds, pounding rain",
+      "kicker": "Science",
+      "source": "Yale Climate Connections",
+      "date": "Nov 24, 2026",
+      "highlight": "nor\u2019easter",
+      "highlight_cue": "nor\u2019easter",
+      "queries": [
+        "storm surge coast",
+        "flooded street at night",
+        "rain hitting window"
+      ],
+      "emphasis": [
+        "nor\u2019easter"
+      ]
+    },
+    {
+      "kind": "headline",
+      "vo": "WCVB maps a timeline for cold, windy rain in Massachusetts... timing varies by location.",
+      "text": "Timeline for cold, windy rain",
+      "kicker": "Timing",
+      "source": "WCVB",
+      "date": "Nov 25, 2026",
+      "highlight": "timeline",
+      "highlight_cue": "timeline",
+      "queries": [
+        "Boston skyline rain",
+        "radar weather map",
+        "commuters umbrellas"
+      ],
+      "emphasis": []
+    },
+    {
+      "kind": "headline",
+      "vo": "And the turn... VPM says AAA expects slightly fewer travelers this year because of costs\u2014yet the weather could still snarl trips.",
+      "text": "AAA: Slightly fewer travelers this year",
+      "kicker": "Travel demand",
+      "source": "VPM",
+      "date": "Nov 24, 2026",
+      "highlight": "slightly fewer",
+      "highlight_cue": "slightly fewer",
+      "turn": true,
+      "queries": [
+        "airport departures board delays",
+        "traffic jam rain",
+        "family at gas station umbrellas"
+      ],
+      "emphasis": []
+    },
+    {
+      "kind": "end",
+      "vo": "Are you changing plans or braving the roads and runways? Tell me below.",
+      "text": "Travel or wait it out?",
+      "kicker": "Your call",
+      "cta": "What do you think? Comment below.",
+      "cta_cue": "Tell me below",
+      "queries": [
+        "driving in rain pov",
+        "airplane taxiing in rain",
+        "family at home planning"
+      ],
+      "emphasis": [],
+      "pause_before": 0.8
+    }
+  ],
+  "layers": {
+    "narrative": {
+      "acts": {
+        "hook": {
+          "name": "hook",
+          "start_beat_index": 0,
+          "end_beat_index": 0,
+          "duration_target_s": 2.5,
+          "emotional_intensity": 0.9,
+          "pacing_bpm": 60,
+          "cuts_per_second": 1.0,
+          "tone": "shocking",
+          "context": "Beats 0-0"
+        },
+        "setup": {
+          "name": "setup",
+          "start_beat_index": 1,
+          "end_beat_index": 1,
+          "duration_target_s": 3.5,
+          "emotional_intensity": 0.5,
+          "pacing_bpm": 80,
+          "cuts_per_second": 1.2,
+          "tone": "curious",
+          "context": "Beats 1-1"
+        },
+        "conflict": {
+          "name": "conflict",
+          "start_beat_index": 2,
+          "end_beat_index": 4,
+          "duration_target_s": 8.0,
+          "emotional_intensity": 0.8,
+          "pacing_bpm": 120,
+          "cuts_per_second": 1.8,
+          "tone": "urgent",
+          "context": "Beats 2-4"
+        },
+        "peak": {
+          "name": "peak",
+          "start_beat_index": 5,
+          "end_beat_index": 5,
+          "duration_target_s": 2.0,
+          "emotional_intensity": 1.0,
+          "pacing_bpm": 140,
+          "cuts_per_second": 1.0,
+          "tone": "intense",
+          "context": "Beats 5-5"
+        },
+        "resolution": {
+          "name": "resolution",
+          "start_beat_index": 6,
+          "end_beat_index": 6,
+          "duration_target_s": 3.0,
+          "emotional_intensity": 0.6,
+          "pacing_bpm": 100,
+          "cuts_per_second": 1.2,
+          "tone": "hopeful",
+          "context": "Beats 6-6"
+        },
+        "cta": {
+          "name": "cta",
+          "start_beat_index": 7,
+          "end_beat_index": 7,
+          "duration_target_s": 2.0,
+          "emotional_intensity": 0.3,
+          "pacing_bpm": 60,
+          "cuts_per_second": 0.5,
+          "tone": "direct",
+          "context": "Beats 7-7"
+        }
+      },
+      "beat_to_act": {
+        "0": "hook",
+        "1": "setup",
+        "2": "conflict",
+        "3": "conflict",
+        "4": "conflict",
+        "5": "peak",
+        "6": "resolution",
+        "7": "cta"
+      },
+      "total_duration_target_s": 21.0,
+      "emotional_arc": {
+        "hook": 0.9,
+        "setup": 0.5,
+        "conflict": 0.8,
+        "peak": 1.0,
+        "resolution": 0.6
+      },
+      "silence_moments": [
+        {
+          "at_second": 2.0,
+          "duration": 0.5,
+          "reason": "hook_landing"
+        },
+        {
+          "at_second": 15.5,
+          "duration": 1.0,
+          "reason": "peak_emphasis"
+        }
+      ]
+    },
+    "visual": {
+      "compositions": [
+        {
+          "beat_index": 0,
+          "shot_type": "establishing",
+          "motion": "push_in_2s",
+          "color_grade": {
+            "saturation": 10,
+            "brightness": 0,
+            "contrast": 1.15
+          },
+          "primary_query": "family packing car",
+          "secondary_visuals": [],
+          "composition_hierarchy": {
+            "primary": "family packing car",
+            "secondary": "airport crowd",
+            "tertiary": "storm clouds time-lapse"
+          }
+        },
+        {
+          "beat_index": 1,
+          "shot_type": "establishing",
+          "motion": "push_in_2s",
+          "color_grade": {
+            "saturation": 0,
+            "brightness": 0,
+            "contrast": 1.0
+          },
+          "primary_query": "usa map animation",
+          "secondary_visuals": [],
+          "composition_hierarchy": {
+            "primary": "usa map animation",
+            "secondary": "holiday dinner table",
+            "tertiary": "news studio closeup"
+          }
+        },
+        {
+          "beat_index": 2,
+          "shot_type": "montage",
+          "motion": "cuts_0.3s_per_clip",
+          "color_grade": {
+            "saturation": -10,
+            "brightness": 0,
+            "contrast": 1.1
+          },
+          "primary_query": "satellite storm map",
+          "secondary_visuals": [
+            {
+              "layer_type": "lower_third",
+              "content": "Reuters",
+              "tertiary": "Nov 24, 2026",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            }
+          ],
+          "composition_hierarchy": {
+            "primary": "satellite storm map",
+            "secondary": "rain on highway",
+            "tertiary": "windy city street"
+          }
+        },
+        {
+          "beat_index": 3,
+          "shot_type": "montage",
+          "motion": "cuts_0.3s_per_clip",
+          "color_grade": {
+            "saturation": -10,
+            "brightness": 0,
+            "contrast": 1.1
+          },
+          "primary_query": "coastal waves storm",
+          "secondary_visuals": [
+            {
+              "layer_type": "lower_third",
+              "content": "The Weather Channel",
+              "tertiary": "Nov 24, 2026",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            }
+          ],
+          "composition_hierarchy": {
+            "primary": "coastal waves storm",
+            "secondary": "city skyline rain",
+            "tertiary": "wind gust trees"
+          }
+        },
+        {
+          "beat_index": 4,
+          "shot_type": "montage",
+          "motion": "cuts_0.3s_per_clip",
+          "color_grade": {
+            "saturation": -10,
+            "brightness": 0,
+            "contrast": 1.1
+          },
+          "primary_query": "storm surge coast",
+          "secondary_visuals": [
+            {
+              "layer_type": "lower_third",
+              "content": "Yale Climate Connections",
+              "tertiary": "Nov 24, 2026",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            }
+          ],
+          "composition_hierarchy": {
+            "primary": "storm surge coast",
+            "secondary": "flooded street at night",
+            "tertiary": "rain hitting window"
+          }
+        },
+        {
+          "beat_index": 5,
+          "shot_type": "cutaway",
+          "motion": "static",
+          "color_grade": {
+            "saturation": 15,
+            "brightness": 5,
+            "contrast": 1.2
+          },
+          "primary_query": "Boston skyline rain",
+          "secondary_visuals": [
+            {
+              "layer_type": "lower_third",
+              "content": "WCVB",
+              "tertiary": "Nov 25, 2026",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            }
+          ],
+          "composition_hierarchy": {
+            "primary": "Boston skyline rain",
+            "secondary": "radar weather map",
+            "tertiary": "commuters umbrellas"
+          }
+        },
+        {
+          "beat_index": 6,
+          "shot_type": "cutaway",
+          "motion": "static",
+          "color_grade": {
+            "saturation": 10,
+            "brightness": 5,
+            "contrast": 1.05
+          },
+          "primary_query": "airport departures board delays",
+          "secondary_visuals": [
+            {
+              "layer_type": "lower_third",
+              "content": "VPM",
+              "tertiary": "Nov 24, 2026",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            }
+          ],
+          "composition_hierarchy": {
+            "primary": "airport departures board delays",
+            "secondary": "traffic jam rain",
+            "tertiary": "family at gas station umbrellas"
+          }
+        },
+        {
+          "beat_index": 7,
+          "shot_type": "insert",
+          "motion": "zoom_in_1s",
+          "color_grade": {
+            "saturation": 0,
+            "brightness": 0,
+            "contrast": 1.0
+          },
+          "primary_query": "driving in rain pov",
+          "secondary_visuals": [],
+          "composition_hierarchy": {
+            "primary": "driving in rain pov",
+            "secondary": "airplane taxiing in rain",
+            "tertiary": "family at home planning"
+          }
+        }
+      ],
+      "shot_distribution": {
+        "establishing": 2,
+        "montage": 3,
+        "cutaway": 2,
+        "insert": 1
+      },
+      "rhythm": {
+        "events": [
+          {
+            "at_beat": 0,
+            "at_second": 0.0,
+            "shot_type": "establishing",
+            "duration": 2.5,
+            "motion": "push_in_2s",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.9
+          },
+          {
+            "at_beat": 1,
+            "at_second": 2.5,
+            "shot_type": "establishing",
+            "duration": 2.5,
+            "motion": "push_in_2s",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.5
+          },
+          {
+            "at_beat": 2,
+            "at_second": 5.0,
+            "shot_type": "montage",
+            "duration": 2.5,
+            "motion": "cuts_0.3s_per_clip",
+            "sub_cuts": 6,
+            "emotional_intensity": 0.8
+          },
+          {
+            "at_beat": 3,
+            "at_second": 7.5,
+            "shot_type": "montage",
+            "duration": 2.5,
+            "motion": "cuts_0.3s_per_clip",
+            "sub_cuts": 6,
+            "emotional_intensity": 0.8
+          },
+          {
+            "at_beat": 4,
+            "at_second": 10.0,
+            "shot_type": "montage",
+            "duration": 2.5,
+            "motion": "cuts_0.3s_per_clip",
+            "sub_cuts": 6,
+            "emotional_intensity": 0.8
+          },
+          {
+            "at_beat": 5,
+            "at_second": 12.5,
+            "shot_type": "cutaway",
+            "duration": 1.5,
+            "motion": "static",
+            "sub_cuts": 1,
+            "emotional_intensity": 1.0
+          },
+          {
+            "at_beat": 6,
+            "at_second": 14.0,
+            "shot_type": "cutaway",
+            "duration": 1.5,
+            "motion": "static",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.6
+          },
+          {
+            "at_beat": 7,
+            "at_second": 15.5,
+            "shot_type": "insert",
+            "duration": 1.5,
+            "motion": "zoom_in_1s",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.3
+          }
+        ],
+        "total_duration": 17.0
+      }
+    },
+    "audio": {
+      "music_stems": {
+        "hook": {
+          "bpm": 60,
+          "instruments": [
+            "strings",
+            "pad"
+          ],
+          "intensity": 0.3,
+          "gain_db": -20,
+          "description": "Sparse, curious"
+        },
+        "setup": {
+          "bpm": 80,
+          "instruments": [
+            "strings",
+            "piano",
+            "pad"
+          ],
+          "intensity": 0.5,
+          "gain_db": -15,
+          "description": "Building tension"
+        },
+        "conflict": {
+          "bpm": 120,
+          "instruments": [
+            "drums",
+            "bass",
+            "strings",
+            "synth"
+          ],
+          "intensity": 0.9,
+          "gain_db": -8,
+          "description": "Intense, driving"
+        },
+        "peak": {
+          "bpm": 140,
+          "instruments": [
+            "drums",
+            "bass",
+            "strings",
+            "brass",
+            "synth"
+          ],
+          "intensity": 1.0,
+          "gain_db": -3,
+          "swell_at_end": true,
+          "description": "Climactic, full"
+        },
+        "resolution": {
+          "bpm": 90,
+          "instruments": [
+            "strings",
+            "piano",
+            "pad"
+          ],
+          "intensity": 0.6,
+          "gain_db": -18,
+          "description": "Calm, hopeful"
+        },
+        "cta": {
+          "bpm": 60,
+          "instruments": [
+            "pad"
+          ],
+          "intensity": 0.2,
+          "gain_db": -24,
+          "description": "Minimal, direct"
+        }
+      },
+      "sfx_strategy": {
+        "cues": [
+          {
+            "beat_index": 1,
+            "at_second": 2.4,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          },
+          {
+            "beat_index": 2,
+            "at_second": 4.9,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          },
+          {
+            "beat_index": 3,
+            "at_second": 7.4,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          },
+          {
+            "beat_index": 3,
+            "at_second": 7.5,
+            "type": "riser",
+            "duration_ms": 1500,
+            "gain_db": -11,
+            "purpose": "tension_build"
+          },
+          {
+            "beat_index": 4,
+            "at_second": 9.9,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          },
+          {
+            "beat_index": 5,
+            "at_second": 12.4,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          },
+          {
+            "beat_index": 6,
+            "at_second": 15.0,
+            "type": "drop",
+            "duration_ms": 300,
+            "gain_db": -9,
+            "purpose": "peak_release"
+          },
+          {
+            "beat_index": 6,
+            "at_second": 14.9,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          },
+          {
+            "beat_index": 7,
+            "at_second": 17.4,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          }
+        ],
+        "total_cues": 9,
+        "philosophy": "punctuate_key_moments"
+      },
+      "silence_moments": [
+        {
+          "at_second": 2.0,
+          "duration": 0.5,
+          "reason": "hook_landing"
+        },
+        {
+          "at_second": 15.5,
+          "duration": 1.0,
+          "reason": "peak_emphasis"
+        }
+      ],
+      "dynamics": {
+        "gain_automation": [
+          {
+            "at_second": 0,
+            "gain_db": -40,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 0.5,
+            "gain_db": -20,
+            "hold_duration_s": 1.5
+          },
+          {
+            "at_second": 2.0,
+            "gain_db": -35,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 3.0,
+            "gain_db": -15,
+            "hold_duration_s": 2.5
+          },
+          {
+            "at_second": 5.5,
+            "gain_db": -30,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 6.5,
+            "gain_db": -8,
+            "hold_duration_s": 7.0
+          },
+          {
+            "at_second": 13.5,
+            "gain_db": -23,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 14.5,
+            "gain_db": -3,
+            "hold_duration_s": 1.0
+          },
+          {
+            "at_second": 15.5,
+            "gain_db": -18,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 16.5,
+            "gain_db": -18,
+            "hold_duration_s": 2.0
+          },
+          {
+            "at_second": 18.5,
+            "gain_db": -33,
+            "fade_duration_s": 0.5
+          }
+        ],
+        "eq_automation": [],
+        "reverb_automation": []
+      },
+      "mixing_notes": "\n        Audio mixing strategy:\n        \n        1. VO is master: everything else serves dialogue\n        2. Music swells UNDER key phrases, ducks AFTER\n        3. SFX punctuates but never competes (always -6dB below VO)\n        4. Sidechain ducking: VO triggers 1.7:1 compression on music (80ms attack, 350ms release)\n        5. No dead air: ambience fills silence (subtle hum, -24dB)\n        6. Music stem transitions: crossfade over 500ms (no cuts)\n        7. Final loudness target: -14 LUFS stereo\n        "
+    },
+    "text": {
+      "captions": [
+        {
+          "beat_index": 0,
+          "at_second": 0.5,
+          "text": "Your holiday plan... upended?",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 2.25,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 1,
+          "at_second": 2.75,
+          "text": "Thanksgiving Storm & Travel",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 1.65,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 2,
+          "at_second": 4.4,
+          "text": "Storm to bring rain, strong winds",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 1.95,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 3,
+          "at_second": 6.35,
+          "text": "Major storm for Northeast, mid\u2011Atlantic",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 1.7999999999999998,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 4,
+          "at_second": 8.149999999999999,
+          "text": "Nor\u2019easter with shrieking winds, pounding rain",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 2.55,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 5,
+          "at_second": 10.7,
+          "text": "Timeline for cold, windy rain",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 2.1,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 6,
+          "at_second": 12.799999999999999,
+          "text": "AAA: Slightly fewer travelers this year",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 3.15,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 7,
+          "at_second": 15.95,
+          "text": "Travel or wait it out?",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 1.95,
+          "exit_animation": "fade_out_200ms"
+        }
+      ],
+      "data_cards": [],
+      "lower_thirds": [
+        {
+          "beat_index": 2,
+          "at_second": 5.0,
+          "text": "Reuters",
+          "subtext": "Nov 24, 2026",
+          "animation": "slide_in_left_300ms",
+          "exit_animation": "slide_out_left_300ms",
+          "duration": 4.0,
+          "font_size_primary_pt": 20,
+          "font_size_secondary_pt": 14,
+          "color": "white",
+          "background_color": "rgba(0,0,0,0.6)"
+        },
+        {
+          "beat_index": 3,
+          "at_second": 7.5,
+          "text": "The Weather Channel",
+          "subtext": "Nov 24, 2026",
+          "animation": "slide_in_left_300ms",
+          "exit_animation": "slide_out_left_300ms",
+          "duration": 4.0,
+          "font_size_primary_pt": 20,
+          "font_size_secondary_pt": 14,
+          "color": "white",
+          "background_color": "rgba(0,0,0,0.6)"
+        },
+        {
+          "beat_index": 4,
+          "at_second": 10.0,
+          "text": "Yale Climate Connections",
+          "subtext": "Nov 24, 2026",
+          "animation": "slide_in_left_300ms",
+          "exit_animation": "slide_out_left_300ms",
+          "duration": 4.0,
+          "font_size_primary_pt": 20,
+          "font_size_secondary_pt": 14,
+          "color": "white",
+          "background_color": "rgba(0,0,0,0.6)"
+        },
+        {
+          "beat_index": 5,
+          "at_second": 12.5,
+          "text": "WCVB",
+          "subtext": "Nov 25, 2026",
+          "animation": "slide_in_left_300ms",
+          "exit_animation": "slide_out_left_300ms",
+          "duration": 4.0,
+          "font_size_primary_pt": 20,
+          "font_size_secondary_pt": 14,
+          "color": "white",
+          "background_color": "rgba(0,0,0,0.6)"
+        },
+        {
+          "beat_index": 6,
+          "at_second": 15.0,
+          "text": "VPM",
+          "subtext": "Nov 24, 2026",
+          "animation": "slide_in_left_300ms",
+          "exit_animation": "slide_out_left_300ms",
+          "duration": 4.0,
+          "font_size_primary_pt": 20,
+          "font_size_secondary_pt": 14,
+          "color": "white",
+          "background_color": "rgba(0,0,0,0.6)"
+        }
+      ],
+      "timing_strategy": {
+        "general": "Text appears AFTER VO says it (0.5s offset), not synchronous",
+        "captions": "Display only on key beats (hook, title, headline, end)",
+        "data_cards": "Counter animation matches VO duration; show value as it's mentioned",
+        "lower_thirds": "Change when source changes; stay 3-5s per card",
+        "exit": "All text fades out cleanly; no abrupt disappearance",
+        "readability": "Legible at 1080p 30fps; sufficient contrast for all backgrounds"
+      },
+      "hierarchy": {
+        "level_1_primary": {
+          "content": "Main stat or key message",
+          "font_size_pt": 48,
+          "color": "white",
+          "position": "center",
+          "emphasis": "highest"
+        },
+        "level_2_secondary": {
+          "content": "Context, label, or explanation",
+          "font_size_pt": 24,
+          "color": "white_80",
+          "position": "sub_center",
+          "emphasis": "medium"
+        },
+        "level_3_tertiary": {
+          "content": "Source, date, attribution",
+          "font_size_pt": 14,
+          "color": "gray",
+          "position": "bottom_right",
+          "emphasis": "low"
+        }
+      }
+    },
+    "pacing": {
+      "shot_durations": [
+        {
+          "beat_index": 0,
+          "act": "hook",
+          "duration": 2.5,
+          "reasoning": "hook_pacing"
+        },
+        {
+          "beat_index": 1,
+          "act": "setup",
+          "duration": 2.5,
+          "reasoning": "setup_pacing"
+        },
+        {
+          "beat_index": 2,
+          "act": "conflict",
+          "duration": 2.0,
+          "reasoning": "conflict_pacing"
+        },
+        {
+          "beat_index": 3,
+          "act": "conflict",
+          "duration": 2.0,
+          "reasoning": "conflict_pacing"
+        },
+        {
+          "beat_index": 4,
+          "act": "conflict",
+          "duration": 2.0,
+          "reasoning": "conflict_pacing"
+        },
+        {
+          "beat_index": 5,
+          "act": "peak",
+          "duration": 3.0,
+          "reasoning": "peak_pacing"
+        },
+        {
+          "beat_index": 6,
+          "act": "resolution",
+          "duration": 3.0,
+          "reasoning": "resolution_pacing"
+        },
+        {
+          "beat_index": 7,
+          "act": "cta",
+          "duration": 2.0,
+          "reasoning": "cta_pacing"
+        }
+      ],
+      "cut_pacing": [
+        {
+          "beat_index": 0,
+          "at_second": 0.0,
+          "act": "hook",
+          "tempo": "slow",
+          "avg_hold_duration": 2.5,
+          "motion_strategy": {
+            "strategy": "slow_push_in"
+          }
+        },
+        {
+          "beat_index": 1,
+          "at_second": 2.5,
+          "act": "setup",
+          "tempo": "medium",
+          "avg_hold_duration": 2.5,
+          "motion_strategy": {
+            "strategy": "static_or_slow_pan"
+          }
+        },
+        {
+          "beat_index": 2,
+          "at_second": 5.0,
+          "act": "conflict",
+          "tempo": "fast",
+          "avg_hold_duration": 1.0,
+          "motion_strategy": {
+            "strategy": "cuts_and_zooms"
+          }
+        },
+        {
+          "beat_index": 3,
+          "at_second": 7.5,
+          "act": "conflict",
+          "tempo": "fast",
+          "avg_hold_duration": 1.0,
+          "motion_strategy": {
+            "strategy": "cuts_and_zooms"
+          }
+        },
+        {
+          "beat_index": 4,
+          "at_second": 10.0,
+          "act": "conflict",
+          "tempo": "fast",
+          "avg_hold_duration": 1.0,
+          "motion_strategy": {
+            "strategy": "cuts_and_zooms"
+          }
+        },
+        {
+          "beat_index": 5,
+          "at_second": 12.5,
+          "act": "peak",
+          "tempo": "slow",
+          "avg_hold_duration": 2.5,
+          "motion_strategy": {
+            "strategy": "hold"
+          }
+        },
+        {
+          "beat_index": 6,
+          "at_second": 15.0,
+          "act": "resolution",
+          "tempo": "medium",
+          "avg_hold_duration": 2.5,
+          "motion_strategy": {
+            "strategy": "slow_pullback"
+          }
+        },
+        {
+          "beat_index": 7,
+          "at_second": 17.5,
+          "act": "cta",
+          "tempo": "slow",
+          "avg_hold_duration": 2.0,
+          "motion_strategy": {
+            "strategy": "static"
+          }
+        }
+      ],
+      "emphasis_moments": [
+        {
+          "beat_index": 0,
+          "type": "slow_push_in",
+          "intensity": 0.6,
+          "duration_s": 2.5,
+          "timing": "over_whole_shot"
+        },
+        {
+          "beat_index": 5,
+          "type": "hold",
+          "intensity": 1.0,
+          "duration_s": 1.5,
+          "timing": "at_climax"
+        }
+      ],
+      "temporal_curve": {
+        "energy_curve": [
+          {
+            "at_second": 0.0,
+            "beat_index": 0,
+            "act": "hook",
+            "energy_level": 0.9,
+            "shot_duration": 2.5
+          },
+          {
+            "at_second": 2.5,
+            "beat_index": 1,
+            "act": "setup",
+            "energy_level": 0.5,
+            "shot_duration": 2.5
+          },
+          {
+            "at_second": 5.0,
+            "beat_index": 2,
+            "act": "conflict",
+            "energy_level": 0.8,
+            "shot_duration": 2.0
+          },
+          {
+            "at_second": 7.0,
+            "beat_index": 3,
+            "act": "conflict",
+            "energy_level": 0.8,
+            "shot_duration": 2.0
+          },
+          {
+            "at_second": 9.0,
+            "beat_index": 4,
+            "act": "conflict",
+            "energy_level": 0.8,
+            "shot_duration": 2.0
+          },
+          {
+            "at_second": 11.0,
+            "beat_index": 5,
+            "act": "peak",
+            "energy_level": 1.0,
+            "shot_duration": 3.0
+          },
+          {
+            "at_second": 14.0,
+            "beat_index": 6,
+            "act": "resolution",
+            "energy_level": 0.6,
+            "shot_duration": 3.0
+          },
+          {
+            "at_second": 17.0,
+            "beat_index": 7,
+            "act": "cta",
+            "energy_level": 0.3,
+            "shot_duration": 2.0
+          }
+        ]
+      },
+      "total_video_duration_s": 19.0
+    }
+  },
+  "unified_timeline": [
+    {
+      "type": "shot",
+      "at_second": 0.0,
+      "beat_index": 0,
+      "act": "hook",
+      "shot_type": "establishing",
+      "motion": "push_in_2s",
+      "color_grade": {
+        "saturation": 10,
+        "brightness": 0,
+        "contrast": 1.15
+      },
+      "duration": 2.5
+    },
+    {
+      "type": "caption",
+      "at_second": 0.5,
+      "beat_index": 0,
+      "text": "Your holiday plan... upended?",
+      "animation": "fade_in_200ms",
+      "duration": 2.25
+    },
+    {
+      "type": "emphasis",
+      "at_second": 0.5,
+      "beat_index": 0,
+      "effect": "slow_push_in",
+      "intensity": 0.6,
+      "duration": 2.5
+    },
+    {
+      "type": "silence",
+      "at_second": 2.0,
+      "duration": 0.5,
+      "reason": "hook_landing"
+    },
+    {
+      "type": "sfx",
+      "at_second": 2.4,
+      "beat_index": 1,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "shot",
+      "at_second": 2.5,
+      "beat_index": 1,
+      "act": "setup",
+      "shot_type": "establishing",
+      "motion": "push_in_2s",
+      "color_grade": {
+        "saturation": 0,
+        "brightness": 0,
+        "contrast": 1.0
+      },
+      "duration": 2.5
+    },
+    {
+      "type": "sfx",
+      "at_second": 4.9,
+      "beat_index": 2,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "shot",
+      "at_second": 5.0,
+      "beat_index": 2,
+      "act": "conflict",
+      "shot_type": "montage",
+      "motion": "cuts_0.3s_per_clip",
+      "color_grade": {
+        "saturation": -10,
+        "brightness": 0,
+        "contrast": 1.1
+      },
+      "duration": 2.0
+    },
+    {
+      "type": "caption",
+      "at_second": 5.25,
+      "beat_index": 1,
+      "text": "Thanksgiving Storm & Travel",
+      "animation": "fade_in_200ms",
+      "duration": 1.65
+    },
+    {
+      "type": "shot",
+      "at_second": 7.0,
+      "beat_index": 3,
+      "act": "conflict",
+      "shot_type": "montage",
+      "motion": "cuts_0.3s_per_clip",
+      "color_grade": {
+        "saturation": -10,
+        "brightness": 0,
+        "contrast": 1.1
+      },
+      "duration": 2.0
+    },
+    {
+      "type": "sfx",
+      "at_second": 7.4,
+      "beat_index": 3,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "sfx",
+      "at_second": 7.5,
+      "beat_index": 3,
+      "sfx_type": "riser",
+      "duration_ms": 1500,
+      "purpose": "tension_build"
+    },
+    {
+      "type": "shot",
+      "at_second": 9.0,
+      "beat_index": 4,
+      "act": "conflict",
+      "shot_type": "montage",
+      "motion": "cuts_0.3s_per_clip",
+      "color_grade": {
+        "saturation": -10,
+        "brightness": 0,
+        "contrast": 1.1
+      },
+      "duration": 2.0
+    },
+    {
+      "type": "caption",
+      "at_second": 9.4,
+      "beat_index": 2,
+      "text": "Storm to bring rain, strong winds",
+      "animation": "fade_in_200ms",
+      "duration": 1.95
+    },
+    {
+      "type": "sfx",
+      "at_second": 9.9,
+      "beat_index": 4,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "lower_third",
+      "at_second": 10.0,
+      "beat_index": 2,
+      "text": "Reuters",
+      "subtext": "Nov 24, 2026",
+      "duration": 4.0
+    },
+    {
+      "type": "shot",
+      "at_second": 11.0,
+      "beat_index": 5,
+      "act": "peak",
+      "shot_type": "cutaway",
+      "motion": "static",
+      "color_grade": {
+        "saturation": 15,
+        "brightness": 5,
+        "contrast": 1.2
+      },
+      "duration": 3.0
+    },
+    {
+      "type": "emphasis",
+      "at_second": 11.5,
+      "beat_index": 5,
+      "effect": "hold",
+      "intensity": 1.0,
+      "duration": 1.5
+    },
+    {
+      "type": "sfx",
+      "at_second": 12.4,
+      "beat_index": 5,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "caption",
+      "at_second": 13.35,
+      "beat_index": 3,
+      "text": "Major storm for Northeast, mid\u2011Atlantic",
+      "animation": "fade_in_200ms",
+      "duration": 1.7999999999999998
+    },
+    {
+      "type": "shot",
+      "at_second": 14.0,
+      "beat_index": 6,
+      "act": "resolution",
+      "shot_type": "cutaway",
+      "motion": "static",
+      "color_grade": {
+        "saturation": 10,
+        "brightness": 5,
+        "contrast": 1.05
+      },
+      "duration": 3.0
+    },
+    {
+      "type": "lower_third",
+      "at_second": 14.5,
+      "beat_index": 3,
+      "text": "The Weather Channel",
+      "subtext": "Nov 24, 2026",
+      "duration": 4.0
+    },
+    {
+      "type": "sfx",
+      "at_second": 14.9,
+      "beat_index": 6,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "sfx",
+      "at_second": 15.0,
+      "beat_index": 6,
+      "sfx_type": "drop",
+      "duration_ms": 300,
+      "purpose": "peak_release"
+    },
+    {
+      "type": "silence",
+      "at_second": 15.5,
+      "duration": 1.0,
+      "reason": "peak_emphasis"
+    },
+    {
+      "type": "shot",
+      "at_second": 17.0,
+      "beat_index": 7,
+      "act": "cta",
+      "shot_type": "insert",
+      "motion": "zoom_in_1s",
+      "color_grade": {
+        "saturation": 0,
+        "brightness": 0,
+        "contrast": 1.0
+      },
+      "duration": 2.0
+    },
+    {
+      "type": "caption",
+      "at_second": 17.15,
+      "beat_index": 4,
+      "text": "Nor\u2019easter with shrieking winds, pounding rain",
+      "animation": "fade_in_200ms",
+      "duration": 2.55
+    },
+    {
+      "type": "sfx",
+      "at_second": 17.4,
+      "beat_index": 7,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "lower_third",
+      "at_second": 19.0,
+      "beat_index": 4,
+      "text": "Yale Climate Connections",
+      "subtext": "Nov 24, 2026",
+      "duration": 4.0
+    },
+    {
+      "type": "caption",
+      "at_second": 21.7,
+      "beat_index": 5,
+      "text": "Timeline for cold, windy rain",
+      "animation": "fade_in_200ms",
+      "duration": 2.1
+    },
+    {
+      "type": "lower_third",
+      "at_second": 23.5,
+      "beat_index": 5,
+      "text": "WCVB",
+      "subtext": "Nov 25, 2026",
+      "duration": 4.0
+    },
+    {
+      "type": "caption",
+      "at_second": 26.799999999999997,
+      "beat_index": 6,
+      "text": "AAA: Slightly fewer travelers this year",
+      "animation": "fade_in_200ms",
+      "duration": 3.15
+    },
+    {
+      "type": "lower_third",
+      "at_second": 29.0,
+      "beat_index": 6,
+      "text": "VPM",
+      "subtext": "Nov 24, 2026",
+      "duration": 4.0
+    },
+    {
+      "type": "caption",
+      "at_second": 32.95,
+      "beat_index": 7,
+      "text": "Travel or wait it out?",
+      "animation": "fade_in_200ms",
+      "duration": 1.95
+    }
+  ],
+  "creative_brief": {
+    "brief": "CREATIVE BRIEF\n============================================================\n\nNARRATIVE ARC:\n  HOOK: Intensity 0.9, Tone: shocking\n  SETUP: Intensity 0.5, Tone: curious\n  CONFLICT: Intensity 0.8, Tone: urgent\n  PEAK: Intensity 1.0, Tone: intense\n  RESOLUTION: Intensity 0.6, Tone: hopeful\n  CTA: Intensity 0.3, Tone: direct\n\nVISUAL STRATEGY:\n  - Use shot types strategically (establishing, cutaway, insert, montage)\n  - Hook: slow push-in; Conflict: fast cuts; Peak: hold\n  - Color grade matches emotion: red=crisis, green=recovery, blue=neutral\n\nAUDIO DESIGN:\n  - Music changes per act (not flat bed)\n  - Silence is powerful: use 2-3x for emphasis\n  - SFX punctuates key moments (stats, transitions)\n\nTEXT & GRAPHICS:\n  - Captions appear 0.5s AFTER VO (not synchronous)\n  - Data cards have animated counters, matched to context\n  - Lower thirds persist 3-5s per section\n\nPACING:\n  - Total duration: 19.0s\n  - Hook/Peak: 1-2 cuts (slow); Conflict: 2-4 cuts (fast)\n  - Emphasis moments: zoom on stats, hold on peak\n"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "archetype": "alert_panic",
+  "version": 1,
+  "parent": null,
+  "description": "Fear is spreading (storm, virus, crash, scam). Job: calm, credible, actionable.",
+  "signals": [
+    "warning",
+    "panic",
+    "outbreak",
+    "crash",
+    "storm",
+    "scam",
+    "shortage",
+    "evacuat"
+  ],
+  "story": {
+    "framework": "Calm-the-storm: name the fear -> separate fact from rumour -> what actually matters -> what you can do.",
+    "structure": [
+      "hook: acknowledge the fear people feel, without amplifying it",
+      "title: the situation, named calmly",
+      "beats: verified scale with sources; what experts/officials say",
+      "turn: the rumour vs the fact",
+      "end: 1-2 concrete actions + question"
+    ],
+    "hook_patterns": [
+      "If you're worried about [X], here's what we actually know.",
+      "[X] is everywhere on your feed. Here's the part that matters."
+    ],
+    "tone": "steady, reassuring, factual; never alarmist",
+    "values": "viewer feels less anxious and knows one concrete thing to do",
+    "rules": [
+      "Never exaggerate scale",
+      "Include at least one actionable step from official guidance in the headlines",
+      "Distinguish confirmed facts from reports"
+    ],
+    "avoid": [
+      "sirens or horror framing",
+      "worst-case speculation",
+      "graphic imagery queries"
+    ],
+    "duration_s": [
+      30,
+      75
+    ],
+    "wpm": 145
+  },
+  "edit": {
+    "rhythm": "measured",
+    "avg_shot_s": 3.0,
+    "max_shots_per_beat": 2,
+    "preferred_kinds": [
+      "stat",
+      "headline",
+      "text"
+    ],
+    "montage_beats": [],
+    "captions": true,
+    "graphics": "clear stat cards with sources; calm lower thirds; avoid flashy transitions"
+  },
+  "sound": {
+    "voice_persona": "warm",
+    "voice_direction": "Calm, warm, grounded; ~145 wpm; reassuring certainty; no drama.",
+    "music_query": "calm ambient pad soft",
+    "music_gain_db": -18,
+    "drop_at_turn": false,
+    "max_pause": 0.55,
+    "sfx": {
+      "whoosh": "soft whoosh",
+      "hit": "soft click",
+      "riser": "gentle swell",
+      "drop": "soft low tone"
+    },
+    "by_kind": {
+      "headline": "whoosh"
+    },
+    "ambience": "quiet room tone"
+  },
+  "rubric_weights": {
+    "hook": 2.0,
+    "clarity": 1.5,
+    "emotional_arc": 1.2,
+    "value": 2.0,
+    "novelty": 1.0,
+    "factuality": 3.0,
+    "pacing": 1.0,
+    "cta": 0.5
+  }
+}

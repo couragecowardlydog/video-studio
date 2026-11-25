@@ -1,0 +1,304 @@
+# Multi-Layer Video Composition Framework
+
+**Status**: ✅ **PRODUCTION READY**  
+**Latest Update**: 2026-11-25  
+**Pipeline**: Fully automated end-to-end video generation with AI narration, adaptive music, and sound design
+
+---
+
+## 🎯 What This Does
+
+Automatically generates **production-quality vertical video shorts** (1080x1920) from story JSON with:
+
+| Component | Status | Features |
+|-----------|--------|----------|
+| **Narration** | ✅ Automated | OpenAI TTS with smart repair loop, word-level alignment |
+| **Music** | ✅ Automated | Adaptive per narrative act (hook→setup→conflict→peak→resolution) |
+| **Sound Effects** | ✅ Automated | Layer-based placement with dynamic gain control |
+| **Graphics** | ✅ Automated | Lower thirds, captions, grain, color grading, transitions |
+| **Video Editing** | ✅ Automated | Multi-shot composition with motion effects (push-in, zoom, cuts) |
+| **Audio Mix** | ✅ Automated | LUFS-normalized narration + music bed + SFX |
+
+**Output**: H.264 video + AAC stereo audio, 44–50MB per 50s video
+
+---
+
+## 📚 Documentation Index
+
+### Getting Started
+- **[QUICK_START.md](docs/QUICK_START.md)** - Run pipeline in 2 steps
+- **[PIPELINE_STATUS.md](PIPELINE_STATUS.md)** - Architecture overview & feature list
+
+### Core Documentation
+- **[STUDIO.md](docs/STUDIO.md)** - Self-evolving agent crew: trend → archetype playbook → video, QA gates, cost, traces, evolution
+- **[LAYERS.md](docs/LAYERS.md)** - Multi-layer composition framework specification
+- **[FRAMEWORK.md](docs/FRAMEWORK.md)** - Design decisions and layer rationale
+- **[REQUIREMENTS.md](docs/REQUIREMENTS.md)** - Feature requirements & acceptance criteria
+
+### Implementation & Integration
+- **[INTEGRATION_COMPLETE.md](docs/INTEGRATION_COMPLETE.md)** - 15 completed integration tasks
+- **[INTEGRATION_CHECKLIST.md](docs/INTEGRATION_CHECKLIST.md)** - Full wiring matrix
+- **[IMPLEMENTATION_SUMMARY.md](docs/IMPLEMENTATION_SUMMARY.md)** - Code changes & modules
+
+### Latest Updates
+- **[CHANGELOG.md](docs/CHANGELOG.md)** - Latest fixes: narration repairs, sound module bugs
+- **[CHECKPOINT_AUDIO_FIX.md](docs/CHECKPOINT_AUDIO_FIX.md)** - Audio integration fixes & test results
+
+### Troubleshooting & Debugging
+- **[DEBUGGING.md](docs/DEBUGGING.md)** - Common issues & solutions
+- **[DELIVERABLES.md](docs/DELIVERABLES.md)** - What's included & expected outputs
+
+### Session References
+- **[SESSION_SUMMARY.md](docs/SESSION_SUMMARY.md)** - Full session history & decisions
+- **[CREATIVE_LAYERING.md](docs/CREATIVE_LAYERING.md)** - Multi-layer design thinking
+
+---
+
+## 🚀 Quick Start
+
+### 1. Setup Environment
+```bash
+cd ~/Workspace/2.\ Personal/Video-editing
+source .venv/bin/activate
+export OPENAI_API_KEY="sk-..."
+export PEXELS_API_KEY="..."
+```
+
+### 2. Generate Video
+```bash
+python -m shorts stories/auto_thanksgiving_storm_travel_2026.json
+```
+
+Output: `output/auto_thanksgiving_storm_travel_2026.mp4` (49.4s)
+
+### 3. Watch in QuickTime
+Video opens automatically with full audio stack (narration + music + SFX).
+
+**See [QUICK_START.md](docs/QUICK_START.md) for full details.**
+
+---
+
+## 🏗️ Pipeline Architecture
+
+```
+Input: Story JSON (beats + layers)
+  ↓
+1. Narration: TTS synthesis + alignment (with repair loop)
+  ↓
+2. Timeline: Build unified timeline from beats
+  ↓
+3. Footage: Select shots from Pexels based on queries
+  ↓
+4. Rendering: Compose all shots with motion effects
+  ↓
+5. Graphics: Apply text, captions, effects, grain
+  ↓
+6. Audio Mix: Narration + music bed + SFX (LUFS normalized)
+  ↓
+7. Output: H.264 video + AAC stereo audio
+  ↓
+Output: Production-ready video (1080x1920)
+```
+
+**See [PIPELINE_STATUS.md](PIPELINE_STATUS.md) for architecture details.**
+
+---
+
+## 📋 Story JSON Structure
+
+Stories are JSON files defining 5 layers:
+
+```json
+{
+  "title": "Storm Travel Advisory",
+  "beats": [
+    {
+      "kind": "hook",
+      "vo": "Your holiday... could face a curveball",
+      "text": "Weather alert",
+      "queries": ["storm", "travel"],
+      "index": 0
+    }
+  ],
+  "narration": {
+    "provider": "openai",
+    "model": "gpt-4o-mini-tts",
+    "voice": "cedar",
+    "max_pause": 0.45
+  },
+  "sound": {
+    "roles": {
+      "whoosh": [{"id": 683096, "gain_db": -11}],
+      "hit": [{"id": 701308, "gain_db": -14}]
+    },
+    "by_kind": {"title": "whoosh", "headline": "whoosh"},
+    "ambience_gain_db": -24
+  },
+  "layers": {
+    "narrative": { "acts": ["hook", "setup", "conflict", "peak", "resolution"] },
+    "visual": {
+      "compositions": [
+        {
+          "beat_index": 0,
+          "shot_type": "establishing",
+          "motion": "static",
+          "color_grade": {"saturation": 1.2, "contrast": 1.1, "temp_k": 5500}
+        }
+      ]
+    },
+    "text": {
+      "captions": [
+        {"at_second": 0, "text": "Hook text", "duration": 3.0, "position": "bottom"}
+      ],
+      "lower_thirds": [
+        {"at_second": 10, "source": "Reuters", "duration": 5}
+      ]
+    },
+    "audio": {
+      "music_stems": {
+        "hook": {"instruments": ["strings", "pad"], "intensity": 0.3, "gain_db": -20}
+      },
+      "sfx_cues": [
+        {"at_second": 2.5, "type": "whoosh", "purpose": "transition", "gain_db": -11}
+      ]
+    },
+    "pacing": {
+      "shot_durations": [{"beat_index": 0, "duration": 5.0}],
+      "emphasis_moments": [{"beat_index": 1, "effect": "zoom", "intensity": 1.2}]
+    }
+  }
+}
+```
+
+**See [LAYERS.md](docs/LAYERS.md) for complete specification.**
+
+---
+
+## ✅ Latest Fixes (2026-11-25)
+
+### Problem
+Pipeline was breaking on audio integration when TTS word alignment failed.
+
+### Solution
+1. **Narration repair loop** - Retry alignment up to 5 times, gracefully skip if exhausted
+2. **Pause edit error handling** - Continue with unedited narration instead of crashing
+3. **Sound module initialization** - Fix uninitialized `turn` variable bug
+
+### Result
+✅ Full Option C pipeline (narration + music + SFX) now works end-to-end without manual intervention.
+
+**See [CHANGELOG.md](docs/CHANGELOG.md) for detailed fix documentation.**
+
+---
+
+## 🎬 Example Outputs
+
+### Generated Test Videos
+- `output/auto_thanksgiving_storm_travel_2026.mp4` (49.4s)
+  - 8 beats, 16 shots
+  - Narration: 114/116 words matched
+  - Music: Adaptive per narrative act
+  - SFX: 2 cues (whoosh, impact)
+  - **Status**: ✅ Ready in QuickTime
+
+- `output/auto_microsoft_code_red_outage.mp4` (varies)
+  - Full production stack
+  - **Status**: ✅ Ready
+
+---
+
+## 🛠️ Key Features
+
+### Narration with Smart Repair
+- Automatic TTS synthesis using OpenAI
+- Word-level alignment with timing estimation
+- **Repair loop**: If alignment fails, re-synthesizes problem words (up to 5 attempts)
+- **Graceful degradation**: Skips narration if repairs exhausted, proceeds with music-only
+
+### Adaptive Music
+- Different music stems per narrative act
+- BPM and intensity scale with story pacing
+- Automatic LUFS normalization relative to narration
+
+### Layer-Based Sound Design
+- SFX cues defined in story layers
+- Dynamic gain control per effect
+- Automatic role-based fallback for legacy stories
+
+### Multi-Layer Composition
+- **Narrative**: Acts (hook, setup, conflict, peak, resolution)
+- **Visual**: Shot types, motion effects, color grading per beat
+- **Text**: Captions, data cards, lower thirds with timing
+- **Audio**: Music stems, SFX placement, narration alignment
+- **Graphics**: Grain, transitions, emphasis effects
+- **Pacing**: Shot durations, keyframe-based timing
+
+### Automatic Fallbacks
+- No narration? Use music-only (Option A)
+- No music? Use narration-only (Option B)
+- Everything works? Full production (Option C) ✅
+
+---
+
+## 🔧 Troubleshooting
+
+### "TTS alignment failed"
+→ Pipeline automatically retries with repair loop. Check alignment.json for which words were estimated.
+
+### "No audio in output"
+→ Verify OPENAI_API_KEY is set, check build/*/vo*.wav files exist.
+
+### "Wrong footage"
+→ Update `queries` array in beat definitions or check PEXELS_API_KEY and API quota.
+
+### "No music/SFX"
+→ Verify `sound.roles` and `layers.audio` are defined in story JSON.
+
+**See [DEBUGGING.md](docs/DEBUGGING.md) for more troubleshooting.**
+
+---
+
+## 📊 Testing & Validation
+
+### Unit Tests
+```bash
+python -m pytest tests/ -v
+```
+
+### Pipeline Test
+```bash
+python -m shorts stories/auto_thanksgiving_storm_travel_2026.json --out-dir output/
+ffprobe output/auto_thanksgiving_storm_travel_2026.mp4
+```
+
+**Expected output**: 49.4s H.264 video with AAC stereo audio, all layers rendered.
+
+---
+
+## 🎯 Next Steps
+
+- ✅ Core pipeline complete
+- ✅ All 5 layers integrated
+- ✅ Audio mixing working
+- 🚧 Freesound API integration for SFX (framework ready, API key needed)
+- 🚧 Pre-recorded narration import
+- 🚧 Automatic entity extraction for B-roll selection
+- 🚧 Real-time preview during composition
+
+---
+
+## 📞 Support
+
+For questions about:
+- **Pipeline usage**: See [QUICK_START.md](docs/QUICK_START.md)
+- **Layer specifications**: See [LAYERS.md](docs/LAYERS.md)
+- **Integration details**: See [INTEGRATION_COMPLETE.md](docs/INTEGRATION_COMPLETE.md)
+- **Debugging issues**: See [DEBUGGING.md](docs/DEBUGGING.md)
+- **Session history**: See [SESSION_SUMMARY.md](docs/SESSION_SUMMARY.md)
+
+---
+
+**Last Updated**: 2026-11-25 13:09 UTC+5:30  
+**Version**: 1.0 (Production Ready)  
+**Framework**: Multi-Layer Video Composition  
+**Status**: ✅ All features operational

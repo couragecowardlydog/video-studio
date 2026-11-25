@@ -1,0 +1,90 @@
+{
+  "archetype": "breaking_news",
+  "version": 1,
+  "parent": null,
+  "description": "A developing story people need to understand fast.",
+  "signals": [
+    "just announced",
+    "outage",
+    "ruling",
+    "election",
+    "launch",
+    "recall",
+    "resigns"
+  ],
+  "story": {
+    "framework": "Inverted pyramid with a human stake: what happened -> who it hits -> why now -> what next.",
+    "structure": [
+      "hook: the consequence in one concrete image, no topic name yet",
+      "title: the event, named plainly",
+      "2-4 beats of verified facts, each attributed",
+      "turn: the overlooked detail that reframes it",
+      "end: what to watch next + question"
+    ],
+    "hook_patterns": [
+      "Right now, [concrete consequence].",
+      "[Number] people woke up to [change].",
+      "This [ordinary thing] just stopped working."
+    ],
+    "tone": "urgent but composed; precise; zero speculation",
+    "values": "viewer leaves knowing exactly what changed and whether it affects them",
+    "rules": [
+      "Attribute every claim to its outlet",
+      "Say what is NOT known yet",
+      "Dates and numbers only from headlines"
+    ],
+    "avoid": [
+      "speculation framed as fact",
+      "clickbait questions with no payoff",
+      "naming private individuals"
+    ],
+    "duration_s": [
+      30,
+      75
+    ],
+    "wpm": 160
+  },
+  "edit": {
+    "rhythm": "brisk",
+    "avg_shot_s": 2.0,
+    "max_shots_per_beat": 3,
+    "preferred_kinds": [
+      "headline",
+      "stat"
+    ],
+    "montage_beats": [
+      "hook"
+    ],
+    "captions": true,
+    "graphics": "headline cards for each source; stat cards for hard numbers; lower-third kickers with date"
+  },
+  "sound": {
+    "voice_persona": "authoritative",
+    "voice_direction": "Crisp newsroom delivery, ~160 wpm, steady authority, slight urgency on the hook, calmer on facts.",
+    "music_query": "news tension pulse ambient",
+    "music_gain_db": -16,
+    "drop_at_turn": true,
+    "max_pause": 0.4,
+    "sfx": {
+      "whoosh": "fast whoosh transition",
+      "hit": "low impact hit",
+      "riser": "short tension riser",
+      "drop": "sub drop"
+    },
+    "by_kind": {
+      "title": "hit",
+      "headline": "whoosh"
+    },
+    "ambience": "newsroom room tone"
+  },
+  "rubric_weights": {
+    "hook": 2.0,
+    "clarity": 2.0,
+    "emotional_arc": 1.2,
+    "value": 1.5,
+    "novelty": 1.0,
+    "factuality": 2.5,
+    "pacing": 1.0,
+    "cta": 0.5
+  }
+}

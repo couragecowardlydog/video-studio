@@ -1,0 +1,19 @@
+# Secrets
+.env
+.env.*
+
+# Environments and caches
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Generated media and build artefacts (large, reproducible)
+media/
+build/
+output/
+render.log
+*.log
+
+# Local studio config (copy studio.example.json)
+studio.json
