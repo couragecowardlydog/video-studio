@@ -69,7 +69,7 @@ def build_graphics(story, timeline, data):
         if beat_idx < len(timeline):
             lt = LowerThirds(lt_data, timeline[beat_idx]["start"])
             lower_thirds_info.append((lt, lt_data.get("at_second", 0)))
-    
+
     # Store lower thirds info for rendering
     # We'll attach it to graphics for access in render function
     for i, (g, cap) in enumerate(out):
@@ -77,6 +77,18 @@ def build_graphics(story, timeline, data):
         for lt, offset in lower_thirds_info:
             # Map lower thirds to graphics frames
             g._lower_thirds.append(lt)
+
+    host = story.get("host") or {}
+    if host and timeline and out:
+        host_card = LowerThirds({
+            "text": f"{host['name']} | {host['channel']}",
+            "subtext": host["role"],
+            "at_second": 0.8,
+            "duration": 3.8,
+            "animation": "slide_in_left_300ms",
+            "exit_animation": "slide_out_left_300ms",
+        }, timeline[0]["start"])
+        out[0][0]._lower_thirds.append(host_card)
     
     return out, events, lower_thirds_info
 
@@ -110,17 +122,15 @@ def render(video, story, timeline, total, out, build, graphics):
                 bi += 1
             (g, cap), lf = graphics[bi], f - timeline[bi]["start"]
             cst = cap.state(lf / FPS) if cap else None
-            state = (bi, g.frame_state(lf), cst, black_alpha(f, timeline, total, loop))
+            third_states = tuple(lt.state(lf / FPS) for lt in getattr(g, "_lower_thirds", []))
+            state = (bi, g.frame_state(lf), cst, third_states, black_alpha(f, timeline, total, loop))
             if state != last_state:
                 canvas = blank.copy()
                 g.draw(canvas, lf)
                 if cap:
                     cap.draw(canvas, cst)
-                    # Draw lower thirds
-                    if hasattr(g, "_lower_thirds"):
-                        for lt in g._lower_thirds:
-                            lt_state = lt.state(lf / FPS)
-                            lt.draw(canvas, lt_state)
+                for lt, lt_state in zip(getattr(g, "_lower_thirds", []), third_states):
+                    lt.draw(canvas, lt_state)
                 if state[-1] > 0:
                     canvas.alpha_composite(Image.new("RGBA", (W, H), (0, 0, 0, int(255 * state[-1]))))
                 last_state, last_bytes = state, canvas.tobytes()

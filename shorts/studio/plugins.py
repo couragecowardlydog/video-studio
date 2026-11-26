@@ -13,13 +13,15 @@ PORTS = {"trends": ports.TrendSource, "renderer": ports.Renderer, "probe": ports
          "metrics": ports.MetricsStore, "runtime": ports.AgentRuntime}
 
 DEFAULTS = {
+    "channel": "Signal & Story",
     "adapters": {"trends": "google_trends", "renderer": "shorts_pipeline", "probe": "ffmpeg",
                  "metrics": "jsonl", "runtime": "openai_agents"},
     # Extra trace destinations besides the local trace.jsonl (which is always written).
     "trace_exporters": ["openai"],
     # Which shorts.ai role powers each crew member (models + prices per role live in ai.json).
     "crew_roles": {"showrunner": "editorial", "producer": "editorial", "writer": "creative", "critic": "judge",
-                   "director": "craft", "sound": "craft", "evolver": "judge", "engineer": "code"},
+                   "director": "craft", "sound": "craft", "cold_viewer": "fast", "evolver": "judge",
+                   "engineer": "code"},
     # Vendor-neutral voice personas -> voice ids of the configured speech provider.
     "voices": {"openai": {"authoritative": "cedar", "warm": "marin", "storyteller": "ballad",
                           "energetic": "verse", "playful": "coral"}},

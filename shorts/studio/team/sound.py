@@ -25,11 +25,13 @@ class SoundDesigner(Member):
                    drop_at_turn=B, max_pause=N, sfx=obj(**{r: S for r in SFX_ROLES}),
                    by_kind=obj(**{k: role_or_none for k in SFX_KINDS}))
 
-    def instructions(self, playbook=None, **_):
+    def instructions(self, playbook=None, host=None, **_):
         snd = playbook["sound"]
         return f"""You are a sound designer and voice director for short-form documentaries.
 Archetype: {playbook['archetype']}. Starting point from the playbook (adapt it to THIS script):
 {json.dumps(snd, indent=1)}
+Recurring host: {json.dumps(host or {})}. Keep their voice persona consistent across every episode;
+adapt energy to the subject without turning the host into a generic announcer.
 You direct a voice actor, not a text-to-speech engine. Flat, evenly paced, "announcer" reading is the
 failure to avoid: a great narrator sounds like one person talking to one viewer, with real thought and
 feeling behind each line, changing energy as the story turns.
@@ -48,11 +50,11 @@ feeling behind each line, changing energy as the story turns.
 - sfx: one 1-3 keyword search per role (whoosh, hit, riser, drop) matching the tone.
 - by_kind: which sfx role plays when a beat of that kind appears ("none" for silence). Restraint beats noise."""
 
-    def run(self, tracer, playbook, beats, brief):
-        personas = sorted(voices())
+    def run(self, tracer, playbook, beats, brief, host=None):
+        personas = [host["voice_persona"]] if host else sorted(voices())
         prompt = json.dumps({"brief": brief, "script": [{"kind": b["kind"], "vo": b["vo"], "turn": b.get("turn", False)}
-                                                        for b in beats]}, indent=1)
-        return self.ask(tracer, prompt, playbook=playbook, personas=personas)
+                                                        for b in beats], "host": host}, indent=1)
+        return self.ask(tracer, prompt, playbook=playbook, personas=personas, host=host)
 
 
 def voices():
@@ -89,11 +91,13 @@ def clean_delivery(delivery, beats):
     return out
 
 
-def clamp(plan, playbook, beats=()):
+def clamp(plan, playbook, beats=(), host=None):
     snd = playbook["sound"]
     v = voices()
     plan = dict(plan)
-    if plan.get("voice_persona") not in v:
+    if host:
+        plan["voice_persona"] = host["voice_persona"]
+    elif plan.get("voice_persona") not in v:
         plan["voice_persona"] = snd["voice_persona"] if snd["voice_persona"] in v else next(iter(v), "")
     plan["music_gain_db"] = max(-24.0, min(-8.0, float(plan.get("music_gain_db", snd["music_gain_db"]))))
     plan["max_pause"] = max(0.2, min(1.0, float(plan.get("max_pause", snd["max_pause"]))))

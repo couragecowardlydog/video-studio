@@ -16,7 +16,7 @@ def gate(name, ok, value=None, threshold=None, severity="block", detail=""):
             "detail": detail}
 
 
-def script_gates(draft, review, playbook, min_score, word_range=None, arbitration_band=0.0):
+def script_gates(draft, review, playbook, min_score, word_range=None, arbitration_band=0.0, cold_viewer=None):
     problems = lint(draft.get("beats", []), word_range or length.word_range(playbook))
     n = words(draft.get("beats", []))
     lo, hi = length.gate_word_range()
@@ -28,6 +28,10 @@ def script_gates(draft, review, playbook, min_score, word_range=None, arbitratio
              detail="; ".join(i["problem"] for i in blockers(review))[:300]),
         gate("script.factuality", not review.get("unsupported_claims"), len(review.get("unsupported_claims", [])), 0,
              detail="; ".join(review.get("unsupported_claims", [])[:3])),
+        gate("script.cold_viewer",
+             cold_viewer_passes(cold_viewer),
+             (cold_viewer or {}).get("retell"), "plain retell + clear hook + resolved ending",
+             detail=(cold_viewer or {}).get("confusion", "cold-viewer check missing")[:300]),
     ]
     try:
         m = ai.moderator().moderate(full_text(draft))
@@ -37,6 +41,11 @@ def script_gates(draft, review, playbook, min_score, word_range=None, arbitratio
     except ai.AIError as e:
         out.append(gate("script.moderation", False, "error", None, severity="warn", detail=str(e)[:200]))
     return out
+
+
+def cold_viewer_passes(result):
+    return bool(result and result.get("understood") and result.get("retell") and result.get("opening_promise")
+                and result.get("ending_payoff") and not result.get("confusion"))
 
 
 def _critic_gate(review, min_score, band):

@@ -34,6 +34,14 @@ def write_report(m, run_dir):
                 a = room["arbitration"]
                 lines.append(f"- producer: **{a['decision']}** - {a['reason']} (impact: {a.get('expected_impact', '')})")
         lines.append("")
+    if m.get("host"):
+        host = m["host"]
+        lines += ["## Host", "", f"**{host['name']}** — {host['role']} for {host['channel']}  ",
+                  f"Cold-viewer retell: {(m.get('cold_viewer') or {}).get('retell', 'not available')}", ""]
+    if m.get("research"):
+        lines += ["## Research", "", m["research"].get("answer", "")]
+        lines += [f"- [{s['title']}]({s['url']})" for s in m["research"].get("sources", [])]
+        lines.append("")
     if m.get("gates"):
         lines += ["## Gates", "", "| gate | result | value | threshold |", "|---|---|---|---|"]
         lines += [f"| {g['gate']} | {'PASS' if g['ok'] else ('FAIL' if g['severity'] == 'block' else 'warn')} | "

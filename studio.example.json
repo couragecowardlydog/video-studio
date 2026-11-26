@@ -1,10 +1,12 @@
 {
   "_comment": "Copy to studio.json (or point $STUDIO_CONFIG at it). Only keys you set override the defaults in shorts/studio/plugins.py.",
+  "channel": "Signal & Story",
   "adapters": {"trends": "google_trends", "renderer": "shorts_pipeline", "probe": "ffmpeg", "metrics": "jsonl",
                "runtime": "openai_agents"},
   "trace_exporters": ["openai"],
   "crew_roles": {"showrunner": "editorial", "producer": "editorial", "writer": "creative", "critic": "judge",
-                 "director": "craft", "sound": "craft", "evolver": "judge", "engineer": "code"},
+                 "director": "craft", "sound": "craft", "cold_viewer": "fast",
+                 "evolver": "judge", "engineer": "code"},
   "target_platforms": ["youtube_shorts", "instagram_reels", "facebook_reels"],
   "platforms": {"youtube_shorts": {"min_s": 1, "max_s": 180}, "instagram_reels": {"min_s": 3, "max_s": 180},
                 "facebook_reels": {"min_s": 3, "max_s": 90}, "tiktok": {"min_s": 3, "max_s": 600}},

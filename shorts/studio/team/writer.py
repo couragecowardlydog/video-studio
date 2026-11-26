@@ -20,8 +20,8 @@ CRAFT = """Field rules (the renderer depends on them):
   label explains it; source = outlet.
 - headline beats: source = outlet, date = "Mon D, YYYY", text = paraphrased headline,
   highlight = 1-3 words of text, highlight_cue = exact words from vo.
-- end beat: cta = "What do you think? Comment below.", cta_cue = "Tell me below", and the vo ends with
-  the exact phrase "Tell me below".
+- end beat: answer the opening question or pay off its promise, state the viewer's takeaway, then ask
+  one specific question worth answering. Never use a generic "like, follow, comment below" sign-off.
 - emphasis: 0-2 short phrases copied exactly from vo (they get a visual punch-in).
 - queries: 2-3 concrete stock-footage searches per beat in Pexels vocabulary; no brand or people names.
 - Unused fields: "" / false / []. Exactly one beat has turn=true. First beat hook, last beat end.
@@ -37,7 +37,7 @@ class Writer(Member):
     def schema(self, **_):
         return SCRIPT
 
-    def instructions(self, playbook=None, seconds=None, word_range=None, **_):
+    def instructions(self, playbook=None, seconds=None, word_range=None, host=None, research=None, **_):
         s = playbook["story"]
         seconds = seconds or length.target(playbook)
         word_range = word_range or length.word_range(playbook, seconds)
@@ -50,25 +50,39 @@ Tone: {s['tone']}
 Viewer value: {s['values']}
 Rules: {json.dumps(s['rules'])}
 Avoid: {json.dumps(s['avoid'])}
+Host: {json.dumps(host or {})}
+The host is a fictional studio presenter, not a real journalist or witness. Keep their distinctive point
+of view and warmth, but never invent first-hand experience, quote them as having been present, or waste
+the hook on "Hi, I'm...". Their on-screen name card identifies them. Use the host's natural voice throughout.
+Source-backed research (the only allowed factual basis):
+{json.dumps(research or {}, ensure_ascii=False, indent=1)}
 Length: about {seconds} seconds of narration = {word_range[0]}-{word_range[1]} spoken words in total
 (spoken at ~{length.wpm(playbook)} wpm). The story sets the length; use the time for substance, never padding.
-Use ONLY facts in the supplied headlines and attribute them. Never invent numbers, quotes or dates.
-Every beat must earn the next one: open loops, pay them off, land the turn, end on a real question.
+Use ONLY facts in the research and supplied headlines; attribute them naturally. Never invent numbers,
+quotes, dates, stakes, or a person's thoughts. If research cannot support the chosen angle, change it.
+Write a complete story a stranger can understand without seeing the headlines:
+1. Hook: say what happened and why it matters in the first sentence; open a clear question, not a riddle.
+2. Context: explain the essential background in plain language.
+3. Evidence: give the strongest verified fact, with enough context to understand it.
+4. Turn: reveal the consequence, tension, or surprising implication (only if sources support it).
+5. Ending: answer the hook's question, state the takeaway, and ask one specific, human question.
+Every beat must earn the next. Prefer concrete nouns and short sentences; explain jargon immediately.
+Do not narrate a list of headlines. A cold viewer must be able to retell what happened and what it means.
 {CRAFT}"""
 
-    def run(self, tracer, playbook, brief, headlines, seconds=None, word_range=None):
+    def run(self, tracer, playbook, brief, headlines, seconds=None, word_range=None, host=None, research=None):
         return self.ask(tracer, json.dumps({"brief": brief, "headlines": headlines}, indent=1), playbook=playbook,
-                        seconds=seconds, word_range=word_range)
+                        seconds=seconds, word_range=word_range, host=host, research=research)
 
 
 REVISION = """You are now in the edit room with your editor. Answer EVERY note by id:
 - "accept": fix it in the script.
 - "push_back": keep your version and give a concrete reason the editor can rule on - e.g. the fix needs
-  a fact not in the headlines, drops a required attribution, or breaks a beat that works. Never push
+  a fact not in the supplied research, drops a required attribution, or breaks a beat that works. Never push
   back on lint or unsupported-claim notes; those are hard failures.
 Revise surgically: change only the beats the accepted notes touch and keep the strongest moment.
 If a note says the angle is a headline summary, you may sharpen the brief's angle - only with facts in
-the headlines. Return the angle you used."""
+the supplied research or headlines. Return the angle you used."""
 
 
 class Rewrite(Writer):
@@ -82,7 +96,9 @@ class Rewrite(Writer):
     def instructions(self, **ctx):
         return f"{super().instructions(**ctx)}\n\n{REVISION}"
 
-    def run(self, tracer, playbook, brief, headlines, draft, notes, seconds=None, word_range=None):
-        payload = {"brief": brief, "headlines": headlines, "your_draft": draft, "editor_notes": notes}
+    def run(self, tracer, playbook, brief, headlines, draft, notes, seconds=None, word_range=None,
+            host=None, research=None):
+        payload = {"brief": brief, "headlines": headlines, "research": research, "host": host,
+                   "your_draft": draft, "editor_notes": notes}
         return self.ask(tracer, json.dumps(payload, indent=1), playbook=playbook, seconds=seconds,
-                        word_range=word_range)
+                        word_range=word_range, host=host, research=research)

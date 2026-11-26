@@ -5,10 +5,11 @@ agents. Each trend type gets its own storytelling, editing and sound playbook. E
 (quality gates, cost, traces), and the crew improves its own playbooks over time.
 
 ```
-trend ─► Showrunner ─► Writers' room ─► Director ─► Sound designer ─► Assembler ─► Renderer ─► QA gates ─► Thumbnail
-          (archetype,   writer ⇄ critic     (edit plan)  (voice/music/sfx)  (story JSON)  (existing    (measured)   (image model)
-           angle)       ≤2 rounds, producer                                               pipeline)
-                        breaks deadlocks
+trend ─► Showrunner ─► Researcher ─► Writers' room ─► Cold viewer ─► Director ─► Sound designer ─► Assembler ─► Renderer
+          (archetype,    (cited facts)  writer ⇄ critic   (retell,       (edit plan) (host voice/    (story JSON) (existing
+           host, angle)                 ≤2 rounds, producer hook/payoff)               music/sfx)                 pipeline)
+                                       breaks deadlocks
+                                      one bounded repair
 ```
 
 ## Commands
@@ -120,8 +121,8 @@ rewrites. The protocol, not the agents, decides how long they talk:
    plus the single change that would make it ship.
 3. **Respond:** the writer answers every note. It either accepts the note and fixes the script
    surgically, or pushes back with a reason (for example, the fix needs a fact that isn't in the
-   headlines, or would drop an attribution). It may sharpen the angle using only facts from the
-   headlines. It always revises the best draft so far.
+   supplied research, or would drop an attribution). It may sharpen the angle using only facts from
+   supplied research and headlines. It always revises the best draft so far.
 4. **Rule:** the critic sees its previous review and the responses. It concedes or holds each
    push-back, then re-scores starting from its previous scores, so scores move because the draft
    changed rather than because of sampling noise.
@@ -173,6 +174,7 @@ defaults, measured on live runs in November 2026 (prices per 1M input/output tok
 | `smart` | `gpt-6.2-sol` medium | legacy `python -m shorts --auto` | Replaces `gpt-5`. |
 | `speech` | `gpt-realtime-2.1-mini` | narration | See "Voice" above. |
 | `image` | `gpt-image-2.6-flare` medium | thumbnail | ~$0.035 per thumbnail. |
+| `cold_viewer` | `gpt-6-luna` low | comprehension QA | Reads only the spoken script and must retell it before any render spend. |
 | `embed`, `moderation` | `text-embedding-3-small`, `omni-moderation-latest` | memory, script gate | Cheapest that work; moderation is free. |
 
 `gpt-5` and `gpt-5-mini` shut down on 2026-12-11; nothing uses them any more.
@@ -201,6 +203,7 @@ work, OpenAI's background requests are 30–40% cheaper.
 | | words (writer budget enforced by lint; this gate is the publishable range) | derived from platform window |
 | | critic weighted score | ≥ 7.0, or ≥ 6.25 if the producer ruled "ship" on a clean near miss |
 | | unsupported claims | 0 |
+| | cold viewer (script-only retell, clear opening, ending payoff) | all required |
 | | critic blocker notes (factual, legal, comprehension) | 0 |
 | | moderation (`omni-moderation-latest`, free) | not flagged |
 | Media (measured with ffprobe/ffmpeg) | has audio / has video | required |
@@ -240,6 +243,39 @@ The director also writes 2–4 word, subject-first queries now, and never films 
 In a test on 12 real shots, the pick's average fit was 3.7/10 with title matching and 8.2/10 with
 short queries plus the judge. A live re-render of the Black Friday story judged 15 shots for $0.007
 (mean fit 7.9, lowest 6).
+
+## Hosts and story quality
+
+The studio brand defaults to **Signal & Story**. A stable fictional correspondent is assigned by
+story archetype: Maya Chen (news/explainers), Leo Brooks (sport), Nina Reyes (culture/entertainment),
+and Amara Okafor (people/wonder). Each maps to a configured speech-provider voice persona, so voice
+IDs can be changed without changing the host. A small name/role card appears after the cold open; it
+does not interrupt the first line with a generic introduction. The host gives the script a consistent
+point of view, but is a fictional studio presenter, not a real journalist or witness; it may not
+claim to have witnessed events or invent personal experiences.
+
+The story is no longer written from headlines alone. After the showrunner chooses an angle, a bounded
+research step uses the configured web-search role to gather cited context. The writer and critic see
+the answer and its source URLs; those links are included in the published description. If research
+returns no citations, the run stops before script generation.
+
+After the writer/critic room, a separate cold-viewer agent sees only the spoken lines. It must return a
+plain-language retelling, identify the opening promise and its ending payoff, and report no confusion.
+If it finds a gap (or script lint fails), the writer gets one bounded repair turn and the script is
+checked again; otherwise `script.cold_viewer` blocks before TTS/render spend. The writer must open with
+the event and stakes, explain context, give evidence, land a supported turn, then close with a takeaway
+and a specific question—no generic “comment below”.
+
+This is a testable starting point, not a promise of reach. YouTube recommends reading the Shorts
+“viewed vs. swiped away” and audience-retention reports; compare host/archetype performance using those
+native analytics, average view duration, shares and meaningful comments. Keep the brand consistent,
+then use measured performance—not assumptions about names or personas—to evolve the lineup.
+
+Research basis:
+- [YouTube: Five tips to master Shorts](https://blog.youtube/creator-and-artist-stories/five-tips-to-master-shorts/) emphasizes authentic perspective and listening to audience signals; it cautions against an obviously performed persona.
+- [YouTube Shorts analytics](https://support.google.com/youtube/answer/12942217) surfaces viewed-versus-swiped-away and other Shorts metrics; [audience retention](https://support.google.com/youtube/answer/9314415) shows where viewers start and stop watching.
+- [Meta: Rewarding original creators on Facebook](https://about.fb.com/news/2026/03/rewarding-original-creators-on-facebook/) says Reels that merely narrate existing content without meaningful analysis may be deprioritized. A source-backed host needs to add explanation, not just read headlines over stock video.
+- [Meta: AI-generated content labels](https://about.fb.com/news/2024/04/metas-approach-to-labeling-ai-generated-content-and-manipulated-media/) says Meta may label AI-generated video/audio when it detects shared signals or a creator discloses it. [YouTube's disclosure guidance](https://support.google.com/youtube/answer/14328491) requires disclosure for realistic AI-generated or meaningfully altered content. Check each platform's current upload flow; fictional host names are not evidence of a real human presenter.
 
 ## Observability
 

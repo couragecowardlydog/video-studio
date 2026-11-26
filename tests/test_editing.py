@@ -5,7 +5,7 @@ from unittest.mock import patch
 
 import numpy as np
 
-from shorts import narration, sound, timeline
+from shorts import compose, narration, sound, timeline
 from shorts.graphics.cards import BeatGraphics
 from shorts.graphics.captions import Captions
 
@@ -209,3 +209,15 @@ class FootageSelectionTests(unittest.TestCase):
         self.assertEqual(shot["clip"], "coach-interior.mp4")
         self.assertEqual((shot["fit"], shot["judged"]), (9, "vision"))
         self.assertNotIn("lemon-slices-bus-window", downloaded)
+
+
+class HostCardTests(unittest.TestCase):
+    def test_host_card_is_attached_even_when_the_beat_has_no_captions(self):
+        story = {"beats": [{"kind": "text", "captions": False, "kicker": ""}],
+                 "layers": {"text": {"lower_thirds": []}},
+                 "host": {"name": "Maya Chen", "channel": "Signal & Story", "role": "News & explainers"}}
+        timeline = [{"start": 0, "frames": 60, "tokens": []}]
+        graphics, _, _ = compose.build_graphics(story, timeline, None)
+        self.assertEqual(len(graphics[0][0]._lower_thirds), 1)
+        self.assertEqual(graphics[0][0]._lower_thirds[0].text, "Maya Chen | Signal & Story")
+        self.assertEqual(graphics[0][0]._lower_thirds[0].subtext, "News & explainers")

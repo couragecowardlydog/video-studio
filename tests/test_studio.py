@@ -9,7 +9,7 @@ import tempfile
 import unittest
 
 from shorts import ai, telemetry
-from shorts.studio import crew, economics, engineer, evolve, length, memory, playbook, plugins, qa
+from shorts.studio import crew, economics, engineer, evolve, hosts, length, memory, playbook, plugins, qa
 from shorts.studio.ports import MediaProbe, MediaReport, Renderer, RenderResult, Trend, TrendSource
 from shorts.studio.team import director
 
@@ -42,6 +42,9 @@ def answers():
         "script": copy.deepcopy(SCRIPT),
         "review": {"scores": dict(GOOD_SCORES), "issues": [], "rulings": [], "unsupported_claims": [],
                    "strongest_moment": "turn", "ship_condition": "", "summary": "solid"},
+        "cold_viewer": {"understood": True, "retell": "A sodium battery could make electric cars cheaper.",
+                        "opening_promise": "Why salt could matter for cars", "ending_payoff": "Explains the price impact",
+                        "confusion": ""},
         "revision": {"responses": [{"id": "n1", "decision": "accept", "reason": ""}], "angle": "salt vs lithium",
                      "script": copy.deepcopy(SCRIPT)},
         "ruling": {"decision": "ship", "reason": "clear value; open notes are polish", "expected_impact": "knows why"},
@@ -89,6 +92,11 @@ class FakeAI(ai.Provider):
 
     def moderate(self, model, text):
         return ai.ModerationResult(flagged=False, categories=[])
+
+    def search(self, model, query, **kwargs):
+        return ai.SearchResult(answer="Sodium batteries use sodium instead of lithium; researchers report lower-cost materials.",
+                               sources=[ai.Source("https://example.test/battery", "Battery research")],
+                               queries=["sodium battery cost"], usage=ai.Usage(input_tokens=100, search_calls=1))
 
 
 class FakeTrends(TrendSource):
@@ -157,7 +165,9 @@ class StudioTestBase(unittest.TestCase):
         cfg = {"adapters": {"trends": "fake", "renderer": "fake", "probe": "fake", "runtime": "registry",
                             "metrics": "jsonl"},
                "trace_exporters": [], "options": {"jsonl": {"path": t("metrics.jsonl")}},
-               "voices": {"fake": {"warm": "v-warm", "authoritative": "v-auth"}},
+               "voices": {"fake": {"warm": "v-warm", "authoritative": "v-auth",
+                                     "energetic": "v-energy", "playful": "v-play",
+                                     "storyteller": "v-story"}},
                "runs_dir": t("runs"), "memory": t("memory.jsonl"), "evolution_dir": t("evolution"), "explore_rate": 0.0}
         plugins.configure({**cfg, **over})
 
@@ -171,6 +181,13 @@ class StudioTestBase(unittest.TestCase):
 
 
 class CrewRunTest(StudioTestBase):
+    def test_each_content_vertical_has_a_stable_host_and_voice(self):
+        self.assertEqual(hosts.for_playbook("sport")["name"], "Leo Brooks")
+        self.assertEqual(hosts.for_playbook("sport")["voice_id"], "v-energy")
+        self.assertEqual(hosts.for_playbook("entertainment")["name"], "Nina Reyes")
+        self.assertEqual(hosts.for_playbook("awe_wonder")["name"], "Amara Okafor")
+        self.assertEqual(hosts.for_playbook("breaking_news")["name"], "Maya Chen")
+
     def test_delivered_run_is_traced_costed_and_renderer_valid(self):
         m = self.run_crew()
         self.assertEqual(m["status"], "delivered", m.get("reason"))
@@ -185,6 +202,11 @@ class CrewRunTest(StudioTestBase):
         self.assertNotIn("hit", story["sound"]["roles"])            # empty sfx query dropped
         self.assertEqual(story["music"]["query"], "curious pulse light synths")  # library-searchable
         self.assertEqual(story["generated"]["archetype"], "explainer")
+        self.assertEqual(story["host"]["name"], "Maya Chen")
+        self.assertEqual(story["host"]["channel"], "Signal & Story")
+        self.assertIn("Battery research: https://example.test/battery", story["description"])
+        self.assertEqual(m["cold_viewer"]["understood"], True)
+        self.assertTrue(any(s["name"] == "stage.research" for s in telemetry.load_trace(memory.run_dir(m["run_id"]))))
         self.assertTrue(os.path.exists(m["thumbnail"]))
         # 6 agent calls x $0.002 + $0.011 TTS from the renderer subprocess ledger + thumbnail
         self.assertAlmostEqual(m["cost_by_stage"]["render"], 0.011)
@@ -212,6 +234,28 @@ class CrewRunTest(StudioTestBase):
         self.assertNotIn("image", FakeAI.calls)
         listed = memory.folders()[0]
         self.assertEqual((listed["run_id"], listed["status"], listed["video"]), (m["run_id"], "failed_qa", m["video"]))
+
+    def test_cold_viewer_confusion_stops_render_before_tts(self):
+        FakeAI.answers["cold_viewer"] = {"understood": False, "retell": "Two unrelated headlines.",
+                                          "opening_promise": "No clear topic", "ending_payoff": "",
+                                          "confusion": "The viewer cannot tell what happened or why it matters."}
+        m = self.run_crew()
+        self.assertEqual(m["status"], "rejected_script")
+        self.assertIn("script.cold_viewer", [g["gate"] for g in qa.failures(m["gates"])])
+        self.assertEqual(FakeRenderer.calls, 0)
+
+    def test_one_bounded_quality_repair_can_clear_a_cold_viewer_failure(self):
+        fail = {"understood": False, "retell": "Two unrelated claims.", "opening_promise": "",
+                "ending_payoff": "", "confusion": "The hook does not identify the subject."}
+        pass_check = {"understood": True, "retell": "The story explains how salt batteries could lower car costs.",
+                      "opening_promise": "Why salt matters for electric cars",
+                      "ending_payoff": "Explains the price impact", "confusion": ""}
+        FakeAI.answers["cold_viewer"] = [fail, pass_check]
+        m = self.run_crew()
+        self.assertEqual(m["status"], "delivered", m.get("reason"))
+        self.assertTrue(any(g["name"] == "stage.script_repair"
+                            for g in telemetry.load_trace(memory.run_dir(m["run_id"]))))
+        self.assertEqual(m["cold_viewer"], pass_check)
 
     def test_off_topic_footage_is_delivered_but_remembered_for_the_director(self):
         shot = lambda q, fit, why: {"clip": f"{q}.mp4", "query": q, "fit": fit, "why": why, "judged": "vision"}

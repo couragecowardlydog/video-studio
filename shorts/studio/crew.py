@@ -14,10 +14,12 @@ import re
 
 from .. import ai, runs, telemetry
 from ..core import ROOT
-from . import length, memory, negotiation, playbook, plugins, qa
+from . import hosts, length, memory, negotiation, playbook, plugins, qa
 from .team import assembler, director as director_mod, sound as sound_mod
 from .team.designer import design
 from .team.director import Director
+from .team.cold_viewer import ColdViewer
+from .team.researcher import Researcher
 from .team.script import words
 from .team.showrunner import Showrunner
 from .team.sound import SoundDesigner
@@ -88,14 +90,14 @@ def _stages(tracer, m, topic, archetype, render, region, rng, log):
     cfg = plugins.config()
     catalog = playbook.catalog()
 
-    log("1/8 Scout: trends + coverage")
+    log("1/9 Scout: trends + coverage")
     with tracer.span("stage.scout", region=region) as s:
         candidates, by_id = _candidates(topic, region, 8)
         s.set(candidates=len(candidates), headlines=len(by_id))
     if not by_id:
         raise RunAborted("no_topic", "no headlines found")
 
-    log("2/8 Showrunner: pick + frame the story")
+    log("2/9 Showrunner: pick + frame the story")
     with tracer.span("stage.showrunner") as s:
         brief = Showrunner().run(tracer, candidates, catalog, memory.recent_topics())
         if archetype:
@@ -113,7 +115,10 @@ def _stages(tracer, m, topic, archetype, render, region, rng, log):
     m["headlines"] = headlines
 
     pb, slot = playbook.select(brief["archetype"], rng)
+    host = hosts.for_playbook(brief["archetype"])
+    m["host"] = host
     m["playbook"] = {"archetype": pb["archetype"], "version": pb["version"], "slot": slot}
+    log(f"    host {host['name']} — {host['role']} ({host['voice_persona']})")
     seconds = length.target(pb, brief.get("target_duration_s"))
     budget_words = length.word_range(pb, seconds)
     m["target_duration_s"] = seconds
@@ -121,25 +126,53 @@ def _stages(tracer, m, topic, archetype, render, region, rng, log):
         f"{budget_words[1]} words (platform max {length.platform_bounds()[1]}s)")
     _budget(tracer)
 
-    log("3/8 Writers' room: writer <-> critic (bounded), producer breaks deadlocks")
+    log("3/9 Researcher: source-backed context")
+    _budget(tracer, 0.04, "research + cold-viewer QA")
+    with tracer.span("stage.research") as s:
+        research = Researcher().run(brief, headlines, region)
+        m["research"] = research
+        s.set(sources=len(research["sources"]), queries=len(research["searches"]))
+    log(f"    {len(research['sources'])} cited sources")
+
+    log("4/9 Writers' room: writer <-> critic (bounded), producer breaks deadlocks")
     with tracer.span("stage.writing", archetype=pb["archetype"]) as s:
         room = negotiation.negotiate(tracer, pb, brief, headlines, seconds, budget_words, cfg,
-                                     before_turn=lambda what: _budget(tracer, what=what), log=log)
+                                     before_turn=lambda what: _budget(tracer, what=what), log=log,
+                                     host=host, research=research)
         draft, review = room.draft, room.review
         if room.arbitration:
             review = {**review, "arbitration": room.arbitration}
         s.set(attempts=len(room.attempts), weighted=review["weighted"], result=room.result,
               arbitration=(room.arbitration or {}).get("decision"))
-    m.update(script=draft, review=review, writing_attempts=room.attempts, negotiation=room.summary)
-
     with tracer.span("stage.script_qa") as s:
-        gates = qa.script_gates(draft, review, pb, cfg["min_critic_score"], budget_words, cfg["arbitration_band"])
+        cold = ColdViewer().run(tracer, draft)
+        if not qa.cold_viewer_passes(cold) or review.get("lint"):
+            _budget(tracer, 0.04, "one bounded story-quality repair")
+            with tracer.span("stage.script_repair"):
+                draft, review, cold, revision = negotiation.repair_script_quality(
+                    tracer, pb, brief, headlines, draft, review, cold, seconds, budget_words,
+                    host=host, research=research)
+                room.draft, room.review = draft, review
+                room.attempts.append({"attempt": len(room.attempts) + 1, "weighted": review["weighted"],
+                                      "lint": len(review["lint"]),
+                                      "unsupported": len(review.get("unsupported_claims", [])),
+                                      "scores": review["scores"], "notes": len(review.get("issues", [])),
+                                      "quality_repair": True})
+                room.transcript.append({"round": len(room.transcript) + 1, "gain": 0,
+                                        "angle": revision.get("angle", ""),
+                                        "quality_repair": True,
+                                        "responses": revision["responses"], "rulings": review.get("rulings", [])})
+                m["notes"].append("script received one bounded quality repair before the final comprehension check")
+        m["cold_viewer"] = cold
+        m.update(script=draft, review=review, writing_attempts=room.attempts, negotiation=room.summary)
+        gates = qa.script_gates(draft, review, pb, cfg["min_critic_score"], budget_words, cfg["arbitration_band"],
+                                cold_viewer=cold)
         m["gates"] += gates
         s.set(failed=[g["gate"] for g in qa.failures(gates)])
     if not qa.passed(gates):
         raise RunAborted("rejected_script", "; ".join(f"{g['gate']}={g['value']}" for g in qa.failures(gates)))
 
-    log("4/8 Director: edit plan")
+    log("5/9 Director: edit plan")
     data = assembler.chart_data(brief.get("ticker"))
     with tracer.span("stage.direction", chart=bool(data)) as s:
         plan = Director().run(tracer, pb, draft["beats"], has_chart=bool(data), lessons=memory.footage_lessons())
@@ -148,17 +181,18 @@ def _stages(tracer, m, topic, archetype, render, region, rng, log):
     m["notes"] += notes
     m["edit_plan"] = plan
 
-    log("5/8 Sound designer")
+    log("6/9 Sound designer")
     with tracer.span("stage.sound") as s:
-        sound_plan = sound_mod.clamp(SoundDesigner().run(tracer, pb, beats, brief), pb, beats)
+        sound_plan = sound_mod.clamp(SoundDesigner().run(tracer, pb, beats, brief, host), pb, beats, host)
         s.set(voice=sound_plan["voice_persona"], music=sound_plan["music_query"],
               directed_lines=len(sound_plan["delivery"]))
+    sound_plan["host"] = host
     m["sound_plan"] = sound_plan
 
-    log("6/8 Assemble story")
+    log("7/9 Assemble story")
     with tracer.span("stage.assemble") as s:
         meta = {"run_id": m["run_id"], "playbook_version": pb["version"], "playbook_slot": slot}
-        story = assembler.build(draft, beats, sound_plan, brief, meta, data)
+        story = assembler.build(draft, beats, sound_plan, brief, meta, data, research)
         name = _slug(draft["title"])
         files = runs.paths(memory.run_dir(m["run_id"]))
         story_path = files["story"]
@@ -175,7 +209,7 @@ def _stages(tracer, m, topic, archetype, render, region, rng, log):
     tts = minutes * ai.registry.speech_cost_per_minute() * 1.5     # headroom for a retake / pickups
     _budget(tracer, tts + FOOTAGE_JUDGE_USD + (THUMB_USD if cfg["thumbnail"] else 0), "render + thumbnail")
 
-    log("7/8 Render (narration, footage, graphics, mix)")
+    log("8/9 Render (narration, footage, graphics, mix)")
     with tracer.span("stage.render") as s:
         result = plugins.get("renderer").render(story_path, memory.run_dir(m["run_id"]))
         for row in ai.registry.ledger_rows(m["run_id"]):
@@ -189,7 +223,7 @@ def _stages(tracer, m, topic, archetype, render, region, rng, log):
         m["gates"].append(qa.gate("render.ok", False, detail=result.log[-400:]))
         raise RunAborted("failed_render", "renderer failed; see render_log_tail")
 
-    log("8/8 QA gates")
+    log("9/9 QA gates")
     with tracer.span("stage.media_qa") as s:
         report = plugins.get("probe").inspect(result.video_path)
         gates = qa.media_gates(report, result.build_dir)
@@ -235,6 +269,9 @@ def _finish(tracer, m, run_dir, log):
     memory.append({
         "run_id": m["run_id"], "at": m["started"], "status": m["status"], "reason": m.get("reason"),
         "topic": (m.get("brief") or {}).get("topic"), "archetype": (m.get("playbook") or {}).get("archetype"),
+        "host": (m.get("host") or {}).get("name"),
+        "cold_viewer_understood": (m.get("cold_viewer") or {}).get("understood"),
+        "cold_viewer_retell": (m.get("cold_viewer") or {}).get("retell"),
         "playbook_version": (m.get("playbook") or {}).get("version"), "slot": (m.get("playbook") or {}).get("slot"),
         "critic_weighted": review.get("weighted"), "critic_scores": review.get("scores"),
         "revisions": len(m.get("writing_attempts", [])),

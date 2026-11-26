@@ -54,12 +54,21 @@ def chart_data(ticker, log=lambda *_: None):
                      "title": f"{ticker.upper()} share price (USD)", "note": "Source: Yahoo Finance"}}
 
 
-def build(draft, beats, sound_plan, brief, meta, data=None):
+def build(draft, beats, sound_plan, brief, meta, data=None, research=None):
     beats = [{**b, "delivery": sound_plan["delivery"][i]} if sound_plan.get("delivery", {}).get(i) else b
              for i, b in enumerate(beats)]
+    host = sound_plan.get("host") or {}
+    source_list = (research or {}).get("sources", [])
+    description = draft["description"]
+    if host:
+        description += f"\n\nPresented by {host['name']} for {host['channel']}."
+    if source_list:
+        description += "\n\nSources:\n" + "\n".join(f"{s['title']}: {s['url']}" for s in source_list[:6])
     story = {
-        "title": draft["title"], "description": draft["description"], "loop": True,
+        "title": draft["title"], "description": description, "loop": True,
         "flexible_cues": True,      # cue words were chosen before narration timing was known
+        "host": host,
+        "research": research or {},
         "generated": {**meta, "topic": brief["topic"], "archetype": brief["archetype"], "angle": brief["angle"],
                       "at": datetime.datetime.now().isoformat(timespec="seconds")},
         "narration": {"voice": sound_plan["voice_id"], "instructions": sound_plan["voice_instructions"],

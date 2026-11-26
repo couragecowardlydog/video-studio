@@ -1,5 +1,21 @@
 # Changelog
 
+## Studio hosts and understandable, researched stories
+
+- Added the Signal & Story host lineup: Maya Chen (news/explainers), Leo Brooks (sport), Nina Reyes
+  (culture/entertainment) and Amara Okafor (people/wonder), each consistently mapped to a configured
+  realtime voice persona. A name/role card identifies the host on screen without delaying the hook.
+- Added a source-backed research stage. Writers and critics now receive web-search context and cited
+  URLs; citations are included in the video description. Runs without research citations stop before
+  drafting.
+- Reworked writer guidance around a concrete opening, context, evidence, supported turn and resolved
+  ending; removed the forced generic “Tell me below” sign-off.
+- Added a script-only cold-viewer check. If a viewer cannot retell the story, identify the hook's
+  promise and understand the payoff, the writer gets one bounded repair turn; the second check blocks
+  before TTS or rendering if it still fails.
+- Run records/reports include host and cold-viewer results. Host names and comprehension outcomes are
+  retained in run memory for future measurement.
+
 ## Footage judged before download
 
 - Stock clips are now chosen by looking at them. Pexels preview frames for each shot are scored 0–10 by

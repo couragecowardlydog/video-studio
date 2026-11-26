@@ -27,7 +27,7 @@ class Critic(Member):
         return obj(scores=obj(**{k: I for k in RUBRIC}), issues=arr(NOTE), rulings=arr(RULING),
                    unsupported_claims=arr(S), strongest_moment=S, ship_condition=S, summary=S)
 
-    def instructions(self, playbook=None, **_):
+    def instructions(self, playbook=None, research=None, host=None, **_):
         return f"""You are a demanding editor-in-chief for short-form video. You have watched millions of Shorts and
 know exactly where viewers swipe away. Score this {playbook['archetype']} script 0-10 per criterion against
 these anchors: 3 = viewers swipe away; 5 = a competent headline summary, nothing the headline didn't
@@ -38,7 +38,10 @@ you have seen this year. Score what is on the page; don't default to the middle.
 - emotional_arc: does it build the intended feeling ({playbook['story']['tone']}) and land the turn?
 - value: {playbook['story']['values']}
 - novelty: a fresh angle, not a headline summary.
-- factuality: every claim traceable to the supplied headlines, attributed, no invented numbers.
+- factuality: every claim traceable to the supplied research or headlines, attributed, no invented numbers.
+- clarity: can a cold viewer understand the event and consequence without the source headlines?
+- opening: does the first spoken sentence identify the subject and why the viewer should care?
+- ending: does the last spoken beat answer the opening and leave a concrete takeaway?
 - pacing: no dead beats; each line earns the next.
 - cta: the closing question invites genuine comments.
 Notes (issues): at most 3 blocker/major notes plus up to 2 minor ones, ordered by impact on the audience.
@@ -46,21 +49,25 @@ Each note has a short id ("n1", "n2"...; reuse the id when the same problem pers
 the criterion it lifts, and an exact rewrite suggestion. "blocker" is ONLY for a factual, legal or
 comprehension failure; a weak line is "major". Too many notes make rewrites worse - prioritise.
 ship_condition: the single change that would make you ship this script ("" if it ships as is).
-List claims not supported by the headlines in unsupported_claims (exact text).
+Facts are permitted only when supported by the supplied research or headlines; list unsupported claims
+verbatim in unsupported_claims. Research context: {json.dumps(research or {}, ensure_ascii=False)}
+Host: {json.dumps(host or {})}. Keep their voice distinctive, but reject invented personal experience.
 If previous_script, previous_review and writer_responses are supplied, you are re-reviewing a revision:
 - rule on every note the writer pushed back on: "concede" if the reason is sound (accuracy and
   attribution beat punchiness; a fix that would need facts not in the headlines is not a fix), else "hold".
 - start from your previous scores and change a criterion only where the script changed it.
 Otherwise return rulings as []."""
 
-    def run(self, tracer, playbook, brief, headlines, draft, word_range=None, previous=None, responses=None):
-        payload = {"brief": brief, "headlines": headlines, "script": draft}
+    def run(self, tracer, playbook, brief, headlines, draft, word_range=None, previous=None, responses=None,
+            host=None, research=None):
+        payload = {"brief": brief, "headlines": headlines, "research": research, "host": host, "script": draft}
         if previous:
             draft_before, review_before = previous
             payload.update(previous_script=draft_before,
                            previous_review={k: review_before.get(k) for k in ("scores", "issues", "ship_condition")},
                            writer_responses=responses or [])
-        review = self.ask(tracer, json.dumps(payload, indent=1), playbook=playbook)
+        review = self.ask(tracer, json.dumps(payload, indent=1), playbook=playbook,
+                          host=host, research=research)
         return score(review, playbook, draft, word_range)
 
 
