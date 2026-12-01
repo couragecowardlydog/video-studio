@@ -1,0 +1,1316 @@
+{
+  "run_id": "20261201-124042-6ff7",
+  "started": "2026-12-01T12:40:43",
+  "status": "error",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [],
+  "notes": [
+    "showrunner risk: Attribute the rejection and its stated reasons to Flannery\u2019s recollection; do not invent dialogue, an audition scene, or why she was ultimately cast.",
+    "showrunner risk: Do not imply the agent was speaking for the show or that the rejection caused her to land the role.",
+    "showrunner risk: Use illustrative stock footage without presenting it as archival footage of Flannery or using unlicensed sitcom clips."
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "orchestration": "scripted",
+  "render": true,
+  "seed": null,
+  "page": null,
+  "brief": {
+    "topic": "kate flannery",
+    "archetype": "human_interest",
+    "angle": "Tell Kate Flannery\u2019s path to The Office as a story about who gets to say no: an agent judged her age and looks, but that rejection wasn\u2019t a casting verdict.",
+    "audience_value": "A behind-the-scenes story for The Office fans with a takeaway beyond Hollywood: one gatekeeper\u2019s opinion is not an industry-wide verdict.",
+    "emotion": "empathy",
+    "why_now": "Flannery\u2019s first-person Wall Street Journal account ran Monday, and follow-up coverage has brought renewed attention to the rejection that preceded her sitcom break.",
+    "headline_ids": [
+      40,
+      41,
+      49
+    ],
+    "suitability": 8,
+    "risks": [
+      "Attribute the rejection and its stated reasons to Flannery\u2019s recollection; do not invent dialogue, an audition scene, or why she was ultimately cast.",
+      "Do not imply the agent was speaking for the show or that the rejection caused her to land the role.",
+      "Use illustrative stock footage without presenting it as archival footage of Flannery or using unlicensed sitcom clips."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 40,
+      "title": "I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called. - WSJ",
+      "source": "WSJ",
+      "date": "Mon, 30 Nov 2026 12:00:00 GMT",
+      "topic": "kate flannery"
+    },
+    {
+      "id": 41,
+      "title": "\u2018The Office\u2019 star Kate Flannery recalls agent rejecting her over her \u2018age\u2019 and \u2018looks\u2019 before landing hit sitcom - Entertainment Weekly",
+      "source": "Entertainment Weekly",
+      "date": "Mon, 30 Nov 2026 20:08:24 GMT",
+      "topic": "kate flannery"
+    },
+    {
+      "id": 49,
+      "title": "She Laughed Off Rejection, Then Got Her Big Break - Newser",
+      "source": "Newser",
+      "date": "Mon, 30 Nov 2026 14:33:00 GMT",
+      "topic": "kate flannery"
+    }
+  ],
+  "host": {
+    "name": "Amara Okafor",
+    "role": "People & wonder",
+    "voice_persona": "storyteller",
+    "character": "an empathetic storyteller who listens before drawing a conclusion",
+    "voice_id": "ballad",
+    "channel": "Signal & Story",
+    "sign_on": {
+      "placement": "after_hook",
+      "line": "I'm Amara Okafor, for Signal and Story."
+    }
+  },
+  "playbook": {
+    "archetype": "human_interest",
+    "version": 1,
+    "slot": "champion"
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: kate flannery\nAngle: Tell Kate Flannery\u2019s path to The Office as a story about who gets to say no: an agent judged her age and looks, but that rejection wasn\u2019t a casting verdict.\nWhy it matters: A behind-the-scenes story for The Office fans with a takeaway beyond Hollywood: one gatekeeper\u2019s opinion is not an industry-wide verdict.\nRecent coverage:\n- I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called. - WSJ (WSJ)\n- \u2018The Office\u2019 star Kate Flannery recalls agent rejecting her over her \u2018age\u2019 and \u2018looks\u2019 before landing hit sitcom - Entertainment Weekly (Entertainment Weekly)\n- She Laughed Off Rejection, Then Got Her Big Break - Newser (Newser)\nThe finished video must answer these viewer questions; find sourced answers to the ones your desk covers:\n- who: Who is this person or group?\n- where: Where are they, and what is their world like?\n- what: What did they do or face?\n- why: Why did they do it, or why did it happen to them?\n- obstacle: What stood in their way? (if the facts allow)\n- change: What changed - for them and for others?\n- you: Why does it matter beyond them?\n",
+    "answer": "### Story desk\nFlannery\u2019s account is a story of two separate decisions: at 39, she says she was turned down for representation because of her age and looks; the next day, she signed elsewhere and entered a casting process that led to Meredith Palmer on The Office. Newser\u2019s timeline places her first day on set in September 2004, when she was 40. The documented point for viewers is limited but clear: one agency\u2019s rejection did not decide whether she could audition for, or be cast in, the role.\n- In her first-person WSJ excerpt, Kate Flannery says she was 39 and had no agent or manager when she received the rejection call near the end of 2003. [39 years old] (End of 2003) Source: I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ <https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09>\n- Flannery\u2019s account, as summarized by Newser, says an agency assistant told her they were passing on her because of her age and looks; the account describes a rejection from representation, not a casting decision for The Office. (November 30, 2026) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- Newser reports that Flannery signed with a different agency the next day, which soon sent her to audition for the new NBC comedy The Office. [1 day] (November 30, 2026) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- According to Newser\u2019s account of the memoir, Flannery first auditioned for Jan and later auditioned for Meredith Palmer; after a same-day re-audition following a \u201cdo less\u201d note from showrunner Greg Daniels, she learned she had the role. (November 30, 2026) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- Newser says Flannery was 40 when she got the job and that she replaced an actor from The Office pilot. [40 years old] (November 30, 2026) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- Newser reports that Flannery\u2019s first day on The Office set was in September 2004. (September 2004) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- In a NewsNation interview, Flannery said she was waiting tables in Beverly Hills while performing her comedy act, and that she continued waiting tables during the show\u2019s first season because it was short. [1st season] (November 23, 2026) Source: Kate Flannery from 'The Office' tells all in new memoir <https://www.youtube.com/watch?v=h8GO1xK7WE0>\n- Flannery described her father\u2019s Irish bar in Philadelphia as the family business and said taking The Office job full-time meant giving that work up. (November 23, 2026) Source: Kate Flannery from 'The Office' tells all in new memoir <https://www.youtube.com/watch?v=h8GO1xK7WE0>\nNot found: The name of the agency, the assistant, and the agent who declined representation are not given in the WSJ excerpt or Newser account I reviewed.; The exact day of the rejection, signing, auditions, and casting decision is not reported in the pages reviewed; the accounts give only relative timing and broader dates.; I did not find evidence in the reviewed WSJ excerpt, Newser account, or NewsNation interview that the rejecting agent was involved in The Office casting. The reported sequence instead distinguishes the representation rejection from later auditions and casting.; The sources report that age and looks were the reason given, but do not establish the agent\u2019s underlying reasoning beyond that explanation.\n\n### Context desk\nFlannery\u2019s path to The Office shows a consequential distinction: an agency assistant reportedly rejected her at 39, but a different agency soon sent her to audition, and the show\u2019s casting team hired her as Meredith. The show was a US adaptation set in a fictional Scranton paper-company office, and its nine-season, 201-episode run gives fans a long-running context for the story. Her memoir\u2019s publication brings the account forward now; a recent study also documents an age-and-gender gap in on-screen characters, although it cannot explain her individual casting or prove that one gatekeeper spoke for the industry.\n- Kate Flannery is the actor who played Meredith Palmer on NBC\u2019s The Office. Source: Brian Baumgartner & Kate Flannery Talk The Office's 20th Anniversary <https://www.nbc.com/nbc-insider/brian-baumgartner-and-kate-flannery-talk-the-office-20th-anniversary>\n- The Office is an American mockumentary comedy about employees at the fictional Dunder Mifflin paper company\u2019s Scranton, Pennsylvania, branch; it adapted a British series for US audiences. (2005) Source: The Office (TV series) <https://www.ebsco.com/research-starters/arts-and-entertainment/office-tv-series>\n- The US series premiered on NBC on March 24, 2005, and ran for nine seasons and 201 episodes. [9 seasons; 201 episodes] (March 24, 2005) Source: Brian Baumgartner & Kate Flannery Talk The Office's 20th Anniversary <https://www.nbc.com/nbc-insider/brian-baumgartner-and-kate-flannery-talk-the-office-20th-anniversary>\n- In her memoir excerpt, Flannery says she was 39 and without an agent or manager when an agency assistant told her they were passing on her because of her \u201cage and your looks.\u201d [39 years old] (End of 2003) Source: I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ <https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09>\n- That rejection was from one agency, not the Office casting team: Newser\u2019s account of the memoir says Flannery signed with a different agency the next day, which sent her to audition for the NBC comedy. [The next day] (End of 2003) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- Flannery first auditioned for Jan, then was called back for Meredith; after showrunner Greg Daniels told her to \u201cdo less,\u201d she re-auditioned that day and was hired, replacing an actor from the pilot. (2004) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- Flannery\u2019s first day on The Office set was in September 2004, when she was 40. [40 years old] (September 2004) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- The memoir excerpt and renewed attention to this story appeared as Overserved: The Lucky Life of the Office Drunk was being published. [272 pages] (December 1, 2026) Source: Overserved | Book by Kate Flannery | Official Publisher Page <https://www.simonandschuster.com/books/Overserved/Kate-Flannery/9781668068236>\n- A 2025\u201326 study of major characters in broadcast and streaming programs found that 28% of major female characters, compared with 51% of major male characters, were 40 or older; these are on-screen character figures, not data on auditions or hiring decisions. [28% of major female characters; 51% of major male characters] (2025\u201326) Source: Boxed In: Women On Screen and Behind the Scenes on Broadcast ... <https://womenintvfilm.sdsu.edu/wp-content/uploads/2026/08/2025-26-Boxed-In-Report.pdf?ref=filmoiselle.com>\n- NBC described The Office as a continuing cultural touchstone and said the full series was streaming exclusively on Peacock, giving fans a current way to revisit the show as Flannery\u2019s memoir renewed interest in her casting story. [9 seasons; 201 episodes] Source: Brian Baumgartner & Kate Flannery Talk The Office's 20th Anniversary <https://www.nbc.com/nbc-insider/brian-baumgartner-and-kate-flannery-talk-the-office-20th-anniversary>\nNot found: The name of the agency and the assistant who delivered the rejection were not identified in the opened coverage.; The available sources do not establish that the agent\u2019s assessment represented the whole industry, or that age or appearance caused any specific casting decision. The study provides broader on-screen representation data, not evidence about Flannery\u2019s audition or the casting process.; I found no sourced evidence in the reviewed coverage establishing that Flannery\u2019s casting changed industry-wide hiring or representation.\n\n### Numbers desk\nFlannery\u2019s account is a concrete case of a gatekeeper\u2019s rejection not being the final casting verdict: she says she was 39 and unrepresented, and Newser reports she was hired at 40 after signing with a different agency. The scale of what followed is clear in The Office\u2019s nine seasons and 201 episodes, its reported audience of tens of millions for a peak episode, and its substantial later streaming reach. Those audience figures have an unresolved discrepancy between NBCUniversal and the Television Academy, and the reporting reviewed does not show whether her experience reflects wider industry patterns.\n- At 39, Kate Flannery says she had no agent or manager, but was still performing her comedy act every Saturday and had guest-starred on a few network shows. [39 years old; comedy act every Saturday] (November 30, 2026) Source: I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ <https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09>\n- Newser reports that after an agent rejected her citing her age and looks, Flannery signed with a different agency the next day; it sent her to audition for The Office, and she was hired at 40. [The next day; 40 years old] (November 30, 2026) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- The Television Academy describes The Office as beginning with a six-episode tryout run, starting March 24, 2005\u2014a small initial run compared with the 201 episodes it ultimately aired. [6 episodes in the tryout run; 201 total episodes] (March 24, 2005 (tryout began); 2005\u20132013 (full run)) Source: Celebrate 20 Years of The Office | Television Academy <https://www.televisionacademy.com/features/online-originals/the-office-nbc-20th-anniversary>\n- NBCUniversal says the series ran for nine seasons and 201 episodes before its finale on May 16, 2013, giving Flannery\u2019s casting story a much longer arc than the show\u2019s original six-episode tryout. [9 seasons; 201 episodes] (May 16, 2013 (finale)) Source: Celebrating 20 Years of 'The Office' | NBCUNIVERSAL MEDIA <https://www.nbcuniversal.com/article/celebrating-20-years-office>\n- NBCUniversal reports that the February 1, 2009 episode \u201cStress Relief,\u201d which aired after the Super Bowl, attracted 24.6 million viewers\u2014an audience measured in tens of millions for one episode. [24.6 million viewers] (February 1, 2009) Source: Celebrating 20 Years of 'The Office' | NBCUNIVERSAL MEDIA <https://www.nbcuniversal.com/article/celebrating-20-years-office>\n- The Television Academy gives a lower figure for viewers of \u201cStress Relief\u201d than NBCUniversal does, so the sources disagree on the episode\u2019s audience total. [22.9 million viewers] (2009) Source: Celebrate 20 Years of The Office | Television Academy <https://www.televisionacademy.com/features/online-originals/the-office-nbc-20th-anniversary>\n- NBCUniversal reports that The Office and its Superfan episodes have accumulated more than 1.7 billion hours of viewing on Peacock\u2014streaming use measured in billions of hours. [Over 1.7 billion hours viewed] Source: Celebrating 20 Years of 'The Office' | NBCUNIVERSAL MEDIA <https://www.nbcuniversal.com/article/celebrating-20-years-office>\n- NBCUniversal says more than 500,000 accounts watch The Office and its Superfan episodes on an average day, while over 2 million accounts watch in an average month. [More than 500,000 accounts daily; over 2 million accounts monthly] Source: Celebrating 20 Years of 'The Office' | NBCUNIVERSAL MEDIA <https://www.nbcuniversal.com/article/celebrating-20-years-office>\n- NBCUniversal says the U.S. series has been licensed in over 230 territories, a reach well beyond its original setting in Scranton, Pennsylvania. [Over 230 territories] Source: Celebrating 20 Years of 'The Office' | NBCUNIVERSAL MEDIA <https://www.nbcuniversal.com/article/celebrating-20-years-office>\n- The Television Academy lists 42 Emmy nominations and five wins for The Office between 2006 and 2013, including Outstanding Comedy Series in 2006. [42 nominations; 5 wins] (2006\u20132013) Source: Celebrate 20 Years of The Office | Television Academy <https://www.televisionacademy.com/features/online-originals/the-office-nbc-20th-anniversary>\nNot found: I searched for the cited Entertainment Weekly coverage but did not find an accessible article page with additional figures; the available search result was an EW social post.; The sources reviewed do not provide an industry-wide statistic on how often performers are rejected for age or appearance, so Flannery\u2019s account cannot establish how representative her experience was.; I did not find a published figure in the reviewed sources for Flannery\u2019s pay, the financial value of her role, or how many auditions she attended before being cast.; NBCUniversal reports 24.6 million viewers for \u201cStress Relief,\u201d while the Television Academy reports 22.9 million. The pages reviewed do not explain the difference or specify measurement methods that would reconcile the totals.; The NBCUniversal page gives Peacock viewing figures but does not state a measurement date in the text opened.\n\n### People desk\nFlannery\u2019s story is a documented case of one gatekeeper\u2019s rejection, followed soon by representation elsewhere and a role on The Office at 40\u2014not proof of a casting-wide verdict. AARP\u2019s separate survey shows age bias is reported by many older workers and links it to financial and retirement security and access to health insurance, while its expert frames youth-focused assumptions as a wider barrier. For viewers, the practical stakes can include income and benefits, though the sources do not quantify an individual\u2019s losses.\n- Kate Flannery\u2019s account says she was 39 and without an agent or manager in late 2003, but was still performing comedy and had guest-starred on network shows. [39 years old] (End of 2003) Source: I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ <https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09>\n- Flannery recalled that an assistant from an agency told her they were passing on her because of her age and looks; this was an agent-side rejection, not a verdict from The Office\u2019s casting team. (November 30, 2026) Source: 'The Office' star Kate Flannery lifts the lid on dark side of Hollywood <https://www.thenews.com.pk/latest/1425871-the-office-star-kate-flannery-lifts-the-lid-on-dark-side-of-hollywood>\n- A week later, Flannery had signed with a different agency, auditioned first for Jan and then for Meredith, and was hired at age 40 after a callback and re-audition. [40 years old] (Her first day on set was in September 2004) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- AARP reports that 64% of workers age 50-plus surveyed in 2025 had seen or experienced age discrimination at work, and 22% said they felt pushed out of their job because of their age. [64%; 22%] (2025 survey; interviews were conducted June 12\u201316 and July 17\u201328, 2025) Source: Age Discrimination Persists Among Older Workers <https://www.aarp.org/pri/topics/work-finances-retirement/employers-workforce/age-discrimination-workplace>\n- AARP says workplace age discrimination can harm workers\u2019 financial and retirement security and their ability to access benefits such as health insurance. (2025 survey) Source: Age Discrimination Persists Among Older Workers <https://www.aarp.org/pri/topics/work-finances-retirement/employers-workforce/age-discrimination-workplace>\n- AARP vice president Carly Roszkowski said, \u201cWe are part of an environment and a society that is obsessed with youth,\u201d and called for breaking down barriers and stereotypes across generations. (2026) Source: Many Older Workers Say They\u2019re Being Pushed Out <https://www.aarp.org/work/age-discrimination/age-bias-survey-2026>\n- Federal age-discrimination law covers applicants and employees age 40 or older and applies to employment decisions including hiring, pay, training and benefits; the EEOC lists a 180-day charge-filing period, which may be extended by state law. [40 years or older; 180 days] Source: Age Discrimination | U.S. Equal Employment Opportunity Commission <https://www.eeoc.gov/age-discrimination>\nNot found: I could not establish who the agency assistant was, or find a response from the agency; the cited accounts do not identify the person.; I found no published evidence that the agent-side rejection was an industry-wide judgment, or that it represented The Office\u2019s casting decision. The reported sequence instead shows Flannery later auditioning and getting the role through another agency.; The AARP figures describe surveyed workers\u2019 experiences and perceptions; I found no published estimate here of a specific dollar loss, extra job-search time, or individual health outcome caused by age discrimination.\n\n### Counter desk\nFlannery\u2019s account makes the turning point vivid: one agent declined to represent her, but another agency connected her to The Office, where she ultimately landed Meredith after first auditioning for Jan. That is evidence that one gatekeeper\u2019s view was not a casting verdict in her case\u2014not proof that age bias is absent across the industry. Broader studies show older women remain underrepresented, but the available figures do not measure the specific 39\u201340-year-old television-actor cohort or independently test what happened in Flannery\u2019s audition process.\n- In her Wall Street Journal memoir excerpt, Kate Flannery says that at 39, near the end of 2003, she had no agent or manager but was still performing comedy and had guest-starred on network shows. [39 years old] (End of 2003) Source: I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ <https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09>\n- Flannery recounts that an agent rejected her, citing her age and looks; this is her memoir account, not an independently corroborated statement from the agent. (Nov 30, 2026) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- According to the memoir account, the day after that rejection Flannery signed with another agency, which sent her to audition for The Office. [The next day] (Nov 30, 2026) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- Flannery first auditioned for Jan Levinson, then was called back to read for Meredith Palmer; after a \u201cdo less\u201d note from Greg Daniels and a same-day re-audition with casting director Allison Jones, she says she was hired. [Two roles: Jan and Meredith] (Nov 30, 2026) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- The account says the 40-year-old Flannery replaced an actor from The Office pilot and began filming in September 2004. [40 years old] (September 2004) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- A San Diego State University research-center summary says women aged 60 and older accounted for 2% of major female characters in top-grossing films in 2025, while men aged 60 and older accounted for 8% of major male characters. [Women 60+: 2%; men 60+: 8% of major characters in their respective groups] (2025) Source: Martha Lauzen \u2013 Center for the Study of Women in Television & Film <https://womenintvfilm.sdsu.edu/author/picasso>\n- A Geena Davis Institute study found that characters aged 50 and older were more likely to appear in supporting or minor roles than as leads, and that a 50-plus character was a lead or co-lead in 10.9% of films and 33.7% of television shows studied. [10.9% of films; 33.7% of television shows] (Study covers 2010\u20132020) Source: Women Over 50: The Right To Be Seen on Screen <https://geenadavisinstitute.org/wp-content/uploads/2024/01/GDIGM-Next50-WomenOver50-Study.pdf>\nNot found: I could not verify the agent\u2019s identity or obtain the agent\u2019s account of the rejection; the quoted rationale is reported through Flannery\u2019s memoir account in the coverage reviewed.; The sources reviewed do not establish how much the agent\u2019s judgment represented broader casting practice, or what Flannery\u2019s career would have been without the second agency and The Office audition.; I did not find a directly comparable published rate for television roles specifically for women aged 39\u201340 in the sources reviewed. The available age-representation figures concern older cohorts, including women aged 60-plus in films and characters aged 50-plus across film and television, so they do not quantify Flannery\u2019s exact age group or this individual casting decision.\n\n### fact_desk_work\nThe available report supports that Flannery kept her restaurant job through The Office\u2019s first season, despite landing the role, and quotes her saying the work gave her financial security. It does not establish when she quit, so the specific timeline should not be extended beyond that first-season account. The article also describes an initial unsuccessful audition followed by a callback, but the work and quit timing still need confirmation from the requested direct interviews.\n- Kate Flannery played Meredith Palmer on the NBC sitcom The Office. Source: 'The Office' star Kate Flannery reveals Hollywood stars who gave her \u2018dark energy\u2019 <https://www.thenews.com.pk/latest/1425593-kate-flannery-reveals-hollywood-stars-who-gave-her-dark-energy>\n- A report on Flannery\u2019s account says she kept working at the restaurant during The Office\u2019s first season, even after she got the part. [first season] Source: 'The Office' star Kate Flannery reveals Hollywood stars who gave her \u2018dark energy\u2019 <https://www.thenews.com.pk/latest/1425593-kate-flannery-reveals-hollywood-stars-who-gave-her-dark-energy>\n- The report quotes Flannery explaining that she wanted money in her pocket and wanted to know she would not have to start from scratch if the acting job did not work out. Source: 'The Office' star Kate Flannery reveals Hollywood stars who gave her \u2018dark energy\u2019 <https://www.thenews.com.pk/latest/1425593-kate-flannery-reveals-hollywood-stars-who-gave-her-dark-energy>\n- The report says Flannery auditioned for Meredith, was not initially cast, and auditioned again after producers called her back when the original actress did not work out. Source: 'The Office' star Kate Flannery reveals Hollywood stars who gave her \u2018dark energy\u2019 <https://www.thenews.com.pk/latest/1425593-kate-flannery-reveals-hollywood-stars-who-gave-her-dark-energy>\nNot found: I could not establish from the sources opened when Flannery stopped waitressing. The article says she worked at the restaurant during the first season but does not give a quit date.; I could not verify the first-season work or the timing of her departure against direct NewsNation or NBC interviews. Targeted searches for those sources returned no results before the search tool reached its cap.\n\n### fact_desk_timeline\nThe sourced chronology is: Flannery was 39 and without representation near the end of 2003; after an agent\u2019s rejection, she signed with another agency the next day. That agency later sent her to audition\u2014first for Jan, then for Meredith\u2014and she was hired after a same-day re-audition. Her first day on set was in September 2004; the sources available here do not pin down the number of days between signing and her first audition.\n- Flannery writes that at 39, near the end of 2003, she had no agent or manager but was still performing and had guest-starred on network shows. [39] (End of 2003) Source: I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ <https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09>\n- After an agent rejected her, citing her age and looks, Flannery says she signed with a different agency the very next day. [The next day] (End of 2003; exact day not reported) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- The new agency later sent Flannery to audition for The Office; she first read for Jan and was later called back to audition for Meredith. (After she signed; exact dates not reported) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- After showrunner Greg Daniels gave her a \u201cdo less\u201d note, Flannery re-auditioned with casting director Allison Jones that same day and learned she had been hired as Meredith, replacing an actor from the pilot. [Same-day re-audition] (Exact date not reported) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- Flannery says her first day on The Office set was in September 2004. (September 2004) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\nNot found: I could not verify an exact one-week interval between signing and the first audition. The accessible WSJ excerpt gives the end-of-2003 context but is truncated before the audition chronology; Newser, summarizing the WSJ excerpt, says she signed the next day and that the agency \u201csoon\u201d sent her to audition. The available text therefore supports next-day signing followed by an audition later, but does not establish that \u201ca week later\u201d refers specifically to the first audition.\n\n### fact_desk_casting\nThe available accounts document that Flannery first auditioned for Jan and later auditioned for Meredith; The Viall Files gives the gap as two months. NBC quotes Flannery saying another actor had been hired for Meredith but needed to be replaced, after which she auditioned. The sources retrieved do not establish that this was specifically a pilot replacement or give a reason for the earlier casting not working out.\n- Kate Flannery said she originally auditioned for Jan, Michael\u2019s boss, before landing the role of Meredith. Source: Kate Flannery & Leslie David Baker Had an Office Reunion at ... - NBC <https://www.nbc.com/nbc-insider/kate-flannery-leslie-david-baker-had-an-office-reunion-at-a-philadelphia-flyers-game>\n- The Viall Files said Flannery auditioned for Meredith two months after auditioning for Jan. [Two months] Source: A masterclass in trusting the process. \u2764\ufe0f Kate Flannery originally ... <https://www.facebook.com/ViallFiles/videos/a-masterclass-in-trusting-the-process-%EF%B8%8Fkate-flannery-originally-auditioned-for-t/1466434455655567>\n- In an interview quoted by NBC, Flannery said someone else had been hired to play Meredith, that it did not work out, and that the production needed to replace her; Flannery then auditioned for the role. Source: Kate Flannery & Leslie David Baker Had an Office Reunion at ... - NBC <https://www.nbc.com/nbc-insider/kate-flannery-leslie-david-baker-had-an-office-reunion-at-a-philadelphia-flyers-game>\nNot found: The NBC source does not specify that the other actor\u2019s replacement happened during the pilot, identify that actor, or explain why the original casting did not work out.; The pages retrieved did not provide publication dates for these audition accounts.",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "Flannery\u2019s account is a story of two separate decisions: at 39, she says she was turned down for representation because of her age and looks; the next day, she signed elsewhere and entered a casting process that led to Meredith Palmer on The Office. Newser\u2019s timeline places her first day on set in September 2004, when she was 40. The documented point for viewers is limited but clear: one agency\u2019s rejection did not decide whether she could audition for, or be cast in, the role.\n- In her first-person WSJ excerpt, Kate Flannery says she was 39 and had no agent or manager when she received the rejection call near the end of 2003. [39 years old] (End of 2003) Source: I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ <https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09>\n- Flannery\u2019s account, as summarized by Newser, says an agency assistant told her they were passing on her because of her age and looks; the account describes a rejection from representation, not a casting decision for The Office. (November 30, 2026) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- Newser reports that Flannery signed with a different agency the next day, which soon sent her to audition for the new NBC comedy The Office. [1 day] (November 30, 2026) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- According to Newser\u2019s account of the memoir, Flannery first auditioned for Jan and later auditioned for Meredith Palmer; after a same-day re-audition following a \u201cdo less\u201d note from showrunner Greg Daniels, she learned she had the role. (November 30, 2026) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- Newser says Flannery was 40 when she got the job and that she replaced an actor from The Office pilot. [40 years old] (November 30, 2026) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- Newser reports that Flannery\u2019s first day on The Office set was in September 2004. (September 2004) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- In a NewsNation interview, Flannery said she was waiting tables in Beverly Hills while performing her comedy act, and that she continued waiting tables during the show\u2019s first season because it was short. [1st season] (November 23, 2026) Source: Kate Flannery from 'The Office' tells all in new memoir <https://www.youtube.com/watch?v=h8GO1xK7WE0>\n- Flannery described her father\u2019s Irish bar in Philadelphia as the family business and said taking The Office job full-time meant giving that work up. (November 23, 2026) Source: Kate Flannery from 'The Office' tells all in new memoir <https://www.youtube.com/watch?v=h8GO1xK7WE0>\nNot found: The name of the agency, the assistant, and the agent who declined representation are not given in the WSJ excerpt or Newser account I reviewed.; The exact day of the rejection, signing, auditions, and casting decision is not reported in the pages reviewed; the accounts give only relative timing and broader dates.; I did not find evidence in the reviewed WSJ excerpt, Newser account, or NewsNation interview that the rejecting agent was involved in The Office casting. The reported sequence instead distinguishes the representation rejection from later auditions and casting.; The sources report that age and looks were the reason given, but do not establish the agent\u2019s underlying reasoning beyond that explanation.",
+        "findings": [
+          {
+            "claim": "In her first-person WSJ excerpt, Kate Flannery says she was 39 and had no agent or manager when she received the rejection call near the end of 2003.",
+            "figure": "39 years old",
+            "source_url": "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09",
+            "date": "End of 2003"
+          },
+          {
+            "claim": "Flannery\u2019s account, as summarized by Newser, says an agency assistant told her they were passing on her because of her age and looks; the account describes a rejection from representation, not a casting decision for The Office.",
+            "figure": "",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "Newser reports that Flannery signed with a different agency the next day, which soon sent her to audition for the new NBC comedy The Office.",
+            "figure": "1 day",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "According to Newser\u2019s account of the memoir, Flannery first auditioned for Jan and later auditioned for Meredith Palmer; after a same-day re-audition following a \u201cdo less\u201d note from showrunner Greg Daniels, she learned she had the role.",
+            "figure": "",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "Newser says Flannery was 40 when she got the job and that she replaced an actor from The Office pilot.",
+            "figure": "40 years old",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "Newser reports that Flannery\u2019s first day on The Office set was in September 2004.",
+            "figure": "",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "September 2004"
+          },
+          {
+            "claim": "In a NewsNation interview, Flannery said she was waiting tables in Beverly Hills while performing her comedy act, and that she continued waiting tables during the show\u2019s first season because it was short.",
+            "figure": "1st season",
+            "source_url": "https://www.youtube.com/watch?v=h8GO1xK7WE0",
+            "date": "November 23, 2026"
+          },
+          {
+            "claim": "Flannery described her father\u2019s Irish bar in Philadelphia as the family business and said taking The Office job full-time meant giving that work up.",
+            "figure": "",
+            "source_url": "https://www.youtube.com/watch?v=h8GO1xK7WE0",
+            "date": "November 23, 2026"
+          }
+        ],
+        "unknown": [
+          "The name of the agency, the assistant, and the agent who declined representation are not given in the WSJ excerpt or Newser account I reviewed.",
+          "The exact day of the rejection, signing, auditions, and casting decision is not reported in the pages reviewed; the accounts give only relative timing and broader dates.",
+          "I did not find evidence in the reviewed WSJ excerpt, Newser account, or NewsNation interview that the rejecting agent was involved in The Office casting. The reported sequence instead distinguishes the representation rejection from later auditions and casting.",
+          "The sources report that age and looks were the reason given, but do not establish the agent\u2019s underlying reasoning beyond that explanation."
+        ],
+        "sources": [
+          {
+            "title": "I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ",
+            "url": "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09"
+          },
+          {
+            "title": "She Laughed Off Rejection, Then Got Her Big Break",
+            "url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html"
+          },
+          {
+            "title": "Kate Flannery from 'The Office' tells all in new memoir",
+            "url": "https://www.youtube.com/watch?v=h8GO1xK7WE0"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "context",
+        "answer": "Flannery\u2019s path to The Office shows a consequential distinction: an agency assistant reportedly rejected her at 39, but a different agency soon sent her to audition, and the show\u2019s casting team hired her as Meredith. The show was a US adaptation set in a fictional Scranton paper-company office, and its nine-season, 201-episode run gives fans a long-running context for the story. Her memoir\u2019s publication brings the account forward now; a recent study also documents an age-and-gender gap in on-screen characters, although it cannot explain her individual casting or prove that one gatekeeper spoke for the industry.\n- Kate Flannery is the actor who played Meredith Palmer on NBC\u2019s The Office. Source: Brian Baumgartner & Kate Flannery Talk The Office's 20th Anniversary <https://www.nbc.com/nbc-insider/brian-baumgartner-and-kate-flannery-talk-the-office-20th-anniversary>\n- The Office is an American mockumentary comedy about employees at the fictional Dunder Mifflin paper company\u2019s Scranton, Pennsylvania, branch; it adapted a British series for US audiences. (2005) Source: The Office (TV series) <https://www.ebsco.com/research-starters/arts-and-entertainment/office-tv-series>\n- The US series premiered on NBC on March 24, 2005, and ran for nine seasons and 201 episodes. [9 seasons; 201 episodes] (March 24, 2005) Source: Brian Baumgartner & Kate Flannery Talk The Office's 20th Anniversary <https://www.nbc.com/nbc-insider/brian-baumgartner-and-kate-flannery-talk-the-office-20th-anniversary>\n- In her memoir excerpt, Flannery says she was 39 and without an agent or manager when an agency assistant told her they were passing on her because of her \u201cage and your looks.\u201d [39 years old] (End of 2003) Source: I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ <https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09>\n- That rejection was from one agency, not the Office casting team: Newser\u2019s account of the memoir says Flannery signed with a different agency the next day, which sent her to audition for the NBC comedy. [The next day] (End of 2003) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- Flannery first auditioned for Jan, then was called back for Meredith; after showrunner Greg Daniels told her to \u201cdo less,\u201d she re-auditioned that day and was hired, replacing an actor from the pilot. (2004) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- Flannery\u2019s first day on The Office set was in September 2004, when she was 40. [40 years old] (September 2004) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- The memoir excerpt and renewed attention to this story appeared as Overserved: The Lucky Life of the Office Drunk was being published. [272 pages] (December 1, 2026) Source: Overserved | Book by Kate Flannery | Official Publisher Page <https://www.simonandschuster.com/books/Overserved/Kate-Flannery/9781668068236>\n- A 2025\u201326 study of major characters in broadcast and streaming programs found that 28% of major female characters, compared with 51% of major male characters, were 40 or older; these are on-screen character figures, not data on auditions or hiring decisions. [28% of major female characters; 51% of major male characters] (2025\u201326) Source: Boxed In: Women On Screen and Behind the Scenes on Broadcast ... <https://womenintvfilm.sdsu.edu/wp-content/uploads/2026/08/2025-26-Boxed-In-Report.pdf?ref=filmoiselle.com>\n- NBC described The Office as a continuing cultural touchstone and said the full series was streaming exclusively on Peacock, giving fans a current way to revisit the show as Flannery\u2019s memoir renewed interest in her casting story. [9 seasons; 201 episodes] Source: Brian Baumgartner & Kate Flannery Talk The Office's 20th Anniversary <https://www.nbc.com/nbc-insider/brian-baumgartner-and-kate-flannery-talk-the-office-20th-anniversary>\nNot found: The name of the agency and the assistant who delivered the rejection were not identified in the opened coverage.; The available sources do not establish that the agent\u2019s assessment represented the whole industry, or that age or appearance caused any specific casting decision. The study provides broader on-screen representation data, not evidence about Flannery\u2019s audition or the casting process.; I found no sourced evidence in the reviewed coverage establishing that Flannery\u2019s casting changed industry-wide hiring or representation.",
+        "findings": [
+          {
+            "claim": "Kate Flannery is the actor who played Meredith Palmer on NBC\u2019s The Office.",
+            "figure": "",
+            "source_url": "https://www.nbc.com/nbc-insider/brian-baumgartner-and-kate-flannery-talk-the-office-20th-anniversary",
+            "date": ""
+          },
+          {
+            "claim": "The Office is an American mockumentary comedy about employees at the fictional Dunder Mifflin paper company\u2019s Scranton, Pennsylvania, branch; it adapted a British series for US audiences.",
+            "figure": "",
+            "source_url": "https://www.ebsco.com/research-starters/arts-and-entertainment/office-tv-series",
+            "date": "2005"
+          },
+          {
+            "claim": "The US series premiered on NBC on March 24, 2005, and ran for nine seasons and 201 episodes.",
+            "figure": "9 seasons; 201 episodes",
+            "source_url": "https://www.nbc.com/nbc-insider/brian-baumgartner-and-kate-flannery-talk-the-office-20th-anniversary",
+            "date": "March 24, 2005"
+          },
+          {
+            "claim": "In her memoir excerpt, Flannery says she was 39 and without an agent or manager when an agency assistant told her they were passing on her because of her \u201cage and your looks.\u201d",
+            "figure": "39 years old",
+            "source_url": "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09",
+            "date": "End of 2003"
+          },
+          {
+            "claim": "That rejection was from one agency, not the Office casting team: Newser\u2019s account of the memoir says Flannery signed with a different agency the next day, which sent her to audition for the NBC comedy.",
+            "figure": "The next day",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "End of 2003"
+          },
+          {
+            "claim": "Flannery first auditioned for Jan, then was called back for Meredith; after showrunner Greg Daniels told her to \u201cdo less,\u201d she re-auditioned that day and was hired, replacing an actor from the pilot.",
+            "figure": "",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "2004"
+          },
+          {
+            "claim": "Flannery\u2019s first day on The Office set was in September 2004, when she was 40.",
+            "figure": "40 years old",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "September 2004"
+          },
+          {
+            "claim": "The memoir excerpt and renewed attention to this story appeared as Overserved: The Lucky Life of the Office Drunk was being published.",
+            "figure": "272 pages",
+            "source_url": "https://www.simonandschuster.com/books/Overserved/Kate-Flannery/9781668068236",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "A 2025\u201326 study of major characters in broadcast and streaming programs found that 28% of major female characters, compared with 51% of major male characters, were 40 or older; these are on-screen character figures, not data on auditions or hiring decisions.",
+            "figure": "28% of major female characters; 51% of major male characters",
+            "source_url": "https://womenintvfilm.sdsu.edu/wp-content/uploads/2026/08/2025-26-Boxed-In-Report.pdf?ref=filmoiselle.com",
+            "date": "2025\u201326"
+          },
+          {
+            "claim": "NBC described The Office as a continuing cultural touchstone and said the full series was streaming exclusively on Peacock, giving fans a current way to revisit the show as Flannery\u2019s memoir renewed interest in her casting story.",
+            "figure": "9 seasons; 201 episodes",
+            "source_url": "https://www.nbc.com/nbc-insider/brian-baumgartner-and-kate-flannery-talk-the-office-20th-anniversary",
+            "date": ""
+          }
+        ],
+        "unknown": [
+          "The name of the agency and the assistant who delivered the rejection were not identified in the opened coverage.",
+          "The available sources do not establish that the agent\u2019s assessment represented the whole industry, or that age or appearance caused any specific casting decision. The study provides broader on-screen representation data, not evidence about Flannery\u2019s audition or the casting process.",
+          "I found no sourced evidence in the reviewed coverage establishing that Flannery\u2019s casting changed industry-wide hiring or representation."
+        ],
+        "sources": [
+          {
+            "title": "Brian Baumgartner & Kate Flannery Talk The Office's 20th Anniversary",
+            "url": "https://www.nbc.com/nbc-insider/brian-baumgartner-and-kate-flannery-talk-the-office-20th-anniversary"
+          },
+          {
+            "title": "The Office (TV series)",
+            "url": "https://www.ebsco.com/research-starters/arts-and-entertainment/office-tv-series"
+          },
+          {
+            "title": "I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ",
+            "url": "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09"
+          },
+          {
+            "title": "She Laughed Off Rejection, Then Got Her Big Break",
+            "url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html"
+          },
+          {
+            "title": "Overserved | Book by Kate Flannery | Official Publisher Page",
+            "url": "https://www.simonandschuster.com/books/Overserved/Kate-Flannery/9781668068236"
+          },
+          {
+            "title": "Boxed In: Women On Screen and Behind the Scenes on Broadcast ...",
+            "url": "https://womenintvfilm.sdsu.edu/wp-content/uploads/2026/08/2025-26-Boxed-In-Report.pdf?ref=filmoiselle.com"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "numbers",
+        "answer": "Flannery\u2019s account is a concrete case of a gatekeeper\u2019s rejection not being the final casting verdict: she says she was 39 and unrepresented, and Newser reports she was hired at 40 after signing with a different agency. The scale of what followed is clear in The Office\u2019s nine seasons and 201 episodes, its reported audience of tens of millions for a peak episode, and its substantial later streaming reach. Those audience figures have an unresolved discrepancy between NBCUniversal and the Television Academy, and the reporting reviewed does not show whether her experience reflects wider industry patterns.\n- At 39, Kate Flannery says she had no agent or manager, but was still performing her comedy act every Saturday and had guest-starred on a few network shows. [39 years old; comedy act every Saturday] (November 30, 2026) Source: I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ <https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09>\n- Newser reports that after an agent rejected her citing her age and looks, Flannery signed with a different agency the next day; it sent her to audition for The Office, and she was hired at 40. [The next day; 40 years old] (November 30, 2026) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- The Television Academy describes The Office as beginning with a six-episode tryout run, starting March 24, 2005\u2014a small initial run compared with the 201 episodes it ultimately aired. [6 episodes in the tryout run; 201 total episodes] (March 24, 2005 (tryout began); 2005\u20132013 (full run)) Source: Celebrate 20 Years of The Office | Television Academy <https://www.televisionacademy.com/features/online-originals/the-office-nbc-20th-anniversary>\n- NBCUniversal says the series ran for nine seasons and 201 episodes before its finale on May 16, 2013, giving Flannery\u2019s casting story a much longer arc than the show\u2019s original six-episode tryout. [9 seasons; 201 episodes] (May 16, 2013 (finale)) Source: Celebrating 20 Years of 'The Office' | NBCUNIVERSAL MEDIA <https://www.nbcuniversal.com/article/celebrating-20-years-office>\n- NBCUniversal reports that the February 1, 2009 episode \u201cStress Relief,\u201d which aired after the Super Bowl, attracted 24.6 million viewers\u2014an audience measured in tens of millions for one episode. [24.6 million viewers] (February 1, 2009) Source: Celebrating 20 Years of 'The Office' | NBCUNIVERSAL MEDIA <https://www.nbcuniversal.com/article/celebrating-20-years-office>\n- The Television Academy gives a lower figure for viewers of \u201cStress Relief\u201d than NBCUniversal does, so the sources disagree on the episode\u2019s audience total. [22.9 million viewers] (2009) Source: Celebrate 20 Years of The Office | Television Academy <https://www.televisionacademy.com/features/online-originals/the-office-nbc-20th-anniversary>\n- NBCUniversal reports that The Office and its Superfan episodes have accumulated more than 1.7 billion hours of viewing on Peacock\u2014streaming use measured in billions of hours. [Over 1.7 billion hours viewed] Source: Celebrating 20 Years of 'The Office' | NBCUNIVERSAL MEDIA <https://www.nbcuniversal.com/article/celebrating-20-years-office>\n- NBCUniversal says more than 500,000 accounts watch The Office and its Superfan episodes on an average day, while over 2 million accounts watch in an average month. [More than 500,000 accounts daily; over 2 million accounts monthly] Source: Celebrating 20 Years of 'The Office' | NBCUNIVERSAL MEDIA <https://www.nbcuniversal.com/article/celebrating-20-years-office>\n- NBCUniversal says the U.S. series has been licensed in over 230 territories, a reach well beyond its original setting in Scranton, Pennsylvania. [Over 230 territories] Source: Celebrating 20 Years of 'The Office' | NBCUNIVERSAL MEDIA <https://www.nbcuniversal.com/article/celebrating-20-years-office>\n- The Television Academy lists 42 Emmy nominations and five wins for The Office between 2006 and 2013, including Outstanding Comedy Series in 2006. [42 nominations; 5 wins] (2006\u20132013) Source: Celebrate 20 Years of The Office | Television Academy <https://www.televisionacademy.com/features/online-originals/the-office-nbc-20th-anniversary>\nNot found: I searched for the cited Entertainment Weekly coverage but did not find an accessible article page with additional figures; the available search result was an EW social post.; The sources reviewed do not provide an industry-wide statistic on how often performers are rejected for age or appearance, so Flannery\u2019s account cannot establish how representative her experience was.; I did not find a published figure in the reviewed sources for Flannery\u2019s pay, the financial value of her role, or how many auditions she attended before being cast.; NBCUniversal reports 24.6 million viewers for \u201cStress Relief,\u201d while the Television Academy reports 22.9 million. The pages reviewed do not explain the difference or specify measurement methods that would reconcile the totals.; The NBCUniversal page gives Peacock viewing figures but does not state a measurement date in the text opened.",
+        "findings": [
+          {
+            "claim": "At 39, Kate Flannery says she had no agent or manager, but was still performing her comedy act every Saturday and had guest-starred on a few network shows.",
+            "figure": "39 years old; comedy act every Saturday",
+            "source_url": "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "Newser reports that after an agent rejected her citing her age and looks, Flannery signed with a different agency the next day; it sent her to audition for The Office, and she was hired at 40.",
+            "figure": "The next day; 40 years old",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "The Television Academy describes The Office as beginning with a six-episode tryout run, starting March 24, 2005\u2014a small initial run compared with the 201 episodes it ultimately aired.",
+            "figure": "6 episodes in the tryout run; 201 total episodes",
+            "source_url": "https://www.televisionacademy.com/features/online-originals/the-office-nbc-20th-anniversary",
+            "date": "March 24, 2005 (tryout began); 2005\u20132013 (full run)"
+          },
+          {
+            "claim": "NBCUniversal says the series ran for nine seasons and 201 episodes before its finale on May 16, 2013, giving Flannery\u2019s casting story a much longer arc than the show\u2019s original six-episode tryout.",
+            "figure": "9 seasons; 201 episodes",
+            "source_url": "https://www.nbcuniversal.com/article/celebrating-20-years-office",
+            "date": "May 16, 2013 (finale)"
+          },
+          {
+            "claim": "NBCUniversal reports that the February 1, 2009 episode \u201cStress Relief,\u201d which aired after the Super Bowl, attracted 24.6 million viewers\u2014an audience measured in tens of millions for one episode.",
+            "figure": "24.6 million viewers",
+            "source_url": "https://www.nbcuniversal.com/article/celebrating-20-years-office",
+            "date": "February 1, 2009"
+          },
+          {
+            "claim": "The Television Academy gives a lower figure for viewers of \u201cStress Relief\u201d than NBCUniversal does, so the sources disagree on the episode\u2019s audience total.",
+            "figure": "22.9 million viewers",
+            "source_url": "https://www.televisionacademy.com/features/online-originals/the-office-nbc-20th-anniversary",
+            "date": "2009"
+          },
+          {
+            "claim": "NBCUniversal reports that The Office and its Superfan episodes have accumulated more than 1.7 billion hours of viewing on Peacock\u2014streaming use measured in billions of hours.",
+            "figure": "Over 1.7 billion hours viewed",
+            "source_url": "https://www.nbcuniversal.com/article/celebrating-20-years-office",
+            "date": ""
+          },
+          {
+            "claim": "NBCUniversal says more than 500,000 accounts watch The Office and its Superfan episodes on an average day, while over 2 million accounts watch in an average month.",
+            "figure": "More than 500,000 accounts daily; over 2 million accounts monthly",
+            "source_url": "https://www.nbcuniversal.com/article/celebrating-20-years-office",
+            "date": ""
+          },
+          {
+            "claim": "NBCUniversal says the U.S. series has been licensed in over 230 territories, a reach well beyond its original setting in Scranton, Pennsylvania.",
+            "figure": "Over 230 territories",
+            "source_url": "https://www.nbcuniversal.com/article/celebrating-20-years-office",
+            "date": ""
+          },
+          {
+            "claim": "The Television Academy lists 42 Emmy nominations and five wins for The Office between 2006 and 2013, including Outstanding Comedy Series in 2006.",
+            "figure": "42 nominations; 5 wins",
+            "source_url": "https://www.televisionacademy.com/features/online-originals/the-office-nbc-20th-anniversary",
+            "date": "2006\u20132013"
+          }
+        ],
+        "unknown": [
+          "I searched for the cited Entertainment Weekly coverage but did not find an accessible article page with additional figures; the available search result was an EW social post.",
+          "The sources reviewed do not provide an industry-wide statistic on how often performers are rejected for age or appearance, so Flannery\u2019s account cannot establish how representative her experience was.",
+          "I did not find a published figure in the reviewed sources for Flannery\u2019s pay, the financial value of her role, or how many auditions she attended before being cast.",
+          "NBCUniversal reports 24.6 million viewers for \u201cStress Relief,\u201d while the Television Academy reports 22.9 million. The pages reviewed do not explain the difference or specify measurement methods that would reconcile the totals.",
+          "The NBCUniversal page gives Peacock viewing figures but does not state a measurement date in the text opened."
+        ],
+        "sources": [
+          {
+            "title": "I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ",
+            "url": "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09"
+          },
+          {
+            "title": "She Laughed Off Rejection, Then Got Her Big Break",
+            "url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html"
+          },
+          {
+            "title": "Celebrate 20 Years of The Office | Television Academy",
+            "url": "https://www.televisionacademy.com/features/online-originals/the-office-nbc-20th-anniversary"
+          },
+          {
+            "title": "Celebrating 20 Years of 'The Office' | NBCUNIVERSAL MEDIA",
+            "url": "https://www.nbcuniversal.com/article/celebrating-20-years-office"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "people",
+        "answer": "Flannery\u2019s story is a documented case of one gatekeeper\u2019s rejection, followed soon by representation elsewhere and a role on The Office at 40\u2014not proof of a casting-wide verdict. AARP\u2019s separate survey shows age bias is reported by many older workers and links it to financial and retirement security and access to health insurance, while its expert frames youth-focused assumptions as a wider barrier. For viewers, the practical stakes can include income and benefits, though the sources do not quantify an individual\u2019s losses.\n- Kate Flannery\u2019s account says she was 39 and without an agent or manager in late 2003, but was still performing comedy and had guest-starred on network shows. [39 years old] (End of 2003) Source: I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ <https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09>\n- Flannery recalled that an assistant from an agency told her they were passing on her because of her age and looks; this was an agent-side rejection, not a verdict from The Office\u2019s casting team. (November 30, 2026) Source: 'The Office' star Kate Flannery lifts the lid on dark side of Hollywood <https://www.thenews.com.pk/latest/1425871-the-office-star-kate-flannery-lifts-the-lid-on-dark-side-of-hollywood>\n- A week later, Flannery had signed with a different agency, auditioned first for Jan and then for Meredith, and was hired at age 40 after a callback and re-audition. [40 years old] (Her first day on set was in September 2004) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- AARP reports that 64% of workers age 50-plus surveyed in 2025 had seen or experienced age discrimination at work, and 22% said they felt pushed out of their job because of their age. [64%; 22%] (2025 survey; interviews were conducted June 12\u201316 and July 17\u201328, 2025) Source: Age Discrimination Persists Among Older Workers <https://www.aarp.org/pri/topics/work-finances-retirement/employers-workforce/age-discrimination-workplace>\n- AARP says workplace age discrimination can harm workers\u2019 financial and retirement security and their ability to access benefits such as health insurance. (2025 survey) Source: Age Discrimination Persists Among Older Workers <https://www.aarp.org/pri/topics/work-finances-retirement/employers-workforce/age-discrimination-workplace>\n- AARP vice president Carly Roszkowski said, \u201cWe are part of an environment and a society that is obsessed with youth,\u201d and called for breaking down barriers and stereotypes across generations. (2026) Source: Many Older Workers Say They\u2019re Being Pushed Out <https://www.aarp.org/work/age-discrimination/age-bias-survey-2026>\n- Federal age-discrimination law covers applicants and employees age 40 or older and applies to employment decisions including hiring, pay, training and benefits; the EEOC lists a 180-day charge-filing period, which may be extended by state law. [40 years or older; 180 days] Source: Age Discrimination | U.S. Equal Employment Opportunity Commission <https://www.eeoc.gov/age-discrimination>\nNot found: I could not establish who the agency assistant was, or find a response from the agency; the cited accounts do not identify the person.; I found no published evidence that the agent-side rejection was an industry-wide judgment, or that it represented The Office\u2019s casting decision. The reported sequence instead shows Flannery later auditioning and getting the role through another agency.; The AARP figures describe surveyed workers\u2019 experiences and perceptions; I found no published estimate here of a specific dollar loss, extra job-search time, or individual health outcome caused by age discrimination.",
+        "findings": [
+          {
+            "claim": "Kate Flannery\u2019s account says she was 39 and without an agent or manager in late 2003, but was still performing comedy and had guest-starred on network shows.",
+            "figure": "39 years old",
+            "source_url": "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09",
+            "date": "End of 2003"
+          },
+          {
+            "claim": "Flannery recalled that an assistant from an agency told her they were passing on her because of her age and looks; this was an agent-side rejection, not a verdict from The Office\u2019s casting team.",
+            "figure": "",
+            "source_url": "https://www.thenews.com.pk/latest/1425871-the-office-star-kate-flannery-lifts-the-lid-on-dark-side-of-hollywood",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "A week later, Flannery had signed with a different agency, auditioned first for Jan and then for Meredith, and was hired at age 40 after a callback and re-audition.",
+            "figure": "40 years old",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "Her first day on set was in September 2004"
+          },
+          {
+            "claim": "AARP reports that 64% of workers age 50-plus surveyed in 2025 had seen or experienced age discrimination at work, and 22% said they felt pushed out of their job because of their age.",
+            "figure": "64%; 22%",
+            "source_url": "https://www.aarp.org/pri/topics/work-finances-retirement/employers-workforce/age-discrimination-workplace",
+            "date": "2025 survey; interviews were conducted June 12\u201316 and July 17\u201328, 2025"
+          },
+          {
+            "claim": "AARP says workplace age discrimination can harm workers\u2019 financial and retirement security and their ability to access benefits such as health insurance.",
+            "figure": "",
+            "source_url": "https://www.aarp.org/pri/topics/work-finances-retirement/employers-workforce/age-discrimination-workplace",
+            "date": "2025 survey"
+          },
+          {
+            "claim": "AARP vice president Carly Roszkowski said, \u201cWe are part of an environment and a society that is obsessed with youth,\u201d and called for breaking down barriers and stereotypes across generations.",
+            "figure": "",
+            "source_url": "https://www.aarp.org/work/age-discrimination/age-bias-survey-2026",
+            "date": "2026"
+          },
+          {
+            "claim": "Federal age-discrimination law covers applicants and employees age 40 or older and applies to employment decisions including hiring, pay, training and benefits; the EEOC lists a 180-day charge-filing period, which may be extended by state law.",
+            "figure": "40 years or older; 180 days",
+            "source_url": "https://www.eeoc.gov/age-discrimination",
+            "date": ""
+          }
+        ],
+        "unknown": [
+          "I could not establish who the agency assistant was, or find a response from the agency; the cited accounts do not identify the person.",
+          "I found no published evidence that the agent-side rejection was an industry-wide judgment, or that it represented The Office\u2019s casting decision. The reported sequence instead shows Flannery later auditioning and getting the role through another agency.",
+          "The AARP figures describe surveyed workers\u2019 experiences and perceptions; I found no published estimate here of a specific dollar loss, extra job-search time, or individual health outcome caused by age discrimination."
+        ],
+        "sources": [
+          {
+            "title": "I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ",
+            "url": "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09"
+          },
+          {
+            "title": "'The Office' star Kate Flannery lifts the lid on dark side of Hollywood",
+            "url": "https://www.thenews.com.pk/latest/1425871-the-office-star-kate-flannery-lifts-the-lid-on-dark-side-of-hollywood"
+          },
+          {
+            "title": "She Laughed Off Rejection, Then Got Her Big Break",
+            "url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html"
+          },
+          {
+            "title": "Age Discrimination Persists Among Older Workers",
+            "url": "https://www.aarp.org/pri/topics/work-finances-retirement/employers-workforce/age-discrimination-workplace"
+          },
+          {
+            "title": "Many Older Workers Say They\u2019re Being Pushed Out",
+            "url": "https://www.aarp.org/work/age-discrimination/age-bias-survey-2026"
+          },
+          {
+            "title": "Age Discrimination | U.S. Equal Employment Opportunity Commission",
+            "url": "https://www.eeoc.gov/age-discrimination"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "counter",
+        "answer": "Flannery\u2019s account makes the turning point vivid: one agent declined to represent her, but another agency connected her to The Office, where she ultimately landed Meredith after first auditioning for Jan. That is evidence that one gatekeeper\u2019s view was not a casting verdict in her case\u2014not proof that age bias is absent across the industry. Broader studies show older women remain underrepresented, but the available figures do not measure the specific 39\u201340-year-old television-actor cohort or independently test what happened in Flannery\u2019s audition process.\n- In her Wall Street Journal memoir excerpt, Kate Flannery says that at 39, near the end of 2003, she had no agent or manager but was still performing comedy and had guest-starred on network shows. [39 years old] (End of 2003) Source: I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ <https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09>\n- Flannery recounts that an agent rejected her, citing her age and looks; this is her memoir account, not an independently corroborated statement from the agent. (Nov 30, 2026) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- According to the memoir account, the day after that rejection Flannery signed with another agency, which sent her to audition for The Office. [The next day] (Nov 30, 2026) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- Flannery first auditioned for Jan Levinson, then was called back to read for Meredith Palmer; after a \u201cdo less\u201d note from Greg Daniels and a same-day re-audition with casting director Allison Jones, she says she was hired. [Two roles: Jan and Meredith] (Nov 30, 2026) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- The account says the 40-year-old Flannery replaced an actor from The Office pilot and began filming in September 2004. [40 years old] (September 2004) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- A San Diego State University research-center summary says women aged 60 and older accounted for 2% of major female characters in top-grossing films in 2025, while men aged 60 and older accounted for 8% of major male characters. [Women 60+: 2%; men 60+: 8% of major characters in their respective groups] (2025) Source: Martha Lauzen \u2013 Center for the Study of Women in Television & Film <https://womenintvfilm.sdsu.edu/author/picasso>\n- A Geena Davis Institute study found that characters aged 50 and older were more likely to appear in supporting or minor roles than as leads, and that a 50-plus character was a lead or co-lead in 10.9% of films and 33.7% of television shows studied. [10.9% of films; 33.7% of television shows] (Study covers 2010\u20132020) Source: Women Over 50: The Right To Be Seen on Screen <https://geenadavisinstitute.org/wp-content/uploads/2024/01/GDIGM-Next50-WomenOver50-Study.pdf>\nNot found: I could not verify the agent\u2019s identity or obtain the agent\u2019s account of the rejection; the quoted rationale is reported through Flannery\u2019s memoir account in the coverage reviewed.; The sources reviewed do not establish how much the agent\u2019s judgment represented broader casting practice, or what Flannery\u2019s career would have been without the second agency and The Office audition.; I did not find a directly comparable published rate for television roles specifically for women aged 39\u201340 in the sources reviewed. The available age-representation figures concern older cohorts, including women aged 60-plus in films and characters aged 50-plus across film and television, so they do not quantify Flannery\u2019s exact age group or this individual casting decision.",
+        "findings": [
+          {
+            "claim": "In her Wall Street Journal memoir excerpt, Kate Flannery says that at 39, near the end of 2003, she had no agent or manager but was still performing comedy and had guest-starred on network shows.",
+            "figure": "39 years old",
+            "source_url": "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09",
+            "date": "End of 2003"
+          },
+          {
+            "claim": "Flannery recounts that an agent rejected her, citing her age and looks; this is her memoir account, not an independently corroborated statement from the agent.",
+            "figure": "",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "Nov 30, 2026"
+          },
+          {
+            "claim": "According to the memoir account, the day after that rejection Flannery signed with another agency, which sent her to audition for The Office.",
+            "figure": "The next day",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "Nov 30, 2026"
+          },
+          {
+            "claim": "Flannery first auditioned for Jan Levinson, then was called back to read for Meredith Palmer; after a \u201cdo less\u201d note from Greg Daniels and a same-day re-audition with casting director Allison Jones, she says she was hired.",
+            "figure": "Two roles: Jan and Meredith",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "Nov 30, 2026"
+          },
+          {
+            "claim": "The account says the 40-year-old Flannery replaced an actor from The Office pilot and began filming in September 2004.",
+            "figure": "40 years old",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "September 2004"
+          },
+          {
+            "claim": "A San Diego State University research-center summary says women aged 60 and older accounted for 2% of major female characters in top-grossing films in 2025, while men aged 60 and older accounted for 8% of major male characters.",
+            "figure": "Women 60+: 2%; men 60+: 8% of major characters in their respective groups",
+            "source_url": "https://womenintvfilm.sdsu.edu/author/picasso",
+            "date": "2025"
+          },
+          {
+            "claim": "A Geena Davis Institute study found that characters aged 50 and older were more likely to appear in supporting or minor roles than as leads, and that a 50-plus character was a lead or co-lead in 10.9% of films and 33.7% of television shows studied.",
+            "figure": "10.9% of films; 33.7% of television shows",
+            "source_url": "https://geenadavisinstitute.org/wp-content/uploads/2024/01/GDIGM-Next50-WomenOver50-Study.pdf",
+            "date": "Study covers 2010\u20132020"
+          }
+        ],
+        "unknown": [
+          "I could not verify the agent\u2019s identity or obtain the agent\u2019s account of the rejection; the quoted rationale is reported through Flannery\u2019s memoir account in the coverage reviewed.",
+          "The sources reviewed do not establish how much the agent\u2019s judgment represented broader casting practice, or what Flannery\u2019s career would have been without the second agency and The Office audition.",
+          "I did not find a directly comparable published rate for television roles specifically for women aged 39\u201340 in the sources reviewed. The available age-representation figures concern older cohorts, including women aged 60-plus in films and characters aged 50-plus across film and television, so they do not quantify Flannery\u2019s exact age group or this individual casting decision."
+        ],
+        "sources": [
+          {
+            "title": "I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ",
+            "url": "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09"
+          },
+          {
+            "title": "She Laughed Off Rejection, Then Got Her Big Break",
+            "url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html"
+          },
+          {
+            "title": "Martha Lauzen \u2013 Center for the Study of Women in Television & Film",
+            "url": "https://womenintvfilm.sdsu.edu/author/picasso"
+          },
+          {
+            "title": "Women Over 50: The Right To Be Seen on Screen",
+            "url": "https://geenadavisinstitute.org/wp-content/uploads/2024/01/GDIGM-Next50-WomenOver50-Study.pdf"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "fact_desk_work",
+        "answer": "The available report supports that Flannery kept her restaurant job through The Office\u2019s first season, despite landing the role, and quotes her saying the work gave her financial security. It does not establish when she quit, so the specific timeline should not be extended beyond that first-season account. The article also describes an initial unsuccessful audition followed by a callback, but the work and quit timing still need confirmation from the requested direct interviews.\n- Kate Flannery played Meredith Palmer on the NBC sitcom The Office. Source: 'The Office' star Kate Flannery reveals Hollywood stars who gave her \u2018dark energy\u2019 <https://www.thenews.com.pk/latest/1425593-kate-flannery-reveals-hollywood-stars-who-gave-her-dark-energy>\n- A report on Flannery\u2019s account says she kept working at the restaurant during The Office\u2019s first season, even after she got the part. [first season] Source: 'The Office' star Kate Flannery reveals Hollywood stars who gave her \u2018dark energy\u2019 <https://www.thenews.com.pk/latest/1425593-kate-flannery-reveals-hollywood-stars-who-gave-her-dark-energy>\n- The report quotes Flannery explaining that she wanted money in her pocket and wanted to know she would not have to start from scratch if the acting job did not work out. Source: 'The Office' star Kate Flannery reveals Hollywood stars who gave her \u2018dark energy\u2019 <https://www.thenews.com.pk/latest/1425593-kate-flannery-reveals-hollywood-stars-who-gave-her-dark-energy>\n- The report says Flannery auditioned for Meredith, was not initially cast, and auditioned again after producers called her back when the original actress did not work out. Source: 'The Office' star Kate Flannery reveals Hollywood stars who gave her \u2018dark energy\u2019 <https://www.thenews.com.pk/latest/1425593-kate-flannery-reveals-hollywood-stars-who-gave-her-dark-energy>\nNot found: I could not establish from the sources opened when Flannery stopped waitressing. The article says she worked at the restaurant during the first season but does not give a quit date.; I could not verify the first-season work or the timing of her departure against direct NewsNation or NBC interviews. Targeted searches for those sources returned no results before the search tool reached its cap.",
+        "findings": [
+          {
+            "claim": "Kate Flannery played Meredith Palmer on the NBC sitcom The Office.",
+            "figure": "",
+            "source_url": "https://www.thenews.com.pk/latest/1425593-kate-flannery-reveals-hollywood-stars-who-gave-her-dark-energy",
+            "date": ""
+          },
+          {
+            "claim": "A report on Flannery\u2019s account says she kept working at the restaurant during The Office\u2019s first season, even after she got the part.",
+            "figure": "first season",
+            "source_url": "https://www.thenews.com.pk/latest/1425593-kate-flannery-reveals-hollywood-stars-who-gave-her-dark-energy",
+            "date": ""
+          },
+          {
+            "claim": "The report quotes Flannery explaining that she wanted money in her pocket and wanted to know she would not have to start from scratch if the acting job did not work out.",
+            "figure": "",
+            "source_url": "https://www.thenews.com.pk/latest/1425593-kate-flannery-reveals-hollywood-stars-who-gave-her-dark-energy",
+            "date": ""
+          },
+          {
+            "claim": "The report says Flannery auditioned for Meredith, was not initially cast, and auditioned again after producers called her back when the original actress did not work out.",
+            "figure": "",
+            "source_url": "https://www.thenews.com.pk/latest/1425593-kate-flannery-reveals-hollywood-stars-who-gave-her-dark-energy",
+            "date": ""
+          }
+        ],
+        "unknown": [
+          "I could not establish from the sources opened when Flannery stopped waitressing. The article says she worked at the restaurant during the first season but does not give a quit date.",
+          "I could not verify the first-season work or the timing of her departure against direct NewsNation or NBC interviews. Targeted searches for those sources returned no results before the search tool reached its cap."
+        ],
+        "sources": [
+          {
+            "title": "'The Office' star Kate Flannery reveals Hollywood stars who gave her \u2018dark energy\u2019",
+            "url": "https://www.thenews.com.pk/latest/1425593-kate-flannery-reveals-hollywood-stars-who-gave-her-dark-energy"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "fact_desk_timeline",
+        "answer": "The sourced chronology is: Flannery was 39 and without representation near the end of 2003; after an agent\u2019s rejection, she signed with another agency the next day. That agency later sent her to audition\u2014first for Jan, then for Meredith\u2014and she was hired after a same-day re-audition. Her first day on set was in September 2004; the sources available here do not pin down the number of days between signing and her first audition.\n- Flannery writes that at 39, near the end of 2003, she had no agent or manager but was still performing and had guest-starred on network shows. [39] (End of 2003) Source: I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ <https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09>\n- After an agent rejected her, citing her age and looks, Flannery says she signed with a different agency the very next day. [The next day] (End of 2003; exact day not reported) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- The new agency later sent Flannery to audition for The Office; she first read for Jan and was later called back to audition for Meredith. (After she signed; exact dates not reported) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- After showrunner Greg Daniels gave her a \u201cdo less\u201d note, Flannery re-auditioned with casting director Allison Jones that same day and learned she had been hired as Meredith, replacing an actor from the pilot. [Same-day re-audition] (Exact date not reported) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\n- Flannery says her first day on The Office set was in September 2004. (September 2004) Source: She Laughed Off Rejection, Then Got Her Big Break <https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html>\nNot found: I could not verify an exact one-week interval between signing and the first audition. The accessible WSJ excerpt gives the end-of-2003 context but is truncated before the audition chronology; Newser, summarizing the WSJ excerpt, says she signed the next day and that the agency \u201csoon\u201d sent her to audition. The available text therefore supports next-day signing followed by an audition later, but does not establish that \u201ca week later\u201d refers specifically to the first audition.",
+        "findings": [
+          {
+            "claim": "Flannery writes that at 39, near the end of 2003, she had no agent or manager but was still performing and had guest-starred on network shows.",
+            "figure": "39",
+            "source_url": "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09",
+            "date": "End of 2003"
+          },
+          {
+            "claim": "After an agent rejected her, citing her age and looks, Flannery says she signed with a different agency the very next day.",
+            "figure": "The next day",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "End of 2003; exact day not reported"
+          },
+          {
+            "claim": "The new agency later sent Flannery to audition for The Office; she first read for Jan and was later called back to audition for Meredith.",
+            "figure": "",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "After she signed; exact dates not reported"
+          },
+          {
+            "claim": "After showrunner Greg Daniels gave her a \u201cdo less\u201d note, Flannery re-auditioned with casting director Allison Jones that same day and learned she had been hired as Meredith, replacing an actor from the pilot.",
+            "figure": "Same-day re-audition",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "Exact date not reported"
+          },
+          {
+            "claim": "Flannery says her first day on The Office set was in September 2004.",
+            "figure": "",
+            "source_url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+            "date": "September 2004"
+          }
+        ],
+        "unknown": [
+          "I could not verify an exact one-week interval between signing and the first audition. The accessible WSJ excerpt gives the end-of-2003 context but is truncated before the audition chronology; Newser, summarizing the WSJ excerpt, says she signed the next day and that the agency \u201csoon\u201d sent her to audition. The available text therefore supports next-day signing followed by an audition later, but does not establish that \u201ca week later\u201d refers specifically to the first audition."
+        ],
+        "sources": [
+          {
+            "title": "I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ",
+            "url": "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09"
+          },
+          {
+            "title": "She Laughed Off Rejection, Then Got Her Big Break",
+            "url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "fact_desk_casting",
+        "answer": "The available accounts document that Flannery first auditioned for Jan and later auditioned for Meredith; The Viall Files gives the gap as two months. NBC quotes Flannery saying another actor had been hired for Meredith but needed to be replaced, after which she auditioned. The sources retrieved do not establish that this was specifically a pilot replacement or give a reason for the earlier casting not working out.\n- Kate Flannery said she originally auditioned for Jan, Michael\u2019s boss, before landing the role of Meredith. Source: Kate Flannery & Leslie David Baker Had an Office Reunion at ... - NBC <https://www.nbc.com/nbc-insider/kate-flannery-leslie-david-baker-had-an-office-reunion-at-a-philadelphia-flyers-game>\n- The Viall Files said Flannery auditioned for Meredith two months after auditioning for Jan. [Two months] Source: A masterclass in trusting the process. \u2764\ufe0f Kate Flannery originally ... <https://www.facebook.com/ViallFiles/videos/a-masterclass-in-trusting-the-process-%EF%B8%8Fkate-flannery-originally-auditioned-for-t/1466434455655567>\n- In an interview quoted by NBC, Flannery said someone else had been hired to play Meredith, that it did not work out, and that the production needed to replace her; Flannery then auditioned for the role. Source: Kate Flannery & Leslie David Baker Had an Office Reunion at ... - NBC <https://www.nbc.com/nbc-insider/kate-flannery-leslie-david-baker-had-an-office-reunion-at-a-philadelphia-flyers-game>\nNot found: The NBC source does not specify that the other actor\u2019s replacement happened during the pilot, identify that actor, or explain why the original casting did not work out.; The pages retrieved did not provide publication dates for these audition accounts.",
+        "findings": [
+          {
+            "claim": "Kate Flannery said she originally auditioned for Jan, Michael\u2019s boss, before landing the role of Meredith.",
+            "figure": "",
+            "source_url": "https://www.nbc.com/nbc-insider/kate-flannery-leslie-david-baker-had-an-office-reunion-at-a-philadelphia-flyers-game",
+            "date": ""
+          },
+          {
+            "claim": "The Viall Files said Flannery auditioned for Meredith two months after auditioning for Jan.",
+            "figure": "Two months",
+            "source_url": "https://www.facebook.com/ViallFiles/videos/a-masterclass-in-trusting-the-process-%EF%B8%8Fkate-flannery-originally-auditioned-for-t/1466434455655567",
+            "date": ""
+          },
+          {
+            "claim": "In an interview quoted by NBC, Flannery said someone else had been hired to play Meredith, that it did not work out, and that the production needed to replace her; Flannery then auditioned for the role.",
+            "figure": "",
+            "source_url": "https://www.nbc.com/nbc-insider/kate-flannery-leslie-david-baker-had-an-office-reunion-at-a-philadelphia-flyers-game",
+            "date": ""
+          }
+        ],
+        "unknown": [
+          "The NBC source does not specify that the other actor\u2019s replacement happened during the pilot, identify that actor, or explain why the original casting did not work out.",
+          "The pages retrieved did not provide publication dates for these audition accounts."
+        ],
+        "sources": [
+          {
+            "title": "Kate Flannery & Leslie David Baker Had an Office Reunion at ... - NBC",
+            "url": "https://www.nbc.com/nbc-insider/kate-flannery-leslie-david-baker-had-an-office-reunion-at-a-philadelphia-flyers-game"
+          },
+          {
+            "title": "A masterclass in trusting the process. \u2764\ufe0f Kate Flannery originally ...",
+            "url": "https://www.facebook.com/ViallFiles/videos/a-masterclass-in-trusting-the-process-%EF%B8%8Fkate-flannery-originally-auditioned-for-t/1466434455655567"
+          }
+        ],
+        "dropped_uncited": 0
+      }
+    ],
+    "sources": [
+      {
+        "title": "I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called - WSJ",
+        "url": "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09"
+      },
+      {
+        "title": "She Laughed Off Rejection, Then Got Her Big Break",
+        "url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html"
+      },
+      {
+        "title": "Kate Flannery from 'The Office' tells all in new memoir",
+        "url": "https://www.youtube.com/watch?v=h8GO1xK7WE0"
+      },
+      {
+        "title": "Brian Baumgartner & Kate Flannery Talk The Office's 20th Anniversary",
+        "url": "https://www.nbc.com/nbc-insider/brian-baumgartner-and-kate-flannery-talk-the-office-20th-anniversary"
+      },
+      {
+        "title": "The Office (TV series)",
+        "url": "https://www.ebsco.com/research-starters/arts-and-entertainment/office-tv-series"
+      },
+      {
+        "title": "Overserved | Book by Kate Flannery | Official Publisher Page",
+        "url": "https://www.simonandschuster.com/books/Overserved/Kate-Flannery/9781668068236"
+      },
+      {
+        "title": "Boxed In: Women On Screen and Behind the Scenes on Broadcast ...",
+        "url": "https://womenintvfilm.sdsu.edu/wp-content/uploads/2026/08/2025-26-Boxed-In-Report.pdf?ref=filmoiselle.com"
+      },
+      {
+        "title": "Celebrate 20 Years of The Office | Television Academy",
+        "url": "https://www.televisionacademy.com/features/online-originals/the-office-nbc-20th-anniversary"
+      },
+      {
+        "title": "Celebrating 20 Years of 'The Office' | NBCUNIVERSAL MEDIA",
+        "url": "https://www.nbcuniversal.com/article/celebrating-20-years-office"
+      },
+      {
+        "title": "'The Office' star Kate Flannery lifts the lid on dark side of Hollywood",
+        "url": "https://www.thenews.com.pk/latest/1425871-the-office-star-kate-flannery-lifts-the-lid-on-dark-side-of-hollywood"
+      },
+      {
+        "title": "Age Discrimination Persists Among Older Workers",
+        "url": "https://www.aarp.org/pri/topics/work-finances-retirement/employers-workforce/age-discrimination-workplace"
+      },
+      {
+        "title": "Many Older Workers Say They\u2019re Being Pushed Out",
+        "url": "https://www.aarp.org/work/age-discrimination/age-bias-survey-2026"
+      },
+      {
+        "title": "Age Discrimination | U.S. Equal Employment Opportunity Commission",
+        "url": "https://www.eeoc.gov/age-discrimination"
+      },
+      {
+        "title": "Martha Lauzen \u2013 Center for the Study of Women in Television & Film",
+        "url": "https://womenintvfilm.sdsu.edu/author/picasso"
+      },
+      {
+        "title": "Women Over 50: The Right To Be Seen on Screen",
+        "url": "https://geenadavisinstitute.org/wp-content/uploads/2024/01/GDIGM-Next50-WomenOver50-Study.pdf"
+      },
+      {
+        "title": "'The Office' star Kate Flannery reveals Hollywood stars who gave her \u2018dark energy\u2019",
+        "url": "https://www.thenews.com.pk/latest/1425593-kate-flannery-reveals-hollywood-stars-who-gave-her-dark-energy"
+      },
+      {
+        "title": "Kate Flannery & Leslie David Baker Had an Office Reunion at ... - NBC",
+        "url": "https://www.nbc.com/nbc-insider/kate-flannery-leslie-david-baker-had-an-office-reunion-at-a-philadelphia-flyers-game"
+      },
+      {
+        "title": "A masterclass in trusting the process. \u2764\ufe0f Kate Flannery originally ...",
+        "url": "https://www.facebook.com/ViallFiles/videos/a-masterclass-in-trusting-the-process-%EF%B8%8Fkate-flannery-originally-auditioned-for-t/1466434455655567"
+      }
+    ],
+    "searches": [
+      "Kate Flannery biography The Office Meredith casting age agent rejection interview",
+      "Kate Flannery recalls agent rejecting age looks before landing The Office Entertainment Weekly",
+      "The Office US series history premiered 2005 NBC Dunder Mifflin Scranton Pennsylvania official",
+      "Kate Flannery The Office audition agent said age looks exact quote interview",
+      "Kate Flannery casting The Office role Meredith audition history interview",
+      "Kate Flannery rejected age looks then The Office called agent interview",
+      "Kate Flannery agent rejected age looks The Office WSJ interview date",
+      "Kate Flannery rejected because age looks agent The Office interview WSJ details",
+      "Kate Flannery rejected agent age looks The Office called WSJ",
+      "actors age discrimination casting Hollywood study women age roles data primary study",
+      "Kate Flannery agent rejected age looks Office interview Entertainment Weekly",
+      "The Office US nine seasons 201 episodes NBC Peacock viewership record official",
+      "AARP age discrimination work survey workers financial health official study older adults 2024",
+      "older actresses ageism Hollywood study women actors casting age discrimination named expert quote",
+      "Kate Flannery agent rejected age looks before The Office Entertainment Weekly interview",
+      "Kate Flannery The Office ratings audience numbers viewership NBC official",
+      "Kate Flannery rejected age looks agent The Office WSJ interview numbers age 2026",
+      "Kate Flannery agent rejected age looks before The Office Entertainment Weekly",
+      "\"I Was Rejected Because of My Age and Looks\" \"Kate Flannery\"",
+      "Kate Flannery rejected agent age looks The Office WSJ interview 2026",
+      "Center Study Women Television Film 2024 2025 age 40 female characters report Lauzen report",
+      "Kate Flannery Overserved memoir age looks agent rejection Jan audition Meredith replaced pilot actress exact date first day September 2004",
+      "site:ew.com \"Kate Flannery\" \"age\" \"looks\" agent Office",
+      "Kate Flannery memoir agent rejected age looks WSJ November 2026 timeline The Office called",
+      "SAG-AFTRA age discrimination actors casting ageism report women Hollywood study",
+      "NBC The Office series official Meredith Palmer Kate Flannery 2005 2013 show history",
+      "USC Annenberg study age actresses roles ageism television film older women casting data",
+      "Kate Flannery Overserved memoir release date publisher 2026 official",
+      "\"agent rejecting her\" \"age\" \"looks\" Kate Flannery Entertainment Weekly",
+      "Kate Flannery age agent rejection Newser laughed off rejection big break article",
+      "site:eeoc.gov age discrimination employment act 40 years old filing deadline",
+      "site:wsj.com Kate Flannery \"age and your looks\" The Office memoir November 2026",
+      "\"I Was Rejected Because of My Age and Looks. Then \u2018The Office\u2019 Called\"",
+      "AARP 2026 age bias survey late 30s early 40s financial security health insurance expert Roszkowski",
+      "site:ew.com Kate Flannery agent age looks The Office Meredith November 2026",
+      "The Office Meredith Palmer Kate Flannery first episode September 2005 NBC official cast",
+      "Kate Flannery Overserved memoir publisher release date official Meredith Palmer The Office 2005 cast biography",
+      "site:ew.com Kate Flannery age looks agent The Office memoir 2026",
+      "Kate Flannery age looks agent one week different agency audition Jan then Meredith audition Allison Jones Greg Daniels memoir excerpt November 30",
+      "site:wsj.com Kate Flannery rejected age looks Overserved agent Office November 2026",
+      "Martha Lauzen 2024-25 television report female characters 40s 16% men over 40 54% study report",
+      "site:ew.com Kate Flannery agent age looks Office rejection 2026",
+      "Kate Flannery bio The Office official NBC Meredith actor interview Office Ladies guest agent age looks",
+      "site:ew.com Kate Flannery agent age looks The Office December 2026",
+      "AARP Research 2025 age discrimination survey 50-plus 2026 2025 survey methodology 2025 unemployment financial benefits",
+      "Kate Flannery memoir Overserved agent age looks \"next day\" signed agency Jan audition Meredith WSJ",
+      "EEOC Age Discrimination in Employment Act 40 years old 300 days charge official page",
+      "Kate Flannery The Office 2004 audition Meredith Jan Greg Daniels \"do less\" first day set September 2004 source",
+      "Kate Flannery Overserved The Lucky Life of The Office Drunk publisher publication date memoir official",
+      "The Office Stress Relief 24.6 million viewers February 1 2009 Nielsen NBC",
+      "site:nbcuniversal.com/article/celebrating-20-years-office 1.7 billion hours 500,000 accounts date",
+      "Kate Flannery rejected by agent because age looks The Office memoir November 30 2026 Entertainment Weekly"
+    ],
+    "pages_read": [
+      "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09",
+      "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+      "https://www.youtube.com/watch?v=h8GO1xK7WE0",
+      "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09",
+      "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+      "https://www.nbc.com/nbc-insider/brian-baumgartner-and-kate-flannery-talk-the-office-20th-anniversary",
+      "https://womenintvfilm.sdsu.edu/wp-content/uploads/2026/08/2025-26-Boxed-In-Report.pdf?ref=filmoiselle.com",
+      "https://womenintvfilm.sdsu.edu/author/picasso",
+      "https://geenadavisinstitute.org/wp-content/uploads/2024/01/GDIGM-Next50-WomenOver50-Study.pdf",
+      "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09",
+      "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+      "https://www.nbcuniversal.com/article/celebrating-20-years-office",
+      "https://www.televisionacademy.com/features/online-originals/the-office-nbc-20th-anniversary",
+      "https://www.nbc.com/nbc-insider/brian-baumgartner-and-kate-flannery-talk-the-office-20th-anniversary",
+      "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09",
+      "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+      "https://podscripts.co/podcasts/office-ladies/kate-flannery-walk-of-fame-and-more",
+      "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09",
+      "https://www.iheart.com/podcast/1119-pod-meets-world-98589488/episode/pod-meets-kate-flannery-351118867",
+      "https://www.aarp.org/work/age-discrimination/age-bias-survey-2026",
+      "https://www.aarp.org/pri/topics/work-finances-retirement/employers-workforce/age-discrimination-workplace",
+      "https://www.eeoc.gov/age-discrimination",
+      "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+      "https://www.thenews.com.pk/latest/1425871-the-office-star-kate-flannery-lifts-the-lid-on-dark-side-of-hollywood",
+      "https://www.ebsco.com/research-starters/arts-and-entertainment/office-tv-series",
+      "https://www.iheart.com/podcast/1119-pod-meets-world-98589488/episode/pod-meets-kate-flannery-351118867"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "Kate Flannery played Meredith Palmer on NBC\u2019s The Office.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "NBC Insider",
+          "url": "https://www.nbc.com/nbc-insider/brian-baumgartner-and-kate-flannery-talk-the-office-20th-anniversary",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F1"
+        },
+        {
+          "claim": "The Office is a mockumentary set at the Scranton, Pennsylvania, branch of a fictional paper company.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "EBSCO",
+          "url": "https://www.ebsco.com/research-starters/arts-and-entertainment/office-tv-series",
+          "date": "2005",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "Flannery says she was 39 and had neither an agent nor a manager near the end of 2003.",
+          "figure": "39 years old",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "The Wall Street Journal, Flannery\u2019s memoir excerpt",
+          "url": "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09",
+          "date": "Late 2003",
+          "confidence": "confirmed",
+          "id": "F3"
+        },
+        {
+          "claim": "Flannery says she was performing her comedy act every Saturday at the time.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "The Wall Street Journal, Flannery\u2019s memoir excerpt",
+          "url": "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09",
+          "date": "Late 2003",
+          "confidence": "confirmed",
+          "id": "F4"
+        },
+        {
+          "claim": "Flannery recalls that an agency assistant told her the agency was passing on representing her because of her age and looks.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "The Wall Street Journal, Flannery\u2019s memoir excerpt",
+          "url": "https://www.wsj.com/arts-culture/books/kate-flannery-overserved-excerpt-00264e09",
+          "date": "Late 2003",
+          "confidence": "confirmed",
+          "id": "F5"
+        },
+        {
+          "claim": "According to Newser\u2019s summary of her account, Flannery signed with a different agency the next day.",
+          "figure": "The next day",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Newser",
+          "url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+          "date": "Late 2003",
+          "confidence": "reported",
+          "id": "F6"
+        },
+        {
+          "claim": "The agency that signed Flannery sent her to audition for The Office.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "Newser",
+          "url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+          "date": "Reported November 30, 2026",
+          "confidence": "reported",
+          "id": "F7"
+        },
+        {
+          "claim": "Flannery says she initially auditioned for Jan, not Meredith.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "NBC Insider",
+          "url": "https://www.nbc.com/nbc-insider/kate-flannery-leslie-david-baker-had-an-office-reunion-at-a-philadelphia-flyers-game",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F8"
+        },
+        {
+          "claim": "Flannery says she auditioned for Meredith after the production needed to replace an actor it had already hired for the part.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "NBC Insider",
+          "url": "https://www.nbc.com/nbc-insider/kate-flannery-leslie-david-baker-had-an-office-reunion-at-a-philadelphia-flyers-game",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F9"
+        },
+        {
+          "claim": "Flannery was 40 when she got the role of Meredith.",
+          "figure": "40 years old",
+          "comparison": "She says she was 39 when the agency turned her down.",
+          "kind": "timeline",
+          "source": "Newser",
+          "url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+          "date": "2004",
+          "confidence": "reported",
+          "id": "F10"
+        },
+        {
+          "claim": "Flannery\u2019s first day on the set of The Office was in September 2004.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Newser",
+          "url": "https://www.newser.com/story/400815/she-laughed-off-rejection-then-got-her-big-break.html",
+          "date": "September 2004",
+          "confidence": "reported",
+          "id": "F11"
+        },
+        {
+          "claim": "Flannery says she kept waiting tables during the show\u2019s first season.",
+          "figure": "First season",
+          "comparison": "",
+          "kind": "human",
+          "source": "NewsNation, interview with Flannery",
+          "url": "https://www.youtube.com/watch?v=h8GO1xK7WE0",
+          "date": "November 23, 2026",
+          "confidence": "confirmed",
+          "id": "F12"
+        },
+        {
+          "claim": "The Office began with a six-episode tryout run.",
+          "figure": "6 episodes",
+          "comparison": "The series ultimately ran for 201 episodes.",
+          "kind": "number",
+          "source": "Television Academy",
+          "url": "https://www.televisionacademy.com/features/online-originals/the-office-nbc-20th-anniversary",
+          "date": "March 24, 2005",
+          "confidence": "confirmed",
+          "id": "F13"
+        },
+        {
+          "claim": "The Office ultimately ran for nine seasons.",
+          "figure": "9 seasons",
+          "comparison": "",
+          "kind": "number",
+          "source": "NBCUniversal",
+          "url": "https://www.nbcuniversal.com/article/celebrating-20-years-office",
+          "date": "2005\u20132013",
+          "confidence": "confirmed",
+          "id": "F14"
+        },
+        {
+          "claim": "The Office aired 201 episodes in all.",
+          "figure": "201 episodes",
+          "comparison": "Its initial run was six episodes.",
+          "kind": "number",
+          "source": "NBCUniversal",
+          "url": "https://www.nbcuniversal.com/article/celebrating-20-years-office",
+          "date": "2005\u20132013",
+          "confidence": "confirmed",
+          "id": "F15"
+        },
+        {
+          "claim": "Flannery\u2019s memoir, Overserved: The Lucky Life of the Office Drunk, has a December 1, 2026, publication date.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Simon & Schuster",
+          "url": "https://www.simonandschuster.com/books/Overserved/Kate-Flannery/9781668068236",
+          "date": "December 1, 2026",
+          "confidence": "confirmed",
+          "id": "F16"
+        },
+        {
+          "claim": "In the 2025\u201326 Boxed In study of broadcast and streaming programs, 28% of major female characters were 40 or older.",
+          "figure": "28%",
+          "comparison": "51% of major male characters were 40 or older; these figures describe characters, not hiring decisions.",
+          "kind": "counter",
+          "source": "San Diego State University Center for the Study of Women in Television and Film",
+          "url": "https://womenintvfilm.sdsu.edu/wp-content/uploads/2026/08/2025-26-Boxed-In-Report.pdf?ref=filmoiselle.com",
+          "date": "2025\u201326",
+          "confidence": "confirmed",
+          "id": "F17"
+        }
+      ],
+      "answers": [
+        {
+          "id": "who",
+          "answer": "Kate Flannery is the actor who played Meredith Palmer on NBC\u2019s The Office.",
+          "fact_ids": [
+            "F1"
+          ]
+        },
+        {
+          "id": "where",
+          "answer": "Flannery was performing comedy before joining a sitcom set in a fictional paper company\u2019s Scranton, Pennsylvania, office.",
+          "fact_ids": [
+            "F1",
+            "F2",
+            "F4"
+          ]
+        },
+        {
+          "id": "what",
+          "answer": "Flannery says one agency turned her down for representation, but another signed her and sent her to audition for The Office.",
+          "fact_ids": [
+            "F5",
+            "F6",
+            "F7"
+          ]
+        },
+        {
+          "id": "why",
+          "answer": "Flannery recalls being told that the agency passed on her because of her age and looks.",
+          "fact_ids": [
+            "F5"
+          ]
+        },
+        {
+          "id": "obstacle",
+          "answer": "At 39, Flannery had no agent or manager, and the agency she approached declined to represent her.",
+          "fact_ids": [
+            "F3",
+            "F5"
+          ]
+        },
+        {
+          "id": "change",
+          "answer": "Flannery landed the role of Meredith at 40, but she still waited tables during the show\u2019s first season.",
+          "fact_ids": [
+            "F10",
+            "F12"
+          ]
+        },
+        {
+          "id": "you",
+          "answer": "One gatekeeper\u2019s no was not a verdict on Flannery\u2019s ability to get the job: another agency signed her, and the show hired her.",
+          "fact_ids": [
+            "F5",
+            "F6",
+            "F7",
+            "F10"
+          ]
+        }
+      ],
+      "connections": [
+        "F5 -> F6\u2013F7: The first agency said no to representing Flannery; a different agency signed her and sent her to audition. The first no was not a casting decision and did not cause the later offer.",
+        "F8\u2013F9 -> F10: Flannery first read for Jan; a vacancy in a different role gave her the chance to read for Meredith. That explains the opening, not why casting chose her.",
+        "F10 -> F12\u2013F15: Landing the role did not immediately end her restaurant work. She kept waiting tables during the short first season of a show that eventually ran for nine seasons.",
+        "F17 alongside F5: The study supplies broader context about who appears on screen, but it cannot explain the agency\u2019s decision or measure bias in Flannery\u2019s auditions."
+      ],
+      "surprise": "Flannery says she kept waiting tables during the first season of The Office even after she had landed the role of Meredith.",
+      "human_stake": "Getting cast changed Flannery\u2019s career, but it did not immediately replace her restaurant work: she was still waiting tables during the first season.",
+      "viewer_relevance": "Flannery\u2019s memoir gives fans the story behind a familiar character and makes a distinction that travels beyond Hollywood: the person who says no may not be the person who decides whether you get the job.",
+      "open_questions": [
+        "The rejecting agency and the assistant who delivered the message are not identified in the accounts reviewed, and there is no response from the agency.",
+        "The exact interval between signing with the second agency and the first audition is not established; the next-day timing applies to signing, not auditioning.",
+        "The sources do not establish why the production replaced the earlier actor or why it ultimately chose Flannery.",
+        "The reviewed sources do not establish when Flannery stopped waiting tables."
+      ],
+      "visual_world": [
+        "An empty comedy stage with a microphone and stool.",
+        "A restaurant server\u2019s hands setting a table.",
+        "A restaurant order pad beside a stack of plates.",
+        "An unbranded desk phone on an office desk.",
+        "A generic audition waiting area with empty chairs.",
+        "Hands turning pages of an unbranded audition script, shown as illustrative footage rather than a reenactment.",
+        "Stacks of printer paper beside an unbranded office copier.",
+        "A street-level establishing shot of downtown Scranton."
+      ],
+      "follow_up": []
+    }
+  },
+  "research_rounds": 0,
+  "treatment": {
+    "logline": "With her memoir out today, Kate Flannery looks back on how one agency passed on representing her at 39, a different agency got her in the room for The Office, and playing Meredith didn\u2019t immediately mean she could stop waiting tables.",
+    "central_question": "How did Kate Flannery go from an agency turning her down to playing Meredith, and what did getting cast actually change for her?",
+    "surprise": "Flannery says she kept waiting tables during the first season of The Office, even after landing the role of Meredith.",
+    "viewer_stakes": "If you\u2019ve ever taken one rejection as a sign to stop trying, Flannery\u2019s story gives you a useful distinction: someone can say no to representing or recommending you without having the power to decide whether you get the job.",
+    "subscribe_promise": "Signal & Story traces the steps a rejection-to-stardom headline skips: who said no, who got Flannery an audition, and what getting cast did and didn\u2019t change.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "Open on the two jobs Kate Flannery held at once: The Office and waiting tables.",
+        "fact_ids": [
+          "F1",
+          "F12"
+        ],
+        "answers": [],
+        "seconds": 4.0,
+        "visual": "Illustrative close-up of a server\u2019s hands setting down a plate, with the overlay \u201cKate Flannery \u2022 The Office, Season 1.\u201d"
+      },
+      {
+        "purpose": "setup",
+        "point": "After Amara\u2019s sign-on, identify Flannery as Meredith Palmer and rewind to late 2003, when she was 39, performing comedy every Saturday, and had no agent or manager.",
+        "fact_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "F4"
+        ],
+        "answers": [
+          "who",
+          "where"
+        ],
+        "seconds": 11.0,
+        "visual": "Amara on camera for the sign-on, with a lower third identifying Meredith and the show\u2019s fictional Scranton paper office; then cut to an empty comedy stage with a mic and stool, labeled \u201cLate 2003 \u2022 Age 39.\u201d"
+      },
+      {
+        "purpose": "stakes",
+        "point": "In her Wall Street Journal memoir excerpt, Flannery recalls an agency assistant telling her the agency wouldn\u2019t represent her because of her age and looks.",
+        "fact_ids": [
+          "F3",
+          "F5"
+        ],
+        "answers": [
+          "why",
+          "obstacle"
+        ],
+        "seconds": 9.0,
+        "visual": "Illustrative still life of an unbranded desk phone; label the decision \u201cRepresentation\u201d and credit Flannery\u2019s memoir excerpt on screen, without staging a call."
+      },
+      {
+        "purpose": "evidence",
+        "point": "A different agency signed her the next day and later sent her to audition for The Office, making clear that the first agency\u2019s no wasn\u2019t a decision by the show.",
+        "fact_ids": [
+          "F5",
+          "F6",
+          "F7"
+        ],
+        "answers": [
+          "what"
+        ],
+        "seconds": 9.0,
+        "visual": "Timeline card: \u201cAgency passes\u201d \u2192 \u201cDifferent agency signs her the next day\u201d \u2192 \u201cLater: The Office audition\u201d; credit Newser\u2019s summary on screen."
+      },
+      {
+        "purpose": "rehook",
+        "point": "Reveal that Flannery\u2019s first audition for The Office was for Jan, not Meredith.",
+        "fact_ids": [
+          "F8"
+        ],
+        "answers": [],
+        "seconds": 5.0,
+        "visual": "Overhead shot of generic audition pages with a graphic overlay reading \u201cFirst audition: Jan\u201d; credit Flannery\u2019s NBC Insider account."
+      },
+      {
+        "purpose": "turn",
+        "point": "Flannery says she got to read for Meredith when the production needed to replace the actor it had already hired, which explains the opening but not why casting chose her.",
+        "fact_ids": [
+          "F9",
+          "F10"
+        ],
+        "answers": [],
+        "seconds": 7.0,
+        "visual": "Illustrative shot of empty waiting-room chairs with a simple overlay: \u201cA different role opens: Meredith.\u201d"
+      },
+      {
+        "purpose": "payoff",
+        "point": "Flannery landed Meredith at 40, older than she\u2019d been when the first agency passed on representing her.",
+        "fact_ids": [
+          "F1",
+          "F3",
+          "F5",
+          "F10"
+        ],
+        "answers": [],
+        "seconds": 6.0,
+        "visual": "Comparison card: \u201c39: Agency passes on representation\u201d / \u201c40: The Office casts her as Meredith.\u201d"
+      },
+      {
+        "purpose": "payoff",
+        "point": "Getting cast changed her career but didn\u2019t immediately replace her restaurant work: she says she waited tables through the show\u2019s six-episode first season.",
+        "fact_ids": [
+          "F10",
+          "F12",
+          "F13"
+        ],
+        "answers": [
+          "change"
+        ],
+        "seconds": 8.0,
+        "visual": "Return to the restaurant table from the hook, then cut to an order pad beside a stack of plates; add \u201cFirst season \u2022 6 episodes\u201d and an on-screen NewsNation interview credit."
+      },
+      {
+        "purpose": "takeaway",
+        "point": "Give viewers one question to carry into their next rejection: did the person who said no actually decide who got the job?",
+        "fact_ids": [
+          "F5",
+          "F6",
+          "F7",
+          "F10"
+        ],
+        "answers": [
+          "you"
+        ],
+        "seconds": 6.0,
+        "visual": "Amara on camera beside the two labels \u201cWho represents you?\u201d and \u201cWho hires you?\u201d"
+      },
+      {
+        "purpose": "question",
+        "point": "Invite viewers to share a time someone turned them down for an opportunity but someone else gave them a shot.",
+        "fact_ids": [],
+        "answers": [],
+        "seconds": 5.0,
+        "visual": "Hold on Amara with the comment prompt \u201cWhen did someone else give you a shot?\u201d"
+      }
+    ],
+    "runtime_reason": "At 70 seconds, the edit has room to distinguish the agency\u2019s decision from the show\u2019s, explain why Flannery read for two roles, and return to the restaurant shift that keeps the story from becoming an overnight-success fable.",
+    "runtime_s": 70,
+    "notes": []
+  },
+  "target_duration_s": 70,
+  "reason": "AIError: Writer: agent run failed: Error code: 400 - Invalid schema for response_format 'final_output': In context=('properties', 'beats', 'items'), 'required' is required to be supplied and to be an array including every key in properties. Missing 'section'.",
+  "retrospective": {
+    "summary": "The Writer\u2019s run stopped before drafting because the response schema declared `section` on beat items without listing it in `required`. No script was produced, so the video\u2019s editorial quality could not be assessed.",
+    "blame": [
+      {
+        "agent": "writer",
+        "failure": "The Writer\u2019s response schema omitted `section` from the beat item\u2019s `required` array, blocking script generation.",
+        "severity": "blocker"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "L-c235f79f57",
+        "agent": "writer",
+        "lesson": "Before starting a run, check that every object in the structured-output schema, including objects nested inside arrays, lists every declared property in its `required` array.",
+        "evidence": "The API returned HTTP 400 because the `beats` item schema omitted `section` from `required`; the run completed zero writing rounds."
+      }
+    ]
+  },
+  "agent_versions": {
+    "fact_desk": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk@human_interest": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher@human_interest": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective@human_interest": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "showrunner": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor@human_interest": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer@human_interest": {
+      "version": 1,
+      "slot": "champion"
+    }
+  },
+  "lessons_shown": {
+    "story_editor": [
+      "L-05f3dc71da",
+      "L-ae2e67928b"
+    ],
+    "writer": [
+      "L-1d2dc1654c"
+    ]
+  },
+  "eval_case": "20261201-124042-6ff7",
+  "finished": "2026-12-01T12:43:32",
+  "cost_usd": 0.695824,
+  "cost_by_stage": {
+    "showrunner": 0.024408,
+    "research": 0.500587,
+    "fact_desk": 0.134014,
+    "treatment": 0.029954,
+    "overhead": 1e-06,
+    "retrospective": 0.00686
+  },
+  "ai_calls": 84,
+  "model_requests": 121,
+  "rework": {
+    "script_repairs": 0,
+    "voice_takes": 0,
+    "renders": 0,
+    "direction_runs": 0,
+    "follow_up_research": 0,
+    "template_builds": 0,
+    "writer_runs": 2,
+    "critic_runs": 0
+  },
+  "export_errors": [],
+  "errors": [
+    {
+      "span": "stage.writing",
+      "error": "AIError: Writer: agent run failed: Error code: 400 - Invalid schema for response_format 'final_output': In context=('properties', 'beats', 'items'), 'required' is required to be supplied and to be an array including every key in properties. Missing 'section'."
+    },
+    {
+      "span": "run",
+      "error": "AIError: Writer: agent run failed: Error code: 400 - Invalid schema for response_format 'final_output': In context=('properties', 'beats', 'items'), 'required' is required to be supplied and to be an array including every key in properties. Missing 'section'."
+    }
+  ]
+}
