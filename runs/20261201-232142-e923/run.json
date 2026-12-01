@@ -1,0 +1,2592 @@
+{
+  "run_id": "20261201-232142-e923",
+  "started": "2026-12-01T23:21:43",
+  "status": "failed_voice",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 330,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.25,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "The Padres are reportedly bringing back starter Michael King and extending closer Mason Miller in a $191 million combined bet on improving their chances of winning their first World Series.",
+      "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+      "severity": "block",
+      "detail": "The script gives specific performance figures and explains how Miller\u2019s contract choices could change his total, offering more than a headline summary."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "track.ok",
+      "ok": false,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": "'); regenerate/correct the narration or verify its transcript before rendering.; recording a pickup for line 5\n    ! alignment line 1: estimating 'dollar'\n    ! alignment line 2: estimating 'and'\n    ! Narration error: Narration: VO line 5 has unmatched words ('twenty twenty five, twenty twenty six.'); regenerate/correct the narration or verify its transcript before rendering.; skipping narration\n"
+    }
+  ],
+  "notes": [
+    "showrunner risk: Attribute both deals to reporting; $191 million is the sum of the reported headline values across different contract lengths, not a one-year payroll figure.",
+    "showrunner risk: Don\u2019t infer guarantees, incentives, payment schedules, or future performance from the headlines.",
+    "showrunner risk: Use generic mound and bullpen footage with contract graphics; don\u2019t imply stock footage depicts either player."
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "orchestration": "lean",
+  "render": true,
+  "seed": null,
+  "page": null,
+  "brief": {
+    "topic": "Michael King and the Padres\u2019 $191 million pitching push",
+    "archetype": "sport",
+    "angle": "Put Michael King\u2019s reported $108 million deal beside closer Mason Miller\u2019s reported $83 million deal and you get a $191 million bet on two very different jobs: starting games and getting the final outs.",
+    "audience_value": "Viewers will understand what San Diego is paying for at opposite ends of a game and why the two headline dollar figures aren\u2019t a like-for-like comparison.",
+    "emotion": "curiosity",
+    "why_now": "Today\u2019s AP-sourced report of a six-year deal for Miller gives new context to Monday\u2019s reports that King is returning on a four-year deal.",
+    "headline_ids": [
+      20,
+      22,
+      24,
+      26,
+      29
+    ],
+    "suitability": 9,
+    "risks": [
+      "Attribute both deals to reporting; $191 million is the sum of the reported headline values across different contract lengths, not a one-year payroll figure.",
+      "Don\u2019t infer guarantees, incentives, payment schedules, or future performance from the headlines.",
+      "Use generic mound and bullpen footage with contract graphics; don\u2019t imply stock footage depicts either player."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 20,
+      "title": "King returning to Padres on four-year, $108M deal (sources) - MLB.com",
+      "source": "MLB.com",
+      "date": "Mon, 30 Nov 2026 06:11:26 GMT",
+      "topic": "michael king"
+    },
+    {
+      "id": 22,
+      "title": "Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says - WSLS",
+      "source": "WSLS",
+      "date": "Tue, 01 Dec 2026 17:15:54 GMT",
+      "topic": "michael king"
+    },
+    {
+      "id": 24,
+      "title": "Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency - Sports Illustrated",
+      "source": "Sports Illustrated",
+      "date": "Mon, 30 Nov 2026 02:29:25 GMT",
+      "topic": "michael king"
+    },
+    {
+      "id": 26,
+      "title": "In a bold frenzy, Padres spend big to land Seiya Suzuki, Michael King, Ty France, Bryan Abreu and Shane Bieber - The New York Times",
+      "source": "The New York Times",
+      "date": "Mon, 30 Nov 2026 07:49:14 GMT",
+      "topic": "michael king"
+    },
+    {
+      "id": 29,
+      "title": "LONG LIVE THE KING: Padres STRENGTHEN Rotation With Michael King & Shane Bieber Signings - fox61.com",
+      "source": "fox61.com",
+      "date": "Mon, 30 Nov 2026 19:16:00 GMT",
+      "topic": "michael king"
+    }
+  ],
+  "host": {
+    "name": "Leo Brooks",
+    "role": "Sport",
+    "voice_persona": "energetic",
+    "character": "an enthusiastic sports correspondent who respects the players and knows the stakes",
+    "voice_id": "verse",
+    "channel": "Signal & Story",
+    "sign_on": {
+      "placement": "after_hook",
+      "line": "I'm Leo Brooks, for Signal and Story."
+    }
+  },
+  "playbook": {
+    "archetype": "sport",
+    "version": 1,
+    "slot": "champion"
+  },
+  "lean": {
+    "steps": {
+      "pick": {
+        "standard_usd": 0.02,
+        "actual_usd": 0.021869,
+        "runs": 1
+      },
+      "evidence": {
+        "standard_usd": 0.3,
+        "actual_usd": 0.361771,
+        "runs": 1
+      },
+      "spine": {
+        "standard_usd": 0.04,
+        "actual_usd": 0.054294,
+        "runs": 1
+      },
+      "script": {
+        "standard_usd": 0.15,
+        "actual_usd": 0.125282,
+        "runs": 1
+      },
+      "sound": {
+        "standard_usd": 0.015,
+        "actual_usd": 0.009011,
+        "runs": 1
+      },
+      "voice": {
+        "standard_usd": 0.0,
+        "actual_usd": 0.052905,
+        "runs": 1
+      }
+    },
+    "andon": [],
+    "acknowledged": []
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: Michael King and the Padres\u2019 $191 million pitching push\nAngle: Put Michael King\u2019s reported $108 million deal beside closer Mason Miller\u2019s reported $83 million deal and you get a $191 million bet on two very different jobs: starting games and getting the final outs.\nWhy it matters: Viewers will understand what San Diego is paying for at opposite ends of a game and why the two headline dollar figures aren\u2019t a like-for-like comparison.\nRecent coverage:\n- King returning to Padres on four-year, $108M deal (sources) - MLB.com (MLB.com)\n- Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says - WSLS (WSLS)\n- Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency - Sports Illustrated (Sports Illustrated)\n- In a bold frenzy, Padres spend big to land Seiya Suzuki, Michael King, Ty France, Bryan Abreu and Shane Bieber - The New York Times (The New York Times)\n- LONG LIVE THE KING: Padres STRENGTHEN Rotation With Michael King & Shane Bieber Signings - fox61.com (fox61.com)\nThe finished video must answer these viewer questions; find sourced answers to the ones your desk covers:\n- what: What happened - the result or the moment?\n- who: Who did it, and who were they up against?\n- stakes: What was at stake - standings, a record, a career?\n- why: How did it happen - the key turning point?\n- scale: Which number shows how big this is? - with every number that shows its size\n- next: What happens next for them?\n- where: Where and when did it happen? (if the facts allow)\n",
+    "answer": "### Story desk\nSan Diego\u2019s reported $191 million pitching commitment is split between King, a starter expected to lead the rotation, and Miller, a closer retained by extension. The headline values are not a like-for-like comparison: King\u2019s reported deal is four years and includes an opt-out, while Miller\u2019s is a six-year extension with reported player and team options. Both agreements were reported as not yet formally announced by the Padres at the time of the cited coverage.\n- On Sunday night, Nov. 29, San Diego agreed to bring right-handed starter Michael King back on a reported four-year contract worth $108 million. [$108 million over four years] (Sunday night, Nov. 29, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- King had opted out of the final two years of his previous three-year, $75 million Padres contract to become a free agent. [Two years remaining; previous contract: three years, $75 million] (Before the reported agreement on Nov. 29, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- MLB.com reported that King\u2019s new deal includes an opt-out after its second year and a limited no-trade clause. [Opt-out after year two] (Nov. 30, 2026) Source: Padres make free agency splash with multiple contracts <https://www.mlb.com/news/padres-multiple-free-agency-contracts>\n- King is a right-handed starter, and MLB.com said he was expected to headline San Diego\u2019s rotation. (Nov. 30, 2026) Source: Padres make free agency splash with multiple contracts <https://www.mlb.com/news/padres-multiple-free-agency-contracts>\n- King made 32 starts for San Diego in the 2026 regular season and posted a 3.21 ERA. [32 starts; 3.21 ERA] (2026 regular season) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- On Tuesday, Dec. 1, closer Mason Miller agreed to a reported six-year, $83 million extension with San Diego. [$83 million over six years] (Tuesday, Dec. 1, 2026) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says - FOX Sports <https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says>\n- MLB.com reported that Miller\u2019s extension buys out his three remaining arbitration years and one additional season, and could reach $110 million under its reported option structure. [Three arbitration years plus one additional season; maximum reported value of $110 million over six years] (Dec. 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- MLB.com reported two $19 million player options for Miller after the 2030 and 2031 seasons; if he declines the first, the Padres can exercise a two-year team option at $32.5 million per year. [Two $19 million player options; two-year team option at $32.5 million per year] (Dec. 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller was due to become a free agent after the 2029 season, and MLB.com said the extension keeps him with San Diego through 2031. [Free agency after 2029; reported club control through 2031] (Dec. 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller\u2019s reported 2026 season included 66 appearances, 70 innings, a 1.67 ERA and 129 strikeouts; the Associated Press report also gave him 38 saves. [66 appearances; 70 innings; 1.67 ERA; 129 strikeouts; 38 saves] (2026 season) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says - FOX Sports <https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says>\n- Adding the two reported headline contract values gives a combined $191 million, but the deals cover different durations and are structured differently: King\u2019s is a free-agent deal, while Miller\u2019s is an extension with reported options. [$191 million combined; four years for King and six years for Miller] (King agreement reported Nov. 29, 2026; Miller agreement reported Dec. 1, 2026) Source: Padres make free agency splash with multiple contracts <https://www.mlb.com/news/padres-multiple-free-agency-contracts>\n- At the time of MLB.com\u2019s reports, the Padres had not announced King\u2019s reported deal; MLB.com said several of the Sunday free-agent deals were pending physicals and finalization. (Nov. 30, 2026) Source: Padres make free agency splash with multiple contracts <https://www.mlb.com/news/padres-multiple-free-agency-contracts>\n- The AP report said the Padres had not yet announced Miller\u2019s agreement when it reported the deal on Tuesday. (Tuesday, Dec. 1, 2026) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says - FOX Sports <https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says>\nNot found: I did not find a disclosed physical signing location for either agreement in the MLB.com or AP reporting reviewed; the reports identify the San Diego Padres, not a venue.; I did not find the identity of a competing club or details of rival offers for King or Miller in the MLB.com and AP reports reviewed.; The cited reports describe the agreements as source-reported and not yet announced by the club at publication; I did not find a subsequent official Padres announcement in the sources reviewed.\n\n### Context desk\nThe $191 million headline combines two very different jobs: King supplies starting innings, while Miller is paid to close games and secure the final outs. San Diego\u2019s rotation need and the loss of a major bullpen arm help explain the roster logic, while the new owners\u2019 stated all-in posture and the approaching transaction deadline frame the timing. The headline amounts are not a like-for-like measure of guaranteed pay: King\u2019s reported deal has an early opt-out, and Miller\u2019s includes option years with a different possible maximum.\n- The San Diego Padres are a Major League Baseball club based in San Diego, California, and play in the National League West. Source: San Diego Padres <https://tavily.com/knowledge/company/PbelJXdmCqZz>\n- The Padres were established in 1969 and play home games at downtown San Diego\u2019s Petco Park, which opened in 2004. [1969; 2004] (1969; 2004) Source: San Diego Padres <https://tavily.com/knowledge/company/PbelJXdmCqZz>\n- Michael King agreed to return to the Padres on a reported four-year, $108 million contract, while the club had not confirmed the move when MLB.com reported it. [$108 million over four years] (November 30, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- King had opted out of the final two years of his prior three-year, $75 million Padres contract to become a free agent. [$75 million over three years; two years remaining] (November 30, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- The reported King deal includes an $8 million signing bonus and an opt-out after its second season; a separate report says $60 million, including the bonus, is frontloaded into its first two years. [$8 million signing bonus; $60 million in first two years] (November 30, 2026) Source: Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency <https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency>\n- King is a starting pitcher: in 2026 he made 32 starts, threw 185 innings and had a 3.21 ERA. [32 starts; 185 innings; 3.21 ERA] (2026 season) Source: Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency <https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency>\n- King\u2019s route to the rotation followed a role change after the Padres acquired him from the Yankees in the December 2023 Juan Soto trade; in 2024, he made 30 starts and recorded a 2.95 ERA. [December 2023; 30 starts; 2.95 ERA] (December 2023; 2024 season) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- King had a disrupted 2025 season, making 15 starts after shoulder and knee problems, before returning to a 32-start season in 2026. [15 starts in 2025; 32 starts in 2026] (2025 and 2026 seasons) Source: Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency <https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency>\n- Mason Miller agreed to a reported six-year, $83 million extension to remain with San Diego, but the Padres had not announced the deal when the Associated Press reported it. [$83 million over six years] (December 1, 2026) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says <https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html>\n- Miller\u2019s reported extension covers his three remaining arbitration years plus one additional season for $45 million, followed by two $19 million player options; under the reported alternative team-option structure, the deal could reach $110 million. [$45 million for four years; two $19 million player options; up to $110 million] (December 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller is the Padres\u2019 closer, and MLB.com reported he could remain with the club through 2031 under the reported extension. [Through 2031] (December 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller\u2019s 2026 relief season included 66 appearances, 70 innings, a 1.67 ERA and 129 strikeouts. [66 appearances; 70 innings; 1.67 ERA; 129 strikeouts] (2026 season) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller broke the Padres\u2019 franchise record with a 34\u2154-inning scoreless streak and recorded the most relief strikeouts in franchise history. [34\u2154 consecutive scoreless innings; most relief strikeouts in franchise history] (2026 season) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- The Padres acquired Miller at the 2025 trade deadline from the Athletics, sending top prospect Leo De Vries in the deal. [2025 trade deadline] (2025) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- The two headline amounts add to $191 million, but they describe different reported contract structures: King\u2019s four-year agreement has an opt-out after year two, while Miller\u2019s six-year figure includes player-option years and a reported alternative structure worth as much as $110 million. [$191 million total ($108 million + $83 million); Miller deal potentially up to $110 million] (November 30\u2013December 1, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- The Padres\u2019 reported spending push addressed different roster needs: MLB Trade Rumors described a serious need for rotation help, while the Associated Press reported that setup man Adrian Morejon had left for Toronto before San Diego added relievers. [Morejon: $115 million over five years] (December 1, 2026) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says <https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html>\n- San Diego\u2019s new owners Jos\u00e9 E. Feliciano and Kwanza Jones had publicly described an all-in approach, and the Associated Press connected that approach to the club\u2019s continued push for its first World Series championship. (December 1, 2026) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says <https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html>\n- The Padres had won at least 90 games in three consecutive seasons and reached the playoffs in five of the previous seven, but had reached only one National League Championship Series in that span. [At least 90 wins for three straight seasons; five playoff appearances in seven seasons; one NLCS] (As reported December 1, 2026) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says <https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html>\n- The Padres\u2019 flurry of reported free-agent agreements came with just over 48 hours left before the sport\u2019s expected labor-stoppage transaction deadline. [Just over 48 hours] (November 30, 2026) Source: San Diego Padres propel themselves from free-agent afterthoughts to main characters with late-night spending spree - Yahoo Sports <https://sports.yahoo.com/mlb/article/san-diego-padres-propel-themselves-from-free-agent-afterthoughts-to-main-characters-with-late-night-spending-spree-063527149.html>\nNot found: The sources reviewed do not establish the final guaranteed value of Miller\u2019s reported $83 million contract separately from its player-option and team-option scenarios; MLB.com\u2019s report describes the option structure, while the AP reports the headline amount.; MLB.com and the AP said the Padres had not confirmed or announced the respective agreements at the time of their reports; the sources reviewed do not provide a later official confirmation.; The reports identify the Padres as the San Diego club but do not say where the contract negotiations or agreements physically took place.\n\n### Numbers desk\nThe reported $191 million combined headline is a useful shorthand for San Diego\u2019s investment in two different pitching jobs: King is the rotation starter, while Miller is the late-inning closer. Their 2026 workloads make the contrast tangible\u2014King logged 185 innings across 32 starts, and Miller recorded 38 saves in 70 innings over 66 appearances. But the dollar figures are not like-for-like: Miller\u2019s reporting includes a four-year guarantee and option years, and the clubs had not officially confirmed the deals in the cited reports.\n- MLB.com reported on Nov. 30, 2026 that Michael King agreed to return to San Diego on a four-year deal worth $108 million; the club had not confirmed the move at publication. [$108 million over 4 years] (Nov. 30, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/padres/news/michael-king-padres-free-agent-contract>\n- The Associated Press reported on Dec. 1, 2026 that closer Mason Miller agreed to a six-year, $83 million deal with the Padres; the team had not announced it at publication. [$83 million over 6 years] (Dec. 1, 2026) Source: Report: Padres lock up dominant closer Mason Miller with six-year, $83 million deal <https://www.nbcsports.com/mlb/news/report-padres-lock-up-dominant-closer-mason-miller-with-six-year-83-million-deal>\n- King\u2019s reported agreement includes an opt-out after its second season and an $8 million signing bonus, according to ESPN details quoted by Sports Illustrated. [Opt-out after year 2; $8 million signing bonus] (Nov. 30, 2026) Source: Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency <https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency>\n- King opted out of the final two years of his previous three-year, $75 million Padres contract; Sports Illustrated reported those remaining years were worth $58 million. [Previous deal: 3 years, $75 million; 2 years and $58 million remaining] (Nov. 30, 2026) Source: Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency <https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency>\n- King\u2019s 2026 regular-season line was 32 starts and a 3.21 ERA; he also recorded a 0.64 ERA over 14 playoff innings, according to MLB.com. [32 starts; 3.21 regular-season ERA; 0.64 playoff ERA in 14 innings] (2026 regular season and playoffs; reported Nov. 30, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/padres/news/michael-king-padres-free-agent-contract>\n- Sports Illustrated reported that King threw a career-high 185 innings in 2026, with 12 wins, 10 losses, 159 strikeouts and 70 walks. [185 innings; 12\u201310 record; 159 strikeouts; 70 walks] (2026 regular season; reported Nov. 30, 2026) Source: Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency <https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency>\n- The AP reported Miller\u2019s 2026 strikeout rate was 47.6%, among the highest in major-league history for pitchers with at least 50 innings; it also reported his fastball averaged 101.4 mph and topped out at 104 mph. [47.6% strikeout rate; 101.4 mph average fastball; 104 mph top speed] (2026 season; reported Dec. 1, 2026) Source: Report: Padres lock up dominant closer Mason Miller with six-year, $83 million deal <https://www.nbcsports.com/mlb/news/report-padres-lock-up-dominant-closer-mason-miller-with-six-year-83-million-deal>\nNot found: I looked for an official Padres announcement or contract document confirming either reported agreement; the MLB.com and AP reports say the club had not confirmed the respective move at publication.; I could not verify the complete mechanics of Miller\u2019s options, escalators or all guarantee conditions from an opened primary contract source. The $45 million guarantee and option details came from the San Diego Union-Tribune search-result passage and Yahoo Sports reporting, not a club-issued contract document.; The available reports do not establish that King\u2019s full $108 million headline is guaranteed, so it should not be presented as directly comparable to Miller\u2019s reported guaranteed amount.\n\n### People desk\nThe clearest documented personal stake is Michael King\u2019s: after injury-limited 2025, he returned to a full starter workload in 2026 and secured a longer reported contract with another opt-out. The reporting also describes terms that affect his financial timing and trade flexibility. I could not verify Miller\u2019s deal or establish a concrete effect on fans\u2019 everyday costs, so the proposed $191 million comparison and its audience impact need further sourcing.\n- Michael King, 31, agreed to return to San Diego on a reported four-year contract after opting out of the final two years of his previous three-year deal. [Four years; previous deal: three years, $75 million] (November 30, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- King\u2019s recent path to the new deal included a shoulder nerve issue and left knee inflammation that limited him to 15 starts in 2025, followed by a 32-start regular season in 2026. [2025: 15 starts, 3.44 ERA, 76 strikeouts in 73.1 innings; 2026: 32 starts, 3.21 ERA; playoffs: 0.64 ERA over 14 innings] (2025 and 2026 seasons) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- King\u2019s new agreement reportedly includes an opt-out after its second season and an $8 million signing bonus, giving him another decision point during the contract. [Opt-out after year two; $8 million signing bonus] (November 30, 2026) Source: Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency <https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency>\n- The contract reporting says $60 million of King\u2019s salary, including the signing bonus, is scheduled in the first two years, and that he can block trades to 10 teams. [$60 million in the first two years; 10 teams on a partial no-trade clause] (November 30, 2026) Source: Padres Re-Sign Michael King - MLB Trade Rumors <https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html>\n- King\u2019s move from mostly relieving with the Yankees to starting for San Diego is a concrete career change behind the deal; MLB.com says he made 30 starts in 2024 after the Padres put him in the rotation. [30 starts in 2024] (2024 season) Source: Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency <https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency>\nNot found: I could not verify Mason Miller\u2019s reported $83 million contract or find sourced details about how it affects him: the available search results did not return the cited AP/WSLS article, and the pages opened here focus on King.; I did not find a direct quote from a named expert, team official, King, or Miller explaining the personal effects of these agreements in the pages opened.; I did not find published evidence in the pages opened that the contracts change ordinary viewers\u2019 ticket prices, travel costs, time, health, or safety. The sources do not establish that any contract cost is passed on to fans.\n\n### Counter desk\nThe $191 million figure is a useful headline, not a like-for-like price comparison: King is being paid as a starter over four reported years, while Miller\u2019s six-year extension buys arbitration and later control for a closer and has a reported option structure that could lift its value to $110 million. King\u2019s opt-out makes his four-year term uncertain, and his 2026 FIP was higher than his ERA; Miller\u2019s extraordinary 2026 relief numbers, meanwhile, came over 70 innings rather than a starter\u2019s workload. San Diego\u2019s commitment to Miller also follows the costly prospect trade that brought him to the club, while Morejon\u2019s departure shows the broader bullpen turnover behind the headline.\n- MLB.com reported on Nov. 30 that Michael King agreed to return to San Diego on a four-year deal, but said the club had not confirmed it at publication. [4 years, $108 million] (November 30, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- King\u2019s deal reportedly lets him opt out after its second season, so the four-year headline does not necessarily mean San Diego will retain him for all four years. [Opt-out after year 2] (November 29, 2026) Source: Padres make free agency splash with multiple contracts <https://www.mlb.com/amp/news/padres-multiple-free-agency-contracts.html>\n- King\u2019s reported contract is front-loaded, with $60 million due in its first two years, including an $8 million signing bonus. [$60 million in first 2 years; $8 million signing bonus] (November 30, 2026) Source: Padres Re-Sign Michael King - MLB Trade Rumors <https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html>\n- King\u2019s 2026 regular-season results were strong, but his 4.13 FIP was notably higher than his 3.21 ERA, a statistical counterpoint to reading the ERA alone as a forecast. [3.21 ERA; 4.13 FIP; 185 innings; 32 starts] (November 30, 2026) Source: Michael King Returns to Padres on Four-Year Deal - MLB News | Fantasy Baseball <https://www.rotoballer.com/player-news/michael-king-returns-to-padres-on-four-year-deal/2008016>\n- King\u2019s postseason ERA was 0.64 across 14 innings, a small sample alongside his full regular season. [0.64 ERA in 14 innings] (November 30, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- The Associated Press reported on Dec. 1 that closer Mason Miller agreed to a six-year, $83 million deal; the AP said the Padres had not yet announced it. [6 years, $83 million] (December 1, 2026) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says - FOX Sports <https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says>\n- MLB.com described Miller\u2019s reported $83 million structure as $45 million for four years, followed by two $19 million player options; if he declines the first option, San Diego can substitute a two-year team option that could take the six-year value as high as $110 million. [$45 million over 4 years; two $19 million player options; potential maximum $110 million over 6 years] (December 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller\u2019s deal buys out three arbitration years and one additional season; MLB.com said he had otherwise been set to reach free agency after the 2029 season. [3 arbitration years plus 1 additional season; free agency after 2029] (December 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller\u2019s 2026 workload and job were those of a high-impact reliever, not a starter: he appeared in 66 games and threw 70 innings, striking out 129. [66 appearances; 70 innings; 129 strikeouts] (December 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller\u2019s 2026 line included a 1.67 ERA and 1.17 FIP, and MLB.com reported he won the inaugural National League Reliever of the Year award unanimously. [1.67 ERA; 1.17 FIP; unanimous award vote] (December 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- The two reported headline amounts add to $191 million, but that arithmetic combines King\u2019s four-year free-agent deal with Miller\u2019s six-year extension and its distinct player- and team-option structure. [$191 million headline sum ($108 million + $83 million)] (November 30, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- San Diego\u2019s Miller commitment follows a trade in which it sent top prospect Leo De Vries to Oakland for Miller at the 2025 trade deadline, adding a prospect-cost dimension to the price of keeping the closer. [2025 trade deadline] (December 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller\u2019s former setup man Adrian Morejon left for Toronto on a five-year, $115 million deal, according to the AP report, illustrating that the Padres\u2019 bullpen spending and roster reshaping extend beyond Miller. [5 years, $115 million] (December 1, 2026) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says - FOX Sports <https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says>\nNot found: I looked at MLB.com\u2019s reports and the AP-sourced account for final, club-confirmed contract documents; those reports said the agreements had not yet been announced by the club. Treat the reported amounts and terms as sourced reporting, not as verified executed-contract language.; I could not find published exact terms for any performance escalators or other contingencies beyond the option structure reported by MLB.com; the available coverage does not establish whether Miller\u2019s reported $83 million will change under additional conditions.; I looked for a sourced, attributable expert challenge to the baseball value of either deal in the searched coverage. I found countervailing context in King\u2019s ERA/FIP gap, the option structures and Miller\u2019s relief-only workload, but no specific expert disagreement to report.; The sources do not establish whether King will exercise his opt-out or whether Miller will ever be used as a starter; the future role and realized length/value of either commitment remain unsettled.",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "San Diego\u2019s reported $191 million pitching commitment is split between King, a starter expected to lead the rotation, and Miller, a closer retained by extension. The headline values are not a like-for-like comparison: King\u2019s reported deal is four years and includes an opt-out, while Miller\u2019s is a six-year extension with reported player and team options. Both agreements were reported as not yet formally announced by the Padres at the time of the cited coverage.\n- On Sunday night, Nov. 29, San Diego agreed to bring right-handed starter Michael King back on a reported four-year contract worth $108 million. [$108 million over four years] (Sunday night, Nov. 29, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- King had opted out of the final two years of his previous three-year, $75 million Padres contract to become a free agent. [Two years remaining; previous contract: three years, $75 million] (Before the reported agreement on Nov. 29, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- MLB.com reported that King\u2019s new deal includes an opt-out after its second year and a limited no-trade clause. [Opt-out after year two] (Nov. 30, 2026) Source: Padres make free agency splash with multiple contracts <https://www.mlb.com/news/padres-multiple-free-agency-contracts>\n- King is a right-handed starter, and MLB.com said he was expected to headline San Diego\u2019s rotation. (Nov. 30, 2026) Source: Padres make free agency splash with multiple contracts <https://www.mlb.com/news/padres-multiple-free-agency-contracts>\n- King made 32 starts for San Diego in the 2026 regular season and posted a 3.21 ERA. [32 starts; 3.21 ERA] (2026 regular season) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- On Tuesday, Dec. 1, closer Mason Miller agreed to a reported six-year, $83 million extension with San Diego. [$83 million over six years] (Tuesday, Dec. 1, 2026) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says - FOX Sports <https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says>\n- MLB.com reported that Miller\u2019s extension buys out his three remaining arbitration years and one additional season, and could reach $110 million under its reported option structure. [Three arbitration years plus one additional season; maximum reported value of $110 million over six years] (Dec. 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- MLB.com reported two $19 million player options for Miller after the 2030 and 2031 seasons; if he declines the first, the Padres can exercise a two-year team option at $32.5 million per year. [Two $19 million player options; two-year team option at $32.5 million per year] (Dec. 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller was due to become a free agent after the 2029 season, and MLB.com said the extension keeps him with San Diego through 2031. [Free agency after 2029; reported club control through 2031] (Dec. 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller\u2019s reported 2026 season included 66 appearances, 70 innings, a 1.67 ERA and 129 strikeouts; the Associated Press report also gave him 38 saves. [66 appearances; 70 innings; 1.67 ERA; 129 strikeouts; 38 saves] (2026 season) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says - FOX Sports <https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says>\n- Adding the two reported headline contract values gives a combined $191 million, but the deals cover different durations and are structured differently: King\u2019s is a free-agent deal, while Miller\u2019s is an extension with reported options. [$191 million combined; four years for King and six years for Miller] (King agreement reported Nov. 29, 2026; Miller agreement reported Dec. 1, 2026) Source: Padres make free agency splash with multiple contracts <https://www.mlb.com/news/padres-multiple-free-agency-contracts>\n- At the time of MLB.com\u2019s reports, the Padres had not announced King\u2019s reported deal; MLB.com said several of the Sunday free-agent deals were pending physicals and finalization. (Nov. 30, 2026) Source: Padres make free agency splash with multiple contracts <https://www.mlb.com/news/padres-multiple-free-agency-contracts>\n- The AP report said the Padres had not yet announced Miller\u2019s agreement when it reported the deal on Tuesday. (Tuesday, Dec. 1, 2026) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says - FOX Sports <https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says>\nNot found: I did not find a disclosed physical signing location for either agreement in the MLB.com or AP reporting reviewed; the reports identify the San Diego Padres, not a venue.; I did not find the identity of a competing club or details of rival offers for King or Miller in the MLB.com and AP reports reviewed.; The cited reports describe the agreements as source-reported and not yet announced by the club at publication; I did not find a subsequent official Padres announcement in the sources reviewed.",
+        "findings": [
+          {
+            "claim": "On Sunday night, Nov. 29, San Diego agreed to bring right-handed starter Michael King back on a reported four-year contract worth $108 million.",
+            "figure": "$108 million over four years",
+            "source_url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+            "date": "Sunday night, Nov. 29, 2026"
+          },
+          {
+            "claim": "King had opted out of the final two years of his previous three-year, $75 million Padres contract to become a free agent.",
+            "figure": "Two years remaining; previous contract: three years, $75 million",
+            "source_url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+            "date": "Before the reported agreement on Nov. 29, 2026"
+          },
+          {
+            "claim": "MLB.com reported that King\u2019s new deal includes an opt-out after its second year and a limited no-trade clause.",
+            "figure": "Opt-out after year two",
+            "source_url": "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
+            "date": "Nov. 30, 2026"
+          },
+          {
+            "claim": "King is a right-handed starter, and MLB.com said he was expected to headline San Diego\u2019s rotation.",
+            "figure": "",
+            "source_url": "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
+            "date": "Nov. 30, 2026"
+          },
+          {
+            "claim": "King made 32 starts for San Diego in the 2026 regular season and posted a 3.21 ERA.",
+            "figure": "32 starts; 3.21 ERA",
+            "source_url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+            "date": "2026 regular season"
+          },
+          {
+            "claim": "On Tuesday, Dec. 1, closer Mason Miller agreed to a reported six-year, $83 million extension with San Diego.",
+            "figure": "$83 million over six years",
+            "source_url": "https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says",
+            "date": "Tuesday, Dec. 1, 2026"
+          },
+          {
+            "claim": "MLB.com reported that Miller\u2019s extension buys out his three remaining arbitration years and one additional season, and could reach $110 million under its reported option structure.",
+            "figure": "Three arbitration years plus one additional season; maximum reported value of $110 million over six years",
+            "source_url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+            "date": "Dec. 1, 2026"
+          },
+          {
+            "claim": "MLB.com reported two $19 million player options for Miller after the 2030 and 2031 seasons; if he declines the first, the Padres can exercise a two-year team option at $32.5 million per year.",
+            "figure": "Two $19 million player options; two-year team option at $32.5 million per year",
+            "source_url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+            "date": "Dec. 1, 2026"
+          },
+          {
+            "claim": "Miller was due to become a free agent after the 2029 season, and MLB.com said the extension keeps him with San Diego through 2031.",
+            "figure": "Free agency after 2029; reported club control through 2031",
+            "source_url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+            "date": "Dec. 1, 2026"
+          },
+          {
+            "claim": "Miller\u2019s reported 2026 season included 66 appearances, 70 innings, a 1.67 ERA and 129 strikeouts; the Associated Press report also gave him 38 saves.",
+            "figure": "66 appearances; 70 innings; 1.67 ERA; 129 strikeouts; 38 saves",
+            "source_url": "https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says",
+            "date": "2026 season"
+          },
+          {
+            "claim": "Adding the two reported headline contract values gives a combined $191 million, but the deals cover different durations and are structured differently: King\u2019s is a free-agent deal, while Miller\u2019s is an extension with reported options.",
+            "figure": "$191 million combined; four years for King and six years for Miller",
+            "source_url": "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
+            "date": "King agreement reported Nov. 29, 2026; Miller agreement reported Dec. 1, 2026"
+          },
+          {
+            "claim": "At the time of MLB.com\u2019s reports, the Padres had not announced King\u2019s reported deal; MLB.com said several of the Sunday free-agent deals were pending physicals and finalization.",
+            "figure": "",
+            "source_url": "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
+            "date": "Nov. 30, 2026"
+          },
+          {
+            "claim": "The AP report said the Padres had not yet announced Miller\u2019s agreement when it reported the deal on Tuesday.",
+            "figure": "",
+            "source_url": "https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says",
+            "date": "Tuesday, Dec. 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I did not find a disclosed physical signing location for either agreement in the MLB.com or AP reporting reviewed; the reports identify the San Diego Padres, not a venue.",
+          "I did not find the identity of a competing club or details of rival offers for King or Miller in the MLB.com and AP reports reviewed.",
+          "The cited reports describe the agreements as source-reported and not yet announced by the club at publication; I did not find a subsequent official Padres announcement in the sources reviewed."
+        ],
+        "sources": [
+          {
+            "title": "Michael King, Padres free-agent contract: Four years, $108 million (source)",
+            "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract"
+          },
+          {
+            "title": "Padres make free agency splash with multiple contracts",
+            "url": "https://www.mlb.com/news/padres-multiple-free-agency-contracts"
+          },
+          {
+            "title": "Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says - FOX Sports",
+            "url": "https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says"
+          },
+          {
+            "title": "Star closer Miller, Padres agree to long-term extension (source) - MLB.com",
+            "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "context",
+        "answer": "The $191 million headline combines two very different jobs: King supplies starting innings, while Miller is paid to close games and secure the final outs. San Diego\u2019s rotation need and the loss of a major bullpen arm help explain the roster logic, while the new owners\u2019 stated all-in posture and the approaching transaction deadline frame the timing. The headline amounts are not a like-for-like measure of guaranteed pay: King\u2019s reported deal has an early opt-out, and Miller\u2019s includes option years with a different possible maximum.\n- The San Diego Padres are a Major League Baseball club based in San Diego, California, and play in the National League West. Source: San Diego Padres <https://tavily.com/knowledge/company/PbelJXdmCqZz>\n- The Padres were established in 1969 and play home games at downtown San Diego\u2019s Petco Park, which opened in 2004. [1969; 2004] (1969; 2004) Source: San Diego Padres <https://tavily.com/knowledge/company/PbelJXdmCqZz>\n- Michael King agreed to return to the Padres on a reported four-year, $108 million contract, while the club had not confirmed the move when MLB.com reported it. [$108 million over four years] (November 30, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- King had opted out of the final two years of his prior three-year, $75 million Padres contract to become a free agent. [$75 million over three years; two years remaining] (November 30, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- The reported King deal includes an $8 million signing bonus and an opt-out after its second season; a separate report says $60 million, including the bonus, is frontloaded into its first two years. [$8 million signing bonus; $60 million in first two years] (November 30, 2026) Source: Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency <https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency>\n- King is a starting pitcher: in 2026 he made 32 starts, threw 185 innings and had a 3.21 ERA. [32 starts; 185 innings; 3.21 ERA] (2026 season) Source: Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency <https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency>\n- King\u2019s route to the rotation followed a role change after the Padres acquired him from the Yankees in the December 2023 Juan Soto trade; in 2024, he made 30 starts and recorded a 2.95 ERA. [December 2023; 30 starts; 2.95 ERA] (December 2023; 2024 season) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- King had a disrupted 2025 season, making 15 starts after shoulder and knee problems, before returning to a 32-start season in 2026. [15 starts in 2025; 32 starts in 2026] (2025 and 2026 seasons) Source: Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency <https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency>\n- Mason Miller agreed to a reported six-year, $83 million extension to remain with San Diego, but the Padres had not announced the deal when the Associated Press reported it. [$83 million over six years] (December 1, 2026) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says <https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html>\n- Miller\u2019s reported extension covers his three remaining arbitration years plus one additional season for $45 million, followed by two $19 million player options; under the reported alternative team-option structure, the deal could reach $110 million. [$45 million for four years; two $19 million player options; up to $110 million] (December 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller is the Padres\u2019 closer, and MLB.com reported he could remain with the club through 2031 under the reported extension. [Through 2031] (December 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller\u2019s 2026 relief season included 66 appearances, 70 innings, a 1.67 ERA and 129 strikeouts. [66 appearances; 70 innings; 1.67 ERA; 129 strikeouts] (2026 season) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller broke the Padres\u2019 franchise record with a 34\u2154-inning scoreless streak and recorded the most relief strikeouts in franchise history. [34\u2154 consecutive scoreless innings; most relief strikeouts in franchise history] (2026 season) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- The Padres acquired Miller at the 2025 trade deadline from the Athletics, sending top prospect Leo De Vries in the deal. [2025 trade deadline] (2025) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- The two headline amounts add to $191 million, but they describe different reported contract structures: King\u2019s four-year agreement has an opt-out after year two, while Miller\u2019s six-year figure includes player-option years and a reported alternative structure worth as much as $110 million. [$191 million total ($108 million + $83 million); Miller deal potentially up to $110 million] (November 30\u2013December 1, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- The Padres\u2019 reported spending push addressed different roster needs: MLB Trade Rumors described a serious need for rotation help, while the Associated Press reported that setup man Adrian Morejon had left for Toronto before San Diego added relievers. [Morejon: $115 million over five years] (December 1, 2026) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says <https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html>\n- San Diego\u2019s new owners Jos\u00e9 E. Feliciano and Kwanza Jones had publicly described an all-in approach, and the Associated Press connected that approach to the club\u2019s continued push for its first World Series championship. (December 1, 2026) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says <https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html>\n- The Padres had won at least 90 games in three consecutive seasons and reached the playoffs in five of the previous seven, but had reached only one National League Championship Series in that span. [At least 90 wins for three straight seasons; five playoff appearances in seven seasons; one NLCS] (As reported December 1, 2026) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says <https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html>\n- The Padres\u2019 flurry of reported free-agent agreements came with just over 48 hours left before the sport\u2019s expected labor-stoppage transaction deadline. [Just over 48 hours] (November 30, 2026) Source: San Diego Padres propel themselves from free-agent afterthoughts to main characters with late-night spending spree - Yahoo Sports <https://sports.yahoo.com/mlb/article/san-diego-padres-propel-themselves-from-free-agent-afterthoughts-to-main-characters-with-late-night-spending-spree-063527149.html>\nNot found: The sources reviewed do not establish the final guaranteed value of Miller\u2019s reported $83 million contract separately from its player-option and team-option scenarios; MLB.com\u2019s report describes the option structure, while the AP reports the headline amount.; MLB.com and the AP said the Padres had not confirmed or announced the respective agreements at the time of their reports; the sources reviewed do not provide a later official confirmation.; The reports identify the Padres as the San Diego club but do not say where the contract negotiations or agreements physically took place.",
+        "findings": [
+          {
+            "claim": "The San Diego Padres are a Major League Baseball club based in San Diego, California, and play in the National League West.",
+            "figure": "",
+            "source_url": "https://tavily.com/knowledge/company/PbelJXdmCqZz",
+            "date": ""
+          },
+          {
+            "claim": "The Padres were established in 1969 and play home games at downtown San Diego\u2019s Petco Park, which opened in 2004.",
+            "figure": "1969; 2004",
+            "source_url": "https://tavily.com/knowledge/company/PbelJXdmCqZz",
+            "date": "1969; 2004"
+          },
+          {
+            "claim": "Michael King agreed to return to the Padres on a reported four-year, $108 million contract, while the club had not confirmed the move when MLB.com reported it.",
+            "figure": "$108 million over four years",
+            "source_url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "King had opted out of the final two years of his prior three-year, $75 million Padres contract to become a free agent.",
+            "figure": "$75 million over three years; two years remaining",
+            "source_url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "The reported King deal includes an $8 million signing bonus and an opt-out after its second season; a separate report says $60 million, including the bonus, is frontloaded into its first two years.",
+            "figure": "$8 million signing bonus; $60 million in first two years",
+            "source_url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "King is a starting pitcher: in 2026 he made 32 starts, threw 185 innings and had a 3.21 ERA.",
+            "figure": "32 starts; 185 innings; 3.21 ERA",
+            "source_url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency",
+            "date": "2026 season"
+          },
+          {
+            "claim": "King\u2019s route to the rotation followed a role change after the Padres acquired him from the Yankees in the December 2023 Juan Soto trade; in 2024, he made 30 starts and recorded a 2.95 ERA.",
+            "figure": "December 2023; 30 starts; 2.95 ERA",
+            "source_url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+            "date": "December 2023; 2024 season"
+          },
+          {
+            "claim": "King had a disrupted 2025 season, making 15 starts after shoulder and knee problems, before returning to a 32-start season in 2026.",
+            "figure": "15 starts in 2025; 32 starts in 2026",
+            "source_url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency",
+            "date": "2025 and 2026 seasons"
+          },
+          {
+            "claim": "Mason Miller agreed to a reported six-year, $83 million extension to remain with San Diego, but the Padres had not announced the deal when the Associated Press reported it.",
+            "figure": "$83 million over six years",
+            "source_url": "https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Miller\u2019s reported extension covers his three remaining arbitration years plus one additional season for $45 million, followed by two $19 million player options; under the reported alternative team-option structure, the deal could reach $110 million.",
+            "figure": "$45 million for four years; two $19 million player options; up to $110 million",
+            "source_url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Miller is the Padres\u2019 closer, and MLB.com reported he could remain with the club through 2031 under the reported extension.",
+            "figure": "Through 2031",
+            "source_url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Miller\u2019s 2026 relief season included 66 appearances, 70 innings, a 1.67 ERA and 129 strikeouts.",
+            "figure": "66 appearances; 70 innings; 1.67 ERA; 129 strikeouts",
+            "source_url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+            "date": "2026 season"
+          },
+          {
+            "claim": "Miller broke the Padres\u2019 franchise record with a 34\u2154-inning scoreless streak and recorded the most relief strikeouts in franchise history.",
+            "figure": "34\u2154 consecutive scoreless innings; most relief strikeouts in franchise history",
+            "source_url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+            "date": "2026 season"
+          },
+          {
+            "claim": "The Padres acquired Miller at the 2025 trade deadline from the Athletics, sending top prospect Leo De Vries in the deal.",
+            "figure": "2025 trade deadline",
+            "source_url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+            "date": "2025"
+          },
+          {
+            "claim": "The two headline amounts add to $191 million, but they describe different reported contract structures: King\u2019s four-year agreement has an opt-out after year two, while Miller\u2019s six-year figure includes player-option years and a reported alternative structure worth as much as $110 million.",
+            "figure": "$191 million total ($108 million + $83 million); Miller deal potentially up to $110 million",
+            "source_url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+            "date": "November 30\u2013December 1, 2026"
+          },
+          {
+            "claim": "The Padres\u2019 reported spending push addressed different roster needs: MLB Trade Rumors described a serious need for rotation help, while the Associated Press reported that setup man Adrian Morejon had left for Toronto before San Diego added relievers.",
+            "figure": "Morejon: $115 million over five years",
+            "source_url": "https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "San Diego\u2019s new owners Jos\u00e9 E. Feliciano and Kwanza Jones had publicly described an all-in approach, and the Associated Press connected that approach to the club\u2019s continued push for its first World Series championship.",
+            "figure": "",
+            "source_url": "https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The Padres had won at least 90 games in three consecutive seasons and reached the playoffs in five of the previous seven, but had reached only one National League Championship Series in that span.",
+            "figure": "At least 90 wins for three straight seasons; five playoff appearances in seven seasons; one NLCS",
+            "source_url": "https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html",
+            "date": "As reported December 1, 2026"
+          },
+          {
+            "claim": "The Padres\u2019 flurry of reported free-agent agreements came with just over 48 hours left before the sport\u2019s expected labor-stoppage transaction deadline.",
+            "figure": "Just over 48 hours",
+            "source_url": "https://sports.yahoo.com/mlb/article/san-diego-padres-propel-themselves-from-free-agent-afterthoughts-to-main-characters-with-late-night-spending-spree-063527149.html",
+            "date": "November 30, 2026"
+          }
+        ],
+        "unknown": [
+          "The sources reviewed do not establish the final guaranteed value of Miller\u2019s reported $83 million contract separately from its player-option and team-option scenarios; MLB.com\u2019s report describes the option structure, while the AP reports the headline amount.",
+          "MLB.com and the AP said the Padres had not confirmed or announced the respective agreements at the time of their reports; the sources reviewed do not provide a later official confirmation.",
+          "The reports identify the Padres as the San Diego club but do not say where the contract negotiations or agreements physically took place."
+        ],
+        "sources": [
+          {
+            "title": "San Diego Padres",
+            "url": "https://tavily.com/knowledge/company/PbelJXdmCqZz"
+          },
+          {
+            "title": "Michael King, Padres free-agent contract: Four years, $108 million (source)",
+            "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract"
+          },
+          {
+            "title": "Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency",
+            "url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency"
+          },
+          {
+            "title": "Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says",
+            "url": "https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html"
+          },
+          {
+            "title": "Star closer Miller, Padres agree to long-term extension (source) - MLB.com",
+            "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension"
+          },
+          {
+            "title": "San Diego Padres propel themselves from free-agent afterthoughts to main characters with late-night spending spree - Yahoo Sports",
+            "url": "https://sports.yahoo.com/mlb/article/san-diego-padres-propel-themselves-from-free-agent-afterthoughts-to-main-characters-with-late-night-spending-spree-063527149.html"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "numbers",
+        "answer": "The reported $191 million combined headline is a useful shorthand for San Diego\u2019s investment in two different pitching jobs: King is the rotation starter, while Miller is the late-inning closer. Their 2026 workloads make the contrast tangible\u2014King logged 185 innings across 32 starts, and Miller recorded 38 saves in 70 innings over 66 appearances. But the dollar figures are not like-for-like: Miller\u2019s reporting includes a four-year guarantee and option years, and the clubs had not officially confirmed the deals in the cited reports.\n- MLB.com reported on Nov. 30, 2026 that Michael King agreed to return to San Diego on a four-year deal worth $108 million; the club had not confirmed the move at publication. [$108 million over 4 years] (Nov. 30, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/padres/news/michael-king-padres-free-agent-contract>\n- The Associated Press reported on Dec. 1, 2026 that closer Mason Miller agreed to a six-year, $83 million deal with the Padres; the team had not announced it at publication. [$83 million over 6 years] (Dec. 1, 2026) Source: Report: Padres lock up dominant closer Mason Miller with six-year, $83 million deal <https://www.nbcsports.com/mlb/news/report-padres-lock-up-dominant-closer-mason-miller-with-six-year-83-million-deal>\n- King\u2019s reported agreement includes an opt-out after its second season and an $8 million signing bonus, according to ESPN details quoted by Sports Illustrated. [Opt-out after year 2; $8 million signing bonus] (Nov. 30, 2026) Source: Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency <https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency>\n- King opted out of the final two years of his previous three-year, $75 million Padres contract; Sports Illustrated reported those remaining years were worth $58 million. [Previous deal: 3 years, $75 million; 2 years and $58 million remaining] (Nov. 30, 2026) Source: Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency <https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency>\n- King\u2019s 2026 regular-season line was 32 starts and a 3.21 ERA; he also recorded a 0.64 ERA over 14 playoff innings, according to MLB.com. [32 starts; 3.21 regular-season ERA; 0.64 playoff ERA in 14 innings] (2026 regular season and playoffs; reported Nov. 30, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/padres/news/michael-king-padres-free-agent-contract>\n- Sports Illustrated reported that King threw a career-high 185 innings in 2026, with 12 wins, 10 losses, 159 strikeouts and 70 walks. [185 innings; 12\u201310 record; 159 strikeouts; 70 walks] (2026 regular season; reported Nov. 30, 2026) Source: Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency <https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency>\n- The AP reported Miller\u2019s 2026 strikeout rate was 47.6%, among the highest in major-league history for pitchers with at least 50 innings; it also reported his fastball averaged 101.4 mph and topped out at 104 mph. [47.6% strikeout rate; 101.4 mph average fastball; 104 mph top speed] (2026 season; reported Dec. 1, 2026) Source: Report: Padres lock up dominant closer Mason Miller with six-year, $83 million deal <https://www.nbcsports.com/mlb/news/report-padres-lock-up-dominant-closer-mason-miller-with-six-year-83-million-deal>\nNot found: I looked for an official Padres announcement or contract document confirming either reported agreement; the MLB.com and AP reports say the club had not confirmed the respective move at publication.; I could not verify the complete mechanics of Miller\u2019s options, escalators or all guarantee conditions from an opened primary contract source. The $45 million guarantee and option details came from the San Diego Union-Tribune search-result passage and Yahoo Sports reporting, not a club-issued contract document.; The available reports do not establish that King\u2019s full $108 million headline is guaranteed, so it should not be presented as directly comparable to Miller\u2019s reported guaranteed amount.",
+        "findings": [
+          {
+            "claim": "MLB.com reported on Nov. 30, 2026 that Michael King agreed to return to San Diego on a four-year deal worth $108 million; the club had not confirmed the move at publication.",
+            "figure": "$108 million over 4 years",
+            "source_url": "https://www.mlb.com/padres/news/michael-king-padres-free-agent-contract",
+            "date": "Nov. 30, 2026"
+          },
+          {
+            "claim": "The Associated Press reported on Dec. 1, 2026 that closer Mason Miller agreed to a six-year, $83 million deal with the Padres; the team had not announced it at publication.",
+            "figure": "$83 million over 6 years",
+            "source_url": "https://www.nbcsports.com/mlb/news/report-padres-lock-up-dominant-closer-mason-miller-with-six-year-83-million-deal",
+            "date": "Dec. 1, 2026"
+          },
+          {
+            "claim": "King\u2019s reported agreement includes an opt-out after its second season and an $8 million signing bonus, according to ESPN details quoted by Sports Illustrated.",
+            "figure": "Opt-out after year 2; $8 million signing bonus",
+            "source_url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency",
+            "date": "Nov. 30, 2026"
+          },
+          {
+            "claim": "King opted out of the final two years of his previous three-year, $75 million Padres contract; Sports Illustrated reported those remaining years were worth $58 million.",
+            "figure": "Previous deal: 3 years, $75 million; 2 years and $58 million remaining",
+            "source_url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency",
+            "date": "Nov. 30, 2026"
+          },
+          {
+            "claim": "King\u2019s 2026 regular-season line was 32 starts and a 3.21 ERA; he also recorded a 0.64 ERA over 14 playoff innings, according to MLB.com.",
+            "figure": "32 starts; 3.21 regular-season ERA; 0.64 playoff ERA in 14 innings",
+            "source_url": "https://www.mlb.com/padres/news/michael-king-padres-free-agent-contract",
+            "date": "2026 regular season and playoffs; reported Nov. 30, 2026"
+          },
+          {
+            "claim": "Sports Illustrated reported that King threw a career-high 185 innings in 2026, with 12 wins, 10 losses, 159 strikeouts and 70 walks.",
+            "figure": "185 innings; 12\u201310 record; 159 strikeouts; 70 walks",
+            "source_url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency",
+            "date": "2026 regular season; reported Nov. 30, 2026"
+          },
+          {
+            "claim": "The AP reported Miller\u2019s 2026 strikeout rate was 47.6%, among the highest in major-league history for pitchers with at least 50 innings; it also reported his fastball averaged 101.4 mph and topped out at 104 mph.",
+            "figure": "47.6% strikeout rate; 101.4 mph average fastball; 104 mph top speed",
+            "source_url": "https://www.nbcsports.com/mlb/news/report-padres-lock-up-dominant-closer-mason-miller-with-six-year-83-million-deal",
+            "date": "2026 season; reported Dec. 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I looked for an official Padres announcement or contract document confirming either reported agreement; the MLB.com and AP reports say the club had not confirmed the respective move at publication.",
+          "I could not verify the complete mechanics of Miller\u2019s options, escalators or all guarantee conditions from an opened primary contract source. The $45 million guarantee and option details came from the San Diego Union-Tribune search-result passage and Yahoo Sports reporting, not a club-issued contract document.",
+          "The available reports do not establish that King\u2019s full $108 million headline is guaranteed, so it should not be presented as directly comparable to Miller\u2019s reported guaranteed amount."
+        ],
+        "sources": [
+          {
+            "title": "Michael King, Padres free-agent contract: Four years, $108 million (source)",
+            "url": "https://www.mlb.com/padres/news/michael-king-padres-free-agent-contract"
+          },
+          {
+            "title": "Report: Padres lock up dominant closer Mason Miller with six-year, $83 million deal",
+            "url": "https://www.nbcsports.com/mlb/news/report-padres-lock-up-dominant-closer-mason-miller-with-six-year-83-million-deal"
+          },
+          {
+            "title": "Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency",
+            "url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency"
+          }
+        ],
+        "dropped_uncited": 5
+      },
+      {
+        "desk": "people",
+        "answer": "The clearest documented personal stake is Michael King\u2019s: after injury-limited 2025, he returned to a full starter workload in 2026 and secured a longer reported contract with another opt-out. The reporting also describes terms that affect his financial timing and trade flexibility. I could not verify Miller\u2019s deal or establish a concrete effect on fans\u2019 everyday costs, so the proposed $191 million comparison and its audience impact need further sourcing.\n- Michael King, 31, agreed to return to San Diego on a reported four-year contract after opting out of the final two years of his previous three-year deal. [Four years; previous deal: three years, $75 million] (November 30, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- King\u2019s recent path to the new deal included a shoulder nerve issue and left knee inflammation that limited him to 15 starts in 2025, followed by a 32-start regular season in 2026. [2025: 15 starts, 3.44 ERA, 76 strikeouts in 73.1 innings; 2026: 32 starts, 3.21 ERA; playoffs: 0.64 ERA over 14 innings] (2025 and 2026 seasons) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- King\u2019s new agreement reportedly includes an opt-out after its second season and an $8 million signing bonus, giving him another decision point during the contract. [Opt-out after year two; $8 million signing bonus] (November 30, 2026) Source: Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency <https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency>\n- The contract reporting says $60 million of King\u2019s salary, including the signing bonus, is scheduled in the first two years, and that he can block trades to 10 teams. [$60 million in the first two years; 10 teams on a partial no-trade clause] (November 30, 2026) Source: Padres Re-Sign Michael King - MLB Trade Rumors <https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html>\n- King\u2019s move from mostly relieving with the Yankees to starting for San Diego is a concrete career change behind the deal; MLB.com says he made 30 starts in 2024 after the Padres put him in the rotation. [30 starts in 2024] (2024 season) Source: Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency <https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency>\nNot found: I could not verify Mason Miller\u2019s reported $83 million contract or find sourced details about how it affects him: the available search results did not return the cited AP/WSLS article, and the pages opened here focus on King.; I did not find a direct quote from a named expert, team official, King, or Miller explaining the personal effects of these agreements in the pages opened.; I did not find published evidence in the pages opened that the contracts change ordinary viewers\u2019 ticket prices, travel costs, time, health, or safety. The sources do not establish that any contract cost is passed on to fans.",
+        "findings": [
+          {
+            "claim": "Michael King, 31, agreed to return to San Diego on a reported four-year contract after opting out of the final two years of his previous three-year deal.",
+            "figure": "Four years; previous deal: three years, $75 million",
+            "source_url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "King\u2019s recent path to the new deal included a shoulder nerve issue and left knee inflammation that limited him to 15 starts in 2025, followed by a 32-start regular season in 2026.",
+            "figure": "2025: 15 starts, 3.44 ERA, 76 strikeouts in 73.1 innings; 2026: 32 starts, 3.21 ERA; playoffs: 0.64 ERA over 14 innings",
+            "source_url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+            "date": "2025 and 2026 seasons"
+          },
+          {
+            "claim": "King\u2019s new agreement reportedly includes an opt-out after its second season and an $8 million signing bonus, giving him another decision point during the contract.",
+            "figure": "Opt-out after year two; $8 million signing bonus",
+            "source_url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "The contract reporting says $60 million of King\u2019s salary, including the signing bonus, is scheduled in the first two years, and that he can block trades to 10 teams.",
+            "figure": "$60 million in the first two years; 10 teams on a partial no-trade clause",
+            "source_url": "https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "King\u2019s move from mostly relieving with the Yankees to starting for San Diego is a concrete career change behind the deal; MLB.com says he made 30 starts in 2024 after the Padres put him in the rotation.",
+            "figure": "30 starts in 2024",
+            "source_url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency",
+            "date": "2024 season"
+          }
+        ],
+        "unknown": [
+          "I could not verify Mason Miller\u2019s reported $83 million contract or find sourced details about how it affects him: the available search results did not return the cited AP/WSLS article, and the pages opened here focus on King.",
+          "I did not find a direct quote from a named expert, team official, King, or Miller explaining the personal effects of these agreements in the pages opened.",
+          "I did not find published evidence in the pages opened that the contracts change ordinary viewers\u2019 ticket prices, travel costs, time, health, or safety. The sources do not establish that any contract cost is passed on to fans."
+        ],
+        "sources": [
+          {
+            "title": "Michael King, Padres free-agent contract: Four years, $108 million (source)",
+            "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract"
+          },
+          {
+            "title": "Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency",
+            "url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency"
+          },
+          {
+            "title": "Padres Re-Sign Michael King - MLB Trade Rumors",
+            "url": "https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "counter",
+        "answer": "The $191 million figure is a useful headline, not a like-for-like price comparison: King is being paid as a starter over four reported years, while Miller\u2019s six-year extension buys arbitration and later control for a closer and has a reported option structure that could lift its value to $110 million. King\u2019s opt-out makes his four-year term uncertain, and his 2026 FIP was higher than his ERA; Miller\u2019s extraordinary 2026 relief numbers, meanwhile, came over 70 innings rather than a starter\u2019s workload. San Diego\u2019s commitment to Miller also follows the costly prospect trade that brought him to the club, while Morejon\u2019s departure shows the broader bullpen turnover behind the headline.\n- MLB.com reported on Nov. 30 that Michael King agreed to return to San Diego on a four-year deal, but said the club had not confirmed it at publication. [4 years, $108 million] (November 30, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- King\u2019s deal reportedly lets him opt out after its second season, so the four-year headline does not necessarily mean San Diego will retain him for all four years. [Opt-out after year 2] (November 29, 2026) Source: Padres make free agency splash with multiple contracts <https://www.mlb.com/amp/news/padres-multiple-free-agency-contracts.html>\n- King\u2019s reported contract is front-loaded, with $60 million due in its first two years, including an $8 million signing bonus. [$60 million in first 2 years; $8 million signing bonus] (November 30, 2026) Source: Padres Re-Sign Michael King - MLB Trade Rumors <https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html>\n- King\u2019s 2026 regular-season results were strong, but his 4.13 FIP was notably higher than his 3.21 ERA, a statistical counterpoint to reading the ERA alone as a forecast. [3.21 ERA; 4.13 FIP; 185 innings; 32 starts] (November 30, 2026) Source: Michael King Returns to Padres on Four-Year Deal - MLB News | Fantasy Baseball <https://www.rotoballer.com/player-news/michael-king-returns-to-padres-on-four-year-deal/2008016>\n- King\u2019s postseason ERA was 0.64 across 14 innings, a small sample alongside his full regular season. [0.64 ERA in 14 innings] (November 30, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- The Associated Press reported on Dec. 1 that closer Mason Miller agreed to a six-year, $83 million deal; the AP said the Padres had not yet announced it. [6 years, $83 million] (December 1, 2026) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says - FOX Sports <https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says>\n- MLB.com described Miller\u2019s reported $83 million structure as $45 million for four years, followed by two $19 million player options; if he declines the first option, San Diego can substitute a two-year team option that could take the six-year value as high as $110 million. [$45 million over 4 years; two $19 million player options; potential maximum $110 million over 6 years] (December 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller\u2019s deal buys out three arbitration years and one additional season; MLB.com said he had otherwise been set to reach free agency after the 2029 season. [3 arbitration years plus 1 additional season; free agency after 2029] (December 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller\u2019s 2026 workload and job were those of a high-impact reliever, not a starter: he appeared in 66 games and threw 70 innings, striking out 129. [66 appearances; 70 innings; 129 strikeouts] (December 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller\u2019s 2026 line included a 1.67 ERA and 1.17 FIP, and MLB.com reported he won the inaugural National League Reliever of the Year award unanimously. [1.67 ERA; 1.17 FIP; unanimous award vote] (December 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- The two reported headline amounts add to $191 million, but that arithmetic combines King\u2019s four-year free-agent deal with Miller\u2019s six-year extension and its distinct player- and team-option structure. [$191 million headline sum ($108 million + $83 million)] (November 30, 2026) Source: Michael King, Padres free-agent contract: Four years, $108 million (source) <https://www.mlb.com/news/michael-king-padres-free-agent-contract>\n- San Diego\u2019s Miller commitment follows a trade in which it sent top prospect Leo De Vries to Oakland for Miller at the 2025 trade deadline, adding a prospect-cost dimension to the price of keeping the closer. [2025 trade deadline] (December 1, 2026) Source: Star closer Miller, Padres agree to long-term extension (source) - MLB.com <https://www.mlb.com/news/mason-miller-padres-contract-extension>\n- Miller\u2019s former setup man Adrian Morejon left for Toronto on a five-year, $115 million deal, according to the AP report, illustrating that the Padres\u2019 bullpen spending and roster reshaping extend beyond Miller. [5 years, $115 million] (December 1, 2026) Source: Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says - FOX Sports <https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says>\nNot found: I looked at MLB.com\u2019s reports and the AP-sourced account for final, club-confirmed contract documents; those reports said the agreements had not yet been announced by the club. Treat the reported amounts and terms as sourced reporting, not as verified executed-contract language.; I could not find published exact terms for any performance escalators or other contingencies beyond the option structure reported by MLB.com; the available coverage does not establish whether Miller\u2019s reported $83 million will change under additional conditions.; I looked for a sourced, attributable expert challenge to the baseball value of either deal in the searched coverage. I found countervailing context in King\u2019s ERA/FIP gap, the option structures and Miller\u2019s relief-only workload, but no specific expert disagreement to report.; The sources do not establish whether King will exercise his opt-out or whether Miller will ever be used as a starter; the future role and realized length/value of either commitment remain unsettled.",
+        "findings": [
+          {
+            "claim": "MLB.com reported on Nov. 30 that Michael King agreed to return to San Diego on a four-year deal, but said the club had not confirmed it at publication.",
+            "figure": "4 years, $108 million",
+            "source_url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "King\u2019s deal reportedly lets him opt out after its second season, so the four-year headline does not necessarily mean San Diego will retain him for all four years.",
+            "figure": "Opt-out after year 2",
+            "source_url": "https://www.mlb.com/amp/news/padres-multiple-free-agency-contracts.html",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "King\u2019s reported contract is front-loaded, with $60 million due in its first two years, including an $8 million signing bonus.",
+            "figure": "$60 million in first 2 years; $8 million signing bonus",
+            "source_url": "https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "King\u2019s 2026 regular-season results were strong, but his 4.13 FIP was notably higher than his 3.21 ERA, a statistical counterpoint to reading the ERA alone as a forecast.",
+            "figure": "3.21 ERA; 4.13 FIP; 185 innings; 32 starts",
+            "source_url": "https://www.rotoballer.com/player-news/michael-king-returns-to-padres-on-four-year-deal/2008016",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "King\u2019s postseason ERA was 0.64 across 14 innings, a small sample alongside his full regular season.",
+            "figure": "0.64 ERA in 14 innings",
+            "source_url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "The Associated Press reported on Dec. 1 that closer Mason Miller agreed to a six-year, $83 million deal; the AP said the Padres had not yet announced it.",
+            "figure": "6 years, $83 million",
+            "source_url": "https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "MLB.com described Miller\u2019s reported $83 million structure as $45 million for four years, followed by two $19 million player options; if he declines the first option, San Diego can substitute a two-year team option that could take the six-year value as high as $110 million.",
+            "figure": "$45 million over 4 years; two $19 million player options; potential maximum $110 million over 6 years",
+            "source_url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Miller\u2019s deal buys out three arbitration years and one additional season; MLB.com said he had otherwise been set to reach free agency after the 2029 season.",
+            "figure": "3 arbitration years plus 1 additional season; free agency after 2029",
+            "source_url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Miller\u2019s 2026 workload and job were those of a high-impact reliever, not a starter: he appeared in 66 games and threw 70 innings, striking out 129.",
+            "figure": "66 appearances; 70 innings; 129 strikeouts",
+            "source_url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Miller\u2019s 2026 line included a 1.67 ERA and 1.17 FIP, and MLB.com reported he won the inaugural National League Reliever of the Year award unanimously.",
+            "figure": "1.67 ERA; 1.17 FIP; unanimous award vote",
+            "source_url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The two reported headline amounts add to $191 million, but that arithmetic combines King\u2019s four-year free-agent deal with Miller\u2019s six-year extension and its distinct player- and team-option structure.",
+            "figure": "$191 million headline sum ($108 million + $83 million)",
+            "source_url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "San Diego\u2019s Miller commitment follows a trade in which it sent top prospect Leo De Vries to Oakland for Miller at the 2025 trade deadline, adding a prospect-cost dimension to the price of keeping the closer.",
+            "figure": "2025 trade deadline",
+            "source_url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Miller\u2019s former setup man Adrian Morejon left for Toronto on a five-year, $115 million deal, according to the AP report, illustrating that the Padres\u2019 bullpen spending and roster reshaping extend beyond Miller.",
+            "figure": "5 years, $115 million",
+            "source_url": "https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says",
+            "date": "December 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I looked at MLB.com\u2019s reports and the AP-sourced account for final, club-confirmed contract documents; those reports said the agreements had not yet been announced by the club. Treat the reported amounts and terms as sourced reporting, not as verified executed-contract language.",
+          "I could not find published exact terms for any performance escalators or other contingencies beyond the option structure reported by MLB.com; the available coverage does not establish whether Miller\u2019s reported $83 million will change under additional conditions.",
+          "I looked for a sourced, attributable expert challenge to the baseball value of either deal in the searched coverage. I found countervailing context in King\u2019s ERA/FIP gap, the option structures and Miller\u2019s relief-only workload, but no specific expert disagreement to report.",
+          "The sources do not establish whether King will exercise his opt-out or whether Miller will ever be used as a starter; the future role and realized length/value of either commitment remain unsettled."
+        ],
+        "sources": [
+          {
+            "title": "Michael King, Padres free-agent contract: Four years, $108 million (source)",
+            "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract"
+          },
+          {
+            "title": "Padres make free agency splash with multiple contracts",
+            "url": "https://www.mlb.com/amp/news/padres-multiple-free-agency-contracts.html"
+          },
+          {
+            "title": "Padres Re-Sign Michael King - MLB Trade Rumors",
+            "url": "https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html"
+          },
+          {
+            "title": "Michael King Returns to Padres on Four-Year Deal - MLB News | Fantasy Baseball",
+            "url": "https://www.rotoballer.com/player-news/michael-king-returns-to-padres-on-four-year-deal/2008016"
+          },
+          {
+            "title": "Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says - FOX Sports",
+            "url": "https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says"
+          },
+          {
+            "title": "Star closer Miller, Padres agree to long-term extension (source) - MLB.com",
+            "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension"
+          }
+        ],
+        "dropped_uncited": 0
+      }
+    ],
+    "sources": [
+      {
+        "title": "Michael King, Padres free-agent contract: Four years, $108 million (source)",
+        "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract"
+      },
+      {
+        "title": "Padres make free agency splash with multiple contracts",
+        "url": "https://www.mlb.com/news/padres-multiple-free-agency-contracts"
+      },
+      {
+        "title": "Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says - FOX Sports",
+        "url": "https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says"
+      },
+      {
+        "title": "Star closer Miller, Padres agree to long-term extension (source) - MLB.com",
+        "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension"
+      },
+      {
+        "title": "San Diego Padres",
+        "url": "https://tavily.com/knowledge/company/PbelJXdmCqZz"
+      },
+      {
+        "title": "Padres, Michael King Agree to Blockbuster $108 Million Deal in Free Agency",
+        "url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency"
+      },
+      {
+        "title": "Padres lock up dominant closer Mason Miller with $83 million, 6-year deal, AP source says",
+        "url": "https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html"
+      },
+      {
+        "title": "San Diego Padres propel themselves from free-agent afterthoughts to main characters with late-night spending spree - Yahoo Sports",
+        "url": "https://sports.yahoo.com/mlb/article/san-diego-padres-propel-themselves-from-free-agent-afterthoughts-to-main-characters-with-late-night-spending-spree-063527149.html"
+      },
+      {
+        "title": "Michael King, Padres free-agent contract: Four years, $108 million (source)",
+        "url": "https://www.mlb.com/padres/news/michael-king-padres-free-agent-contract"
+      },
+      {
+        "title": "Report: Padres lock up dominant closer Mason Miller with six-year, $83 million deal",
+        "url": "https://www.nbcsports.com/mlb/news/report-padres-lock-up-dominant-closer-mason-miller-with-six-year-83-million-deal"
+      },
+      {
+        "title": "Padres Re-Sign Michael King - MLB Trade Rumors",
+        "url": "https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html"
+      },
+      {
+        "title": "Padres make free agency splash with multiple contracts",
+        "url": "https://www.mlb.com/amp/news/padres-multiple-free-agency-contracts.html"
+      },
+      {
+        "title": "Michael King Returns to Padres on Four-Year Deal - MLB News | Fantasy Baseball",
+        "url": "https://www.rotoballer.com/player-news/michael-king-returns-to-padres-on-four-year-deal/2008016"
+      }
+    ],
+    "searches": [
+      "site:mlb.com/padres Michael King 108 million Mason Miller 83 million Padres announcement",
+      "Padres Michael King $108 million Mason Miller $83 million contract average annual value opt out 2026",
+      "Michael King returns Padres four-year $108 million deal contract details November 2026 MLB.com",
+      "Padres Michael King Mason Miller 2026 deal timeline signing December 1 2026",
+      "Michael King 2026 Padres stats starts innings ERA Mason Miller 2026 stats saves strikeouts",
+      "Mason Miller Padres $83 million six-year contract details November 2026 AP",
+      "Michael King Padres four-year $108 million deal return official December 2026 MLB.com",
+      "San Diego Padres team official about founded location Petco Park history franchise",
+      "Mason Miller Padres six-year $83 million deal official AP December 2026",
+      "Michael King Padres four year 108 million deal quote contract player impact 2026",
+      "Padres Michael King four-year $108 million contract December 2026 official details deferred money incentives",
+      "Michael King Padres $108 million deal contract details opt out incentives 2026 MLB.com",
+      "Mason Miller Padres six year 83 million contract quote impact closer 2026",
+      "Mason Miller Padres six-year $83 million contract details December 2026 official",
+      "Padres Michael King Mason Miller contracts payroll fan ticket prices impact quote expert 2026",
+      "MLB pitcher contract spending trend 2026 Padres free agency pitching contracts Michael King Mason Miller",
+      "Michael King 2026 Padres performance starting pitcher stats 2025 2026 official MLB",
+      "Michael King Padres four year 108 million contract terms opt out 2026 MLB.com",
+      "Michael King Padres 2026 contract analysis uncertainty injury projection expert 108 million",
+      "Mason Miller Padres six year 83 million extension terms guaranteed 2026 AP",
+      "Padres Michael King Mason Miller contracts 191 million comparison deferred money incentives 2026",
+      "Mason Miller Padres 83 million deal analysis closer value contract 2026 experts"
+    ],
+    "pages_read": [
+      "https://www.mlb.com/padres/news/michael-king-padres-free-agent-contract",
+      "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency",
+      "https://www.sandiegouniontribune.com/2026/12/01/padres-agree-to-contract-extension-with-closer-mason-miller",
+      "https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says",
+      "https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html",
+      "https://www.ottumwacourier.com/sports/national_sports/padres-lock-up-dominant-closer-mason-miller-with-83-million-6-year-deal-ap-source/article_151723dd-7535-5065-a381-b01f05026807.html",
+      "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+      "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency",
+      "https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html",
+      "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+      "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+      "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
+      "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+      "https://www.mlb.com/amp/news/padres-multiple-free-agency-contracts.html",
+      "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+      "https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says",
+      "https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html",
+      "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+      "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency",
+      "https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html",
+      "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+      "https://www.mlb.com/news/mason-miller-records-scoreless-save-in-padres-win",
+      "https://www.nbcsports.com/mlb/news/report-padres-lock-up-dominant-closer-mason-miller-with-six-year-83-million-deal",
+      "https://sports.yahoo.com/mlb/breaking-news/article/mason-miller-padres-reportedly-agree-to-6-year-83-million-contract-extension-151407429.html",
+      "https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html",
+      "https://sports.yahoo.com/mlb/article/san-diego-padres-propel-themselves-from-free-agent-afterthoughts-to-main-characters-with-late-night-spending-spree-063527149.html",
+      "https://tavily.com/knowledge/company/PbelJXdmCqZz",
+      "https://www.rotoballer.com/player-news/michael-king-returns-to-padres-on-four-year-deal/2008016",
+      "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+      "https://www.mlb.com/news/mason-miller-padres-contract-extension"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "The Padres are a Major League Baseball club based in San Diego, California.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Tavily",
+          "url": "https://tavily.com/knowledge/company/PbelJXdmCqZz",
+          "date": "",
+          "confidence": "reported",
+          "id": "F1"
+        },
+        {
+          "claim": "The Padres play in the National League West.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Tavily",
+          "url": "https://tavily.com/knowledge/company/PbelJXdmCqZz",
+          "date": "",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "The Padres were established in 1969.",
+          "figure": "1969",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Tavily",
+          "url": "https://tavily.com/knowledge/company/PbelJXdmCqZz",
+          "date": "1969",
+          "confidence": "reported",
+          "id": "F3"
+        },
+        {
+          "claim": "The Padres play their home games at Petco Park in downtown San Diego.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Tavily",
+          "url": "https://tavily.com/knowledge/company/PbelJXdmCqZz",
+          "date": "",
+          "confidence": "reported",
+          "id": "F4"
+        },
+        {
+          "claim": "Petco Park opened in 2004.",
+          "figure": "2004",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Tavily",
+          "url": "https://tavily.com/knowledge/company/PbelJXdmCqZz",
+          "date": "2004",
+          "confidence": "reported",
+          "id": "F5"
+        },
+        {
+          "claim": "MLB.com reported that Michael King agreed on Sunday night, Nov. 29, to return to the Padres on a four-year, $108 million free-agent contract.",
+          "figure": "$108 million over four years",
+          "comparison": "Two years shorter than Miller\u2019s reported extension.",
+          "kind": "timeline",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+          "date": "November 29, 2026",
+          "confidence": "reported",
+          "id": "F6"
+        },
+        {
+          "claim": "The Associated Press reported on Tuesday, Dec. 1, that Mason Miller agreed to a six-year, $83 million extension with the Padres.",
+          "figure": "$83 million over six years",
+          "comparison": "Two years longer than King\u2019s reported deal.",
+          "kind": "timeline",
+          "source": "Associated Press via FOX Sports",
+          "url": "https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F7"
+        },
+        {
+          "claim": "The two reported headline contract values add to $191 million across different contract lengths, not in a single payroll year.",
+          "figure": "$191 million",
+          "comparison": "$108 million for King plus $83 million for Miller.",
+          "kind": "number",
+          "source": "Calculated from MLB.com and Associated Press reporting",
+          "url": "",
+          "date": "November 29\u2013December 1, 2026",
+          "confidence": "reported",
+          "id": "F8"
+        },
+        {
+          "claim": "King is a right-handed starting pitcher.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F9"
+        },
+        {
+          "claim": "MLB.com said King was expected to lead the Padres\u2019 starting rotation.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
+          "date": "November 30, 2026",
+          "confidence": "estimate",
+          "id": "F10"
+        },
+        {
+          "claim": "Miller is the Padres\u2019 closer, the relief pitcher tasked with getting the final outs.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F11"
+        },
+        {
+          "claim": "The Padres had not announced either agreement at the time of the respective reports.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "MLB.com and Associated Press",
+          "url": "",
+          "date": "November 30\u2013December 1, 2026",
+          "confidence": "reported",
+          "id": "F12"
+        },
+        {
+          "claim": "MLB.com said several of the Padres\u2019 Sunday free-agent agreements were still pending physicals and finalization.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F13"
+        },
+        {
+          "claim": "King was 31 when MLB.com reported his return to the Padres.",
+          "figure": "31",
+          "comparison": "",
+          "kind": "human",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F14"
+        },
+        {
+          "claim": "King became a free agent by opting out of the final two years of his previous three-year, $75 million Padres contract.",
+          "figure": "Two years remaining; three years, $75 million",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+          "date": "Before November 29, 2026",
+          "confidence": "reported",
+          "id": "F15"
+        },
+        {
+          "claim": "Sports Illustrated reported that the two years King opted out of were worth $58 million.",
+          "figure": "$58 million",
+          "comparison": "",
+          "kind": "number",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F16"
+        },
+        {
+          "claim": "King\u2019s new deal reportedly allows him to opt out after its second season.",
+          "figure": "Second season",
+          "comparison": "Halfway through the reported four-year term.",
+          "kind": "consequence",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/padres-multiple-free-agency-contracts",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F17"
+        },
+        {
+          "claim": "King\u2019s new deal reportedly includes an $8 million signing bonus.",
+          "figure": "$8 million",
+          "comparison": "",
+          "kind": "number",
+          "source": "Sports Illustrated, citing ESPN",
+          "url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F18"
+        },
+        {
+          "claim": "MLB Trade Rumors reported that King\u2019s new deal schedules $60 million, including the signing bonus, in its first two years.",
+          "figure": "$60 million in the first two years",
+          "comparison": "More than half the $108 million headline value.",
+          "kind": "number",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F19"
+        },
+        {
+          "claim": "King can reportedly block trades to 10 teams under his limited no-trade clause.",
+          "figure": "10 teams",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F20"
+        },
+        {
+          "claim": "MLB.com reported that the first four years of Miller\u2019s extension are worth $45 million.",
+          "figure": "$45 million over four years",
+          "comparison": "",
+          "kind": "number",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F21"
+        },
+        {
+          "claim": "Miller\u2019s reported extension covers his three remaining arbitration years and one additional season before the option years.",
+          "figure": "Three arbitration years plus one additional season",
+          "comparison": "",
+          "kind": "context",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F22"
+        },
+        {
+          "claim": "MLB.com reported that Miller has two $19 million player options, after the 2030 and 2031 seasons.",
+          "figure": "Two $19 million player options; 2030 and 2031",
+          "comparison": "",
+          "kind": "number",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F23"
+        },
+        {
+          "claim": "If Miller declines his first player option, the Padres can reportedly exercise a two-year team option at $32.5 million per year.",
+          "figure": "$32.5 million per year for two years",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F24"
+        },
+        {
+          "claim": "Miller\u2019s reported extension could reach $110 million over six years under the alternative team-option structure.",
+          "figure": "$110 million over six years",
+          "comparison": "$27 million above Miller\u2019s reported headline value and $2 million above King\u2019s.",
+          "kind": "counter",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F25"
+        },
+        {
+          "claim": "Without the extension, Miller was due to become a free agent after the 2029 season.",
+          "figure": "2029",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F26"
+        },
+        {
+          "claim": "Miller\u2019s reported extension could keep him in San Diego through the 2031 season.",
+          "figure": "2031",
+          "comparison": "Two seasons beyond his previous free-agency timetable.",
+          "kind": "consequence",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F27"
+        },
+        {
+          "claim": "The Padres acquired King from the Yankees in the December 2023 Juan Soto trade.",
+          "figure": "December 2023",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+          "date": "December 2023",
+          "confidence": "reported",
+          "id": "F28"
+        },
+        {
+          "claim": "King moved into the Padres\u2019 starting rotation after pitching mostly in relief for the Yankees.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+          "date": "2024 season",
+          "confidence": "reported",
+          "id": "F29"
+        },
+        {
+          "claim": "King made 30 starts for San Diego in 2024.",
+          "figure": "30 starts",
+          "comparison": "",
+          "kind": "number",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+          "date": "2024 season",
+          "confidence": "reported",
+          "id": "F30"
+        },
+        {
+          "claim": "King posted a 2.95 ERA in 2024.",
+          "figure": "2.95 ERA",
+          "comparison": "",
+          "kind": "number",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+          "date": "2024 season",
+          "confidence": "reported",
+          "id": "F31"
+        },
+        {
+          "claim": "A shoulder nerve issue and left knee inflammation limited King to 15 starts in 2025.",
+          "figure": "15 starts",
+          "comparison": "Fewer than half his 32 starts in 2026.",
+          "kind": "human",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+          "date": "2025 season",
+          "confidence": "reported",
+          "id": "F32"
+        },
+        {
+          "claim": "King posted a 3.44 ERA in 2025.",
+          "figure": "3.44 ERA",
+          "comparison": "",
+          "kind": "number",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+          "date": "2025 season",
+          "confidence": "reported",
+          "id": "F33"
+        },
+        {
+          "claim": "King struck out 76 batters over 73.1 innings in 2025.",
+          "figure": "76 strikeouts in 73.1 innings",
+          "comparison": "",
+          "kind": "number",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+          "date": "2025 season",
+          "confidence": "reported",
+          "id": "F34"
+        },
+        {
+          "claim": "King made 32 starts in the 2026 regular season.",
+          "figure": "32 starts",
+          "comparison": "More than twice his 15 starts in 2025.",
+          "kind": "number",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+          "date": "2026 regular season",
+          "confidence": "reported",
+          "id": "F35"
+        },
+        {
+          "claim": "King threw a career-high 185 innings in the 2026 regular season.",
+          "figure": "185 innings",
+          "comparison": "More than twice Miller\u2019s 70 innings that season.",
+          "kind": "number",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency",
+          "date": "2026 regular season",
+          "confidence": "reported",
+          "id": "F36"
+        },
+        {
+          "claim": "King posted a 3.21 ERA in the 2026 regular season.",
+          "figure": "3.21 ERA",
+          "comparison": "",
+          "kind": "number",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+          "date": "2026 regular season",
+          "confidence": "reported",
+          "id": "F37"
+        },
+        {
+          "claim": "King finished the 2026 regular season with 12 wins and 10 losses.",
+          "figure": "12\u201310",
+          "comparison": "",
+          "kind": "number",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency",
+          "date": "2026 regular season",
+          "confidence": "reported",
+          "id": "F38"
+        },
+        {
+          "claim": "King struck out 159 batters in the 2026 regular season.",
+          "figure": "159 strikeouts",
+          "comparison": "",
+          "kind": "number",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency",
+          "date": "2026 regular season",
+          "confidence": "reported",
+          "id": "F39"
+        },
+        {
+          "claim": "King walked 70 batters in the 2026 regular season.",
+          "figure": "70 walks",
+          "comparison": "",
+          "kind": "number",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/mlb/padres/onsi/padres-michael-king-blockbuster-108-million-deal-free-agency",
+          "date": "2026 regular season",
+          "confidence": "reported",
+          "id": "F40"
+        },
+        {
+          "claim": "King\u2019s fielding-independent pitching figure was 4.13 in the 2026 regular season.",
+          "figure": "4.13 FIP",
+          "comparison": "Higher than his 3.21 ERA.",
+          "kind": "counter",
+          "source": "RotoBaller",
+          "url": "https://www.rotoballer.com/player-news/michael-king-returns-to-padres-on-four-year-deal/2008016",
+          "date": "2026 regular season",
+          "confidence": "reported",
+          "id": "F41"
+        },
+        {
+          "claim": "King posted a 0.64 ERA over 14 innings in the 2026 playoffs.",
+          "figure": "0.64 ERA over 14 innings",
+          "comparison": "A much smaller workload than his 185 regular-season innings.",
+          "kind": "number",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/michael-king-padres-free-agent-contract",
+          "date": "2026 playoffs",
+          "confidence": "reported",
+          "id": "F42"
+        },
+        {
+          "claim": "The Padres acquired Miller from the Athletics at the 2025 trade deadline in a deal that sent top prospect Leo De Vries to the Athletics.",
+          "figure": "2025 trade deadline",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "date": "2025",
+          "confidence": "reported",
+          "id": "F43"
+        },
+        {
+          "claim": "Miller made 66 relief appearances in 2026.",
+          "figure": "66 appearances",
+          "comparison": "",
+          "kind": "number",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "date": "2026 season",
+          "confidence": "reported",
+          "id": "F44"
+        },
+        {
+          "claim": "Miller pitched 70 innings in 2026.",
+          "figure": "70 innings",
+          "comparison": "Fewer than half of King\u2019s 185 regular-season innings.",
+          "kind": "number",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "date": "2026 season",
+          "confidence": "reported",
+          "id": "F45"
+        },
+        {
+          "claim": "Miller posted a 1.67 ERA in 2026.",
+          "figure": "1.67 ERA",
+          "comparison": "",
+          "kind": "number",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "date": "2026 season",
+          "confidence": "reported",
+          "id": "F46"
+        },
+        {
+          "claim": "Miller\u2019s fielding-independent pitching figure was 1.17 in 2026.",
+          "figure": "1.17 FIP",
+          "comparison": "Lower than his 1.67 ERA.",
+          "kind": "number",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "date": "2026 season",
+          "confidence": "reported",
+          "id": "F47"
+        },
+        {
+          "claim": "Miller struck out 129 batters in 2026.",
+          "figure": "129 strikeouts",
+          "comparison": "",
+          "kind": "number",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "date": "2026 season",
+          "confidence": "reported",
+          "id": "F48"
+        },
+        {
+          "claim": "Miller recorded 38 saves in 2026.",
+          "figure": "38 saves",
+          "comparison": "",
+          "kind": "number",
+          "source": "Associated Press via FOX Sports",
+          "url": "https://www.foxsports.com/articles/mlb/padres-lock-up-dominant-closer-mason-miller-with-83-million-6year-deal-ap-source-says",
+          "date": "2026 season",
+          "confidence": "reported",
+          "id": "F49"
+        },
+        {
+          "claim": "Miller\u2019s 47.6% strikeout rate in 2026 was among the highest in major-league history for pitchers with at least 50 innings.",
+          "figure": "47.6%; at least 50 innings",
+          "comparison": "Nearly half of the batters he faced.",
+          "kind": "number",
+          "source": "Associated Press via NBC Sports",
+          "url": "https://www.nbcsports.com/mlb/news/report-padres-lock-up-dominant-closer-mason-miller-with-six-year-83-million-deal",
+          "date": "2026 season",
+          "confidence": "reported",
+          "id": "F50"
+        },
+        {
+          "claim": "Miller\u2019s fastball averaged 101.4 mph in 2026.",
+          "figure": "101.4 mph",
+          "comparison": "",
+          "kind": "number",
+          "source": "Associated Press via NBC Sports",
+          "url": "https://www.nbcsports.com/mlb/news/report-padres-lock-up-dominant-closer-mason-miller-with-six-year-83-million-deal",
+          "date": "2026 season",
+          "confidence": "reported",
+          "id": "F51"
+        },
+        {
+          "claim": "Miller\u2019s fastball topped out at 104 mph in 2026.",
+          "figure": "104 mph",
+          "comparison": "",
+          "kind": "number",
+          "source": "Associated Press via NBC Sports",
+          "url": "https://www.nbcsports.com/mlb/news/report-padres-lock-up-dominant-closer-mason-miller-with-six-year-83-million-deal",
+          "date": "2026 season",
+          "confidence": "reported",
+          "id": "F52"
+        },
+        {
+          "claim": "Miller set a Padres franchise record with 34\u2154 consecutive scoreless innings in 2026.",
+          "figure": "34\u2154 consecutive scoreless innings",
+          "comparison": "",
+          "kind": "number",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "date": "2026 season",
+          "confidence": "reported",
+          "id": "F53"
+        },
+        {
+          "claim": "Miller set a Padres franchise record for relief strikeouts in 2026.",
+          "figure": "",
+          "comparison": "",
+          "kind": "number",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "date": "2026 season",
+          "confidence": "reported",
+          "id": "F54"
+        },
+        {
+          "claim": "Miller unanimously won the inaugural National League Reliever of the Year award.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "MLB.com",
+          "url": "https://www.mlb.com/news/mason-miller-padres-contract-extension",
+          "date": "2026 season",
+          "confidence": "reported",
+          "id": "F55"
+        },
+        {
+          "claim": "MLB Trade Rumors described the Padres as having a serious need for starting pitching.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "MLB Trade Rumors",
+          "url": "https://www.mlbtraderumors.com/2026/11/padres-re-sign-michael-king.html",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F56"
+        },
+        {
+          "claim": "The AP reported that Padres setup reliever Adrian Morejon left for Toronto on a five-year, $115 million deal.",
+          "figure": "$115 million over five years",
+          "comparison": "",
+          "kind": "context",
+          "source": "Associated Press via Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F57"
+        },
+        {
+          "claim": "New Padres owners Jos\u00e9 E. Feliciano and Kwanza Jones publicly described their approach as all-in.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Associated Press via Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F58"
+        },
+        {
+          "claim": "The Padres are still pursuing their first World Series championship.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Associated Press via Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F59"
+        },
+        {
+          "claim": "The Padres had won at least 90 games in three consecutive seasons as of Dec. 1, 2026.",
+          "figure": "At least 90 wins in three consecutive seasons",
+          "comparison": "",
+          "kind": "number",
+          "source": "Associated Press via Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F60"
+        },
+        {
+          "claim": "The Padres had reached the playoffs in five of the previous seven seasons as of Dec. 1, 2026.",
+          "figure": "Five of seven seasons",
+          "comparison": "",
+          "kind": "number",
+          "source": "Associated Press via Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F61"
+        },
+        {
+          "claim": "The Padres had reached the National League Championship Series only once in those seven seasons.",
+          "figure": "One National League Championship Series appearance in seven seasons",
+          "comparison": "One league championship series appearance despite five playoff trips.",
+          "kind": "number",
+          "source": "Associated Press via Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/articles/padres-lock-dominant-closer-mason-171554429.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F62"
+        },
+        {
+          "claim": "Yahoo Sports reported that the Padres\u2019 flurry of free-agent agreements came with just over 48 hours left before an expected transaction deadline tied to a labor stoppage.",
+          "figure": "Just over 48 hours",
+          "comparison": "Just over two days.",
+          "kind": "timeline",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/mlb/article/san-diego-padres-propel-themselves-from-free-agent-afterthoughts-to-main-characters-with-late-night-spending-spree-063527149.html",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F63"
+        }
+      ],
+      "answers": [
+        {
+          "id": "what",
+          "answer": "The Padres reportedly agreed to bring back starter Michael King in free agency and keep closer Mason Miller with an extension.",
+          "fact_ids": [
+            "F6",
+            "F7",
+            "F9",
+            "F11"
+          ]
+        },
+        {
+          "id": "who",
+          "answer": "San Diego reached reported deals with starter Michael King and closer Mason Miller; the cited reports did not identify a competing club.",
+          "fact_ids": [
+            "F6",
+            "F7",
+            "F9",
+            "F11"
+          ]
+        },
+        {
+          "id": "stakes",
+          "answer": "The Padres are trying to win their first World Series after five playoff trips in seven seasons produced just one National League Championship Series appearance.",
+          "fact_ids": [
+            "F58",
+            "F60",
+            "F61"
+          ]
+        },
+        {
+          "id": "why",
+          "answer": "King\u2019s opt-out made him a free agent when San Diego needed rotation help, while Miller\u2019s extension could keep its closer beyond his previous free-agency date.",
+          "fact_ids": [
+            "F15",
+            "F55",
+            "F11",
+            "F26",
+            "F27"
+          ]
+        },
+        {
+          "id": "scale",
+          "answer": "The reported deals add to $191 million: $108 million over four years for King and $83 million over six years for Miller, not $191 million in one payroll year.",
+          "fact_ids": [
+            "F6",
+            "F7",
+            "F8"
+          ]
+        },
+        {
+          "id": "next",
+          "answer": "Neither deal had been announced by the club in the cited reports; under the reported terms, King is expected to lead the rotation and can opt out after two seasons, while Miller could stay through 2031.",
+          "fact_ids": [
+            "F12",
+            "F10",
+            "F17",
+            "F27"
+          ]
+        },
+        {
+          "id": "where",
+          "answer": "The deals involve the San Diego Padres: King reportedly agreed on Sunday night, Nov. 29, and Miller\u2019s agreement was reported on Tuesday, Dec. 1, 2026.",
+          "fact_ids": [
+            "F1",
+            "F6",
+            "F7"
+          ]
+        }
+      ],
+      "connections": [
+        "F15 -> F6: King\u2019s decision to leave the final two years of his old deal made his return a new free-agent agreement rather than an extension.",
+        "F32 -> F35: King went from 15 starts in an injury-limited season to 32 starts the following year.",
+        "F9 + F11 -> F36 + F45 + F49: The workload shows what the two jobs demand: King covered 185 innings as a starter, while Miller logged 70 innings and 38 saves as a closer.",
+        "F55 + F6 -> F10: Bringing back King addresses the reported rotation need with a pitcher expected to lead it.",
+        "F56 + F11 -> F7: Miller\u2019s extension would retain the closer while San Diego\u2019s bullpen changes around him following Morejon\u2019s departure.",
+        "F21 + F23 -> F7: The reported $83 million headline adds the $45 million first four years and two $19 million player options.",
+        "F24 + F21 -> F25: If Miller declines the first player option and San Diego exercises its alternative, two years at $32.5 million each would raise the reported total to $110 million.",
+        "F22 + F26 -> F27: The extension covers the years leading to Miller\u2019s previous free-agency date and adds a path for him to stay through 2031.",
+        "F6 + F7 -> F8: The $191 million total adds headline values for contracts of different lengths, not costs for a single season.",
+        "F17 + F23 + F24 -> F8: King\u2019s early exit and Miller\u2019s alternative option paths mean the headline sum does not tell viewers what the club will ultimately pay.",
+        "F43 -> F7: The proposed extension follows a trade in which San Diego already gave up a top prospect to acquire Miller; the contract headline captures only the reported dollar value of the extension."
+      ],
+      "surprise": "Miller\u2019s reported $83 million extension could reach $110 million under the team-option path, topping King\u2019s $108 million headline even though Miller threw fewer than half as many innings in 2026.",
+      "human_stake": "No concrete effect on an ordinary fan\u2019s costs or time is documented; the clearest personal change is that King, after an injury-limited season and a return to 32 starts, would get another chance to choose free agency after two seasons.",
+      "viewer_relevance": "Miller\u2019s newly reported deal puts King\u2019s return in perspective: San Diego is paying for both the opening innings and the final outs, and the two headline prices measure different contract terms.",
+      "open_questions": [
+        "Where the agreements physically took place is unknown; the reports identify the club, not a signing venue.",
+        "No competing club or rival offer was identified in the cited coverage.",
+        "Whether either deal has since been finalized and formally announced is unknown from the sources reviewed.",
+        "The full guaranteed value of each deal and any additional escalators or contingencies are not established by the sources reviewed.",
+        "Whether King will opt out, which Miller options will be exercised, and whether Miller will ever be used as a starter are unknown.",
+        "No effect on ticket prices or other everyday fan costs is established."
+      ],
+      "visual_world": [
+        "Unbranded pitching mound and rubber",
+        "Generic pitcher delivering the first pitch of a game",
+        "Bullpen catcher receiving warm-up pitches",
+        "Reliever walking from an unbranded bullpen gate",
+        "Scoreboard showing the ninth inning and two outs",
+        "Baseball hitting a catcher\u2019s mitt",
+        "Radar gun behind home plate",
+        "Side-by-side contract graphics showing four years versus six years",
+        "Calendar graphic marking King\u2019s opt-out and Miller\u2019s option years"
+      ],
+      "follow_up": [
+        {
+          "desk": "stats",
+          "task": "Check King\u2019s 4.13 FIP against the 2026 FanGraphs pitching leaderboard before using it; the supplied figure rests on a fantasy-baseball report."
+        },
+        {
+          "desk": "labor",
+          "task": "Verify the exact timing and scope of the expected transaction deadline against MLB or MLB Players Association labor notices before using the just-over-48-hours countdown."
+        }
+      ]
+    }
+  },
+  "research_rounds": 0,
+  "treatment": {
+    "logline": "Mason Miller\u2019s newly reported extension puts Michael King\u2019s reported return in perspective: the San Diego Padres are betting on the first pitch and the final out, but the $191 million headline adds up two very different deals.",
+    "central_question": "What are the Padres getting at opposite ends of a game for a reported $191 million, and why might the final cost look different?",
+    "surprise": "Miller threw fewer than half as many innings as King in 2026, yet the alternative team-option path could take his reported $83 million extension to $110 million\u2014$2 million above King\u2019s headline figure.",
+    "viewer_stakes": "Fans watching San Diego chase its first championship can judge the two deals by different jobs: how much of the game King can cover and how reliably Miller can finish it.",
+    "subscribe_promise": "Signal & Story puts the season workloads and contract terms side by side so fans can see what the headline total does\u2014and doesn\u2019t\u2014tell them.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "Lead with the Padres\u2019 reported $191 million bet on the first pitch and the final out.",
+        "fact_ids": [
+          "F6",
+          "F7",
+          "F8",
+          "F9",
+          "F11"
+        ],
+        "answers": [],
+        "seconds": 4.0,
+        "visual": "Split screen: a generic first pitch and a catcher\u2019s mitt snapping shut beside a ninth-inning, two-out graphic; overlay \u00ab$191M \u00b7 REPORTED CONTRACT TOTALS\u00bb."
+      },
+      {
+        "purpose": "setup",
+        "point": "After Leo\u2019s sign-on, establish that San Diego reportedly agreed to bring back starter Michael King for four years and $108 million and extend closer Mason Miller for six years and $83 million\u2014not $191 million in one payroll year.",
+        "fact_ids": [
+          "F1",
+          "F6",
+          "F7",
+          "F8",
+          "F9",
+          "F11"
+        ],
+        "answers": [
+          "what",
+          "who",
+          "where",
+          "scale"
+        ],
+        "seconds": 14.0,
+        "visual": "After the two-second host sign-on, reveal and hold two contract cards: \u00abKing \u00b7 starts games \u00b7 $108M / 4 years \u00b7 agreed Nov. 29, 2026, per MLB.com\u00bb and \u00abMiller \u00b7 gets final outs \u00b7 $83M / 6 years \u00b7 reported Dec. 1, 2026, by AP\u00bb; footer: \u00abNot one year\u2019s payroll \u00b7 no competing club identified\u00bb."
+      },
+      {
+        "purpose": "stakes",
+        "point": "Frame the pitching push around San Diego\u2019s first World Series title: five playoff trips in seven seasons have yielded just one trip to the National League Championship Series.",
+        "fact_ids": [
+          "F59",
+          "F61",
+          "F62"
+        ],
+        "answers": [
+          "stakes"
+        ],
+        "seconds": 9.0,
+        "visual": "Seven season tiles shrink to five marked \u00abPlayoffs\u00bb, then one marked \u00abNL Championship Series\u00bb; finish on \u00abStill chasing first World Series title\u00bb."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Show why King\u2019s workload is central to the bet: injuries limited him to 15 starts in 2025, but he more than doubled that to 32 in 2026.",
+        "fact_ids": [
+          "F32",
+          "F35"
+        ],
+        "answers": [],
+        "seconds": 7.0,
+        "visual": "Two season cards over a generic mound: \u00ab2025 \u00b7 15 starts\u00bb and \u00ab2026 \u00b7 32 starts\u00bb, with the second bar growing to more than twice the first."
+      },
+      {
+        "purpose": "escalation",
+        "point": "Use the 2026 workloads to make the jobs tangible: King covered a career-high 185 innings, while Miller got 38 saves in just 70 innings.",
+        "fact_ids": [
+          "F9",
+          "F11",
+          "F36",
+          "F45",
+          "F49"
+        ],
+        "answers": [],
+        "seconds": 8.0,
+        "visual": "An innings bar for King grows to 185; Miller\u2019s stops at 70 as a ninth-inning scoreboard and \u00ab38 saves\u00bb pop into view."
+      },
+      {
+        "purpose": "rehook",
+        "point": "Pivot from Miller throwing fewer than half as many innings to the possibility that his deal could exceed King\u2019s headline price.",
+        "fact_ids": [
+          "F6",
+          "F25",
+          "F36",
+          "F45"
+        ],
+        "answers": [],
+        "seconds": 5.0,
+        "visual": "Keep the shorter 70-inning bar visible as Miller\u2019s $83M card splits into two paths, with the upper total still hidden."
+      },
+      {
+        "purpose": "turn",
+        "point": "Use MLB.com as the spoken attribution for the option terms: Miller\u2019s $83 million headline includes $45 million for the first four years and two $19 million seasons he can choose to take.",
+        "fact_ids": [
+          "F7",
+          "F21",
+          "F23"
+        ],
+        "answers": [],
+        "seconds": 8.0,
+        "visual": "Hold \u00ab$45M + $19M + $19M = $83M\u00bb over a six-year timeline, labeling the last two segments \u00abMiller\u2019s choice\u00bb."
+      },
+      {
+        "purpose": "payoff",
+        "point": "Reveal the alternative: if Miller declines his first option and San Diego exercises its own, two years at $32.5 million each would bring his total to $110 million, above King\u2019s $108 million headline.",
+        "fact_ids": [
+          "F6",
+          "F21",
+          "F24",
+          "F25"
+        ],
+        "answers": [],
+        "seconds": 10.0,
+        "visual": "Animate the alternate branch only after both conditions appear; hold \u00ab$45M + 2 \u00d7 $32.5M = $110M\u00bb next to \u00abKing \u00b7 $108M reported headline\u00bb."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Distinguish why San Diego needed two deals: King opted out of his old contract, so filling a rotation need meant bringing him back as a free agent, while extending Miller could keep him past his previous free-agency date after 2029.",
+        "fact_ids": [
+          "F6",
+          "F7",
+          "F11",
+          "F15",
+          "F26",
+          "F27",
+          "F56"
+        ],
+        "answers": [
+          "why"
+        ],
+        "seconds": 9.0,
+        "visual": "Return to the two cards: King\u2019s old deal ends at an \u00abOpt-out\u00bb marker; Miller\u2019s timeline extends beyond \u00abFree agency after 2029\u00bb."
+      },
+      {
+        "purpose": "takeaway",
+        "point": "Leave fans with two different timelines to watch: King is expected to lead the rotation but can opt out after two seasons, while Miller could stay through 2031; neither deal had been announced by the club when reported.",
+        "fact_ids": [
+          "F8",
+          "F10",
+          "F12",
+          "F17",
+          "F23",
+          "F24",
+          "F27"
+        ],
+        "answers": [
+          "next"
+        ],
+        "seconds": 11.0,
+        "visual": "Side-by-side timeline: \u00abKing \u00b7 expected rotation lead \u00b7 exit after Year 2\u00bb versus \u00abMiller \u00b7 possible stay through 2031\u00bb; hold \u00abNeither deal announced by club at time of reporting\u00bb below both."
+      },
+      {
+        "purpose": "question",
+        "point": "Ask which would matter more in a Padres playoff series: King going deep into a start or Miller getting the final three outs.",
+        "fact_ids": [
+          "F9",
+          "F11",
+          "F36",
+          "F49",
+          "F59"
+        ],
+        "answers": [],
+        "seconds": 5.0,
+        "visual": "Return to the opening split screen, now labeled \u00abDeep start\u00bb and \u00abFinal three outs\u00bb."
+      }
+    ],
+    "runtime_reason": "The 90-second cut gives both contract values and workloads time to register, then shows exactly how Miller\u2019s option could change the comparison before closing on what fans can watch for.",
+    "runtime_s": 90,
+    "notes": []
+  },
+  "target_duration_s": 90,
+  "script": {
+    "title": "The Padres\u2019 $191 Million Pitching Bet",
+    "description": "Two pitchers, two very different jobs\u2014and two contracts with choices that could change the final cost. Sources: MLB.com, Associated Press, Sports Illustrated. #Padres #MLB #Baseball #MichaelKing #MasonMiller",
+    "narration": "The Padres are making a one hundred ninety one million dollar bet on the first pitch and the final out. I'm Leo Brooks, for Signal and Story. Reports say San Diego is bringing back starter Michael King for one hundred eight million dollars over four years and extending closer Mason Miller for eighty three million over six. That's the two headline prices added together, not one year's payroll. The goal is the Padres' first World Series title. They've made the playoffs five times in seven seasons, but reached the National League Championship Series just once in that stretch. King gives them innings. Injuries limited him to fifteen starts in twenty twenty five, but he came back with thirty two in twenty twenty six. He threw a career high one hundred eighty five innings that regular season. Miller's job is to finish games, and he picked up thirty eight saves in just seventy innings. That's less than half King's workload. Yet Miller's deal could end up worth more than King's. Major League Baseball's website says Miller's first four years are worth forty five million dollars, followed by two nineteen million dollar seasons he can choose to take. But if Miller turns down the first option, the Padres can choose two years at thirty two and a half million each. That would bring his deal to one hundred ten million dollars, two million more than King's headline price. King had opted out of his old deal, so San Diego had to bring him back as a free agent. Miller's extension could keep him past his old free agency date, through twenty thirty one. King could opt out again after two seasons, and the club hadn't announced either deal when the reports came out. So the bet is on two different jobs, with a final price that depends on those choices. In a playoff series, what would you rather have: King going deep into a start, or Miller getting the final three outs?",
+    "beats": [
+      {
+        "kind": "hook",
+        "section": "hook",
+        "vo": "The Padres are making a one hundred ninety one million dollar bet on the first pitch and the final out.",
+        "text": "$191M for two pitching jobs",
+        "kicker": "San Diego",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "baseball pitcher first pitch mound",
+          "baseball catcher mitt ninth inning"
+        ],
+        "emphasis": [
+          "first pitch",
+          "final out"
+        ],
+        "fact_ids": [
+          "F6",
+          "F7",
+          "F8",
+          "F9",
+          "F11"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "context",
+        "vo": "I'm Leo Brooks, for Signal and Story. Reports say San Diego is bringing back starter Michael King for one hundred eight million dollars over four years and extending closer Mason Miller for eighty three million over six.",
+        "text": "King starts. Miller finishes.",
+        "kicker": "Two deals",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "baseball pitcher throwing mound",
+          "baseball relief pitcher bullpen"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F6",
+          "F7",
+          "F9",
+          "F11"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "context",
+        "vo": "That's the two headline prices added together, not one year's payroll. The goal is the Padres' first World Series title.",
+        "text": "",
+        "kicker": "",
+        "value": "$191M",
+        "value_cue": "",
+        "label": "Reported headline values combined \u00b7 different contract lengths",
+        "source": "MLB.com and Associated Press",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "baseball stadium crowd evening",
+          "baseball championship trophy"
+        ],
+        "emphasis": [
+          "not one year's payroll"
+        ],
+        "fact_ids": [
+          "F8",
+          "F59"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "context",
+        "vo": "They've made the playoffs five times in seven seasons, but reached the National League Championship Series just once in that stretch.",
+        "text": "Five playoff trips. One league championship series.",
+        "kicker": "Seven seasons",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "baseball fans stadium playoffs",
+          "baseball stadium scoreboard night"
+        ],
+        "emphasis": [
+          "just once"
+        ],
+        "fact_ids": [
+          "F61",
+          "F62"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "evidence",
+        "vo": "King gives them innings. Injuries limited him to fifteen starts in twenty twenty five, but he came back with thirty two in twenty twenty six.",
+        "text": "15 starts \u2192 32 starts",
+        "kicker": "King's comeback",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "baseball pitcher mound close up",
+          "baseball player pitching practice"
+        ],
+        "emphasis": [
+          "he came back"
+        ],
+        "fact_ids": [
+          "F32",
+          "F35"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "evidence",
+        "vo": "He threw a career high one hundred eighty five innings that regular season. Miller's job is to finish games, and he picked up thirty eight saves in just seventy innings.",
+        "text": "",
+        "kicker": "",
+        "value": "185 vs 70",
+        "value_cue": "one hundred eighty five innings",
+        "label": "2026 innings \u00b7 King vs Miller \u00b7 Miller: 38 saves",
+        "source": "Sports Illustrated; MLB.com; Associated Press",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "baseball pitcher throwing game",
+          "baseball bullpen pitcher warming up"
+        ],
+        "emphasis": [
+          "thirty eight saves"
+        ],
+        "fact_ids": [
+          "F36",
+          "F45",
+          "F49",
+          "F11"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "rehook",
+        "vo": "That's less than half King's workload. Yet Miller's deal could end up worth more than King's.",
+        "text": "Fewer innings. A bigger deal?",
+        "kicker": "The twist",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "baseball pitcher bullpen night",
+          "baseball scoreboard close up"
+        ],
+        "emphasis": [
+          "worth more than King's"
+        ],
+        "fact_ids": [
+          "F36",
+          "F45",
+          "F6",
+          "F25"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "turn",
+        "vo": "Major League Baseball's website says Miller's first four years are worth forty five million dollars, followed by two nineteen million dollar seasons he can choose to take.",
+        "text": "",
+        "kicker": "",
+        "value": "$45M + $19M + $19M",
+        "value_cue": "forty five million dollars",
+        "label": "Miller: first four years plus two player options",
+        "source": "MLB.com",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "baseball contract paperwork pen",
+          "baseball calendar pages"
+        ],
+        "emphasis": [
+          "he can choose to take"
+        ],
+        "fact_ids": [
+          "F21",
+          "F23"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "payoff",
+        "vo": "But if Miller turns down the first option, the Padres can choose two years at thirty two and a half million each. That would bring his deal to one hundred ten million dollars, two million more than King's headline price.",
+        "text": "",
+        "kicker": "",
+        "value": "$110M",
+        "value_cue": "one hundred ten million dollars",
+        "label": "Miller total if first player option is declined and team option exercised",
+        "source": "MLB.com",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "baseball scoreboard numbers",
+          "baseball pitcher walking bullpen"
+        ],
+        "emphasis": [
+          "two million more"
+        ],
+        "fact_ids": [
+          "F24",
+          "F25",
+          "F6"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "evidence",
+        "vo": "King had opted out of his old deal, so San Diego had to bring him back as a free agent. Miller's extension could keep him past his old free agency date, through twenty thirty one.",
+        "text": "One return. One extension.",
+        "kicker": "Different paths",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "baseball player walking to mound",
+          "baseball bullpen gate"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F15",
+          "F6",
+          "F26",
+          "F27"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "context",
+        "vo": "King could opt out again after two seasons, and the club hadn't announced either deal when the reports came out.",
+        "text": "King: option to leave after year two",
+        "kicker": "What happens next",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "baseball stadium empty field",
+          "baseball calendar schedule"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F17",
+          "F12"
+        ]
+      },
+      {
+        "kind": "end",
+        "section": "ending",
+        "vo": "So the bet is on two different jobs, with a final price that depends on those choices. In a playoff series, what would you rather have: King going deep into a start, or Miller getting the final three outs?",
+        "text": "Deep start or final three outs?",
+        "kicker": "Your call",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "Which matters more in a playoff series?",
+        "cta_cue": "what would you rather have",
+        "turn": false,
+        "queries": [
+          "baseball pitcher mound night game",
+          "baseball catcher glove final pitch"
+        ],
+        "emphasis": [
+          "two different jobs"
+        ],
+        "fact_ids": [
+          "F6",
+          "F17",
+          "F21",
+          "F23",
+          "F24",
+          "F25"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "clarity": 5,
+      "emotional_arc": 7,
+      "value": 8,
+      "novelty": 8,
+      "factuality": 9,
+      "pacing": 6,
+      "cta": 8
+    },
+    "issues": [
+      {
+        "id": "n1",
+        "beat": 2,
+        "criterion": "clarity",
+        "severity": "major",
+        "problem": "The setup makes viewers memorize four figures before they know why the deals differ, then reads a payroll disclaimer aloud. It also never places the two agreements in time.",
+        "fix": "After the sign-on, say: \u201cSan Diego reportedly reached a deal Sunday night to bring back Michael King to start games. Now there's a reported extension for Mason Miller, the guy they count on for the last outs.\u201d Show cards: \u201cKing \u00b7 $108M / 4 years \u00b7 MLB.com\u201d and \u201cMiller \u00b7 $83M / 6 years \u00b7 AP.\u201d Replace beat 3's payroll line with \u201cAdd those two deals and you get $191 million.\u201d"
+      },
+      {
+        "id": "n2",
+        "beat": 8,
+        "criterion": "pacing",
+        "severity": "major",
+        "problem": "The re-hook sets up a strong reveal, but the voice reads nearly every number on both contract paths before landing it. The listener needs to track who gets to choose, not do arithmetic.",
+        "fix": "Across beats 8\u20139, say: \u201cMLB.com says that $83 million counts two extra seasons Miller can choose to take. If he turns down the first and the Padres pick up their own two-year option, his deal reaches $110 million. That's $2 million above King's headline number.\u201d Keep the full arithmetic for each path on screen."
+      },
+      {
+        "id": "n3",
+        "beat": 10,
+        "criterion": "pacing",
+        "severity": "major",
+        "problem": "After the $110 million reveal, the script rewinds to explain the old contracts, adds announcement status, then summarizes a point it has already made. The ending should tell fans what to watch next.",
+        "fix": "Move the reason for King's return into setup: \u201cKing left his old deal, so San Diego went back to him in free agency to shore up its rotation.\u201d After the reveal, say: \u201cKing is expected to lead the starters, but he could leave again after two seasons. Miller could be getting the last outs in San Diego through 2031.\u201d Put Miller's previous free-agency date and the unannounced status on screen, then go straight to the playoff question."
+      },
+      {
+        "id": "n4",
+        "beat": 1,
+        "criterion": "hook",
+        "severity": "minor",
+        "problem": "The first-pitch/final-out image works, but the spoken line takes too long to get there, and the opening card doesn't identify $191 million as a reported sum.",
+        "fix": "Open with \u201cFirst pitch. Final out. That's the Padres' reported $191 million bet.\u201d Put \u201c$191M \u00b7 TWO REPORTED DEALS\u201d on the first frame."
+      }
+    ],
+    "rulings": [],
+    "unsupported_claims": [],
+    "strongest_moment": "Miller threw fewer than half as many innings as King, yet his deal could reach $110 million\u2014$2 million above King's reported headline price. The workload comparison makes the contract twist feel like a baseball story, not just a spreadsheet.",
+    "ship_condition": "Rewrite around one spoken through-line: King covers innings, Miller closes games, and their contract choices change what San Diego might pay. Let the graphics carry the contract math.",
+    "summary": "The playoff question pays off the opening, and the option comparison gives fans something they won't get from the headline. What holds this cut back is the delivery: too many figures are read aloud, and the story circles back to setup after its best reveal.",
+    "weighted": 7.25,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 7.25,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 7,
+        "clarity": 5,
+        "emotional_arc": 7,
+        "value": 8,
+        "novelty": 8,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 8
+      },
+      "notes": 4
+    }
+  ],
+  "negotiation": {
+    "result": "consensus",
+    "revisions": 0,
+    "arbitration": null,
+    "transcript": []
+  },
+  "cold_viewer": {
+    "understood": true,
+    "retell": "The Padres are reportedly bringing back starter Michael King and extending closer Mason Miller in a $191 million combined bet on improving their chances of winning their first World Series.",
+    "opening_promise": "The opening names the Padres, the $191 million bet, and its span from the first pitch to the final out; the script later explains the two deals and the World Series goal.",
+    "ending_payoff": "The ending returns to the two pitchers\u2019 different jobs and makes clear the final cost depends on contract choices, then asks viewers to weigh a deep start against the final three outs.",
+    "confusion": "",
+    "learned": "Miller\u2019s deal could reach $110 million if he turns down his first option and the Padres then choose two years at $32.5 million each.",
+    "number": "$191 million\u2014the combined headline prices of King\u2019s and Miller\u2019s reported deals, not one year\u2019s payroll.",
+    "answers": [
+      {
+        "id": "what",
+        "heard": "The Padres were reported to be bringing back Michael King on a four-year deal and extending Mason Miller on a six-year deal."
+      },
+      {
+        "id": "who",
+        "heard": "San Diego is making the reported deals with starter Michael King and closer Mason Miller; no opponent is named."
+      },
+      {
+        "id": "stakes",
+        "heard": "The goal is the Padres\u2019 first World Series title; they reached the NL Championship Series once in five playoff appearances over seven seasons."
+      },
+      {
+        "id": "why",
+        "heard": "The deals cover different jobs: King supplies innings, while Miller finishes games. Miller\u2019s contract value depends on his options and the Padres\u2019 choices."
+      },
+      {
+        "id": "scale",
+        "heard": "$191 million is the combined headline price of the two deals."
+      },
+      {
+        "id": "next",
+        "heard": "King could opt out after two seasons, and Miller\u2019s extension could keep him with San Diego through 2031. The club had not announced either deal when the reports came out."
+      },
+      {
+        "id": "where",
+        "heard": "San Diego; the script gives no date for when the reported deals came out."
+      }
+    ],
+    "presenter": "Leo Brooks, for Signal and Story.",
+    "worth_following": true,
+    "why": "The script gives specific performance figures and explains how Miller\u2019s contract choices could change his total, offering more than a headline summary.",
+    "readings": "1/1 clear",
+    "unanswered": [],
+    "unspoken_figures": {}
+  },
+  "sound_plan": {
+    "voice_persona": "energetic",
+    "direction": {
+      "character": "Leo Brooks, an enthusiastic sports correspondent talking to one curious viewer, with respect for both pitchers.",
+      "affect": "Engaged and inquisitive, with genuine interest in how the deals differ.",
+      "tone": "Conversational sports energy, not a stadium announcer; precise and measured around the contract details.",
+      "pacing": "Around 165\u2013175 words per minute on the setup; ease back for the numbers and options, then pick up for the closing question.",
+      "emotional_arc": "Open with the scale of the bet, get curious about the contrasting jobs, turn to the surprising contract mechanics, and finish with an inviting baseball debate.",
+      "emphasis": "Stress the contrasts and conditional language rather than every dollar figure. Let the reported status remain clear.",
+      "breath_and_pauses": "Breathe after the sign-on and between contract figures. Give the turn a short hold; land the final question with room for the viewer to answer."
+    },
+    "delivery": {
+      "0": {
+        "emotion": "intrigued excitement",
+        "pace": "brisk",
+        "stress": [
+          "first",
+          "final"
+        ],
+        "note": "Lean into the contrast, not a shout."
+      },
+      "1": {
+        "emotion": "friendly authority",
+        "pace": "conversational",
+        "stress": [
+          "starter",
+          "closer"
+        ],
+        "note": "Reset warmly for the sign-on; separate the two deals."
+      },
+      "2": {
+        "emotion": "clarifying focus",
+        "pace": "measured",
+        "stress": [
+          "not",
+          "title"
+        ],
+        "note": "Make the payroll distinction matter, then lift on the goal."
+      },
+      "3": {
+        "emotion": "grounded perspective",
+        "pace": "conversational",
+        "stress": [
+          "five",
+          "once"
+        ],
+        "note": "Let the contrast suggest the stakes."
+      },
+      "4": {
+        "emotion": "respectful appreciation",
+        "pace": "conversational",
+        "stress": [
+          "innings",
+          "thirty two"
+        ],
+        "note": "Give the comeback a subtle lift."
+      },
+      "5": {
+        "emotion": "curious comparison",
+        "pace": "measured",
+        "stress": [
+          "innings",
+          "saves"
+        ],
+        "note": "Shift emphasis as the focus moves from King to Miller."
+      },
+      "6": {
+        "emotion": "quiet surprise",
+        "pace": "measured",
+        "stress": [
+          "less",
+          "more"
+        ],
+        "note": "Hold briefly before the second sentence."
+      },
+      "7": {
+        "emotion": "careful discovery",
+        "pace": "measured",
+        "stress": [
+          "four",
+          "choose"
+        ],
+        "note": "Explain the options as if working them through with the viewer."
+      },
+      "8": {
+        "emotion": "cautious intrigue",
+        "pace": "measured",
+        "stress": [
+          "if",
+          "would"
+        ],
+        "note": "Keep the higher total clearly conditional."
+      },
+      "9": {
+        "emotion": "informative ease",
+        "pace": "conversational",
+        "stress": [
+          "free agent",
+          "extension"
+        ],
+        "note": "Distinguish the two paths without rushing."
+      },
+      "10": {
+        "emotion": "measured caution",
+        "pace": "conversational",
+        "stress": [
+          "opt out",
+          "hadn't"
+        ],
+        "note": "Land the reporting caveat plainly."
+      },
+      "11": {
+        "emotion": "inviting curiosity",
+        "pace": "conversational",
+        "stress": [
+          "choices",
+          "rather"
+        ],
+        "note": "Address the viewer directly and leave the question open."
+      }
+    },
+    "music_query": "sports drums pulse",
+    "music_gain_db": -20.0,
+    "drop_at_turn": true,
+    "max_pause": 0.5,
+    "sfx": {
+      "whoosh": "soft sweep",
+      "hit": "subtle impact",
+      "riser": "drum swell",
+      "drop": "low thump"
+    },
+    "by_kind": {
+      "title": "hit"
+    },
+    "voice_id": "verse",
+    "voice_instructions": "Character: Leo Brooks, an enthusiastic sports correspondent talking to one curious viewer, with respect for both pitchers.\nAffect: Engaged and inquisitive, with genuine interest in how the deals differ.\nTone: Conversational sports energy, not a stadium announcer; precise and measured around the contract details.\nPacing: Around 165\u2013175 words per minute on the setup; ease back for the numbers and options, then pick up for the closing question.\nEmotional arc: Open with the scale of the bet, get curious about the contrasting jobs, turn to the surprising contract mechanics, and finish with an inviting baseball debate.\nEmphasis: Stress the contrasts and conditional language rather than every dollar figure. Let the reported status remain clear.\nBreath and pauses: Breathe after the sign-on and between contract figures. Give the turn a short hold; land the final question with room for the viewer to answer.",
+    "host": {
+      "name": "Leo Brooks",
+      "role": "Sport",
+      "voice_persona": "energetic",
+      "character": "an enthusiastic sports correspondent who respects the players and knows the stakes",
+      "voice_id": "verse",
+      "channel": "Signal & Story",
+      "sign_on": {
+        "placement": "after_hook",
+        "line": "I'm Leo Brooks, for Signal and Story."
+      }
+    }
+  },
+  "reason": "the voice track could not be recorded/aligned; see notes",
+  "retrospective": {
+    "summary": "The starter-versus-closer framing worked: the cold viewer could retell the reported $191 million bet and explain how Miller\u2019s deal could reach $110 million, even though the critic flagged dense numbers and a slow ending. The run stopped at the voice-track gate; the evidence does not establish why recording or alignment failed.",
+    "blame": [
+      {
+        "agent": "writer",
+        "failure": "The opening delayed its strongest image, crowded the setup with figures and a spoken disclaimer, omitted the timing of the reports, and left the reported status of the combined sum off the opening card.",
+        "severity": "major"
+      },
+      {
+        "agent": "writer",
+        "failure": "The option narration made listeners process more dollar figures than they needed to follow who could choose what.",
+        "severity": "minor"
+      },
+      {
+        "agent": "story_editor",
+        "failure": "The ending backtracked into contract history and repeated the premise instead of carrying the reveal into a concrete watch point.",
+        "severity": "minor"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "L-52cf737703",
+        "agent": "writer",
+        "lesson": "Lead with the contrast between the two jobs, keep the required sign-on immediately after the first sentence, then date the reports before introducing individual prices and terms. Label the combined figure as a reported total in the opening card rather than reading a separate payroll disclaimer.",
+        "evidence": "The critic liked the first-pitch/final-out image but said it arrived late, the setup front-loaded four figures, the reports were not placed in time, and the opening card did not identify the sum as reported."
+      },
+      {
+        "id": "L-469e195644",
+        "agent": "writer",
+        "lesson": "When explaining contract options aloud, name who decides at each branch and speak only the figures needed to understand the outcome.",
+        "evidence": "The cold viewer retained the path to $110 million, but the critic said the narration made listeners track nearly every number on both paths before reaching the reveal."
+      },
+      {
+        "id": "L-d87a463ae4",
+        "agent": "story_editor",
+        "lesson": "Put essential contract backstory before the payoff and cut any recap that repeats it. After the reveal, close on a concrete development fans can watch for.",
+        "evidence": "After the $110 million reveal, the script returned to old contracts and announcement status, restated the two-job premise, and ended with a preference question rather than a forward-looking watch point."
+      }
+    ]
+  },
+  "agent_versions": {
+    "cold_viewer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "cold_viewer@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "showrunner": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "sound": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "sound@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer@sport": {
+      "version": 1,
+      "slot": "champion"
+    }
+  },
+  "lessons_shown": {
+    "sound": [
+      "L-de08383e67"
+    ],
+    "story_editor": [
+      "L-02d277aea1",
+      "L-05f3dc71da",
+      "L-98e8192eda",
+      "L-ae2e67928b"
+    ],
+    "writer": [
+      "L-2507d91ef0",
+      "L-2614cc1449",
+      "L-2d23e086dd",
+      "L-d7e30527e3"
+    ]
+  },
+  "eval_case": "20261201-232142-e923",
+  "finished": "2026-12-01T23:28:25",
+  "cost_usd": 0.635174,
+  "cost_by_stage": {
+    "showrunner": 0.021869,
+    "research": 0.274695,
+    "fact_desk": 0.087076,
+    "treatment": 0.054294,
+    "writing": 0.124928,
+    "script_qa": 0.000354,
+    "sound": 0.009011,
+    "voice_track": 0.052905,
+    "overhead": 3e-06,
+    "retrospective": 0.010039
+  },
+  "ai_calls": 51,
+  "model_requests": 70,
+  "rework": {
+    "script_repairs": 0,
+    "voice_takes": 1,
+    "renders": 0,
+    "direction_runs": 0,
+    "follow_up_research": 0,
+    "template_builds": 0,
+    "writer_runs": 1,
+    "critic_runs": 1
+  },
+  "export_errors": [],
+  "errors": [
+    {
+      "span": "stage.voice_track",
+      "error": "ce=verse, 1 directed lines)\n    ! alignment line 1: estimating 'dollar'\n    ! alignment line 2: estimating 'and'\n    ! Narration: VO line 5 has unmatched words ('twenty twenty five, twenty twenty six.'); regenerate/correct the narration or verify its transcript before rendering.; recording a pickup for line 5\n    ! alignment line 1: estimating 'dollar'\n    ! alignment line 2: estimating 'and'\n    ! Narration error: Narration: VO line 5 has unmatched words ('twenty twenty five, twenty twenty six.'); regenerate/correct the narration or verify its transcript before rendering.; skipping narration\n"
+    }
+  ]
+}
