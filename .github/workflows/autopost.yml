@@ -5,7 +5,7 @@
 #
 # Settings (repo Settings -> Secrets and variables -> Actions):
 #   secrets   OPENAI_API_KEY TAVILY_API_KEY PEXELS_API_KEY FREESOUND_API_KEY META_PAGE_ID META_PAGE_TOKEN
-#   variables REELS_PER_DAY (default 6, max 30)  DAILY_BUDGET_USD (default 10)  RUN_BUDGET_USD (per reel, default 1.5)
+#   variables REELS_PER_DAY (default 6, max 30)  DAILY_BUDGET_USD (default 10)
 #             STUDIO_PAGE (optional page slug)
 #             AUTOPOST_PAUSED=true stops scheduled reels (analytics still sync; a manual run still makes one)
 #
@@ -81,13 +81,22 @@ jobs:
           path: ~/.cache/huggingface
           key: whisper-${{ runner.os }}-v1
 
+      - name: Tests (free; a broken build never spends AI credits)
+        run: python -m unittest discover -s tests -q
+
       - name: Point the studio at the state branch
         env:
           BUDGET: ${{ vars.DAILY_BUDGET_USD || '10' }}
-          RUN_BUDGET: ${{ vars.RUN_BUDGET_USD || '1.5' }}
         run: |
           mkdir -p state/runs state/evolution state/build
-          python -c 'import json, os; json.dump({"runs_dir": "state/runs", "memory": "state/runs/memory.jsonl", "evolution_dir": "state/evolution", "options": {"jsonl": {"path": "state/runs/metrics.jsonl"}}, "run_budget_usd": float(os.environ["RUN_BUDGET"])}, open("studio.json", "w"), indent=1)'
+          # lean line: a preflight before any spend, and a broken run resumes with its paid-for steps kept
+          cat > studio.json <<'JSON'
+          {"runs_dir": "state/runs", "memory": "state/runs/memory.jsonl", "evolution_dir": "state/evolution",
+           "options": {"jsonl": {"path": "state/runs/metrics.jsonl"}}, "orchestration": "lean",
+           "lean": {"approve_script": false,
+                    "overrides": {"learning": {"retrospective": true}, "agent_tools": {"enabled": true}}}}
+          JSON
+          python -c 'import json; json.load(open("studio.json"))'
           python -c 'import json, os; c = json.load(open("ai.json")); c.update(daily_budget_usd=float(os.environ["BUDGET"]), ledger="state/build/ai_usage.jsonl"); json.dump(c, open("ai.ci.json", "w"), indent=1)'
 
       - name: Autopost

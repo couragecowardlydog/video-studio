@@ -3,15 +3,20 @@ posted, then makes and posts at most one reel if one is due.
 
 A reel is due when the page has posted fewer than its share of `per_day` so far today (spread evenly over the
 day, so a late or missed tick just catches up one reel at a time), Facebook's 30-reels-per-24h API cap leaves
-room, and today's AI budget still has HEADROOM_USD left (one reel can cost that much)."""
+room, and today's AI budget still has HEADROOM_USD left (one reel can cost that much).
+
+A lean run that broke or stopped on a cost andon is resumed first (its finished, paid-for steps are kept), up to
+MAX_RESUMES times, instead of paying for a new reel from scratch."""
 import datetime
 import math
 
 from .. import ai
-from . import audience, crew, insights, plugins
+from . import audience, crew, insights, memory, plugins
 
 FB_CAP_24H = 30
 HEADROOM_USD = 1.0
+MAX_RESUMES = 2
+RESUMABLE = ("error", "andon_cost")
 
 
 def due(now, per_day, today, last24):
@@ -39,6 +44,15 @@ def _posted(page, now):
     return sum(t >= midnight for t in times), sum(t > now - datetime.timedelta(hours=24) for t in times)
 
 
+def unfinished(page):
+    """The page's latest run if it is a lean run worth carrying on, else None."""
+    latest = next(iter(memory.folders(limit=1, page=page)), None)
+    m = memory.manifest(latest["run_id"]) if latest else None
+    if m and m.get("orchestration") == "lean" and m.get("status") in RESUMABLE and m.get("resumes", 0) < MAX_RESUMES:
+        return m["run_id"]
+    return None
+
+
 def learn(now, log=print):
     """Read posted reels back and let the analyst review the ones that just matured (never stops a tick)."""
     try:
@@ -60,8 +74,13 @@ def tick(now=None, per_day=6, page=None, publish=True, log=print):
     ok, reason = due(now, per_day, *_posted(page, now))
     if not ok:
         return {**out, "action": "idle", "reason": reason}
-    log(f"autopost: {reason}; making a reel{' for ' + page if page else ''}")
+    rid = unfinished(page)
     with plugins.overlay({} if publish else {"publish": {"enabled": False}}):
-        m = crew.run(**({"page": page} if page else {}))
-    return {**out, "action": "ran", "run_id": m["run_id"], "status": m["status"],
+        if rid:
+            log(f"autopost: {reason}; resuming {rid}")
+            m, action = crew.resume(rid, acknowledge=True, log=log), "resumed"
+        else:
+            log(f"autopost: {reason}; making a reel{' for ' + page if page else ''}")
+            m, action = crew.run(**({"page": page} if page else {})), "ran"
+    return {**out, "action": action, "run_id": m["run_id"], "status": m["status"],
             "posted": (m.get("publish") or {}).get("status"), "cost_usd": m.get("cost_usd")}

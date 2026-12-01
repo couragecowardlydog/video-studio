@@ -76,6 +76,45 @@ class AutopostTest(LearningBase):
         s.assert_called_once()
         self.assertEqual(out["insights"]["snapshots"], 1)
 
+    def unfinished(self, run_id, status, orchestration="lean", resumes=0, page=None):
+        import json
+        import os
+        from shorts.studio import memory
+        os.makedirs(memory.run_dir(run_id), exist_ok=True)
+        with open(os.path.join(memory.run_dir(run_id), "run.json"), "w") as f:
+            json.dump({"run_id": run_id, "page": page, "status": status, "orchestration": orchestration,
+                       "resumes": resumes}, f)
+
+    def tick_resuming(self, now):
+        resumed = []
+
+        def resume(run_id, **kw):
+            resumed.append((run_id, kw.get("acknowledge")))
+            return {"run_id": run_id, "status": "delivered", "cost_usd": 0.2}
+        with mock.patch("shorts.studio.crew.resume", resume):
+            return self.tick(now), resumed
+
+    def test_a_paid_for_run_that_broke_is_resumed_instead_of_starting_over(self):
+        self.unfinished("20261201-010000-aaaa", "error")
+        out, resumed = self.tick_resuming(DAY + datetime.timedelta(hours=1))
+        self.assertEqual(resumed, [("20261201-010000-aaaa", True)])
+        self.assertEqual((out["action"], out["status"]), ("resumed", "delivered"))
+        self.assertEqual(self.ran, [])
+
+    def test_a_cost_andon_is_carried_on_unattended(self):
+        self.unfinished("20261201-010000-aaaa", "andon_cost")
+        self.assertEqual(self.tick_resuming(DAY + datetime.timedelta(hours=1))[1], [("20261201-010000-aaaa", True)])
+
+    def test_a_run_that_keeps_breaking_is_given_up_for_a_new_one(self):
+        self.unfinished("20261201-010000-aaaa", "error", resumes=2)
+        out, resumed = self.tick_resuming(DAY + datetime.timedelta(hours=1))
+        self.assertEqual((resumed, out["action"]), ([], "ran"))
+
+    def test_finished_or_unresumable_runs_are_left_alone(self):
+        for status, orchestration in (("failed_qa", "lean"), ("delivered", "lean"), ("error", "scripted")):
+            self.unfinished("20261201-010000-aaaa", status, orchestration)
+            self.assertEqual(self.tick_resuming(DAY + datetime.timedelta(hours=1))[1], [])
+
     def test_no_publish_makes_the_reel_but_posts_nothing(self):
         from shorts.studio import plugins
         seen = {}
