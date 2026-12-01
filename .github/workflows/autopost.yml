@@ -6,7 +6,7 @@
 # Settings (repo Settings -> Secrets and variables -> Actions):
 #   secrets   OPENAI_API_KEY TAVILY_API_KEY PEXELS_API_KEY FREESOUND_API_KEY META_PAGE_ID META_PAGE_TOKEN
 #   variables REELS_PER_DAY (default 6, max 30)  DAILY_BUDGET_USD (default 10)  STUDIO_PAGE (optional page slug)
-#             AUTOPOST_PAUSED=true stops new reels (analytics still sync)
+#             AUTOPOST_PAUSED=true stops scheduled reels (analytics still sync; a manual run still makes one)
 #
 # The studio's memory (run records, analytics, lessons, agent craft) lives on the `studio-state` branch
 # (small JSON/text only; videos are not kept there) and is committed back after every pass.
@@ -105,7 +105,7 @@ jobs:
           PAGE: ${{ vars.STUDIO_PAGE }}
           PUBLISH: ${{ github.event_name != 'workflow_dispatch' || inputs.publish }}
         run: |
-          if [ "$PAUSED" = "true" ]; then
+          if [ "$PAUSED" = "true" ] && [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
             python -m shorts.studio insights sync
             exit 0
           fi
