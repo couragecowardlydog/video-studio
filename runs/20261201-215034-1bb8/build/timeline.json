@@ -1,0 +1,1941 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 241,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 27,
+    "queries": [
+     "capitol building exterior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/capitol-building-exterior/4961476.mp4",
+    "in": 12.9,
+    "speed": 1.0,
+    "luma": 124.1,
+    "query": "capitol building exterior",
+    "credit": {
+     "author": "Carlos Ewing",
+     "url": "https://www.pexels.com/video/footage-of-a-capitol-building-4961476/"
+    },
+    "fit": 10,
+    "why": "U.S. Capitol across its green lawn",
+    "judged": "vision",
+    "motion": "loop"
+   },
+   {
+    "start": 27,
+    "frames": 27,
+    "queries": [
+     "senate chamber interior"
+    ],
+    "punch": 23,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/senate-chamber-interior/36199316.mp4",
+    "in": 10.15,
+    "speed": 1.0,
+    "luma": 68.6,
+    "query": "senate chamber interior",
+    "credit": {
+     "author": "Florian Del\u00e9e",
+     "url": "https://www.pexels.com/video/elegant-historic-lecture-hall-interior-view-36199316/"
+    },
+    "fit": 9,
+    "why": "Curved rows of desks in a legislative chamber",
+    "judged": "vision"
+   },
+   {
+    "start": 54,
+    "frames": 26,
+    "queries": [
+     "capitol building dome"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/capitol-building-dome/35288165.mp4",
+    "in": 16.4,
+    "speed": 1.0,
+    "luma": 109.4,
+    "query": "capitol building dome",
+    "credit": {
+     "author": "Stephen Leonardi",
+     "url": "https://www.pexels.com/video/aerial-view-of-sacramento-capitol-at-sunrise-35288165/"
+    },
+    "fit": 9,
+    "why": "U.S. Capitol dome above Washington skyline",
+    "judged": "vision"
+   },
+   {
+    "start": 80,
+    "frames": 27,
+    "queries": [
+     "United States Capitol exterior daytime"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/united-states-capitol-exterior-daytime/29549360.mp4",
+    "in": 10.15,
+    "speed": 1.0,
+    "luma": 149.5,
+    "query": "United States Capitol exterior daytime",
+    "credit": {
+     "author": "Nika Navi",
+     "url": "https://www.pexels.com/video/stunning-view-of-the-us-capitol-building-29549360/"
+    },
+    "fit": 10,
+    "why": "Close view of United States Capitol",
+    "judged": "vision"
+   },
+   {
+    "start": 107,
+    "frames": 27,
+    "queries": [
+     "capitol building exterior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/capitol-building-exterior/29188235.mp4",
+    "in": 0.9,
+    "speed": 1.0,
+    "luma": 131.4,
+    "query": "capitol building exterior",
+    "credit": {
+     "author": "In Old News LLC",
+     "url": "https://www.pexels.com/video/iconic-view-of-the-united-states-capitol-29188235/"
+    },
+    "fit": 9,
+    "why": "U.S. Capitol visible beyond the lawn",
+    "judged": "vision"
+   },
+   {
+    "start": 134,
+    "frames": 27,
+    "queries": [
+     "senate chamber interior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/senate-chamber-interior/36199322.mp4",
+    "in": 8.4,
+    "speed": 1.0,
+    "luma": 58.4,
+    "query": "senate chamber interior",
+    "credit": {
+     "author": "Florian Del\u00e9e",
+     "url": "https://www.pexels.com/video/historic-lecture-hall-in-central-paris-36199322/"
+    },
+    "fit": 9,
+    "why": "Tiered wooden chamber seating with a central desk",
+    "judged": "vision"
+   },
+   {
+    "start": 161,
+    "frames": 26,
+    "queries": [
+     "capitol building dome"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/capitol-building-dome/35120907.mp4",
+    "in": 5.4,
+    "speed": 1.0,
+    "luma": 43.7,
+    "query": "capitol building dome",
+    "credit": {
+     "author": "Vitaliy Haiduk",
+     "url": "https://www.pexels.com/video/nighttime-aerial-view-of-capitol-building-35120907/"
+    },
+    "fit": 8,
+    "why": "Illuminated U.S. Capitol dome at night",
+    "judged": "vision"
+   },
+   {
+    "start": 187,
+    "frames": 27,
+    "queries": [
+     "United States Capitol exterior daytime"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/united-states-capitol-exterior-daytime/29549360.mp4",
+    "in": 12.4,
+    "speed": 1.0,
+    "luma": 149.7,
+    "query": "United States Capitol exterior daytime",
+    "credit": {
+     "author": "Nika Navi",
+     "url": "https://www.pexels.com/video/stunning-view-of-the-us-capitol-building-29549360/"
+    },
+    "fit": 10,
+    "why": "Close view of United States Capitol",
+    "judged": "vision"
+   },
+   {
+    "start": 214,
+    "frames": 27,
+    "queries": [
+     "capitol building exterior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/capitol-building-exterior/4961476.mp4",
+    "in": 21.65,
+    "speed": 1.0,
+    "luma": 115.4,
+    "query": "capitol building exterior",
+    "credit": {
+     "author": "Carlos Ewing",
+     "url": "https://www.pexels.com/video/footage-of-a-capitol-building-4961476/"
+    },
+    "fit": 10,
+    "why": "U.S. Capitol across its green lawn",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Chuck",
+    "s": 0.25,
+    "e": 0.51,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Schumer",
+    "s": 0.51,
+    "e": 0.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "just",
+    "s": 0.93,
+    "e": 1.23,
+    "timing": "transcribed"
+   },
+   {
+    "text": "won",
+    "s": 1.23,
+    "e": 1.51,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 1.51,
+    "e": 1.71,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first",
+    "s": 1.71,
+    "e": 2.09,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "contested",
+    "s": 2.09,
+    "e": 2.75,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Senate",
+    "s": 2.75,
+    "e": 3.17,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Democratic",
+    "s": 3.17,
+    "e": 3.73,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "leadership",
+    "s": 3.73,
+    "e": 4.109999999999999,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "vote",
+    "s": 4.109999999999999,
+    "e": 4.53,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "since",
+    "s": 4.53,
+    "e": 4.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "nineteen",
+    "s": 4.89,
+    "e": 5.596,
+    "timing": "estimated"
+   },
+   {
+    "text": "ninety",
+    "s": 5.596,
+    "e": 6.303,
+    "timing": "estimated"
+   },
+   {
+    "text": "four,",
+    "s": 6.303,
+    "e": 6.738,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 6.738,
+    "e": 6.819,
+    "timing": "estimated"
+   },
+   {
+    "text": "Guardian",
+    "s": 6.819,
+    "e": 7.039,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says.",
+    "s": 7.039,
+    "e": 7.439,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "text",
+  "start": 241,
+  "frames": 340,
+  "shots": [
+   {
+    "start": 241,
+    "frames": 94,
+    "queries": [
+     "news presenter studio"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/news-presenter-studio/6952221.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 98.7,
+    "query": "news presenter studio",
+    "credit": {
+     "author": "Werner Pfennig",
+     "url": "https://www.pexels.com/video/senior-man-giving-a-speech-6952221/"
+    },
+    "fit": 8,
+    "why": "Officials standing at a press conference",
+    "judged": "vision"
+   },
+   {
+    "start": 335,
+    "frames": 61,
+    "queries": [
+     "capitol building exterior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/capitol-building-exterior/29188235.mp4",
+    "in": 1.9,
+    "speed": 1.0,
+    "luma": 131.1,
+    "query": "capitol building exterior",
+    "credit": {
+     "author": "In Old News LLC",
+     "url": "https://www.pexels.com/video/iconic-view-of-the-united-states-capitol-29188235/"
+    },
+    "fit": 10,
+    "why": "Clear daytime exterior of the U.S. Capitol",
+    "judged": "vision"
+   },
+   {
+    "start": 396,
+    "frames": 105,
+    "queries": [
+     "capitol building steps"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/capitol-building-steps/6534421.mp4",
+    "in": 21.15,
+    "speed": 1.0,
+    "luma": 119.8,
+    "query": "capitol building steps",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/drone-footage-of-tennessee-state-capitol-during-daytime-6534421/"
+    },
+    "fit": 9,
+    "why": "Aerial view of the Capitol and grounds",
+    "judged": "vision"
+   },
+   {
+    "start": 501,
+    "frames": 28,
+    "queries": [
+     "government hallway doors"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/government-hallway-doors/1509536.mp4",
+    "in": 3.15,
+    "speed": 1.0,
+    "luma": 133.8,
+    "query": "government hallway doors",
+    "credit": {
+     "author": "Jason H Austin",
+     "url": "https://www.pexels.com/video/the-hallway-1509536/"
+    },
+    "fit": 5,
+    "why": "Empty office corridor with several open doors",
+    "judged": "vision"
+   },
+   {
+    "start": 529,
+    "frames": 52,
+    "queries": [
+     "capitol building exterior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/capitol-building-exterior/29188235.mp4",
+    "in": 15.65,
+    "speed": 1.0,
+    "luma": 132.3,
+    "query": "capitol building exterior",
+    "credit": {
+     "author": "In Old News LLC",
+     "url": "https://www.pexels.com/video/iconic-view-of-the-united-states-capitol-29188235/"
+    },
+    "fit": 10,
+    "why": "Clear daytime exterior of the U.S. Capitol",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "I'm",
+    "s": 8.143,
+    "e": 8.359,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Maya",
+    "s": 8.359,
+    "e": 8.579,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chen,",
+    "s": 8.579,
+    "e": 8.859,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 9.568,
+    "e": 9.683,
+    "timing": "estimated"
+   },
+   {
+    "text": "Signal",
+    "s": 9.683,
+    "e": 9.923,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 9.923,
+    "e": 10.163,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Story.",
+    "s": 10.163,
+    "e": 10.443,
+    "timing": "transcribed"
+   },
+   {
+    "text": "On",
+    "s": 11.163,
+    "e": 11.263,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tuesday",
+    "s": 11.263,
+    "e": 11.583,
+    "timing": "transcribed"
+   },
+   {
+    "text": "morning,",
+    "s": 11.583,
+    "e": 11.903,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 12.103,
+    "e": 12.303,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first,",
+    "s": 12.303,
+    "e": 13.183,
+    "timing": "transcribed"
+   },
+   {
+    "text": "incoming",
+    "s": 13.303,
+    "e": 13.663,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Senate",
+    "s": 13.663,
+    "e": 13.963,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Democrats",
+    "s": 13.963,
+    "e": 14.403,
+    "timing": "transcribed"
+   },
+   {
+    "text": "chose",
+    "s": 14.403,
+    "e": 14.863,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Schumer",
+    "s": 14.863,
+    "e": 15.283,
+    "timing": "transcribed"
+   },
+   {
+    "text": "over",
+    "s": 15.283,
+    "e": 15.623,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chris",
+    "s": 15.623,
+    "e": 15.883,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Van",
+    "s": 15.883,
+    "e": 16.083,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Hollen",
+    "s": 16.083,
+    "e": 16.463,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 16.463,
+    "e": 16.683,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 16.683,
+    "e": 16.803,
+    "timing": "transcribed"
+   },
+   {
+    "text": "secret",
+    "s": 16.803,
+    "e": 17.063,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "ballot",
+    "s": 17.063,
+    "e": 17.343,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "at",
+    "s": 17.343,
+    "e": 17.623,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 17.623,
+    "e": 17.743,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Capitol",
+    "s": 17.743,
+    "e": 18.023,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 18.023,
+    "e": 18.303,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Washington.",
+    "s": 18.303,
+    "e": 18.763,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "graphic",
+  "start": 581,
+  "frames": 122,
+  "shots": [
+   {
+    "start": 581,
+    "frames": 122,
+    "queries": null,
+    "punch": 48,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "That",
+    "s": 19.482,
+    "e": 19.597,
+    "timing": "transcribed"
+   },
+   {
+    "text": "came",
+    "s": 19.597,
+    "e": 19.737,
+    "timing": "transcribed"
+   },
+   {
+    "text": "after",
+    "s": 19.737,
+    "e": 20.017,
+    "timing": "transcribed"
+   },
+   {
+    "text": "voters",
+    "s": 20.017,
+    "e": 20.297,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gave",
+    "s": 20.297,
+    "e": 20.577,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Democrats",
+    "s": 20.577,
+    "e": 20.997,
+    "timing": "transcribed"
+   },
+   {
+    "text": "nine",
+    "s": 20.997,
+    "e": 21.397,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "more",
+    "s": 21.397,
+    "e": 21.677,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Senate",
+    "s": 21.677,
+    "e": 21.957,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "seats",
+    "s": 21.957,
+    "e": 22.217,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "in",
+    "s": 22.217,
+    "e": 22.457,
+    "timing": "transcribed"
+   },
+   {
+    "text": "November.",
+    "s": 22.457,
+    "e": 22.797,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "graphic",
+  "start": 703,
+  "frames": 169,
+  "shots": [
+   {
+    "start": 703,
+    "frames": 169,
+    "queries": null,
+    "punch": 16,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "They'll",
+    "s": 23.522,
+    "e": 23.785,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hold",
+    "s": 23.785,
+    "e": 23.985,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifty",
+    "s": 23.985,
+    "e": 24.21,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "six",
+    "s": 24.21,
+    "e": 24.345,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "seats",
+    "s": 24.345,
+    "e": 24.785,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "to",
+    "s": 24.785,
+    "e": 25.005,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Republicans'",
+    "s": 25.005,
+    "e": 25.405,
+    "timing": "transcribed"
+   },
+   {
+    "text": "forty",
+    "s": 25.405,
+    "e": 26.037,
+    "timing": "estimated"
+   },
+   {
+    "text": "four,",
+    "s": 26.037,
+    "e": 26.669,
+    "timing": "estimated"
+   },
+   {
+    "text": "and",
+    "s": 26.669,
+    "e": 26.785,
+    "timing": "estimated"
+   },
+   {
+    "text": "thirteen",
+    "s": 26.785,
+    "e": 27.285,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "Democrats",
+    "s": 27.285,
+    "e": 27.765,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "are",
+    "s": 27.765,
+    "e": 28.065,
+    "timing": "transcribed"
+   },
+   {
+    "text": "newcomers.",
+    "s": 28.065,
+    "e": 28.405,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "text",
+  "start": 872,
+  "frames": 79,
+  "shots": [
+   {
+    "start": 872,
+    "frames": 37,
+    "queries": [
+     "capitol building exterior"
+    ],
+    "punch": 17,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/capitol-building-exterior/4961476.mp4",
+    "in": 11.65,
+    "speed": 1.0,
+    "luma": 122.4,
+    "query": "capitol building exterior",
+    "credit": {
+     "author": "Carlos Ewing",
+     "url": "https://www.pexels.com/video/footage-of-a-capitol-building-4961476/"
+    },
+    "fit": 8,
+    "why": "U.S. Capitol across lawn",
+    "judged": "vision"
+   },
+   {
+    "start": 909,
+    "frames": 42,
+    "queries": [
+     "government hallway doors"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/government-hallway-doors/6844201.mp4",
+    "in": 14.15,
+    "speed": 1.0,
+    "luma": 87.7,
+    "query": "government hallway doors",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/man-dancing-in-the-hallway-6844201/"
+    },
+    "fit": 7,
+    "why": "Person in ornate institutional corridor",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "But",
+    "s": 29.173,
+    "e": 29.248,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 29.248,
+    "e": 29.428,
+    "timing": "transcribed"
+   },
+   {
+    "text": "win",
+    "s": 29.428,
+    "e": 29.668,
+    "timing": "transcribed"
+   },
+   {
+    "text": "didn't",
+    "s": 29.668,
+    "e": 30.148,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "settle",
+    "s": 30.148,
+    "e": 30.408,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "who",
+    "s": 30.408,
+    "e": 30.628,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "would",
+    "s": 30.628,
+    "e": 30.748,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "lead",
+    "s": 30.748,
+    "e": 30.928,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "them.",
+    "s": 30.928,
+    "e": 31.198,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "graphic",
+  "start": 951,
+  "frames": 193,
+  "shots": [
+   {
+    "start": 951,
+    "frames": 193,
+    "queries": null,
+    "punch": 52,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Van",
+    "s": 31.799,
+    "e": 31.998,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Hollen",
+    "s": 31.998,
+    "e": 32.318,
+    "timing": "transcribed"
+   },
+   {
+    "text": "argued",
+    "s": 32.318,
+    "e": 32.658,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Democrats",
+    "s": 32.658,
+    "e": 33.138,
+    "timing": "transcribed"
+   },
+   {
+    "text": "needed",
+    "s": 33.138,
+    "e": 33.458,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 33.458,
+    "e": 33.638,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "different",
+    "s": 33.638,
+    "e": 33.858,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "approach,",
+    "s": 33.858,
+    "e": 34.318,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "while",
+    "s": 34.678,
+    "e": 34.818,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Schumer's",
+    "s": 34.818,
+    "e": 35.238,
+    "timing": "transcribed"
+   },
+   {
+    "text": "supporters",
+    "s": 35.238,
+    "e": 35.558,
+    "timing": "transcribed"
+   },
+   {
+    "text": "said",
+    "s": 35.558,
+    "e": 35.838,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 35.838,
+    "e": 35.998,
+    "timing": "transcribed"
+   },
+   {
+    "text": "election",
+    "s": 35.998,
+    "e": 36.298,
+    "timing": "transcribed"
+   },
+   {
+    "text": "result",
+    "s": 36.298,
+    "e": 36.578,
+    "timing": "transcribed"
+   },
+   {
+    "text": "was",
+    "s": 36.578,
+    "e": 36.758,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 36.758,
+    "e": 36.898,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reason",
+    "s": 36.898,
+    "e": 37.058,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 37.058,
+    "e": 37.258,
+    "timing": "transcribed"
+   },
+   {
+    "text": "keep",
+    "s": 37.258,
+    "e": 37.398,
+    "timing": "transcribed"
+   },
+   {
+    "text": "him.",
+    "s": 37.398,
+    "e": 37.893,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "graphic",
+  "start": 1144,
+  "frames": 204,
+  "shots": [
+   {
+    "start": 1144,
+    "frames": 204,
+    "queries": null,
+    "punch": 82,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "That",
+    "s": 38.223,
+    "e": 38.348,
+    "timing": "transcribed"
+   },
+   {
+    "text": "choice",
+    "s": 38.348,
+    "e": 38.588,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matters",
+    "s": 38.588,
+    "e": 39.008,
+    "timing": "transcribed"
+   },
+   {
+    "text": "because",
+    "s": 39.008,
+    "e": 39.368,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 39.368,
+    "e": 39.568,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Senate",
+    "s": 39.568,
+    "e": 39.748,
+    "timing": "transcribed"
+   },
+   {
+    "text": "leader",
+    "s": 39.748,
+    "e": 40.028,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 40.028,
+    "e": 40.268,
+    "timing": "transcribed"
+   },
+   {
+    "text": "help",
+    "s": 40.268,
+    "e": 40.448,
+    "timing": "transcribed"
+   },
+   {
+    "text": "decide",
+    "s": 40.448,
+    "e": 40.908,
+    "timing": "transcribed"
+   },
+   {
+    "text": "which",
+    "s": 40.908,
+    "e": 41.228,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "bills",
+    "s": 41.228,
+    "e": 41.548,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "get",
+    "s": 41.548,
+    "e": 41.748,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "a",
+    "s": 41.748,
+    "e": 41.868,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "vote,",
+    "s": 41.868,
+    "e": 42.068,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "but",
+    "s": 42.477,
+    "e": 42.568,
+    "timing": "estimated"
+   },
+   {
+    "text": "can't",
+    "s": 42.568,
+    "e": 43.048,
+    "timing": "transcribed"
+   },
+   {
+    "text": "dictate",
+    "s": 43.048,
+    "e": 43.428,
+    "timing": "transcribed"
+   },
+   {
+    "text": "how",
+    "s": 43.428,
+    "e": 43.768,
+    "timing": "transcribed"
+   },
+   {
+    "text": "senators",
+    "s": 43.768,
+    "e": 44.048,
+    "timing": "transcribed"
+   },
+   {
+    "text": "vote.",
+    "s": 44.048,
+    "e": 44.448,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "headline",
+  "start": 1348,
+  "frames": 97,
+  "shots": [
+   {
+    "start": 1348,
+    "frames": 21,
+    "queries": [
+     "capitol building exterior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/capitol-building-exterior/35288165.mp4",
+    "in": 17.4,
+    "speed": 1.0,
+    "luma": 109.3,
+    "query": "capitol building exterior",
+    "credit": {
+     "author": "Stephen Leonardi",
+     "url": "https://www.pexels.com/video/aerial-view-of-sacramento-capitol-at-sunrise-35288165/"
+    },
+    "fit": 8,
+    "why": "United States Capitol at sunset",
+    "judged": "vision"
+   },
+   {
+    "start": 1369,
+    "frames": 76,
+    "queries": [
+     "government hallway doors"
+    ],
+    "punch": 8,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/government-hallway-doors/8705296.mp4",
+    "in": 3.9,
+    "speed": 1.0,
+    "luma": 135.4,
+    "query": "government hallway doors",
+    "credit": {
+     "author": "Ron Lach",
+     "url": "https://www.pexels.com/video/video-of-a-woman-walking-8705296/"
+    },
+    "fit": 5,
+    "why": "Woman walking through office hallway",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Schumer",
+    "s": 45.017,
+    "e": 45.257,
+    "timing": "transcribed"
+   },
+   {
+    "text": "won,",
+    "s": 45.257,
+    "e": 45.597,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 45.737,
+    "e": 45.817,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 45.817,
+    "e": 45.937,
+    "timing": "transcribed"
+   },
+   {
+    "text": "complete",
+    "s": 45.937,
+    "e": 46.297,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "ballot",
+    "s": 46.297,
+    "e": 46.577,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "count",
+    "s": 46.577,
+    "e": 46.837,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "isn't",
+    "s": 46.837,
+    "e": 47.177,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "verified.",
+    "s": 47.177,
+    "e": 47.597,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 8,
+  "kind": "headline",
+  "start": 1445,
+  "frames": 135,
+  "shots": [
+   {
+    "start": 1445,
+    "frames": 52,
+    "queries": [
+     "capitol building winter"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/capitol-building-winter/29188237.mp4",
+    "in": 0.9,
+    "speed": 1.0,
+    "luma": 136.1,
+    "query": "capitol building winter",
+    "credit": {
+     "author": "In Old News LLC",
+     "url": "https://www.pexels.com/video/iconic-view-of-the-us-capitol-building-29188237/"
+    },
+    "fit": 9,
+    "why": "Snowy U.S. Capitol dome framed by bare trees",
+    "judged": "vision"
+   },
+   {
+    "start": 1497,
+    "frames": 30,
+    "queries": [
+     "senate chamber interior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/senate-chamber-interior/36199321.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 77.5,
+    "query": "senate chamber interior",
+    "credit": {
+     "author": "Florian Del\u00e9e",
+     "url": "https://www.pexels.com/video/elegant-lecture-theatre-in-historic-paris-setting-36199321/"
+    },
+    "fit": 9,
+    "why": "Wide view of chamber seats and central dais",
+    "judged": "vision"
+   },
+   {
+    "start": 1527,
+    "frames": 53,
+    "queries": [
+     "capitol building exterior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/capitol-building-exterior/29549360.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 150.3,
+    "query": "capitol building exterior",
+    "credit": {
+     "author": "Nika Navi",
+     "url": "https://www.pexels.com/video/stunning-view-of-the-us-capitol-building-29549360/"
+    },
+    "fit": 10,
+    "why": "Close exterior view of U.S. Capitol",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "In",
+    "s": 48.274,
+    "e": 48.391,
+    "timing": "transcribed"
+   },
+   {
+    "text": "January,",
+    "s": 48.391,
+    "e": 48.831,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he's",
+    "s": 49.091,
+    "e": 49.251,
+    "timing": "transcribed"
+   },
+   {
+    "text": "due",
+    "s": 49.251,
+    "e": 49.391,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 49.391,
+    "e": 49.531,
+    "timing": "transcribed"
+   },
+   {
+    "text": "return",
+    "s": 49.531,
+    "e": 49.811,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 49.811,
+    "e": 49.991,
+    "timing": "transcribed"
+   },
+   {
+    "text": "majority",
+    "s": 49.991,
+    "e": 50.291,
+    "timing": "transcribed"
+   },
+   {
+    "text": "leader",
+    "s": 50.291,
+    "e": 50.671,
+    "timing": "transcribed"
+   },
+   {
+    "text": "when",
+    "s": 50.671,
+    "e": 50.891,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 50.891,
+    "e": 51.011,
+    "timing": "transcribed"
+   },
+   {
+    "text": "new",
+    "s": 51.011,
+    "e": 51.191,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Congress",
+    "s": 51.191,
+    "e": 51.511,
+    "timing": "transcribed"
+   },
+   {
+    "text": "begins.",
+    "s": 51.511,
+    "e": 51.951,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 9,
+  "kind": "text",
+  "start": 1580,
+  "frames": 167,
+  "shots": [
+   {
+    "start": 1580,
+    "frames": 58,
+    "queries": [
+     "household bills paperwork"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/household-bills-paperwork/7546417.mp4",
+    "in": 1.65,
+    "speed": 1.0,
+    "luma": 128.5,
+    "query": "household bills paperwork",
+    "credit": {
+     "author": "SHVETS production",
+     "url": "https://www.pexels.com/video/elderly-woman-looking-at-the-invoice-while-on-the-table-7546417/"
+    },
+    "fit": 8,
+    "why": "Woman reviews household paperwork",
+    "judged": "vision"
+   },
+   {
+    "start": 1638,
+    "frames": 21,
+    "queries": [
+     "health insurance paperwork"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/health-insurance-paperwork/7164242.mp4",
+    "in": 7.9,
+    "speed": 1.0,
+    "luma": 190.4,
+    "query": "health insurance paperwork",
+    "credit": {
+     "author": "Leeloo The First",
+     "url": "https://www.pexels.com/video/scrabble-tiles-on-a-planner-notebook-7164242/"
+    },
+    "fit": 9,
+    "why": "Health insurance cards and paperwork",
+    "judged": "vision"
+   },
+   {
+    "start": 1659,
+    "frames": 88,
+    "queries": [
+     "benefits application paperwork"
+    ],
+    "punch": 41,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/benefits-application-paperwork/6863130.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 146.9,
+    "query": "benefits application paperwork",
+    "credit": {
+     "author": "Nataliya Vaitkevich",
+     "url": "https://www.pexels.com/video/computing-receipts-for-tax-deduction-6863130/"
+    },
+    "fit": 6,
+    "why": "Person fills paperwork beside medicine bottle",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "This",
+    "s": 52.777,
+    "e": 52.926,
+    "timing": "transcribed"
+   },
+   {
+    "text": "vote",
+    "s": 52.926,
+    "e": 53.206,
+    "timing": "transcribed"
+   },
+   {
+    "text": "didn't",
+    "s": 53.206,
+    "e": 53.626,
+    "timing": "transcribed"
+   },
+   {
+    "text": "change",
+    "s": 53.626,
+    "e": 53.826,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 53.826,
+    "e": 54.006,
+    "timing": "transcribed"
+   },
+   {
+    "text": "costs,",
+    "s": 54.006,
+    "e": 54.406,
+    "timing": "transcribed"
+   },
+   {
+    "text": "health",
+    "s": 54.706,
+    "e": 54.846,
+    "timing": "transcribed"
+   },
+   {
+    "text": "coverage",
+    "s": 54.846,
+    "e": 55.206,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 55.346,
+    "e": 55.406,
+    "timing": "transcribed"
+   },
+   {
+    "text": "benefits,",
+    "s": 55.406,
+    "e": 55.746,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 56.446,
+    "e": 56.506,
+    "timing": "transcribed"
+   },
+   {
+    "text": "there's",
+    "s": 56.506,
+    "e": 56.706,
+    "timing": "transcribed"
+   },
+   {
+    "text": "nothing",
+    "s": 56.706,
+    "e": 56.846,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "you",
+    "s": 56.846,
+    "e": 57.066,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "need",
+    "s": 57.066,
+    "e": 57.186,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "to",
+    "s": 57.186,
+    "e": 57.286,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "do.",
+    "s": 57.286,
+    "e": 57.486,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 10,
+  "kind": "end",
+  "start": 1747,
+  "frames": 348,
+  "shots": [
+   {
+    "start": 1747,
+    "frames": 53,
+    "queries": [
+     "voters polling station"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/voters-polling-station/8847565.mp4",
+    "in": 13.9,
+    "speed": 1.0,
+    "luma": 168.7,
+    "query": "voters polling station",
+    "credit": {
+     "author": "Mikhail Nilov",
+     "url": "https://www.pexels.com/video/woman-putting-her-vote-choice-on-ballot-box-8847565/"
+    },
+    "fit": 8,
+    "why": "Woman votes beside American flag",
+    "judged": "vision"
+   },
+   {
+    "start": 1800,
+    "frames": 57,
+    "queries": [
+     "capitol building exterior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/capitol-building-exterior/29188235.mp4",
+    "in": 10.15,
+    "speed": 1.0,
+    "luma": 131.8,
+    "query": "capitol building exterior",
+    "credit": {
+     "author": "In Old News LLC",
+     "url": "https://www.pexels.com/video/iconic-view-of-the-united-states-capitol-29188235/"
+    },
+    "fit": 9,
+    "why": "United States Capitol across lawn",
+    "judged": "vision"
+   },
+   {
+    "start": 1857,
+    "frames": 82,
+    "queries": [
+     "legislative documents desk"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/legislative-documents-desk/6101309.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 91.5,
+    "query": "legislative documents desk",
+    "credit": {
+     "author": "KATRIN  BOLOVTSOVA",
+     "url": "https://www.pexels.com/video/a-person-writing-on-a-paper-6101309/"
+    },
+    "fit": 6,
+    "why": "Hands reviewing papers beside a gavel",
+    "judged": "vision"
+   },
+   {
+    "start": 1939,
+    "frames": 156,
+    "queries": [
+     "senate chamber interior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/capitol-building-exterior/4961476.mp4",
+    "speed": 1.0,
+    "query": "capitol building exterior",
+    "credit": {
+     "author": "Carlos Ewing",
+     "url": "https://www.pexels.com/video/footage-of-a-capitol-building-4961476/"
+    },
+    "luma": 124.1,
+    "fit": 10,
+    "why": "U.S. Capitol across its green lawn",
+    "judged": "vision",
+    "in": 7.7,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "So",
+    "s": 58.33,
+    "e": 58.565,
+    "timing": "transcribed"
+   },
+   {
+    "text": "voters",
+    "s": 58.565,
+    "e": 58.905,
+    "timing": "transcribed"
+   },
+   {
+    "text": "chose",
+    "s": 58.905,
+    "e": 59.165,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 59.165,
+    "e": 59.405,
+    "timing": "transcribed"
+   },
+   {
+    "text": "senators,",
+    "s": 59.405,
+    "e": 59.625,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 59.985,
+    "e": 60.085,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Senate",
+    "s": 60.085,
+    "e": 60.285,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Democrats",
+    "s": 60.285,
+    "e": 60.685,
+    "timing": "transcribed"
+   },
+   {
+    "text": "chose",
+    "s": 60.685,
+    "e": 61.025,
+    "timing": "transcribed"
+   },
+   {
+    "text": "their",
+    "s": 61.025,
+    "e": 61.245,
+    "timing": "transcribed"
+   },
+   {
+    "text": "leader;",
+    "s": 61.245,
+    "e": 61.505,
+    "timing": "transcribed"
+   },
+   {
+    "text": "neither",
+    "s": 61.991,
+    "e": 62.205,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "vote",
+    "s": 62.205,
+    "e": 62.525,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "guarantees",
+    "s": 62.525,
+    "e": 63.005,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "which",
+    "s": 63.005,
+    "e": 63.285,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "bills",
+    "s": 63.285,
+    "e": 63.485,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "will",
+    "s": 63.485,
+    "e": 63.685,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "pass.",
+    "s": 63.685,
+    "e": 64.005,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Which",
+    "s": 64.743,
+    "e": 64.934,
+    "timing": "estimated"
+   },
+   {
+    "text": "bill",
+    "s": 64.934,
+    "e": 65.154,
+    "timing": "transcribed"
+   },
+   {
+    "text": "will",
+    "s": 65.154,
+    "e": 65.354,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 65.354,
+    "e": 65.474,
+    "timing": "transcribed"
+   },
+   {
+    "text": "be",
+    "s": 65.474,
+    "e": 65.594,
+    "timing": "transcribed"
+   },
+   {
+    "text": "watching",
+    "s": 65.594,
+    "e": 65.834,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 65.834,
+    "e": 66.194,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 66.194,
+    "e": 66.374,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 66.374,
+    "e": 66.494,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Senate",
+    "s": 66.494,
+    "e": 66.654,
+    "timing": "transcribed"
+   },
+   {
+    "text": "floor",
+    "s": 66.654,
+    "e": 66.934,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 66.934,
+    "e": 67.114,
+    "timing": "transcribed"
+   },
+   {
+    "text": "January?",
+    "s": 67.114,
+    "e": 67.394,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]

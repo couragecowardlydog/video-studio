@@ -1,0 +1,1308 @@
+{
+ "audio": "/home/runner/work/video-studio/video-studio/state/runs/20261201-215034-1bb8/build/vo_edit_27c6291ccd2e.wav",
+ "onsets": [
+  0.0,
+  7.893,
+  19.232,
+  23.272,
+  28.923,
+  31.549,
+  37.973,
+  44.767,
+  48.024,
+  52.527,
+  58.08
+ ],
+ "lines": [
+  [
+   {
+    "text": "Chuck",
+    "s": 0.0,
+    "e": 0.26,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Schumer",
+    "s": 0.26,
+    "e": 0.68,
+    "timing": "transcribed"
+   },
+   {
+    "text": "just",
+    "s": 0.68,
+    "e": 0.98,
+    "timing": "transcribed"
+   },
+   {
+    "text": "won",
+    "s": 0.98,
+    "e": 1.26,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 1.26,
+    "e": 1.46,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first",
+    "s": 1.46,
+    "e": 1.84,
+    "timing": "transcribed"
+   },
+   {
+    "text": "contested",
+    "s": 1.84,
+    "e": 2.5,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Senate",
+    "s": 2.5,
+    "e": 2.92,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Democratic",
+    "s": 2.92,
+    "e": 3.48,
+    "timing": "transcribed"
+   },
+   {
+    "text": "leadership",
+    "s": 3.48,
+    "e": 3.86,
+    "timing": "transcribed"
+   },
+   {
+    "text": "vote",
+    "s": 3.86,
+    "e": 4.28,
+    "timing": "transcribed"
+   },
+   {
+    "text": "since",
+    "s": 4.28,
+    "e": 4.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "nineteen",
+    "s": 4.64,
+    "e": 5.346,
+    "timing": "estimated"
+   },
+   {
+    "text": "ninety",
+    "s": 5.346,
+    "e": 6.053,
+    "timing": "estimated"
+   },
+   {
+    "text": "four,",
+    "s": 6.053,
+    "e": 6.488,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 6.488,
+    "e": 6.569,
+    "timing": "estimated"
+   },
+   {
+    "text": "Guardian",
+    "s": 6.569,
+    "e": 6.789,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says.",
+    "s": 6.789,
+    "e": 7.189,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "I'm",
+    "s": 7.893,
+    "e": 8.109,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Maya",
+    "s": 8.109,
+    "e": 8.329,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chen,",
+    "s": 8.329,
+    "e": 8.609,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 9.318,
+    "e": 9.433,
+    "timing": "estimated"
+   },
+   {
+    "text": "Signal",
+    "s": 9.433,
+    "e": 9.673,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 9.673,
+    "e": 9.913,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Story.",
+    "s": 9.913,
+    "e": 10.193,
+    "timing": "transcribed"
+   },
+   {
+    "text": "On",
+    "s": 10.913,
+    "e": 11.013,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tuesday",
+    "s": 11.013,
+    "e": 11.333,
+    "timing": "transcribed"
+   },
+   {
+    "text": "morning,",
+    "s": 11.333,
+    "e": 11.653,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 11.853,
+    "e": 12.053,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first,",
+    "s": 12.053,
+    "e": 12.933,
+    "timing": "transcribed"
+   },
+   {
+    "text": "incoming",
+    "s": 13.053,
+    "e": 13.413,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Senate",
+    "s": 13.413,
+    "e": 13.713,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Democrats",
+    "s": 13.713,
+    "e": 14.153,
+    "timing": "transcribed"
+   },
+   {
+    "text": "chose",
+    "s": 14.153,
+    "e": 14.613,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Schumer",
+    "s": 14.613,
+    "e": 15.033,
+    "timing": "transcribed"
+   },
+   {
+    "text": "over",
+    "s": 15.033,
+    "e": 15.373,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chris",
+    "s": 15.373,
+    "e": 15.633,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Van",
+    "s": 15.633,
+    "e": 15.833,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Hollen",
+    "s": 15.833,
+    "e": 16.213,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 16.213,
+    "e": 16.433,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 16.433,
+    "e": 16.553,
+    "timing": "transcribed"
+   },
+   {
+    "text": "secret",
+    "s": 16.553,
+    "e": 16.813,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ballot",
+    "s": 16.813,
+    "e": 17.093,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 17.093,
+    "e": 17.373,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 17.373,
+    "e": 17.493,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Capitol",
+    "s": 17.493,
+    "e": 17.773,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 17.773,
+    "e": 18.053,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Washington.",
+    "s": 18.053,
+    "e": 18.513,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "That",
+    "s": 19.232,
+    "e": 19.347,
+    "timing": "transcribed"
+   },
+   {
+    "text": "came",
+    "s": 19.347,
+    "e": 19.487,
+    "timing": "transcribed"
+   },
+   {
+    "text": "after",
+    "s": 19.487,
+    "e": 19.767,
+    "timing": "transcribed"
+   },
+   {
+    "text": "voters",
+    "s": 19.767,
+    "e": 20.047,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gave",
+    "s": 20.047,
+    "e": 20.327,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Democrats",
+    "s": 20.327,
+    "e": 20.747,
+    "timing": "transcribed"
+   },
+   {
+    "text": "nine",
+    "s": 20.747,
+    "e": 21.147,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 21.147,
+    "e": 21.427,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Senate",
+    "s": 21.427,
+    "e": 21.707,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seats",
+    "s": 21.707,
+    "e": 21.967,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 21.967,
+    "e": 22.207,
+    "timing": "transcribed"
+   },
+   {
+    "text": "November.",
+    "s": 22.207,
+    "e": 22.547,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "They'll",
+    "s": 23.272,
+    "e": 23.535,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hold",
+    "s": 23.535,
+    "e": 23.735,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifty",
+    "s": 23.735,
+    "e": 23.96,
+    "timing": "estimated"
+   },
+   {
+    "text": "six",
+    "s": 23.96,
+    "e": 24.095,
+    "timing": "estimated"
+   },
+   {
+    "text": "seats",
+    "s": 24.095,
+    "e": 24.535,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 24.535,
+    "e": 24.755,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Republicans'",
+    "s": 24.755,
+    "e": 25.155,
+    "timing": "transcribed"
+   },
+   {
+    "text": "forty",
+    "s": 25.155,
+    "e": 25.787,
+    "timing": "estimated"
+   },
+   {
+    "text": "four,",
+    "s": 25.787,
+    "e": 26.419,
+    "timing": "estimated"
+   },
+   {
+    "text": "and",
+    "s": 26.419,
+    "e": 26.535,
+    "timing": "estimated"
+   },
+   {
+    "text": "thirteen",
+    "s": 26.535,
+    "e": 27.035,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Democrats",
+    "s": 27.035,
+    "e": 27.515,
+    "timing": "transcribed"
+   },
+   {
+    "text": "are",
+    "s": 27.515,
+    "e": 27.815,
+    "timing": "transcribed"
+   },
+   {
+    "text": "newcomers.",
+    "s": 27.815,
+    "e": 28.155,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "But",
+    "s": 28.923,
+    "e": 28.998,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 28.998,
+    "e": 29.178,
+    "timing": "transcribed"
+   },
+   {
+    "text": "win",
+    "s": 29.178,
+    "e": 29.418,
+    "timing": "transcribed"
+   },
+   {
+    "text": "didn't",
+    "s": 29.418,
+    "e": 29.898,
+    "timing": "transcribed"
+   },
+   {
+    "text": "settle",
+    "s": 29.898,
+    "e": 30.158,
+    "timing": "transcribed"
+   },
+   {
+    "text": "who",
+    "s": 30.158,
+    "e": 30.378,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 30.378,
+    "e": 30.498,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lead",
+    "s": 30.498,
+    "e": 30.678,
+    "timing": "transcribed"
+   },
+   {
+    "text": "them.",
+    "s": 30.678,
+    "e": 30.948,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Van",
+    "s": 31.549,
+    "e": 31.748,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Hollen",
+    "s": 31.748,
+    "e": 32.068,
+    "timing": "transcribed"
+   },
+   {
+    "text": "argued",
+    "s": 32.068,
+    "e": 32.408,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Democrats",
+    "s": 32.408,
+    "e": 32.888,
+    "timing": "transcribed"
+   },
+   {
+    "text": "needed",
+    "s": 32.888,
+    "e": 33.208,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 33.208,
+    "e": 33.388,
+    "timing": "transcribed"
+   },
+   {
+    "text": "different",
+    "s": 33.388,
+    "e": 33.608,
+    "timing": "transcribed"
+   },
+   {
+    "text": "approach,",
+    "s": 33.608,
+    "e": 34.068,
+    "timing": "transcribed"
+   },
+   {
+    "text": "while",
+    "s": 34.428,
+    "e": 34.568,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Schumer's",
+    "s": 34.568,
+    "e": 34.988,
+    "timing": "transcribed"
+   },
+   {
+    "text": "supporters",
+    "s": 34.988,
+    "e": 35.308,
+    "timing": "transcribed"
+   },
+   {
+    "text": "said",
+    "s": 35.308,
+    "e": 35.588,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 35.588,
+    "e": 35.748,
+    "timing": "transcribed"
+   },
+   {
+    "text": "election",
+    "s": 35.748,
+    "e": 36.048,
+    "timing": "transcribed"
+   },
+   {
+    "text": "result",
+    "s": 36.048,
+    "e": 36.328,
+    "timing": "transcribed"
+   },
+   {
+    "text": "was",
+    "s": 36.328,
+    "e": 36.508,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 36.508,
+    "e": 36.648,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reason",
+    "s": 36.648,
+    "e": 36.808,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 36.808,
+    "e": 37.008,
+    "timing": "transcribed"
+   },
+   {
+    "text": "keep",
+    "s": 37.008,
+    "e": 37.148,
+    "timing": "transcribed"
+   },
+   {
+    "text": "him.",
+    "s": 37.148,
+    "e": 37.643,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "That",
+    "s": 37.973,
+    "e": 38.098,
+    "timing": "transcribed"
+   },
+   {
+    "text": "choice",
+    "s": 38.098,
+    "e": 38.338,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matters",
+    "s": 38.338,
+    "e": 38.758,
+    "timing": "transcribed"
+   },
+   {
+    "text": "because",
+    "s": 38.758,
+    "e": 39.118,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 39.118,
+    "e": 39.318,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Senate",
+    "s": 39.318,
+    "e": 39.498,
+    "timing": "transcribed"
+   },
+   {
+    "text": "leader",
+    "s": 39.498,
+    "e": 39.778,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 39.778,
+    "e": 40.018,
+    "timing": "transcribed"
+   },
+   {
+    "text": "help",
+    "s": 40.018,
+    "e": 40.198,
+    "timing": "transcribed"
+   },
+   {
+    "text": "decide",
+    "s": 40.198,
+    "e": 40.658,
+    "timing": "transcribed"
+   },
+   {
+    "text": "which",
+    "s": 40.658,
+    "e": 40.978,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bills",
+    "s": 40.978,
+    "e": 41.298,
+    "timing": "transcribed"
+   },
+   {
+    "text": "get",
+    "s": 41.298,
+    "e": 41.498,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 41.498,
+    "e": 41.618,
+    "timing": "transcribed"
+   },
+   {
+    "text": "vote,",
+    "s": 41.618,
+    "e": 41.818,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 42.227,
+    "e": 42.318,
+    "timing": "estimated"
+   },
+   {
+    "text": "can't",
+    "s": 42.318,
+    "e": 42.798,
+    "timing": "transcribed"
+   },
+   {
+    "text": "dictate",
+    "s": 42.798,
+    "e": 43.178,
+    "timing": "transcribed"
+   },
+   {
+    "text": "how",
+    "s": 43.178,
+    "e": 43.518,
+    "timing": "transcribed"
+   },
+   {
+    "text": "senators",
+    "s": 43.518,
+    "e": 43.798,
+    "timing": "transcribed"
+   },
+   {
+    "text": "vote.",
+    "s": 43.798,
+    "e": 44.198,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Schumer",
+    "s": 44.767,
+    "e": 45.007,
+    "timing": "transcribed"
+   },
+   {
+    "text": "won,",
+    "s": 45.007,
+    "e": 45.347,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 45.487,
+    "e": 45.567,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 45.567,
+    "e": 45.687,
+    "timing": "transcribed"
+   },
+   {
+    "text": "complete",
+    "s": 45.687,
+    "e": 46.047,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ballot",
+    "s": 46.047,
+    "e": 46.327,
+    "timing": "transcribed"
+   },
+   {
+    "text": "count",
+    "s": 46.327,
+    "e": 46.587,
+    "timing": "transcribed"
+   },
+   {
+    "text": "isn't",
+    "s": 46.587,
+    "e": 46.927,
+    "timing": "transcribed"
+   },
+   {
+    "text": "verified.",
+    "s": 46.927,
+    "e": 47.347,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "In",
+    "s": 48.024,
+    "e": 48.141,
+    "timing": "transcribed"
+   },
+   {
+    "text": "January,",
+    "s": 48.141,
+    "e": 48.581,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he's",
+    "s": 48.841,
+    "e": 49.001,
+    "timing": "transcribed"
+   },
+   {
+    "text": "due",
+    "s": 49.001,
+    "e": 49.141,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 49.141,
+    "e": 49.281,
+    "timing": "transcribed"
+   },
+   {
+    "text": "return",
+    "s": 49.281,
+    "e": 49.561,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 49.561,
+    "e": 49.741,
+    "timing": "transcribed"
+   },
+   {
+    "text": "majority",
+    "s": 49.741,
+    "e": 50.041,
+    "timing": "transcribed"
+   },
+   {
+    "text": "leader",
+    "s": 50.041,
+    "e": 50.421,
+    "timing": "transcribed"
+   },
+   {
+    "text": "when",
+    "s": 50.421,
+    "e": 50.641,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 50.641,
+    "e": 50.761,
+    "timing": "transcribed"
+   },
+   {
+    "text": "new",
+    "s": 50.761,
+    "e": 50.941,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Congress",
+    "s": 50.941,
+    "e": 51.261,
+    "timing": "transcribed"
+   },
+   {
+    "text": "begins.",
+    "s": 51.261,
+    "e": 51.701,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "This",
+    "s": 52.527,
+    "e": 52.676,
+    "timing": "transcribed"
+   },
+   {
+    "text": "vote",
+    "s": 52.676,
+    "e": 52.956,
+    "timing": "transcribed"
+   },
+   {
+    "text": "didn't",
+    "s": 52.956,
+    "e": 53.376,
+    "timing": "transcribed"
+   },
+   {
+    "text": "change",
+    "s": 53.376,
+    "e": 53.576,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 53.576,
+    "e": 53.756,
+    "timing": "transcribed"
+   },
+   {
+    "text": "costs,",
+    "s": 53.756,
+    "e": 54.156,
+    "timing": "transcribed"
+   },
+   {
+    "text": "health",
+    "s": 54.456,
+    "e": 54.596,
+    "timing": "transcribed"
+   },
+   {
+    "text": "coverage",
+    "s": 54.596,
+    "e": 54.956,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 55.096,
+    "e": 55.156,
+    "timing": "transcribed"
+   },
+   {
+    "text": "benefits,",
+    "s": 55.156,
+    "e": 55.496,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 56.196,
+    "e": 56.256,
+    "timing": "transcribed"
+   },
+   {
+    "text": "there's",
+    "s": 56.256,
+    "e": 56.456,
+    "timing": "transcribed"
+   },
+   {
+    "text": "nothing",
+    "s": 56.456,
+    "e": 56.596,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 56.596,
+    "e": 56.816,
+    "timing": "transcribed"
+   },
+   {
+    "text": "need",
+    "s": 56.816,
+    "e": 56.936,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 56.936,
+    "e": 57.036,
+    "timing": "transcribed"
+   },
+   {
+    "text": "do.",
+    "s": 57.036,
+    "e": 57.236,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "So",
+    "s": 58.08,
+    "e": 58.315,
+    "timing": "transcribed"
+   },
+   {
+    "text": "voters",
+    "s": 58.315,
+    "e": 58.655,
+    "timing": "transcribed"
+   },
+   {
+    "text": "chose",
+    "s": 58.655,
+    "e": 58.915,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 58.915,
+    "e": 59.155,
+    "timing": "transcribed"
+   },
+   {
+    "text": "senators,",
+    "s": 59.155,
+    "e": 59.375,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 59.735,
+    "e": 59.835,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Senate",
+    "s": 59.835,
+    "e": 60.035,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Democrats",
+    "s": 60.035,
+    "e": 60.435,
+    "timing": "transcribed"
+   },
+   {
+    "text": "chose",
+    "s": 60.435,
+    "e": 60.775,
+    "timing": "transcribed"
+   },
+   {
+    "text": "their",
+    "s": 60.775,
+    "e": 60.995,
+    "timing": "transcribed"
+   },
+   {
+    "text": "leader;",
+    "s": 60.995,
+    "e": 61.255,
+    "timing": "transcribed"
+   },
+   {
+    "text": "neither",
+    "s": 61.741,
+    "e": 61.955,
+    "timing": "estimated"
+   },
+   {
+    "text": "vote",
+    "s": 61.955,
+    "e": 62.275,
+    "timing": "transcribed"
+   },
+   {
+    "text": "guarantees",
+    "s": 62.275,
+    "e": 62.755,
+    "timing": "transcribed"
+   },
+   {
+    "text": "which",
+    "s": 62.755,
+    "e": 63.035,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bills",
+    "s": 63.035,
+    "e": 63.235,
+    "timing": "transcribed"
+   },
+   {
+    "text": "will",
+    "s": 63.235,
+    "e": 63.435,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pass.",
+    "s": 63.435,
+    "e": 63.755,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Which",
+    "s": 64.493,
+    "e": 64.684,
+    "timing": "estimated"
+   },
+   {
+    "text": "bill",
+    "s": 64.684,
+    "e": 64.904,
+    "timing": "transcribed"
+   },
+   {
+    "text": "will",
+    "s": 64.904,
+    "e": 65.104,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 65.104,
+    "e": 65.224,
+    "timing": "transcribed"
+   },
+   {
+    "text": "be",
+    "s": 65.224,
+    "e": 65.344,
+    "timing": "transcribed"
+   },
+   {
+    "text": "watching",
+    "s": 65.344,
+    "e": 65.584,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 65.584,
+    "e": 65.944,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 65.944,
+    "e": 66.124,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 66.124,
+    "e": 66.244,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Senate",
+    "s": 66.244,
+    "e": 66.404,
+    "timing": "transcribed"
+   },
+   {
+    "text": "floor",
+    "s": 66.404,
+    "e": 66.684,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 66.684,
+    "e": 66.864,
+    "timing": "transcribed"
+   },
+   {
+    "text": "January?",
+    "s": 66.864,
+    "e": 67.144,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 67.39,
+ "duration": 68.114,
+ "pauses": [
+  [
+   5.888,
+   6.488
+  ],
+  [
+   7.293,
+   7.893
+  ],
+  [
+   8.718,
+   9.318
+  ],
+  [
+   10.324,
+   10.917
+  ],
+  [
+   12.631,
+   13.035
+  ],
+  [
+   18.632,
+   19.232
+  ],
+  [
+   22.672,
+   23.272
+  ],
+  [
+   25.996,
+   26.419
+  ],
+  [
+   28.423,
+   28.923
+  ],
+  [
+   30.948,
+   31.548
+  ],
+  [
+   34.094,
+   34.43
+  ],
+  [
+   37.373,
+   37.973
+  ],
+  [
+   41.92,
+   42.227
+  ],
+  [
+   44.266,
+   44.766
+  ],
+  [
+   47.423,
+   48.023
+  ],
+  [
+   51.928,
+   52.528
+  ],
+  [
+   55.708,
+   56.189
+  ],
+  [
+   57.28,
+   58.08
+  ],
+  [
+   61.349,
+   61.741
+  ],
+  [
+   63.893,
+   64.493
+  ],
+  [
+   67.39,
+   68.114
+  ]
+ ],
+ "matched_words": 191,
+ "total_words": 196,
+ "removed": 4.94,
+ "added": 0
+}
