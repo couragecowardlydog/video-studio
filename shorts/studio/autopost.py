@@ -99,7 +99,7 @@ def tick(now=None, per_day=6, page=None, publish=True, log=print, editions=False
         if held and budget - spent < HEADROOM_USD * (1 + held):
             return {**out, "action": "idle", "reason": f"today's AI budget: ${spent:.2f} of ${budget:.2f} spent; "
                                                        f"the rest is kept for {held} edition(s) still to come"}
-    reserved = len(editions_mod.slugs()) + 1 if editions else 0
+    reserved = len(editions_mod.scheduled()) + 1 if editions else 0
     ok, reason = due(now, per_day, today, last24, reserved, regular24)
     if not ok:
         return {**out, "action": "idle", "reason": reason}

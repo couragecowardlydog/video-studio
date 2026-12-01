@@ -2,6 +2,8 @@
 
 ## Daily US editions
 
+- Weather Briefing paused (`"paused": true`; not scheduled, `--edition us-weather` still makes one) until it has its
+  own design system and data source.
 - `editions.py` + `autopost --editions` (on in the workflow; `US_EDITIONS=false` turns it off): Morning Briefing
   07:00, Weather Briefing 07:30 and Evening Briefing 20:00 America/New_York, each with its own beat, news searches,
   playbooks and runtime window (75-90 s, 45-60 s). Started ~40 min ahead, done once posted (two tries a day), before

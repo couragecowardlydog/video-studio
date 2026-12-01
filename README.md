@@ -101,11 +101,11 @@ finished, paid-for steps kept instead of starting a new reel.
 
 **Daily US editions** (`shorts/studio/editions.py`, on unless `US_EDITIONS=false`): three fixed-time videos, New
 York time with daylight saving handled: **07:00 Morning Briefing** (75-90 s: what affects your day - money, work,
-travel, safety), **07:30 Weather Briefing** (45-60 s: national overview with clearly labeled regional impacts, from
-National Weather Service forecasts) and **20:00 Evening Briefing** (75-90 s: what changed today, what to watch
-tomorrow). Each run starts ~40 minutes ahead (a reel takes ~30 minutes), comes before any regular reel, is made at
+travel, safety) and **20:00 Evening Briefing** (75-90 s: what changed today, what to watch
+tomorrow). A **07:30 Weather Briefing** is defined but paused until it has its own design (`--edition us-weather`
+still makes one). Each run starts ~40 minutes ahead (a reel takes ~30 minutes), comes before any regular reel, is made at
 most once a day (until one is posted, two tries) and skipped if it cannot start within 90 minutes of its time.
-Regular reels keep room for them: at most 26 in 24 h (30 minus 3 editions and 1 slot for timing drift) and budget
+Regular reels keep room for them: at most 27 in 24 h (30 minus 2 editions and 1 slot for timing drift) and budget
 held back for editions still to come. Editions run only on publishing passes. Make one now with
 `python -m shorts.studio autopost --edition us-weather` or the workflow's `edition` input.
 

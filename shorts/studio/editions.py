@@ -4,6 +4,7 @@
                                         travel, safety, the developments people will talk about today.
     us-weather  07:30 America/New_York  Weather Briefing (45-60 s): a national overview with clearly labeled
                                         regional impacts, timing and precautions, from official forecasts.
+                                        PAUSED: made only on request (`--edition us-weather`).
     us-evening  20:00 America/New_York  Evening Briefing (75-90 s): what changed today, why it matters, and
                                         what to watch tomorrow.
 
@@ -37,7 +38,8 @@ EDITIONS = (
      "queries": ["US news this morning", "economy prices consumers", "product recall warning",
                  "flight delays travel", "Congress White House today"],
      "include_trends": True, "archetypes": ["breaking_news", "explainer", "alert_panic"]},
-    {"slug": "us-weather", "name": "Weather Briefing", "at": "07:30", "runtime_s": [45, 60],
+    # Paused until it has its own design system and data source (NWS forecasts and alerts); --edition still makes one.
+    {"slug": "us-weather", "name": "Weather Briefing", "at": "07:30", "runtime_s": [45, 60], "paused": True,
      "topic": "United States weather forecast today",
      "format": "the national weather briefing: a US overview first, then each affected region labeled by name "
                "(e.g. Northeast, Southeast, Midwest, Plains, West) with what to expect, when, and the practical "
@@ -68,6 +70,11 @@ def settings():
 
 def slugs():
     return [e["slug"] for e in settings()["list"]]
+
+
+def scheduled(s=None):
+    """The editions made on their own at their times (a paused one runs only when asked for by name)."""
+    return [e for e in (s or settings())["list"] if not e.get("paused")]
 
 
 def find(slug):
@@ -109,7 +116,7 @@ def due(now, page=None):
     """(edition, local date) whose run should start now, the earliest first; (None, None) when none is."""
     s = settings()
     t = local(now, s)
-    for e in sorted(s["list"], key=lambda e: e["at"]):
+    for e in sorted(scheduled(s), key=lambda e: e["at"]):
         start, end = _window(e, t.date(), s)
         if start <= t < end and _open(e, t.date(), page, s):
             return e, t.date()
@@ -120,7 +127,7 @@ def pending(now, page=None):
     """How many editions today are still to come or still being made (budget is held back for them)."""
     s = settings()
     t = local(now, s)
-    return sum(1 for e in s["list"] if t < _window(e, t.date(), s)[1] and _open(e, t.date(), page, s))
+    return sum(1 for e in scheduled(s) if t < _window(e, t.date(), s)[1] and _open(e, t.date(), page, s))
 
 
 def record(edition, day):

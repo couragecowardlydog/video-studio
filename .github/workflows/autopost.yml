@@ -8,16 +8,17 @@
 # runs are posted, within the daily AI budget and Facebook's 30-reels-per-24h API cap.
 #
 # Daily US editions (shorts/studio/editions.py), made before any regular reel when due, New York time (DST-aware):
-#   07:00 Morning Briefing (75-90 s)   07:30 Weather Briefing (45-60 s)   20:00 Evening Briefing (75-90 s)
+#   07:00 Morning Briefing (75-90 s)   20:00 Evening Briefing (75-90 s)
+#   07:30 Weather Briefing (45-60 s) is paused (made only with the `edition` input) until it has its own design.
 # Each run starts ~40 min ahead (a reel takes ~30 min to make), at most once a day per edition, skipped if it
-# cannot start within 90 min of its time. Regular reels then keep 4 of the 30 slots per 24 h (3 editions + 1 for
+# cannot start within 90 min of its time. Regular reels then keep 3 of the 30 slots per 24 h (2 editions + 1 for
 # day-to-day timing drift) and budget for them. Editions run only on publishing passes (a dry run never uses one up).
 # The extra cron lines are backup triggers at the editions' start times (10:20-11:50 UTC covers both EDT and EST;
 # 23:20 / 00:20 UTC the evening one); whichever pass runs then makes the edition.
 #
 # Settings (repo Settings -> Secrets and variables -> Actions):
 #   secrets   OPENAI_API_KEY TAVILY_API_KEY PEXELS_API_KEY FREESOUND_API_KEY META_PAGE_ID META_PAGE_TOKEN
-#   variables REELS_PER_DAY (default 6, max 30; 26 with editions on)  DAILY_BUDGET_USD (default 10)
+#   variables REELS_PER_DAY (default 6, max 30; 27 with editions on)  DAILY_BUDGET_USD (default 10)
 #             US_EDITIONS=false turns the daily editions off (default on)
 #             STUDIO_PAGE (optional page slug)
 #             AUTOPOST_PAUSED=true stops scheduled reels (analytics still sync; a manual run still makes one)

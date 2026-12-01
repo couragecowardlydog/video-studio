@@ -155,7 +155,7 @@ if __name__ == "__main__":
 
 
 class EditionsTest(AutopostBase):
-    """The daily US editions: morning briefing 07:00, weather 07:30, evening briefing 20:00 New York time."""
+    """The daily US editions: morning briefing 07:00, evening briefing 20:00 New York time (weather 07:30, paused)."""
 
     @staticmethod
     def ny(hour, minute=0, day=DAY.date()):
@@ -188,7 +188,7 @@ class EditionsTest(AutopostBase):
         self.assertEqual(out["edition"], {"slug": "us-morning", "date": "2026-12-01"})
         self.assertEqual(self.ran, [{"edition": {"slug": "us-morning", "date": "2026-12-01"}}])
         self.edition_run("m1", "us-morning", "delivered", posted=self.ny(6, 55))
-        self.assertEqual(self.editions_tick(self.ny(6, 55))["edition"]["slug"], "us-weather")
+        self.assertNotIn("edition", self.editions_tick(self.ny(6, 55)))   # weather is paused: a regular reel
         self.assertEqual(self.editions_tick(self.ny(19, 25))["edition"]["slug"], "us-evening")
 
     def test_new_york_time_follows_daylight_saving(self):
@@ -200,15 +200,16 @@ class EditionsTest(AutopostBase):
         self.editions_tick(self.ny(6, 10))
         self.editions_tick(self.ny(22, 0))
         self.assertTrue(all("edition" not in kw for kw in self.ran))
-        out = self.editions_tick(self.ny(8, 40))       # the morning briefing is stale by now; weather is not
-        self.assertEqual(out["edition"]["slug"], "us-weather")
+        self.assertNotIn("edition", self.editions_tick(self.ny(8, 40)))   # the morning briefing is stale by now
 
     def test_an_edition_is_made_once_a_day_and_given_up_after_two_failed_runs(self):
         self.edition_run("m1", "us-morning", "delivered", posted=self.ny(6, 55))
         self.assertNotEqual((self.editions_tick(self.ny(6, 45)).get("edition") or {}).get("slug"), "us-morning")
-        self.edition_run("w1", "us-weather", "failed_qa")
-        self.edition_run("w2", "us-weather", "failed_qa")
-        self.assertNotIn("edition", self.editions_tick(self.ny(7, 45)))
+        self.edition_run("e0", "us-evening", "failed_qa")
+        self.edition_run("e00", "us-evening", "failed_qa")
+        self.assertNotIn("edition", self.editions_tick(self.ny(19, 45)))
+        for rid in ("e0", "e00"):
+            self.edition_run(rid, "us-evening", "failed_qa", date="2026-11-29")
         self.edition_run("e1", "us-evening", "delivered", date="2026-11-30", posted=self.ny(19, 55, DAY.date() -
                                                                                         datetime.timedelta(days=1)))
         self.assertEqual(self.editions_tick(self.ny(19, 30))["edition"]["slug"], "us-evening")
@@ -226,13 +227,13 @@ class EditionsTest(AutopostBase):
         self.assertTrue(autopost.due(now, 30, today=10, last24=28, reserved=4, regular24=25)[0])
         self.assertFalse(autopost.due(now, 30, today=10, last24=30, reserved=4, regular24=25)[0])
 
-    def test_with_editions_on_regular_reels_stop_at_26_in_24_hours(self):
+    def test_with_editions_on_regular_reels_stop_at_27_in_24_hours(self):
         now = self.ny(12)
-        for i in range(26):
+        for i in range(27):
             self.published(f"r{i}", str(i), posted=now - datetime.timedelta(hours=23, minutes=-i))
         out = self.editions_tick(now, per_day=30)
         self.assertEqual(out["action"], "idle")
-        self.assertIn("26 regular reels", out["reason"])
+        self.assertIn("27 regular reels", out["reason"])
         self.assertEqual(self.tick(now, per_day=30)["action"], "ran")     # editions off: the full 30 again
 
     def test_budget_is_held_back_for_editions_still_to_come(self):
