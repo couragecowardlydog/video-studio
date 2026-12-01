@@ -1,0 +1,706 @@
+{
+  "run_id": "20261125-145519-c544",
+  "started": "2026-11-25T14:55:19",
+  "status": "failed_qa",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 99,
+      "threshold": [
+        28,
+        266
+      ],
+      "severity": "block",
+      "detail": "publishable range for the target platforms"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.2,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.exists",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.has_video",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.has_audio",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": "no audio stream: video would ship silent"
+    },
+    {
+      "gate": "media.audio_level",
+      "ok": true,
+      "value": -17.7,
+      "threshold": -40,
+      "severity": "block",
+      "detail": "mean volume (dB)"
+    },
+    {
+      "gate": "media.silence",
+      "ok": true,
+      "value": 0.0,
+      "threshold": 0.35,
+      "severity": "block",
+      "detail": "fraction of runtime below -45 dB"
+    },
+    {
+      "gate": "media.duration",
+      "ok": true,
+      "value": 40.4,
+      "threshold": [
+        15,
+        90
+      ],
+      "severity": "block",
+      "detail": "publishable on youtube_shorts, instagram_reels, facebook_reels"
+    },
+    {
+      "gate": "media.resolution",
+      "ok": true,
+      "value": "1080x1920",
+      "threshold": "1080x1920",
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.black_frames",
+      "ok": false,
+      "value": 0.066,
+      "threshold": 0.05,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.narration_alignment",
+      "ok": true,
+      "value": 0.949,
+      "threshold": 0.85,
+      "severity": "block",
+      "detail": "share of script words found in the narration audio"
+    }
+  ],
+  "notes": [
+    "showrunner risk: Attribute the road quote to Seger as reported by GuitarPlayer; do not invent tour anecdotes, recording credits, or a cause of death.",
+    "showrunner risk: Use illustrative road and stage footage without implying it shows Campbell or the band, and clear rights for any music or archival clips.",
+    "video.mp4 was re-rendered by hand after this run and passed the media gates"
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "bob seger & the silver bullet band",
+    "archetype": "human_interest",
+    "angle": "Use Bob Seger\u2019s memory of the miles he drove with longtime bassist Chris Campbell to shift the tribute from the famous name on the marquee to the musicians who spend years on the road beside him.",
+    "audience_value": "Viewers learn who Chris Campbell was in the Silver Bullet Band and come away with a reason to pay closer attention to the musicians behind a familiar voice.",
+    "emotion": "empathy",
+    "why_now": "Multiple outlets report that Campbell died at 78, and Seger\u2019s recollection offers a personal way to remember him beyond the announcement.",
+    "headline_ids": [
+      0,
+      1,
+      5,
+      8
+    ],
+    "suitability": 8,
+    "target_duration_s": 45,
+    "risks": [
+      "Attribute the road quote to Seger as reported by GuitarPlayer; do not invent tour anecdotes, recording credits, or a cause of death.",
+      "Use illustrative road and stage footage without implying it shows Campbell or the band, and clear rights for any music or archival clips."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 0,
+      "title": "Bob Seger\u2019s longtime bassist Chris Campbell dies at 78: \u201cWe drove many, many miles together\u201d - GuitarPlayer.com",
+      "source": "GuitarPlayer.com",
+      "date": "Tue, 24 Nov 2026 20:03:23 GMT",
+      "topic": "bob seger & the silver bullet band"
+    },
+    {
+      "id": 1,
+      "title": "Bob Seger and the Silver Bullet Band Bassist Chris Campbell Dead at 78 - Rolling Stone",
+      "source": "Rolling Stone",
+      "date": "Tue, 24 Nov 2026 01:11:22 GMT",
+      "topic": "bob seger & the silver bullet band"
+    },
+    {
+      "id": 5,
+      "title": "Chris Campbell, bass player of Bob Seger\u2019s Silver Bullet Band, dies at 78 - WOODTV.com",
+      "source": "WOODTV.com",
+      "date": "Tue, 24 Nov 2026 14:54:04 GMT",
+      "topic": "bob seger & the silver bullet band"
+    },
+    {
+      "id": 8,
+      "title": "Silver Bullet Band bassist Chris Campbell dies. What friends are saying - Detroit Free Press",
+      "source": "Detroit Free Press",
+      "date": "Mon, 23 Nov 2026 16:16:00 GMT",
+      "topic": "bob seger & the silver bullet band"
+    }
+  ],
+  "playbook": {
+    "archetype": "human_interest",
+    "version": 1,
+    "slot": "champion"
+  },
+  "target_duration_s": 45,
+  "script": {
+    "title": "The miles Bob Seger remembered",
+    "description": "Remembering Silver Bullet Band bassist Chris Campbell through Bob Seger\u2019s words. Sources: GuitarPlayer.com and Rolling Stone. Footage should be illustrative, not presented as Campbell or the band; clear rights for music and archival clips. #BobSeger #ChrisCampbell #SilverBulletBand #MusicHistory",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "Many, many miles together. That's what Bob Seger remembered about Chris Campbell.",
+        "text": "Many, many miles together",
+        "kicker": "On the road",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "highway through windshield",
+          "tour bus road"
+        ],
+        "emphasis": [
+          "Many, many miles together"
+        ]
+      },
+      {
+        "kind": "title",
+        "vo": "Bob Seger was the familiar name. Chris Campbell was his longtime bassist in the Silver Bullet Band.",
+        "text": "The bassist beside Bob Seger",
+        "kicker": "Chris Campbell",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "bass guitar musician stage",
+          "concert stage lights"
+        ],
+        "emphasis": [
+          "his longtime bassist"
+        ]
+      },
+      {
+        "kind": "headline",
+        "vo": "Rolling Stone reports that Campbell has died at seventy eight.",
+        "text": "Silver Bullet Band bassist dies at 78",
+        "kicker": "In remembrance",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Rolling Stone",
+        "date": "Nov 24, 2026",
+        "highlight": "dies at 78",
+        "highlight_cue": "died at seventy eight",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "empty concert stage",
+          "bass guitar close up"
+        ],
+        "emphasis": []
+      },
+      {
+        "kind": "text",
+        "vo": "GuitarPlayer reports Seger said, 'We drove many, many miles together.'",
+        "text": "Seger remembered the miles",
+        "kicker": "His words",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "open road sunset",
+          "bus window highway"
+        ],
+        "emphasis": [
+          "many, many miles"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "It's a simple memory. Not just of a musician onstage, but of someone alongside him on the road.",
+        "text": "Someone alongside him",
+        "kicker": "",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "musicians backstage instruments",
+          "highway night driving"
+        ],
+        "emphasis": [
+          "alongside him on the road"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "And it shifts the picture. Behind a familiar voice, there are other people worth remembering, too.",
+        "text": "Look beyond the familiar voice",
+        "kicker": "",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "band playing live silhouettes",
+          "bass player hands stage"
+        ],
+        "emphasis": [
+          "other people worth remembering"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "Next time you hear a familiar song, who else will you listen for? Tell me below",
+        "text": "Who will you listen for?",
+        "kicker": "Listen closer",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "What do you think? Comment below.",
+        "cta_cue": "Tell me below",
+        "turn": false,
+        "queries": [
+          "person listening to music headphones",
+          "bass guitar on stage"
+        ],
+        "emphasis": [
+          "who else will you listen for?"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 6,
+      "clarity": 9,
+      "emotional_arc": 7,
+      "value": 7,
+      "novelty": 6,
+      "factuality": 9,
+      "pacing": 6,
+      "cta": 6
+    },
+    "issues": [
+      {
+        "id": "n1",
+        "beat": 5,
+        "criterion": "emotional_arc",
+        "severity": "major",
+        "problem": "The turn is the reason to watch, but 'other people worth remembering' makes Campbell anonymous just when the tribute should bring him into focus.",
+        "fix": "Replace the VO with: 'Seger\u2019s name might be the one you recognize. Next time you hear the Silver Bullet Band, listen for the bass, too. And remember Chris Campbell.'"
+      },
+      {
+        "id": "n2",
+        "beat": 0,
+        "criterion": "hook",
+        "severity": "major",
+        "problem": "The first two seconds offer a generic road image and preview the same phrase that carries the emotional weight of the full quote later.",
+        "fix": "Replace the VO with: 'Bob Seger remembered the road when he talked about Chris Campbell.' Set the on-screen text to 'The miles Seger remembered' and save the exact quote for beat 3."
+      },
+      {
+        "id": "n3",
+        "beat": 6,
+        "criterion": "cta",
+        "severity": "minor",
+        "problem": "The spoken question is abstract, and the generic comment card gives viewers even less to answer.",
+        "fix": "Use this for both the VO and the closing card: 'What\u2019s a song where the bass made you stop and listen?'"
+      }
+    ],
+    "rulings": [],
+    "unsupported_claims": [],
+    "strongest_moment": "Beat 3: Seger\u2019s attributed line, 'We drove many, many miles together,' gives the tribute a sense of companionship without inventing a tour story.",
+    "ship_condition": "Rewrite beat 5 so the turn names Campbell and gives viewers something specific to listen for: the bass.",
+    "summary": "A clear, dignified tribute with a strong quote at its center. The script earns the shift away from the marquee name, but its payoff should bring Campbell into sharper focus rather than broaden into a general lesson about backing musicians.",
+    "weighted": 7.2,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 7.2,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 9,
+        "emotional_arc": 7,
+        "value": 7,
+        "novelty": 6,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 6
+      },
+      "notes": 3
+    }
+  ],
+  "negotiation": {
+    "result": "consensus",
+    "revisions": 0,
+    "arbitration": null,
+    "transcript": []
+  },
+  "edit_plan": {
+    "beats": [
+      {
+        "index": 0,
+        "kind": "hook",
+        "shots": [
+          {
+            "query": "sunlit open highway through windshield mountains",
+            "at": ""
+          },
+          {
+            "query": "tour bus driving on highway daytime",
+            "at": "Chris Campbell"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "Many, many miles together"
+        ],
+        "pause_before": 0,
+        "ambience": "soft highway road noise"
+      },
+      {
+        "index": 1,
+        "kind": "title",
+        "shots": [
+          {
+            "query": "empty concert stage warm lights microphone",
+            "at": ""
+          },
+          {
+            "query": "bass guitar close up hands playing stage lights",
+            "at": "Chris Campbell"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "his longtime bassist"
+        ],
+        "pause_before": 0,
+        "ambience": "distant concert hall room tone"
+      },
+      {
+        "index": 2,
+        "kind": "headline",
+        "shots": [
+          {
+            "query": "bass guitar on stand empty stage warm light",
+            "at": ""
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "died at seventy eight"
+        ],
+        "pause_before": 0,
+        "ambience": "quiet empty hall room tone"
+      },
+      {
+        "index": 3,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "sunlit highway through bus window",
+            "at": ""
+          },
+          {
+            "query": "open road through countryside golden hour",
+            "at": "many, many miles together"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "many, many miles together"
+        ],
+        "pause_before": 0,
+        "ambience": "gentle bus interior road hum"
+      },
+      {
+        "index": 4,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "bass guitar and microphone empty concert stage",
+            "at": ""
+          },
+          {
+            "query": "two empty seats bus window daylight highway",
+            "at": "but"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "alongside him on the road"
+        ],
+        "pause_before": 0,
+        "ambience": "soft vehicle interior hum"
+      },
+      {
+        "index": 5,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "microphone on empty stage warm spotlight",
+            "at": ""
+          },
+          {
+            "query": "hands playing bass guitar close up warm stage lights",
+            "at": "other people"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "other people worth remembering"
+        ],
+        "pause_before": 0.7,
+        "ambience": "soft concert hall room tone"
+      },
+      {
+        "index": 6,
+        "kind": "end",
+        "shots": [
+          {
+            "query": "vinyl record spinning turntable warm daylight close up",
+            "at": ""
+          },
+          {
+            "query": "bass guitar on stand warm stage light",
+            "at": "who else will you listen for?"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "who else will you listen for?"
+        ],
+        "pause_before": 0.6,
+        "ambience": "soft vinyl record crackle"
+      }
+    ],
+    "thumbnail_prompt": "Vertical 9:16 cinematic photograph of a sunlit open highway stretching toward distant mountains, seen through a tour bus windshield, with a bass guitar neck in the foreground. Warm golden light, vivid contrast, contemplative mood, no people, no text, no logos.",
+    "style_note": "Gentle, respectful pacing with warm natural light and face-free footage. Use restrained typography, simple cuts, and minimal graphics; credit the reported headline unobtrusively to Rolling Stone."
+  },
+  "sound_plan": {
+    "voice_persona": "warm",
+    "direction": {
+      "character": "A thoughtful music fan sharing a personal remembrance with one listener.",
+      "affect": "Sincere and empathetic, without performing grief.",
+      "tone": "Intimate, reflective and quietly appreciative.",
+      "pacing": "Around 140 words per minute; conversational in the setup, more measured at the death and the road memory, gently opening up at the end.",
+      "emotional_arc": "Begin with the intimacy of a memory, acknowledge the loss plainly, then shift attention toward the people beside the familiar voice.",
+      "emphasis": "Use light, selective stress on the human details; let the contrast emerge without announcing it.",
+      "breath_and_pauses": "Take a small breath after the opening phrase, pause gently after the death announcement, and leave space before the final question."
+    },
+    "delivery": {
+      "0": {
+        "emotion": "quiet tenderness",
+        "pace": "measured",
+        "stress": [
+          "miles",
+          "together"
+        ],
+        "note": "Let the opening feel like a memory arriving."
+      },
+      "1": {
+        "emotion": "warm recognition",
+        "pace": "conversational",
+        "stress": [
+          "bassist"
+        ],
+        "note": "Gently redirect attention from Seger to Campbell."
+      },
+      "2": {
+        "emotion": "restrained sadness",
+        "pace": "measured",
+        "stress": [
+          "died"
+        ],
+        "note": "State the news simply, then give it room."
+      },
+      "3": {
+        "emotion": "personal remembrance",
+        "pace": "conversational",
+        "stress": [
+          "together"
+        ],
+        "note": "Keep the attribution clear; soften into the quote."
+      },
+      "4": {
+        "emotion": "quiet empathy",
+        "pace": "slow",
+        "stress": [
+          "alongside"
+        ],
+        "note": "Reflect on the companionship without embellishing it."
+      },
+      "5": {
+        "emotion": "gentle appreciation",
+        "pace": "measured",
+        "stress": [
+          "people",
+          "remembering"
+        ],
+        "note": "Let the thought broaden naturally, not triumphantly."
+      },
+      "6": {
+        "emotion": "inviting curiosity",
+        "pace": "conversational",
+        "stress": [
+          "else"
+        ],
+        "note": "Ask one listener sincerely; make the invitation easy."
+      }
+    },
+    "music_query": "reflective piano ambient",
+    "music_gain_db": -18.0,
+    "drop_at_turn": false,
+    "max_pause": 0.7,
+    "sfx": {
+      "whoosh": "soft whoosh",
+      "hit": "soft piano",
+      "riser": "gentle swell",
+      "drop": "low tone"
+    },
+    "by_kind": {},
+    "voice_id": "marin",
+    "voice_instructions": "Character: A thoughtful music fan sharing a personal remembrance with one listener.\nAffect: Sincere and empathetic, without performing grief.\nTone: Intimate, reflective and quietly appreciative.\nPacing: Around 140 words per minute; conversational in the setup, more measured at the death and the road memory, gently opening up at the end.\nEmotional arc: Begin with the intimacy of a memory, acknowledge the loss plainly, then shift attention toward the people beside the familiar voice.\nEmphasis: Use light, selective stress on the human details; let the contrast emerge without announcing it.\nBreath and pauses: Take a small breath after the opening phrase, pause gently after the death announcement, and leave space before the final question."
+  },
+  "story_path": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261125-145519-c544/story.json",
+  "name": "studio_the_miles_bob_seger_remembered_c544",
+  "video": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261125-145519-c544/rejected.mp4",
+  "build_dir": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261125-145519-c544/build",
+  "render_log_tail": "(s), best: rock-band-performing-on-stage-during-concert-12525478\n    'bass guitar close up hands playing stage lights': 3 clip(s), best: close-up-video-of-a-person-playing-a-bass-guitar-7722387\n    'bass guitar on stand empty stage warm light': 3 clip(s), best: man-playing-a-bass-guitar-8116774\n    'sunlit highway through bus window': 3 clip(s), best: driving-a-city-bus-through-urban-streets-36538096\n    'open road through countryside golden hour': 3 clip(s), best: countryside-with-dirt-road-at-sunset-11001238\n    'bass guitar and microphone empty concert stage': 3 clip(s), best: man-playing-a-bass-guitar-8116774\n    'two empty seats bus window daylight highway': 3 clip(s), best: empty-bus-interior-at-night-with-green-seats-36138611\n    'microphone on empty stage warm spotlight': 3 clip(s), best: a-vintage-microphone-8197868\n    'hands playing bass guitar close up warm stage lights': 3 clip(s), best: close-up-video-of-a-person-playing-a-bass-guitar-7722387\n    'vinyl record spinning turntable warm daylight close up': 3 clip(s), best: vinyl-record-spinning-on-turntable-close-up-36056985\n4/7 Rendering shots\n5/7 Graphics + captions + grain\n      0.0s / 40.4s\n      5.0s / 40.4s\n     10.0s / 40.4s\n     15.0s / 40.4s\n     20.0s / 40.4s\n     25.0s / 40.4s\n     30.0s / 40.4s\n     35.0s / 40.4s\n     40.0s / 40.4s\n6/7 Sound design + mix\n    freesound 'soft whoosh': 1 sound(s)\n    freesound 'soft piano': 1 sound(s)\n    freesound 'gentle swell': 1 sound(s)\n    freesound 'low tone': 1 sound(s)\n    freesound 'reflective piano ambient': 1 sound(s)\n    freesound 'soft highway road noise': 0 sound(s)\n    freesound 'soft highway road': 1 sound(s)\n    freesound 'distant concert hall room tone': 0 sound(s)\n    freesound 'distant concert hall room': 0 sound(s)\n    freesound 'distant concert hall': 0 sound(s)\n    freesound 'distant concert': 1 sound(s)\n    freesound 'quiet empty hall room tone': 0 sound(s)\n    freesound 'quiet empty hall room': 0 sound(s)\n    freesound 'quiet empty hall': 1 sound(s)\n    freesound 'gentle bus interior road hum': 0 sound(s)\n    freesound 'gentle bus interior road': 0 sound(s)\n    freesound 'gentle bus interior': 0 sound(s)\n    freesound 'gentle bus': 1 sound(s)\n    freesound 'soft vehicle interior hum': 0 sound(s)\n    freesound 'soft vehicle interior': 1 sound(s)\n    freesound 'soft concert hall room tone': 0 sound(s)\n    freesound 'soft concert hall room': 0 sound(s)\n    freesound 'soft concert hall': 1 sound(s)\n    freesound 'soft vinyl record crackle': 1 sound(s)\n    narration + music + 7 ambience + 2 sfx\n    music bed: -18.0 LU vs processed VO, source 0.00\u201340.37s\n7/7 Contact sheet + credits\n\nDone: /Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/output/studio_the_miles_bob_seger_remembered_c544.mp4 (40.40s)\n\n[2026-11-25 14:57:03.396] [ctranslate2] [thread 1040143] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device=\"mps\".\n",
+  "media": {
+    "exists": true,
+    "duration_s": 40.4,
+    "width": 1080,
+    "height": 1920,
+    "has_video": true,
+    "has_audio": true,
+    "audio_mean_db": -17.7,
+    "audio_max_db": -1.4,
+    "silent_ratio": 0.0,
+    "black_ratio": 0.06600660891089109,
+    "size_mb": 41.532208
+  },
+  "reason": "media.black_frames=0.066",
+  "finished": "2026-11-25T15:02:11",
+  "cost_usd": 0.064306,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.016674,
+    "writing": 0.020258,
+    "script_qa": 0.0,
+    "direction": 0.006332,
+    "sound": 0.004936,
+    "assemble": 0.0,
+    "render": 0.016106,
+    "media_qa": 0.0
+  },
+  "ai_calls": 7,
+  "export_errors": [],
+  "errors": []
+}

@@ -1,0 +1,2518 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 212,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 87,
+    "queries": [
+     "game controller television"
+    ],
+    "punch": 39,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/game-controller-television/7047271.mp4",
+    "in": 5.3,
+    "speed": 1.0,
+    "luma": 79.7,
+    "query": "game controller television",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/person-playing-video-game-7047271/"
+    },
+    "fit": 8,
+    "why": "Controller gameplay shown on television",
+    "judged": "vision",
+    "motion": "loop"
+   },
+   {
+    "start": 87,
+    "frames": 56,
+    "queries": [
+     "game console television"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/game-console-television/41115790.mp4",
+    "in": 31.9,
+    "speed": 1.0,
+    "luma": 76.8,
+    "query": "game console television",
+    "credit": {
+     "author": "Tom Shutkin",
+     "url": "https://www.pexels.com/video/evening-gaming-session-in-cozy-living-room-41115790/"
+    },
+    "fit": 8,
+    "why": "People gaming together in living room",
+    "judged": "vision"
+   },
+   {
+    "start": 143,
+    "frames": 69,
+    "queries": [
+     "digital purchase phone"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/digital-purchase-phone/6214214.mp4",
+    "in": 2.65,
+    "speed": 1.0,
+    "luma": 108.6,
+    "query": "digital purchase phone",
+    "credit": {
+     "author": "Nataliya Vaitkevich",
+     "url": "https://www.pexels.com/video/online-shopping-text-6214214/"
+    },
+    "fit": 7,
+    "why": "Phone says pay beside scattered coins",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "GTA",
+    "s": 0.25,
+    "e": 0.5700000000000001,
+    "timing": "transcribed"
+   },
+   {
+    "text": "six",
+    "s": 0.5700000000000001,
+    "e": 0.97,
+    "timing": "estimated"
+   },
+   {
+    "text": "crashed",
+    "s": 0.97,
+    "e": 1.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 1.35,
+    "e": 1.55,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "least",
+    "s": 1.55,
+    "e": 1.69,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "seven",
+    "s": 1.69,
+    "e": 2.01,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "times",
+    "s": 2.01,
+    "e": 2.41,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "on",
+    "s": 2.41,
+    "e": 2.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 2.69,
+    "e": 2.99,
+    "timing": "transcribed"
+   },
+   {
+    "text": "PlayStation",
+    "s": 2.99,
+    "e": 3.29,
+    "timing": "transcribed"
+   },
+   {
+    "text": "five",
+    "s": 3.29,
+    "e": 3.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 3.73,
+    "e": 3.91,
+    "timing": "transcribed"
+   },
+   {
+    "text": "India.",
+    "s": 3.91,
+    "e": 4.25,
+    "timing": "transcribed"
+   },
+   {
+    "text": "I'm",
+    "s": 4.875,
+    "e": 5.061,
+    "timing": "estimated"
+   },
+   {
+    "text": "Maya",
+    "s": 5.061,
+    "e": 5.261,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chen,",
+    "s": 5.261,
+    "e": 5.521,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 5.521,
+    "e": 5.861,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Signal",
+    "s": 5.861,
+    "e": 6.101,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 6.101,
+    "e": 6.261,
+    "timing": "estimated"
+   },
+   {
+    "text": "Story.",
+    "s": 6.261,
+    "e": 6.541,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "headline",
+  "start": 212,
+  "frames": 205,
+  "shots": [
+   {
+    "start": 212,
+    "frames": 140,
+    "queries": [
+     "digital purchase phone"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/digital-purchase-phone/6214217.mp4",
+    "in": 2.15,
+    "speed": 1.0,
+    "luma": 101.7,
+    "query": "digital purchase phone",
+    "credit": {
+     "author": "Nataliya Vaitkevich",
+     "url": "https://www.pexels.com/video/letter-dice-on-a-smartphone-6214217/"
+    },
+    "fit": 7,
+    "why": "Phone says pay beside shopping cart",
+    "judged": "vision"
+   },
+   {
+    "start": 352,
+    "frames": 65,
+    "queries": [
+     "game console television"
+    ],
+    "punch": 4,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/game-console-television/6557562.mp4",
+    "in": 28.9,
+    "speed": 1.0,
+    "luma": 73.5,
+    "query": "game console television",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/father-and-son-playing-video-game-at-home-6557562/"
+    },
+    "fit": 7,
+    "why": "People watching gameplay on television",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "TweakTown",
+    "s": 7.176,
+    "e": 7.641,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 7.641,
+    "e": 8.100999999999999,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Sony",
+    "s": 8.100999999999999,
+    "e": 8.461,
+    "timing": "transcribed"
+   },
+   {
+    "text": "India",
+    "s": 8.461,
+    "e": 8.781,
+    "timing": "transcribed"
+   },
+   {
+    "text": "recommended",
+    "s": 8.781,
+    "e": 9.221,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 9.221,
+    "e": 9.401,
+    "timing": "transcribed"
+   },
+   {
+    "text": "refund",
+    "s": 9.401,
+    "e": 9.741,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 9.741,
+    "e": 10.021,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 10.021,
+    "e": 10.181,
+    "timing": "transcribed"
+   },
+   {
+    "text": "player's",
+    "s": 10.181,
+    "e": 10.561,
+    "timing": "transcribed"
+   },
+   {
+    "text": "digital",
+    "s": 10.561,
+    "e": 10.821,
+    "timing": "transcribed"
+   },
+   {
+    "text": "copy.",
+    "s": 10.821,
+    "e": 11.181,
+    "timing": "transcribed"
+   },
+   {
+    "text": "But",
+    "s": 11.821,
+    "e": 11.901,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 11.901,
+    "e": 12.061,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "does",
+    "s": 12.061,
+    "e": 12.201,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "that",
+    "s": 12.201,
+    "e": 12.321,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "tell",
+    "s": 12.321,
+    "e": 12.501,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "you",
+    "s": 12.501,
+    "e": 12.681,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "about",
+    "s": 12.681,
+    "e": 12.881,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 12.881,
+    "e": 13.061,
+    "timing": "transcribed"
+   },
+   {
+    "text": "console?",
+    "s": 13.061,
+    "e": 13.301,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "text",
+  "start": 417,
+  "frames": 262,
+  "shots": [
+   {
+    "start": 417,
+    "frames": 86,
+    "queries": [
+     "software update screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/software-update-screen/35475328.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 73.0,
+    "query": "software update screen",
+    "credit": {
+     "author": "Shutter  Break",
+     "url": "https://www.pexels.com/video/programming-code-installation-on-computer-monitor-35475328/"
+    },
+    "fit": 5,
+    "why": "Computer terminal displaying system logs",
+    "judged": "vision"
+   },
+   {
+    "start": 503,
+    "frames": 84,
+    "queries": [
+     "customer support chat"
+    ],
+    "punch": 17,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/customer-support-chat/7706614.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 163.6,
+    "query": "customer support chat",
+    "credit": {
+     "author": "MART  PRODUCTION",
+     "url": "https://www.pexels.com/video/call-center-representative-working-in-the-office-7706614/"
+    },
+    "fit": 8,
+    "why": "Headset-wearing customer service agents",
+    "judged": "vision"
+   },
+   {
+    "start": 587,
+    "frames": 92,
+    "queries": [
+     "technician computer screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/technician-computer-screen/33656654.mp4",
+    "in": 7.65,
+    "speed": 1.0,
+    "luma": 66.8,
+    "query": "technician computer screen",
+    "credit": {
+     "author": "Attila Pergel",
+     "url": "https://www.pexels.com/video/overworked-programmer-in-dimly-lit-room-33656654/"
+    },
+    "fit": 7,
+    "why": "Technician works at computer in lab",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 13.998,
+    "e": 14.081,
+    "timing": "transcribed"
+   },
+   {
+    "text": "crashes",
+    "s": 14.081,
+    "e": 14.361,
+    "timing": "transcribed"
+   },
+   {
+    "text": "didn't",
+    "s": 14.361,
+    "e": 14.661,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stop",
+    "s": 14.661,
+    "e": 14.941,
+    "timing": "transcribed"
+   },
+   {
+    "text": "when",
+    "s": 14.941,
+    "e": 15.121,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 15.121,
+    "e": 15.241,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first",
+    "s": 15.241,
+    "e": 15.441,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 15.441,
+    "e": 15.681,
+    "timing": "transcribed"
+   },
+   {
+    "text": "update",
+    "s": 15.681,
+    "e": 15.941,
+    "timing": "transcribed"
+   },
+   {
+    "text": "arrived.",
+    "s": 15.941,
+    "e": 16.341,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Support",
+    "s": 16.879,
+    "e": 17.161,
+    "timing": "estimated"
+   },
+   {
+    "text": "had",
+    "s": 17.161,
+    "e": 17.381,
+    "timing": "transcribed"
+   },
+   {
+    "text": "no",
+    "s": 17.381,
+    "e": 17.601,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "more",
+    "s": 17.601,
+    "e": 17.781,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "troubleshooting",
+    "s": 17.781,
+    "e": 18.221,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "steps",
+    "s": 18.221,
+    "e": 18.521,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "for",
+    "s": 18.521,
+    "e": 18.721,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 18.721,
+    "e": 18.861,
+    "timing": "transcribed"
+   },
+   {
+    "text": "player,",
+    "s": 18.861,
+    "e": 19.141,
+    "timing": "transcribed"
+   },
+   {
+    "text": "while",
+    "s": 19.588,
+    "e": 19.681,
+    "timing": "estimated"
+   },
+   {
+    "text": "Sony",
+    "s": 19.681,
+    "e": 19.961,
+    "timing": "transcribed"
+   },
+   {
+    "text": "India's",
+    "s": 19.961,
+    "e": 20.341,
+    "timing": "transcribed"
+   },
+   {
+    "text": "technical",
+    "s": 20.341,
+    "e": 20.581,
+    "timing": "transcribed"
+   },
+   {
+    "text": "teams",
+    "s": 20.581,
+    "e": 20.961,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 20.961,
+    "e": 21.181,
+    "timing": "transcribed"
+   },
+   {
+    "text": "investigating",
+    "s": 21.181,
+    "e": 21.621,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 21.621,
+    "e": 21.861,
+    "timing": "transcribed"
+   },
+   {
+    "text": "error.",
+    "s": 21.861,
+    "e": 22.121,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "headline",
+  "start": 679,
+  "frames": 110,
+  "shots": [
+   {
+    "start": 679,
+    "frames": 66,
+    "queries": [
+     "digital purchase phone"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/digital-purchase-phone/5743184.mp4",
+    "in": 7.65,
+    "speed": 1.0,
+    "luma": 170.4,
+    "query": "digital purchase phone",
+    "credit": {
+     "author": "kaboompics",
+     "url": "https://www.pexels.com/video/woman-buying-online-5743184/"
+    },
+    "fit": 7,
+    "why": "Credit card used for online purchase",
+    "judged": "vision"
+   },
+   {
+    "start": 745,
+    "frames": 44,
+    "queries": [
+     "customer support chat"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/customer-support-chat/8682963.mp4",
+    "in": 30.4,
+    "speed": 1.0,
+    "luma": 136.1,
+    "query": "customer support chat",
+    "credit": {
+     "author": "Ron Lach",
+     "url": "https://www.pexels.com/video/woman-wearing-her-headset-then-started-to-work-8682963/"
+    },
+    "fit": 9,
+    "why": "Headset-wearing woman at a computer",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "So",
+    "s": 22.733,
+    "e": 22.861,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 22.861,
+    "e": 22.981,
+    "timing": "transcribed"
+   },
+   {
+    "text": "recommendation",
+    "s": 22.981,
+    "e": 23.341,
+    "timing": "transcribed"
+   },
+   {
+    "text": "was",
+    "s": 23.341,
+    "e": 23.841,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 23.841,
+    "e": 24.021,
+    "timing": "transcribed"
+   },
+   {
+    "text": "refund",
+    "s": 24.021,
+    "e": 24.361,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 24.361,
+    "e": 24.581,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 24.581,
+    "e": 24.761,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 24.761,
+    "e": 24.941,
+    "timing": "transcribed"
+   },
+   {
+    "text": "faulty",
+    "s": 24.941,
+    "e": 25.161,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "content.",
+    "s": 25.161,
+    "e": 25.661,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "graphic",
+  "start": 789,
+  "frames": 218,
+  "shots": [
+   {
+    "start": 789,
+    "frames": 218,
+    "queries": null,
+    "punch": 136,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "PlayStation",
+    "s": 26.393,
+    "e": 26.664,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 26.664,
+    "e": 27.064,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 27.064,
+    "e": 27.264,
+    "timing": "transcribed"
+   },
+   {
+    "text": "than",
+    "s": 27.264,
+    "e": 27.904,
+    "timing": "transcribed"
+   },
+   {
+    "text": "thirty",
+    "s": 27.904,
+    "e": 27.975,
+    "timing": "estimated"
+   },
+   {
+    "text": "nine",
+    "s": 27.975,
+    "e": 28.022,
+    "timing": "estimated"
+   },
+   {
+    "text": "million",
+    "s": 28.022,
+    "e": 28.104,
+    "timing": "estimated"
+   },
+   {
+    "text": "people",
+    "s": 28.104,
+    "e": 28.564,
+    "timing": "transcribed"
+   },
+   {
+    "text": "played",
+    "s": 28.564,
+    "e": 28.864,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 28.864,
+    "e": 29.044,
+    "timing": "transcribed"
+   },
+   {
+    "text": "PlayStation",
+    "s": 29.044,
+    "e": 29.404,
+    "timing": "transcribed"
+   },
+   {
+    "text": "five",
+    "s": 29.404,
+    "e": 29.764,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 29.764,
+    "e": 29.944,
+    "timing": "transcribed"
+   },
+   {
+    "text": "launch,",
+    "s": 29.944,
+    "e": 30.244,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 30.791,
+    "e": 30.864,
+    "timing": "estimated"
+   },
+   {
+    "text": "we",
+    "s": 30.864,
+    "e": 30.984,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "don't",
+    "s": 30.984,
+    "e": 31.184,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "know",
+    "s": 31.184,
+    "e": 31.364,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "how",
+    "s": 31.364,
+    "e": 31.544,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "many",
+    "s": 31.544,
+    "e": 31.684,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "had",
+    "s": 31.684,
+    "e": 31.904,
+    "timing": "transcribed"
+   },
+   {
+    "text": "crashes",
+    "s": 31.904,
+    "e": 32.284,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 32.284,
+    "e": 32.504,
+    "timing": "transcribed"
+   },
+   {
+    "text": "refunds.",
+    "s": 32.504,
+    "e": 32.844,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "text",
+  "start": 1007,
+  "frames": 174,
+  "shots": [
+   {
+    "start": 1007,
+    "frames": 74,
+    "queries": [
+     "game console television"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/game-console-television/8128131.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 77.6,
+    "query": "game console television",
+    "credit": {
+     "author": "Alena Darmel",
+     "url": "https://www.pexels.com/video/a-man-enjoying-playing-game-console-8128131/"
+    },
+    "fit": 7,
+    "why": "Player gaming on television",
+    "judged": "vision"
+   },
+   {
+    "start": 1081,
+    "frames": 100,
+    "queries": [
+     "technician inspecting electronics"
+    ],
+    "punch": 20,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/technician-inspecting-electronics/39014670.mp4",
+    "in": 2.4,
+    "speed": 1.0,
+    "luma": 128.7,
+    "query": "technician inspecting electronics",
+    "credit": {
+     "author": "El Jundi",
+     "url": "https://www.pexels.com/video/technician-assembling-electronic-device-on-desk-39014670/"
+    },
+    "fit": 9,
+    "why": "Technician inspects an opened electronic device",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Some",
+    "s": 33.672,
+    "e": 33.864,
+    "timing": "transcribed"
+   },
+   {
+    "text": "players",
+    "s": 33.864,
+    "e": 34.124,
+    "timing": "transcribed"
+   },
+   {
+    "text": "say",
+    "s": 34.124,
+    "e": 34.364,
+    "timing": "transcribed"
+   },
+   {
+    "text": "their",
+    "s": 34.364,
+    "e": 34.524,
+    "timing": "transcribed"
+   },
+   {
+    "text": "consoles",
+    "s": 34.524,
+    "e": 34.804,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shut",
+    "s": 34.804,
+    "e": 35.064,
+    "timing": "transcribed"
+   },
+   {
+    "text": "down",
+    "s": 35.064,
+    "e": 35.324,
+    "timing": "transcribed"
+   },
+   {
+    "text": "during",
+    "s": 35.324,
+    "e": 35.484,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 35.484,
+    "e": 35.664,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game,",
+    "s": 35.664,
+    "e": 35.884,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 36.124,
+    "e": 36.304,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 36.304,
+    "e": 36.404,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shutdown",
+    "s": 36.404,
+    "e": 36.724,
+    "timing": "transcribed"
+   },
+   {
+    "text": "doesn't",
+    "s": 36.724,
+    "e": 37.064,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "prove",
+    "s": 37.064,
+    "e": 37.284,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "the",
+    "s": 37.284,
+    "e": 37.464,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 37.464,
+    "e": 37.644,
+    "timing": "transcribed"
+   },
+   {
+    "text": "caused",
+    "s": 37.644,
+    "e": 37.944,
+    "timing": "transcribed"
+   },
+   {
+    "text": "permanent",
+    "s": 37.944,
+    "e": 38.284,
+    "timing": "transcribed"
+   },
+   {
+    "text": "damage.",
+    "s": 38.284,
+    "e": 38.784,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "text",
+  "start": 1181,
+  "frames": 213,
+  "shots": [
+   {
+    "start": 1181,
+    "frames": 67,
+    "queries": [
+     "download progress screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/download-progress-screen/7687814.mp4",
+    "in": 5.4,
+    "speed": 1.0,
+    "luma": 82.7,
+    "query": "download progress screen",
+    "credit": {
+     "author": "Yaroslav Shuraev",
+     "url": "https://www.pexels.com/video/a-man-looking-at-his-prosthetic-hands-7687814/"
+    },
+    "fit": 6,
+    "why": "Video game character in neon setting",
+    "judged": "vision"
+   },
+   {
+    "start": 1248,
+    "frames": 84,
+    "queries": [
+     "online purchase smartphone"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/online-purchase-smartphone/5700371.mp4",
+    "in": 5.9,
+    "speed": 1.0,
+    "luma": 130.2,
+    "query": "online purchase smartphone",
+    "credit": {
+     "author": "RDNE Stock project",
+     "url": "https://www.pexels.com/video/person-scrolling-through-an-online-application-5700371/"
+    },
+    "fit": 8,
+    "why": "Shopping app displayed on smartphone",
+    "judged": "vision"
+   },
+   {
+    "start": 1332,
+    "frames": 62,
+    "queries": [
+     "customer support chat"
+    ],
+    "punch": 5,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/customer-support-chat/8691671.mp4",
+    "in": 8.15,
+    "speed": 1.0,
+    "luma": 132.8,
+    "query": "customer support chat",
+    "credit": {
+     "author": "Ron Lach",
+     "url": "https://www.pexels.com/video/women-playing-in-office-8691671/"
+    },
+    "fit": 8,
+    "why": "Headset agent at computer in office",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Already",
+    "s": 39.457,
+    "e": 39.671,
+    "timing": "transcribed"
+   },
+   {
+    "text": "downloaded",
+    "s": 39.671,
+    "e": 40.111,
+    "timing": "transcribed"
+   },
+   {
+    "text": "GTA",
+    "s": 40.111,
+    "e": 40.431,
+    "timing": "transcribed"
+   },
+   {
+    "text": "six?",
+    "s": 40.431,
+    "e": 40.751,
+    "timing": "transcribed"
+   },
+   {
+    "text": "In",
+    "s": 41.505,
+    "e": 41.591,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 41.591,
+    "e": 41.691,
+    "timing": "transcribed"
+   },
+   {
+    "text": "United",
+    "s": 41.691,
+    "e": 41.891,
+    "timing": "transcribed"
+   },
+   {
+    "text": "States,",
+    "s": 41.891,
+    "e": 42.271,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 42.391,
+    "e": 42.571,
+    "timing": "transcribed"
+   },
+   {
+    "text": "usually",
+    "s": 42.571,
+    "e": 42.831,
+    "timing": "transcribed"
+   },
+   {
+    "text": "closes",
+    "s": 42.831,
+    "e": 43.211,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 43.211,
+    "e": 43.531,
+    "timing": "transcribed"
+   },
+   {
+    "text": "refund",
+    "s": 43.531,
+    "e": 43.871,
+    "timing": "transcribed"
+   },
+   {
+    "text": "route,",
+    "s": 43.871,
+    "e": 44.151,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 44.497,
+    "e": 44.591,
+    "timing": "estimated"
+   },
+   {
+    "text": "not",
+    "s": 44.591,
+    "e": 44.791,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "the",
+    "s": 44.791,
+    "e": 44.931,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "one",
+    "s": 44.931,
+    "e": 45.091,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "for",
+    "s": 45.091,
+    "e": 45.291,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "a",
+    "s": 45.291,
+    "e": 45.431,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "faulty",
+    "s": 45.431,
+    "e": 45.591,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "game.",
+    "s": 45.591,
+    "e": 45.931,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "text",
+  "start": 1394,
+  "frames": 345,
+  "shots": [
+   {
+    "start": 1394,
+    "frames": 103,
+    "queries": [
+     "online purchase smartphone"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/online-purchase-smartphone/11494044.mp4",
+    "in": 1.9,
+    "speed": 1.0,
+    "luma": 103.2,
+    "query": "online purchase smartphone",
+    "credit": {
+     "author": "Towfiqu barbhuiya",
+     "url": "https://www.pexels.com/video/close-up-on-paying-on-phone-with-card-11494044/"
+    },
+    "fit": 8,
+    "why": "Phone and credit card suggest online purchase",
+    "judged": "vision"
+   },
+   {
+    "start": 1497,
+    "frames": 91,
+    "queries": [
+     "download progress screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/download-progress-screen/6914411.mp4",
+    "in": 16.4,
+    "speed": 1.0,
+    "luma": 109.9,
+    "query": "download progress screen",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/close-up-of-a-person-holding-a-tablet-6914411/"
+    },
+    "fit": 5,
+    "why": "Tablet displays \u201cIN PROCESS\u201d",
+    "judged": "vision"
+   },
+   {
+    "start": 1588,
+    "frames": 62,
+    "queries": [
+     "customer support chat"
+    ],
+    "punch": 40,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/customer-support-chat/7706637.mp4",
+    "in": 12.65,
+    "speed": 1.0,
+    "luma": 145.7,
+    "query": "customer support chat",
+    "credit": {
+     "author": "MART  PRODUCTION",
+     "url": "https://www.pexels.com/video/people-working-on-laptops-7706637/"
+    },
+    "fit": 8,
+    "why": "Call center workers wearing headsets",
+    "judged": "vision"
+   },
+   {
+    "start": 1650,
+    "frames": 89,
+    "queries": [
+     "person typing laptop"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/person-typing-laptop/6963412.mp4",
+    "in": 5.9,
+    "speed": 1.0,
+    "luma": 118.3,
+    "query": "person typing laptop",
+    "credit": {
+     "author": "Eva Bronzini",
+     "url": "https://www.pexels.com/video/person-typing-on-a-laptop-6963412/"
+    },
+    "fit": 7,
+    "why": "Typing with Sony-related text visible",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Normally,",
+    "s": 46.569,
+    "e": 46.851,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 46.851,
+    "e": 47.071,
+    "timing": "transcribed"
+   },
+   {
+    "text": "have",
+    "s": 47.071,
+    "e": 47.231,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fourteen",
+    "s": 47.231,
+    "e": 47.591,
+    "timing": "transcribed"
+   },
+   {
+    "text": "days",
+    "s": 47.591,
+    "e": 47.811,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 47.811,
+    "e": 48.051,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cancel",
+    "s": 48.051,
+    "e": 48.231,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 48.231,
+    "e": 48.491,
+    "timing": "transcribed"
+   },
+   {
+    "text": "digital",
+    "s": 48.491,
+    "e": 48.711,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 48.711,
+    "e": 48.951,
+    "timing": "transcribed"
+   },
+   {
+    "text": "purchase,",
+    "s": 48.951,
+    "e": 49.331,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 49.9,
+    "e": 50.011,
+    "timing": "estimated"
+   },
+   {
+    "text": "only",
+    "s": 50.011,
+    "e": 50.271,
+    "timing": "transcribed"
+   },
+   {
+    "text": "if",
+    "s": 50.271,
+    "e": 50.511,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 50.511,
+    "e": 50.651,
+    "timing": "transcribed"
+   },
+   {
+    "text": "haven't",
+    "s": 50.651,
+    "e": 50.911,
+    "timing": "transcribed"
+   },
+   {
+    "text": "started",
+    "s": 50.911,
+    "e": 51.171,
+    "timing": "transcribed"
+   },
+   {
+    "text": "downloading",
+    "s": 51.171,
+    "e": 51.611,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 51.611,
+    "e": 51.891,
+    "timing": "transcribed"
+   },
+   {
+    "text": "streaming",
+    "s": 51.891,
+    "e": 52.171,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it.",
+    "s": 52.171,
+    "e": 52.471,
+    "timing": "transcribed"
+   },
+   {
+    "text": "If",
+    "s": 53.041,
+    "e": 53.151,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 53.151,
+    "e": 53.291,
+    "timing": "transcribed"
+   },
+   {
+    "text": "content",
+    "s": 53.291,
+    "e": 53.571,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 53.571,
+    "e": 53.751,
+    "timing": "transcribed"
+   },
+   {
+    "text": "faulty,",
+    "s": 53.751,
+    "e": 54.071,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 54.291,
+    "e": 54.451,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "can",
+    "s": 54.451,
+    "e": 54.591,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "still",
+    "s": 54.591,
+    "e": 54.811,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "ask",
+    "s": 54.811,
+    "e": 55.091,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "PlayStation",
+    "s": 55.091,
+    "e": 55.511,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Support",
+    "s": 55.511,
+    "e": 55.931,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 55.931,
+    "e": 56.231,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 56.231,
+    "e": 56.351,
+    "timing": "transcribed"
+   },
+   {
+    "text": "refund",
+    "s": 56.351,
+    "e": 56.631,
+    "timing": "transcribed"
+   },
+   {
+    "text": "after",
+    "s": 56.631,
+    "e": 56.911,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 56.911,
+    "e": 57.091,
+    "timing": "transcribed"
+   },
+   {
+    "text": "start.",
+    "s": 57.091,
+    "e": 57.351,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 8,
+  "kind": "text",
+  "start": 1739,
+  "frames": 183,
+  "shots": [
+   {
+    "start": 1739,
+    "frames": 50,
+    "queries": [
+     "customer support chat"
+    ],
+    "punch": 6,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/customer-support-chat/7706614.mp4",
+    "in": 12.65,
+    "speed": 1.0,
+    "luma": 169.2,
+    "query": "customer support chat",
+    "credit": {
+     "author": "MART  PRODUCTION",
+     "url": "https://www.pexels.com/video/call-center-representative-working-in-the-office-7706614/"
+    },
+    "fit": 8,
+    "why": "Headset-wearing agents working at computers",
+    "judged": "vision"
+   },
+   {
+    "start": 1789,
+    "frames": 52,
+    "queries": [
+     "game controller television"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/game-controller-television/12715476.mp4",
+    "in": 19.9,
+    "speed": 1.0,
+    "luma": 102.9,
+    "query": "game controller television",
+    "credit": {
+     "author": "ROMAN ODINTSOV",
+     "url": "https://www.pexels.com/video/close-up-of-a-person-playing-video-games-12715476/"
+    },
+    "fit": 8,
+    "why": "Person plays console game on television",
+    "judged": "vision"
+   },
+   {
+    "start": 1841,
+    "frames": 81,
+    "queries": [
+     "person typing laptop"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/person-typing-laptop/3196637.mp4",
+    "in": 11.65,
+    "speed": 1.0,
+    "luma": 113.5,
+    "query": "person typing laptop",
+    "credit": {
+     "author": "Pressmaster",
+     "url": "https://www.pexels.com/video/person-typing-slowly-on-a-laptop-3196637/"
+    },
+    "fit": 7,
+    "why": "Close-up of hands typing on laptop",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "It's",
+    "s": 58.083,
+    "e": 58.21,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 58.21,
+    "e": 58.33,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "an",
+    "s": 58.33,
+    "e": 58.47,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "automatic",
+    "s": 58.47,
+    "e": 58.79,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "yes.",
+    "s": 58.79,
+    "e": 59.07,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "If",
+    "s": 59.49,
+    "e": 59.59,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 59.59,
+    "e": 59.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "digital",
+    "s": 59.73,
+    "e": 60.03,
+    "timing": "transcribed"
+   },
+   {
+    "text": "copy",
+    "s": 60.03,
+    "e": 60.31,
+    "timing": "transcribed"
+   },
+   {
+    "text": "keeps",
+    "s": 60.31,
+    "e": 60.61,
+    "timing": "transcribed"
+   },
+   {
+    "text": "crashing,",
+    "s": 60.61,
+    "e": 61.07,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ask",
+    "s": 61.46,
+    "e": 61.69,
+    "timing": "estimated"
+   },
+   {
+    "text": "PlayStation",
+    "s": 61.69,
+    "e": 62.11,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Store",
+    "s": 62.11,
+    "e": 62.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "support",
+    "s": 62.45,
+    "e": 62.75,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 62.75,
+    "e": 63.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 63.01,
+    "e": 63.13,
+    "timing": "transcribed"
+   },
+   {
+    "text": "refund.",
+    "s": 63.13,
+    "e": 63.43,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 9,
+  "kind": "text",
+  "start": 1922,
+  "frames": 302,
+  "shots": [
+   {
+    "start": 1922,
+    "frames": 84,
+    "queries": [
+     "game console television"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/game-console-television/7241002.mp4",
+    "in": 7.15,
+    "speed": 1.0,
+    "luma": 56.1,
+    "query": "game console television",
+    "credit": {
+     "author": "Eren Li",
+     "url": "https://www.pexels.com/video/close-up-view-of-person-using-game-controller-7241002/"
+    },
+    "fit": 5,
+    "why": "Hands holding controller while gaming",
+    "judged": "vision"
+   },
+   {
+    "start": 2006,
+    "frames": 45,
+    "queries": [
+     "technician inspecting electronics"
+    ],
+    "punch": 8,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/technician-inspecting-electronics/6755166.mp4",
+    "in": 10.4,
+    "speed": 1.0,
+    "luma": 105.8,
+    "query": "technician inspecting electronics",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/a-man-working-indoors-6755166/"
+    },
+    "fit": 8,
+    "why": "Technician repairs electronics at workbench",
+    "judged": "vision"
+   },
+   {
+    "start": 2051,
+    "frames": 91,
+    "queries": [
+     "warranty document hands"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/warranty-document-hands/8814711.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 136.8,
+    "query": "warranty document hands",
+    "credit": {
+     "author": "Kampus Production",
+     "url": "https://www.pexels.com/video/a-person-handing-over-the-document-to-the-client-8814711/"
+    },
+    "fit": 8,
+    "why": "Hands review and sign paperwork",
+    "judged": "vision"
+   },
+   {
+    "start": 2142,
+    "frames": 82,
+    "queries": [
+     "electronics repair workbench"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/electronics-repair-workbench/6755153.mp4",
+    "in": 10.4,
+    "speed": 1.0,
+    "luma": 112.0,
+    "query": "electronics repair workbench",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/young-man-repairing-smartphone-6755153/"
+    },
+    "fit": 7,
+    "why": "Technician repairs a small electronic device",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "If",
+    "s": 64.163,
+    "e": 64.271,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 64.271,
+    "e": 64.411,
+    "timing": "transcribed"
+   },
+   {
+    "text": "console",
+    "s": 64.411,
+    "e": 64.651,
+    "timing": "transcribed"
+   },
+   {
+    "text": "also",
+    "s": 64.651,
+    "e": 64.991,
+    "timing": "transcribed"
+   },
+   {
+    "text": "keeps",
+    "s": 64.991,
+    "e": 65.171,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shutting",
+    "s": 65.171,
+    "e": 65.411,
+    "timing": "transcribed"
+   },
+   {
+    "text": "down",
+    "s": 65.411,
+    "e": 65.711,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 65.711,
+    "e": 65.971,
+    "timing": "transcribed"
+   },
+   {
+    "text": "won't",
+    "s": 65.971,
+    "e": 66.151,
+    "timing": "transcribed"
+   },
+   {
+    "text": "turn",
+    "s": 66.151,
+    "e": 66.311,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on,",
+    "s": 66.311,
+    "e": 66.591,
+    "timing": "transcribed"
+   },
+   {
+    "text": "get",
+    "s": 66.975,
+    "e": 67.051,
+    "timing": "estimated"
+   },
+   {
+    "text": "it",
+    "s": 67.051,
+    "e": 67.171,
+    "timing": "transcribed"
+   },
+   {
+    "text": "checked",
+    "s": 67.171,
+    "e": 67.331,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "separately.",
+    "s": 67.331,
+    "e": 67.691,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "In",
+    "s": 68.294,
+    "e": 68.371,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 68.371,
+    "e": 68.451,
+    "timing": "transcribed"
+   },
+   {
+    "text": "United",
+    "s": 68.451,
+    "e": 68.631,
+    "timing": "transcribed"
+   },
+   {
+    "text": "States",
+    "s": 68.631,
+    "e": 68.951,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 68.951,
+    "e": 69.131,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Canada,",
+    "s": 69.131,
+    "e": 69.491,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 69.771,
+    "e": 69.851,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 69.851,
+    "e": 70.011,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year",
+    "s": 70.011,
+    "e": 70.211,
+    "timing": "transcribed"
+   },
+   {
+    "text": "limited",
+    "s": 70.211,
+    "e": 70.451,
+    "timing": "transcribed"
+   },
+   {
+    "text": "warranty",
+    "s": 70.451,
+    "e": 70.931,
+    "timing": "transcribed"
+   },
+   {
+    "text": "covers",
+    "s": 70.931,
+    "e": 71.291,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 71.291,
+    "e": 71.511,
+    "timing": "transcribed"
+   },
+   {
+    "text": "original",
+    "s": 71.511,
+    "e": 71.851,
+    "timing": "transcribed"
+   },
+   {
+    "text": "purchaser",
+    "s": 71.851,
+    "e": 72.271,
+    "timing": "transcribed"
+   },
+   {
+    "text": "against",
+    "s": 72.271,
+    "e": 72.651,
+    "timing": "transcribed"
+   },
+   {
+    "text": "certain",
+    "s": 72.651,
+    "e": 73.011,
+    "timing": "transcribed"
+   },
+   {
+    "text": "defects.",
+    "s": 73.011,
+    "e": 73.371,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 10,
+  "kind": "text",
+  "start": 2224,
+  "frames": 141,
+  "shots": [
+   {
+    "start": 2224,
+    "frames": 72,
+    "queries": [
+     "electronics repair workbench"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/electronics-repair-workbench/6754829.mp4",
+    "in": 2.9,
+    "speed": 1.0,
+    "luma": 98.5,
+    "query": "electronics repair workbench",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/a-man-repairing-a-cellphone-6754829/"
+    },
+    "fit": 8,
+    "why": "Technician repairs electronics under a work light",
+    "judged": "vision"
+   },
+   {
+    "start": 2296,
+    "frames": 69,
+    "queries": [
+     "technician inspecting electronics"
+    ],
+    "punch": 19,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/technician-inspecting-electronics/7380236.mp4",
+    "in": 8.65,
+    "speed": 1.0,
+    "luma": 65.2,
+    "query": "technician inspecting electronics",
+    "credit": {
+     "author": "TREEDEO.ST",
+     "url": "https://www.pexels.com/video/man-holding-a-video-card-7380236/"
+    },
+    "fit": 8,
+    "why": "Technician inspects an exposed circuit board",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "A",
+    "s": 74.226,
+    "e": 74.312,
+    "timing": "transcribed"
+   },
+   {
+    "text": "free",
+    "s": 74.312,
+    "e": 74.492,
+    "timing": "transcribed"
+   },
+   {
+    "text": "repair",
+    "s": 74.492,
+    "e": 74.812,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 74.812,
+    "e": 74.972,
+    "timing": "transcribed"
+   },
+   {
+    "text": "replacement",
+    "s": 74.972,
+    "e": 75.312,
+    "timing": "transcribed"
+   },
+   {
+    "text": "depends",
+    "s": 75.312,
+    "e": 75.772,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 75.772,
+    "e": 76.012,
+    "timing": "transcribed"
+   },
+   {
+    "text": "coverage",
+    "s": 76.012,
+    "e": 76.312,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 76.312,
+    "e": 76.632,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Sony",
+    "s": 76.632,
+    "e": 76.872,
+    "timing": "transcribed"
+   },
+   {
+    "text": "finding",
+    "s": 76.872,
+    "e": 77.212,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 77.212,
+    "e": 77.432,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "covered",
+    "s": 77.432,
+    "e": 77.592,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "defect.",
+    "s": 77.592,
+    "e": 77.992,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 11,
+  "kind": "end",
+  "start": 2365,
+  "frames": 304,
+  "shots": [
+   {
+    "start": 2365,
+    "frames": 41,
+    "queries": [
+     "digital purchase phone"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/digital-purchase-phone/6898096.mp4",
+    "in": 11.9,
+    "speed": 1.0,
+    "luma": 119.0,
+    "query": "digital purchase phone",
+    "credit": {
+     "author": "Mikhail Nilov",
+     "url": "https://www.pexels.com/video/person-shopping-online-6898096/"
+    },
+    "fit": 6,
+    "why": "Phone held beside payment card",
+    "judged": "vision"
+   },
+   {
+    "start": 2406,
+    "frames": 130,
+    "queries": [
+     "game console television"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/game-console-television/8128037.mp4",
+    "in": 2.9,
+    "speed": 1.0,
+    "luma": 48.3,
+    "query": "game console television",
+    "credit": {
+     "author": "Alena Darmel",
+     "url": "https://www.pexels.com/video/friends-playing-video-game-while-using-a-joystick-8128037/"
+    },
+    "fit": 7,
+    "why": "Two people playing a console game",
+    "judged": "vision"
+   },
+   {
+    "start": 2536,
+    "frames": 25,
+    "queries": [
+     "game controller television"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/game-controller-television/41115755.mp4",
+    "in": 1.9,
+    "speed": 1.0,
+    "luma": 67.9,
+    "query": "game controller television",
+    "credit": {
+     "author": "Tom Shutkin",
+     "url": "https://www.pexels.com/video/casual-evening-gaming-at-home-41115755/"
+    },
+    "fit": 8,
+    "why": "Person gaming in living room with television",
+    "judged": "vision"
+   },
+   {
+    "start": 2561,
+    "frames": 108,
+    "queries": [
+     "game console power"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/game-controller-television/7047271.mp4",
+    "speed": 1.0,
+    "query": "game controller television",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/person-playing-video-game-7047271/"
+    },
+    "luma": 79.7,
+    "fit": 8,
+    "why": "Controller gameplay shown on television",
+    "judged": "vision",
+    "in": 1.7,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 78.947,
+    "e": 79.024,
+    "timing": "transcribed"
+   },
+   {
+    "text": "refund",
+    "s": 79.024,
+    "e": 79.344,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 79.344,
+    "e": 79.524,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 79.524,
+    "e": 79.704,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 79.704,
+    "e": 79.864,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game,",
+    "s": 79.864,
+    "e": 80.084,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 80.304,
+    "e": 80.484,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "a",
+    "s": 80.484,
+    "e": 80.964,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "diagnosis",
+    "s": 80.964,
+    "e": 80.984,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "of",
+    "s": 80.984,
+    "e": 81.264,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "your",
+    "s": 81.264,
+    "e": 81.384,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "console.",
+    "s": 81.384,
+    "e": 81.684,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "If",
+    "s": 82.405,
+    "e": 82.504,
+    "timing": "estimated"
+   },
+   {
+    "text": "you've",
+    "s": 82.504,
+    "e": 82.664,
+    "timing": "transcribed"
+   },
+   {
+    "text": "had",
+    "s": 82.664,
+    "e": 82.784,
+    "timing": "transcribed"
+   },
+   {
+    "text": "trouble,",
+    "s": 82.784,
+    "e": 83.084,
+    "timing": "transcribed"
+   },
+   {
+    "text": "did",
+    "s": 83.424,
+    "e": 83.504,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 83.504,
+    "e": 83.644,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 83.644,
+    "e": 83.804,
+    "timing": "transcribed"
+   },
+   {
+    "text": "send",
+    "s": 83.804,
+    "e": 84.044,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 84.044,
+    "e": 84.204,
+    "timing": "transcribed"
+   },
+   {
+    "text": "back",
+    "s": 84.204,
+    "e": 84.384,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 84.384,
+    "e": 84.524,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 84.524,
+    "e": 84.624,
+    "timing": "transcribed"
+   },
+   {
+    "text": "home",
+    "s": 84.624,
+    "e": 84.744,
+    "timing": "transcribed"
+   },
+   {
+    "text": "screen,",
+    "s": 84.744,
+    "e": 85.024,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 85.479,
+    "e": 85.544,
+    "timing": "estimated"
+   },
+   {
+    "text": "did",
+    "s": 85.544,
+    "e": 85.684,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 85.684,
+    "e": 85.824,
+    "timing": "transcribed"
+   },
+   {
+    "text": "console",
+    "s": 85.824,
+    "e": 86.144,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lose",
+    "s": 86.144,
+    "e": 86.344,
+    "timing": "transcribed"
+   },
+   {
+    "text": "power?",
+    "s": 86.344,
+    "e": 86.664,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]

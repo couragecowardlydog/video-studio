@@ -1,0 +1,2259 @@
+[
+ {
+  "index": 0,
+  "kind": "graphic",
+  "start": 0,
+  "frames": 165,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 165,
+    "queries": null,
+    "punch": 99,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Two",
+    "s": 0.25,
+    "e": 0.43,
+    "timing": "transcribed"
+   },
+   {
+    "text": "estimates",
+    "s": 0.43,
+    "e": 0.91,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 0.91,
+    "e": 1.21,
+    "timing": "transcribed"
+   },
+   {
+    "text": "U.S.",
+    "s": 1.33,
+    "e": 1.53,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Black",
+    "s": 1.61,
+    "e": 1.85,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Friday",
+    "s": 1.85,
+    "e": 2.15,
+    "timing": "transcribed"
+   },
+   {
+    "text": "online",
+    "s": 2.15,
+    "e": 2.51,
+    "timing": "transcribed"
+   },
+   {
+    "text": "spending",
+    "s": 2.51,
+    "e": 2.97,
+    "timing": "transcribed"
+   },
+   {
+    "text": "are",
+    "s": 2.97,
+    "e": 3.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "six",
+    "s": 3.35,
+    "e": 3.491,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "billion",
+    "s": 3.491,
+    "e": 3.821,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "dollars",
+    "s": 3.821,
+    "e": 4.15,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "apart.",
+    "s": 4.15,
+    "e": 4.85,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "text",
+  "start": 165,
+  "frames": 182,
+  "shots": [
+   {
+    "start": 165,
+    "frames": 91,
+    "queries": [
+     "shopping phone"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/shopping-phone/5700371.mp4",
+    "in": 5.65,
+    "speed": 1.0,
+    "luma": 130.2,
+    "query": "shopping phone",
+    "credit": {
+     "author": "RDNE Stock project",
+     "url": "https://www.pexels.com/video/person-scrolling-through-an-online-application-5700371/"
+    },
+    "fit": 8,
+    "why": "Hands browsing products on shopping app",
+    "judged": "vision"
+   },
+   {
+    "start": 256,
+    "frames": 51,
+    "queries": [
+     "calendar november"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/calendar-november/5970984.mp4",
+    "in": 7.65,
+    "speed": 1.0,
+    "luma": 123.5,
+    "query": "calendar november",
+    "credit": {
+     "author": "kaboompics",
+     "url": "https://www.pexels.com/video/couple-hugging-5970984/"
+    },
+    "fit": 6,
+    "why": "People working beside November wall calendar",
+    "judged": "vision"
+   },
+   {
+    "start": 307,
+    "frames": 40,
+    "queries": [
+     "thanksgiving dinner"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/thanksgiving-dinner/5726289.mp4",
+    "in": 1.65,
+    "speed": 1.0,
+    "luma": 72.8,
+    "query": "thanksgiving dinner",
+    "credit": {
+     "author": "kaboompics",
+     "url": "https://www.pexels.com/video/person-slicing-a-chicken-5726289/"
+    },
+    "fit": 8,
+    "why": "Roast turkey and dishes set for dinner",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "I'm",
+    "s": 5.614,
+    "e": 5.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Maya",
+    "s": 5.87,
+    "e": 6.07,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chen,",
+    "s": 6.07,
+    "e": 6.33,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 6.869,
+    "e": 6.99,
+    "timing": "estimated"
+   },
+   {
+    "text": "Signal",
+    "s": 6.99,
+    "e": 7.29,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 7.29,
+    "e": 7.51,
+    "timing": "estimated"
+   },
+   {
+    "text": "Story.",
+    "s": 7.51,
+    "e": 7.81,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Black",
+    "s": 8.625,
+    "e": 8.801,
+    "timing": "estimated"
+   },
+   {
+    "text": "Friday",
+    "s": 8.801,
+    "e": 9.101,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 9.101,
+    "e": 9.341,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 9.341,
+    "e": 9.481,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shopping",
+    "s": 9.481,
+    "e": 9.741,
+    "timing": "transcribed"
+   },
+   {
+    "text": "day",
+    "s": 9.741,
+    "e": 10.021,
+    "timing": "transcribed"
+   },
+   {
+    "text": "after",
+    "s": 10.021,
+    "e": 10.341,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thanksgiving.",
+    "s": 10.341,
+    "e": 10.761,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "stat",
+  "start": 347,
+  "frames": 434,
+  "shots": [
+   {
+    "start": 347,
+    "frames": 145,
+    "queries": [
+     "online checkout laptop"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/online-checkout-laptop/6994676.mp4",
+    "in": 3.15,
+    "speed": 1.0,
+    "luma": 135.6,
+    "query": "online checkout laptop",
+    "credit": {
+     "author": "Kindel Media",
+     "url": "https://www.pexels.com/video/shopping-online-6994676/"
+    },
+    "fit": 9,
+    "why": "Laptop checkout with payment card",
+    "judged": "vision"
+   },
+   {
+    "start": 492,
+    "frames": 133,
+    "queries": [
+     "shopping phone"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/shopping-phone/6214217.mp4",
+    "in": 1.65,
+    "speed": 1.0,
+    "luma": 100.5,
+    "query": "shopping phone",
+    "credit": {
+     "author": "Nataliya Vaitkevich",
+     "url": "https://www.pexels.com/video/letter-dice-on-a-smartphone-6214217/"
+    },
+    "fit": 8,
+    "why": "Phone payment beside a miniature shopping cart",
+    "judged": "vision"
+   },
+   {
+    "start": 625,
+    "frames": 45,
+    "queries": [
+     "online payment"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/online-payment/6994837.mp4",
+    "in": 5.15,
+    "speed": 1.0,
+    "luma": 137.8,
+    "query": "online payment",
+    "credit": {
+     "author": "Kindel Media",
+     "url": "https://www.pexels.com/video/a-person-using-a-laptop-while-holding-a-credit-card-6994837/"
+    },
+    "fit": 8,
+    "why": "Laptop shopping with credit card",
+    "judged": "vision"
+   },
+   {
+    "start": 670,
+    "frames": 49,
+    "queries": [
+     "retail store shoppers"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/retail-store-shoppers/6566218.mp4",
+    "in": 5.15,
+    "speed": 1.0,
+    "luma": 158.3,
+    "query": "retail store shoppers",
+    "credit": {
+     "author": "Tim Douglas",
+     "url": "https://www.pexels.com/video/two-women-inside-a-boutique-on-sale-6566218/"
+    },
+    "fit": 5,
+    "why": "Storefront sale sign and shoppers",
+    "judged": "vision"
+   },
+   {
+    "start": 719,
+    "frames": 62,
+    "queries": [
+     "transaction data screen"
+    ],
+    "punch": 23,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/transaction-data-screen/7691557.mp4",
+    "in": 5.9,
+    "speed": 1.0,
+    "luma": 105.7,
+    "query": "transaction data screen",
+    "credit": {
+     "author": "Yan Krukau",
+     "url": "https://www.pexels.com/video/person-using-a-cellphone-7691557/"
+    },
+    "fit": 8,
+    "why": "Person using phone beside computer screens",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Adobe",
+    "s": 11.661,
+    "e": 11.925,
+    "timing": "transcribed"
+   },
+   {
+    "text": "puts",
+    "s": 11.925,
+    "e": 12.185,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 12.185,
+    "e": 12.425,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year's",
+    "s": 12.425,
+    "e": 12.725,
+    "timing": "transcribed"
+   },
+   {
+    "text": "preliminary",
+    "s": 12.725,
+    "e": 13.045,
+    "timing": "transcribed"
+   },
+   {
+    "text": "total",
+    "s": 13.045,
+    "e": 13.505,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 13.505,
+    "e": 13.785,
+    "timing": "transcribed"
+   },
+   {
+    "text": "thirteen",
+    "s": 13.785,
+    "e": 14.173,
+    "timing": "estimated"
+   },
+   {
+    "text": "point",
+    "s": 14.173,
+    "e": 14.414,
+    "timing": "estimated"
+   },
+   {
+    "text": "one",
+    "s": 14.414,
+    "e": 14.56,
+    "timing": "estimated"
+   },
+   {
+    "text": "billion",
+    "s": 14.56,
+    "e": 14.898,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollars,",
+    "s": 14.898,
+    "e": 15.285,
+    "timing": "estimated"
+   },
+   {
+    "text": "while",
+    "s": 16.496,
+    "e": 16.625,
+    "timing": "estimated"
+   },
+   {
+    "text": "Salesforce",
+    "s": 16.625,
+    "e": 17.145,
+    "timing": "transcribed"
+   },
+   {
+    "text": "estimates",
+    "s": 17.145,
+    "e": 17.705,
+    "timing": "transcribed"
+   },
+   {
+    "text": "nineteen",
+    "s": 17.705,
+    "e": 18.206,
+    "timing": "estimated"
+   },
+   {
+    "text": "point",
+    "s": 18.206,
+    "e": 18.519,
+    "timing": "estimated"
+   },
+   {
+    "text": "one",
+    "s": 18.519,
+    "e": 18.707,
+    "timing": "estimated"
+   },
+   {
+    "text": "billion",
+    "s": 18.707,
+    "e": 19.145,
+    "timing": "estimated"
+   },
+   {
+    "text": "for",
+    "s": 19.145,
+    "e": 19.545,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 19.545,
+    "e": 19.665,
+    "timing": "transcribed"
+   },
+   {
+    "text": "same",
+    "s": 19.665,
+    "e": 19.865,
+    "timing": "transcribed"
+   },
+   {
+    "text": "day.",
+    "s": 19.865,
+    "e": 20.225,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Those",
+    "s": 20.933,
+    "e": 21.096,
+    "timing": "estimated"
+   },
+   {
+    "text": "are",
+    "s": 21.096,
+    "e": 21.276,
+    "timing": "transcribed"
+   },
+   {
+    "text": "online",
+    "s": 21.276,
+    "e": 21.636,
+    "timing": "transcribed"
+   },
+   {
+    "text": "purchases,",
+    "s": 21.636,
+    "e": 22.116,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 22.436,
+    "e": 22.716,
+    "timing": "transcribed"
+   },
+   {
+    "text": "store",
+    "s": 22.716,
+    "e": 23.036,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sales,",
+    "s": 23.036,
+    "e": 23.376,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 23.997,
+    "e": 24.076,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 24.076,
+    "e": 24.156,
+    "timing": "transcribed"
+   },
+   {
+    "text": "companies",
+    "s": 24.156,
+    "e": 24.436,
+    "timing": "transcribed"
+   },
+   {
+    "text": "use",
+    "s": 24.436,
+    "e": 24.756,
+    "timing": "transcribed"
+   },
+   {
+    "text": "different",
+    "s": 24.756,
+    "e": 25.096,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "data.",
+    "s": 25.096,
+    "e": 25.376,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "graphic",
+  "start": 781,
+  "frames": 332,
+  "shots": [
+   {
+    "start": 781,
+    "frames": 332,
+    "queries": null,
+    "punch": 251,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Adobe's",
+    "s": 26.15,
+    "e": 26.588,
+    "timing": "transcribed"
+   },
+   {
+    "text": "estimate",
+    "s": 26.588,
+    "e": 26.888,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 26.888,
+    "e": 27.148,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 27.148,
+    "e": 27.268,
+    "timing": "transcribed"
+   },
+   {
+    "text": "record,",
+    "s": 27.268,
+    "e": 27.568,
+    "timing": "transcribed"
+   },
+   {
+    "text": "up",
+    "s": 28.136,
+    "e": 28.268,
+    "timing": "estimated"
+   },
+   {
+    "text": "eleven",
+    "s": 28.268,
+    "e": 28.645,
+    "timing": "estimated"
+   },
+   {
+    "text": "point",
+    "s": 28.645,
+    "e": 28.959,
+    "timing": "estimated"
+   },
+   {
+    "text": "one",
+    "s": 28.959,
+    "e": 29.148,
+    "timing": "estimated"
+   },
+   {
+    "text": "percent",
+    "s": 29.148,
+    "e": 29.468,
+    "timing": "transcribed"
+   },
+   {
+    "text": "from",
+    "s": 29.468,
+    "e": 29.708,
+    "timing": "transcribed"
+   },
+   {
+    "text": "eleven",
+    "s": 29.708,
+    "e": 29.994,
+    "timing": "estimated"
+   },
+   {
+    "text": "point",
+    "s": 29.994,
+    "e": 30.234,
+    "timing": "estimated"
+   },
+   {
+    "text": "eight",
+    "s": 30.234,
+    "e": 30.473,
+    "timing": "estimated"
+   },
+   {
+    "text": "billion",
+    "s": 30.473,
+    "e": 30.808,
+    "timing": "estimated"
+   },
+   {
+    "text": "last",
+    "s": 30.808,
+    "e": 31.208,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year.",
+    "s": 31.208,
+    "e": 31.468,
+    "timing": "transcribed"
+   },
+   {
+    "text": "It",
+    "s": 32.204,
+    "e": 32.304,
+    "timing": "transcribed"
+   },
+   {
+    "text": "uses",
+    "s": 32.304,
+    "e": 32.624,
+    "timing": "transcribed"
+   },
+   {
+    "text": "online",
+    "s": 32.624,
+    "e": 33.044,
+    "timing": "transcribed"
+   },
+   {
+    "text": "transaction",
+    "s": 33.044,
+    "e": 33.504,
+    "timing": "transcribed"
+   },
+   {
+    "text": "data",
+    "s": 33.504,
+    "e": 33.844,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 33.844,
+    "e": 34.064,
+    "timing": "transcribed"
+   },
+   {
+    "text": "estimate",
+    "s": 34.064,
+    "e": 34.424,
+    "timing": "transcribed"
+   },
+   {
+    "text": "dollars",
+    "s": 34.424,
+    "e": 34.764,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "spent,",
+    "s": 34.764,
+    "e": 35.184,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "not",
+    "s": 35.597,
+    "e": 35.764,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "items",
+    "s": 35.764,
+    "e": 36.124,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "bought.",
+    "s": 36.124,
+    "e": 36.404,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "text",
+  "start": 1113,
+  "frames": 168,
+  "shots": [
+   {
+    "start": 1113,
+    "frames": 49,
+    "queries": [
+     "online sale laptop"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/online-sale-laptop/5743184.mp4",
+    "in": 7.15,
+    "speed": 1.0,
+    "luma": 168.7,
+    "query": "online sale laptop",
+    "credit": {
+     "author": "kaboompics",
+     "url": "https://www.pexels.com/video/woman-buying-online-5743184/"
+    },
+    "fit": 8,
+    "why": "Credit card beside laptop shopping",
+    "judged": "vision"
+   },
+   {
+    "start": 1162,
+    "frames": 75,
+    "queries": [
+     "shopping phone"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/shopping-phone/6565394.mp4",
+    "in": 7.15,
+    "speed": 1.0,
+    "luma": 100.0,
+    "query": "shopping phone",
+    "credit": {
+     "author": "Tim Douglas",
+     "url": "https://www.pexels.com/video/two-women-looking-at-the-phone-6565394/"
+    },
+    "fit": 8,
+    "why": "Shoppers carrying bags outside a store",
+    "judged": "vision"
+   },
+   {
+    "start": 1237,
+    "frames": 44,
+    "queries": [
+     "product price screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/product-price-screen/5662333.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 125.2,
+    "query": "product price screen",
+    "credit": {
+     "author": "kaboompics",
+     "url": "https://www.pexels.com/video/buying-a-laptop-on-black-friday-5662333/"
+    },
+    "fit": 7,
+    "why": "Laptop beside miniature shopping cart",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "And",
+    "s": 37.189,
+    "e": 37.284,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 37.284,
+    "e": 37.404,
+    "timing": "transcribed"
+   },
+   {
+    "text": "another",
+    "s": 37.404,
+    "e": 37.784,
+    "timing": "transcribed"
+   },
+   {
+    "text": "record",
+    "s": 37.784,
+    "e": 38.164,
+    "timing": "transcribed"
+   },
+   {
+    "text": "possible",
+    "s": 38.164,
+    "e": 38.544,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 38.544,
+    "e": 38.824,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cyber",
+    "s": 38.824,
+    "e": 39.064,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Monday,",
+    "s": 39.064,
+    "e": 39.384,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 39.949,
+    "e": 40.064,
+    "timing": "estimated"
+   },
+   {
+    "text": "distinction",
+    "s": 40.064,
+    "e": 40.404,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matters",
+    "s": 40.404,
+    "e": 40.904,
+    "timing": "transcribed"
+   },
+   {
+    "text": "when",
+    "s": 40.904,
+    "e": 41.184,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you're",
+    "s": 41.184,
+    "e": 41.344,
+    "timing": "transcribed"
+   },
+   {
+    "text": "looking",
+    "s": 41.344,
+    "e": 41.504,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 41.504,
+    "e": 41.684,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 41.684,
+    "e": 41.824,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sale.",
+    "s": 41.824,
+    "e": 41.984,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "text",
+  "start": 1281,
+  "frames": 217,
+  "shots": [
+   {
+    "start": 1281,
+    "frames": 71,
+    "queries": [
+     "shopping cart screen"
+    ],
+    "punch": 37,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/shopping-cart-screen/4398957.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 133.8,
+    "query": "shopping cart screen",
+    "credit": {
+     "author": "Peggy Anke",
+     "url": "https://www.pexels.com/video/envelopes-on-a-shopping-cart-4398957/"
+    },
+    "fit": 9,
+    "why": "First-person view of a grocery cart",
+    "judged": "vision"
+   },
+   {
+    "start": 1352,
+    "frames": 29,
+    "queries": [
+     "online shopping laptop"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/online-shopping-laptop/5586006.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 116.0,
+    "query": "online shopping laptop",
+    "credit": {
+     "author": "Polina Tankilevitch",
+     "url": "https://www.pexels.com/video/person-browsing-on-laptop-5586006/"
+    },
+    "fit": 9,
+    "why": "Laptop displays online shopping products",
+    "judged": "vision"
+   },
+   {
+    "start": 1381,
+    "frames": 74,
+    "queries": [
+     "product price screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/product-price-screen/29576552.mp4",
+    "in": 7.4,
+    "speed": 1.0,
+    "luma": 166.6,
+    "query": "product price screen",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/close-up-of-gas-pump-display-increasing-prices-29576552/"
+    },
+    "fit": 4,
+    "why": "Digital fuel meter readouts",
+    "judged": "vision"
+   },
+   {
+    "start": 1455,
+    "frames": 43,
+    "queries": [
+     "product comparison laptop"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/product-comparison-laptop/35761694.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 88.0,
+    "query": "product comparison laptop",
+    "credit": {
+     "author": "Ryan Fatalla",
+     "url": "https://www.pexels.com/video/person-browsing-camera-lenses-on-laptop-35761694/"
+    },
+    "fit": 9,
+    "why": "Laptop shopping page shows multiple products",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Think",
+    "s": 42.815,
+    "e": 42.908,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 42.908,
+    "e": 43.028,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 43.028,
+    "e": 43.228,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cart:",
+    "s": 43.228,
+    "e": 43.308,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 43.97,
+    "e": 44.088,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "total",
+    "s": 44.088,
+    "e": 44.368,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "can",
+    "s": 44.368,
+    "e": 44.588,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "rise",
+    "s": 44.588,
+    "e": 44.848,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "if",
+    "s": 44.848,
+    "e": 45.048,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 45.048,
+    "e": 45.168,
+    "timing": "transcribed"
+   },
+   {
+    "text": "add",
+    "s": 45.168,
+    "e": 45.348,
+    "timing": "transcribed"
+   },
+   {
+    "text": "items,",
+    "s": 45.348,
+    "e": 45.708,
+    "timing": "transcribed"
+   },
+   {
+    "text": "if",
+    "s": 46.048,
+    "e": 46.148,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 46.148,
+    "e": 46.308,
+    "timing": "transcribed"
+   },
+   {
+    "text": "same",
+    "s": 46.308,
+    "e": 46.488,
+    "timing": "transcribed"
+   },
+   {
+    "text": "items",
+    "s": 46.488,
+    "e": 46.808,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cost",
+    "s": 46.808,
+    "e": 47.028,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more,",
+    "s": 47.028,
+    "e": 47.388,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 47.883,
+    "e": 47.988,
+    "timing": "estimated"
+   },
+   {
+    "text": "if",
+    "s": 47.988,
+    "e": 48.108,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 48.108,
+    "e": 48.268,
+    "timing": "transcribed"
+   },
+   {
+    "text": "choose",
+    "s": 48.268,
+    "e": 48.428,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 48.428,
+    "e": 48.588,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pricier",
+    "s": 48.588,
+    "e": 48.968,
+    "timing": "transcribed"
+   },
+   {
+    "text": "model.",
+    "s": 48.968,
+    "e": 49.228,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "graphic",
+  "start": 1498,
+  "frames": 125,
+  "shots": [
+   {
+    "start": 1498,
+    "frames": 125,
+    "queries": null,
+    "punch": 67,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Salesforce",
+    "s": 50.035,
+    "e": 50.448,
+    "timing": "transcribed"
+   },
+   {
+    "text": "counted",
+    "s": 50.448,
+    "e": 50.808,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 50.808,
+    "e": 51.068,
+    "timing": "transcribed"
+   },
+   {
+    "text": "five",
+    "s": 51.068,
+    "e": 51.388,
+    "timing": "transcribed"
+   },
+   {
+    "text": "percent",
+    "s": 51.388,
+    "e": 51.708,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 51.708,
+    "e": 51.928,
+    "timing": "transcribed"
+   },
+   {
+    "text": "U.S.",
+    "s": 51.928,
+    "e": 52.188,
+    "timing": "estimated"
+   },
+   {
+    "text": "online",
+    "s": 52.188,
+    "e": 52.548,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "orders",
+    "s": 52.548,
+    "e": 52.848,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "than",
+    "s": 52.848,
+    "e": 53.088,
+    "timing": "transcribed"
+   },
+   {
+    "text": "last",
+    "s": 53.088,
+    "e": 53.328,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year.",
+    "s": 53.328,
+    "e": 53.548,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "text",
+  "start": 1623,
+  "frames": 387,
+  "shots": [
+   {
+    "start": 1623,
+    "frames": 79,
+    "queries": [
+     "online orders screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/online-orders-screen/6994619.mp4",
+    "in": 8.9,
+    "speed": 1.0,
+    "luma": 105.6,
+    "query": "online orders screen",
+    "credit": {
+     "author": "Kindel Media",
+     "url": "https://www.pexels.com/video/family-browsing-the-internet-6994619/"
+    },
+    "fit": 8,
+    "why": "Laptop displays an online product catalog",
+    "judged": "vision"
+   },
+   {
+    "start": 1702,
+    "frames": 55,
+    "queries": [
+     "transaction data screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/transaction-data-screen/5849647.mp4",
+    "in": 8.4,
+    "speed": 1.0,
+    "luma": 169.5,
+    "query": "transaction data screen",
+    "credit": {
+     "author": "Monstera Production",
+     "url": "https://www.pexels.com/video/illustration-of-transaction-5849647/"
+    },
+    "fit": 8,
+    "why": "Graphic explicitly labeled transaction",
+    "judged": "vision"
+   },
+   {
+    "start": 1757,
+    "frames": 107,
+    "queries": [
+     "packing multiple products"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/packing-multiple-products/9594583.mp4",
+    "in": 5.4,
+    "speed": 1.0,
+    "luma": 173.0,
+    "query": "packing multiple products",
+    "credit": {
+     "author": "Ron Lach",
+     "url": "https://www.pexels.com/video/two-hands-holding-a-box-with-a-paper-towel-and-a-hand-9594583/"
+    },
+    "fit": 9,
+    "why": "Several bottles are packed together in one box",
+    "judged": "vision"
+   },
+   {
+    "start": 1864,
+    "frames": 52,
+    "queries": [
+     "shopping cart screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/shopping-cart-screen/8799885.mp4",
+    "in": 1.65,
+    "speed": 1.0,
+    "luma": 130.3,
+    "query": "shopping cart screen",
+    "credit": {
+     "author": "Gayan Prakash",
+     "url": "https://www.pexels.com/video/time-lapse-video-of-a-person-doing-grocery-8799885/"
+    },
+    "fit": 7,
+    "why": "Cart filled with groceries in store",
+    "judged": "vision"
+   },
+   {
+    "start": 1916,
+    "frames": 52,
+    "queries": [
+     "product price screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/product-price-screen/5662333.mp4",
+    "in": 3.15,
+    "speed": 1.0,
+    "luma": 124.5,
+    "query": "product price screen",
+    "credit": {
+     "author": "kaboompics",
+     "url": "https://www.pexels.com/video/buying-a-laptop-on-black-friday-5662333/"
+    },
+    "fit": 6,
+    "why": "Laptop beside shopping cart",
+    "judged": "vision"
+   },
+   {
+    "start": 1968,
+    "frames": 42,
+    "queries": [
+     "online sale laptop"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/online-sale-laptop/6994866.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 92.2,
+    "query": "online sale laptop",
+    "credit": {
+     "author": "Kindel Media",
+     "url": "https://www.pexels.com/video/woman-buying-online-6994866/"
+    },
+    "fit": 8,
+    "why": "Woman browsing products on laptop",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "But",
+    "s": 54.192,
+    "e": 54.237,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 54.237,
+    "e": 54.417,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can't",
+    "s": 54.417,
+    "e": 54.717,
+    "timing": "transcribed"
+   },
+   {
+    "text": "explain",
+    "s": 54.717,
+    "e": 55.037,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Adobe's",
+    "s": 55.037,
+    "e": 55.537,
+    "timing": "transcribed"
+   },
+   {
+    "text": "spending",
+    "s": 55.537,
+    "e": 55.757,
+    "timing": "transcribed"
+   },
+   {
+    "text": "increase:",
+    "s": 55.757,
+    "e": 56.197,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 56.817,
+    "e": 56.877,
+    "timing": "transcribed"
+   },
+   {
+    "text": "companies",
+    "s": 56.877,
+    "e": 57.117,
+    "timing": "transcribed"
+   },
+   {
+    "text": "use",
+    "s": 57.117,
+    "e": 57.417,
+    "timing": "transcribed"
+   },
+   {
+    "text": "different",
+    "s": 57.417,
+    "e": 57.757,
+    "timing": "transcribed"
+   },
+   {
+    "text": "data,",
+    "s": 57.757,
+    "e": 58.057,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 58.577,
+    "e": 58.677,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 58.677,
+    "e": 58.857,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "order",
+    "s": 58.857,
+    "e": 59.137,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "can",
+    "s": 59.137,
+    "e": 59.397,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "contain",
+    "s": 59.397,
+    "e": 59.737,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "several",
+    "s": 59.737,
+    "e": 60.077,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "items.",
+    "s": 60.077,
+    "e": 60.517,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "So",
+    "s": 61.073,
+    "e": 61.177,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 61.177,
+    "e": 61.297,
+    "timing": "transcribed"
+   },
+   {
+    "text": "record",
+    "s": 61.297,
+    "e": 61.517,
+    "timing": "transcribed"
+   },
+   {
+    "text": "doesn't",
+    "s": 61.517,
+    "e": 61.937,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "prove",
+    "s": 61.937,
+    "e": 62.217,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "shoppers",
+    "s": 62.217,
+    "e": 62.557,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bought",
+    "s": 62.557,
+    "e": 62.857,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 62.857,
+    "e": 63.077,
+    "timing": "transcribed"
+   },
+   {
+    "text": "items,",
+    "s": 63.077,
+    "e": 63.497,
+    "timing": "transcribed"
+   },
+   {
+    "text": "paid",
+    "s": 63.963,
+    "e": 64.11699999999999,
+    "timing": "estimated"
+   },
+   {
+    "text": "more",
+    "s": 64.11699999999999,
+    "e": 64.377,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 64.377,
+    "e": 64.537,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 64.537,
+    "e": 64.657,
+    "timing": "transcribed"
+   },
+   {
+    "text": "same",
+    "s": 64.657,
+    "e": 64.817,
+    "timing": "transcribed"
+   },
+   {
+    "text": "goods,",
+    "s": 64.817,
+    "e": 65.197,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 65.357,
+    "e": 65.517,
+    "timing": "transcribed"
+   },
+   {
+    "text": "got",
+    "s": 65.517,
+    "e": 65.697,
+    "timing": "transcribed"
+   },
+   {
+    "text": "better",
+    "s": 65.697,
+    "e": 65.917,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deals.",
+    "s": 65.917,
+    "e": 66.177,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 8,
+  "kind": "stat",
+  "start": 2010,
+  "frames": 340,
+  "shots": [
+   {
+    "start": 2010,
+    "frames": 125,
+    "queries": [
+     "online shopping laptop"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/online-shopping-laptop/5586010.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 120.6,
+    "query": "online shopping laptop",
+    "credit": {
+     "author": "Polina Tankilevitch",
+     "url": "https://www.pexels.com/video/person-browsing-clothes-on-laptop-5586010/"
+    },
+    "fit": 9,
+    "why": "Laptop displays clothing shopping site",
+    "judged": "vision"
+   },
+   {
+    "start": 2135,
+    "frames": 55,
+    "queries": [
+     "online checkout screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/online-checkout-screen/6994764.mp4",
+    "in": 4.4,
+    "speed": 1.0,
+    "luma": 100.6,
+    "query": "online checkout screen",
+    "credit": {
+     "author": "Kindel Media",
+     "url": "https://www.pexels.com/video/buying-online-6994764/"
+    },
+    "fit": 9,
+    "why": "Credit card used beside shopping tablet",
+    "judged": "vision"
+   },
+   {
+    "start": 2190,
+    "frames": 78,
+    "queries": [
+     "shopping phone"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/shopping-phone/7568746.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 123.6,
+    "query": "shopping phone",
+    "credit": {
+     "author": "Ivan S",
+     "url": "https://www.pexels.com/video/person-browsing-on-his-smartphone-7568746/"
+    },
+    "fit": 8,
+    "why": "Phone displays an online shopping page",
+    "judged": "vision"
+   },
+   {
+    "start": 2268,
+    "frames": 82,
+    "queries": [
+     "checkout screen laptop"
+    ],
+    "punch": 22,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/checkout-screen-laptop/6279148.mp4",
+    "in": 12.15,
+    "speed": 1.0,
+    "luma": 87.2,
+    "query": "checkout screen laptop",
+    "credit": {
+     "author": "Artem Podrez",
+     "url": "https://www.pexels.com/video/woman-typing-credit-card-number-on-laptop-6279148/"
+    },
+    "fit": 9,
+    "why": "Laptop displays a checkout form",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Adobe",
+    "s": 67.091,
+    "e": 67.319,
+    "timing": "transcribed"
+   },
+   {
+    "text": "forecasts",
+    "s": 67.319,
+    "e": 67.819,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifteen",
+    "s": 67.819,
+    "e": 68.152,
+    "timing": "estimated"
+   },
+   {
+    "text": "point",
+    "s": 68.152,
+    "e": 68.39,
+    "timing": "estimated"
+   },
+   {
+    "text": "one",
+    "s": 68.39,
+    "e": 68.533,
+    "timing": "estimated"
+   },
+   {
+    "text": "billion",
+    "s": 68.533,
+    "e": 68.866,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollars",
+    "s": 68.866,
+    "e": 69.199,
+    "timing": "estimated"
+   },
+   {
+    "text": "in",
+    "s": 69.199,
+    "e": 69.879,
+    "timing": "transcribed"
+   },
+   {
+    "text": "U.S.",
+    "s": 70.079,
+    "e": 70.259,
+    "timing": "transcribed"
+   },
+   {
+    "text": "online",
+    "s": 70.339,
+    "e": 70.559,
+    "timing": "transcribed"
+   },
+   {
+    "text": "spending",
+    "s": 70.559,
+    "e": 70.959,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 70.959,
+    "e": 71.279,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cyber",
+    "s": 71.279,
+    "e": 71.499,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Monday.",
+    "s": 71.499,
+    "e": 71.779,
+    "timing": "transcribed"
+   },
+   {
+    "text": "That",
+    "s": 72.634,
+    "e": 72.759,
+    "timing": "estimated"
+   },
+   {
+    "text": "would",
+    "s": 72.759,
+    "e": 72.919,
+    "timing": "transcribed"
+   },
+   {
+    "text": "beat",
+    "s": 72.919,
+    "e": 73.099,
+    "timing": "transcribed"
+   },
+   {
+    "text": "last",
+    "s": 73.099,
+    "e": 73.399,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year's",
+    "s": 73.399,
+    "e": 73.699,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fourteen",
+    "s": 73.699,
+    "e": 74.07,
+    "timing": "estimated"
+   },
+   {
+    "text": "point",
+    "s": 74.07,
+    "e": 74.302,
+    "timing": "estimated"
+   },
+   {
+    "text": "two",
+    "s": 74.302,
+    "e": 74.442,
+    "timing": "estimated"
+   },
+   {
+    "text": "five",
+    "s": 74.442,
+    "e": 74.627,
+    "timing": "estimated"
+   },
+   {
+    "text": "billion,",
+    "s": 74.627,
+    "e": 74.999,
+    "timing": "estimated"
+   },
+   {
+    "text": "but",
+    "s": 75.704,
+    "e": 75.779,
+    "timing": "estimated"
+   },
+   {
+    "text": "we",
+    "s": 75.779,
+    "e": 75.919,
+    "timing": "transcribed"
+   },
+   {
+    "text": "won't",
+    "s": 75.919,
+    "e": 76.099,
+    "timing": "transcribed"
+   },
+   {
+    "text": "know",
+    "s": 76.099,
+    "e": 76.359,
+    "timing": "transcribed"
+   },
+   {
+    "text": "until",
+    "s": 76.359,
+    "e": 76.639,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "the",
+    "s": 76.639,
+    "e": 76.779,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "day's",
+    "s": 76.779,
+    "e": 77.019,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "total",
+    "s": 77.019,
+    "e": 77.179,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "is",
+    "s": 77.179,
+    "e": 77.379,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "in.",
+    "s": 77.379,
+    "e": 77.579,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 9,
+  "kind": "end",
+  "start": 2350,
+  "frames": 363,
+  "shots": [
+   {
+    "start": 2350,
+    "frames": 79,
+    "queries": [
+     "checkout screen laptop"
+    ],
+    "punch": 71,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/checkout-screen-laptop/6862471.mp4",
+    "in": 17.65,
+    "speed": 1.0,
+    "luma": 107.4,
+    "query": "checkout screen laptop",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/person-searching-for-flight-online-6862471/"
+    },
+    "fit": 8,
+    "why": "Laptop displays a checkout form",
+    "judged": "vision"
+   },
+   {
+    "start": 2429,
+    "frames": 83,
+    "queries": [
+     "product price screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/product-price-screen/37640612.mp4",
+    "in": 2.65,
+    "speed": 1.0,
+    "luma": 60.1,
+    "query": "product price screen",
+    "credit": {
+     "author": "Jakub Zerdzicki",
+     "url": "https://www.pexels.com/video/digital-trading-analysis-on-tablet-37640612/"
+    },
+    "fit": 1,
+    "why": "Tablet shows charts, not product prices",
+    "judged": "vision"
+   },
+   {
+    "start": 2512,
+    "frames": 40,
+    "queries": [
+     "online sale price"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/online-sale-price/6114641.mp4",
+    "in": 11.4,
+    "speed": 1.0,
+    "luma": 130.2,
+    "query": "online sale price",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/sale-signs-flatlay-6114641/"
+    },
+    "fit": 6,
+    "why": "Black Friday promotional signs and discounts",
+    "judged": "vision"
+   },
+   {
+    "start": 2552,
+    "frames": 161,
+    "queries": [
+     "shopping phone"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/shopping-phone/6565725.mp4",
+    "in": 1.65,
+    "speed": 1.0,
+    "luma": 124.1,
+    "query": "shopping phone",
+    "credit": {
+     "author": "Tim Douglas",
+     "url": "https://www.pexels.com/video/woman-holding-shopping-bags-typing-on-phone-6565725/"
+    },
+    "fit": null,
+    "why": null,
+    "judged": "title"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "For",
+    "s": 78.442,
+    "e": 78.519,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 78.519,
+    "e": 78.699,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deal,",
+    "s": 78.699,
+    "e": 78.939,
+    "timing": "transcribed"
+   },
+   {
+    "text": "compare",
+    "s": 79.462,
+    "e": 79.699,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 79.699,
+    "e": 79.899,
+    "timing": "transcribed"
+   },
+   {
+    "text": "checkout",
+    "s": 79.899,
+    "e": 80.159,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price",
+    "s": 80.159,
+    "e": 80.479,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 80.479,
+    "e": 80.739,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 80.739,
+    "e": 80.899,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "the",
+    "s": 80.899,
+    "e": 81.059,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "same",
+    "s": 81.059,
+    "e": 81.299,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "item",
+    "s": 81.299,
+    "e": 81.559,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "normally",
+    "s": 81.559,
+    "e": 81.959,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "sells",
+    "s": 81.959,
+    "e": 82.219,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "for,",
+    "s": 82.219,
+    "e": 82.559,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "not",
+    "s": 83.039,
+    "e": 83.179,
+    "timing": "estimated"
+   },
+   {
+    "text": "just",
+    "s": 83.179,
+    "e": 83.419,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 83.419,
+    "e": 83.599,
+    "timing": "transcribed"
+   },
+   {
+    "text": "crossed-out",
+    "s": 83.839,
+    "e": 84.059,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price.",
+    "s": 84.059,
+    "e": 84.359,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Which",
+    "s": 85.155,
+    "e": 85.299,
+    "timing": "estimated"
+   },
+   {
+    "text": "Cyber",
+    "s": 85.299,
+    "e": 85.559,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Monday",
+    "s": 85.559,
+    "e": 85.839,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deal",
+    "s": 85.839,
+    "e": 86.119,
+    "timing": "transcribed"
+   },
+   {
+    "text": "looked",
+    "s": 86.119,
+    "e": 86.399,
+    "timing": "transcribed"
+   },
+   {
+    "text": "different",
+    "s": 86.399,
+    "e": 86.759,
+    "timing": "transcribed"
+   },
+   {
+    "text": "when",
+    "s": 86.759,
+    "e": 86.979,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 86.979,
+    "e": 87.119,
+    "timing": "transcribed"
+   },
+   {
+    "text": "checked",
+    "s": 87.119,
+    "e": 87.319,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 87.319,
+    "e": 87.479,
+    "timing": "transcribed"
+   },
+   {
+    "text": "usual",
+    "s": 87.479,
+    "e": 87.739,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price?",
+    "s": 87.739,
+    "e": 88.059,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]

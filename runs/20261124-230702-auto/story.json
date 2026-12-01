@@ -1,0 +1,194 @@
+{
+  "title": "Inside Microsoft\u2019s 'Code Red'",
+  "description": "Microsoft reportedly declared an internal 'Code Red' after a historic Microsoft 365 outage. What does that actually mean\u2014and who else should worry? Sources: Reuters; The Next Web; Finimize; TradingView; Coinpaper. #Microsoft #Outage #Cloud #M365 #TechNews #Business #Cyber",
+  "loop": true,
+  "generated": {
+    "topic": "microsoft code red",
+    "reason": "Exclusive Reuters report and wide tech-business coverage make for a clear, timely explainer.",
+    "at": "2026-11-24T22:58:19"
+  },
+  "narration": {
+    "provider": "openai",
+    "model": "gpt-4o-mini-tts",
+    "voice": "cedar",
+    "instructions": "Restrained investigative documentary tone. Even pace. Crisp emphasis on \u201cCode Red\u201d and \u201chighest priority.\u201d Brief pauses at ellipses.",
+    "max_pause": 0.45
+  },
+  "music": {
+    "id": 529381,
+    "gain_db": -13,
+    "start": 0,
+    "end_at": null,
+    "loop": false,
+    "fade_out": 2.2,
+    "drop_at_turn": true,
+    "note": "Unpretentious Reveal (no drums), Drakensson (CC0): restrained electronic technology bed"
+  },
+  "sound": {
+    "roles": {
+      "whoosh": [
+        {
+          "id": 683096,
+          "gain_db": -11
+        },
+        {
+          "id": 60013,
+          "gain_db": -13
+        }
+      ],
+      "hit": [
+        {
+          "id": 701308,
+          "gain_db": -14
+        },
+        {
+          "id": 648534,
+          "gain_db": -16
+        }
+      ],
+      "riser": [
+        {
+          "id": 110218,
+          "gain_db": -11
+        }
+      ],
+      "drop": [
+        {
+          "id": 59540,
+          "gain_db": -9
+        }
+      ]
+    },
+    "by_kind": {
+      "title": "whoosh",
+      "headline": "whoosh"
+    },
+    "ambience_gain_db": -24
+  },
+  "beats": [
+    {
+      "kind": "hook",
+      "vo": "They hit the panic button... but not in public.",
+      "text": "They hit the panic button",
+      "kicker": "Cloud shock",
+      "queries": [
+        "server room alarm",
+        "dark office night",
+        "red warning screen"
+      ],
+      "emphasis": []
+    },
+    {
+      "kind": "title",
+      "vo": "Inside Big Tech\u2019s emergency mode. Here\u2019s what that means.",
+      "text": "Inside Microsoft\u2019s \u201cCode Red\u201d",
+      "kicker": "Explainer",
+      "queries": [
+        "corporate headquarters exterior",
+        "cloud diagram animation",
+        "typing hands closeup"
+      ],
+      "emphasis": []
+    },
+    {
+      "kind": "headline",
+      "vo": "Reuters reports Microsoft declared \u201cCode Red\u201d after a historic outage... internal memos show a company-wide scramble.",
+      "text": "Microsoft declared 'Code Red' after outage",
+      "kicker": "Report",
+      "source": "Reuters",
+      "date": "Nov 24, 2026",
+      "highlight": "Code Red",
+      "highlight_cue": "Code Red",
+      "queries": [
+        "newsroom monitors",
+        "server outage global map",
+        "email error screen"
+      ],
+      "emphasis": [
+        "Code Red"
+      ]
+    },
+    {
+      "kind": "stat",
+      "vo": "Finimize says the Microsoft three sixty five outage lasted twenty four hours.",
+      "text": "Day-long disruption",
+      "kicker": "Timeline",
+      "value": "24h",
+      "value_cue": "twenty four hours",
+      "label": "Outage length",
+      "source": "Finimize",
+      "queries": [
+        "clock time lapse",
+        "office workers waiting",
+        "cloud servers"
+      ],
+      "emphasis": []
+    },
+    {
+      "kind": "headline",
+      "vo": "The Next Web says \u201cCode Red\u201d means this is the highest priority work across teams.",
+      "text": "\u2018Code Red\u2019 = top-priority work",
+      "kicker": "Meaning",
+      "source": "The Next Web",
+      "date": "Nov 24, 2026",
+      "highlight": "highest priority",
+      "highlight_cue": "highest priority",
+      "queries": [
+        "team standup meeting",
+        "engineers at computers",
+        "project management board"
+      ],
+      "emphasis": [
+        "highest priority"
+      ]
+    },
+    {
+      "kind": "headline",
+      "vo": "But TradingView argues the alarm reaches beyond Redmond... it exposes crypto\u2019s own cloud problem.",
+      "text": "Alarm ripples beyond Big Tech",
+      "kicker": "Turn",
+      "source": "TradingView",
+      "date": "Nov 24, 2026",
+      "highlight": "crypto\u2019s own cloud problem",
+      "highlight_cue": "crypto\u2019s own cloud problem",
+      "turn": true,
+      "queries": [
+        "crypto price chart red",
+        "server racks close",
+        "developers discussing"
+      ],
+      "emphasis": []
+    },
+    {
+      "kind": "stat",
+      "vo": "Coinpaper notes the stock fell seven percent in a month after the disruption.",
+      "text": "Market reaction",
+      "kicker": "Impact",
+      "value": "-7%",
+      "value_cue": "seven percent",
+      "label": "One-month move",
+      "source": "Coinpaper",
+      "queries": [
+        "stock market red chart",
+        "traders concerned",
+        "city skyline dusk"
+      ],
+      "emphasis": []
+    },
+    {
+      "kind": "end",
+      "vo": "Is a day-long outage the price of cloud convenience\u2014or a warning shot for everyone online? Tell me below.",
+      "text": "Warning shot... or normal risk?",
+      "kicker": "Big picture",
+      "cta": "What do you think? Comment below.",
+      "cta_cue": "Tell me below",
+      "queries": [
+        "clouds over city timelapse",
+        "data center corridor",
+        "person on laptop at night"
+      ],
+      "emphasis": [],
+      "pause_before": 0.8
+    }
+  ]
+}

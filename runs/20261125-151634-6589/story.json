@@ -1,0 +1,1532 @@
+{
+  "title": "Black Friday: Price Cap or Big Discount?",
+  "description": "A spending cap and a discount percentage tell you different things. Sources: CNET and WIRED. #BlackFriday #Shopping #Deals #Budget",
+  "loop": true,
+  "flexible_cues": true,
+  "generated": {
+    "run_id": "20261125-151634-6589",
+    "playbook_version": 1,
+    "playbook_slot": "champion",
+    "topic": "Black Friday deals under $50",
+    "archetype": "explainer",
+    "angle": "Put \u201cunder $50\u201d next to \u201cup to 57% off\u201d to show why a spending cap is a better starting point than the biggest discount in a Black Friday roundup.",
+    "at": "2026-11-25T15:18:48"
+  },
+  "narration": {
+    "voice": "cedar",
+    "instructions": "Character: A savvy shopping guide talking one-to-one with a curious viewer.\nAffect: Engaged and thoughtful, never salesy.\nTone: Clear, conversational and quietly skeptical of big discount claims.\nPacing: Around 150 words per minute; move briskly through the setup, then slow slightly for the distinction at the turn.\nEmotional arc: Open with curiosity, sharpen into a useful distinction, and end with an inviting question.\nEmphasis: Stress the contrast between the price cap and the maximum discount without suggesting the lists cover the same products.\nBreath and pauses: Take a short breath between the two sources, pause before the question and let the maximum-discount clarification land.",
+    "max_pause": 0.6
+  },
+  "music": {
+    "query": "minimal electronic documentary",
+    "gain_db": -18.0,
+    "start": 0,
+    "end_at": null,
+    "loop": false,
+    "fade_out": 2.2,
+    "drop_at_turn": true
+  },
+  "sound": {
+    "roles": {
+      "whoosh": [
+        {
+          "query": "soft transition",
+          "gain_db": -12
+        }
+      ],
+      "hit": [
+        {
+          "query": "subtle pulse",
+          "gain_db": -14
+        }
+      ],
+      "riser": [
+        {
+          "query": "soft tension",
+          "gain_db": -12
+        }
+      ],
+      "drop": [
+        {
+          "query": "muted bass",
+          "gain_db": -10
+        }
+      ]
+    },
+    "by_kind": {
+      "title": "whoosh"
+    },
+    "ambience_gain_db": -24
+  },
+  "beats": [
+    {
+      "kind": "hook",
+      "vo": "CNET says under fifty dollars. WIRED says headphones up to fifty seven percent off. Which tells you what you can afford?",
+      "text": "CNET: under $50 | WIRED headphones: up to 57% off",
+      "kicker": "Separate roundups",
+      "queries": [
+        "bright headphones and price tags on colorful background",
+        "headphones on bright table close up",
+        "person checking prices on phone",
+        "online shopping phone"
+      ],
+      "emphasis": [
+        "what you can afford"
+      ],
+      "shots": [
+        {
+          "query": "bright headphones and price tags on colorful background"
+        },
+        {
+          "query": "headphones on bright table close up",
+          "at": "WIRED"
+        },
+        {
+          "query": "person checking prices on phone",
+          "at": "Which tells you"
+        }
+      ],
+      "captions": false,
+      "ambience": {
+        "query": "soft retail store ambience"
+      },
+      "delivery": {
+        "emotion": "Curious challenge",
+        "pace": "conversational",
+        "stress": [
+          "under",
+          "afford"
+        ],
+        "note": "Give each source its own space, then ask the question directly."
+      }
+    },
+    {
+      "kind": "title",
+      "vo": "Black Friday: price cap or big discount?",
+      "text": "Black Friday: Price Cap or Big Discount?",
+      "kicker": "Sale season",
+      "queries": [
+        "bright shopping sale signs in store",
+        "hand holding price tag close up",
+        "shopping sale signs",
+        "person scrolling phone"
+      ],
+      "emphasis": [],
+      "shots": [
+        {
+          "query": "bright shopping sale signs in store"
+        },
+        {
+          "query": "hand holding price tag close up",
+          "at": "price cap"
+        }
+      ],
+      "captions": false,
+      "delivery": {
+        "emotion": "Inviting curiosity",
+        "pace": "brisk",
+        "stress": [
+          "cap",
+          "discount"
+        ],
+        "note": "Frame it as a choice, not a headline announcement."
+      }
+    },
+    {
+      "kind": "text",
+      "vo": "Start with a spending cap. Think of it as a filter: anything above it stays out.",
+      "text": "Set your spending limit first",
+      "kicker": "The mechanism",
+      "queries": [
+        "person writing budget in notebook at bright desk",
+        "calculator and shopping list on white table",
+        "person writing budget",
+        "calculator notebook"
+      ],
+      "emphasis": [
+        "spending cap"
+      ],
+      "shots": [
+        {
+          "query": "person writing budget in notebook at bright desk"
+        },
+        {
+          "query": "calculator and shopping list on white table",
+          "at": "filter"
+        }
+      ],
+      "captions": true,
+      "ambience": {
+        "query": "quiet desk room tone"
+      },
+      "delivery": {
+        "emotion": "Practical reassurance",
+        "pace": "conversational",
+        "stress": [
+          "cap",
+          "filter"
+        ],
+        "note": "Sound as if offering a simple tip to a friend."
+      }
+    },
+    {
+      "kind": "stat",
+      "vo": "CNET's roundup is organized around deals under fifty dollars. That's a price limit, not a discount claim.",
+      "kicker": "Price limit",
+      "value": "Under $50",
+      "value_cue": "under fifty dollars",
+      "label": "CNET's deal roundup",
+      "source": "CNET",
+      "queries": [
+        "person browsing shopping website on laptop in bright room",
+        "hand checking price tag close up",
+        "shopping on laptop",
+        "person checking price tag"
+      ],
+      "emphasis": [
+        "price limit"
+      ],
+      "shots": [
+        {
+          "query": "person browsing shopping website on laptop in bright room"
+        },
+        {
+          "query": "hand checking price tag close up",
+          "at": "under fifty dollars"
+        }
+      ],
+      "captions": true,
+      "ambience": {
+        "query": "soft indoor room tone"
+      },
+      "delivery": {
+        "emotion": "Calm clarity",
+        "pace": "measured",
+        "stress": [
+          "limit",
+          "not"
+        ],
+        "note": "Let the distinction land without overplaying it."
+      }
+    },
+    {
+      "kind": "stat",
+      "vo": "But WIRED's headphone roundup advertises up to fifty seven percent off. That's a maximum, not every deal.",
+      "kicker": "Discount claim",
+      "value": "Up to 57% off",
+      "value_cue": "up to fifty seven percent off",
+      "label": "WIRED's headphone deals",
+      "source": "WIRED",
+      "turn": true,
+      "queries": [
+        "headphones on bright table close up",
+        "discount price tags in brightly lit store",
+        "headphones on table",
+        "online shopping laptop"
+      ],
+      "emphasis": [
+        "a maximum"
+      ],
+      "shots": [
+        {
+          "query": "headphones on bright table close up"
+        },
+        {
+          "query": "discount price tags in brightly lit store",
+          "at": "up to fifty seven percent off"
+        }
+      ],
+      "captions": true,
+      "pause_before": 0.6,
+      "ambience": {
+        "query": "soft retail store ambience"
+      },
+      "delivery": {
+        "emotion": "Cautious skepticism",
+        "pace": "measured",
+        "stress": [
+          "maximum",
+          "every"
+        ],
+        "note": "Cool the delivery and hold briefly before the clarification."
+      }
+    },
+    {
+      "kind": "text",
+      "vo": "A percentage describes the reduction, not the final price. And these are separate lists, not necessarily the same products.",
+      "text": "Discount isn't the final price",
+      "kicker": "The difference",
+      "queries": [
+        "calculator and price tags on white table",
+        "person comparing shopping lists on paper",
+        "person comparing prices",
+        "calculator shopping"
+      ],
+      "emphasis": [
+        "not the final price"
+      ],
+      "shots": [
+        {
+          "query": "calculator and price tags on white table"
+        },
+        {
+          "query": "person comparing shopping lists on paper",
+          "at": "separate lists"
+        }
+      ],
+      "captions": true,
+      "ambience": {
+        "query": "quiet desk room tone"
+      },
+      "delivery": {
+        "emotion": "Helpful precision",
+        "pace": "conversational",
+        "stress": [
+          "final",
+          "separate"
+        ],
+        "note": "Make the two corrections distinct and matter-of-fact."
+      }
+    },
+    {
+      "kind": "end",
+      "vo": "So compare final prices on things you already wanted. What would you buy this Black Friday, and what's your price cap? Tell me below",
+      "text": "Name the item and your price cap",
+      "kicker": "Your next shop",
+      "cta": "What do you think? Comment below.",
+      "cta_cue": "Tell me below",
+      "queries": [
+        "person comparing prices on phone in bright room",
+        "hand writing shopping list in notebook",
+        "person shopping on phone",
+        "writing shopping list"
+      ],
+      "emphasis": [
+        "things you already wanted"
+      ],
+      "pause_before": 0.6,
+      "shots": [
+        {
+          "query": "person comparing prices on phone in bright room"
+        },
+        {
+          "query": "hand writing shopping list in notebook",
+          "at": "What would you buy"
+        }
+      ],
+      "captions": false,
+      "ambience": {
+        "query": "soft indoor room tone"
+      },
+      "delivery": {
+        "emotion": "Warm invitation",
+        "pace": "conversational",
+        "stress": [
+          "wanted",
+          "cap"
+        ],
+        "note": "Lift into the question and make the final invitation personal."
+      }
+    }
+  ],
+  "layers": {
+    "narrative": {
+      "acts": {
+        "hook": {
+          "name": "hook",
+          "start_beat_index": 0,
+          "end_beat_index": 0,
+          "duration_target_s": 2.5,
+          "emotional_intensity": 0.9,
+          "pacing_bpm": 60,
+          "cuts_per_second": 1.0,
+          "tone": "shocking",
+          "context": "Beats 0-0"
+        },
+        "setup": {
+          "name": "setup",
+          "start_beat_index": 1,
+          "end_beat_index": 1,
+          "duration_target_s": 3.5,
+          "emotional_intensity": 0.5,
+          "pacing_bpm": 80,
+          "cuts_per_second": 1.2,
+          "tone": "curious",
+          "context": "Beats 1-1"
+        },
+        "conflict": {
+          "name": "conflict",
+          "start_beat_index": 2,
+          "end_beat_index": 4,
+          "duration_target_s": 8.0,
+          "emotional_intensity": 0.8,
+          "pacing_bpm": 120,
+          "cuts_per_second": 1.8,
+          "tone": "urgent",
+          "context": "Beats 2-4"
+        },
+        "peak": {
+          "name": "peak",
+          "start_beat_index": 5,
+          "end_beat_index": 5,
+          "duration_target_s": 2.0,
+          "emotional_intensity": 1.0,
+          "pacing_bpm": 140,
+          "cuts_per_second": 1.0,
+          "tone": "intense",
+          "context": "Beats 5-5"
+        },
+        "cta": {
+          "name": "cta",
+          "start_beat_index": 6,
+          "end_beat_index": 6,
+          "duration_target_s": 2.0,
+          "emotional_intensity": 0.3,
+          "pacing_bpm": 60,
+          "cuts_per_second": 0.5,
+          "tone": "direct",
+          "context": "Beats 6-6"
+        }
+      },
+      "beat_to_act": {
+        "0": "hook",
+        "1": "setup",
+        "2": "conflict",
+        "3": "conflict",
+        "4": "conflict",
+        "5": "peak",
+        "6": "cta"
+      },
+      "total_duration_target_s": 18.0,
+      "emotional_arc": {
+        "hook": 0.9,
+        "setup": 0.5,
+        "conflict": 0.8,
+        "peak": 1.0
+      },
+      "silence_moments": [
+        {
+          "at_second": 2.0,
+          "duration": 0.5,
+          "reason": "hook_landing"
+        },
+        {
+          "at_second": 15.5,
+          "duration": 1.0,
+          "reason": "peak_emphasis"
+        }
+      ]
+    },
+    "visual": {
+      "compositions": [
+        {
+          "beat_index": 0,
+          "shot_type": "establishing",
+          "motion": "push_in_2s",
+          "color_grade": {
+            "saturation": 10,
+            "brightness": 0,
+            "contrast": 1.15
+          },
+          "primary_query": "bright headphones and price tags on colorful background",
+          "secondary_visuals": [],
+          "composition_hierarchy": {
+            "primary": "bright headphones and price tags on colorful background",
+            "secondary": "headphones on bright table close up",
+            "tertiary": "person checking prices on phone"
+          }
+        },
+        {
+          "beat_index": 1,
+          "shot_type": "establishing",
+          "motion": "push_in_2s",
+          "color_grade": {
+            "saturation": 0,
+            "brightness": 0,
+            "contrast": 1.0
+          },
+          "primary_query": "bright shopping sale signs in store",
+          "secondary_visuals": [],
+          "composition_hierarchy": {
+            "primary": "bright shopping sale signs in store",
+            "secondary": "hand holding price tag close up",
+            "tertiary": "shopping sale signs"
+          }
+        },
+        {
+          "beat_index": 2,
+          "shot_type": "cutaway",
+          "motion": "static",
+          "color_grade": {
+            "saturation": -10,
+            "brightness": 0,
+            "contrast": 1.1
+          },
+          "primary_query": "person writing budget in notebook at bright desk",
+          "secondary_visuals": [],
+          "composition_hierarchy": {
+            "primary": "person writing budget in notebook at bright desk",
+            "secondary": "calculator and shopping list on white table",
+            "tertiary": "person writing budget"
+          }
+        },
+        {
+          "beat_index": 3,
+          "shot_type": "motion_graphic",
+          "motion": "animated_reveal",
+          "color_grade": {
+            "saturation": -10,
+            "brightness": 0,
+            "contrast": 1.1
+          },
+          "primary_query": "person browsing shopping website on laptop in bright room",
+          "secondary_visuals": [
+            {
+              "layer_type": "lower_third",
+              "content": "CNET",
+              "tertiary": "",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            },
+            {
+              "layer_type": "data_card",
+              "primary": "Under $50",
+              "secondary": "CNET's deal roundup",
+              "animation": "count_up",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            }
+          ],
+          "composition_hierarchy": {
+            "primary": "person browsing shopping website on laptop in bright room",
+            "secondary": "hand checking price tag close up",
+            "tertiary": "shopping on laptop"
+          }
+        },
+        {
+          "beat_index": 4,
+          "shot_type": "motion_graphic",
+          "motion": "animated_reveal",
+          "color_grade": {
+            "saturation": -10,
+            "brightness": 0,
+            "contrast": 1.1
+          },
+          "primary_query": "headphones on bright table close up",
+          "secondary_visuals": [
+            {
+              "layer_type": "lower_third",
+              "content": "WIRED",
+              "tertiary": "",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            },
+            {
+              "layer_type": "data_card",
+              "primary": "Up to 57% off",
+              "secondary": "WIRED's headphone deals",
+              "animation": "count_up",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            }
+          ],
+          "composition_hierarchy": {
+            "primary": "headphones on bright table close up",
+            "secondary": "discount price tags in brightly lit store",
+            "tertiary": "headphones on table"
+          }
+        },
+        {
+          "beat_index": 5,
+          "shot_type": "cutaway",
+          "motion": "static",
+          "color_grade": {
+            "saturation": 15,
+            "brightness": 5,
+            "contrast": 1.2
+          },
+          "primary_query": "calculator and price tags on white table",
+          "secondary_visuals": [],
+          "composition_hierarchy": {
+            "primary": "calculator and price tags on white table",
+            "secondary": "person comparing shopping lists on paper",
+            "tertiary": "person comparing prices"
+          }
+        },
+        {
+          "beat_index": 6,
+          "shot_type": "insert",
+          "motion": "zoom_in_1s",
+          "color_grade": {
+            "saturation": 0,
+            "brightness": 0,
+            "contrast": 1.0
+          },
+          "primary_query": "person comparing prices on phone in bright room",
+          "secondary_visuals": [],
+          "composition_hierarchy": {
+            "primary": "person comparing prices on phone in bright room",
+            "secondary": "hand writing shopping list in notebook",
+            "tertiary": "person shopping on phone"
+          }
+        }
+      ],
+      "shot_distribution": {
+        "establishing": 2,
+        "cutaway": 2,
+        "motion_graphic": 2,
+        "insert": 1
+      },
+      "rhythm": {
+        "events": [
+          {
+            "at_beat": 0,
+            "at_second": 0.0,
+            "shot_type": "establishing",
+            "duration": 2.5,
+            "motion": "push_in_2s",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.9
+          },
+          {
+            "at_beat": 1,
+            "at_second": 2.5,
+            "shot_type": "establishing",
+            "duration": 2.5,
+            "motion": "push_in_2s",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.5
+          },
+          {
+            "at_beat": 2,
+            "at_second": 5.0,
+            "shot_type": "cutaway",
+            "duration": 1.5,
+            "motion": "static",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.8
+          },
+          {
+            "at_beat": 3,
+            "at_second": 6.5,
+            "shot_type": "motion_graphic",
+            "duration": 1.5,
+            "motion": "animated_reveal",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.8
+          },
+          {
+            "at_beat": 4,
+            "at_second": 8.0,
+            "shot_type": "motion_graphic",
+            "duration": 1.5,
+            "motion": "animated_reveal",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.8
+          },
+          {
+            "at_beat": 5,
+            "at_second": 9.5,
+            "shot_type": "cutaway",
+            "duration": 1.5,
+            "motion": "static",
+            "sub_cuts": 1,
+            "emotional_intensity": 1.0
+          },
+          {
+            "at_beat": 6,
+            "at_second": 11.0,
+            "shot_type": "insert",
+            "duration": 1.5,
+            "motion": "zoom_in_1s",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.3
+          }
+        ],
+        "total_duration": 12.5
+      }
+    },
+    "audio": {
+      "music_stems": {
+        "hook": {
+          "bpm": 60,
+          "instruments": [
+            "strings",
+            "pad"
+          ],
+          "intensity": 0.3,
+          "gain_db": -20,
+          "description": "Sparse, curious"
+        },
+        "setup": {
+          "bpm": 80,
+          "instruments": [
+            "strings",
+            "piano",
+            "pad"
+          ],
+          "intensity": 0.5,
+          "gain_db": -15,
+          "description": "Building tension"
+        },
+        "conflict": {
+          "bpm": 120,
+          "instruments": [
+            "drums",
+            "bass",
+            "strings",
+            "synth"
+          ],
+          "intensity": 0.9,
+          "gain_db": -8,
+          "description": "Intense, driving"
+        },
+        "peak": {
+          "bpm": 140,
+          "instruments": [
+            "drums",
+            "bass",
+            "strings",
+            "brass",
+            "synth"
+          ],
+          "intensity": 1.0,
+          "gain_db": -3,
+          "swell_at_end": true,
+          "description": "Climactic, full"
+        },
+        "cta": {
+          "bpm": 60,
+          "instruments": [
+            "pad"
+          ],
+          "intensity": 0.2,
+          "gain_db": -24,
+          "description": "Minimal, direct"
+        }
+      },
+      "sfx_strategy": {
+        "cues": [
+          {
+            "beat_index": 1,
+            "at_second": 2.4,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          },
+          {
+            "beat_index": 2,
+            "at_second": 4.9,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          },
+          {
+            "beat_index": 3,
+            "at_second": 7.4,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          },
+          {
+            "beat_index": 3,
+            "at_second": 8.0,
+            "type": "impact",
+            "duration_ms": 200,
+            "gain_db": -14,
+            "purpose": "emphasize_stat"
+          },
+          {
+            "beat_index": 3,
+            "at_second": 7.5,
+            "type": "riser",
+            "duration_ms": 1500,
+            "gain_db": -11,
+            "purpose": "tension_build"
+          },
+          {
+            "beat_index": 4,
+            "at_second": 9.9,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          },
+          {
+            "beat_index": 4,
+            "at_second": 10.5,
+            "type": "impact",
+            "duration_ms": 200,
+            "gain_db": -14,
+            "purpose": "emphasize_stat"
+          },
+          {
+            "beat_index": 5,
+            "at_second": 12.4,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          },
+          {
+            "beat_index": 6,
+            "at_second": 15.0,
+            "type": "drop",
+            "duration_ms": 300,
+            "gain_db": -9,
+            "purpose": "peak_release"
+          },
+          {
+            "beat_index": 6,
+            "at_second": 14.9,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          }
+        ],
+        "total_cues": 10,
+        "philosophy": "punctuate_key_moments"
+      },
+      "silence_moments": [
+        {
+          "at_second": 2.0,
+          "duration": 0.5,
+          "reason": "hook_landing"
+        },
+        {
+          "at_second": 15.5,
+          "duration": 1.0,
+          "reason": "peak_emphasis"
+        }
+      ],
+      "dynamics": {
+        "gain_automation": [
+          {
+            "at_second": 0,
+            "gain_db": -40,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 0.5,
+            "gain_db": -20,
+            "hold_duration_s": 1.5
+          },
+          {
+            "at_second": 2.0,
+            "gain_db": -35,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 3.0,
+            "gain_db": -15,
+            "hold_duration_s": 2.5
+          },
+          {
+            "at_second": 5.5,
+            "gain_db": -30,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 6.5,
+            "gain_db": -8,
+            "hold_duration_s": 7.0
+          },
+          {
+            "at_second": 13.5,
+            "gain_db": -23,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 14.5,
+            "gain_db": -3,
+            "hold_duration_s": 1.0
+          },
+          {
+            "at_second": 15.5,
+            "gain_db": -18,
+            "fade_duration_s": 0.5
+          }
+        ],
+        "eq_automation": [],
+        "reverb_automation": []
+      },
+      "mixing_notes": "\n        Audio mixing strategy:\n        \n        1. VO is master: everything else serves dialogue\n        2. Music swells UNDER key phrases, ducks AFTER\n        3. SFX punctuates but never competes (always -6dB below VO)\n        4. Sidechain ducking: VO triggers 1.7:1 compression on music (80ms attack, 350ms release)\n        5. No dead air: ambience fills silence (subtle hum, -24dB)\n        6. Music stem transitions: crossfade over 500ms (no cuts)\n        7. Final loudness target: -14 LUFS stereo\n        "
+    },
+    "text": {
+      "captions": [
+        {
+          "beat_index": 0,
+          "at_second": 0.5,
+          "text": "CNET: under $50 | WIRED headphones: up to 57% off",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 3.15,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 1,
+          "at_second": 3.65,
+          "text": "Black Friday: Price Cap or Big Discount?",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 1.5,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 2,
+          "at_second": 5.15,
+          "text": "Set your spending limit first",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 2.4,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 5,
+          "at_second": 12.55,
+          "text": "Discount isn't the final price",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 2.85,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 6,
+          "at_second": 15.4,
+          "text": "Name the item and your price cap",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 3.5999999999999996,
+          "exit_animation": "fade_out_200ms"
+        }
+      ],
+      "data_cards": [
+        {
+          "beat_index": 3,
+          "at_second": 8.0,
+          "primary": "Under $50",
+          "secondary": "CNET's deal roundup",
+          "tertiary": "CNET",
+          "animation": "counter_up_2s",
+          "color": "green",
+          "font_size_primary_pt": 56,
+          "font_size_secondary_pt": 24,
+          "font_size_tertiary_pt": 14,
+          "duration": 3.0,
+          "entrance_animation": "scale_in_300ms",
+          "exit_animation": "fade_out_200ms",
+          "has_counter": false
+        },
+        {
+          "beat_index": 4,
+          "at_second": 10.5,
+          "primary": "Up to 57% off",
+          "secondary": "WIRED's headphone deals",
+          "tertiary": "WIRED",
+          "animation": "bar_chart_grow_2s",
+          "color": "green",
+          "font_size_primary_pt": 56,
+          "font_size_secondary_pt": 24,
+          "font_size_tertiary_pt": 14,
+          "duration": 3.0,
+          "entrance_animation": "scale_in_300ms",
+          "exit_animation": "fade_out_200ms",
+          "has_counter": true
+        }
+      ],
+      "lower_thirds": [
+        {
+          "beat_index": 3,
+          "at_second": 7.5,
+          "text": "CNET",
+          "subtext": "",
+          "animation": "slide_in_left_300ms",
+          "exit_animation": "slide_out_left_300ms",
+          "duration": 4.0,
+          "font_size_primary_pt": 20,
+          "font_size_secondary_pt": 14,
+          "color": "white",
+          "background_color": "rgba(0,0,0,0.6)"
+        },
+        {
+          "beat_index": 4,
+          "at_second": 10.0,
+          "text": "WIRED",
+          "subtext": "",
+          "animation": "slide_in_left_300ms",
+          "exit_animation": "slide_out_left_300ms",
+          "duration": 4.0,
+          "font_size_primary_pt": 20,
+          "font_size_secondary_pt": 14,
+          "color": "white",
+          "background_color": "rgba(0,0,0,0.6)"
+        }
+      ],
+      "timing_strategy": {
+        "general": "Text appears AFTER VO says it (0.5s offset), not synchronous",
+        "captions": "Display only on key beats (hook, title, headline, end)",
+        "data_cards": "Counter animation matches VO duration; show value as it's mentioned",
+        "lower_thirds": "Change when source changes; stay 3-5s per card",
+        "exit": "All text fades out cleanly; no abrupt disappearance",
+        "readability": "Legible at 1080p 30fps; sufficient contrast for all backgrounds"
+      },
+      "hierarchy": {
+        "level_1_primary": {
+          "content": "Main stat or key message",
+          "font_size_pt": 48,
+          "color": "white",
+          "position": "center",
+          "emphasis": "highest"
+        },
+        "level_2_secondary": {
+          "content": "Context, label, or explanation",
+          "font_size_pt": 24,
+          "color": "white_80",
+          "position": "sub_center",
+          "emphasis": "medium"
+        },
+        "level_3_tertiary": {
+          "content": "Source, date, attribution",
+          "font_size_pt": 14,
+          "color": "gray",
+          "position": "bottom_right",
+          "emphasis": "low"
+        }
+      }
+    },
+    "pacing": {
+      "shot_durations": [
+        {
+          "beat_index": 0,
+          "act": "hook",
+          "duration": 2.5,
+          "reasoning": "hook_pacing"
+        },
+        {
+          "beat_index": 1,
+          "act": "setup",
+          "duration": 2.5,
+          "reasoning": "setup_pacing"
+        },
+        {
+          "beat_index": 2,
+          "act": "conflict",
+          "duration": 1.5,
+          "reasoning": "conflict_pacing"
+        },
+        {
+          "beat_index": 3,
+          "act": "conflict",
+          "duration": 2.0,
+          "reasoning": "conflict_pacing"
+        },
+        {
+          "beat_index": 4,
+          "act": "conflict",
+          "duration": 2.0,
+          "reasoning": "conflict_pacing"
+        },
+        {
+          "beat_index": 5,
+          "act": "peak",
+          "duration": 2.5,
+          "reasoning": "peak_pacing"
+        },
+        {
+          "beat_index": 6,
+          "act": "cta",
+          "duration": 2.0,
+          "reasoning": "cta_pacing"
+        }
+      ],
+      "cut_pacing": [
+        {
+          "beat_index": 0,
+          "at_second": 0.0,
+          "act": "hook",
+          "tempo": "slow",
+          "avg_hold_duration": 2.5,
+          "motion_strategy": {
+            "strategy": "slow_push_in"
+          }
+        },
+        {
+          "beat_index": 1,
+          "at_second": 2.5,
+          "act": "setup",
+          "tempo": "medium",
+          "avg_hold_duration": 2.5,
+          "motion_strategy": {
+            "strategy": "static_or_slow_pan"
+          }
+        },
+        {
+          "beat_index": 2,
+          "at_second": 5.0,
+          "act": "conflict",
+          "tempo": "fast",
+          "avg_hold_duration": 1.0,
+          "motion_strategy": {
+            "strategy": "cuts_and_zooms"
+          }
+        },
+        {
+          "beat_index": 3,
+          "at_second": 7.5,
+          "act": "conflict",
+          "tempo": "fast",
+          "avg_hold_duration": 1.0,
+          "motion_strategy": {
+            "strategy": "cuts_and_zooms"
+          }
+        },
+        {
+          "beat_index": 4,
+          "at_second": 10.0,
+          "act": "conflict",
+          "tempo": "fast",
+          "avg_hold_duration": 1.0,
+          "motion_strategy": {
+            "strategy": "cuts_and_zooms"
+          }
+        },
+        {
+          "beat_index": 5,
+          "at_second": 12.5,
+          "act": "peak",
+          "tempo": "slow",
+          "avg_hold_duration": 2.5,
+          "motion_strategy": {
+            "strategy": "hold"
+          }
+        },
+        {
+          "beat_index": 6,
+          "at_second": 15.0,
+          "act": "cta",
+          "tempo": "slow",
+          "avg_hold_duration": 2.0,
+          "motion_strategy": {
+            "strategy": "static"
+          }
+        }
+      ],
+      "emphasis_moments": [
+        {
+          "beat_index": 0,
+          "type": "slow_push_in",
+          "intensity": 0.6,
+          "duration_s": 2.5,
+          "timing": "over_whole_shot"
+        },
+        {
+          "beat_index": 3,
+          "type": "zoom_in",
+          "intensity": 0.7,
+          "duration_s": 1.0,
+          "timing": "coincides_with_graphic_reveal"
+        },
+        {
+          "beat_index": 4,
+          "type": "zoom_in",
+          "intensity": 0.7,
+          "duration_s": 1.0,
+          "timing": "coincides_with_graphic_reveal"
+        },
+        {
+          "beat_index": 5,
+          "type": "hold",
+          "intensity": 1.0,
+          "duration_s": 1.5,
+          "timing": "at_climax"
+        }
+      ],
+      "temporal_curve": {
+        "energy_curve": [
+          {
+            "at_second": 0.0,
+            "beat_index": 0,
+            "act": "hook",
+            "energy_level": 0.9,
+            "shot_duration": 2.5
+          },
+          {
+            "at_second": 2.5,
+            "beat_index": 1,
+            "act": "setup",
+            "energy_level": 0.5,
+            "shot_duration": 2.5
+          },
+          {
+            "at_second": 5.0,
+            "beat_index": 2,
+            "act": "conflict",
+            "energy_level": 0.8,
+            "shot_duration": 1.5
+          },
+          {
+            "at_second": 6.5,
+            "beat_index": 3,
+            "act": "conflict",
+            "energy_level": 0.8,
+            "shot_duration": 2.0
+          },
+          {
+            "at_second": 8.5,
+            "beat_index": 4,
+            "act": "conflict",
+            "energy_level": 0.8,
+            "shot_duration": 2.0
+          },
+          {
+            "at_second": 10.5,
+            "beat_index": 5,
+            "act": "peak",
+            "energy_level": 1.0,
+            "shot_duration": 2.5
+          },
+          {
+            "at_second": 13.0,
+            "beat_index": 6,
+            "act": "cta",
+            "energy_level": 0.3,
+            "shot_duration": 2.0
+          }
+        ]
+      },
+      "total_video_duration_s": 15.0
+    }
+  },
+  "unified_timeline": [
+    {
+      "type": "shot",
+      "at_second": 0.0,
+      "beat_index": 0,
+      "act": "hook",
+      "shot_type": "establishing",
+      "motion": "push_in_2s",
+      "color_grade": {
+        "saturation": 10,
+        "brightness": 0,
+        "contrast": 1.15
+      },
+      "duration": 2.5
+    },
+    {
+      "type": "caption",
+      "at_second": 0.5,
+      "beat_index": 0,
+      "text": "CNET: under $50 | WIRED headphones: up to 57% off",
+      "animation": "fade_in_200ms",
+      "duration": 3.15
+    },
+    {
+      "type": "emphasis",
+      "at_second": 0.5,
+      "beat_index": 0,
+      "effect": "slow_push_in",
+      "intensity": 0.6,
+      "duration": 2.5
+    },
+    {
+      "type": "silence",
+      "at_second": 2.0,
+      "duration": 0.5,
+      "reason": "hook_landing"
+    },
+    {
+      "type": "sfx",
+      "at_second": 2.4,
+      "beat_index": 1,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "shot",
+      "at_second": 2.5,
+      "beat_index": 1,
+      "act": "setup",
+      "shot_type": "establishing",
+      "motion": "push_in_2s",
+      "color_grade": {
+        "saturation": 0,
+        "brightness": 0,
+        "contrast": 1.0
+      },
+      "duration": 2.5
+    },
+    {
+      "type": "sfx",
+      "at_second": 4.9,
+      "beat_index": 2,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "shot",
+      "at_second": 5.0,
+      "beat_index": 2,
+      "act": "conflict",
+      "shot_type": "cutaway",
+      "motion": "static",
+      "color_grade": {
+        "saturation": -10,
+        "brightness": 0,
+        "contrast": 1.1
+      },
+      "duration": 1.5
+    },
+    {
+      "type": "caption",
+      "at_second": 6.15,
+      "beat_index": 1,
+      "text": "Black Friday: Price Cap or Big Discount?",
+      "animation": "fade_in_200ms",
+      "duration": 1.5
+    },
+    {
+      "type": "shot",
+      "at_second": 6.5,
+      "beat_index": 3,
+      "act": "conflict",
+      "shot_type": "motion_graphic",
+      "motion": "animated_reveal",
+      "color_grade": {
+        "saturation": -10,
+        "brightness": 0,
+        "contrast": 1.1
+      },
+      "duration": 2.0
+    },
+    {
+      "type": "emphasis",
+      "at_second": 7.0,
+      "beat_index": 3,
+      "effect": "zoom_in",
+      "intensity": 0.7,
+      "duration": 1.0
+    },
+    {
+      "type": "sfx",
+      "at_second": 7.4,
+      "beat_index": 3,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "sfx",
+      "at_second": 7.5,
+      "beat_index": 3,
+      "sfx_type": "riser",
+      "duration_ms": 1500,
+      "purpose": "tension_build"
+    },
+    {
+      "type": "sfx",
+      "at_second": 8.0,
+      "beat_index": 3,
+      "sfx_type": "impact",
+      "duration_ms": 200,
+      "purpose": "emphasize_stat"
+    },
+    {
+      "type": "shot",
+      "at_second": 8.5,
+      "beat_index": 4,
+      "act": "conflict",
+      "shot_type": "motion_graphic",
+      "motion": "animated_reveal",
+      "color_grade": {
+        "saturation": -10,
+        "brightness": 0,
+        "contrast": 1.1
+      },
+      "duration": 2.0
+    },
+    {
+      "type": "emphasis",
+      "at_second": 9.0,
+      "beat_index": 4,
+      "effect": "zoom_in",
+      "intensity": 0.7,
+      "duration": 1.0
+    },
+    {
+      "type": "sfx",
+      "at_second": 9.9,
+      "beat_index": 4,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "caption",
+      "at_second": 10.15,
+      "beat_index": 2,
+      "text": "Set your spending limit first",
+      "animation": "fade_in_200ms",
+      "duration": 2.4
+    },
+    {
+      "type": "sfx",
+      "at_second": 10.5,
+      "beat_index": 4,
+      "sfx_type": "impact",
+      "duration_ms": 200,
+      "purpose": "emphasize_stat"
+    },
+    {
+      "type": "shot",
+      "at_second": 10.5,
+      "beat_index": 5,
+      "act": "peak",
+      "shot_type": "cutaway",
+      "motion": "static",
+      "color_grade": {
+        "saturation": 15,
+        "brightness": 5,
+        "contrast": 1.2
+      },
+      "duration": 2.5
+    },
+    {
+      "type": "emphasis",
+      "at_second": 11.0,
+      "beat_index": 5,
+      "effect": "hold",
+      "intensity": 1.0,
+      "duration": 1.5
+    },
+    {
+      "type": "sfx",
+      "at_second": 12.4,
+      "beat_index": 5,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "shot",
+      "at_second": 13.0,
+      "beat_index": 6,
+      "act": "cta",
+      "shot_type": "insert",
+      "motion": "zoom_in_1s",
+      "color_grade": {
+        "saturation": 0,
+        "brightness": 0,
+        "contrast": 1.0
+      },
+      "duration": 2.0
+    },
+    {
+      "type": "lower_third",
+      "at_second": 14.0,
+      "beat_index": 3,
+      "text": "CNET",
+      "subtext": "",
+      "duration": 4.0
+    },
+    {
+      "type": "data_card",
+      "at_second": 14.5,
+      "beat_index": 3,
+      "primary": "Under $50",
+      "secondary": "CNET's deal roundup",
+      "animation": "counter_up_2s",
+      "color": "green",
+      "duration": 3.0
+    },
+    {
+      "type": "sfx",
+      "at_second": 14.9,
+      "beat_index": 6,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "sfx",
+      "at_second": 15.0,
+      "beat_index": 6,
+      "sfx_type": "drop",
+      "duration_ms": 300,
+      "purpose": "peak_release"
+    },
+    {
+      "type": "silence",
+      "at_second": 15.5,
+      "duration": 1.0,
+      "reason": "peak_emphasis"
+    },
+    {
+      "type": "lower_third",
+      "at_second": 18.5,
+      "beat_index": 4,
+      "text": "WIRED",
+      "subtext": "",
+      "duration": 4.0
+    },
+    {
+      "type": "data_card",
+      "at_second": 19.0,
+      "beat_index": 4,
+      "primary": "Up to 57% off",
+      "secondary": "WIRED's headphone deals",
+      "animation": "bar_chart_grow_2s",
+      "color": "green",
+      "duration": 3.0
+    },
+    {
+      "type": "caption",
+      "at_second": 23.05,
+      "beat_index": 5,
+      "text": "Discount isn't the final price",
+      "animation": "fade_in_200ms",
+      "duration": 2.85
+    },
+    {
+      "type": "caption",
+      "at_second": 28.4,
+      "beat_index": 6,
+      "text": "Name the item and your price cap",
+      "animation": "fade_in_200ms",
+      "duration": 3.5999999999999996
+    }
+  ],
+  "creative_brief": {
+    "brief": "CREATIVE BRIEF\n============================================================\n\nNARRATIVE ARC:\n  HOOK: Intensity 0.9, Tone: shocking\n  SETUP: Intensity 0.5, Tone: curious\n  CONFLICT: Intensity 0.8, Tone: urgent\n  PEAK: Intensity 1.0, Tone: intense\n  CTA: Intensity 0.3, Tone: direct\n\nVISUAL STRATEGY:\n  - Use shot types strategically (establishing, cutaway, insert, montage)\n  - Hook: slow push-in; Conflict: fast cuts; Peak: hold\n  - Color grade matches emotion: red=crisis, green=recovery, blue=neutral\n\nAUDIO DESIGN:\n  - Music changes per act (not flat bed)\n  - Silence is powerful: use 2-3x for emphasis\n  - SFX punctuates key moments (stats, transitions)\n\nTEXT & GRAPHICS:\n  - Captions appear 0.5s AFTER VO (not synchronous)\n  - Data cards have animated counters, matched to context\n  - Lower thirds persist 3-5s per section\n\nPACING:\n  - Total duration: 15.0s\n  - Hook/Peak: 1-2 cuts (slow); Conflict: 2-4 cuts (fast)\n  - Emphasis moments: zoom on stats, hold on peak\n"
+  }
+}

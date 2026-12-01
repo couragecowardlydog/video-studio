@@ -1,0 +1,437 @@
+{
+  "run_id": "20261125-134613-ebf2",
+  "started": "2026-11-25T13:46:14",
+  "status": "rejected_script",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 123,
+      "threshold": [
+        70,
+        160
+      ],
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": false,
+      "value": 6.41,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    }
+  ],
+  "notes": [],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "flood watch",
+    "archetype": "alert_panic",
+    "angle": "Thanksgiving-week storm stack: from king-tide flooding in South Florida to coastal flooding and high winds in the Mid-Atlantic\u2014and dangerous surf on the LA coast\u2014here\u2019s the 30\u2011second travel checklist to stay ahead.",
+    "audience_value": "A fast map-in-mind of where alerts are active now and three quick moves to protect flights, drives, and parade/beach plans.",
+    "emotion": "urgency",
+    "why_now": "Flood watches and coastal warnings are in effect through early Thursday across South Florida and Eastern North Carolina, with Norfolk under coastal flood and high wind alerts; forecasters also flag strong NYC winds that could ground parade balloons, plus dangerous surf in Los Angeles County\u2014right as holiday travel peaks.",
+    "headline_ids": [
+      61,
+      68,
+      65,
+      63,
+      66,
+      67,
+      60,
+      62
+    ],
+    "suitability": 9,
+    "risks": [
+      "Do not predict beyond the cited advisories; use could/may language, not will.",
+      "Avoid overgeneralizing\u2014say parts of South Florida/Eastern North Carolina/Mid-Atlantic, per headlines.",
+      "Do not state specific rainfall totals or wind speeds unless directly quoted from included headlines.",
+      "No implication of evacuations, school closures, or parade cancellations without a cited source.",
+      "Use generic stock of rain, tides, and travel; avoid graphic disaster imagery or footage implying current conditions in unlabeled locations.",
+      "Attribute advisory areas to local officials/outlets when on screen."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 61,
+      "title": "Flood watch in effect until Thursday as more rain expected in South Florida - NBC 6 South Florida",
+      "source": "NBC 6 South Florida",
+      "date": "Wed, 25 Nov 2026 00:00:00 GMT",
+      "topic": "flood watch"
+    },
+    {
+      "id": 68,
+      "title": "Flood watch issued for most of South Florida as heavy rain, severe storms loom - WPLG Local 10",
+      "source": "WPLG Local 10",
+      "date": "Tue, 24 Nov 2026 15:45:44 GMT",
+      "topic": "flood watch"
+    },
+    {
+      "id": 65,
+      "title": "Flood watch issued for Eastern North Carolina until Thursday afternoon - Charlotte Observer",
+      "source": "Charlotte Observer",
+      "date": "Wed, 25 Nov 2026 07:19:06 GMT",
+      "topic": "flood watch"
+    },
+    {
+      "id": 63,
+      "title": "A Coastal Flood Warning and a High Wind Watch are in effect. - City of Norfolk (.gov)",
+      "source": "City of Norfolk (.gov)",
+      "date": "Tue, 24 Nov 2026 21:28:16 GMT",
+      "topic": "flood watch"
+    },
+    {
+      "id": 66,
+      "title": "Flooding Dangerous, Surf and Rip Currents to Impact Los Angeles County Coastline During Thanksgiving Week - COUNTY OF LOS ANGELES (.gov)",
+      "source": "COUNTY OF LOS ANGELES (.gov)",
+      "date": "Tue, 24 Nov 2026 20:41:30 GMT",
+      "topic": "flood watch"
+    },
+    {
+      "id": 67,
+      "title": "NEXT Weather Alert issued for flooding, king tides, and severe storms threatening South Florida ahead of Thanksgiving - CBS News",
+      "source": "CBS News",
+      "date": "Wed, 25 Nov 2026 03:45:44 GMT",
+      "topic": "flood watch"
+    },
+    {
+      "id": 60,
+      "title": "Another round of rain threatens to worsen flooding before Thanksgiving - WKMG",
+      "source": "WKMG",
+      "date": "Wed, 25 Nov 2026 07:43:27 GMT",
+      "topic": "flood watch"
+    },
+    {
+      "id": 62,
+      "title": "NBC 6. . A Flood Watch is now in effect through early Thursday morning for up to 6\u201d of rain along with King Tides on Wednesday. All of that rain makes it up to New York City for Thanksgiving along with very strong winds that can ground the balloons. Meanwhil - Facebook",
+      "source": "Facebook",
+      "date": "Wed, 25 Nov 2026 04:30:12 GMT",
+      "topic": "flood watch"
+    }
+  ],
+  "playbook": {
+    "archetype": "alert_panic",
+    "version": 1,
+    "slot": "champion"
+  },
+  "script": {
+    "title": "Thanksgiving Travel: Where to Check Alerts",
+    "description": "A snapshot as of Nov. 25, 2026, using reporting from NBC 6 South Florida, CBS News, the Charlotte Observer and Facebook, plus alerts from the City of Norfolk and Los Angeles County. #ThanksgivingTravel #FloodWatch #WeatherAlerts #CoastalFlooding",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "Flood watches before Thanksgiving can be unsettling... here are three checks before you leave.",
+        "text": "Flood watches before Thanksgiving",
+        "kicker": "Before you go",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "airport departure board",
+          "rainy road traffic"
+        ],
+        "emphasis": [
+          "three checks"
+        ]
+      },
+      {
+        "kind": "headline",
+        "vo": "NBC six reports a flood watch in parts of South Florida until Thursday; CBS also flags king tides.",
+        "text": "Parts of South Florida: watch and king tides",
+        "kicker": "Florida alerts",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "NBC 6 South Florida; CBS News",
+        "date": "Nov 25, 2026",
+        "highlight": "king tides",
+        "highlight_cue": "king tides",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "rain on city street",
+          "coastal tide water"
+        ],
+        "emphasis": []
+      },
+      {
+        "kind": "headline",
+        "vo": "The Charlotte Observer reports a watch in parts of eastern North Carolina until Thursday afternoon.",
+        "text": "Parts of eastern NC: watch until Thursday afternoon",
+        "kicker": "North Carolina",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Charlotte Observer",
+        "date": "Nov 25, 2026",
+        "highlight": "Thursday afternoon",
+        "highlight_cue": "Thursday afternoon",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "rain on highway",
+          "wet coastal road"
+        ],
+        "emphasis": []
+      },
+      {
+        "kind": "headline",
+        "vo": "Norfolk officials list a coastal flood warning and a high wind watch.",
+        "text": "Norfolk: coastal flood warning, high wind watch",
+        "kicker": "Virginia alerts",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "City of Norfolk (.gov)",
+        "date": "Nov 24, 2026",
+        "highlight": "high wind watch",
+        "highlight_cue": "high wind watch",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "windy waterfront",
+          "rainy city road"
+        ],
+        "emphasis": []
+      },
+      {
+        "kind": "headline",
+        "vo": "Check the Los Angeles County alert: officials warn of dangerous surf and rip currents.",
+        "text": "LA County coast: dangerous surf and rip currents",
+        "kicker": "California coast",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "COUNTY OF LOS ANGELES (.gov)",
+        "date": "Nov 24, 2026",
+        "highlight": "dangerous surf",
+        "highlight_cue": "dangerous surf",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "ocean waves shore",
+          "beach warning sign"
+        ],
+        "emphasis": []
+      },
+      {
+        "kind": "headline",
+        "vo": "An NBC six report shared on Facebook says strong New York winds could ground parade balloons.",
+        "text": "New York winds could ground parade balloons",
+        "kicker": "Parade plans",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Facebook",
+        "date": "Nov 25, 2026",
+        "highlight": "could ground",
+        "highlight_cue": "could ground",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "windy city street",
+          "parade balloons sky"
+        ],
+        "emphasis": []
+      },
+      {
+        "kind": "text",
+        "vo": "Could doesn't mean cancelled... check the alerts for your route, not the whole map.",
+        "text": "Check your route, not the whole map",
+        "kicker": "The distinction",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "weather map screen",
+          "highway route map"
+        ],
+        "emphasis": [
+          "your route"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "Check your flight status, road closures, and official parade or beach updates. Which stop are you watching? Tell me below",
+        "text": "Flight status \u2022 Roads \u2022 Parade or beach",
+        "kicker": "Three checks",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "What do you think? Comment below.",
+        "cta_cue": "Tell me below",
+        "turn": false,
+        "queries": [
+          "checking flight phone",
+          "weather forecast smartphone",
+          "beach warning sign"
+        ],
+        "emphasis": [
+          "flight status",
+          "road closures"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 5,
+      "clarity": 7,
+      "emotional_arc": 6,
+      "value": 7,
+      "novelty": 5,
+      "factuality": 8,
+      "pacing": 5,
+      "cta": 5
+    },
+    "issues": [
+      {
+        "beat": 0,
+        "problem": "Zero-based indexing. The hook spends its first two seconds naming the topic rather than giving holiday travelers a reason to stop.",
+        "fix": "VO: \u201cFlying, driving, or heading to the parade? Make these three checks before you leave.\u201d"
+      },
+      {
+        "beat": 2,
+        "problem": "The second full source read makes the geographic rundown sound like a news ticker. Keep the attribution on screen and use the VO for the alert and its timing.",
+        "fix": "VO: \u201cParts of eastern North Carolina are under a flood watch until Thursday afternoon.\u201d On-screen source: \u201cCharlotte Observer \u00b7 Nov. 25.\u201d"
+      },
+      {
+        "beat": 5,
+        "problem": "The parade claim appears in a truncated Facebook headline attributed to NBC 6. That's traceable to the supplied material, but it's weaker sourcing than the official alerts elsewhere in the script.",
+        "fix": "Until the original report is verified, replace the forecast claim with this service line: \u201cHeading to the NYC parade? Check the organizer\u2019s latest balloon update before you leave.\u201d"
+      },
+      {
+        "beat": 6,
+        "problem": "The turn arrives after five consecutive alert beats, and \u201cnot the whole map\u201d can sound like advice to ignore hazards at the destination.",
+        "fix": "Move this beat directly after the hook. VO: \u201cStart with two places: your route and your destination.\u201d"
+      },
+      {
+        "beat": 7,
+        "problem": "The spoken checklist is useful, but the on-screen \u201cRoads\u201d is too vague, and the generic comment prompt competes with the safety takeaway.",
+        "fix": "On-screen: \u201cFlight status \u2022 Road closures \u2022 Official event or beach updates.\u201d VO: \u201cCheck your airline app, road closures along your route, and official parade or beach updates. Which could change your plans: a flight delay, a road closure, or an event update?\u201d"
+      }
+    ],
+    "unsupported_claims": [],
+    "strongest_moment": "The final checklist is the strongest beat: flight status, road closures, and official parade or beach updates turn a scattered set of alerts into decisions viewers can make before leaving.",
+    "summary": "Calm and mostly well sourced, but the draft promises a 30-second travel checklist and spends most of its time reading headlines. Lead with the route-and-destination filter, put source credits on screen, and group the alerts by geography on a labeled map. Keep Norfolk\u2019s warning/watch distinction and eastern North Carolina\u2019s Thursday afternoon end time. Verify the parade claim against the original report or use the organizer-update line.",
+    "weighted": 6.41,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 6.07,
+      "lint": 1,
+      "unsupported": 0,
+      "scores": {
+        "hook": 5,
+        "clarity": 7,
+        "emotional_arc": 5,
+        "value": 6,
+        "novelty": 5,
+        "factuality": 8,
+        "pacing": 4,
+        "cta": 5
+      }
+    },
+    {
+      "attempt": 2,
+      "weighted": 6.78,
+      "lint": 1,
+      "unsupported": 0,
+      "scores": {
+        "hook": 5,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 7,
+        "novelty": 5,
+        "factuality": 9,
+        "pacing": 5,
+        "cta": 5
+      }
+    },
+    {
+      "attempt": 3,
+      "weighted": 6.41,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 5,
+        "clarity": 7,
+        "emotional_arc": 6,
+        "value": 7,
+        "novelty": 5,
+        "factuality": 8,
+        "pacing": 5,
+        "cta": 5
+      }
+    }
+  ],
+  "reason": "script.critic_score=6.41",
+  "finished": "2026-11-25T13:49:31",
+  "cost_usd": 0.107573,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.032964,
+    "writing": 0.074609,
+    "script_qa": 0.0
+  },
+  "ai_calls": 8,
+  "export_errors": [],
+  "errors": []
+}

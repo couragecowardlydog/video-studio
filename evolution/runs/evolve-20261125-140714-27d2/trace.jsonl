@@ -1,0 +1,1 @@
+{"run_id": "evolve-20261125-140714-27d2", "ts": "2026-11-25T14:07:14", "span_id": "61d09b6f", "parent": null, "name": "evolve", "status": "ok", "error": null, "duration_s": 0.001, "cost_usd": 0.0, "ai_calls": 0, "tokens": {"input": 0, "output": 0}, "attrs": {}, "events": []}

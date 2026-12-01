@@ -1,0 +1,410 @@
+{
+  "run_id": "20261125-140031-5c02",
+  "started": "2026-11-25T14:00:31",
+  "status": "rejected_script",
+  "region": "US",
+  "requested_topic": "Hunger Games Sunrise on the Reaping",
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": false,
+      "value": 1,
+      "threshold": 0,
+      "severity": "block",
+      "detail": "beat 1: empty vo"
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 114,
+      "threshold": [
+        70,
+        160
+      ],
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": false,
+      "value": 6.56,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    }
+  ],
+  "notes": [
+    "showrunner risk: The topic has already been covered twice recently.",
+    "showrunner risk: Attribute opinions to their reviewers; do not generalize them to all critics or audiences.",
+    "showrunner risk: Do not invent box-office figures, record categories, or plot details."
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "Hunger Games: Sunrise on the Reaping",
+    "archetype": "entertainment",
+    "angle": "A record box-office day and sharply divided reviews raise a question: can a franchise feel exhausted to some viewers while exciting others?",
+    "audience_value": "A quick, spoiler-free perspective on the gap between commercial momentum and individual reviews.",
+    "emotion": "curiosity",
+    "why_now": "Headlines report a record Monday and project Thanksgiving box-office dominance alongside contrasting reviews.",
+    "headline_ids": [
+      0,
+      2,
+      4,
+      6,
+      8
+    ],
+    "suitability": 5,
+    "risks": [
+      "The topic has already been covered twice recently.",
+      "Attribute opinions to their reviewers; do not generalize them to all critics or audiences.",
+      "Do not invent box-office figures, record categories, or plot details."
+    ],
+    "ticker": "",
+    "skip": true
+  },
+  "headlines": [
+    {
+      "id": 0,
+      "title": "\"Sunrise on the Reaping\" Proves that \"The Hunger Games\" Has Lost Its Fire - Cinemasters",
+      "source": "Cinemasters",
+      "date": "Wed, 25 Nov 2026 03:14:11 GMT",
+      "topic": "Hunger Games Sunrise on the Reaping"
+    },
+    {
+      "id": 2,
+      "title": "\u2018Hunger Games: Sunrise on the Reaping\u2019 to Dominate Thanksgiving Box Office as \u2018Focker In-Law,\u2019 \u2018Hexed\u2019 Join Fray - The Hollywood Reporter",
+      "source": "The Hollywood Reporter",
+      "date": "Wed, 25 Nov 2026 01:13:19 GMT",
+      "topic": "Hunger Games Sunrise on the Reaping"
+    },
+    {
+      "id": 4,
+      "title": "Box Office: 'Hunger Games: Sunrise on Reaping' Has Record Monday - Deadline",
+      "source": "Deadline",
+      "date": "Tue, 24 Nov 2026 15:25:00 GMT",
+      "topic": "Hunger Games Sunrise on the Reaping"
+    },
+    {
+      "id": 6,
+      "title": "\u2018Sunrise on the Reaping\u2019: My New Favorite Hunger Games Movie - The Cornell Daily Sun",
+      "source": "The Cornell Daily Sun",
+      "date": "Tue, 24 Nov 2026 17:06:20 GMT",
+      "topic": "Hunger Games Sunrise on the Reaping"
+    },
+    {
+      "id": 8,
+      "title": "\u2018The Hunger Games: Sunrise on the Reaping\u2019 relies on nostalgia instead of its own story - The Diamondback",
+      "source": "The Diamondback",
+      "date": "Wed, 25 Nov 2026 05:00:00 GMT",
+      "topic": "Hunger Games Sunrise on the Reaping"
+    }
+  ],
+  "playbook": {
+    "archetype": "entertainment",
+    "version": 1,
+    "slot": "champion"
+  },
+  "script": {
+    "title": "Hunger Games: Same Movie, Opposite Takes",
+    "description": "A record Monday, a holiday forecast and two very different reviews. Sources: Deadline, The Hollywood Reporter, The Cornell Daily Sun, The Diamondback and Cinemasters. #HungerGames #BoxOffice #MovieReviews #Film",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "One Cornell Daily Sun reviewer has a new favorite Hunger Games movie. Cinemasters says the franchise has lost its fire.",
+        "text": "Same movie. Opposite takes.",
+        "kicker": "Cinemasters vs Cornell",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "cinema audience watching",
+          "movie theater exterior night"
+        ],
+        "emphasis": [
+          "new favorite",
+          "lost its fire"
+        ]
+      },
+      {
+        "kind": "title",
+        "vo": "",
+        "text": "Sunrise on the Reaping \u2022 No spoilers",
+        "kicker": "The Hunger Games",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "cinema marquee lights",
+          "movie ticket close up"
+        ],
+        "emphasis": []
+      },
+      {
+        "kind": "headline",
+        "vo": "Deadline's headline calls Sunrise on the Reaping a record Monday at the box office.",
+        "text": "Sunrise scores record Monday",
+        "kicker": "Box office",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Deadline",
+        "date": "Nov 24, 2026",
+        "highlight": "record Monday",
+        "highlight_cue": "record Monday",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "cinema ticket counter",
+          "movie theater crowd"
+        ],
+        "emphasis": [
+          "record Monday"
+        ]
+      },
+      {
+        "kind": "headline",
+        "vo": "The Hollywood Reporter projects it will dominate the Thanksgiving box office... a forecast, not a final result.",
+        "text": "Film projected to dominate Thanksgiving",
+        "kicker": "Holiday forecast",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "The Hollywood Reporter",
+        "date": "Nov 25, 2026",
+        "highlight": "dominate Thanksgiving",
+        "highlight_cue": "dominate the Thanksgiving box office",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "busy cinema lobby",
+          "people buying movie tickets"
+        ],
+        "emphasis": [
+          "a forecast"
+        ]
+      },
+      {
+        "kind": "headline",
+        "vo": "But a box-office forecast is about ticket sales, not whether the movie feels fresh. For that Cornell reviewer, it's a new franchise favorite.",
+        "text": "Reviewer's new franchise favorite",
+        "kicker": "One review",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "The Cornell Daily Sun",
+        "date": "Nov 24, 2026",
+        "highlight": "new franchise favorite",
+        "highlight_cue": "new franchise favorite",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "person watching movie theater",
+          "film review writing"
+        ],
+        "emphasis": [
+          "feels fresh"
+        ]
+      },
+      {
+        "kind": "headline",
+        "vo": "The Diamondback sees it differently: its review says the film relies on nostalgia instead of its own story.",
+        "text": "Review says nostalgia replaces story",
+        "kicker": "Another view",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "The Diamondback",
+        "date": "Nov 25, 2026",
+        "highlight": "nostalgia",
+        "highlight_cue": "nostalgia",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "old film projector",
+          "person reading movie review"
+        ],
+        "emphasis": [
+          "nostalgia"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "If you've seen it, did the familiar stuff make it better or feel like a retread? No spoilers, please. Tell me below",
+        "text": "Comforting or a retread?",
+        "kicker": "Your verdict",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "What do you think? Comment below.",
+        "cta_cue": "Tell me below",
+        "turn": false,
+        "queries": [
+          "friends discussing movie",
+          "cinema audience talking"
+        ],
+        "emphasis": [
+          "familiar stuff"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 6,
+      "clarity": 8,
+      "emotional_arc": 6,
+      "value": 6,
+      "novelty": 5,
+      "factuality": 8,
+      "pacing": 6,
+      "cta": 7
+    },
+    "issues": [
+      {
+        "beat": 0,
+        "problem": "The hook leads with publication names and saves the box-office tension for later. The kicker also makes two reviews sound like a feud.",
+        "fix": "VO: \u201cRecord Monday. But has The Hunger Games lost its fire?\u201d On-screen: \u201cRecord Monday. Opposite takes.\u201d Remove the \u201cCinemasters vs Cornell\u201d kicker."
+      },
+      {
+        "beat": 1,
+        "problem": "A silent title card interrupts the hook before the viewer gets evidence.",
+        "fix": "Cut this beat. Overlay \u201cSunrise on the Reaping \u2022 No spoilers\u201d on beat 0 while the VO continues."
+      },
+      {
+        "beat": 2,
+        "problem": "The VO is awkward, and the on-screen line drops the attribution for a record whose category isn't specified in the supplied headline.",
+        "fix": "VO: \u201cDeadline reports a record Monday for Sunrise on the Reaping.\u201d On-screen: \u201cDeadline: Record Monday.\u201d"
+      },
+      {
+        "beat": 3,
+        "problem": "The forecast is correctly labeled, but the trailing disclaimer slows the setup.",
+        "fix": "VO: \u201cThe Hollywood Reporter projects it\u2019ll lead the Thanksgiving box office.\u201d On-screen: \u201cThanksgiving forecast: No. 1.\u201d"
+      },
+      {
+        "beat": 4,
+        "problem": "The turn is sound, but placing the Cornell review immediately after the freshness line implies that freshness is why the reviewer liked it. The headline only establishes that it\u2019s their favorite.",
+        "fix": "VO: \u201cTicket sales can tell you how many people showed up, not what they thought. One Cornell Daily Sun reviewer calls it their new franchise favorite. Cinemasters says the series has lost its fire.\u201d"
+      },
+      {
+        "beat": 5,
+        "problem": "\u201cNostalgia replaces story\u201d is more absolute than the review headline.",
+        "fix": "On-screen: \u201cThe Diamondback: Film leans on nostalgia.\u201d"
+      },
+      {
+        "beat": 6,
+        "problem": "The question is relevant, but it forces a binary and the generic text CTA repeats the ask.",
+        "fix": "VO: \u201cIf you\u2019ve seen it, where did the nostalgia work for you, and where did it get in the way? Keep it spoiler-free.\u201d On-screen: \u201cDid the nostalgia work for you?\u201d"
+      }
+    ],
+    "unsupported_claims": [],
+    "strongest_moment": "Beat 4\u2019s turn: \u201ca box-office forecast is about ticket sales, not whether the movie feels fresh.\u201d That distinction makes the story more than a roundup of conflicting headlines.",
+    "summary": "Skip this version. It\u2019s clear, spoiler-free, and careful to distinguish a forecast from a result, but the insight arrives after a silent card and two box-office beats. Lead with the record-versus-reviews tension. With two recent pieces on the same topic, the current draft doesn\u2019t offer enough that\u2019s new to justify a third.",
+    "weighted": 6.56,
+    "lint": [
+      "beat 1: empty vo"
+    ],
+    "verdict": "revise"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 5.77,
+      "lint": 0,
+      "unsupported": 1,
+      "scores": {
+        "hook": 6,
+        "clarity": 7,
+        "emotional_arc": 5,
+        "value": 5,
+        "novelty": 4,
+        "factuality": 7,
+        "pacing": 5,
+        "cta": 6
+      }
+    },
+    {
+      "attempt": 2,
+      "weighted": 6.56,
+      "lint": 1,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 6,
+        "novelty": 5,
+        "factuality": 8,
+        "pacing": 6,
+        "cta": 7
+      }
+    },
+    {
+      "attempt": 3,
+      "weighted": 6.51,
+      "lint": 0,
+      "unsupported": 1,
+      "scores": {
+        "hook": 6,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 6,
+        "novelty": 5,
+        "factuality": 8,
+        "pacing": 6,
+        "cta": 6
+      }
+    }
+  ],
+  "reason": "script.lint=1; script.critic_score=6.56",
+  "finished": "2026-11-25T14:03:11",
+  "cost_usd": 0.069421,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.003389,
+    "writing": 0.066032,
+    "script_qa": 0.0
+  },
+  "ai_calls": 8,
+  "export_errors": [],
+  "errors": []
+}

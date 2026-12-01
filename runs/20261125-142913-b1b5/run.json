@@ -1,0 +1,46 @@
+{
+  "run_id": "20261125-142913-b1b5",
+  "started": "2026-11-25T14:29:13",
+  "status": "no_suitable_topic",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [],
+  "notes": [],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "GTA 6 criminal profiles",
+    "archetype": "entertainment",
+    "angle": "Explore why GTA 6\u2019s reported criminal-profile system has become a source of conflicting player guidance.",
+    "audience_value": "A reminder to distinguish confirmed game mechanics from circulating claims.",
+    "emotion": "curiosity",
+    "why_now": "Several recent guides discuss criminal profiles, while Forbes flags false information about the system.",
+    "headline_ids": [
+      0,
+      1,
+      2,
+      4,
+      6
+    ],
+    "suitability": 4,
+    "target_duration_s": 25,
+    "risks": [
+      "The headlines alone do not establish how the system works or which circulating claims are false.",
+      "Do not present purported gameplay details as verified without checking the underlying reporting.",
+      "Avoid implying that generic game footage depicts GTA 6."
+    ],
+    "ticker": "",
+    "skip": true
+  },
+  "reason": "suitability 4: ['The headlines alone do not establish how the system works or which circulating claims are false.', 'Do not present purported gameplay details as verified without checking the underlying reporting.', 'Avoid implying that generic game footage depicts GTA 6.']",
+  "finished": "2026-11-25T14:29:42",
+  "cost_usd": 0.010523,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.010523
+  },
+  "ai_calls": 1,
+  "export_errors": [],
+  "errors": []
+}

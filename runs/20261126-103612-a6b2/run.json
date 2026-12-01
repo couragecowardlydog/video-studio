@@ -1,0 +1,1296 @@
+{
+  "run_id": "20261126-103612-a6b2",
+  "started": "2026-11-26T10:36:12",
+  "status": "planned",
+  "region": "US",
+  "requested_topic": "Sodium-ion batteries enter mass-market cars",
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 188,
+      "threshold": [
+        28,
+        266
+      ],
+      "severity": "block",
+      "detail": "publishable range for the target platforms"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.6,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "Arcfox\u2019s sodium-ion battery plan is for a car\u2019s 12-volt system, not its motor, while other sodium-ion cars have been unveiled or delivered in China without a confirmed U.S. sale date for Changan\u2019s model.",
+      "threshold": "plain retell + clear hook + resolved ending",
+      "severity": "block",
+      "detail": "It distinguishes a 12-volt battery plan from a motor battery and supports the difference between announcements and actual deliveries with specific examples and dates."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    }
+  ],
+  "notes": [
+    "showrunner risk: This topic was covered recently, and the supplied headlines do not establish a fresh development that warrants a follow-up.",
+    "showrunner risk: Do not present mass-market availability, pricing, range, or performance as confirmed.",
+    "showrunner risk: Do not imply that South Korea's EV measures or Australia's manufacturing push specifically concern sodium-ion batteries.",
+    "beat 6: headline lacks required fields; kept text"
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "Sodium-ion batteries enter mass-market cars",
+    "archetype": "explainer",
+    "angle": "The key distinction for car buyers is between a battery chemistry making news and a car using it that they can actually buy.",
+    "audience_value": "Know what to look for in an EV battery announcement: a named model, a launch market, and a sale date.",
+    "emotion": "curiosity",
+    "why_now": "Autofile is highlighting sodium-ion batteries as separate headlines report planned EV support measures in South Korea and calls for more battery manufacturing in Australia. None of the supplied headlines establishes a new mass-market launch.",
+    "headline_ids": [
+      0,
+      2,
+      3
+    ],
+    "suitability": 3,
+    "risks": [
+      "This topic was covered recently, and the supplied headlines do not establish a fresh development that warrants a follow-up.",
+      "Do not present mass-market availability, pricing, range, or performance as confirmed.",
+      "Do not imply that South Korea's EV measures or Australia's manufacturing push specifically concern sodium-ion batteries."
+    ],
+    "ticker": "",
+    "skip": true
+  },
+  "headlines": [
+    {
+      "id": 0,
+      "title": "News / Enter sodium-ion batteries - Autofile",
+      "source": "Autofile",
+      "date": "Tue, 24 Nov 2026 18:02:58 GMT",
+      "topic": "Sodium-ion batteries enter mass-market cars"
+    },
+    {
+      "id": 2,
+      "title": "South Korea to unveil EV industry support measures as Chinese competition grows - The Economic Times",
+      "source": "The Economic Times",
+      "date": "Wed, 25 Nov 2026 05:09:21 GMT",
+      "topic": "Sodium-ion batteries enter mass-market cars"
+    },
+    {
+      "id": 3,
+      "title": "Australia urged to charge up battery manufacturing - inkl",
+      "source": "inkl",
+      "date": "Tue, 24 Nov 2026 05:15:51 GMT",
+      "topic": "Sodium-ion batteries enter mass-market cars"
+    }
+  ],
+  "host": {
+    "name": "Maya Chen",
+    "role": "News & explainers",
+    "voice_persona": "warm",
+    "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+    "voice_id": "marin",
+    "channel": "Signal & Story"
+  },
+  "playbook": {
+    "archetype": "explainer",
+    "version": 1,
+    "slot": "champion"
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: Sodium-ion batteries enter mass-market cars\nAngle: The key distinction for car buyers is between a battery chemistry making news and a car using it that they can actually buy.\nWhy it matters: Know what to look for in an EV battery announcement: a named model, a launch market, and a sale date.\nRecent coverage:\n- News / Enter sodium-ion batteries - Autofile (Autofile)\n- South Korea to unveil EV industry support measures as Chinese competition grows - The Economic Times (The Economic Times)\n- Australia urged to charge up battery manufacturing - inkl (inkl)\n",
+    "answer": "### Story desk\n## Research note \u2014 sodium-ion batteries in cars\n**As of November 26, 2026**\n\n**Bottom line:** \u201cSodium-ion enters cars\u201d can mean different things. The newest announcement is about a **12-volt auxiliary battery**, not the main battery that propels an EV. A separate CATL\u2013Changan program targets a sodium-ion **traction battery**, but its announced timing needs an update before calling it available to buy.\n\n- **What Autofile reported \u2014 November 25, 2026:** Chinese supplier Xupai says it will supply sodium-ion **12V auxiliary batteries** for BAIC\u2019s Arcfox EVs starting in 2027, with a target of at least 200,000 vehicles. The 12V battery powers non-propulsion functions; the announcement does not identify a specific Arcfox model or a customer sale date. **This is not evidence that Arcfox\u2019s main drive battery is sodium-ion.** ([autofile.co.nz](https://autofile.co.nz/enter-sodium-ion-batteries-))\n\n- **Separate traction-battery announcement \u2014 February 5, 2026:** CATL and Changan unveiled what they called the first mass-production passenger vehicle with a sodium-ion battery, initially saying it would reach the market by mid-2026. CATL\u2019s announcement did not name the model; contemporaneous reporting identified it as the Changan Qiyuan/Nevo A06. ([catl.com](https://www.catl.com/en/news/6720.html?trk=article-ssr-frontend-pulse_little-text-block))\n\n- **Timing caveat:** CATL\u2019s later 2026 update says its Naxtra sodium-ion battery is set for **full-scale mass production by the end of 2026**. The official material reviewed here does not confirm a retail sale date for the sodium-ion A06. Treat \u201cmid-2026\u201d as the original target, not proof the sodium version reached buyers then. ([catl.com](https://www.catl.com/en/news/6811.html))\n\n- **Avoid \u201cfirst sodium-ion car\u201d without qualification:** Small Chinese-market EVs using sodium-ion batteries had already appeared; the CATL\u2013Changan claim concerns a *mass-production passenger vehicle*, not the first sodium-ion vehicle of any kind. ([electrive.com](https://www.electrive.com/2026/02/09/changan-qiyuan-a06-receives-sodium-ion-batteries-from-catl/?utm_source=openai))\n\n**Buyer test for any announcement:** Is there a **named model**, a **specified sales market**, and a **concrete customer sale date**? For U.S. viewers, the announcements cited above do not establish a U.S. model or sale date.\n\n### Numbers desk\n## Research note \u2014 sodium-ion batteries in cars  \n**Reporting cutoff: November 26, 2026**\n\n**Bottom line:** The headline distinction is between a chemistry announcement and a car a buyer can actually order. CATL and Changan announced a sodium-ion passenger car in February; a separate November story concerns sodium batteries for a car\u2019s **12-volt auxiliary system**, not its propulsion battery. For US viewers, the reviewed announcements give no US model, price, or sale date.\n\n### What the announcements establish\n\n- **Changan/CATL \u2014 traction battery, China.** On **February 5, 2026**, CATL said Changan had unveiled what the companies called the first **mass-production passenger vehicle** equipped with sodium-ion batteries, and said it was set to reach the market by **mid-2026**. Trade coverage identifies the car as the **Changan Nevo/Qiyuan A06**. That target date has passed; in the sources reviewed, I could not verify whether the sodium-battery version has actually gone on sale or reached customers. **Status: unknown.** The official announcement names no US launch, price, or US sale date. ([catl.com](https://www.catl.com/en/news/6720.html?salename=Janisa))\n- **Don\u2019t call it the first sodium-ion car ever.** The IEA says a sodium-ion-powered electric car was introduced in China in **late 2023**. CATL and Changan\u2019s \u201cfirst\u201d claim is specifically about a **mass-production passenger vehicle**. ([iea.org](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries/))\n- **Xupai/BAIC Arcfox \u2014 auxiliary battery, not propulsion.** Autofile reported on **November 25, 2026**, that Xupai expects to supply sodium-ion batteries for BAIC\u2019s Arcfox EVs **from 2027**, for the **12-volt auxiliary system** that powers functions such as lights and displays\u2014not to drive the car. The story does not name an Arcfox model or specify a retail sale date. ([autofile.co.nz](https://autofile.co.nz/enter-sodium-ion-batteries-))\n\n### The numbers\u2014and what they mean\n\n| Figure | Source, date and measure | Plain-English scale / caveat |\n|---|---|---|\n| **Up to 175 Wh/kg** sodium-ion; versus **205 Wh/kg** LFP and **265 Wh/kg** NMC | IEA, *Global EV Outlook 2026*, \u201cElectric vehicle batteries\u201d section. These are reported upper-end **cell energy densities**. | At those upper limits, sodium stores about **15% less energy per kilogram than LFP** and **34% less than NMC**\u2014a cell-level comparison, not a direct prediction of a particular car\u2019s range. ([iea.org](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries/)) |\n| **Around 90% capacity retained at \u221240\u00b0C** | CATL\u2019s **February 5, 2026** announcement for its Naxtra sodium-ion battery; the IEA\u2019s 2026 report also describes latest-generation sodium-ion performance at around this level. | This is a cold-temperature **capacity-retention** claim, not a claim that the car keeps 90% of its range. CATL also claims nearly **3\u00d7** the discharge power of equivalent LFP batteries at **\u221230\u00b0C**; that is a manufacturer comparison. ([catl.com](https://www.catl.com/en/news/6720.html?salename=Janisa)) |\n| **About 350 km** sodium-ion SUV range, versus **400\u2013600 km** for lithium-ion | IEA, *Global EV Outlook 2026*. The IEA presents these as indicative ranges for an average SUV under average-weather conditions. | Roughly **218 miles** versus **249\u2013373 miles**. This is an IEA comparison across chemistries\u2014not a verified range test of the Nevo A06. ([iea.org](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries/)) |\n| Sodium-ion cell capacity: **just over 1%** of lithium-ion today; announced sodium projects for 2030: **about 7%** of committed lithium-ion capacity | IEA, *Global EV Outlook 2026*. Measures cell-manufacturing capacity and announced projects. | Today\u2019s sodium-ion manufacturing base is roughly **one part for every 100 parts** of lithium-ion capacity. The 2030 figure is announced capacity, not guaranteed production or vehicle sales. ([iea.org](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries/)) |\n| **At least 200,000 Arcfoxes** | Xupai estimate reported by Autofile, **November 25, 2026**, for vehicles it expects to equip with the 12V sodium-ion system. | A projected vehicle count, **not** 200,000 traction-battery EVs or confirmed deliveries. The article does not say whether this is an annual or cumulative figure. ([autofile.co.nz](https://autofile.co.nz/enter-sodium-ion-batteries-)) |\n| **90%** of automotive low-voltage applications within a decade | IAV projection, as reported by Autofile, **November 25, 2026**. | A forecast\u2014not current market share. It refers to **low-voltage applications**, not 90% of EVs using sodium-ion for propulsion. ([autofile.co.nz](https://autofile.co.nz/enter-sodium-ion-batteries-)) |\n| **$0.10/Wh** sodium-ion versus **$0.12\u2013$0.20/Wh** high-rate lithium | Xupai CEO estimate quoted to *Automotive News* and repeated by Autofile, **November 25, 2026**. | At the cell level, that quoted sodium price is about **17\u201350% lower** across the stated lithium range. It does **not** establish a saving of that size on a vehicle\u2019s total price. ([autofile.co.nz](https://autofile.co.nz/enter-sodium-ion-batteries-)) |\n| **43.5%** of South Korean new passenger-EV registrations | Reuters, republished by *The Economic Times*, **November 25, 2026**; first **nine months of 2026**, attributed to the Korea Automobile & Mobility Association. | A little over **four in ten**. The figure includes Tesla vehicles made in China, so it is not a count of Chinese-owned brands alone. It is context for the competition behind the policy story\u2014not evidence about sodium-ion adoption. ([ca.marketscreener.com](https://ca.marketscreener.com/news/south-korea-to-unveil-ev-industry-support-measures-as-chinese-competition-grows-ce7851dbdf80fe20)) |\n\n**Adjacent manufacturing context, not an EV-sales figure:** CSIRO\u2019s **November 4, 2026** release says its report identifies opportunities to make battery cell cans and copper current-collector foil in Australia, including for emerging sodium-ion batteries. The release cites a McKinsey projection of a **US$400-billion-plus** global lithium-ion battery value chain by 2030 and an Australian National Battery Strategy estimate that **96%** of the revenue opportunity is downstream of mining. These are broad industry estimates, not sodium-ion-car market forecasts. ([csiro.au](https://www.csiro.au/en/news/All/News/2026/November/Local-battery-manufacturing-sector))\n\n### Buyer-facing test for the video\n\nFor any battery announcement, ask: **Is there a named model? Which market? What is the sale date?** Then check whether the chemistry is the **main propulsion pack** or only an auxiliary battery. Here, Changan/CATL supplied a named-car announcement and a China-market target, but actual sodium-version sales remain unverified in the sources reviewed; the Arcfox story gives a supplier, brand and projected volume, but describes **12V auxiliary batteries** and leaves the model and retail date unspecified.\n\n### People desk\n## Research note \u2014 Sodium-ion batteries in cars  \n**For U.S. viewers | Checked November 26, 2026**\n\n**Bottom line:** Sodium-ion has made it into some Chinese passenger cars, but a battery announcement is not the same as a car a U.S. viewer can buy. And \u201cbattery in a car\u201d can mean a small auxiliary battery\u2014not the large pack that drives it.\n\n**A documented case:** JAC\u2019s Yiwei E10X began customer deliveries in China on January 5, 2024, with a 23.2-kWh sodium-ion pack. That is a real production-car example, not just a lab test\u2014but the available report does not identify individual buyers or establish broad sales. ([marklines.com](https://www.marklines.com/en/news/300982))\n\n**What the newer headlines mean:** CATL and Changan announced a mass-production sodium-ion passenger vehicle on February 5, 2026, saying it would reach the market by mid-2026. CATL\u2019s announcement did not name the vehicle or specify a retail market; later coverage identified it as the Changan Nevo A06. **I could not verify a primary-source confirmation that the sodium version reached retail or customer delivery by November 26.** That leaves a key buyer question unanswered. ([catl.com](https://www.catl.com/en/news/6720.html?salename=Janisa))\n\nA separate, more concrete supplier deal is **not a traction-battery announcement**: Xupai says it became a supplier of sodium-ion **low-voltage** systems for BAIC Arcfox EVs. Those 12-volt systems run auxiliary functions; they do not propel the car. Xupai\u2019s CEO, Desmond Zhang, told *Automotive News*, as quoted by *Autofile*: \u201cThis gives us a cost advantage at the cell level.\u201d That is a company executive\u2019s cell-cost claim\u2014not evidence of a lower sticker price. ([xupaipowertech.com](https://www.xupaipowertech.com/newshmo/59.html))\n\n**What changes for an ordinary U.S. viewer:** In the coverage reviewed, there is no named sodium-ion model with a confirmed U.S. launch market and sale date. So there is no verified basis to expect a U.S. shopper\u2019s price, range, or charging routine to change now. Whether the Nevo A06 sodium version actually went on sale in China remains **unknown from the primary sources located**. ([catl.com](https://www.catl.com/en/news/6720.html?salename=Janisa))\n\n**Useful reporting test:** Ask for **(1) the model and exact battery role, (2) the launch market, and (3) a sale or delivery date**. The South Korean support-measures story and Australia\u2019s battery-manufacturing coverage describe industrial policy and supply-chain ambitions; neither, by itself, shows a sodium-ion car available to buyers. ([ca.marketscreener.com](https://ca.marketscreener.com/news/south-korea-to-unveil-ev-industry-support-measures-as-chinese-competition-grows-ce7851dbdf80fe20))\n\n### Counter desk\n## Research note \u2014 sodium-ion in cars  \n*For U.S. viewers | Checked November 26, 2026*\n\n**Bottom line:** Sodium-ion has reached passenger cars in China\u2014but that is not the same as being a car most viewers can buy. The headline-grabbing Changan\u2013CATL announcement named the **Nevo/Qiyuan A06**, **China** and a **mid-2026** target. CATL said it expected 10,000\u201320,000 EVs with its sodium batteries in 2026; that was a forecast, not a delivery tally. I could not verify from the sources reviewed that the A06 sodium version actually went on sale or was delivered as promised. ([catl.com](https://www.catl.com/en/news/6720.html?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\n### What coverage leaves out\n\n- **\u201cFirst\u201d needs a qualifier.** JAC and Jiangling Motors began producing sodium-ion EVs in China in December 2023; JAC reported volume deliveries in January 2024. So Changan\u2019s \u201cfirst mass-production passenger vehicle\u201d claim is about its particular production program or scale\u2014not the first sodium-battery car ever made or delivered. Public reporting reviewed here does not establish how many earlier cars reached ordinary buyers. ([usitc.gov](https://www.usitc.gov/publications/332/pub5642.pdf?utm_source=openai))\n- **The technical trade-off is real.** The IEA says recent sodium-ion cells perform better in very low temperatures than lithium-ion, especially LFP, but their lower energy density still limits competitiveness. It expects sodium-ion to fit smaller-range cars and other applications better than long-range passenger EVs, at least for now. That complicates claims that cold-weather performance alone makes sodium-ion a broad replacement for lithium. ([iea.org](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries?utm_source=openai))\n- **A notable disagreement is over \u201ccheap.\u201d** Sodium uses abundant materials, but abundance does not establish that a car\u2019s battery pack will cost less. CATL\u2019s own framing is a **dual-chemistry** strategy; the IEA says sodium\u2019s competitiveness against LFP remains constrained at current lithium prices. Actual pack prices, buyer savings and independent real-world performance data remain unclear in the sources reviewed. ([catl.com](https://www.catl.com/en/news/6720.html?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n- **For U.S. buyers, the market test is still unmet.** I found no evidence in the reviewed sources of a sodium-ion passenger car for sale in the United States. The Changan announcement names a China-bound vehicle; it does not name a U.S. launch market or sale date. ([catl.com](https://www.catl.com/en/news/6720.html?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\n### Non-obvious link\n\nSodium-ion could matter even if it never dominates cars: it gives battery makers another chemistry to draw on when lithium prices spike, while potentially serving cold-climate or shorter-range vehicles. The likely story is **market segmentation and supply-chain insurance**, not sodium simply replacing lithium. ([iea.org](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries?utm_source=openai))\n\n**Buyer\u2019s checklist for the next announcement:** Is there a **named model**, a **specific market**, and an **actual sale or delivery date**? Then check whether the date became deliveries\u2014and whether the announced battery is in the purchasable trim, not merely a prototype, battery product, or planned lineup option.",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "## Research note \u2014 sodium-ion batteries in cars\n**As of November 26, 2026**\n\n**Bottom line:** \u201cSodium-ion enters cars\u201d can mean different things. The newest announcement is about a **12-volt auxiliary battery**, not the main battery that propels an EV. A separate CATL\u2013Changan program targets a sodium-ion **traction battery**, but its announced timing needs an update before calling it available to buy.\n\n- **What Autofile reported \u2014 November 25, 2026:** Chinese supplier Xupai says it will supply sodium-ion **12V auxiliary batteries** for BAIC\u2019s Arcfox EVs starting in 2027, with a target of at least 200,000 vehicles. The 12V battery powers non-propulsion functions; the announcement does not identify a specific Arcfox model or a customer sale date. **This is not evidence that Arcfox\u2019s main drive battery is sodium-ion.** ([autofile.co.nz](https://autofile.co.nz/enter-sodium-ion-batteries-))\n\n- **Separate traction-battery announcement \u2014 February 5, 2026:** CATL and Changan unveiled what they called the first mass-production passenger vehicle with a sodium-ion battery, initially saying it would reach the market by mid-2026. CATL\u2019s announcement did not name the model; contemporaneous reporting identified it as the Changan Qiyuan/Nevo A06. ([catl.com](https://www.catl.com/en/news/6720.html?trk=article-ssr-frontend-pulse_little-text-block))\n\n- **Timing caveat:** CATL\u2019s later 2026 update says its Naxtra sodium-ion battery is set for **full-scale mass production by the end of 2026**. The official material reviewed here does not confirm a retail sale date for the sodium-ion A06. Treat \u201cmid-2026\u201d as the original target, not proof the sodium version reached buyers then. ([catl.com](https://www.catl.com/en/news/6811.html))\n\n- **Avoid \u201cfirst sodium-ion car\u201d without qualification:** Small Chinese-market EVs using sodium-ion batteries had already appeared; the CATL\u2013Changan claim concerns a *mass-production passenger vehicle*, not the first sodium-ion vehicle of any kind. ([electrive.com](https://www.electrive.com/2026/02/09/changan-qiyuan-a06-receives-sodium-ion-batteries-from-catl/?utm_source=openai))\n\n**Buyer test for any announcement:** Is there a **named model**, a **specified sales market**, and a **concrete customer sale date**? For U.S. viewers, the announcements cited above do not establish a U.S. model or sale date.",
+        "sources": [
+          {
+            "title": "Autofile - News / Enter sodium-ion batteries",
+            "url": "https://autofile.co.nz/enter-sodium-ion-batteries-"
+          },
+          {
+            "title": "CATL and CHANGAN Launch World\u2019s First Mass-Production Sodium-Ion Passenger Vehicle",
+            "url": "https://www.catl.com/en/news/6720.html?trk=article-ssr-frontend-pulse_little-text-block"
+          },
+          {
+            "title": "CATL Unveils Six Major Innovations: Multi-Chemistry Systems to Redefine New Energy Mobility Experience",
+            "url": "https://www.catl.com/en/news/6811.html"
+          },
+          {
+            "title": "Changan Qiyuan A06 receives sodium-ion batteries from CATL - electrive.com",
+            "url": "https://www.electrive.com/2026/02/09/changan-qiyuan-a06-receives-sodium-ion-batteries-from-catl/"
+          }
+        ]
+      },
+      {
+        "desk": "numbers",
+        "answer": "## Research note \u2014 sodium-ion batteries in cars  \n**Reporting cutoff: November 26, 2026**\n\n**Bottom line:** The headline distinction is between a chemistry announcement and a car a buyer can actually order. CATL and Changan announced a sodium-ion passenger car in February; a separate November story concerns sodium batteries for a car\u2019s **12-volt auxiliary system**, not its propulsion battery. For US viewers, the reviewed announcements give no US model, price, or sale date.\n\n### What the announcements establish\n\n- **Changan/CATL \u2014 traction battery, China.** On **February 5, 2026**, CATL said Changan had unveiled what the companies called the first **mass-production passenger vehicle** equipped with sodium-ion batteries, and said it was set to reach the market by **mid-2026**. Trade coverage identifies the car as the **Changan Nevo/Qiyuan A06**. That target date has passed; in the sources reviewed, I could not verify whether the sodium-battery version has actually gone on sale or reached customers. **Status: unknown.** The official announcement names no US launch, price, or US sale date. ([catl.com](https://www.catl.com/en/news/6720.html?salename=Janisa))\n- **Don\u2019t call it the first sodium-ion car ever.** The IEA says a sodium-ion-powered electric car was introduced in China in **late 2023**. CATL and Changan\u2019s \u201cfirst\u201d claim is specifically about a **mass-production passenger vehicle**. ([iea.org](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries/))\n- **Xupai/BAIC Arcfox \u2014 auxiliary battery, not propulsion.** Autofile reported on **November 25, 2026**, that Xupai expects to supply sodium-ion batteries for BAIC\u2019s Arcfox EVs **from 2027**, for the **12-volt auxiliary system** that powers functions such as lights and displays\u2014not to drive the car. The story does not name an Arcfox model or specify a retail sale date. ([autofile.co.nz](https://autofile.co.nz/enter-sodium-ion-batteries-))\n\n### The numbers\u2014and what they mean\n\n| Figure | Source, date and measure | Plain-English scale / caveat |\n|---|---|---|\n| **Up to 175 Wh/kg** sodium-ion; versus **205 Wh/kg** LFP and **265 Wh/kg** NMC | IEA, *Global EV Outlook 2026*, \u201cElectric vehicle batteries\u201d section. These are reported upper-end **cell energy densities**. | At those upper limits, sodium stores about **15% less energy per kilogram than LFP** and **34% less than NMC**\u2014a cell-level comparison, not a direct prediction of a particular car\u2019s range. ([iea.org](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries/)) |\n| **Around 90% capacity retained at \u221240\u00b0C** | CATL\u2019s **February 5, 2026** announcement for its Naxtra sodium-ion battery; the IEA\u2019s 2026 report also describes latest-generation sodium-ion performance at around this level. | This is a cold-temperature **capacity-retention** claim, not a claim that the car keeps 90% of its range. CATL also claims nearly **3\u00d7** the discharge power of equivalent LFP batteries at **\u221230\u00b0C**; that is a manufacturer comparison. ([catl.com](https://www.catl.com/en/news/6720.html?salename=Janisa)) |\n| **About 350 km** sodium-ion SUV range, versus **400\u2013600 km** for lithium-ion | IEA, *Global EV Outlook 2026*. The IEA presents these as indicative ranges for an average SUV under average-weather conditions. | Roughly **218 miles** versus **249\u2013373 miles**. This is an IEA comparison across chemistries\u2014not a verified range test of the Nevo A06. ([iea.org](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries/)) |\n| Sodium-ion cell capacity: **just over 1%** of lithium-ion today; announced sodium projects for 2030: **about 7%** of committed lithium-ion capacity | IEA, *Global EV Outlook 2026*. Measures cell-manufacturing capacity and announced projects. | Today\u2019s sodium-ion manufacturing base is roughly **one part for every 100 parts** of lithium-ion capacity. The 2030 figure is announced capacity, not guaranteed production or vehicle sales. ([iea.org](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries/)) |\n| **At least 200,000 Arcfoxes** | Xupai estimate reported by Autofile, **November 25, 2026**, for vehicles it expects to equip with the 12V sodium-ion system. | A projected vehicle count, **not** 200,000 traction-battery EVs or confirmed deliveries. The article does not say whether this is an annual or cumulative figure. ([autofile.co.nz](https://autofile.co.nz/enter-sodium-ion-batteries-)) |\n| **90%** of automotive low-voltage applications within a decade | IAV projection, as reported by Autofile, **November 25, 2026**. | A forecast\u2014not current market share. It refers to **low-voltage applications**, not 90% of EVs using sodium-ion for propulsion. ([autofile.co.nz](https://autofile.co.nz/enter-sodium-ion-batteries-)) |\n| **$0.10/Wh** sodium-ion versus **$0.12\u2013$0.20/Wh** high-rate lithium | Xupai CEO estimate quoted to *Automotive News* and repeated by Autofile, **November 25, 2026**. | At the cell level, that quoted sodium price is about **17\u201350% lower** across the stated lithium range. It does **not** establish a saving of that size on a vehicle\u2019s total price. ([autofile.co.nz](https://autofile.co.nz/enter-sodium-ion-batteries-)) |\n| **43.5%** of South Korean new passenger-EV registrations | Reuters, republished by *The Economic Times*, **November 25, 2026**; first **nine months of 2026**, attributed to the Korea Automobile & Mobility Association. | A little over **four in ten**. The figure includes Tesla vehicles made in China, so it is not a count of Chinese-owned brands alone. It is context for the competition behind the policy story\u2014not evidence about sodium-ion adoption. ([ca.marketscreener.com](https://ca.marketscreener.com/news/south-korea-to-unveil-ev-industry-support-measures-as-chinese-competition-grows-ce7851dbdf80fe20)) |\n\n**Adjacent manufacturing context, not an EV-sales figure:** CSIRO\u2019s **November 4, 2026** release says its report identifies opportunities to make battery cell cans and copper current-collector foil in Australia, including for emerging sodium-ion batteries. The release cites a McKinsey projection of a **US$400-billion-plus** global lithium-ion battery value chain by 2030 and an Australian National Battery Strategy estimate that **96%** of the revenue opportunity is downstream of mining. These are broad industry estimates, not sodium-ion-car market forecasts. ([csiro.au](https://www.csiro.au/en/news/All/News/2026/November/Local-battery-manufacturing-sector))\n\n### Buyer-facing test for the video\n\nFor any battery announcement, ask: **Is there a named model? Which market? What is the sale date?** Then check whether the chemistry is the **main propulsion pack** or only an auxiliary battery. Here, Changan/CATL supplied a named-car announcement and a China-market target, but actual sodium-version sales remain unverified in the sources reviewed; the Arcfox story gives a supplier, brand and projected volume, but describes **12V auxiliary batteries** and leaves the model and retail date unspecified.",
+        "sources": [
+          {
+            "title": "CATL and CHANGAN Launch World\u2019s First Mass-Production Sodium-Ion Passenger Vehicle",
+            "url": "https://www.catl.com/en/news/6720.html?salename=Janisa"
+          },
+          {
+            "title": "Electric vehicle batteries - Global EV Outlook 2026 - IEA",
+            "url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries/"
+          },
+          {
+            "title": "Autofile - News / Enter sodium-ion batteries",
+            "url": "https://autofile.co.nz/enter-sodium-ion-batteries-"
+          },
+          {
+            "title": "South Korea to unveil EV industry support measures as Chinese competition grows | MarketScreener Canada",
+            "url": "https://ca.marketscreener.com/news/south-korea-to-unveil-ev-industry-support-measures-as-chinese-competition-grows-ce7851dbdf80fe20"
+          },
+          {
+            "title": "Australia has the ingredients to build a local battery manufacturing sector - CSIRO",
+            "url": "https://www.csiro.au/en/news/All/News/2026/November/Local-battery-manufacturing-sector"
+          }
+        ]
+      },
+      {
+        "desk": "people",
+        "answer": "## Research note \u2014 Sodium-ion batteries in cars  \n**For U.S. viewers | Checked November 26, 2026**\n\n**Bottom line:** Sodium-ion has made it into some Chinese passenger cars, but a battery announcement is not the same as a car a U.S. viewer can buy. And \u201cbattery in a car\u201d can mean a small auxiliary battery\u2014not the large pack that drives it.\n\n**A documented case:** JAC\u2019s Yiwei E10X began customer deliveries in China on January 5, 2024, with a 23.2-kWh sodium-ion pack. That is a real production-car example, not just a lab test\u2014but the available report does not identify individual buyers or establish broad sales. ([marklines.com](https://www.marklines.com/en/news/300982))\n\n**What the newer headlines mean:** CATL and Changan announced a mass-production sodium-ion passenger vehicle on February 5, 2026, saying it would reach the market by mid-2026. CATL\u2019s announcement did not name the vehicle or specify a retail market; later coverage identified it as the Changan Nevo A06. **I could not verify a primary-source confirmation that the sodium version reached retail or customer delivery by November 26.** That leaves a key buyer question unanswered. ([catl.com](https://www.catl.com/en/news/6720.html?salename=Janisa))\n\nA separate, more concrete supplier deal is **not a traction-battery announcement**: Xupai says it became a supplier of sodium-ion **low-voltage** systems for BAIC Arcfox EVs. Those 12-volt systems run auxiliary functions; they do not propel the car. Xupai\u2019s CEO, Desmond Zhang, told *Automotive News*, as quoted by *Autofile*: \u201cThis gives us a cost advantage at the cell level.\u201d That is a company executive\u2019s cell-cost claim\u2014not evidence of a lower sticker price. ([xupaipowertech.com](https://www.xupaipowertech.com/newshmo/59.html))\n\n**What changes for an ordinary U.S. viewer:** In the coverage reviewed, there is no named sodium-ion model with a confirmed U.S. launch market and sale date. So there is no verified basis to expect a U.S. shopper\u2019s price, range, or charging routine to change now. Whether the Nevo A06 sodium version actually went on sale in China remains **unknown from the primary sources located**. ([catl.com](https://www.catl.com/en/news/6720.html?salename=Janisa))\n\n**Useful reporting test:** Ask for **(1) the model and exact battery role, (2) the launch market, and (3) a sale or delivery date**. The South Korean support-measures story and Australia\u2019s battery-manufacturing coverage describe industrial policy and supply-chain ambitions; neither, by itself, shows a sodium-ion car available to buyers. ([ca.marketscreener.com](https://ca.marketscreener.com/news/south-korea-to-unveil-ev-industry-support-measures-as-chinese-competition-grows-ce7851dbdf80fe20))",
+        "sources": [
+          {
+            "title": "[Gen-AI Analysis] Yiwei officially delivers world\u2019s first production vehicle with sodium-ion battery - MarkLines Automotive Information & Gen-AI Platform",
+            "url": "https://www.marklines.com/en/news/300982"
+          },
+          {
+            "title": "CATL and CHANGAN Launch World\u2019s First Mass-Production Sodium-Ion Passenger Vehicle",
+            "url": "https://www.catl.com/en/news/6720.html?salename=Janisa"
+          },
+          {
+            "title": "www.xupaipowertech.com",
+            "url": "https://www.xupaipowertech.com/newshmo/59.html"
+          },
+          {
+            "title": "South Korea to unveil EV industry support measures as Chinese competition grows | MarketScreener Canada",
+            "url": "https://ca.marketscreener.com/news/south-korea-to-unveil-ev-industry-support-measures-as-chinese-competition-grows-ce7851dbdf80fe20"
+          }
+        ]
+      },
+      {
+        "desk": "counter",
+        "answer": "## Research note \u2014 sodium-ion in cars  \n*For U.S. viewers | Checked November 26, 2026*\n\n**Bottom line:** Sodium-ion has reached passenger cars in China\u2014but that is not the same as being a car most viewers can buy. The headline-grabbing Changan\u2013CATL announcement named the **Nevo/Qiyuan A06**, **China** and a **mid-2026** target. CATL said it expected 10,000\u201320,000 EVs with its sodium batteries in 2026; that was a forecast, not a delivery tally. I could not verify from the sources reviewed that the A06 sodium version actually went on sale or was delivered as promised. ([catl.com](https://www.catl.com/en/news/6720.html?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\n### What coverage leaves out\n\n- **\u201cFirst\u201d needs a qualifier.** JAC and Jiangling Motors began producing sodium-ion EVs in China in December 2023; JAC reported volume deliveries in January 2024. So Changan\u2019s \u201cfirst mass-production passenger vehicle\u201d claim is about its particular production program or scale\u2014not the first sodium-battery car ever made or delivered. Public reporting reviewed here does not establish how many earlier cars reached ordinary buyers. ([usitc.gov](https://www.usitc.gov/publications/332/pub5642.pdf?utm_source=openai))\n- **The technical trade-off is real.** The IEA says recent sodium-ion cells perform better in very low temperatures than lithium-ion, especially LFP, but their lower energy density still limits competitiveness. It expects sodium-ion to fit smaller-range cars and other applications better than long-range passenger EVs, at least for now. That complicates claims that cold-weather performance alone makes sodium-ion a broad replacement for lithium. ([iea.org](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries?utm_source=openai))\n- **A notable disagreement is over \u201ccheap.\u201d** Sodium uses abundant materials, but abundance does not establish that a car\u2019s battery pack will cost less. CATL\u2019s own framing is a **dual-chemistry** strategy; the IEA says sodium\u2019s competitiveness against LFP remains constrained at current lithium prices. Actual pack prices, buyer savings and independent real-world performance data remain unclear in the sources reviewed. ([catl.com](https://www.catl.com/en/news/6720.html?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n- **For U.S. buyers, the market test is still unmet.** I found no evidence in the reviewed sources of a sodium-ion passenger car for sale in the United States. The Changan announcement names a China-bound vehicle; it does not name a U.S. launch market or sale date. ([catl.com](https://www.catl.com/en/news/6720.html?trk=article-ssr-frontend-pulse_little-text-block&utm_source=openai))\n\n### Non-obvious link\n\nSodium-ion could matter even if it never dominates cars: it gives battery makers another chemistry to draw on when lithium prices spike, while potentially serving cold-climate or shorter-range vehicles. The likely story is **market segmentation and supply-chain insurance**, not sodium simply replacing lithium. ([iea.org](https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries?utm_source=openai))\n\n**Buyer\u2019s checklist for the next announcement:** Is there a **named model**, a **specific market**, and an **actual sale or delivery date**? Then check whether the date became deliveries\u2014and whether the announced battery is in the purchasable trim, not merely a prototype, battery product, or planned lineup option.",
+        "sources": [
+          {
+            "title": "CATL and CHANGAN Launch World\u2019s First Mass-Production Sodium-Ion Passenger Vehicle",
+            "url": "https://www.catl.com/en/news/6720.html?trk=article-ssr-frontend-pulse_little-text-block"
+          },
+          {
+            "title": "USMCA Automotive Rules of Origin: Economic Impact and Operation, 2025 Report",
+            "url": "https://www.usitc.gov/publications/332/pub5642.pdf"
+          },
+          {
+            "title": "Electric vehicle batteries - Global EV Outlook 2026 - IEA",
+            "url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Autofile - News / Enter sodium-ion batteries",
+        "url": "https://autofile.co.nz/enter-sodium-ion-batteries-"
+      },
+      {
+        "title": "CATL and CHANGAN Launch World\u2019s First Mass-Production Sodium-Ion Passenger Vehicle",
+        "url": "https://www.catl.com/en/news/6720.html?trk=article-ssr-frontend-pulse_little-text-block"
+      },
+      {
+        "title": "CATL Unveils Six Major Innovations: Multi-Chemistry Systems to Redefine New Energy Mobility Experience",
+        "url": "https://www.catl.com/en/news/6811.html"
+      },
+      {
+        "title": "Changan Qiyuan A06 receives sodium-ion batteries from CATL - electrive.com",
+        "url": "https://www.electrive.com/2026/02/09/changan-qiyuan-a06-receives-sodium-ion-batteries-from-catl/"
+      },
+      {
+        "title": "CATL and CHANGAN Launch World\u2019s First Mass-Production Sodium-Ion Passenger Vehicle",
+        "url": "https://www.catl.com/en/news/6720.html?salename=Janisa"
+      },
+      {
+        "title": "Electric vehicle batteries - Global EV Outlook 2026 - IEA",
+        "url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries/"
+      },
+      {
+        "title": "South Korea to unveil EV industry support measures as Chinese competition grows | MarketScreener Canada",
+        "url": "https://ca.marketscreener.com/news/south-korea-to-unveil-ev-industry-support-measures-as-chinese-competition-grows-ce7851dbdf80fe20"
+      },
+      {
+        "title": "Australia has the ingredients to build a local battery manufacturing sector - CSIRO",
+        "url": "https://www.csiro.au/en/news/All/News/2026/November/Local-battery-manufacturing-sector"
+      },
+      {
+        "title": "[Gen-AI Analysis] Yiwei officially delivers world\u2019s first production vehicle with sodium-ion battery - MarkLines Automotive Information & Gen-AI Platform",
+        "url": "https://www.marklines.com/en/news/300982"
+      },
+      {
+        "title": "www.xupaipowertech.com",
+        "url": "https://www.xupaipowertech.com/newshmo/59.html"
+      },
+      {
+        "title": "USMCA Automotive Rules of Origin: Economic Impact and Operation, 2025 Report",
+        "url": "https://www.usitc.gov/publications/332/pub5642.pdf"
+      },
+      {
+        "title": "Electric vehicle batteries - Global EV Outlook 2026 - IEA",
+        "url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries"
+      }
+    ],
+    "searches": [
+      "sodium ion battery mass market car named model launch date sale 2025 2026 official",
+      "site:catl.com sodium ion passenger car Changan 2026 launch",
+      "sodium-ion EV car sale date mass production model 2025 2026 China",
+      "\"Enter sodium-ion batteries\" Autofile",
+      "Changan Nevo A06 sodium ion on sale October November 2026 launch official",
+      "site:global.changan.com sodium ion A06 sale date 2026",
+      "CATL Changan sodium ion mass production car market release Q4 2026 official",
+      "site:catl.com sodium-ion passenger car Changan A06 market release 2026",
+      "Xupai BAIC Arcfox sodium ion 12 volt 200,000 2027 November 2026",
+      "Xupai sodium ion Arcfox 2027 Automotive News low voltage battery",
+      "Changan Nevo A06 sodium-ion battery sale November 2026 retail China",
+      "Changan Nevo A06 sodium ion 45 kWh officially model February 2026",
+      "\"Enter sodium-ion batteries\" Autofile",
+      "\"South Korea to unveil EV industry support measures as Chinese competition grows\"",
+      "\"Australia urged to charge up battery manufacturing\" inkl",
+      "sodium ion battery mass market car named model launch date 2026",
+      "Changan Nevo A06 sodium ion on sale delivery 2026 sale date November",
+      "\"Nevo A06\" sodium-ion retail deliveries 2026 price on sale",
+      "\"Australia urged to charge up battery manufacturing\" battery figures CSIRO report November 2026",
+      "Australia battery manufacturing report battery manufacturing investment 2026 Australian government number",
+      "site:changan.com sodium ion Nevo A06 mid 2026 launch retail sodium battery 2026",
+      "Changan Nevo A06 sodium-ion delayed Q4 2026 no deliveries official",
+      "United States sodium ion passenger car on sale 2026 sodium ion EV US",
+      "\u957f\u5b89 \u542f\u6e90 A06 \u94a0\u7535\u7248 \u4e0a\u5e02 \u4ea4\u4ed8 2026 11\u6708",
+      "\u957f\u5b89\u542f\u6e90A06 \u94a0\u7535\u6c60\u7248 \u91cf\u4ea7 \u4ea4\u4ed8 2026 \u4e0a\u5e02",
+      "Changan A06 sodium-ion sales launch November 2026 Nevo A06 sodium variant",
+      "\"sodium-ion\" \"Nevo A06\" \"Q4\" 2026",
+      "South Korea EV support measures announced November 26 2026 finance ministry measures amount EV industry",
+      "South Korea unveils EV industry support measures November 27 2026 Chinese competition subsidies",
+      "2026 11 26 Korea electric vehicle support package measures announced Finance Ministry",
+      "\"Enter sodium-ion batteries\" Autofile",
+      "\"South Korea to unveil EV industry support measures\" Chinese competition Economic Times",
+      "\"Australia urged to charge up battery manufacturing\" inkl",
+      "sodium-ion battery mass market car named model launch market sale date official 2025 2026",
+      "site:catl.com sodium ion Changan Nevo A06 mid 2026 sales launch deliveries",
+      "Changan Nevo A06 sodium ion battery sale deliveries mid 2026 official",
+      "Xupai Arcfox sodium ion 200000 cars quote cost advantage low voltage Autofile November 2026",
+      "US sodium ion passenger car available for sale sodium ion EV 2026 official",
+      "\"This gives us a cost advantage at the cell level\" Zhang sodium Xupai",
+      "\"Xupai\" \"Arcfox\" \"200,000\" sodium-ion battery Automotive News",
+      "site:jac.com.cn Yiwei sodium ion E10X 2024 battery launch",
+      "JAC Yiwei E10X sodium ion battery customer sales official 2024",
+      "sodium ion battery mass market car named model launch market sale date 2026",
+      "sodium ion battery passenger car production 2025 2026 JAC Yiwei sold model China sodium ion",
+      "sodium ion batteries electric vehicles counter evidence cold weather energy density experts 2025",
+      "CATL sodium ion battery passenger car launch mass production 2025 official",
+      "Changan Nevo A06 sodium ion on sale deliveries mid 2026 actual sales",
+      "\u957f\u5b89 \u542f\u6e90 A06 \u94a0\u79bb\u5b50 2026 \u4ea4\u4ed8 \u4e0a\u5e02 sodium ion actual launch",
+      "CATL Changan sodium ion Nevo A06 market launch sale date official mid 2026",
+      "sodium ion EV market car sales JAC Yiwei deliveries 2024 small volume evidence",
+      "\u957f\u5b89\u542f\u6e90 A06 \u94a0\u7535\u7248 \u5df2\u4e0a\u5e02 \u4ea4\u4ed8 2026 11\u6708",
+      "\u957f\u5b89\u542f\u6e90A06\u94a0\u7535\u7248 2026 \u4ea4\u4ed8 \u4e0a\u5e02 \u94a0\u65b0",
+      "site:changan.com sodium ion Nevo A06 delivery 2026",
+      "CATL sodium ion 2026 passenger car sales 10000 20000 forecast source"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "Autofile reported that Xupai plans to supply sodium-ion auxiliary batteries for BAIC's Arcfox EVs starting in 2027.",
+          "figure": "2027",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Autofile",
+          "url": "https://autofile.co.nz/enter-sodium-ion-batteries-",
+          "date": "November 25, 2026",
+          "confidence": "reported",
+          "id": "F1"
+        },
+        {
+          "claim": "The announced Arcfox sodium-ion battery is for the 12-volt auxiliary system, not for driving the car.",
+          "figure": "12 volts",
+          "comparison": "",
+          "kind": "counter",
+          "source": "Autofile",
+          "url": "https://autofile.co.nz/enter-sodium-ion-batteries-",
+          "date": "November 25, 2026",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "Xupai expects to equip at least 200,000 Arcfox vehicles with its sodium-ion auxiliary battery.",
+          "figure": "at least 200,000 vehicles",
+          "comparison": "",
+          "kind": "number",
+          "source": "Autofile",
+          "url": "https://autofile.co.nz/enter-sodium-ion-batteries-",
+          "date": "November 25, 2026",
+          "confidence": "estimate",
+          "id": "F3"
+        },
+        {
+          "claim": "Autofile's report did not name a specific Arcfox model for the sodium-ion auxiliary battery.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Autofile",
+          "url": "https://autofile.co.nz/enter-sodium-ion-batteries-",
+          "date": "November 25, 2026",
+          "confidence": "reported",
+          "id": "F4"
+        },
+        {
+          "claim": "CATL and Changan unveiled a passenger car with a sodium-ion propulsion battery.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "CATL",
+          "url": "https://www.catl.com/en/news/6720.html?salename=Janisa",
+          "date": "February 5, 2026",
+          "confidence": "confirmed",
+          "id": "F5"
+        },
+        {
+          "claim": "CATL initially said the Changan sodium-ion car would reach the market by mid-2026.",
+          "figure": "mid-2026",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "CATL",
+          "url": "https://www.catl.com/en/news/6720.html?salename=Janisa",
+          "date": "February 5, 2026",
+          "confidence": "estimate",
+          "id": "F6"
+        },
+        {
+          "claim": "Electrive identified the Changan sodium-ion car as the Qiyuan A06, also known as the Nevo A06.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "electrive.com",
+          "url": "https://www.electrive.com/2026/02/09/changan-qiyuan-a06-receives-sodium-ion-batteries-from-catl/",
+          "date": "February 9, 2026",
+          "confidence": "reported",
+          "id": "F7"
+        },
+        {
+          "claim": "CATL later set an end-of-2026 target for full-scale production of its Naxtra sodium-ion battery.",
+          "figure": "end of 2026",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "CATL",
+          "url": "https://www.catl.com/en/news/6811.html",
+          "date": "2026",
+          "confidence": "estimate",
+          "id": "F8"
+        },
+        {
+          "claim": "CATL's February announcement did not give a U.S. sale date for the Changan sodium-ion car.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "CATL",
+          "url": "https://www.catl.com/en/news/6720.html?salename=Janisa",
+          "date": "February 5, 2026",
+          "confidence": "confirmed",
+          "id": "F9"
+        },
+        {
+          "claim": "MarkLines reported that customer deliveries of JAC's sodium-ion Yiwei E10X began in China on January 5, 2024.",
+          "figure": "January 5, 2024",
+          "comparison": "",
+          "kind": "counter",
+          "source": "MarkLines",
+          "url": "https://www.marklines.com/en/news/300982",
+          "date": "January 5, 2024",
+          "confidence": "reported",
+          "id": "F10"
+        },
+        {
+          "claim": "The IEA puts upper-end sodium-ion cell energy density at 175 watt-hours per kilogram.",
+          "figure": "up to 175 Wh/kg",
+          "comparison": "About 15% less energy per kilogram than the IEA's upper-end figure of 205 Wh/kg for lithium iron phosphate cells. This is a cell comparison, not a vehicle range test.",
+          "kind": "number",
+          "source": "International Energy Agency",
+          "url": "https://www.iea.org/reports/global-ev-outlook-2026/electric-vehicle-batteries/",
+          "date": "2026",
+          "confidence": "confirmed",
+          "id": "F11"
+        }
+      ],
+      "surprise": "The sodium-ion battery announced for Arcfox EVs runs auxiliary equipment and does not drive the car.",
+      "human_stake": "For a U.S. shopper who needs a car now, the announcements reviewed provide no confirmed U.S. sale date or sticker price for an EV with a sodium-ion propulsion battery.",
+      "viewer_relevance": "Before treating an EV battery headline as a shopping option, check the exact model and trim, which battery uses the chemistry, where the car will be sold, and whether customers can actually order it.",
+      "open_questions": [
+        "Did the sodium-ion Changan A06 go on sale or reach customers in China by November 26, 2026? The reviewed sources do not verify either.",
+        "Which Arcfox models will get the sodium-ion auxiliary battery, and when will those versions go on sale?",
+        "Is Xupai's target of at least 200,000 vehicles annual or cumulative?",
+        "Will any automaker confirm a U.S. model, trim, and sale date for a car with sodium-ion propulsion?",
+        "What will buyers pay for a sodium-ion propulsion trim, and what range will independent tests measure?"
+      ],
+      "visual_world": [
+        "A technician checking a 12-volt auxiliary battery with a multimeter",
+        "An underfloor EV propulsion pack on a workshop lift",
+        "An EV's headlights switching on in a garage",
+        "A dashboard display lighting up at startup",
+        "Battery cells moving along a factory conveyor",
+        "A battery cell being loaded into a cold-test chamber",
+        "Compact electric cars parked on a dealership lot in China",
+        "A shopper checking a vehicle specification sheet at a dealership"
+      ]
+    }
+  },
+  "treatment": {
+    "logline": "A reported plan to put sodium-ion batteries in Arcfox EVs is a useful buying lesson, not a new mass-market launch: first check what the battery powers, then check whether the car is actually for sale.",
+    "central_question": "Does a sodium-ion battery announcement mean there\u2019s an EV you can buy that runs on it?",
+    "surprise": "The sodium-ion battery planned for Arcfox EVs serves the 12-volt auxiliary system, not the motor that drives the car.",
+    "viewer_stakes": "If you\u2019re shopping in the U.S., the announcements reviewed don\u2019t give you a confirmed sale date or sticker price for an EV with sodium-ion propulsion.",
+    "subscribe_promise": "Signal & Story checks which battery the headline means and follows the named model from announcement to customer delivery.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "Arcfox\u2019s planned sodium-ion battery won\u2019t drive the car.",
+        "fact_ids": [
+          "F1",
+          "F2"
+        ],
+        "seconds": 4.0,
+        "visual": "An EV\u2019s headlights switch on in a dark garage; cut to a close-up of a 12-volt battery."
+      },
+      {
+        "purpose": "setup",
+        "point": "The 12-volt battery powers equipment like the lights; the separate propulsion pack powers the motor.",
+        "fact_ids": [
+          "F2"
+        ],
+        "seconds": 6.0,
+        "visual": "Split screen: a technician probes the 12-volt battery with a multimeter while an underfloor propulsion pack sits on a workshop lift."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Autofile reports that Xupai plans to start supplying Arcfox in 2027 and expects to equip at least 200,000 vehicles, but the report names no specific model.",
+        "fact_ids": [
+          "F1",
+          "F3",
+          "F4"
+        ],
+        "seconds": 11.0,
+        "visual": "Headline card with \u2018Supply planned from 2027\u2019 and \u2018200,000+ vehicles expected\u2019; the model field reads \u2018Not named.\u2019"
+      },
+      {
+        "purpose": "rehook",
+        "point": "Changan\u2019s A06 really does have a sodium-ion propulsion version, but unveiling it isn\u2019t the same as selling it.",
+        "fact_ids": [
+          "F5",
+          "F7"
+        ],
+        "seconds": 8.0,
+        "visual": "Changan A06 unveiling card beside a vehicle order form with the availability field blank."
+      },
+      {
+        "purpose": "escalation",
+        "point": "CATL initially targeted mid-2026 for the Changan\u2019s market debut, but the reviewed sources don\u2019t verify that it went on sale.",
+        "fact_ids": [
+          "F6",
+          "F9"
+        ],
+        "seconds": 8.0,
+        "visual": "Timeline card with a dotted marker at \u2018Mid-2026: initial target\u2019 and no confirmed sale marker."
+      },
+      {
+        "purpose": "turn",
+        "point": "The dossier does have a delivery example: MarkLines reported that JAC\u2019s sodium-ion Yiwei E10X reached customers in China in January 2024.",
+        "fact_ids": [
+          "F10"
+        ],
+        "seconds": 9.0,
+        "visual": "Compact EVs on a dealership lot in China, with a sourced card reading \u2018Yiwei E10X \u00b7 China \u00b7 Customer deliveries reported January 5, 2024.\u2019"
+      },
+      {
+        "purpose": "payoff",
+        "point": "Those China deliveries show that customers got the technology, not that the latest headline gives U.S. shoppers a car they can order.",
+        "fact_ids": [
+          "F1",
+          "F2",
+          "F9",
+          "F10"
+        ],
+        "seconds": 9.0,
+        "visual": "Two cards side by side: \u2018China: deliveries reported\u2019 and \u2018U.S.: no sale date confirmed in sources reviewed.\u2019"
+      },
+      {
+        "purpose": "takeaway",
+        "point": "Check which battery uses sodium-ion, then look for the exact model and trim, the launch market, and the date orders open.",
+        "fact_ids": [],
+        "seconds": 9.0,
+        "visual": "A shopper checks a spec sheet as four fields are highlighted: battery role, model and trim, market, and order date."
+      },
+      {
+        "purpose": "question",
+        "point": "Which EV battery headline would you put through this checklist?",
+        "fact_ids": [],
+        "seconds": 4.0,
+        "visual": "Return to the opening headlight shot with the checklist beside it."
+      }
+    ],
+    "runtime_reason": "Hold this as a 68-second evergreen explainer rather than a news follow-up: the auxiliary-battery plan, propulsion-car unveiling, and reported customer deliveries each show a different level of evidence.",
+    "runtime_s": 68,
+    "notes": []
+  },
+  "target_duration_s": 68,
+  "cold_viewer": {
+    "understood": true,
+    "retell": "Arcfox\u2019s sodium-ion battery plan is for a car\u2019s 12-volt system, not its motor, while other sodium-ion cars have been unveiled or delivered in China without a confirmed U.S. sale date for Changan\u2019s model.",
+    "opening_promise": "The opening clearly identifies Arcfox and the key question: its announced battery won\u2019t drive the car; the video will clarify what that means for buying a sodium-ion car.",
+    "ending_payoff": "The ending answers that an announcement alone doesn\u2019t mean a car is available and gives a specific check: what the battery powers, plus the model, market, and order date.",
+    "confusion": "",
+    "learned": "Autofile reports Xupai plans to begin in 2027 and expects to equip at least 200,000 vehicles, but names no model. MarkLines reported deliveries of JAC\u2019s sodium-ion Yiwei E10X in China starting in January 2024.",
+    "worth_following": true,
+    "why": "It distinguishes a 12-volt battery plan from a motor battery and supports the difference between announcements and actual deliveries with specific examples and dates."
+  },
+  "script": {
+    "title": "Does a Sodium-Ion Battery Mean a Car You Can Buy?",
+    "description": "A battery announcement isn\u2019t the same as a car you can order. Sources: Autofile, CATL, Electrive and MarkLines. #ElectricVehicles #SodiumIon #BatteryTech #CarBuying",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "Arcfox has a sodium-ion battery plan... but that battery won\u2019t drive the car.",
+        "text": "A battery that won\u2019t drive the car",
+        "kicker": "The catch",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "electric car headlights dark garage",
+          "car battery close up"
+        ],
+        "emphasis": [
+          "won\u2019t drive the car"
+        ],
+        "fact_ids": [
+          "F1",
+          "F2"
+        ]
+      },
+      {
+        "kind": "title",
+        "vo": "So does a sodium-ion announcement mean there\u2019s a car you can buy?",
+        "text": "Can you actually buy one?",
+        "kicker": "Sodium-ion cars",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "electric car dealership",
+          "car shopping showroom"
+        ],
+        "emphasis": [],
+        "fact_ids": []
+      },
+      {
+        "kind": "text",
+        "vo": "Autofile says the planned battery is for the twelve-volt system, which powers things like the lights. A separate battery powers the motor.",
+        "text": "Two batteries, different jobs",
+        "kicker": "How it works",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "mechanic testing car battery",
+          "electric vehicle battery workshop"
+        ],
+        "emphasis": [
+          "A separate battery powers the motor"
+        ],
+        "fact_ids": [
+          "F2"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "Autofile reports supplier Xupai plans to start in twenty twenty-seven and expects to equip at least two hundred thousand vehicles. But the report names no model.",
+        "text": "",
+        "kicker": "A supplier\u2019s plan",
+        "value": "200,000+",
+        "value_cue": "at least two hundred thousand vehicles",
+        "label": "Arcfox vehicles expected to get auxiliary batteries",
+        "source": "Autofile",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "battery factory production line",
+          "electric cars assembly line",
+          "car specifications document"
+        ],
+        "emphasis": [
+          "the report names no model"
+        ],
+        "fact_ids": [
+          "F1",
+          "F3",
+          "F4"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "But there\u2019s another car: Changan\u2019s A zero six was unveiled with a sodium-ion battery that does power the motor.",
+        "text": "A different battery story",
+        "kicker": "Look closer",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "electric sedan motor show",
+          "electric car battery close up"
+        ],
+        "emphasis": [
+          "does power the motor"
+        ],
+        "fact_ids": [
+          "F5",
+          "F7"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Battery maker CATL initially targeted a market debut by mid-twenty twenty-six. The sources we reviewed don\u2019t confirm it went on sale.",
+        "text": "A target isn\u2019t a sale",
+        "kicker": "The gap",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "calendar date close up",
+          "empty car showroom"
+        ],
+        "emphasis": [
+          "don\u2019t confirm it went on sale"
+        ],
+        "fact_ids": [
+          "F6"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Still, this technology has reached customers. MarkLines reported deliveries of JAC\u2019s sodium-ion Yiwei E ten X in China, starting in January twenty twenty-four.",
+        "text": "Customers did get a car",
+        "kicker": "The counterpoint",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "compact electric cars dealership",
+          "city electric car delivery"
+        ],
+        "emphasis": [
+          "reached customers"
+        ],
+        "fact_ids": [
+          "F10"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "That\u2019s evidence of deliveries in China, not a confirmed American sale date for the Changan. CATL\u2019s announcement didn\u2019t give one.",
+        "text": "China delivery \u2260 U.S. sale date",
+        "kicker": "For U.S. shoppers",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "car dealership lot",
+          "shopper reading car paperwork"
+        ],
+        "emphasis": [
+          "not a confirmed American sale date"
+        ],
+        "fact_ids": [
+          "F9",
+          "F10"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "So an announcement alone doesn\u2019t mean a car is available to buy. Check what the battery powers, then look for the model, market and order date... which battery headline would you check?",
+        "text": "What would you check?",
+        "kicker": "Your takeaway",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "person reading vehicle specifications",
+          "electric car headlights garage"
+        ],
+        "emphasis": [
+          "what the battery powers"
+        ],
+        "fact_ids": []
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "clarity": 8,
+      "emotional_arc": 7,
+      "value": 8,
+      "novelty": 8,
+      "factuality": 9,
+      "pacing": 6,
+      "cta": 5
+    },
+    "issues": [
+      {
+        "id": "n1",
+        "beat": 1,
+        "criterion": "pacing",
+        "severity": "major",
+        "problem": "The title beat pauses to ask a broad shopping question just when viewers want to know what the Arcfox battery actually does.",
+        "fix": "Cut the standalone title VO. Go straight from the hook to: \u201cAutofile says it\u2019s for the 12-volt system\u2014the one that powers things like the lights. A separate battery powers the motor.\u201d"
+      },
+      {
+        "id": "n2",
+        "beat": 7,
+        "criterion": "clarity",
+        "severity": "major",
+        "problem": "The payoff contrasts a JAC delivery in China with a Changan sale date in the U.S. That switch makes viewers untangle two brands and two markets instead of hearing what the reporting means for their shopping list.",
+        "fix": "Say: \u201cThose deliveries show sodium-ion propulsion reached customers in China. But the sources we reviewed don\u2019t give U.S. shoppers a confirmed sale date for an EV that runs on it.\u201d"
+      },
+      {
+        "id": "n3",
+        "beat": 8,
+        "criterion": "cta",
+        "severity": "major",
+        "problem": "Asking viewers to name a battery headline makes them do homework before they can comment. The end card also drops the checklist just as Maya delivers it.",
+        "fix": "Close with: \u201cFirst check what the battery powers. Then look for the exact model and trim, where it\u2019ll be sold, and when orders open. Would the Arcfox announcement make your EV shortlist? Why or why not?\u201d Put \u201cBattery role \u00b7 Model and trim \u00b7 Market \u00b7 Order date\u201d on screen."
+      },
+      {
+        "id": "n4",
+        "beat": 3,
+        "criterion": "factuality",
+        "severity": "minor",
+        "problem": "The VO keeps the 200,000 figure conditional, but the big number can read as confirmed volume on mute. The reporting also doesn\u2019t say whether it\u2019s annual or cumulative.",
+        "fix": "Use \u201c200,000+ vehicles\u201d as the stat, \u201cXupai estimate\u201d as the kicker, and \u201cAnnual or cumulative: not specified\u201d as the label."
+      }
+    ],
+    "rulings": [],
+    "unsupported_claims": [],
+    "strongest_moment": "The MarkLines delivery example is the real turn: after a supplier plan and an unveiling, viewers get a named car, a market, and a date when customers reportedly received it. That keeps the story from collapsing into \u201csodium-ion is all hype.\u201d",
+    "ship_condition": "For the evergreen slot, cut the standalone title beat and go straight from the Arcfox hook to the 12-volt reveal.",
+    "summary": "A useful evergreen buyer\u2019s guide, not a fresh mass-market launch story. The script makes three evidence levels concrete: a supplier\u2019s plan, a car unveiling, and reported customer deliveries. The delayed 12-volt reveal costs momentum, and the closing question is less specific than the reporting.",
+    "weighted": 7.6,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 7.6,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 7,
+        "clarity": 8,
+        "emotional_arc": 7,
+        "value": 8,
+        "novelty": 8,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 5
+      },
+      "notes": 4
+    }
+  ],
+  "negotiation": {
+    "result": "consensus",
+    "revisions": 0,
+    "arbitration": null,
+    "transcript": []
+  },
+  "sound_plan": {
+    "voice_persona": "warm",
+    "direction": {
+      "character": "Maya is a curious, clear-eyed correspondent explaining the distinction to one interested viewer.",
+      "affect": "Engaged and thoughtful, never salesy.",
+      "tone": "Warm, precise and gently skeptical of broad claims.",
+      "pacing": "Conversational overall; slow for the battery distinction and dates, then lift slightly for the buyer checklist.",
+      "emotional_arc": "Open with curiosity, clarify the limits of each announcement, let the delivery evidence register, and finish with practical confidence.",
+      "emphasis": "Use selective, natural stress to distinguish plans, deliveries and confirmed availability.",
+      "breath_and_pauses": "Breathe between the technical contrast and the motor explanation; leave a short beat before caveats and let the final question land."
+    },
+    "delivery": {
+      "0": {
+        "emotion": "Intrigued surprise",
+        "pace": "conversational",
+        "stress": [
+          "plan",
+          "won\u2019t"
+        ],
+        "note": "Let the contrast emerge like a discovery."
+      },
+      "1": {
+        "emotion": "Genuine curiosity",
+        "pace": "conversational",
+        "stress": [
+          "buy"
+        ],
+        "note": "Ask the viewer directly, not rhetorically."
+      },
+      "2": {
+        "emotion": "Patient clarity",
+        "pace": "measured",
+        "stress": [
+          "twelve-volt",
+          "motor"
+        ],
+        "note": "Separate the two battery jobs clearly."
+      },
+      "3": {
+        "emotion": "Careful skepticism",
+        "pace": "measured",
+        "stress": [
+          "plans",
+          "no model"
+        ],
+        "note": "Hold briefly before the caveat."
+      },
+      "4": {
+        "emotion": "Renewed interest",
+        "pace": "conversational",
+        "stress": [
+          "another car",
+          "does"
+        ],
+        "note": "Lift on the contrast without overselling it."
+      },
+      "5": {
+        "emotion": "Cautious restraint",
+        "pace": "measured",
+        "stress": [
+          "targeted",
+          "don\u2019t confirm"
+        ],
+        "note": "Let the uncertainty settle without sounding ominous."
+      },
+      "6": {
+        "emotion": "Measured discovery",
+        "pace": "conversational",
+        "stress": [
+          "customers",
+          "China"
+        ],
+        "note": "Brighten subtly at the evidence, then ground it in place and time."
+      },
+      "7": {
+        "emotion": "Clear-eyed caution",
+        "pace": "measured",
+        "stress": [
+          "China",
+          "American"
+        ],
+        "note": "Draw the geographic distinction gently but firmly."
+      },
+      "8": {
+        "emotion": "Practical encouragement",
+        "pace": "conversational",
+        "stress": [
+          "model",
+          "market"
+        ],
+        "note": "Make the checklist useful, then invite an answer."
+      }
+    },
+    "music_query": "minimal electronic documentary",
+    "music_gain_db": -19.0,
+    "drop_at_turn": true,
+    "max_pause": 0.6,
+    "sfx": {
+      "whoosh": "soft sweep",
+      "hit": "subtle impact",
+      "riser": "soft tension",
+      "drop": "soft pulse"
+    },
+    "by_kind": {
+      "title": "whoosh"
+    },
+    "voice_id": "marin",
+    "voice_instructions": "Character: Maya is a curious, clear-eyed correspondent explaining the distinction to one interested viewer.\nAffect: Engaged and thoughtful, never salesy.\nTone: Warm, precise and gently skeptical of broad claims.\nPacing: Conversational overall; slow for the battery distinction and dates, then lift slightly for the buyer checklist.\nEmotional arc: Open with curiosity, clarify the limits of each announcement, let the delivery evidence register, and finish with practical confidence.\nEmphasis: Use selective, natural stress to distinguish plans, deliveries and confirmed availability.\nBreath and pauses: Breathe between the technical contrast and the motor explanation; leave a short beat before caveats and let the final question land.",
+    "host": {
+      "name": "Maya Chen",
+      "role": "News & explainers",
+      "voice_persona": "warm",
+      "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+      "voice_id": "marin",
+      "channel": "Signal & Story"
+    }
+  },
+  "edit_plan": {
+    "beats": [
+      {
+        "index": 0,
+        "kind": "hook",
+        "shots": [
+          {
+            "query": "electric car headlights",
+            "at": ""
+          },
+          {
+            "query": "car battery closeup",
+            "at": "but that battery"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "won\u2019t drive the car"
+        ],
+        "pause_before": 0,
+        "ambience": "car workshop"
+      },
+      {
+        "index": 1,
+        "kind": "title",
+        "shots": [
+          {
+            "query": "electric car battery",
+            "at": ""
+          },
+          {
+            "query": "car dealership showroom",
+            "at": "a car you can buy"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [],
+        "pause_before": 0,
+        "ambience": "showroom ambience"
+      },
+      {
+        "index": 2,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "car battery testing",
+            "at": ""
+          },
+          {
+            "query": "car headlights closeup",
+            "at": "the lights"
+          },
+          {
+            "query": "electric vehicle battery",
+            "at": "A separate battery"
+          },
+          {
+            "query": "electric car motor",
+            "at": "powers the motor"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "A separate battery powers the motor"
+        ],
+        "pause_before": 0,
+        "ambience": "workshop ambience"
+      },
+      {
+        "index": 3,
+        "kind": "stat",
+        "shots": [
+          {
+            "query": "battery factory production",
+            "at": ""
+          },
+          {
+            "query": "battery assembly line",
+            "at": "twenty twenty-seven"
+          },
+          {
+            "query": "cars assembly line",
+            "at": "two hundred thousand vehicles"
+          },
+          {
+            "query": "vehicle specifications document",
+            "at": "But the report names no model"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "the report names no model"
+        ],
+        "pause_before": 0,
+        "ambience": "factory machinery"
+      },
+      {
+        "index": 4,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "electric sedan showroom",
+            "at": ""
+          },
+          {
+            "query": "electric car unveiling",
+            "at": "was unveiled"
+          },
+          {
+            "query": "electric car motor",
+            "at": "does power the motor"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "does power the motor"
+        ],
+        "pause_before": 0,
+        "ambience": "auto show crowd"
+      },
+      {
+        "index": 5,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "battery factory production",
+            "at": ""
+          },
+          {
+            "query": "electric sedan showroom",
+            "at": "market debut"
+          },
+          {
+            "query": "vehicle order form",
+            "at": "The sources we reviewed"
+          },
+          {
+            "query": "car dealership showroom",
+            "at": "don\u2019t confirm it went on sale"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "don\u2019t confirm it went on sale"
+        ],
+        "pause_before": 0,
+        "ambience": "showroom ambience"
+      },
+      {
+        "index": 6,
+        "kind": "headline",
+        "shots": [
+          {
+            "query": "compact electric cars",
+            "at": ""
+          },
+          {
+            "query": "car delivery keys",
+            "at": "deliveries"
+          },
+          {
+            "query": "compact electric car",
+            "at": "Yiwei E ten X"
+          },
+          {
+            "query": "cars China street",
+            "at": "in China"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "reached customers"
+        ],
+        "pause_before": 0.6,
+        "ambience": "city traffic"
+      },
+      {
+        "index": 7,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "cars China street",
+            "at": ""
+          },
+          {
+            "query": "American car dealership",
+            "at": "not a confirmed American sale date"
+          },
+          {
+            "query": "electric sedan showroom",
+            "at": "for the Changan"
+          },
+          {
+            "query": "vehicle order form",
+            "at": "CATL\u2019s announcement"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "not a confirmed American sale date"
+        ],
+        "pause_before": 0,
+        "ambience": "showroom ambience"
+      },
+      {
+        "index": 8,
+        "kind": "end",
+        "shots": [
+          {
+            "query": "electric car showroom",
+            "at": ""
+          },
+          {
+            "query": "vehicle order form",
+            "at": "available to buy"
+          },
+          {
+            "query": "electric car battery",
+            "at": "what the battery powers"
+          },
+          {
+            "query": "vehicle specifications document",
+            "at": "the model"
+          },
+          {
+            "query": "car dealership showroom",
+            "at": "market and order date"
+          },
+          {
+            "query": "electric car headlights",
+            "at": "which battery headline"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "what the battery powers"
+        ],
+        "pause_before": 0.8,
+        "ambience": "showroom ambience"
+      }
+    ],
+    "thumbnail_prompt": "Vertical 9:16 editorial image: a bright electric sedan with illuminated headlights beside a prominently visible small 12-volt battery, clean high-contrast composition, no text, no people, no logos.",
+    "style_note": "Steady, phone-readable cuts. Use sourced cards for the supplier plan and reported China deliveries; distinguish targets from confirmed sales. Pair the closing checklist with the returning headlight image."
+  },
+  "story_path": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261126-103612-a6b2/story.json",
+  "name": "does_a_sodium_ion_battery_mean_a",
+  "finished": "2026-11-26T10:40:44",
+  "cost_usd": 0.264302,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.005724,
+    "research": 0.161921,
+    "fact_desk": 0.028,
+    "treatment": 0.018158,
+    "writing": 0.03578,
+    "script_qa": 0.000186,
+    "sound": 0.00583,
+    "direction": 0.008703,
+    "assemble": 0.0
+  },
+  "ai_calls": 13,
+  "export_errors": [],
+  "errors": []
+}

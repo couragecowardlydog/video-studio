@@ -1,0 +1,2396 @@
+{
+  "run_id": "20261128-152306-ee10",
+  "started": "2026-11-28T15:23:06",
+  "status": "failed_render",
+  "region": "US",
+  "requested_topic": "Black Friday 2026 online spending record",
+  "requested_archetype": "explainer",
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 280,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.28,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "Adobe forecasts $13 billion to $13.4 billion in U.S. online Black Friday spending, but the final total is needed to confirm a record, and spending dollars alone cannot show whether shoppers bought more items.",
+      "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+      "severity": "block",
+      "detail": "The script gives concrete forecast, partial-day, and prior-year figures and explains why spending growth alone cannot establish that shoppers bought more."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "track.duration",
+      "ok": false,
+      "value": 94.31,
+      "threshold": [
+        "youtube_shorts",
+        "instagram_reels"
+      ],
+      "severity": "warn",
+      "detail": "100s: publishable on youtube_shorts, instagram_reels; outside the upload window for facebook_reels (max 90s) (publish manually or trim in a later edit)"
+    },
+    {
+      "gate": "render.ok",
+      "ok": false,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": "mp3\n    ! sfx 'drop' skipped: Sound is silent or too quiet to normalise safely: /Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/freesound/soft-sub/221364.mp3\n    freesound 'minimal electronic documentary': 0 sound(s)\n    narration + music + 0 ambience + 2 sfx\n\nMusic does not cover the edit; choose a longer track/earlier start, or set music.loop=true for a loopable source.\n"
+    }
+  ],
+  "notes": [
+    "showrunner risk: Attribute the $13 billion-plus online figure to Adobe and label it a forecast.",
+    "showrunner risk: Do not conflate online spending with total retail spending or infer that inflation drove the forecast.",
+    "showrunner risk: Do not claim shoppers bought more items or got better deals; the headlines do not establish either.",
+    "beat 4: graphic dropped (numbers [13.0] are not in the vo or the dossier); kept stat"
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "orchestration": "scripted",
+  "brief": {
+    "topic": "Black Friday 2026 online spending record",
+    "archetype": "explainer",
+    "angle": "Use Adobe\u2019s $13 billion-plus forecast to show why a dollar record wouldn\u2019t tell us whether shoppers bought more stuff or simply paid more for it.",
+    "audience_value": "Viewers learn to distinguish a spending forecast from a confirmed record, and dollars spent from goods bought.",
+    "emotion": "curiosity",
+    "why_now": "It\u2019s the morning after Black Friday, and record-spending headlines are circulating, but the cited Adobe figure is still a forecast, not a final tally.",
+    "headline_ids": [
+      0,
+      2,
+      4,
+      5
+    ],
+    "suitability": 8,
+    "risks": [
+      "Attribute the $13 billion-plus online figure to Adobe and label it a forecast.",
+      "Do not conflate online spending with total retail spending or infer that inflation drove the forecast.",
+      "Do not claim shoppers bought more items or got better deals; the headlines do not establish either."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 0,
+      "title": "Weeks of hot deals are encouraging record Black Friday spending despite inflation concerns - PBS",
+      "source": "PBS",
+      "date": "Fri, 27 Nov 2026 14:59:54 GMT",
+      "topic": "Black Friday 2026 online spending record"
+    },
+    {
+      "id": 2,
+      "title": "Shoppers to exceed 2025 Black Friday spending record, reports say - KQ2",
+      "source": "KQ2",
+      "date": "Fri, 27 Nov 2026 17:49:31 GMT",
+      "topic": "Black Friday 2026 online spending record"
+    },
+    {
+      "id": 4,
+      "title": "How much did shoppers spend on Black Friday 2026? Adobe expects over $13 billion online - Nacionale",
+      "source": "Nacionale",
+      "date": "Sat, 28 Nov 2026 01:18:00 GMT",
+      "topic": "Black Friday 2026 online spending record"
+    },
+    {
+      "id": 5,
+      "title": "Record spending expected on Black Friday - NPR",
+      "source": "NPR",
+      "date": "Fri, 27 Nov 2026 09:45:48 GMT",
+      "topic": "Black Friday 2026 online spending record"
+    }
+  ],
+  "host": {
+    "name": "Maya Chen",
+    "role": "News & explainers",
+    "voice_persona": "warm",
+    "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+    "voice_id": "marin",
+    "channel": "Signal & Story",
+    "sign_on": {
+      "placement": "after_hook",
+      "line": "I'm Maya Chen, for Signal and Story."
+    }
+  },
+  "playbook": {
+    "archetype": "explainer",
+    "version": 1,
+    "slot": "champion"
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: Black Friday 2026 online spending record\nAngle: Use Adobe\u2019s $13 billion-plus forecast to show why a dollar record wouldn\u2019t tell us whether shoppers bought more stuff or simply paid more for it.\nWhy it matters: Viewers learn to distinguish a spending forecast from a confirmed record, and dollars spent from goods bought.\nRecent coverage:\n- Weeks of hot deals are encouraging record Black Friday spending despite inflation concerns - PBS (PBS)\n- Shoppers to exceed 2025 Black Friday spending record, reports say - KQ2 (KQ2)\n- How much did shoppers spend on Black Friday 2026? Adobe expects over $13 billion online - Nacionale (Nacionale)\n- Record spending expected on Black Friday - NPR (NPR)\nThe finished video must answer these viewer questions; find sourced answers to the ones your desk covers:\n- what: What is it, in plain words?\n- how: How does it work?\n- why_now: Why is it in the news now?\n- scale: How big is it - money, people, size? - with every number that shows its size\n- you: What does it mean for me?\n- myth: What do most people get wrong about it? (if the facts allow)\n- next: What happens next? (if the facts allow)\n",
+    "answer": "### Story desk\nAdobe\u2019s $13 billion-plus figure was an estimate for U.S. online spending on November 27, not a confirmed all-retail Black Friday record. Adobe\u2019s earlier forecast was $12.9 billion, and its Friday update reported $9.7 billion in online spending by 6:30 p.m. ET before projecting a $13 billion\u2013$13.4 billion finish. Those are dollar totals; the sources reviewed do not establish how many goods shoppers bought.\n- Black Friday fell on Friday, November 27, 2026, the day after Thanksgiving. [November 27, 2026] (November 27, 2026) Source: US Black Friday online sales to cross $13 billion, Adobe says By Reuters <https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031>\n- Adobe\u2019s September forecast put U.S. online spending on Black Friday at $12.9 billion, up 9.2% year over year; it was a forecast, not the day\u2019s result. [$12.9 billion; 9.2%] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\n- Adobe says its holiday-season estimate analyzes direct online transactions across U.S. retail sites, drawing on more than 1 trillion site visits, 100 million SKUs and 18 product categories. [More than 1 trillion visits; 100 million SKUs; 18 categories] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\n- On Black Friday, Adobe\u2019s reported online-spending total had reached $9.7 billion by 6:30 p.m. ET, and Adobe then expected the full-day total to finish between $13 billion and $13.4 billion. [$9.7 billion through 6:30 p.m. ET; $13 billion\u2013$13.4 billion expected for the day] (November 27, 2026) Source: US Black Friday online sales to cross $13 billion, Adobe says By Reuters <https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031>\n- Adobe reported that U.S. shoppers spent $11.8 billion online on Black Friday 2025, making the 2026 estimate higher than that prior-year result if the estimate is borne out. [$11.8 billion; up 9.1% year over year] (January 7, 2026) Source: Adobe: Holiday Shopping Season Drove a Record $257.8 Billion Online with Consumers Embracing Generative AI Tools <https://news.adobe.com/news/2026/01/adobe-holiday-shopping-season>\nNot found: A confirmed full-day U.S. online-spending total for Black Friday 2026: I found Adobe\u2019s live holiday report and Reuters\u2019 November 27 update, but neither page I opened provided a final Black Friday total.; The number of items or units shoppers bought, or a price-adjusted comparison of goods bought: these were not reported in the Adobe forecast, Adobe\u2019s 2025 recap, or the Reuters update I reviewed.\n\n### Context desk\nAdobe\u2019s original $12.9 billion Black Friday estimate was a forecast, and a later report on the day itself put the projected finish at $13 billion\u2013$13.4 billion; the sources reviewed do not give a final confirmed 2026 total. Adobe\u2019s broad transaction coverage makes its figures a useful view of online sales, but sales dollars are not a measure of units: Census says its e-commerce totals are not price-adjusted, and a separate 2025 Black Friday measure found prices up while order volumes fell. Persistent deals and earlier shopping have helped extend the holiday online-shopping period, while e-commerce already accounts for a meaningful share of U.S. retail.\n- Adobe Analytics estimates online retail spending by analyzing commerce transactions across U.S. retail sites; Adobe says its data covers more than 1 trillion site visits, 100 million product SKUs and 18 categories, and that a majority of the top 100 U.S. internet retailers rely on the service. [More than 1 trillion visits; 100 million SKUs; 18 categories; a majority of the top 100 U.S. internet retailers] (December 2, 2025) Source: Adobe: Cyber Monday Hits Record $14.25 Billion in Online Spending with Over $1 Billion Driven by Buy Now Pay Later <https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record>\n- Adobe\u2019s 2026 holiday outlook initially forecast $12.9 billion in U.S. online spending on Black Friday, a projection\u2014not a confirmed result\u2014and $15.1 billion on Cyber Monday. [$12.9 billion (+9.2% year over year) on Black Friday; $15.1 billion (+6.2%) on Cyber Monday] (2026 holiday forecast; page date not shown) Source: 2026 Holiday Shopping Trends, Statistics & Actuals | Adobe <https://business.adobe.com/resources/holiday-shopping-report.html>\n- A later same-day update reported that Adobe expected Black Friday online spending to finish between $13 billion and $13.4 billion; it also reported a $9.7 billion running total by 6:30 p.m. ET, so neither number is a final tally. [$9.7 billion through 6:30 p.m. ET (+12.8% year over year); final tally forecast at $13 billion\u2013$13.4 billion] (November 28, 2026 report; data through Black Friday at 6:30 p.m. ET) Source: US Black Friday Online Sales To Top $13B, Says Adobe, As Consumers Look Past Inflation And Elevated Gas Prices \u2014 TradingView News <https://www.tradingview.com/news/stocktwits:31f85e42c094b:0-us-black-friday-online-sales-to-top-13b-says-adobe-as-consumers-look-past-inflation-and-elevated-gas-prices>\n- Adobe\u2019s previous Black Friday online-spending record was $11.8 billion in 2025, up 9.1% from 2024. [$11.8 billion (+9.1% year over year)] (December 2, 2025) Source: Adobe: Cyber Monday Hits Record $14.25 Billion in Online Spending with Over $1 Billion Driven by Buy Now Pay Later <https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record>\n- In 2025, Adobe said persistent competitive discounts encouraged earlier shopping, helping Black Friday challenge Cyber Monday\u2019s usual dominance in growth. [Black Friday online spending grew 9.1%; Cyber Monday grew 7.1%] (December 2, 2025) Source: Adobe: Cyber Monday Hits Record $14.25 Billion in Online Spending with Over $1 Billion Driven by Buy Now Pay Later <https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record>\n- Adobe\u2019s 2026 outlook puts the five days from Thanksgiving through Cyber Monday at $47.5 billion in U.S. online spending, showing the forecast covers a wider shopping stretch than Black Friday alone. [$47.5 billion (+7.4% year over year)] (2026 forecast) Source: US Black Friday Online Sales To Top $13B, Says Adobe, As Consumers Look Past Inflation And Elevated Gas Prices \u2014 TradingView News <https://www.tradingview.com/news/stocktwits:31f85e42c094b:0-us-black-friday-online-sales-to-top-13b-says-adobe-as-consumers-look-past-inflation-and-elevated-gas-prices>\n- U.S. e-commerce is a substantial part of retail beyond the holiday event: Census estimated that it accounted for 17.9% of total U.S. sales in the third quarter of 2026. [$347.3 billion in seasonally adjusted e-commerce sales; 17.9% of total sales; up 10.4% from the third quarter of 2025] (Third quarter of 2026) Source: Monthly Retail Trade - Quarterly Retail E-Commerce Sales Report <https://www.census.gov/retail/ecommerce.html>\n- The Census Bureau explicitly says its quarterly e-commerce dollar estimates are not adjusted for price changes, a reminder that a rise in reported sales dollars is not itself a count of more goods purchased. [Not adjusted for price changes] (Third quarter of 2026) Source: Monthly Retail Trade - Quarterly Retail E-Commerce Sales Report <https://www.census.gov/retail/ecommerce.html>\n- A separate measure of 2025 Black Friday shopping illustrates the distinction: Salesforce data reported by Reuters showed average prices rising while order volumes fell, even as spending increased. [Average prices up 7%; order volumes down 1%] (November 29, 2025) Source: Black Friday sets online spending record of $11.8B, Adobe says <https://finance.yahoo.com/news/black-friday-sets-online-spending-213944431.html>\n- Adobe has also said its own online spending figures are not inflation-adjusted; for context, its Digital Price Index found online prices were down year over year in April 2024, showing why the relationship between spending dollars and prices can vary by period. [Online prices down 5.6% year over year in April 2024] (April 2024) Source: Media Alert: Adobe: E-commerce Spend Grows to $331.6 billion, as Consumers Trade Down to Cheaper Goods Online <https://news.adobe.com/news/news-details/2024/media-alert-adobe-e-commerce-spend-grows-to-331-6-billion-as-consumers-trade-down-to-cheaper-goods-online>\n- Adobe reported that online sales during the first 22 days of November 2026 had already risen year over year, before Black Friday itself. [$82.5 billion (+9.1% year over year)] (November 1\u201322, 2026) Source: Black Friday 2026: Shoppers seek value amid inflation <https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html>\nNot found: I did not find a final, confirmed Adobe total for Black Friday 2026; the current-day source reports a running total and a forecast range, not the completed result.; I did not find a published 2026 Black Friday count of items or units purchased, or a breakdown separating price changes from changes in quantities; the Adobe forecast page, current coverage and Census material reviewed do not provide that day-specific measure.; I did not establish Adobe Analytics\u2019 founding date or a verified company location from the Adobe pages reviewed; the press release\u2019s San Jose dateline alone does not establish headquarters or the product\u2019s age.; I did not research or verify the historical origin of the Black Friday name or tradition; the sources reviewed establish the shopping-day and Cyber Week context, not its origins.\n\n### Numbers desk\nAdobe\u2019s initial $12.9 billion Black Friday forecast was a projection of U.S. online dollars spent, and later reporting put the day\u2019s expected total at $13 billion\u2013$13.4 billion after $9.7 billion had been tallied by 6:30 p.m. ET. That makes the day look on track for a very large online-spending total, but the reporting available by November 28 did not provide a confirmed final figure or a count of goods bought. Discounts and prices matter: a dollar record can reflect changes in prices, quantities, or both, and these sources do not isolate those effects for Adobe\u2019s Black Friday estimate.\n- Adobe\u2019s figure is a forecast of U.S. online retail spending in dollars on Black Friday, not a count of shoppers or items bought. [U.S. online sales; dollar spending] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\n- Adobe\u2019s September forecast put Black Friday online spending at $12.9 billion, 9.2% above the prior year, and described it as the season\u2019s second-biggest online shopping day. [$12.9 billion; up 9.2% year over year] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\n- By 6:30 p.m. Eastern on Black Friday, Adobe\u2019s reported online-spending tally was $9.7 billion, 12.8% higher than at the same time the year before. [$9.7 billion through 6:30 p.m. ET; up 12.8% year over year] (November 27, 2026) Source: US Black Friday online sales to cross $13 billion, Adobe says | The Star <https://www.thestar.com.my/tech/tech-news/2026/11/28/us-black-friday-online-sales-to-cross-13-billion-adobe-says>\n- After that partial-day tally, Adobe expected Black Friday\u2019s full-day online total to land between $13 billion and $13.4 billion; this was still an estimate, not a confirmed final record. [$13 billion\u2013$13.4 billion estimated full-day total] (November 27, 2026) Source: US Black Friday online sales to cross $13 billion, Adobe says | The Star <https://www.thestar.com.my/tech/tech-news/2026/11/28/us-black-friday-online-sales-to-cross-13-billion-adobe-says>\n- Adobe forecast $275.1 billion in U.S. online spending for November 1 through December 31, making the Black Friday forecast one part of a much larger two-month seasonal estimate. [$275.1 billion; up 6.7% year over year; November 1\u2013December 31] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\n- Adobe forecast $47.5 billion in online spending across Thanksgiving through Cyber Monday, while Cyber Monday alone was forecast at $15.1 billion\u2014more than the Black Friday forecast of $12.9 billion. [$47.5 billion for the five-day period, up 7.4%; $15.1 billion for Cyber Monday, up 6.2%; $12.9 billion for Black Friday] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\n- Adobe reported that Thanksgiving online spending reached $7.1 billion, up 10.4% from the previous year, before Black Friday\u2019s partial-day tally was reported. [$7.1 billion; up 10.4% year over year] (November 26, 2026) Source: Weeks of hot deals are encouraging record Black Friday spending despite inflation concerns \u2013 MyStateline | WTVO WQRF News, Weather and Sports <https://www.mystateline.com/news/national/ap-black-fridays-new-playbook-early-deals-essentials-in-carts-and-ai-nudging-clicks>\n- Adobe expected TV discounts to average 23% on Black Friday, compared with 11% during November 1\u201322, showing that spending totals can be affected by what shoppers pay as well as how many items they buy. [23% average TV discount expected on Black Friday versus 11% during the first 22 days of November] (November 27, 2026) Source: Weeks of hot deals are encouraging record Black Friday spending despite inflation concerns \u2013 MyStateline | WTVO WQRF News, Weather and Sports <https://www.mystateline.com/news/national/ap-black-fridays-new-playbook-early-deals-essentials-in-carts-and-ai-nudging-clicks>\n- For context, the National Retail Federation forecast $1.01 trillion in U.S. holiday sales across stores and online, up 4.1%, and estimated higher prices would account for about half of that growth; this is a broader measure than Adobe\u2019s online-only figure. [$1.01 trillion; 4.1% growth; about half of growth attributed to higher prices] (November 2026) Source: Weeks of hot deals are encouraging record Black Friday spending despite inflation concerns \u2013 MyStateline | WTVO WQRF News, Weather and Sports <https://www.mystateline.com/news/national/ap-black-fridays-new-playbook-early-deals-essentials-in-carts-and-ai-nudging-clicks>\nNot found: I looked at Adobe\u2019s September forecast and Black Friday coverage from Reuters and AP, but did not find a published final Adobe Black Friday 2026 total by November 28. The $13 billion\u2013$13.4 billion figure was still described as an expectation, so a confirmed record cannot be stated from these sources.; I did not find a published count of the number of products or units bought that would show whether shoppers bought more goods. Adobe\u2019s reported figures here measure online spending in dollars; they do not by themselves establish the change in quantities purchased.; I did not find an Adobe-specific estimate separating the portion of Black Friday\u2019s year-over-year dollar growth due to prices from the portion due to quantities. The NRF price-growth estimate is for the broader November\u2013December holiday-sales forecast, not Adobe\u2019s online Black Friday measure.\n\n### People desk\nAdobe\u2019s $13-billion-plus figure was a forecast, while the reported $9.7 billion was only the tally through 6:30 p.m. ET; neither is a count of items. The people evidence shows both shoppers trying to stretch budgets\u2014like Felicia Cox\u2014and consumers relying on installment financing for necessities. A spending record can show more dollars moving through online checkout, but these sources do not tell us whether that means more goods bought or higher prices paid.\n- Adobe\u2019s September forecast put U.S. Black Friday online spending at $12.9 billion, but that was a projection, not a confirmed total. [$12.9 billion; up 9.2% year over year] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\n- By 6:30 p.m. ET on Black Friday, Adobe\u2019s reported tally was $9.7 billion, while the day\u2019s final total was still forecast at $13 billion to $13.4 billion. [$9.7 billion through 6:30 p.m. ET, up 12.8% from the same point last year; final estimate $13 billion-$13.4 billion] (November 27, 2026) Source: US Black Friday online sales to cross $13 billion, Adobe says By Reuters <https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031>\n- The National Retail Federation estimated that 182.7 million people planned to shop at some point over Thanksgiving weekend, not specifically on Black Friday. [182.7 million planned weekend shoppers; survey of 7,956 adults, conducted Oct. 30-Nov. 9, with a margin of error of plus or minus 1.1 percentage points] (Survey conducted October 30-November 9, 2026) Source: 183 Million Consumers Expected to Shop During Thanksgiving Weekend | NRF <https://nrf.com/media-center/press-releases/183-million-consumers-expected-to-shop-during-thanksgiving-weekend>\n- A Reuters report said 82% of consumers were taking steps to manage holiday costs, including buying less expensive gifts. [82%] (November 27, 2026) Source: Cautious consumers gear up for Black Friday as inflation woes bite | The Mighty 790 KFGO | KFGO <https://kfgo.com/2026/11/26/cautious-consumers-gear-up-for-black-friday-as-inflation-woes-bite>\n- Los Angeles shopper Felicia Cox said her holiday spending would be roughly stable, but she was choosing gifts people would use or need because she felt people could not afford as much. [Age 50] (November 27, 2026) Source: Cautious consumers gear up for Black Friday as inflation woes bite | The Mighty 790 KFGO | KFGO <https://kfgo.com/2026/11/26/cautious-consumers-gear-up-for-black-friday-as-inflation-woes-bite>\n- Kearney Consumer Institute leader Katie Thomas described shoppers as wanting to spend for the holidays while feeling a \u201cpersisting undercurrent of stress.\u201d (November 27, 2026) Source: Cautious consumers gear up for Black Friday as inflation woes bite | The Mighty 790 KFGO | KFGO <https://kfgo.com/2026/11/26/cautious-consumers-gear-up-for-black-friday-as-inflation-woes-bite>\n- Deloitte found that many surveyed shoppers were timing purchases around the promotion period because they expected better deals. [72% said they were delaying some purchases until Black Friday-Cyber Monday because they anticipated a better deal; 61% planned to take advantage of as many retailer deals as possible. Survey: 1,200 consumers.] (Survey fielded October 19-26, 2026) Source: Deloitte Survey: Black Friday-Cyber Monday Turnout Rises, Spending Stays Put \u2014 Press Release | Deloitte US <https://www.deloitte.com/us/en/about/press-room/deloitte-black-friday-cyber-monday-survey.html>\n- PBS documented how buy-now-pay-later financing affects people\u2019s household finances: Madison schoolteacher Stephanie Dahlgren said she had used it for necessities, and PBS reported that 54% of such customers said they could not make ends meet without it. [PBS reported 90 million consumers had turned to buy-now-pay-later programs; 54% of customers said they could not make ends meet without it] (November 27, 2026) Source: American consumers face pitfalls with rise of 'buy now, pay later' | PBS News <https://www.pbs.org/newshour/show/american-consumers-face-pitfalls-with-rise-of-buy-now-pay-later>\n- Dahlgren told PBS she had used buy-now-pay-later financing for veterinary bills, groceries, utilities and her phone\u2014showing that for some people it is used for necessities, not just holiday gifts. [Dahlgren was 55] (November 27, 2026) Source: American consumers face pitfalls with rise of 'buy now, pay later' | PBS News <https://www.pbs.org/newshour/show/american-consumers-face-pitfalls-with-rise-of-buy-now-pay-later>\n- Adobe forecast that buy-now-pay-later plans would account for hundreds of millions of dollars in Black Friday online spending, a payment measure that does not say how many goods people bought. [$807 million of Black Friday online spending; $21.3 billion across November and December] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\nNot found: I looked at Adobe\u2019s official forecast and the Reuters report on its Black Friday update, but did not find a published count of goods or units sold, or an inflation-adjusted Black Friday total. The dollar figures alone therefore do not establish whether shoppers bought more items or paid more per item.; As of the November 27 reporting cited here, the final Black Friday online-sales total had not been reported; the $13 billion-$13.4 billion figure was still a forecast.\n\n### Counter desk\nThe headline number is a forecast of online dollars, not proof that shoppers bought more merchandise or that a record was confirmed. Adobe\u2019s late estimate was $13 billion\u2013$13.4 billion, while its reported partial-day tally was $9.7 billion; Salesforce\u2019s separate projection was higher, and NRF survey results anticipated fewer weekend shoppers than in 2025. Without a final total, item counts and a comparable price-adjusted measure, the spending figures alone cannot tell viewers whether more goods were bought or shoppers simply spent more per purchase.\n- Adobe\u2019s Black Friday figure is an estimate of U.S. online spending in dollars, not a count of how many products shoppers bought. [Adobe says its analysis covers more than 1 trillion visits to U.S. retail websites, 100 million product SKUs and 18 product categories.] (2026) Source: 2026 U.S. Holiday Forecast - Adobe Experience Cloud <https://business.adobe.com/assets/resources/holiday-shopping-report/2026/pdf/2026-adobe-digital-insights-holiday-forecast.pdf>\n- Adobe raised its Black Friday online-spending estimate above its earlier forecast, but the updated figure was still a forecast in the latest report I found. [Adobe initially forecast $12.9 billion, up 9.2% year over year; the later estimate was $13 billion to $13.4 billion.] (November 27, 2026) Source: US Black Friday online sales to cross $13 billion, Adobe says | Miami Herald <https://www.miamiherald.com/news/business/article318286487.html>\n- The latest reported partial-day tally was realized spending, but it did not establish the final day\u2019s total. [$9.7 billion in U.S. online spending through 6:30 p.m. ET on Black Friday, up 12.8% from last year.] (November 27, 2026) Source: US Black Friday online sales to cross $13 billion, Adobe says | Miami Herald <https://www.miamiherald.com/news/business/article318286487.html>\n- A separate Salesforce estimate pointed to a substantially higher Black Friday total than Adobe\u2019s, showing that the projections were not unanimous. [Salesforce\u2019s data showed $5.9 billion in U.S. online sales in the first half of the day and projected $18.7 billion for the full day, up 4% year over year.] (November 27, 2026) Source: US Black Friday online sales to cross $13 billion, Adobe says | Miami Herald <https://www.miamiherald.com/news/business/article318286487.html>\n- Shopper plans offered a counterpoint to the big-spending forecasts: NRF\u2019s survey anticipated slightly fewer Thanksgiving-weekend shoppers than the year before. [182.7 million people expected to shop over the five-day Thanksgiving weekend, compared with 186.9 million in 2025; about 126 million planned to shop on Black Friday.] (November 19, 2026) Source: Black Friday 2026 forecast: NRF expects 183 million weekend shoppers | newsXculture <https://newsxculture.com/money/2026-11-25-black-friday-2026-shoppers-nrf-adobe>\n- The shopper totals are survey-based plans, not a final count of who actually shopped. [69% of holiday shoppers, or about 126 million people, planned to shop on Black Friday; the survey said 67% planned to shop in stores and 89% online, with shoppers able to plan both.] (November 19, 2026) Source: Black Friday 2026 forecast: NRF expects 183 million weekend shoppers | newsXculture <https://newsxculture.com/money/2026-11-25-black-friday-2026-shoppers-nrf-adobe>\n- Adobe expected promotions to deepen as Cyber Week arrived, a reminder that the amount spent reflects the prices and discounts shoppers face as well as what they choose to buy. [Adobe forecast average discounts of 14% in early November, 21% just before Thanksgiving and 30% during Cyber Week.] (2026 forecast) Source: 2026 Holiday Shopping Trends, Statistics & Actuals | Adobe <https://business.adobe.com/resources/holiday-shopping-report.html>\n- Adobe\u2019s Digital Price Index tracks online price changes using a Fisher Price Index modeled after the federal Consumer Price Index, but the page I reviewed did not provide a Black Friday-specific price adjustment. [The index covers 18 product categories and more than 100 million unique product SKUs.] Source: Adobe Digital Price Index <https://business.adobe.com/resources/digital-price-index.html>\nNot found: I looked for a final, confirmed Adobe total for Black Friday 2026 in the Adobe holiday report and the latest Reuters reporting available through the Miami Herald. The reporting still gave a $13 billion\u2013$13.4 billion estimate, not a final full-day figure.; I found no published count of how many items shoppers bought on Black Friday, or a like-for-like inflation-adjusted calculation that would show whether the increase in dollars came from more goods, higher prices, or a mix.; The sources report different Adobe and Salesforce estimates, but I could not find a detailed, directly comparable explanation of their data samples and methods that resolves the gap.\n\n### fact_desk_release\nAdobe\u2019s prior official Cyber Week results release bundled the full-day Black Friday total with its wider Cyber Week results. That establishes a useful precedent, but Adobe\u2019s newsroom and live report did not publish a schedule for the next 2026 update. Treat the timing as unconfirmed until Adobe announces or publishes it.\n- Adobe\u2019s official 2025 Cyber Week results release included a full-day Black Friday online-spending total: $11.8 billion, up 9.1% year over year. [$11.8 billion; +9.1% year over year] (December 2, 2025, 5:00 PM) Source: Adobe: Cyber Monday Hits Record $14.25 Billion in Online Spending with Over $1 Billion Driven by Buy Now Pay Later <https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record>\n- That same Adobe release reported $44.2 billion in online spending across Cyber Week, defined as the five days from Thanksgiving through Cyber Monday. [$44.2 billion; +7.7% year over year] (December 2, 2025) Source: Adobe: Cyber Monday Hits Record $14.25 Billion in Online Spending with Over $1 Billion Driven by Buy Now Pay Later <https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record>\n- Adobe\u2019s 2026 holiday forecast says Cyber Week runs from Thanksgiving through Cyber Monday and forecasts $47.5 billion in U.S. online spending for the five-day period. [$47.5 billion; +7.4% year over year] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\nNot found: I could not find a published date or time for Adobe\u2019s next official 2026 Cyber Week update on the Adobe newsroom or Adobe\u2019s live holiday shopping report. The December 2, 2025 release is a precedent for including a full-day Black Friday total, not confirmation of the 2026 release schedule or a guarantee that the next update will follow the same timing.",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "Adobe\u2019s $13 billion-plus figure was an estimate for U.S. online spending on November 27, not a confirmed all-retail Black Friday record. Adobe\u2019s earlier forecast was $12.9 billion, and its Friday update reported $9.7 billion in online spending by 6:30 p.m. ET before projecting a $13 billion\u2013$13.4 billion finish. Those are dollar totals; the sources reviewed do not establish how many goods shoppers bought.\n- Black Friday fell on Friday, November 27, 2026, the day after Thanksgiving. [November 27, 2026] (November 27, 2026) Source: US Black Friday online sales to cross $13 billion, Adobe says By Reuters <https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031>\n- Adobe\u2019s September forecast put U.S. online spending on Black Friday at $12.9 billion, up 9.2% year over year; it was a forecast, not the day\u2019s result. [$12.9 billion; 9.2%] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\n- Adobe says its holiday-season estimate analyzes direct online transactions across U.S. retail sites, drawing on more than 1 trillion site visits, 100 million SKUs and 18 product categories. [More than 1 trillion visits; 100 million SKUs; 18 categories] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\n- On Black Friday, Adobe\u2019s reported online-spending total had reached $9.7 billion by 6:30 p.m. ET, and Adobe then expected the full-day total to finish between $13 billion and $13.4 billion. [$9.7 billion through 6:30 p.m. ET; $13 billion\u2013$13.4 billion expected for the day] (November 27, 2026) Source: US Black Friday online sales to cross $13 billion, Adobe says By Reuters <https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031>\n- Adobe reported that U.S. shoppers spent $11.8 billion online on Black Friday 2025, making the 2026 estimate higher than that prior-year result if the estimate is borne out. [$11.8 billion; up 9.1% year over year] (January 7, 2026) Source: Adobe: Holiday Shopping Season Drove a Record $257.8 Billion Online with Consumers Embracing Generative AI Tools <https://news.adobe.com/news/2026/01/adobe-holiday-shopping-season>\nNot found: A confirmed full-day U.S. online-spending total for Black Friday 2026: I found Adobe\u2019s live holiday report and Reuters\u2019 November 27 update, but neither page I opened provided a final Black Friday total.; The number of items or units shoppers bought, or a price-adjusted comparison of goods bought: these were not reported in the Adobe forecast, Adobe\u2019s 2025 recap, or the Reuters update I reviewed.",
+        "findings": [
+          {
+            "claim": "Black Friday fell on Friday, November 27, 2026, the day after Thanksgiving.",
+            "figure": "November 27, 2026",
+            "source_url": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031",
+            "date": "November 27, 2026"
+          },
+          {
+            "claim": "Adobe\u2019s September forecast put U.S. online spending on Black Friday at $12.9 billion, up 9.2% year over year; it was a forecast, not the day\u2019s result.",
+            "figure": "$12.9 billion; 9.2%",
+            "source_url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+            "date": "September 28, 2026"
+          },
+          {
+            "claim": "Adobe says its holiday-season estimate analyzes direct online transactions across U.S. retail sites, drawing on more than 1 trillion site visits, 100 million SKUs and 18 product categories.",
+            "figure": "More than 1 trillion visits; 100 million SKUs; 18 categories",
+            "source_url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+            "date": "September 28, 2026"
+          },
+          {
+            "claim": "On Black Friday, Adobe\u2019s reported online-spending total had reached $9.7 billion by 6:30 p.m. ET, and Adobe then expected the full-day total to finish between $13 billion and $13.4 billion.",
+            "figure": "$9.7 billion through 6:30 p.m. ET; $13 billion\u2013$13.4 billion expected for the day",
+            "source_url": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031",
+            "date": "November 27, 2026"
+          },
+          {
+            "claim": "Adobe reported that U.S. shoppers spent $11.8 billion online on Black Friday 2025, making the 2026 estimate higher than that prior-year result if the estimate is borne out.",
+            "figure": "$11.8 billion; up 9.1% year over year",
+            "source_url": "https://news.adobe.com/news/2026/01/adobe-holiday-shopping-season",
+            "date": "January 7, 2026"
+          }
+        ],
+        "unknown": [
+          "A confirmed full-day U.S. online-spending total for Black Friday 2026: I found Adobe\u2019s live holiday report and Reuters\u2019 November 27 update, but neither page I opened provided a final Black Friday total.",
+          "The number of items or units shoppers bought, or a price-adjusted comparison of goods bought: these were not reported in the Adobe forecast, Adobe\u2019s 2025 recap, or the Reuters update I reviewed."
+        ],
+        "sources": [
+          {
+            "title": "US Black Friday online sales to cross $13 billion, Adobe says By Reuters",
+            "url": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031"
+          },
+          {
+            "title": "Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY",
+            "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+          },
+          {
+            "title": "Adobe: Holiday Shopping Season Drove a Record $257.8 Billion Online with Consumers Embracing Generative AI Tools",
+            "url": "https://news.adobe.com/news/2026/01/adobe-holiday-shopping-season"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "context",
+        "answer": "Adobe\u2019s original $12.9 billion Black Friday estimate was a forecast, and a later report on the day itself put the projected finish at $13 billion\u2013$13.4 billion; the sources reviewed do not give a final confirmed 2026 total. Adobe\u2019s broad transaction coverage makes its figures a useful view of online sales, but sales dollars are not a measure of units: Census says its e-commerce totals are not price-adjusted, and a separate 2025 Black Friday measure found prices up while order volumes fell. Persistent deals and earlier shopping have helped extend the holiday online-shopping period, while e-commerce already accounts for a meaningful share of U.S. retail.\n- Adobe Analytics estimates online retail spending by analyzing commerce transactions across U.S. retail sites; Adobe says its data covers more than 1 trillion site visits, 100 million product SKUs and 18 categories, and that a majority of the top 100 U.S. internet retailers rely on the service. [More than 1 trillion visits; 100 million SKUs; 18 categories; a majority of the top 100 U.S. internet retailers] (December 2, 2025) Source: Adobe: Cyber Monday Hits Record $14.25 Billion in Online Spending with Over $1 Billion Driven by Buy Now Pay Later <https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record>\n- Adobe\u2019s 2026 holiday outlook initially forecast $12.9 billion in U.S. online spending on Black Friday, a projection\u2014not a confirmed result\u2014and $15.1 billion on Cyber Monday. [$12.9 billion (+9.2% year over year) on Black Friday; $15.1 billion (+6.2%) on Cyber Monday] (2026 holiday forecast; page date not shown) Source: 2026 Holiday Shopping Trends, Statistics & Actuals | Adobe <https://business.adobe.com/resources/holiday-shopping-report.html>\n- A later same-day update reported that Adobe expected Black Friday online spending to finish between $13 billion and $13.4 billion; it also reported a $9.7 billion running total by 6:30 p.m. ET, so neither number is a final tally. [$9.7 billion through 6:30 p.m. ET (+12.8% year over year); final tally forecast at $13 billion\u2013$13.4 billion] (November 28, 2026 report; data through Black Friday at 6:30 p.m. ET) Source: US Black Friday Online Sales To Top $13B, Says Adobe, As Consumers Look Past Inflation And Elevated Gas Prices \u2014 TradingView News <https://www.tradingview.com/news/stocktwits:31f85e42c094b:0-us-black-friday-online-sales-to-top-13b-says-adobe-as-consumers-look-past-inflation-and-elevated-gas-prices>\n- Adobe\u2019s previous Black Friday online-spending record was $11.8 billion in 2025, up 9.1% from 2024. [$11.8 billion (+9.1% year over year)] (December 2, 2025) Source: Adobe: Cyber Monday Hits Record $14.25 Billion in Online Spending with Over $1 Billion Driven by Buy Now Pay Later <https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record>\n- In 2025, Adobe said persistent competitive discounts encouraged earlier shopping, helping Black Friday challenge Cyber Monday\u2019s usual dominance in growth. [Black Friday online spending grew 9.1%; Cyber Monday grew 7.1%] (December 2, 2025) Source: Adobe: Cyber Monday Hits Record $14.25 Billion in Online Spending with Over $1 Billion Driven by Buy Now Pay Later <https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record>\n- Adobe\u2019s 2026 outlook puts the five days from Thanksgiving through Cyber Monday at $47.5 billion in U.S. online spending, showing the forecast covers a wider shopping stretch than Black Friday alone. [$47.5 billion (+7.4% year over year)] (2026 forecast) Source: US Black Friday Online Sales To Top $13B, Says Adobe, As Consumers Look Past Inflation And Elevated Gas Prices \u2014 TradingView News <https://www.tradingview.com/news/stocktwits:31f85e42c094b:0-us-black-friday-online-sales-to-top-13b-says-adobe-as-consumers-look-past-inflation-and-elevated-gas-prices>\n- U.S. e-commerce is a substantial part of retail beyond the holiday event: Census estimated that it accounted for 17.9% of total U.S. sales in the third quarter of 2026. [$347.3 billion in seasonally adjusted e-commerce sales; 17.9% of total sales; up 10.4% from the third quarter of 2025] (Third quarter of 2026) Source: Monthly Retail Trade - Quarterly Retail E-Commerce Sales Report <https://www.census.gov/retail/ecommerce.html>\n- The Census Bureau explicitly says its quarterly e-commerce dollar estimates are not adjusted for price changes, a reminder that a rise in reported sales dollars is not itself a count of more goods purchased. [Not adjusted for price changes] (Third quarter of 2026) Source: Monthly Retail Trade - Quarterly Retail E-Commerce Sales Report <https://www.census.gov/retail/ecommerce.html>\n- A separate measure of 2025 Black Friday shopping illustrates the distinction: Salesforce data reported by Reuters showed average prices rising while order volumes fell, even as spending increased. [Average prices up 7%; order volumes down 1%] (November 29, 2025) Source: Black Friday sets online spending record of $11.8B, Adobe says <https://finance.yahoo.com/news/black-friday-sets-online-spending-213944431.html>\n- Adobe has also said its own online spending figures are not inflation-adjusted; for context, its Digital Price Index found online prices were down year over year in April 2024, showing why the relationship between spending dollars and prices can vary by period. [Online prices down 5.6% year over year in April 2024] (April 2024) Source: Media Alert: Adobe: E-commerce Spend Grows to $331.6 billion, as Consumers Trade Down to Cheaper Goods Online <https://news.adobe.com/news/news-details/2024/media-alert-adobe-e-commerce-spend-grows-to-331-6-billion-as-consumers-trade-down-to-cheaper-goods-online>\n- Adobe reported that online sales during the first 22 days of November 2026 had already risen year over year, before Black Friday itself. [$82.5 billion (+9.1% year over year)] (November 1\u201322, 2026) Source: Black Friday 2026: Shoppers seek value amid inflation <https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html>\nNot found: I did not find a final, confirmed Adobe total for Black Friday 2026; the current-day source reports a running total and a forecast range, not the completed result.; I did not find a published 2026 Black Friday count of items or units purchased, or a breakdown separating price changes from changes in quantities; the Adobe forecast page, current coverage and Census material reviewed do not provide that day-specific measure.; I did not establish Adobe Analytics\u2019 founding date or a verified company location from the Adobe pages reviewed; the press release\u2019s San Jose dateline alone does not establish headquarters or the product\u2019s age.; I did not research or verify the historical origin of the Black Friday name or tradition; the sources reviewed establish the shopping-day and Cyber Week context, not its origins.",
+        "findings": [
+          {
+            "claim": "Adobe Analytics estimates online retail spending by analyzing commerce transactions across U.S. retail sites; Adobe says its data covers more than 1 trillion site visits, 100 million product SKUs and 18 categories, and that a majority of the top 100 U.S. internet retailers rely on the service.",
+            "figure": "More than 1 trillion visits; 100 million SKUs; 18 categories; a majority of the top 100 U.S. internet retailers",
+            "source_url": "https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record",
+            "date": "December 2, 2025"
+          },
+          {
+            "claim": "Adobe\u2019s 2026 holiday outlook initially forecast $12.9 billion in U.S. online spending on Black Friday, a projection\u2014not a confirmed result\u2014and $15.1 billion on Cyber Monday.",
+            "figure": "$12.9 billion (+9.2% year over year) on Black Friday; $15.1 billion (+6.2%) on Cyber Monday",
+            "source_url": "https://business.adobe.com/resources/holiday-shopping-report.html",
+            "date": "2026 holiday forecast; page date not shown"
+          },
+          {
+            "claim": "A later same-day update reported that Adobe expected Black Friday online spending to finish between $13 billion and $13.4 billion; it also reported a $9.7 billion running total by 6:30 p.m. ET, so neither number is a final tally.",
+            "figure": "$9.7 billion through 6:30 p.m. ET (+12.8% year over year); final tally forecast at $13 billion\u2013$13.4 billion",
+            "source_url": "https://www.tradingview.com/news/stocktwits:31f85e42c094b:0-us-black-friday-online-sales-to-top-13b-says-adobe-as-consumers-look-past-inflation-and-elevated-gas-prices",
+            "date": "November 28, 2026 report; data through Black Friday at 6:30 p.m. ET"
+          },
+          {
+            "claim": "Adobe\u2019s previous Black Friday online-spending record was $11.8 billion in 2025, up 9.1% from 2024.",
+            "figure": "$11.8 billion (+9.1% year over year)",
+            "source_url": "https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record",
+            "date": "December 2, 2025"
+          },
+          {
+            "claim": "In 2025, Adobe said persistent competitive discounts encouraged earlier shopping, helping Black Friday challenge Cyber Monday\u2019s usual dominance in growth.",
+            "figure": "Black Friday online spending grew 9.1%; Cyber Monday grew 7.1%",
+            "source_url": "https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record",
+            "date": "December 2, 2025"
+          },
+          {
+            "claim": "Adobe\u2019s 2026 outlook puts the five days from Thanksgiving through Cyber Monday at $47.5 billion in U.S. online spending, showing the forecast covers a wider shopping stretch than Black Friday alone.",
+            "figure": "$47.5 billion (+7.4% year over year)",
+            "source_url": "https://www.tradingview.com/news/stocktwits:31f85e42c094b:0-us-black-friday-online-sales-to-top-13b-says-adobe-as-consumers-look-past-inflation-and-elevated-gas-prices",
+            "date": "2026 forecast"
+          },
+          {
+            "claim": "U.S. e-commerce is a substantial part of retail beyond the holiday event: Census estimated that it accounted for 17.9% of total U.S. sales in the third quarter of 2026.",
+            "figure": "$347.3 billion in seasonally adjusted e-commerce sales; 17.9% of total sales; up 10.4% from the third quarter of 2025",
+            "source_url": "https://www.census.gov/retail/ecommerce.html",
+            "date": "Third quarter of 2026"
+          },
+          {
+            "claim": "The Census Bureau explicitly says its quarterly e-commerce dollar estimates are not adjusted for price changes, a reminder that a rise in reported sales dollars is not itself a count of more goods purchased.",
+            "figure": "Not adjusted for price changes",
+            "source_url": "https://www.census.gov/retail/ecommerce.html",
+            "date": "Third quarter of 2026"
+          },
+          {
+            "claim": "A separate measure of 2025 Black Friday shopping illustrates the distinction: Salesforce data reported by Reuters showed average prices rising while order volumes fell, even as spending increased.",
+            "figure": "Average prices up 7%; order volumes down 1%",
+            "source_url": "https://finance.yahoo.com/news/black-friday-sets-online-spending-213944431.html",
+            "date": "November 29, 2025"
+          },
+          {
+            "claim": "Adobe has also said its own online spending figures are not inflation-adjusted; for context, its Digital Price Index found online prices were down year over year in April 2024, showing why the relationship between spending dollars and prices can vary by period.",
+            "figure": "Online prices down 5.6% year over year in April 2024",
+            "source_url": "https://news.adobe.com/news/news-details/2024/media-alert-adobe-e-commerce-spend-grows-to-331-6-billion-as-consumers-trade-down-to-cheaper-goods-online",
+            "date": "April 2024"
+          },
+          {
+            "claim": "Adobe reported that online sales during the first 22 days of November 2026 had already risen year over year, before Black Friday itself.",
+            "figure": "$82.5 billion (+9.1% year over year)",
+            "source_url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+            "date": "November 1\u201322, 2026"
+          }
+        ],
+        "unknown": [
+          "I did not find a final, confirmed Adobe total for Black Friday 2026; the current-day source reports a running total and a forecast range, not the completed result.",
+          "I did not find a published 2026 Black Friday count of items or units purchased, or a breakdown separating price changes from changes in quantities; the Adobe forecast page, current coverage and Census material reviewed do not provide that day-specific measure.",
+          "I did not establish Adobe Analytics\u2019 founding date or a verified company location from the Adobe pages reviewed; the press release\u2019s San Jose dateline alone does not establish headquarters or the product\u2019s age.",
+          "I did not research or verify the historical origin of the Black Friday name or tradition; the sources reviewed establish the shopping-day and Cyber Week context, not its origins."
+        ],
+        "sources": [
+          {
+            "title": "Adobe: Cyber Monday Hits Record $14.25 Billion in Online Spending with Over $1 Billion Driven by Buy Now Pay Later",
+            "url": "https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record"
+          },
+          {
+            "title": "2026 Holiday Shopping Trends, Statistics & Actuals | Adobe",
+            "url": "https://business.adobe.com/resources/holiday-shopping-report.html"
+          },
+          {
+            "title": "US Black Friday Online Sales To Top $13B, Says Adobe, As Consumers Look Past Inflation And Elevated Gas Prices \u2014 TradingView News",
+            "url": "https://www.tradingview.com/news/stocktwits:31f85e42c094b:0-us-black-friday-online-sales-to-top-13b-says-adobe-as-consumers-look-past-inflation-and-elevated-gas-prices"
+          },
+          {
+            "title": "Monthly Retail Trade - Quarterly Retail E-Commerce Sales Report",
+            "url": "https://www.census.gov/retail/ecommerce.html"
+          },
+          {
+            "title": "Black Friday sets online spending record of $11.8B, Adobe says",
+            "url": "https://finance.yahoo.com/news/black-friday-sets-online-spending-213944431.html"
+          },
+          {
+            "title": "Media Alert: Adobe: E-commerce Spend Grows to $331.6 billion, as Consumers Trade Down to Cheaper Goods Online",
+            "url": "https://news.adobe.com/news/news-details/2024/media-alert-adobe-e-commerce-spend-grows-to-331-6-billion-as-consumers-trade-down-to-cheaper-goods-online"
+          },
+          {
+            "title": "Black Friday 2026: Shoppers seek value amid inflation",
+            "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "numbers",
+        "answer": "Adobe\u2019s initial $12.9 billion Black Friday forecast was a projection of U.S. online dollars spent, and later reporting put the day\u2019s expected total at $13 billion\u2013$13.4 billion after $9.7 billion had been tallied by 6:30 p.m. ET. That makes the day look on track for a very large online-spending total, but the reporting available by November 28 did not provide a confirmed final figure or a count of goods bought. Discounts and prices matter: a dollar record can reflect changes in prices, quantities, or both, and these sources do not isolate those effects for Adobe\u2019s Black Friday estimate.\n- Adobe\u2019s figure is a forecast of U.S. online retail spending in dollars on Black Friday, not a count of shoppers or items bought. [U.S. online sales; dollar spending] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\n- Adobe\u2019s September forecast put Black Friday online spending at $12.9 billion, 9.2% above the prior year, and described it as the season\u2019s second-biggest online shopping day. [$12.9 billion; up 9.2% year over year] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\n- By 6:30 p.m. Eastern on Black Friday, Adobe\u2019s reported online-spending tally was $9.7 billion, 12.8% higher than at the same time the year before. [$9.7 billion through 6:30 p.m. ET; up 12.8% year over year] (November 27, 2026) Source: US Black Friday online sales to cross $13 billion, Adobe says | The Star <https://www.thestar.com.my/tech/tech-news/2026/11/28/us-black-friday-online-sales-to-cross-13-billion-adobe-says>\n- After that partial-day tally, Adobe expected Black Friday\u2019s full-day online total to land between $13 billion and $13.4 billion; this was still an estimate, not a confirmed final record. [$13 billion\u2013$13.4 billion estimated full-day total] (November 27, 2026) Source: US Black Friday online sales to cross $13 billion, Adobe says | The Star <https://www.thestar.com.my/tech/tech-news/2026/11/28/us-black-friday-online-sales-to-cross-13-billion-adobe-says>\n- Adobe forecast $275.1 billion in U.S. online spending for November 1 through December 31, making the Black Friday forecast one part of a much larger two-month seasonal estimate. [$275.1 billion; up 6.7% year over year; November 1\u2013December 31] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\n- Adobe forecast $47.5 billion in online spending across Thanksgiving through Cyber Monday, while Cyber Monday alone was forecast at $15.1 billion\u2014more than the Black Friday forecast of $12.9 billion. [$47.5 billion for the five-day period, up 7.4%; $15.1 billion for Cyber Monday, up 6.2%; $12.9 billion for Black Friday] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\n- Adobe reported that Thanksgiving online spending reached $7.1 billion, up 10.4% from the previous year, before Black Friday\u2019s partial-day tally was reported. [$7.1 billion; up 10.4% year over year] (November 26, 2026) Source: Weeks of hot deals are encouraging record Black Friday spending despite inflation concerns \u2013 MyStateline | WTVO WQRF News, Weather and Sports <https://www.mystateline.com/news/national/ap-black-fridays-new-playbook-early-deals-essentials-in-carts-and-ai-nudging-clicks>\n- Adobe expected TV discounts to average 23% on Black Friday, compared with 11% during November 1\u201322, showing that spending totals can be affected by what shoppers pay as well as how many items they buy. [23% average TV discount expected on Black Friday versus 11% during the first 22 days of November] (November 27, 2026) Source: Weeks of hot deals are encouraging record Black Friday spending despite inflation concerns \u2013 MyStateline | WTVO WQRF News, Weather and Sports <https://www.mystateline.com/news/national/ap-black-fridays-new-playbook-early-deals-essentials-in-carts-and-ai-nudging-clicks>\n- For context, the National Retail Federation forecast $1.01 trillion in U.S. holiday sales across stores and online, up 4.1%, and estimated higher prices would account for about half of that growth; this is a broader measure than Adobe\u2019s online-only figure. [$1.01 trillion; 4.1% growth; about half of growth attributed to higher prices] (November 2026) Source: Weeks of hot deals are encouraging record Black Friday spending despite inflation concerns \u2013 MyStateline | WTVO WQRF News, Weather and Sports <https://www.mystateline.com/news/national/ap-black-fridays-new-playbook-early-deals-essentials-in-carts-and-ai-nudging-clicks>\nNot found: I looked at Adobe\u2019s September forecast and Black Friday coverage from Reuters and AP, but did not find a published final Adobe Black Friday 2026 total by November 28. The $13 billion\u2013$13.4 billion figure was still described as an expectation, so a confirmed record cannot be stated from these sources.; I did not find a published count of the number of products or units bought that would show whether shoppers bought more goods. Adobe\u2019s reported figures here measure online spending in dollars; they do not by themselves establish the change in quantities purchased.; I did not find an Adobe-specific estimate separating the portion of Black Friday\u2019s year-over-year dollar growth due to prices from the portion due to quantities. The NRF price-growth estimate is for the broader November\u2013December holiday-sales forecast, not Adobe\u2019s online Black Friday measure.",
+        "findings": [
+          {
+            "claim": "Adobe\u2019s figure is a forecast of U.S. online retail spending in dollars on Black Friday, not a count of shoppers or items bought.",
+            "figure": "U.S. online sales; dollar spending",
+            "source_url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+            "date": "September 28, 2026"
+          },
+          {
+            "claim": "Adobe\u2019s September forecast put Black Friday online spending at $12.9 billion, 9.2% above the prior year, and described it as the season\u2019s second-biggest online shopping day.",
+            "figure": "$12.9 billion; up 9.2% year over year",
+            "source_url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+            "date": "September 28, 2026"
+          },
+          {
+            "claim": "By 6:30 p.m. Eastern on Black Friday, Adobe\u2019s reported online-spending tally was $9.7 billion, 12.8% higher than at the same time the year before.",
+            "figure": "$9.7 billion through 6:30 p.m. ET; up 12.8% year over year",
+            "source_url": "https://www.thestar.com.my/tech/tech-news/2026/11/28/us-black-friday-online-sales-to-cross-13-billion-adobe-says",
+            "date": "November 27, 2026"
+          },
+          {
+            "claim": "After that partial-day tally, Adobe expected Black Friday\u2019s full-day online total to land between $13 billion and $13.4 billion; this was still an estimate, not a confirmed final record.",
+            "figure": "$13 billion\u2013$13.4 billion estimated full-day total",
+            "source_url": "https://www.thestar.com.my/tech/tech-news/2026/11/28/us-black-friday-online-sales-to-cross-13-billion-adobe-says",
+            "date": "November 27, 2026"
+          },
+          {
+            "claim": "Adobe forecast $275.1 billion in U.S. online spending for November 1 through December 31, making the Black Friday forecast one part of a much larger two-month seasonal estimate.",
+            "figure": "$275.1 billion; up 6.7% year over year; November 1\u2013December 31",
+            "source_url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+            "date": "September 28, 2026"
+          },
+          {
+            "claim": "Adobe forecast $47.5 billion in online spending across Thanksgiving through Cyber Monday, while Cyber Monday alone was forecast at $15.1 billion\u2014more than the Black Friday forecast of $12.9 billion.",
+            "figure": "$47.5 billion for the five-day period, up 7.4%; $15.1 billion for Cyber Monday, up 6.2%; $12.9 billion for Black Friday",
+            "source_url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+            "date": "September 28, 2026"
+          },
+          {
+            "claim": "Adobe reported that Thanksgiving online spending reached $7.1 billion, up 10.4% from the previous year, before Black Friday\u2019s partial-day tally was reported.",
+            "figure": "$7.1 billion; up 10.4% year over year",
+            "source_url": "https://www.mystateline.com/news/national/ap-black-fridays-new-playbook-early-deals-essentials-in-carts-and-ai-nudging-clicks",
+            "date": "November 26, 2026"
+          },
+          {
+            "claim": "Adobe expected TV discounts to average 23% on Black Friday, compared with 11% during November 1\u201322, showing that spending totals can be affected by what shoppers pay as well as how many items they buy.",
+            "figure": "23% average TV discount expected on Black Friday versus 11% during the first 22 days of November",
+            "source_url": "https://www.mystateline.com/news/national/ap-black-fridays-new-playbook-early-deals-essentials-in-carts-and-ai-nudging-clicks",
+            "date": "November 27, 2026"
+          },
+          {
+            "claim": "For context, the National Retail Federation forecast $1.01 trillion in U.S. holiday sales across stores and online, up 4.1%, and estimated higher prices would account for about half of that growth; this is a broader measure than Adobe\u2019s online-only figure.",
+            "figure": "$1.01 trillion; 4.1% growth; about half of growth attributed to higher prices",
+            "source_url": "https://www.mystateline.com/news/national/ap-black-fridays-new-playbook-early-deals-essentials-in-carts-and-ai-nudging-clicks",
+            "date": "November 2026"
+          }
+        ],
+        "unknown": [
+          "I looked at Adobe\u2019s September forecast and Black Friday coverage from Reuters and AP, but did not find a published final Adobe Black Friday 2026 total by November 28. The $13 billion\u2013$13.4 billion figure was still described as an expectation, so a confirmed record cannot be stated from these sources.",
+          "I did not find a published count of the number of products or units bought that would show whether shoppers bought more goods. Adobe\u2019s reported figures here measure online spending in dollars; they do not by themselves establish the change in quantities purchased.",
+          "I did not find an Adobe-specific estimate separating the portion of Black Friday\u2019s year-over-year dollar growth due to prices from the portion due to quantities. The NRF price-growth estimate is for the broader November\u2013December holiday-sales forecast, not Adobe\u2019s online Black Friday measure."
+        ],
+        "sources": [
+          {
+            "title": "Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY",
+            "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+          },
+          {
+            "title": "US Black Friday online sales to cross $13 billion, Adobe says | The Star",
+            "url": "https://www.thestar.com.my/tech/tech-news/2026/11/28/us-black-friday-online-sales-to-cross-13-billion-adobe-says"
+          },
+          {
+            "title": "Weeks of hot deals are encouraging record Black Friday spending despite inflation concerns \u2013 MyStateline | WTVO WQRF News, Weather and Sports",
+            "url": "https://www.mystateline.com/news/national/ap-black-fridays-new-playbook-early-deals-essentials-in-carts-and-ai-nudging-clicks"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "people",
+        "answer": "Adobe\u2019s $13-billion-plus figure was a forecast, while the reported $9.7 billion was only the tally through 6:30 p.m. ET; neither is a count of items. The people evidence shows both shoppers trying to stretch budgets\u2014like Felicia Cox\u2014and consumers relying on installment financing for necessities. A spending record can show more dollars moving through online checkout, but these sources do not tell us whether that means more goods bought or higher prices paid.\n- Adobe\u2019s September forecast put U.S. Black Friday online spending at $12.9 billion, but that was a projection, not a confirmed total. [$12.9 billion; up 9.2% year over year] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\n- By 6:30 p.m. ET on Black Friday, Adobe\u2019s reported tally was $9.7 billion, while the day\u2019s final total was still forecast at $13 billion to $13.4 billion. [$9.7 billion through 6:30 p.m. ET, up 12.8% from the same point last year; final estimate $13 billion-$13.4 billion] (November 27, 2026) Source: US Black Friday online sales to cross $13 billion, Adobe says By Reuters <https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031>\n- The National Retail Federation estimated that 182.7 million people planned to shop at some point over Thanksgiving weekend, not specifically on Black Friday. [182.7 million planned weekend shoppers; survey of 7,956 adults, conducted Oct. 30-Nov. 9, with a margin of error of plus or minus 1.1 percentage points] (Survey conducted October 30-November 9, 2026) Source: 183 Million Consumers Expected to Shop During Thanksgiving Weekend | NRF <https://nrf.com/media-center/press-releases/183-million-consumers-expected-to-shop-during-thanksgiving-weekend>\n- A Reuters report said 82% of consumers were taking steps to manage holiday costs, including buying less expensive gifts. [82%] (November 27, 2026) Source: Cautious consumers gear up for Black Friday as inflation woes bite | The Mighty 790 KFGO | KFGO <https://kfgo.com/2026/11/26/cautious-consumers-gear-up-for-black-friday-as-inflation-woes-bite>\n- Los Angeles shopper Felicia Cox said her holiday spending would be roughly stable, but she was choosing gifts people would use or need because she felt people could not afford as much. [Age 50] (November 27, 2026) Source: Cautious consumers gear up for Black Friday as inflation woes bite | The Mighty 790 KFGO | KFGO <https://kfgo.com/2026/11/26/cautious-consumers-gear-up-for-black-friday-as-inflation-woes-bite>\n- Kearney Consumer Institute leader Katie Thomas described shoppers as wanting to spend for the holidays while feeling a \u201cpersisting undercurrent of stress.\u201d (November 27, 2026) Source: Cautious consumers gear up for Black Friday as inflation woes bite | The Mighty 790 KFGO | KFGO <https://kfgo.com/2026/11/26/cautious-consumers-gear-up-for-black-friday-as-inflation-woes-bite>\n- Deloitte found that many surveyed shoppers were timing purchases around the promotion period because they expected better deals. [72% said they were delaying some purchases until Black Friday-Cyber Monday because they anticipated a better deal; 61% planned to take advantage of as many retailer deals as possible. Survey: 1,200 consumers.] (Survey fielded October 19-26, 2026) Source: Deloitte Survey: Black Friday-Cyber Monday Turnout Rises, Spending Stays Put \u2014 Press Release | Deloitte US <https://www.deloitte.com/us/en/about/press-room/deloitte-black-friday-cyber-monday-survey.html>\n- PBS documented how buy-now-pay-later financing affects people\u2019s household finances: Madison schoolteacher Stephanie Dahlgren said she had used it for necessities, and PBS reported that 54% of such customers said they could not make ends meet without it. [PBS reported 90 million consumers had turned to buy-now-pay-later programs; 54% of customers said they could not make ends meet without it] (November 27, 2026) Source: American consumers face pitfalls with rise of 'buy now, pay later' | PBS News <https://www.pbs.org/newshour/show/american-consumers-face-pitfalls-with-rise-of-buy-now-pay-later>\n- Dahlgren told PBS she had used buy-now-pay-later financing for veterinary bills, groceries, utilities and her phone\u2014showing that for some people it is used for necessities, not just holiday gifts. [Dahlgren was 55] (November 27, 2026) Source: American consumers face pitfalls with rise of 'buy now, pay later' | PBS News <https://www.pbs.org/newshour/show/american-consumers-face-pitfalls-with-rise-of-buy-now-pay-later>\n- Adobe forecast that buy-now-pay-later plans would account for hundreds of millions of dollars in Black Friday online spending, a payment measure that does not say how many goods people bought. [$807 million of Black Friday online spending; $21.3 billion across November and December] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\nNot found: I looked at Adobe\u2019s official forecast and the Reuters report on its Black Friday update, but did not find a published count of goods or units sold, or an inflation-adjusted Black Friday total. The dollar figures alone therefore do not establish whether shoppers bought more items or paid more per item.; As of the November 27 reporting cited here, the final Black Friday online-sales total had not been reported; the $13 billion-$13.4 billion figure was still a forecast.",
+        "findings": [
+          {
+            "claim": "Adobe\u2019s September forecast put U.S. Black Friday online spending at $12.9 billion, but that was a projection, not a confirmed total.",
+            "figure": "$12.9 billion; up 9.2% year over year",
+            "source_url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+            "date": "September 28, 2026"
+          },
+          {
+            "claim": "By 6:30 p.m. ET on Black Friday, Adobe\u2019s reported tally was $9.7 billion, while the day\u2019s final total was still forecast at $13 billion to $13.4 billion.",
+            "figure": "$9.7 billion through 6:30 p.m. ET, up 12.8% from the same point last year; final estimate $13 billion-$13.4 billion",
+            "source_url": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031",
+            "date": "November 27, 2026"
+          },
+          {
+            "claim": "The National Retail Federation estimated that 182.7 million people planned to shop at some point over Thanksgiving weekend, not specifically on Black Friday.",
+            "figure": "182.7 million planned weekend shoppers; survey of 7,956 adults, conducted Oct. 30-Nov. 9, with a margin of error of plus or minus 1.1 percentage points",
+            "source_url": "https://nrf.com/media-center/press-releases/183-million-consumers-expected-to-shop-during-thanksgiving-weekend",
+            "date": "Survey conducted October 30-November 9, 2026"
+          },
+          {
+            "claim": "A Reuters report said 82% of consumers were taking steps to manage holiday costs, including buying less expensive gifts.",
+            "figure": "82%",
+            "source_url": "https://kfgo.com/2026/11/26/cautious-consumers-gear-up-for-black-friday-as-inflation-woes-bite",
+            "date": "November 27, 2026"
+          },
+          {
+            "claim": "Los Angeles shopper Felicia Cox said her holiday spending would be roughly stable, but she was choosing gifts people would use or need because she felt people could not afford as much.",
+            "figure": "Age 50",
+            "source_url": "https://kfgo.com/2026/11/26/cautious-consumers-gear-up-for-black-friday-as-inflation-woes-bite",
+            "date": "November 27, 2026"
+          },
+          {
+            "claim": "Kearney Consumer Institute leader Katie Thomas described shoppers as wanting to spend for the holidays while feeling a \u201cpersisting undercurrent of stress.\u201d",
+            "figure": "",
+            "source_url": "https://kfgo.com/2026/11/26/cautious-consumers-gear-up-for-black-friday-as-inflation-woes-bite",
+            "date": "November 27, 2026"
+          },
+          {
+            "claim": "Deloitte found that many surveyed shoppers were timing purchases around the promotion period because they expected better deals.",
+            "figure": "72% said they were delaying some purchases until Black Friday-Cyber Monday because they anticipated a better deal; 61% planned to take advantage of as many retailer deals as possible. Survey: 1,200 consumers.",
+            "source_url": "https://www.deloitte.com/us/en/about/press-room/deloitte-black-friday-cyber-monday-survey.html",
+            "date": "Survey fielded October 19-26, 2026"
+          },
+          {
+            "claim": "PBS documented how buy-now-pay-later financing affects people\u2019s household finances: Madison schoolteacher Stephanie Dahlgren said she had used it for necessities, and PBS reported that 54% of such customers said they could not make ends meet without it.",
+            "figure": "PBS reported 90 million consumers had turned to buy-now-pay-later programs; 54% of customers said they could not make ends meet without it",
+            "source_url": "https://www.pbs.org/newshour/show/american-consumers-face-pitfalls-with-rise-of-buy-now-pay-later",
+            "date": "November 27, 2026"
+          },
+          {
+            "claim": "Dahlgren told PBS she had used buy-now-pay-later financing for veterinary bills, groceries, utilities and her phone\u2014showing that for some people it is used for necessities, not just holiday gifts.",
+            "figure": "Dahlgren was 55",
+            "source_url": "https://www.pbs.org/newshour/show/american-consumers-face-pitfalls-with-rise-of-buy-now-pay-later",
+            "date": "November 27, 2026"
+          },
+          {
+            "claim": "Adobe forecast that buy-now-pay-later plans would account for hundreds of millions of dollars in Black Friday online spending, a payment measure that does not say how many goods people bought.",
+            "figure": "$807 million of Black Friday online spending; $21.3 billion across November and December",
+            "source_url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+            "date": "September 28, 2026"
+          }
+        ],
+        "unknown": [
+          "I looked at Adobe\u2019s official forecast and the Reuters report on its Black Friday update, but did not find a published count of goods or units sold, or an inflation-adjusted Black Friday total. The dollar figures alone therefore do not establish whether shoppers bought more items or paid more per item.",
+          "As of the November 27 reporting cited here, the final Black Friday online-sales total had not been reported; the $13 billion-$13.4 billion figure was still a forecast."
+        ],
+        "sources": [
+          {
+            "title": "Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY",
+            "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+          },
+          {
+            "title": "US Black Friday online sales to cross $13 billion, Adobe says By Reuters",
+            "url": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031"
+          },
+          {
+            "title": "183 Million Consumers Expected to Shop During Thanksgiving Weekend | NRF",
+            "url": "https://nrf.com/media-center/press-releases/183-million-consumers-expected-to-shop-during-thanksgiving-weekend"
+          },
+          {
+            "title": "Cautious consumers gear up for Black Friday as inflation woes bite | The Mighty 790 KFGO | KFGO",
+            "url": "https://kfgo.com/2026/11/26/cautious-consumers-gear-up-for-black-friday-as-inflation-woes-bite"
+          },
+          {
+            "title": "Deloitte Survey: Black Friday-Cyber Monday Turnout Rises, Spending Stays Put \u2014 Press Release | Deloitte US",
+            "url": "https://www.deloitte.com/us/en/about/press-room/deloitte-black-friday-cyber-monday-survey.html"
+          },
+          {
+            "title": "American consumers face pitfalls with rise of 'buy now, pay later' | PBS News",
+            "url": "https://www.pbs.org/newshour/show/american-consumers-face-pitfalls-with-rise-of-buy-now-pay-later"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "counter",
+        "answer": "The headline number is a forecast of online dollars, not proof that shoppers bought more merchandise or that a record was confirmed. Adobe\u2019s late estimate was $13 billion\u2013$13.4 billion, while its reported partial-day tally was $9.7 billion; Salesforce\u2019s separate projection was higher, and NRF survey results anticipated fewer weekend shoppers than in 2025. Without a final total, item counts and a comparable price-adjusted measure, the spending figures alone cannot tell viewers whether more goods were bought or shoppers simply spent more per purchase.\n- Adobe\u2019s Black Friday figure is an estimate of U.S. online spending in dollars, not a count of how many products shoppers bought. [Adobe says its analysis covers more than 1 trillion visits to U.S. retail websites, 100 million product SKUs and 18 product categories.] (2026) Source: 2026 U.S. Holiday Forecast - Adobe Experience Cloud <https://business.adobe.com/assets/resources/holiday-shopping-report/2026/pdf/2026-adobe-digital-insights-holiday-forecast.pdf>\n- Adobe raised its Black Friday online-spending estimate above its earlier forecast, but the updated figure was still a forecast in the latest report I found. [Adobe initially forecast $12.9 billion, up 9.2% year over year; the later estimate was $13 billion to $13.4 billion.] (November 27, 2026) Source: US Black Friday online sales to cross $13 billion, Adobe says | Miami Herald <https://www.miamiherald.com/news/business/article318286487.html>\n- The latest reported partial-day tally was realized spending, but it did not establish the final day\u2019s total. [$9.7 billion in U.S. online spending through 6:30 p.m. ET on Black Friday, up 12.8% from last year.] (November 27, 2026) Source: US Black Friday online sales to cross $13 billion, Adobe says | Miami Herald <https://www.miamiherald.com/news/business/article318286487.html>\n- A separate Salesforce estimate pointed to a substantially higher Black Friday total than Adobe\u2019s, showing that the projections were not unanimous. [Salesforce\u2019s data showed $5.9 billion in U.S. online sales in the first half of the day and projected $18.7 billion for the full day, up 4% year over year.] (November 27, 2026) Source: US Black Friday online sales to cross $13 billion, Adobe says | Miami Herald <https://www.miamiherald.com/news/business/article318286487.html>\n- Shopper plans offered a counterpoint to the big-spending forecasts: NRF\u2019s survey anticipated slightly fewer Thanksgiving-weekend shoppers than the year before. [182.7 million people expected to shop over the five-day Thanksgiving weekend, compared with 186.9 million in 2025; about 126 million planned to shop on Black Friday.] (November 19, 2026) Source: Black Friday 2026 forecast: NRF expects 183 million weekend shoppers | newsXculture <https://newsxculture.com/money/2026-11-25-black-friday-2026-shoppers-nrf-adobe>\n- The shopper totals are survey-based plans, not a final count of who actually shopped. [69% of holiday shoppers, or about 126 million people, planned to shop on Black Friday; the survey said 67% planned to shop in stores and 89% online, with shoppers able to plan both.] (November 19, 2026) Source: Black Friday 2026 forecast: NRF expects 183 million weekend shoppers | newsXculture <https://newsxculture.com/money/2026-11-25-black-friday-2026-shoppers-nrf-adobe>\n- Adobe expected promotions to deepen as Cyber Week arrived, a reminder that the amount spent reflects the prices and discounts shoppers face as well as what they choose to buy. [Adobe forecast average discounts of 14% in early November, 21% just before Thanksgiving and 30% during Cyber Week.] (2026 forecast) Source: 2026 Holiday Shopping Trends, Statistics & Actuals | Adobe <https://business.adobe.com/resources/holiday-shopping-report.html>\n- Adobe\u2019s Digital Price Index tracks online price changes using a Fisher Price Index modeled after the federal Consumer Price Index, but the page I reviewed did not provide a Black Friday-specific price adjustment. [The index covers 18 product categories and more than 100 million unique product SKUs.] Source: Adobe Digital Price Index <https://business.adobe.com/resources/digital-price-index.html>\nNot found: I looked for a final, confirmed Adobe total for Black Friday 2026 in the Adobe holiday report and the latest Reuters reporting available through the Miami Herald. The reporting still gave a $13 billion\u2013$13.4 billion estimate, not a final full-day figure.; I found no published count of how many items shoppers bought on Black Friday, or a like-for-like inflation-adjusted calculation that would show whether the increase in dollars came from more goods, higher prices, or a mix.; The sources report different Adobe and Salesforce estimates, but I could not find a detailed, directly comparable explanation of their data samples and methods that resolves the gap.",
+        "findings": [
+          {
+            "claim": "Adobe\u2019s Black Friday figure is an estimate of U.S. online spending in dollars, not a count of how many products shoppers bought.",
+            "figure": "Adobe says its analysis covers more than 1 trillion visits to U.S. retail websites, 100 million product SKUs and 18 product categories.",
+            "source_url": "https://business.adobe.com/assets/resources/holiday-shopping-report/2026/pdf/2026-adobe-digital-insights-holiday-forecast.pdf",
+            "date": "2026"
+          },
+          {
+            "claim": "Adobe raised its Black Friday online-spending estimate above its earlier forecast, but the updated figure was still a forecast in the latest report I found.",
+            "figure": "Adobe initially forecast $12.9 billion, up 9.2% year over year; the later estimate was $13 billion to $13.4 billion.",
+            "source_url": "https://www.miamiherald.com/news/business/article318286487.html",
+            "date": "November 27, 2026"
+          },
+          {
+            "claim": "The latest reported partial-day tally was realized spending, but it did not establish the final day\u2019s total.",
+            "figure": "$9.7 billion in U.S. online spending through 6:30 p.m. ET on Black Friday, up 12.8% from last year.",
+            "source_url": "https://www.miamiherald.com/news/business/article318286487.html",
+            "date": "November 27, 2026"
+          },
+          {
+            "claim": "A separate Salesforce estimate pointed to a substantially higher Black Friday total than Adobe\u2019s, showing that the projections were not unanimous.",
+            "figure": "Salesforce\u2019s data showed $5.9 billion in U.S. online sales in the first half of the day and projected $18.7 billion for the full day, up 4% year over year.",
+            "source_url": "https://www.miamiherald.com/news/business/article318286487.html",
+            "date": "November 27, 2026"
+          },
+          {
+            "claim": "Shopper plans offered a counterpoint to the big-spending forecasts: NRF\u2019s survey anticipated slightly fewer Thanksgiving-weekend shoppers than the year before.",
+            "figure": "182.7 million people expected to shop over the five-day Thanksgiving weekend, compared with 186.9 million in 2025; about 126 million planned to shop on Black Friday.",
+            "source_url": "https://newsxculture.com/money/2026-11-25-black-friday-2026-shoppers-nrf-adobe",
+            "date": "November 19, 2026"
+          },
+          {
+            "claim": "The shopper totals are survey-based plans, not a final count of who actually shopped.",
+            "figure": "69% of holiday shoppers, or about 126 million people, planned to shop on Black Friday; the survey said 67% planned to shop in stores and 89% online, with shoppers able to plan both.",
+            "source_url": "https://newsxculture.com/money/2026-11-25-black-friday-2026-shoppers-nrf-adobe",
+            "date": "November 19, 2026"
+          },
+          {
+            "claim": "Adobe expected promotions to deepen as Cyber Week arrived, a reminder that the amount spent reflects the prices and discounts shoppers face as well as what they choose to buy.",
+            "figure": "Adobe forecast average discounts of 14% in early November, 21% just before Thanksgiving and 30% during Cyber Week.",
+            "source_url": "https://business.adobe.com/resources/holiday-shopping-report.html",
+            "date": "2026 forecast"
+          },
+          {
+            "claim": "Adobe\u2019s Digital Price Index tracks online price changes using a Fisher Price Index modeled after the federal Consumer Price Index, but the page I reviewed did not provide a Black Friday-specific price adjustment.",
+            "figure": "The index covers 18 product categories and more than 100 million unique product SKUs.",
+            "source_url": "https://business.adobe.com/resources/digital-price-index.html",
+            "date": ""
+          }
+        ],
+        "unknown": [
+          "I looked for a final, confirmed Adobe total for Black Friday 2026 in the Adobe holiday report and the latest Reuters reporting available through the Miami Herald. The reporting still gave a $13 billion\u2013$13.4 billion estimate, not a final full-day figure.",
+          "I found no published count of how many items shoppers bought on Black Friday, or a like-for-like inflation-adjusted calculation that would show whether the increase in dollars came from more goods, higher prices, or a mix.",
+          "The sources report different Adobe and Salesforce estimates, but I could not find a detailed, directly comparable explanation of their data samples and methods that resolves the gap."
+        ],
+        "sources": [
+          {
+            "title": "2026 U.S. Holiday Forecast - Adobe Experience Cloud",
+            "url": "https://business.adobe.com/assets/resources/holiday-shopping-report/2026/pdf/2026-adobe-digital-insights-holiday-forecast.pdf"
+          },
+          {
+            "title": "US Black Friday online sales to cross $13 billion, Adobe says | Miami Herald",
+            "url": "https://www.miamiherald.com/news/business/article318286487.html"
+          },
+          {
+            "title": "Black Friday 2026 forecast: NRF expects 183 million weekend shoppers | newsXculture",
+            "url": "https://newsxculture.com/money/2026-11-25-black-friday-2026-shoppers-nrf-adobe"
+          },
+          {
+            "title": "2026 Holiday Shopping Trends, Statistics & Actuals | Adobe",
+            "url": "https://business.adobe.com/resources/holiday-shopping-report.html"
+          },
+          {
+            "title": "Adobe Digital Price Index",
+            "url": "https://business.adobe.com/resources/digital-price-index.html"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "fact_desk_release",
+        "answer": "Adobe\u2019s prior official Cyber Week results release bundled the full-day Black Friday total with its wider Cyber Week results. That establishes a useful precedent, but Adobe\u2019s newsroom and live report did not publish a schedule for the next 2026 update. Treat the timing as unconfirmed until Adobe announces or publishes it.\n- Adobe\u2019s official 2025 Cyber Week results release included a full-day Black Friday online-spending total: $11.8 billion, up 9.1% year over year. [$11.8 billion; +9.1% year over year] (December 2, 2025, 5:00 PM) Source: Adobe: Cyber Monday Hits Record $14.25 Billion in Online Spending with Over $1 Billion Driven by Buy Now Pay Later <https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record>\n- That same Adobe release reported $44.2 billion in online spending across Cyber Week, defined as the five days from Thanksgiving through Cyber Monday. [$44.2 billion; +7.7% year over year] (December 2, 2025) Source: Adobe: Cyber Monday Hits Record $14.25 Billion in Online Spending with Over $1 Billion Driven by Buy Now Pay Later <https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record>\n- Adobe\u2019s 2026 holiday forecast says Cyber Week runs from Thanksgiving through Cyber Monday and forecasts $47.5 billion in U.S. online spending for the five-day period. [$47.5 billion; +7.4% year over year] (September 28, 2026) Source: Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY <https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record>\nNot found: I could not find a published date or time for Adobe\u2019s next official 2026 Cyber Week update on the Adobe newsroom or Adobe\u2019s live holiday shopping report. The December 2, 2025 release is a precedent for including a full-day Black Friday total, not confirmation of the 2026 release schedule or a guarantee that the next update will follow the same timing.",
+        "findings": [
+          {
+            "claim": "Adobe\u2019s official 2025 Cyber Week results release included a full-day Black Friday online-spending total: $11.8 billion, up 9.1% year over year.",
+            "figure": "$11.8 billion; +9.1% year over year",
+            "source_url": "https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record",
+            "date": "December 2, 2025, 5:00 PM"
+          },
+          {
+            "claim": "That same Adobe release reported $44.2 billion in online spending across Cyber Week, defined as the five days from Thanksgiving through Cyber Monday.",
+            "figure": "$44.2 billion; +7.7% year over year",
+            "source_url": "https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record",
+            "date": "December 2, 2025"
+          },
+          {
+            "claim": "Adobe\u2019s 2026 holiday forecast says Cyber Week runs from Thanksgiving through Cyber Monday and forecasts $47.5 billion in U.S. online spending for the five-day period.",
+            "figure": "$47.5 billion; +7.4% year over year",
+            "source_url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+            "date": "September 28, 2026"
+          }
+        ],
+        "unknown": [
+          "I could not find a published date or time for Adobe\u2019s next official 2026 Cyber Week update on the Adobe newsroom or Adobe\u2019s live holiday shopping report. The December 2, 2025 release is a precedent for including a full-day Black Friday total, not confirmation of the 2026 release schedule or a guarantee that the next update will follow the same timing."
+        ],
+        "sources": [
+          {
+            "title": "Adobe: Cyber Monday Hits Record $14.25 Billion in Online Spending with Over $1 Billion Driven by Buy Now Pay Later",
+            "url": "https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record"
+          },
+          {
+            "title": "Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY",
+            "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+          }
+        ],
+        "dropped_uncited": 0
+      }
+    ],
+    "sources": [
+      {
+        "title": "US Black Friday online sales to cross $13 billion, Adobe says By Reuters",
+        "url": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031"
+      },
+      {
+        "title": "Adobe: U.S. Holiday Shopping Season to Hit Record $275.1 Billion Online, Rising 6.7% YoY",
+        "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record"
+      },
+      {
+        "title": "Adobe: Holiday Shopping Season Drove a Record $257.8 Billion Online with Consumers Embracing Generative AI Tools",
+        "url": "https://news.adobe.com/news/2026/01/adobe-holiday-shopping-season"
+      },
+      {
+        "title": "Adobe: Cyber Monday Hits Record $14.25 Billion in Online Spending with Over $1 Billion Driven by Buy Now Pay Later",
+        "url": "https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record"
+      },
+      {
+        "title": "2026 Holiday Shopping Trends, Statistics & Actuals | Adobe",
+        "url": "https://business.adobe.com/resources/holiday-shopping-report.html"
+      },
+      {
+        "title": "US Black Friday Online Sales To Top $13B, Says Adobe, As Consumers Look Past Inflation And Elevated Gas Prices \u2014 TradingView News",
+        "url": "https://www.tradingview.com/news/stocktwits:31f85e42c094b:0-us-black-friday-online-sales-to-top-13b-says-adobe-as-consumers-look-past-inflation-and-elevated-gas-prices"
+      },
+      {
+        "title": "Monthly Retail Trade - Quarterly Retail E-Commerce Sales Report",
+        "url": "https://www.census.gov/retail/ecommerce.html"
+      },
+      {
+        "title": "Black Friday sets online spending record of $11.8B, Adobe says",
+        "url": "https://finance.yahoo.com/news/black-friday-sets-online-spending-213944431.html"
+      },
+      {
+        "title": "Media Alert: Adobe: E-commerce Spend Grows to $331.6 billion, as Consumers Trade Down to Cheaper Goods Online",
+        "url": "https://news.adobe.com/news/news-details/2024/media-alert-adobe-e-commerce-spend-grows-to-331-6-billion-as-consumers-trade-down-to-cheaper-goods-online"
+      },
+      {
+        "title": "Black Friday 2026: Shoppers seek value amid inflation",
+        "url": "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html"
+      },
+      {
+        "title": "US Black Friday online sales to cross $13 billion, Adobe says | The Star",
+        "url": "https://www.thestar.com.my/tech/tech-news/2026/11/28/us-black-friday-online-sales-to-cross-13-billion-adobe-says"
+      },
+      {
+        "title": "Weeks of hot deals are encouraging record Black Friday spending despite inflation concerns \u2013 MyStateline | WTVO WQRF News, Weather and Sports",
+        "url": "https://www.mystateline.com/news/national/ap-black-fridays-new-playbook-early-deals-essentials-in-carts-and-ai-nudging-clicks"
+      },
+      {
+        "title": "183 Million Consumers Expected to Shop During Thanksgiving Weekend | NRF",
+        "url": "https://nrf.com/media-center/press-releases/183-million-consumers-expected-to-shop-during-thanksgiving-weekend"
+      },
+      {
+        "title": "Cautious consumers gear up for Black Friday as inflation woes bite | The Mighty 790 KFGO | KFGO",
+        "url": "https://kfgo.com/2026/11/26/cautious-consumers-gear-up-for-black-friday-as-inflation-woes-bite"
+      },
+      {
+        "title": "Deloitte Survey: Black Friday-Cyber Monday Turnout Rises, Spending Stays Put \u2014 Press Release | Deloitte US",
+        "url": "https://www.deloitte.com/us/en/about/press-room/deloitte-black-friday-cyber-monday-survey.html"
+      },
+      {
+        "title": "American consumers face pitfalls with rise of 'buy now, pay later' | PBS News",
+        "url": "https://www.pbs.org/newshour/show/american-consumers-face-pitfalls-with-rise-of-buy-now-pay-later"
+      },
+      {
+        "title": "2026 U.S. Holiday Forecast - Adobe Experience Cloud",
+        "url": "https://business.adobe.com/assets/resources/holiday-shopping-report/2026/pdf/2026-adobe-digital-insights-holiday-forecast.pdf"
+      },
+      {
+        "title": "US Black Friday online sales to cross $13 billion, Adobe says | Miami Herald",
+        "url": "https://www.miamiherald.com/news/business/article318286487.html"
+      },
+      {
+        "title": "Black Friday 2026 forecast: NRF expects 183 million weekend shoppers | newsXculture",
+        "url": "https://newsxculture.com/money/2026-11-25-black-friday-2026-shoppers-nrf-adobe"
+      },
+      {
+        "title": "Adobe Digital Price Index",
+        "url": "https://business.adobe.com/resources/digital-price-index.html"
+      }
+    ],
+    "searches": [
+      "Adobe Analytics Black Friday 2026 online sales forecast press release November 2026",
+      "Adobe holiday forecast 2026 Black Friday 13 billion inflation average selling prices units purchased",
+      "site:news.adobe.com Black Friday 2026 online spending forecast $13 billion",
+      "Black Friday 2026 shoppers example interview consumer spending $13 billion Adobe November 28 2026",
+      "Black Friday history origin Thanksgiving Friday online shopping Adobe Analytics record trend 2025",
+      "Adobe Analytics Black Friday 2026 forecast $13 billion methodology 2025 online spending",
+      "site:adobe.com/news-room Black Friday 2026 online spending forecast $13 billion Adobe November 2026",
+      "Black Friday 2026 online sales actual Adobe Analytics November 27 2026",
+      "Black Friday 2026 Adobe forecast consumer impact shoppers inflation quote analyst official",
+      "Adobe Analytics what is Adobe Analytics tracks ecommerce 1 trillion visits retailers methodology",
+      "Adobe Analytics Black Friday 2026 $13 billion forecast online spending November 27 2026",
+      "Black Friday 2026 online sales final Adobe Analytics November 27 2026",
+      "Adobe Analytics Black Friday 2026 $13 billion forecast online spending press release",
+      "Adobe Digital Economy Index methodology online spending price inflation quantities units bought Black Friday",
+      "Black Friday 2026 consumers buy fewer items inflation online spending record expert forecast",
+      "Black Friday 2026 date November 27 Thanksgiving 2026 official",
+      "Adobe 2025 Black Friday online spending $11.8 billion actual November 28 2025",
+      "2026 Black Friday spending forecast inflation prices quantity goods bought Adobe record actual sales dollars inflation",
+      "Black Friday 2026 online spending actual Adobe Analytics November 27 2026 record",
+      "Adobe Analytics Black Friday 2026 forecast $13 billion shoppers named expert quote November 2026",
+      "Adobe Analytics Black Friday 2026 online spending $13 billion forecast actual November 27 2026",
+      "site:business.adobe.com/news Black Friday 2026 online spending forecast $13 billion Adobe November 2026",
+      "site:news.adobe.com Black Friday 2026 $13 billion forecast online spending Adobe Analytics",
+      "Adobe Analytics methodology online spending does not track units bought price Black Friday sales",
+      "Adobe Black Friday forecast 2026 discounts inflation prices average selling price units sales comparison 2025",
+      "Adobe Analytics Black Friday 2026 actual online sales $13.4 billion Saturday Nov 28 report",
+      "Black Friday 2026 shoppers \"said\" deal inflation expert quote people shopping November 27 Reuters",
+      "Black Friday 2026 consumer shopper interviewed named shopper spending money example November 27",
+      "site:adobe.com \"13.4 billion\" \"Black Friday\" 2026 Adobe Analytics November 28",
+      "Adobe Black Friday 2026 final online sales actual 13 billion November 28 2026",
+      "site:adobe.com/news \"Black Friday\" \"2026\" \"9.7 billion\" Adobe Analytics",
+      "site:pbs.org Black Friday 2026 hot deals inflation shoppers quote Friday November 27 2026",
+      "site:npr.org Black Friday 2026 \"Record spending expected\" shoppers expert November",
+      "Adobe Analytics methodology 1 trillion visits 100 retailers online holiday report U.S. 2026",
+      "Adobe Analytics Digital Economy Index measures online prices quantity transactions methodology 2026 holiday sales",
+      "Salesforce Black Friday 2026 US online sales forecast $18.7 billion Adobe $13 billion difference methodology",
+      "NRF 2026 Black Friday shoppers survey fewer shoppers foot traffic attendance 2026",
+      "Adobe Black Friday 2026 $9.7 billion 6:30 p.m. ET Reuters November 27",
+      "site:business.adobe.com \"Black Friday\" \"$12.9 billion\" \"2026\" Adobe holiday forecast",
+      "site:news.adobe.com 2026 Black Friday online spending forecast $12.9 billion holiday forecast October",
+      "PBS Black Friday 2026 Adobe forecast $13 billion record November 27 2026",
+      "Adobe Digital Insights price pressure index 2026 online prices Black Friday quantity spending dollars",
+      "US Census e-commerce sales dollar value prices volumes measure retail ecommerce definition online sales",
+      "Adobe Analytics Black Friday 2026 final online sales actual $13 billion November 28 2026",
+      "Black Friday online sales record 2025 Adobe $11.8 billion early deals history Cyber Week cause",
+      "site:nrf.com 182.7 million consumers expected shop Thanksgiving weekend 2026 survey Allison Zeller November 2026",
+      "site:adobe.com 2026 holiday forecast Black Friday $12.9 billion Adobe Analytics September 2026",
+      "Reuters November 27 2026 cautious consumers Black Friday shoppers example quote inflation gas groceries named shopper",
+      "site:deloitte.com 2026 holiday retail survey shoppers average spending $624 2026 BNPL October",
+      "site:business.adobe.com \"2026\" \"Black Friday\" \"$13.4 billion\" Adobe Analytics November 28",
+      "site:news.adobe.com/news/2026/11 Adobe Black Friday online spending actual $ 2026 November 28",
+      "Adobe Black Friday 2025 actual $11.8 billion online sales Adobe Analytics report"
+    ],
+    "pages_read": [
+      "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+      "https://www.mystateline.com/news/national/ap-black-fridays-new-playbook-early-deals-essentials-in-carts-and-ai-nudging-clicks",
+      "https://www.thestar.com.my/tech/tech-news/2026/11/28/us-black-friday-online-sales-to-cross-13-billion-adobe-says",
+      "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+      "https://news.adobe.com/news/2026/01/adobe-holiday-shopping-season",
+      "https://business.adobe.com/resources/holiday-shopping-report.html",
+      "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031",
+      "https://business.adobe.com/resources/holiday-shopping-report.html",
+      "https://business.adobe.com/assets/resources/holiday-shopping-report/2026/pdf/2026-adobe-digital-insights-holiday-forecast.pdf",
+      "https://business.adobe.com/resources/digital-price-index.html",
+      "https://www.miamiherald.com/news/business/article318286487.html",
+      "https://nrf.com/media-center/press-releases/183-million-consumers-expected-to-shop-during-thanksgiving-weekend",
+      "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+      "https://kfgo.com/2026/11/26/cautious-consumers-gear-up-for-black-friday-as-inflation-woes-bite",
+      "https://www.pbs.org/newshour/show/american-consumers-face-pitfalls-with-rise-of-buy-now-pay-later",
+      "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+      "https://business.adobe.com/resources/holiday-shopping-report.html",
+      "https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record",
+      "https://www.census.gov/retail/ecommerce.html",
+      "https://www.clickpost.ai/en-us/blog/black-friday-cyber-monday-statistics",
+      "https://www.tradingview.com/news/stocktwits:31f85e42c094b:0-us-black-friday-online-sales-to-top-13b-says-adobe-as-consumers-look-past-inflation-and-elevated-gas-prices",
+      "https://business.adobe.com/blog/adi-october-2025-holiday-shopping-actuals",
+      "https://news.adobe.com/news/news-details/2024/media-alert-adobe-e-commerce-spend-grows-to-331-6-billion-as-consumers-trade-down-to-cheaper-goods-online",
+      "https://www.cnbc.com/2026/11/27/black-friday-2026-inflation-value-deals.html",
+      "https://newsxculture.com/money/2026-11-25-black-friday-2026-shoppers-nrf-adobe",
+      "https://www.deloitte.com/us/en/about/press-room/deloitte-black-friday-cyber-monday-survey.html",
+      "https://www.npr.org/2026/11/23/nx-s1-6044207/thanksgiving-meal-costs",
+      "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031",
+      "https://www.pbs.org/newshour/show/american-consumers-face-pitfalls-with-rise-of-buy-now-pay-later",
+      "https://finance.yahoo.com/news/black-friday-sets-online-spending-213944431.html"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "Adobe\u2019s September forecast put U.S. Black Friday online spending at $12.9 billion.",
+          "figure": "$12.9 billion",
+          "comparison": "9.2% above the prior year",
+          "kind": "number",
+          "source": "Adobe",
+          "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+          "date": "September 28, 2026",
+          "confidence": "estimate",
+          "id": "F1"
+        },
+        {
+          "claim": "Adobe\u2019s running tally of U.S. Black Friday online spending reached $9.7 billion by 6:30 p.m. Eastern on November 27.",
+          "figure": "$9.7 billion",
+          "comparison": "12.8% above the same point in 2025",
+          "kind": "timeline",
+          "source": "Reuters via The Star",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/11/28/us-black-friday-online-sales-to-cross-13-billion-adobe-says",
+          "date": "November 27, 2026 (tally)",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "Adobe\u2019s Black Friday update forecast a full-day U.S. online spending total of $13 billion to $13.4 billion.",
+          "figure": "$13 billion\u2013$13.4 billion",
+          "comparison": "The entire range is above Adobe\u2019s $11.8 billion record for 2025",
+          "kind": "number",
+          "source": "Reuters via Investing.com",
+          "url": "https://www.investing.com/news/stock-market-news/us-black-friday-online-sales-to-cross-13-billion-adobe-says-5054031",
+          "date": "November 27, 2026",
+          "confidence": "estimate",
+          "id": "F3"
+        },
+        {
+          "claim": "Adobe reported a record $11.8 billion in U.S. online spending for Black Friday 2025.",
+          "figure": "$11.8 billion",
+          "comparison": "9.1% above Black Friday 2024",
+          "kind": "number",
+          "source": "Adobe",
+          "url": "https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record",
+          "date": "December 2, 2025",
+          "confidence": "confirmed",
+          "id": "F4"
+        },
+        {
+          "claim": "Adobe bases its online spending estimates on direct transactions across U.S. retail websites.",
+          "figure": "More than 1 trillion site visits; 100 million product SKUs; 18 product categories",
+          "comparison": "",
+          "kind": "context",
+          "source": "Adobe",
+          "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+          "date": "September 28, 2026",
+          "confidence": "confirmed",
+          "id": "F5"
+        },
+        {
+          "claim": "Adobe reports online spending in dollars without adjusting for inflation.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Adobe",
+          "url": "https://news.adobe.com/news/news-details/2024/media-alert-adobe-e-commerce-spend-grows-to-331-6-billion-as-consumers-trade-down-to-cheaper-goods-online",
+          "date": "2024",
+          "confidence": "confirmed",
+          "id": "F6"
+        },
+        {
+          "claim": "Salesforce\u2019s separate measure of Black Friday 2025 found average prices rose 7%.",
+          "figure": "7%",
+          "comparison": "Higher than the prior year in Salesforce\u2019s data",
+          "kind": "counter",
+          "source": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/news/black-friday-sets-online-spending-213944431.html",
+          "date": "November 29, 2025",
+          "confidence": "reported",
+          "id": "F7"
+        },
+        {
+          "claim": "Salesforce\u2019s separate measure of Black Friday 2025 found order volume fell 1%.",
+          "figure": "1%",
+          "comparison": "Lower than the prior year in Salesforce\u2019s data; orders are not individual items",
+          "kind": "counter",
+          "source": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/news/black-friday-sets-online-spending-213944431.html",
+          "date": "November 29, 2025",
+          "confidence": "reported",
+          "id": "F8"
+        },
+        {
+          "claim": "Salesforce\u2019s separate measure of Black Friday 2025 showed spending rose.",
+          "figure": "",
+          "comparison": "Higher than the prior year even as order volume fell in the same dataset",
+          "kind": "counter",
+          "source": "Reuters via Yahoo Finance",
+          "url": "https://finance.yahoo.com/news/black-friday-sets-online-spending-213944431.html",
+          "date": "November 29, 2025",
+          "confidence": "reported",
+          "id": "F9"
+        },
+        {
+          "claim": "Los Angeles shopper Felicia Cox said she expected to spend roughly the same on holiday gifts but was choosing things people would use or need.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "Reuters via KFGO",
+          "url": "https://kfgo.com/2026/11/26/cautious-consumers-gear-up-for-black-friday-as-inflation-woes-bite",
+          "date": "November 27, 2026",
+          "confidence": "reported",
+          "id": "F10"
+        },
+        {
+          "claim": "Adobe forecast $47.5 billion in U.S. online spending over the five days from Thanksgiving through Cyber Monday.",
+          "figure": "$47.5 billion",
+          "comparison": "7.4% above the same five days in 2025",
+          "kind": "context",
+          "source": "Adobe",
+          "url": "https://news.adobe.com/news/2026/09/adobe-us-holiday-shopping-season-to-hit-record",
+          "date": "September 28, 2026",
+          "confidence": "estimate",
+          "id": "F11"
+        },
+        {
+          "claim": "Adobe included its full-day Black Friday total in its official 2025 Cyber Week results release.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Adobe",
+          "url": "https://news.adobe.com/news/2025/12/adobe-cyber-monday-hits-record",
+          "date": "December 2, 2025",
+          "confidence": "confirmed",
+          "id": "F12"
+        }
+      ],
+      "answers": [
+        {
+          "id": "what",
+          "answer": "Adobe\u2019s $13 billion\u2013$13.4 billion figure is a forecast of what U.S. shoppers spent online on Black Friday, not a tally of all retail sales.",
+          "fact_ids": [
+            "F3"
+          ]
+        },
+        {
+          "id": "how",
+          "answer": "Adobe uses transactions on U.S. retail websites to estimate how many dollars shoppers spent, without adjusting for inflation.",
+          "fact_ids": [
+            "F5",
+            "F6"
+          ]
+        },
+        {
+          "id": "why_now",
+          "answer": "Adobe raised its forecast on Black Friday to a range above last year\u2019s record, but the reported tally covered only part of the day.",
+          "fact_ids": [
+            "F1",
+            "F2",
+            "F3",
+            "F4"
+          ]
+        },
+        {
+          "id": "scale",
+          "answer": "Adobe reported $9.7 billion in U.S. online spending by 6:30 p.m. Eastern, forecast $13 billion\u2013$13.4 billion for the full day, and reported a record $11.8 billion for Black Friday 2025.",
+          "fact_ids": [
+            "F2",
+            "F3",
+            "F4"
+          ]
+        },
+        {
+          "id": "you",
+          "answer": "A bigger national checkout total doesn\u2019t tell you whether your own cart was cheaper or whether shoppers took home more items.",
+          "fact_ids": [
+            "F3",
+            "F6",
+            "F10"
+          ]
+        },
+        {
+          "id": "myth",
+          "answer": "Even a confirmed spending record wouldn\u2019t prove shoppers bought more items: Salesforce\u2019s separate 2025 data showed spending rose while orders fell.",
+          "fact_ids": [
+            "F6",
+            "F8",
+            "F9"
+          ]
+        },
+        {
+          "id": "next",
+          "answer": "Look for Adobe\u2019s full-day tally before calling it a record; last year Adobe included that figure in its Cyber Week results.",
+          "fact_ids": [
+            "F3",
+            "F4",
+            "F12"
+          ]
+        }
+      ],
+      "connections": [
+        "F2 -> F3: The 6:30 p.m. cutoff is why the reported spending and the projected finish are different numbers, not competing full-day totals.",
+        "F3 + F4 -> record test: The forecast range clears Adobe\u2019s 2025 record, but only a completed, comparable tally can confirm a new one.",
+        "F5 + F6 -> interpretation: Checkout dollars can rise because shoppers buy more units, pay different prices, choose a different mix of products, or some combination; the total alone cannot separate those effects.",
+        "F7 + F8 + F9 -> historical example: Higher spending and fewer orders can coexist, but that 2025 result neither counts items nor explains Adobe\u2019s 2026 forecast.",
+        "F11 + F12 -> next checkpoint: Adobe\u2019s Cyber Week recap is a place to check for a completed Black Friday figure, not a confirmed release schedule."
+      ],
+      "surprise": "In Salesforce\u2019s separate Black Friday 2025 data, spending rose even as orders fell 1% and average prices rose 7%.",
+      "human_stake": "Felicia Cox planned to spend roughly the same on holiday gifts but shifted toward things people would use or need. Her budget stayed roughly the same; what she put in the cart changed.",
+      "viewer_relevance": "When a record-spending headline appears, check two things: whether the figure is final and whether it measures dollars or items. Even a confirmed dollar record wouldn\u2019t tell you whether you got a better deal.",
+      "open_questions": [
+        "What was Adobe\u2019s final full-day U.S. online spending total for Black Friday 2026, and did it beat Adobe\u2019s 2025 record?",
+        "Did U.S. online shoppers buy more individual items on Black Friday 2026 than on Black Friday 2025?",
+        "How much of any change in spending came from prices, quantities or a different mix of products?",
+        "When will Adobe publish its next official 2026 Cyber Week update, and will it include a full-day Black Friday total?"
+      ],
+      "visual_world": [
+        "A shopper scrolling through an online sale on a phone",
+        "An online cart showing item quantities and a checkout total",
+        "A finger changing the quantity of an item in a digital cart",
+        "A shopper comparing prices for the same product in two browser tabs",
+        "Hands packing online orders into cardboard boxes",
+        "A worker scanning parcel labels at a fulfillment station",
+        "A delivery worker setting a parcel on a doorstep",
+        "A shopper checking a gift list beside a laptop"
+      ],
+      "follow_up": []
+    }
+  },
+  "research_rounds": 0,
+  "treatment": {
+    "logline": "The morning after Black Friday 2026, Adobe\u2019s $13 billion-plus forecast for U.S. online spending puts a record within reach and raises a question the final dollar total can\u2019t answer: did shoppers buy more stuff?",
+    "central_question": "Does Adobe\u2019s $13 billion-plus forecast mean Black Friday broke the online spending record\u2014or that shoppers bought more?",
+    "surprise": "In Salesforce\u2019s separate Black Friday 2025 data, spending rose even as orders fell 1% and average prices rose 7%.",
+    "viewer_stakes": "A record checkout total can\u2019t tell you whether you got a better deal or whether shoppers bought more items.",
+    "subscribe_promise": "Signal & Story shows which numbers are forecasts, which comparisons can confirm a record, and what the headline number can\u2019t measure.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "Lead with Adobe\u2019s $13 billion-plus Black Friday online spending forecast, with the record still unconfirmed.",
+        "fact_ids": [
+          "F3",
+          "F4"
+        ],
+        "answers": [],
+        "seconds": 4.0,
+        "visual": "A phone displaying a Black Friday sale cuts to a stat card: \u2018$13B+ FORECAST,\u2019 with \u2018FORECAST\u2019 visible from the first frame."
+      },
+      {
+        "purpose": "setup",
+        "point": "After Maya\u2019s sign-on, define the $13 billion\u2013$13.4 billion range as a full-day forecast for U.S. online spending, not for all retail sales.",
+        "fact_ids": [
+          "F3"
+        ],
+        "answers": [
+          "what"
+        ],
+        "seconds": 8.0,
+        "visual": "Maya to camera for the sign-on, then a checkout screen with a source-labeled card: \u2018Adobe | U.S. online only | $13B\u2013$13.4B.\u2019"
+      },
+      {
+        "purpose": "stakes",
+        "point": "Bring the number down to one cart: even a national spending record wouldn\u2019t tell a viewer whether they got a better deal.",
+        "fact_ids": [
+          "F3",
+          "F6"
+        ],
+        "answers": [
+          "you"
+        ],
+        "seconds": 6.0,
+        "visual": "A shopper flips between two browser tabs showing prices for the same product."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Clarify that the $9.7 billion already tallied by 6:30 p.m. Eastern covered only part of Black Friday, so it isn\u2019t a competing full-day number.",
+        "fact_ids": [
+          "F2",
+          "F3"
+        ],
+        "answers": [],
+        "seconds": 9.0,
+        "visual": "A vertical timeline stops at \u20186:30 p.m. ET: $9.7B tallied\u2019; the rest of the day is shaded and labeled \u2018Not in this tally.\u2019"
+      },
+      {
+        "purpose": "escalation",
+        "point": "Show why record headlines are circulating: even the low end of the revised forecast tops Adobe\u2019s confirmed $11.8 billion record from 2025.",
+        "fact_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "F4"
+        ],
+        "answers": [
+          "why_now",
+          "scale"
+        ],
+        "seconds": 8.0,
+        "visual": "A solid bar labeled \u20182025: $11.8B confirmed\u2019 sits below a dashed band labeled \u20182026: $13B\u2013$13.4B forecast.\u2019"
+      },
+      {
+        "purpose": "rehook",
+        "point": "Shift the focus from whether the forecast comes true to what even a confirmed record could tell us about the cart.",
+        "fact_ids": [
+          "F3",
+          "F6"
+        ],
+        "answers": [],
+        "seconds": 4.0,
+        "visual": "A digital cart\u2019s checkout total fills the frame, then the camera pulls back to reveal the separate item count."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Explain that Adobe uses transactions on U.S. retail websites to estimate dollars spent, without adjusting for inflation.",
+        "fact_ids": [
+          "F5",
+          "F6"
+        ],
+        "answers": [
+          "how"
+        ],
+        "seconds": 7.0,
+        "visual": "Checkout totals from several retail websites feed into a single dollar counter labeled \u2018Not adjusted for inflation.\u2019"
+      },
+      {
+        "purpose": "turn",
+        "point": "Use Salesforce\u2019s separate 2025 data to show that spending rose even as orders fell 1% and average prices rose 7%.",
+        "fact_ids": [
+          "F7",
+          "F8",
+          "F9"
+        ],
+        "answers": [],
+        "seconds": 8.0,
+        "visual": "A stat card labeled \u2018Salesforce | Black Friday 2025\u2019 displays \u2018Spending \u2191,\u2019 \u2018Orders \u22121%,\u2019 and \u2018Average prices +7%.\u2019"
+      },
+      {
+        "purpose": "payoff",
+        "point": "Resolve the cart question: orders aren\u2019t items, and a confirmed dollar record still couldn\u2019t tell us whether shoppers bought more units, paid different prices, or chose a different mix of products.",
+        "fact_ids": [
+          "F3",
+          "F5",
+          "F6",
+          "F8",
+          "F9"
+        ],
+        "answers": [
+          "myth"
+        ],
+        "seconds": 12.0,
+        "visual": "One order opens to reveal several items, then a demo cart shows how changing quantity, price, or product choice can each change the total."
+      },
+      {
+        "purpose": "takeaway",
+        "point": "Point viewers to Adobe\u2019s full-day tally as the record test, with last year\u2019s Cyber Week recap as a guide to where to look, not a release schedule.",
+        "fact_ids": [
+          "F3",
+          "F4",
+          "F12"
+        ],
+        "answers": [
+          "next"
+        ],
+        "seconds": 9.0,
+        "visual": "Highlight the Black Friday line in Adobe\u2019s 2025 Cyber Week recap, then return to the 2026 card: \u2018Full-day tally needed.\u2019"
+      },
+      {
+        "purpose": "question",
+        "point": "Ask which number viewers would want alongside the final dollar total: the number of items sold or what shoppers paid for the same products.",
+        "fact_ids": [
+          "F5",
+          "F6"
+        ],
+        "answers": [],
+        "seconds": 6.0,
+        "visual": "Split screen: a cart\u2019s item counter on one side and a same-product price comparison on the other."
+      }
+    ],
+    "runtime_reason": "The 81 seconds give the forecast-versus-tally comparison and the dollars-versus-items explanation room to land separately, with one cart demo and one historical example.",
+    "runtime_s": 81,
+    "notes": []
+  },
+  "target_duration_s": 81,
+  "script": {
+    "title": "Did Black Friday really break the record?",
+    "description": "Adobe\u2019s forecast puts an online spending record within reach. But a bigger dollar total can\u2019t tell us how many items shoppers bought. Sources: Adobe, Reuters via Investing.com and The Star, and Reuters via Yahoo Finance. #BlackFriday #OnlineShopping #ConsumerSpending #Explained",
+    "narration": "Adobe expects at least thirteen billion dollars in U.S. online spending on Black Friday, but that's not a confirmed record. I'm Maya Chen, for Signal and Story. Adobe's full-day forecast is thirteen billion to thirteen point four billion dollars, and it covers online shopping, not all retail sales. That's a huge checkout total, but it won't tell you whether you got a better deal. By six thirty p.m. Eastern, Adobe had tallied nine point seven billion dollars. That figure covers only part of the day, so it's not a competing full-day total. Even the low end of the forecast beats Adobe's Black Friday record from last year: eleven point eight billion dollars. But we need the final tally to know whether a record was actually set. And even if it was, did shoppers buy more stuff? Adobe estimates spending from transactions on U.S. retail websites, and those dollars aren't adjusted for inflation. Here's why that matters: in Salesforce's separate data for Black Friday last year, spending rose while orders fell one percent and average prices rose seven percent. Fewer orders don't necessarily mean fewer items, because one order can contain several things. And that example doesn't tell us what happened this year. A bigger total could mean more items, different prices, a different mix of products, or some combination. The dollar figure alone can't separate them. So look for Adobe's full-day tally to test the record. Last year, Adobe included the figure in its Cyber Week results. Until then, it's a forecast, and even a record won't tell us how many items people bought. What would you rather see alongside the total: items sold, or prices for the same products?",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "Adobe expects at least thirteen billion dollars in U.S. online spending on Black Friday, but that's not a confirmed record. I'm Maya Chen, for Signal and Story.",
+        "text": "$13B+ FORECAST, NOT A RECORD",
+        "kicker": "Black Friday",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Adobe / Reuters",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "phone online shopping sale",
+          "woman shopping laptop"
+        ],
+        "emphasis": [
+          "not a confirmed record"
+        ],
+        "fact_ids": [
+          "F3",
+          "F4"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "Adobe's full-day forecast is thirteen billion to thirteen point four billion dollars, and it covers online shopping, not all retail sales.",
+        "text": "",
+        "kicker": "Adobe forecast",
+        "value": "$13B\u2013$13.4B",
+        "value_cue": "thirteen billion to thirteen point four billion dollars",
+        "label": "Full-day U.S. online spending forecast",
+        "source": "Adobe / Reuters via Investing.com",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "online checkout laptop",
+          "shopping cart smartphone"
+        ],
+        "emphasis": [
+          "not all retail sales"
+        ],
+        "fact_ids": [
+          "F3"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "That's a huge checkout total, but it won't tell you whether you got a better deal.",
+        "text": "A bigger total \u2260 a better deal",
+        "kicker": "Your cart",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "comparing prices laptop",
+          "online shopping phone"
+        ],
+        "emphasis": [
+          "a better deal"
+        ],
+        "fact_ids": [
+          "F3",
+          "F6"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "By six thirty p.m. Eastern, Adobe had tallied nine point seven billion dollars. That figure covers only part of the day, so it's not a competing full-day total.",
+        "text": "",
+        "kicker": "Partial tally",
+        "value": "$9.7B",
+        "value_cue": "nine point seven billion dollars",
+        "label": "U.S. online spending by 6:30 p.m. ET",
+        "source": "Adobe / Reuters via The Star",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "clock evening time",
+          "online shopping laptop night"
+        ],
+        "emphasis": [
+          "only part of the day"
+        ],
+        "fact_ids": [
+          "F2",
+          "F3"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "Even the low end of the forecast beats Adobe's Black Friday record from last year: eleven point eight billion dollars. But we need the final tally to know whether a record was actually set.",
+        "text": "",
+        "kicker": "Previous record",
+        "value": "$11.8B",
+        "value_cue": "eleven point eight billion dollars",
+        "label": "2025 U.S. Black Friday online spending",
+        "source": "Adobe",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "online sales chart screen",
+          "shopping laptop checkout"
+        ],
+        "emphasis": [
+          "the final tally"
+        ],
+        "fact_ids": [
+          "F3",
+          "F4"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "And even if it was, did shoppers buy more stuff? Adobe estimates spending from transactions on U.S. retail websites, and those dollars aren't adjusted for inflation.",
+        "text": "Dollars aren't an item count",
+        "kicker": "The cart question",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Adobe",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "online shopping cart laptop",
+          "person buying online phone"
+        ],
+        "emphasis": [
+          "did shoppers buy more stuff"
+        ],
+        "fact_ids": [
+          "F5",
+          "F6"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "Here's why that matters: in Salesforce's separate data for Black Friday last year, spending rose while orders fell one percent and average prices rose seven percent.",
+        "text": "",
+        "kicker": "Salesforce | 2025",
+        "value": "Orders \u22121% | prices +7%",
+        "value_cue": "orders fell one percent and average prices rose seven percent",
+        "label": "Black Friday change from the prior year; spending rose",
+        "source": "Salesforce / Reuters via Yahoo Finance",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "online shopping data laptop",
+          "packing online orders boxes"
+        ],
+        "emphasis": [
+          "spending rose while orders fell"
+        ],
+        "fact_ids": [
+          "F7",
+          "F8",
+          "F9"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Fewer orders don't necessarily mean fewer items, because one order can contain several things. And that example doesn't tell us what happened this year.",
+        "text": "One order can contain several items",
+        "kicker": "Important difference",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "packing multiple products box",
+          "online shopping cart items"
+        ],
+        "emphasis": [
+          "orders don't necessarily mean fewer items"
+        ],
+        "fact_ids": [
+          "F8",
+          "F9"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "A bigger total could mean more items, different prices, a different mix of products, or some combination. The dollar figure alone can't separate them.",
+        "text": "More dollars can mean different things",
+        "kicker": "What it measures",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Adobe",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "adjusting shopping cart quantity",
+          "comparing product prices laptop"
+        ],
+        "emphasis": [
+          "can't separate them"
+        ],
+        "fact_ids": [
+          "F5",
+          "F6"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "So look for Adobe's full-day tally to test the record. Last year, Adobe included the figure in its Cyber Week results.",
+        "text": "Look for the full-day tally",
+        "kicker": "What to watch",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Adobe",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "reading news laptop",
+          "online shopping report screen"
+        ],
+        "emphasis": [
+          "full-day tally"
+        ],
+        "fact_ids": [
+          "F3",
+          "F4",
+          "F12"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "Until then, it's a forecast, and even a record won't tell us how many items people bought. What would you rather see alongside the total: items sold, or prices for the same products?",
+        "text": "Items sold or same-product prices?",
+        "kicker": "Your take",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "Items sold or same-product prices?",
+        "cta_cue": "items sold, or prices for the same products",
+        "turn": false,
+        "queries": [
+          "shopping cart items laptop",
+          "comparing prices smartphone"
+        ],
+        "emphasis": [
+          "it's a forecast"
+        ],
+        "fact_ids": [
+          "F3",
+          "F5",
+          "F6"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 6,
+      "clarity": 7,
+      "emotional_arc": 6,
+      "value": 8,
+      "novelty": 8,
+      "factuality": 9,
+      "pacing": 6,
+      "cta": 8
+    },
+    "issues": [
+      {
+        "id": "n1",
+        "beat": 0,
+        "criterion": "hook",
+        "severity": "major",
+        "problem": "The first frame has the number, but the voice leads with Adobe and saves the cart question for the middle. The opening sells a forecast correction rather than the more surprising story.",
+        "fix": "Open with: \u201cThirteen billion dollars online this Black Friday\u2014and even if Adobe\u2019s forecast comes true, did shoppers actually buy more?\u201d Keep Maya\u2019s sign-on immediately after. Change the card to \u201c$13B+ FORECAST \u2022 RECORD UNCONFIRMED.\u201d"
+      },
+      {
+        "id": "n2",
+        "beat": 4,
+        "criterion": "pacing",
+        "severity": "major",
+        "problem": "The range, partial tally, and prior record arrive as three spoken numbers across separate beats. The partial tally needs its cutoff, but the audience doesn\u2019t need to hear every figure to understand the record test.",
+        "fix": "Keep $9.7B and 6:30 p.m. ET on the timeline card and say: \u201cThat evening tally only covers part of Black Friday.\u201d Over the forecast-versus-record graphic, say: \u201cEven the low end tops last year\u2019s $11.8 billion record. But only a full-day tally can confirm it.\u201d"
+      },
+      {
+        "id": "n3",
+        "beat": 5,
+        "criterion": "emotional_arc",
+        "severity": "minor",
+        "problem": "The re-hook asks the right question, then pauses for methodology just as the viewer is ready for the counterintuitive example.",
+        "fix": "Say: \u201cBut can shoppers spend more and place fewer orders? Last Black Friday, that\u2019s exactly what Salesforce found.\u201d Then show the Salesforce figures. Move Adobe\u2019s transaction methodology and inflation note into the payoff, over the cart demo."
+      }
+    ],
+    "rulings": [],
+    "unsupported_claims": [],
+    "strongest_moment": "The Salesforce turn: spending rose even as orders fell 1% and average prices rose 7%. The next beat makes the crucial distinction that fewer orders need not mean fewer items, without treating the 2025 example as an explanation for 2026.",
+    "ship_condition": "Put the cart question in the opening line, alongside the clearly labeled $13B-plus forecast.",
+    "summary": "The reporting is sound, and the explainer earns its premise: a final tally can settle the spending record, but it can\u2019t tell us how many items shoppers bought. The historical example makes that distinction memorable. The opening should promise that insight sooner, and the middle should let the stat cards carry more of the arithmetic.",
+    "weighted": 7.28,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 7.28,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 7,
+        "emotional_arc": 6,
+        "value": 8,
+        "novelty": 8,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 8
+      },
+      "notes": 3
+    }
+  ],
+  "negotiation": {
+    "result": "consensus",
+    "revisions": 0,
+    "arbitration": null,
+    "transcript": []
+  },
+  "cold_viewer": {
+    "understood": true,
+    "retell": "Adobe forecasts $13 billion to $13.4 billion in U.S. online Black Friday spending, but the final total is needed to confirm a record, and spending dollars alone cannot show whether shoppers bought more items.",
+    "opening_promise": "The opening clearly identifies Adobe\u2019s Black Friday online-spending forecast and cautions that a record is not confirmed.",
+    "ending_payoff": "The ending returns to that caveat: the final tally will test the record, but even a record won\u2019t reveal how many items were bought.",
+    "confusion": "",
+    "learned": "Adobe\u2019s forecast measures online shopping, not all retail sales, and its dollar totals are not adjusted for inflation. Last year, Salesforce data showed spending rose while orders fell 1% and average prices rose 7%.",
+    "number": "$13 billion to $13.4 billion, Adobe\u2019s forecast for U.S. online Black Friday spending.",
+    "answers": [
+      {
+        "id": "what",
+        "heard": "Adobe\u2019s forecast of spending on U.S. retail websites during Black Friday."
+      },
+      {
+        "id": "how",
+        "heard": "Adobe estimates spending from transactions on U.S. retail websites; the script does not explain its calculation method."
+      },
+      {
+        "id": "why_now",
+        "heard": "It\u2019s Black Friday, and Adobe has issued a forecast; a partial-day tally is also available."
+      },
+      {
+        "id": "scale",
+        "heard": "Adobe forecasts $13 billion to $13.4 billion for the full day, compared with last year\u2019s $11.8 billion record."
+      },
+      {
+        "id": "you",
+        "heard": "The spending total can\u2019t tell you whether you got a better deal or whether shoppers bought more items."
+      },
+      {
+        "id": "myth",
+        "heard": "A higher spending total does not necessarily mean more items were bought; prices or product mix could explain it."
+      },
+      {
+        "id": "next",
+        "heard": "Adobe\u2019s full-day tally is expected to test whether a record was set; last year it appeared in Adobe\u2019s Cyber Week results."
+      }
+    ],
+    "presenter": "Maya Chen, for Signal and Story.",
+    "worth_following": true,
+    "why": "The script gives concrete forecast, partial-day, and prior-year figures and explains why spending growth alone cannot establish that shoppers bought more.",
+    "readings": "1/1 clear",
+    "unanswered": [],
+    "unspoken_figures": {}
+  },
+  "sound_plan": {
+    "voice_persona": "warm",
+    "direction": {
+      "character": "Maya is a curious, clear-eyed correspondent explaining the headlines to one viewer.",
+      "affect": "Engaged and thoughtful, with quiet skepticism rather than alarm.",
+      "tone": "Warm, precise and conversational; never a sales pitch or a scolding.",
+      "pacing": "Around 150 words per minute, easing back for figures and distinctions, then lifting for the closing question.",
+      "emotional_arc": "Open with curiosity, sharpen into a revealing contrast at the Salesforce example, then return to a practical, open-ended close.",
+      "emphasis": "Give key qualifiers and contrasts gentle, selective stress; let numbers be clear without punching every one.",
+      "breath_and_pauses": "Breathe after the hook before the sign-on; leave space around the forecast range and before the Salesforce contrast. Land the final question lightly."
+    },
+    "delivery": {
+      "0": {
+        "emotion": "Curious caution",
+        "pace": "conversational",
+        "stress": [
+          "expects",
+          "confirmed"
+        ],
+        "note": "Make the sign-on feel like a friendly introduction, not a slogan."
+      },
+      "1": {
+        "emotion": "Clear-eyed precision",
+        "pace": "measured",
+        "stress": [
+          "forecast",
+          "online"
+        ],
+        "note": "Give the range room, then gently clarify its scope."
+      },
+      "2": {
+        "emotion": "Thoughtful skepticism",
+        "pace": "conversational",
+        "stress": [
+          "deal"
+        ],
+        "note": "Sound like you are letting the viewer in on a useful distinction."
+      },
+      "3": {
+        "emotion": "Patient clarification",
+        "pace": "measured",
+        "stress": [
+          "part",
+          "full-day"
+        ],
+        "note": "Separate the partial tally from the explanation with a small breath."
+      },
+      "4": {
+        "emotion": "Cautious anticipation",
+        "pace": "measured",
+        "stress": [
+          "forecast",
+          "final"
+        ],
+        "note": "Let the comparison register, then reset firmly on what remains unknown."
+      },
+      "5": {
+        "emotion": "Genuine curiosity",
+        "pace": "conversational",
+        "stress": [
+          "stuff",
+          "inflation"
+        ],
+        "note": "Ask the question naturally, then explain without implying a cause."
+      },
+      "6": {
+        "emotion": "Quiet revelation",
+        "pace": "measured",
+        "stress": [
+          "orders",
+          "prices"
+        ],
+        "note": "Let the opposing movements do the work; avoid a dramatic punch."
+      },
+      "7": {
+        "emotion": "Careful qualification",
+        "pace": "conversational",
+        "stress": [
+          "necessarily",
+          "year"
+        ],
+        "note": "Sound helpful, not corrective, as you limit the comparison."
+      },
+      "8": {
+        "emotion": "Open-minded clarity",
+        "pace": "conversational",
+        "stress": [
+          "combination",
+          "alone"
+        ],
+        "note": "Move easily through the possibilities, then settle on the limitation."
+      },
+      "9": {
+        "emotion": "Practical reassurance",
+        "pace": "measured",
+        "stress": [
+          "tally"
+        ],
+        "note": "Offer the next step plainly, without promising a release date."
+      },
+      "10": {
+        "emotion": "Inviting curiosity",
+        "pace": "conversational",
+        "stress": [
+          "forecast",
+          "items"
+        ],
+        "note": "Land the takeaway, then genuinely invite the viewer's answer."
+      }
+    },
+    "music_query": "minimal electronic documentary",
+    "music_gain_db": -20.0,
+    "drop_at_turn": true,
+    "max_pause": 0.6,
+    "sfx": {
+      "whoosh": "soft transition",
+      "hit": "muted pulse",
+      "riser": "subtle tension",
+      "drop": "soft sub"
+    },
+    "by_kind": {},
+    "voice_id": "marin",
+    "voice_instructions": "Character: Maya is a curious, clear-eyed correspondent explaining the headlines to one viewer.\nAffect: Engaged and thoughtful, with quiet skepticism rather than alarm.\nTone: Warm, precise and conversational; never a sales pitch or a scolding.\nPacing: Around 150 words per minute, easing back for figures and distinctions, then lifting for the closing question.\nEmotional arc: Open with curiosity, sharpen into a revealing contrast at the Salesforce example, then return to a practical, open-ended close.\nEmphasis: Give key qualifiers and contrasts gentle, selective stress; let numbers be clear without punching every one.\nBreath and pauses: Breathe after the hook before the sign-on; leave space around the forecast range and before the Salesforce contrast. Land the final question lightly.",
+    "host": {
+      "name": "Maya Chen",
+      "role": "News & explainers",
+      "voice_persona": "warm",
+      "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+      "voice_id": "marin",
+      "channel": "Signal & Story",
+      "sign_on": {
+        "placement": "after_hook",
+        "line": "I'm Maya Chen, for Signal and Story."
+      }
+    }
+  },
+  "voice_track": {
+    "seconds": 94.306,
+    "beat_seconds": [
+      11.09,
+      7.87,
+      4.69,
+      9.19,
+      10.23,
+      9.29,
+      9.15,
+      8.21,
+      8.22,
+      6.83,
+      9.55
+    ]
+  },
+  "graphic_requests": [
+    {
+      "name": "Signed change stat card",
+      "beat": 6,
+      "purpose": "Show spending rising alongside opposite-direction changes without misleading comparison bars.",
+      "inputs": "Salesforce Black Friday 2025 versus prior year: spending rose; orders fell 1%; average prices rose 7%. Source: Salesforce / Reuters via Yahoo Finance."
+    },
+    {
+      "name": "Spending components explainer",
+      "beat": 8,
+      "purpose": "Show why a spending total alone cannot isolate quantity, prices or product mix.",
+      "inputs": "A bigger total could mean more items, different prices, a different mix of products, or some combination. The dollar figure alone can't separate them."
+    }
+  ],
+  "template_builds": [
+    {
+      "name": "signed_change_stat_card",
+      "decision": "adapt_block",
+      "patch": "patch-20261128-152847-46ab",
+      "status": "failed",
+      "templates": [],
+      "advice": null,
+      "cost_usd": 0.077278,
+      "reason": "The compare template would put changes in different measures on a shared visual scale, and no spending percentage was supplied. The Count-Up Stat Card already has the typography and caption layout; removing its progress track and count-up is cheaper than building a new template."
+    },
+    {
+      "name": "spending_components_explainer",
+      "decision": "build_web",
+      "patch": "patch-20261128-152920-aa44",
+      "status": "failed",
+      "templates": [],
+      "advice": null,
+      "cost_usd": 0.09508,
+      "reason": "The counter can show that spending rose, but it can't show three different baskets producing the same total. The character-walk block provides no useful comparison layout, and a new package would add overhead to a simple reveal that the installed GSAP can handle."
+    }
+  ],
+  "edit_plan": {
+    "beats": [
+      {
+        "index": 0,
+        "kind": "hook",
+        "shots": [
+          {
+            "query": "phone shopping sale",
+            "at": ""
+          },
+          {
+            "query": "online checkout laptop",
+            "at": "thirteen billion dollars"
+          },
+          {
+            "query": "shopping cart phone",
+            "at": "Black Friday"
+          },
+          {
+            "query": "shopping website laptop",
+            "at": "not a confirmed record"
+          },
+          {
+            "query": "shopper laptop",
+            "at": "I'm Maya Chen"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "not a confirmed record"
+        ],
+        "pause_before": 0,
+        "ambience": "",
+        "graphic": {
+          "template": "none",
+          "title": "$13B+ FORECAST, NOT A RECORD",
+          "note": "Adobe / Reuters; FORECAST visible from first frame",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 1,
+        "kind": "stat",
+        "shots": [
+          {
+            "query": "online checkout laptop",
+            "at": ""
+          },
+          {
+            "query": "shopping cart phone",
+            "at": "thirteen billion"
+          },
+          {
+            "query": "online shopping laptop",
+            "at": "online shopping"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "not all retail sales"
+        ],
+        "pause_before": 0,
+        "ambience": "",
+        "graphic": {
+          "template": "none",
+          "title": "$13B\u2013$13.4B",
+          "note": "Adobe / Reuters via Investing.com; full-day U.S. online spending forecast",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 2,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "online checkout laptop",
+            "at": ""
+          },
+          {
+            "query": "shopper comparing prices",
+            "at": "but"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "a better deal"
+        ],
+        "pause_before": 0,
+        "ambience": "",
+        "graphic": {
+          "template": "none",
+          "title": "A bigger total \u2260 a better deal",
+          "note": "",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 3,
+        "kind": "graphic",
+        "shots": [
+          {
+            "query": "online shopping laptop",
+            "at": ""
+          },
+          {
+            "query": "shopping cart phone",
+            "at": "nine point seven billion dollars"
+          },
+          {
+            "query": "online checkout laptop",
+            "at": "only part of the day"
+          },
+          {
+            "query": "shopper laptop",
+            "at": "not a competing full-day total"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "only part of the day"
+        ],
+        "pause_before": 0,
+        "ambience": "",
+        "graphic": {
+          "template": "counter",
+          "title": "Partial tally",
+          "note": "Adobe / Reuters via The Star; by 6:30 p.m. ET",
+          "highlight": 0,
+          "route": "none",
+          "items": [
+            {
+              "label": "U.S. online spending by 6:30 p.m. ET",
+              "value": 9700000000,
+              "display": "$9.7 billion",
+              "when": "",
+              "place": "",
+              "cue": "nine point seven billion dollars"
+            }
+          ]
+        }
+      },
+      {
+        "index": 4,
+        "kind": "graphic",
+        "shots": [
+          {
+            "query": "online checkout laptop",
+            "at": ""
+          },
+          {
+            "query": "shopping cart phone",
+            "at": "Black Friday record"
+          },
+          {
+            "query": "online shopping laptop",
+            "at": "eleven point eight billion dollars"
+          },
+          {
+            "query": "shopper laptop",
+            "at": "But we need the final tally"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "the final tally"
+        ],
+        "pause_before": 0,
+        "ambience": "",
+        "graphic": {
+          "template": "compare",
+          "title": "Forecast vs. previous record",
+          "note": "Adobe / Reuters; forecast is not a final tally",
+          "highlight": 0,
+          "route": "none",
+          "items": [
+            {
+              "label": "Forecast low end",
+              "value": 13,
+              "display": "$13 billion",
+              "when": "",
+              "place": "",
+              "cue": "low end of the forecast"
+            },
+            {
+              "label": "Last year's confirmed record",
+              "value": 11.8,
+              "display": "$11.8 billion",
+              "when": "",
+              "place": "",
+              "cue": "eleven point eight billion dollars"
+            }
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "shopping cart items",
+            "at": ""
+          },
+          {
+            "query": "online checkout laptop",
+            "at": "Adobe estimates spending"
+          },
+          {
+            "query": "shopping website laptop",
+            "at": "U.S. retail websites"
+          },
+          {
+            "query": "product price tags",
+            "at": "aren't adjusted for inflation"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "did shoppers buy more stuff"
+        ],
+        "pause_before": 0,
+        "ambience": "",
+        "graphic": {
+          "template": "none",
+          "title": "Dollars aren't an item count",
+          "note": "Adobe",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 6,
+        "kind": "stat",
+        "shots": [
+          {
+            "query": "shopping data laptop",
+            "at": ""
+          },
+          {
+            "query": "online shopping laptop",
+            "at": "Black Friday last year"
+          },
+          {
+            "query": "online checkout laptop",
+            "at": "spending rose"
+          },
+          {
+            "query": "packing orders boxes",
+            "at": "orders fell"
+          },
+          {
+            "query": "product price tags",
+            "at": "average prices"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "spending rose while orders fell"
+        ],
+        "pause_before": 0.6,
+        "ambience": "",
+        "graphic": {
+          "template": "none",
+          "title": "Orders \u22121% | prices +7%",
+          "note": "Salesforce / Reuters via Yahoo Finance; Black Friday 2025, change from prior year",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 7,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "packing orders boxes",
+            "at": ""
+          },
+          {
+            "query": "products cardboard box",
+            "at": "one order"
+          },
+          {
+            "query": "shopping cart items",
+            "at": "several things"
+          },
+          {
+            "query": "online shopping laptop",
+            "at": "that example"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "orders don't necessarily mean fewer items"
+        ],
+        "pause_before": 0,
+        "ambience": "",
+        "graphic": {
+          "template": "none",
+          "title": "One order can contain several items",
+          "note": "",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 8,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "shopping cart items",
+            "at": ""
+          },
+          {
+            "query": "product price tags",
+            "at": "different prices"
+          },
+          {
+            "query": "products shopping cart",
+            "at": "different mix of products"
+          },
+          {
+            "query": "online checkout laptop",
+            "at": "The dollar figure alone"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "can't separate them"
+        ],
+        "pause_before": 0,
+        "ambience": "",
+        "graphic": {
+          "template": "none",
+          "title": "More dollars can mean different things",
+          "note": "Adobe",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 9,
+        "kind": "headline",
+        "shots": [
+          {
+            "query": "reading news laptop",
+            "at": ""
+          },
+          {
+            "query": "online shopping report",
+            "at": "full-day tally"
+          },
+          {
+            "query": "shopping news laptop",
+            "at": "Cyber Week results"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "full-day tally"
+        ],
+        "pause_before": 0,
+        "ambience": "",
+        "graphic": {
+          "template": "none",
+          "title": "Look for the full-day tally",
+          "note": "Adobe; 2025 Cyber Week results",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 10,
+        "kind": "end",
+        "shots": [
+          {
+            "query": "shopping cart laptop",
+            "at": ""
+          },
+          {
+            "query": "shopping cart items",
+            "at": "how many items"
+          },
+          {
+            "query": "shopper comparing prices",
+            "at": "items sold"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "it's a forecast"
+        ],
+        "pause_before": 0.8,
+        "ambience": "",
+        "graphic": {
+          "template": "none",
+          "title": "Items sold or same-product prices?",
+          "note": "",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      }
+    ],
+    "graphic_requests": [
+      {
+        "name": "Signed change stat card",
+        "beat": 6,
+        "purpose": "Show spending rising alongside opposite-direction changes without misleading comparison bars.",
+        "inputs": "Salesforce Black Friday 2025 versus prior year: spending rose; orders fell 1%; average prices rose 7%. Source: Salesforce / Reuters via Yahoo Finance."
+      },
+      {
+        "name": "Spending components explainer",
+        "beat": 8,
+        "purpose": "Show why a spending total alone cannot isolate quantity, prices or product mix.",
+        "inputs": "A bigger total could mean more items, different prices, a different mix of products, or some combination. The dollar figure alone can't separate them."
+      }
+    ],
+    "thumbnail_prompt": "Vertical 9:16 editorial illustration of a brightly lit smartphone showing a generic online shopping cart and a large receipt, with a bold forecast-style dotted outline around the receipt; vivid blue and orange, high contrast, no text, no logos, no people.",
+    "style_note": "Steady, legible cuts; source-label all data cards. Keep forecast and confirmed figures visually distinct, and reveal each figure on its spoken cue."
+  },
+  "graphics": [
+    "counter"
+  ],
+  "story_path": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261128-152306-ee10/story.json",
+  "name": "did_black_friday_really_break_th",
+  "video": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261128-152306-ee10/video.mp4",
+  "build_dir": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261128-152306-ee10/build",
+  "render_log_tail": "4 (fit 9)\n    'shopping website laptop': 17 candidates -> a-person-browsing-on-a-laptop-8937986 (fit 8)\n    'product price tags': 28 candidates -> person-holding-a-sign-with-printed-phrases-7563941 (fit 8)\n    'shopping data laptop': 18 candidates -> women-analyzing-their-business-growth-7854922 (fit 7)\n    'online shopping laptop': 19 candidates -> person-browsing-on-laptop-5586006 (fit 9)\n    'online checkout laptop': 14 candidates -> buying-online-6994764 (fit 9)\n    'packing orders boxes': 29 candidates -> woman-packing-the-item-in-brown-box-7287308 (fit 8)\n    'packing orders boxes': 29 candidates -> two-people-packing-an-item-inside-the-box-7287301 (fit 8)\n    'products cardboard box': 22 candidates -> a-footage-of-a-man-putting-a-pink-flower-in-a-box-9169674 (fit 8)\n    'shopping cart items': 23 candidates -> time-lapse-video-of-a-person-pushing-the-grocery-cart-4309734 (fit 9)\n    'online shopping laptop': 19 candidates -> person-browsing-on-laptop-5586006 (fit 8)\n    'shopping cart items': 23 candidates -> food-market-supermarket-foodstuff-4251604 (fit 8)\n    'product price tags': 28 candidates -> person-holding-a-sign-with-printed-phrases-7563941 (fit 8)\n    'products shopping cart': 22 candidates -> video-of-miniature-shopping-carts-5924991 (fit 7)\n    'online checkout laptop': 14 candidates -> buying-online-6994764 (fit 9)\n    'reading news laptop': 22 candidates -> browsing-open-access-guide-on-laptop-38496194 (fit 8)\n    download failed 7147918: The read operation timed out\n    'online shopping report': 17 candidates -> shopping-online-6994676 (fit 8)\n    'shopping news laptop': 18 candidates -> person-browsing-on-laptop-5586006 (fit 8)\n    download failed 6994624: The read operation timed out\n    'shopping cart laptop': 20 candidates -> shopping-online-6994676 (fit 7)\n    'shopping cart items': 23 candidates -> time-lapse-video-of-a-person-pushing-the-grocery-cart-4309734 (fit 8)\n4/7 Rendering shots\n5/7 Graphics + captions + grain\n      0.0s / 96.8s\n      5.0s / 96.8s\n     10.0s / 96.8s\n     15.0s / 96.8s\n     20.0s / 96.8s\n     25.0s / 96.8s\n     30.0s / 96.8s\n     35.0s / 96.8s\n     40.0s / 96.8s\n     45.0s / 96.8s\n     50.0s / 96.8s\n     55.0s / 96.8s\n     60.0s / 96.8s\n     65.0s / 96.8s\n     70.0s / 96.8s\n     75.0s / 96.8s\n     80.0s / 96.8s\n     85.0s / 96.8s\n     90.0s / 96.8s\n     95.0s / 96.8s\n6/7 Sound design + mix\n    freesound 'muted pulse': 1 sound(s)\n    ! sfx 'hit' skipped: Sound is silent or too quiet to normalise safely: /Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/freesound/muted-pulse/874696.mp3\n    ! sfx 'drop' skipped: Sound is silent or too quiet to normalise safely: /Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/freesound/soft-sub/221364.mp3\n    freesound 'minimal electronic documentary': 0 sound(s)\n    narration + music + 0 ambience + 2 sfx\n\nMusic does not cover the edit; choose a longer track/earlier start, or set music.loop=true for a loopable source.\n",
+  "reason": "renderer failed; see render_log_tail",
+  "retrospective": {
+    "summary": "The cold viewer understood both that Adobe\u2019s forecast wasn\u2019t a confirmed record and that spending alone can\u2019t tell us how many items shoppers bought, but the script buried the cart question behind a forecast correction and several spoken figures. The render failure blocked delivery, and the supplied evidence doesn\u2019t identify its cause or establish who was responsible.",
+    "blame": [
+      {
+        "agent": "writer",
+        "failure": "The opening led with a forecast correction instead of the more surprising question of whether shoppers bought more items.",
+        "severity": "major"
+      },
+      {
+        "agent": "writer",
+        "failure": "Three separate numeric beats slowed the setup, and a methodology aside delayed the example that answered the central question.",
+        "severity": "minor"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "L-9ab9cec405",
+        "agent": "writer",
+        "lesson": "Open on the question the headline number can\u2019t answer, then qualify the number as a forecast in the same opening beat.",
+        "evidence": "The first frame showed the number, but the voiceover led with Adobe and saved the question about whether shoppers bought more items for the middle; the critic scored the hook 6."
+      },
+      {
+        "id": "L-75d001f3be",
+        "agent": "writer",
+        "lesson": "Narrate only the figures needed for the main comparison; if a partial tally stays on screen, label it with its cutoff and make clear it isn\u2019t a full-day total.",
+        "evidence": "The critic flagged the forecast range, partial tally, and prior record as three separate spoken beats and noted that the partial tally needed its cutoff but didn\u2019t need to be read aloud."
+      },
+      {
+        "id": "L-e0b64d50e8",
+        "agent": "writer",
+        "lesson": "After asking the central question again, give the counterintuitive example in the next beat, with a short source cue, and explain the methodology afterward.",
+        "evidence": "The critic found that Adobe\u2019s methodology interrupted the pivot from the cart question to the Salesforce example, which the cold viewer later recalled."
+      }
+    ]
+  },
+  "agent_versions": {
+    "capability_scout": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "capability_scout@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "cold_viewer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "cold_viewer@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "director": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "director@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "engineer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "engineer@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "showrunner": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "sound": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "sound@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer@explainer": {
+      "version": 1,
+      "slot": "champion"
+    }
+  },
+  "lessons_shown": {},
+  "eval_case": "20261128-152306-ee10",
+  "finished": "2026-11-28T15:57:21",
+  "cost_usd": 0.842438,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.006686,
+    "research": 0.514575,
+    "fact_desk": 0.14101,
+    "treatment": 0.025576,
+    "writing": 0.04884,
+    "script_qa": 0.000344,
+    "sound": 0.006785,
+    "voice_track": 0.043123,
+    "direction": 0.021312,
+    "graphics_build": 0.18291,
+    "assemble": 0.0,
+    "render": 0.016113,
+    "retrospective": 0.00752
+  },
+  "ai_calls": 128,
+  "export_errors": [],
+  "errors": [
+    {
+      "span": "stage.render",
+      "error": "ted pulse': 1 sound(s)\n    ! sfx 'hit' skipped: Sound is silent or too quiet to normalise safely: /Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/freesound/muted-pulse/874696.mp3\n    ! sfx 'drop' skipped: Sound is silent or too quiet to normalise safely: /Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/freesound/soft-sub/221364.mp3\n    freesound 'minimal electronic documentary': 0 sound(s)\n    narration + music + 0 ambience + 2 sfx\n\nMusic does not cover the edit; choose a longer track/earlier start, or set music.loop=true for a loopable source.\n"
+    }
+  ]
+}

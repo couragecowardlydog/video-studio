@@ -1,0 +1,823 @@
+{
+ "audio": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/build/auto_thanksgiving_storm_travel_2026/vo_pickup_5237359f434d.wav",
+ "onsets": [
+  0.0,
+  5.91,
+  10.246,
+  15.219,
+  19.592,
+  26.724,
+  33.772,
+  42.273
+ ],
+ "lines": [
+  [
+   {
+    "text": "Your",
+    "s": 0.0,
+    "e": 0.28,
+    "timing": "transcribed"
+   },
+   {
+    "text": "long\u2011planned",
+    "s": 0.72,
+    "e": 1.18,
+    "timing": "transcribed"
+   },
+   {
+    "text": "holiday",
+    "s": 1.18,
+    "e": 1.54,
+    "timing": "transcribed"
+   },
+   {
+    "text": "week",
+    "s": 1.54,
+    "e": 1.94,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 2.183271,
+    "e": 2.34,
+    "timing": "estimated"
+   },
+   {
+    "text": "face",
+    "s": 2.34,
+    "e": 2.6,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 2.6,
+    "e": 2.78,
+    "timing": "transcribed"
+   },
+   {
+    "text": "last\u2011minute",
+    "s": 3.02,
+    "e": 3.28,
+    "timing": "transcribed"
+   },
+   {
+    "text": "curveball...",
+    "s": 3.28,
+    "e": 3.78,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 4.305375,
+    "e": 4.4,
+    "timing": "estimated"
+   },
+   {
+    "text": "it",
+    "s": 4.4,
+    "e": 4.5,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 4.5,
+    "e": 4.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 4.64,
+    "e": 4.92,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 4.92,
+    "e": 5.1,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gravy.",
+    "s": 5.1,
+    "e": 5.38,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Here",
+    "s": 5.91,
+    "e": 6.14,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 6.14,
+    "e": 6.38,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 6.38,
+    "e": 6.58,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 6.58,
+    "e": 6.74,
+    "timing": "transcribed"
+   },
+   {
+    "text": "expect",
+    "s": 6.74,
+    "e": 7.12,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 7.12,
+    "e": 7.48,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 7.48,
+    "e": 7.56,
+    "timing": "transcribed"
+   },
+   {
+    "text": "United",
+    "s": 7.56,
+    "e": 7.8,
+    "timing": "transcribed"
+   },
+   {
+    "text": "States",
+    "s": 7.8,
+    "e": 8.3,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 8.3,
+    "e": 8.78,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thanksgiving.",
+    "s": 8.78,
+    "e": 9.3,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Reuters",
+    "s": 10.246,
+    "e": 10.52,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reports",
+    "s": 10.52,
+    "e": 10.9,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 10.9,
+    "e": 11.08,
+    "timing": "transcribed"
+   },
+   {
+    "text": "East",
+    "s": 11.08,
+    "e": 11.34,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Coast",
+    "s": 11.34,
+    "e": 11.52,
+    "timing": "transcribed"
+   },
+   {
+    "text": "storm",
+    "s": 11.52,
+    "e": 11.92,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bringing",
+    "s": 11.92,
+    "e": 12.2,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rain",
+    "s": 12.2,
+    "e": 12.54,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 12.944354,
+    "e": 13.02,
+    "timing": "estimated"
+   },
+   {
+    "text": "strong",
+    "s": 13.02,
+    "e": 13.32,
+    "timing": "transcribed"
+   },
+   {
+    "text": "winds",
+    "s": 13.32,
+    "e": 13.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 13.64,
+    "e": 13.96,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thanksgiving.",
+    "s": 13.96,
+    "e": 14.36,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "The",
+    "s": 15.219,
+    "e": 15.3,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Weather",
+    "s": 15.3,
+    "e": 15.46,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Channel",
+    "s": 15.46,
+    "e": 15.76,
+    "timing": "transcribed"
+   },
+   {
+    "text": "flags",
+    "s": 15.76,
+    "e": 16.14,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 16.14,
+    "e": 16.34,
+    "timing": "transcribed"
+   },
+   {
+    "text": "major",
+    "s": 16.34,
+    "e": 16.6,
+    "timing": "transcribed"
+   },
+   {
+    "text": "storm",
+    "s": 16.6,
+    "e": 17.02,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 17.02,
+    "e": 17.2,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 17.2,
+    "e": 17.3,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Northeast",
+    "s": 17.3,
+    "e": 17.68,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 18.155292,
+    "e": 18.28,
+    "timing": "estimated"
+   },
+   {
+    "text": "mid\u2011Atlantic.",
+    "s": 18.42,
+    "e": 18.74,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Yale",
+    "s": 19.592,
+    "e": 19.592271,
+    "timing": "estimated"
+   },
+   {
+    "text": "Climate",
+    "s": 19.592271,
+    "e": 20.12,
+    "timing": "estimated"
+   },
+   {
+    "text": "Connections",
+    "s": 20.12,
+    "e": 20.66,
+    "timing": "transcribed"
+   },
+   {
+    "text": "calls",
+    "s": 20.66,
+    "e": 20.84,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 20.84,
+    "e": 21.02,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 21.02,
+    "e": 21.14,
+    "timing": "transcribed"
+   },
+   {
+    "text": "nor\u2019easter,",
+    "s": 21.14,
+    "e": 22.07,
+    "timing": "estimated"
+   },
+   {
+    "text": "with",
+    "s": 22.070292,
+    "e": 22.18,
+    "timing": "estimated"
+   },
+   {
+    "text": "shrieking",
+    "s": 22.18,
+    "e": 22.62,
+    "timing": "transcribed"
+   },
+   {
+    "text": "winds,",
+    "s": 22.62,
+    "e": 23.04,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pounding",
+    "s": 23.423875,
+    "e": 23.66,
+    "timing": "estimated"
+   },
+   {
+    "text": "rain,",
+    "s": 23.66,
+    "e": 24.04,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 24.486167,
+    "e": 24.58,
+    "timing": "estimated"
+   },
+   {
+    "text": "water",
+    "s": 24.58,
+    "e": 24.88,
+    "timing": "transcribed"
+   },
+   {
+    "text": "levels",
+    "s": 24.88,
+    "e": 25.18,
+    "timing": "transcribed"
+   },
+   {
+    "text": "near",
+    "s": 25.18,
+    "e": 25.38,
+    "timing": "transcribed"
+   },
+   {
+    "text": "records.",
+    "s": 25.38,
+    "e": 25.8,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "WCVB",
+    "s": 26.724,
+    "e": 27.52,
+    "timing": "transcribed"
+   },
+   {
+    "text": "maps",
+    "s": 27.895375,
+    "e": 28.06,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 28.06,
+    "e": 28.24,
+    "timing": "transcribed"
+   },
+   {
+    "text": "timeline",
+    "s": 28.24,
+    "e": 28.5,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 28.5,
+    "e": 28.8,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cold,",
+    "s": 28.8,
+    "e": 29.2,
+    "timing": "transcribed"
+   },
+   {
+    "text": "windy",
+    "s": 29.495208,
+    "e": 29.86,
+    "timing": "estimated"
+   },
+   {
+    "text": "rain",
+    "s": 29.86,
+    "e": 30.06,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 30.06,
+    "e": 30.32,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Massachusetts...",
+    "s": 30.32,
+    "e": 30.88,
+    "timing": "transcribed"
+   },
+   {
+    "text": "timing",
+    "s": 31.712479,
+    "e": 32.02,
+    "timing": "estimated"
+   },
+   {
+    "text": "varies",
+    "s": 32.02,
+    "e": 32.24,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 32.24,
+    "e": 32.46,
+    "timing": "transcribed"
+   },
+   {
+    "text": "location.",
+    "s": 32.46,
+    "e": 32.88,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "And",
+    "s": 33.772,
+    "e": 33.86,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 33.86,
+    "e": 33.96,
+    "timing": "transcribed"
+   },
+   {
+    "text": "turn...",
+    "s": 33.96,
+    "e": 34.26,
+    "timing": "transcribed"
+   },
+   {
+    "text": "VPM",
+    "s": 34.981271,
+    "e": 35.46,
+    "timing": "estimated"
+   },
+   {
+    "text": "says",
+    "s": 35.46,
+    "e": 35.76,
+    "timing": "transcribed"
+   },
+   {
+    "text": "AAA",
+    "s": 35.76,
+    "e": 36.2,
+    "timing": "transcribed"
+   },
+   {
+    "text": "expects",
+    "s": 36.541583,
+    "e": 36.8,
+    "timing": "estimated"
+   },
+   {
+    "text": "slightly",
+    "s": 36.8,
+    "e": 37.16,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fewer",
+    "s": 37.16,
+    "e": 37.58,
+    "timing": "transcribed"
+   },
+   {
+    "text": "travelers",
+    "s": 37.58,
+    "e": 37.92,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 37.92,
+    "e": 38.18,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year",
+    "s": 38.18,
+    "e": 38.38,
+    "timing": "transcribed"
+   },
+   {
+    "text": "because",
+    "s": 38.38,
+    "e": 38.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 38.64,
+    "e": 38.82,
+    "timing": "transcribed"
+   },
+   {
+    "text": "costs\u2014yet",
+    "s": 40.057271,
+    "e": 40.18,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 40.18,
+    "e": 40.34,
+    "timing": "transcribed"
+   },
+   {
+    "text": "weather",
+    "s": 40.34,
+    "e": 40.54,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 40.54,
+    "e": 40.78,
+    "timing": "transcribed"
+   },
+   {
+    "text": "still",
+    "s": 40.78,
+    "e": 41.12,
+    "timing": "transcribed"
+   },
+   {
+    "text": "snarl",
+    "s": 41.12,
+    "e": 41.42,
+    "timing": "transcribed"
+   },
+   {
+    "text": "trips.",
+    "s": 41.42,
+    "e": 41.76,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Are",
+    "s": 42.273,
+    "e": 42.38,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 42.38,
+    "e": 42.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "changing",
+    "s": 42.64,
+    "e": 43.1,
+    "timing": "transcribed"
+   },
+   {
+    "text": "plans",
+    "s": 43.1,
+    "e": 43.62,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 44.141458,
+    "e": 44.24,
+    "timing": "estimated"
+   },
+   {
+    "text": "braving",
+    "s": 44.24,
+    "e": 44.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 44.64,
+    "e": 44.8,
+    "timing": "transcribed"
+   },
+   {
+    "text": "roads",
+    "s": 44.8,
+    "e": 45.06,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 45.06,
+    "e": 45.22,
+    "timing": "transcribed"
+   },
+   {
+    "text": "runways?",
+    "s": 45.22,
+    "e": 45.6,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tell",
+    "s": 46.180813,
+    "e": 46.32,
+    "timing": "estimated"
+   },
+   {
+    "text": "me",
+    "s": 46.32,
+    "e": 46.46,
+    "timing": "transcribed"
+   },
+   {
+    "text": "below.",
+    "s": 46.46,
+    "e": 46.72,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 46.967,
+ "duration": 46.967375,
+ "pauses": [
+  [
+   1.923771,
+   2.183271
+  ],
+  [
+   3.785542,
+   4.305375
+  ],
+  [
+   5.491562,
+   5.910479
+  ],
+  [
+   9.461562,
+   10.246333
+  ],
+  [
+   12.682479,
+   12.944354
+  ],
+  [
+   14.500125,
+   15.218729
+  ],
+  [
+   17.827708,
+   18.155292
+  ],
+  [
+   18.811208,
+   19.592271
+  ],
+  [
+   21.707125,
+   22.070292
+  ],
+  [
+   23.055,
+   23.423875
+  ],
+  [
+   24.155333,
+   24.486167
+  ],
+  [
+   25.898958,
+   26.724312
+  ],
+  [
+   27.638833,
+   27.895375
+  ],
+  [
+   29.228813,
+   29.495208
+  ],
+  [
+   31.081479,
+   31.712479
+  ],
+  [
+   32.970479,
+   33.7715
+  ],
+  [
+   34.354708,
+   34.981271
+  ],
+  [
+   36.289979,
+   36.541583
+  ],
+  [
+   39.265042,
+   40.057271
+  ],
+  [
+   41.874833,
+   42.272625
+  ],
+  [
+   43.744354,
+   44.141458
+  ],
+  [
+   45.71025,
+   46.180813
+  ]
+ ],
+ "matched_words": 114,
+ "total_words": 116,
+ "removed": 0,
+ "added": 0
+}

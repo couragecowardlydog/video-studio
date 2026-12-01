@@ -1,0 +1,282 @@
+{
+ "items": {
+  "brief": [
+   {
+    "id": "brief@1",
+    "kind": "brief",
+    "version": 1,
+    "summary": "Black Friday 2026 online spending record as explainer: Use the $13.1 billion record to show why an 11% jump in dollars spent doesn't necessarily mean shoppers bought 11% more stuff.",
+    "made_from": {},
+    "at": "2026-11-30T12:01:34",
+    "value": {
+     "topic": "Black Friday 2026 online spending record",
+     "archetype": "explainer",
+     "angle": "Use the $13.1 billion record to show why an 11% jump in dollars spent doesn't necessarily mean shoppers bought 11% more stuff.",
+     "audience_value": "Viewers learn what an online spending record measures and why it can't tell them how many items shoppers bought or whether they got better deals.",
+     "emotion": "curiosity",
+     "why_now": "Today's Cyber Monday coverage raises the possibility of another daily online spending record, making the distinction between a reported result and a forecast timely.",
+     "headline_ids": [
+      0,
+      5,
+      6,
+      8
+     ],
+     "suitability": 8,
+     "risks": [
+      "The exact topic already appears twice in recent coverage; skip rather than republish it.",
+      "The $13.1 billion figure covers U.S. online spending, not all Black Friday retail sales.",
+      "Do not infer changes in prices, units sold, discount quality, or household finances from dollars spent alone.",
+      "Cyber Monday's potential record is a forecast, not a confirmed result."
+     ],
+     "ticker": "",
+     "skip": true
+    }
+   }
+  ],
+  "headlines": [
+   {
+    "id": "headlines@1",
+    "kind": "headlines",
+    "version": 1,
+    "summary": "4 headlines",
+    "made_from": {},
+    "at": "2026-11-30T12:01:34",
+    "value": [
+     {
+      "id": 0,
+      "title": "Cyber Monday could set a daily online spending record as shoppers try to snag more discounts - WTOP News",
+      "source": "WTOP News",
+      "date": "Mon, 30 Nov 2026 05:02:19 GMT",
+      "topic": "Black Friday 2026 online spending record"
+     },
+     {
+      "id": 5,
+      "title": "Black Friday online sales hit $13.1 billion as shoppers navigate inflation - The American Bazaar",
+      "source": "The American Bazaar",
+      "date": "Mon, 30 Nov 2026 00:03:57 GMT",
+      "topic": "Black Friday 2026 online spending record"
+     },
+     {
+      "id": 6,
+      "title": "Black Friday online spending climbs to $13.1 billion, data shows - The Washington Post",
+      "source": "The Washington Post",
+      "date": "Sun, 29 Nov 2026 22:30:00 GMT",
+      "topic": "Black Friday 2026 online spending record"
+     },
+     {
+      "id": 8,
+      "title": "US Black Friday online spend rises 11% to a new high of $13.1 billion - Reuters",
+      "source": "Reuters",
+      "date": "Sat, 28 Nov 2026 15:52:00 GMT",
+      "topic": "Black Friday 2026 online spending record"
+     }
+    ]
+   }
+  ],
+  "playbook": [
+   {
+    "id": "playbook@1",
+    "kind": "playbook",
+    "version": 1,
+    "summary": "explainer v1 (champion)",
+    "made_from": {},
+    "at": "2026-11-30T12:01:34",
+    "value": {
+     "pb": {
+      "archetype": "explainer",
+      "version": 1,
+      "parent": null,
+      "description": "Business, tech, money, policy. Job: make a complex system click.",
+      "signals": [
+       "stock",
+       "earnings",
+       "ai",
+       "chip",
+       "rate",
+       "policy",
+       "price",
+       "market",
+       "tariff"
+      ],
+      "story": {
+       "framework": "Problem -> mechanism -> numbers -> twist -> so-what for you (DW documentary style).",
+       "structure": [
+        "hook: curiosity gap about everyday life, no topic name",
+        "title: the company/policy as a question",
+        "beats: how it works in one analogy; 1-2 attributed stats",
+        "turn: the counter-evidence",
+        "end: implication for the viewer + question"
+       ],
+       "hook_patterns": [
+        "Every time you [daily action], [hidden system] gets paid.",
+        "This [number] explains why [thing] costs more."
+       ],
+       "tone": "restrained investigative documentary",
+       "values": "viewer can explain the mechanism to someone else",
+       "rules": [
+        "One analogy maximum, make it concrete",
+        "Every number sourced (on-screen label; name the source in voice where it matters)",
+        "Write numbers in words in vo"
+       ],
+       "avoid": [
+        "financial advice",
+        "jargon without a 5-word translation"
+       ],
+       "duration_s": [
+        40,
+        120
+       ],
+       "wpm": 150,
+       "questions": [
+        {
+         "id": "what",
+         "ask": "What is it, in plain words?",
+         "required": true
+        },
+        {
+         "id": "how",
+         "ask": "How does it work?",
+         "required": true
+        },
+        {
+         "id": "why_now",
+         "ask": "Why is it in the news now?",
+         "required": true
+        },
+        {
+         "id": "scale",
+         "ask": "How big is it - money, people, size?",
+         "required": true,
+         "figures": true
+        },
+        {
+         "id": "you",
+         "ask": "What does it mean for me?",
+         "required": true
+        },
+        {
+         "id": "myth",
+         "ask": "What do most people get wrong about it?",
+         "required": false
+        },
+        {
+         "id": "next",
+         "ask": "What happens next?",
+         "required": false
+        }
+       ]
+      },
+      "edit": {
+       "rhythm": "steady",
+       "avg_shot_s": 2.4,
+       "max_shots_per_beat": 3,
+       "preferred_kinds": [
+        "stat",
+        "chart",
+        "headline"
+       ],
+       "montage_beats": [],
+       "captions": true,
+       "graphics": "price chart when a ticker exists; stat cards; headline cards for sources"
+      },
+      "sound": {
+       "voice_persona": "authoritative",
+       "voice_direction": "Calm, low, authoritative investigative documentary delivery, ~150 wpm, cooler after the turn.",
+       "music_query": "minimal electronic documentary",
+       "music_gain_db": -13,
+       "drop_at_turn": true,
+       "max_pause": 0.5,
+       "sfx": {
+        "whoosh": "whoosh transition",
+        "hit": "subtle hit",
+        "riser": "tension riser",
+        "drop": "sub drop"
+       },
+       "by_kind": {
+        "title": "whoosh",
+        "headline": "whoosh"
+       },
+       "ambience": "office room tone"
+      },
+      "rubric_weights": {
+       "hook": 2.0,
+       "clarity": 2.0,
+       "emotional_arc": 1.2,
+       "value": 2.0,
+       "novelty": 1.0,
+       "factuality": 2.0,
+       "pacing": 1.0,
+       "cta": 0.5
+      }
+     },
+     "slot": "champion"
+    }
+   }
+  ]
+ },
+ "log": [
+  {
+   "step": 1,
+   "tool": "commission",
+   "why": "Frame the requested Black Friday 2026 online spending explainer around what the record actually measures and why it matters to shoppers.",
+   "args": {},
+   "ok": false,
+   "result": {
+    "error": "HTTPError: HTTP Error 429: Too Many Requests"
+   },
+   "cost_usd": 0.0,
+   "run_cost_usd": 0.0,
+   "seconds": 0.5
+  },
+  {
+   "step": 2,
+   "tool": "commission",
+   "why": "Retry the rate-limited commission for a Black Friday 2026 online spending explainer that distinguishes the record\u2019s geography, source, and measured period.",
+   "args": {},
+   "ok": true,
+   "result": {
+    "topic": "Black Friday 2026 online spending record",
+    "archetype": "explainer",
+    "angle": "Use the $13.1 billion record to show why an 11% jump in dollars spent doesn't necessarily mean shoppers bought 11% more stuff.",
+    "why_now": "Today's Cyber Monday coverage raises the possibility of another daily online spending record, making the distinction between a reported result and a forecast timely.",
+    "suitability": 8,
+    "host": "Maya Chen",
+    "risks": [
+     "The exact topic already appears twice in recent coverage; skip rather than republish it.",
+     "The $13.1 billion figure covers U.S. online spending, not all Black Friday retail sales.",
+     "Do not infer changes in prices, units sold, discount quality, or household finances from dollars spent alone.",
+     "Cyber Monday's potential record is a forecast, not a confirmed result."
+    ],
+    "viewer_questions": [
+     "What is it, in plain words?",
+     "How does it work?",
+     "Why is it in the news now?",
+     "How big is it - money, people, size?",
+     "What does it mean for me?",
+     "What do most people get wrong about it?",
+     "What happens next?"
+    ]
+   },
+   "cost_usd": 0.007,
+   "run_cost_usd": 0.007,
+   "seconds": 6.4
+  },
+  {
+   "step": 3,
+   "tool": "read_artifact",
+   "why": "Check whether today\u2019s commission duplicates recent coverage and whether there is a genuinely new viewer question worth pursuing.",
+   "args": {
+    "id": "brief@1"
+   },
+   "ok": true,
+   "result": {
+    "id": "brief@1",
+    "summary": "Black Friday 2026 online spending record as explainer: Use the $13.1 billion record to show why an 11% jump in dollars spent doesn't necessarily mean shoppers bought 11% more stuff.",
+    "truncated": false
+   },
+   "cost_usd": 0.0,
+   "run_cost_usd": 0.007,
+   "seconds": 0.0
+  }
+ ]
+}

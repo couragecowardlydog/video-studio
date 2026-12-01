@@ -1,0 +1,45 @@
+{
+  "run_id": "20261125-140008-a2fb",
+  "started": "2026-11-25T14:00:08",
+  "status": "no_suitable_topic",
+  "region": "US",
+  "requested_topic": "Hunger Games Sunrise on the Reaping",
+  "requested_archetype": null,
+  "gates": [],
+  "notes": [],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "Hunger Games: Sunrise on the Reaping",
+    "archetype": "entertainment",
+    "angle": "A box-office frontrunner has critics asking whether the franchise still has something new to say.",
+    "audience_value": "A concise look at the gap between the film\u2019s commercial momentum and divided critical reactions.",
+    "emotion": "curiosity",
+    "why_now": "The film is projected to lead the Thanksgiving box office, but the channel recently covered it.",
+    "headline_ids": [
+      0,
+      2,
+      4,
+      6,
+      8
+    ],
+    "suitability": 6,
+    "risks": [
+      "Already covered recently; skip to avoid repetition.",
+      "Attribute critical opinions to their sources rather than presenting them as consensus.",
+      "Do not turn a box-office forecast into a confirmed result or infer figures from the record-Monday headline."
+    ],
+    "ticker": "",
+    "skip": true
+  },
+  "reason": "suitability 6: ['Already covered recently; skip to avoid repetition.', 'Attribute critical opinions to their sources rather than presenting them as consensus.', 'Do not turn a box-office forecast into a confirmed result or infer figures from the record-Monday headline.']",
+  "finished": "2026-11-25T14:00:21",
+  "cost_usd": 0.003182,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.003182
+  },
+  "ai_calls": 1,
+  "export_errors": [],
+  "errors": []
+}

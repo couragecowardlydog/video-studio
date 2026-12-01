@@ -1,0 +1,1671 @@
+{
+ "audio": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261130-120123-4f4e/build/vo_edit_dbdc561ba49a.wav",
+ "onsets": [
+  0.0,
+  5.364,
+  11.411,
+  25.9,
+  36.939,
+  42.565,
+  49.785,
+  53.942,
+  66.841,
+  78.192
+ ],
+ "lines": [
+  [
+   {
+    "text": "Two",
+    "s": 0.0,
+    "e": 0.18,
+    "timing": "transcribed"
+   },
+   {
+    "text": "estimates",
+    "s": 0.18,
+    "e": 0.66,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 0.66,
+    "e": 0.96,
+    "timing": "transcribed"
+   },
+   {
+    "text": "U.S.",
+    "s": 1.08,
+    "e": 1.28,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Black",
+    "s": 1.36,
+    "e": 1.6,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Friday",
+    "s": 1.6,
+    "e": 1.9,
+    "timing": "transcribed"
+   },
+   {
+    "text": "online",
+    "s": 1.9,
+    "e": 2.26,
+    "timing": "transcribed"
+   },
+   {
+    "text": "spending",
+    "s": 2.26,
+    "e": 2.72,
+    "timing": "transcribed"
+   },
+   {
+    "text": "are",
+    "s": 2.72,
+    "e": 3.1,
+    "timing": "transcribed"
+   },
+   {
+    "text": "six",
+    "s": 3.1,
+    "e": 3.241,
+    "timing": "estimated"
+   },
+   {
+    "text": "billion",
+    "s": 3.241,
+    "e": 3.571,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollars",
+    "s": 3.571,
+    "e": 3.9,
+    "timing": "estimated"
+   },
+   {
+    "text": "apart.",
+    "s": 3.9,
+    "e": 4.6,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "I'm",
+    "s": 5.364,
+    "e": 5.62,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Maya",
+    "s": 5.62,
+    "e": 5.82,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chen,",
+    "s": 5.82,
+    "e": 6.08,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 6.619,
+    "e": 6.74,
+    "timing": "estimated"
+   },
+   {
+    "text": "Signal",
+    "s": 6.74,
+    "e": 7.04,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 7.04,
+    "e": 7.26,
+    "timing": "estimated"
+   },
+   {
+    "text": "Story.",
+    "s": 7.26,
+    "e": 7.56,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Black",
+    "s": 8.375,
+    "e": 8.551,
+    "timing": "estimated"
+   },
+   {
+    "text": "Friday",
+    "s": 8.551,
+    "e": 8.851,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 8.851,
+    "e": 9.091,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 9.091,
+    "e": 9.231,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shopping",
+    "s": 9.231,
+    "e": 9.491,
+    "timing": "transcribed"
+   },
+   {
+    "text": "day",
+    "s": 9.491,
+    "e": 9.771,
+    "timing": "transcribed"
+   },
+   {
+    "text": "after",
+    "s": 9.771,
+    "e": 10.091,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thanksgiving.",
+    "s": 10.091,
+    "e": 10.511,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Adobe",
+    "s": 11.411,
+    "e": 11.675,
+    "timing": "transcribed"
+   },
+   {
+    "text": "puts",
+    "s": 11.675,
+    "e": 11.935,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 11.935,
+    "e": 12.175,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year's",
+    "s": 12.175,
+    "e": 12.475,
+    "timing": "transcribed"
+   },
+   {
+    "text": "preliminary",
+    "s": 12.475,
+    "e": 12.795,
+    "timing": "transcribed"
+   },
+   {
+    "text": "total",
+    "s": 12.795,
+    "e": 13.255,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 13.255,
+    "e": 13.535,
+    "timing": "transcribed"
+   },
+   {
+    "text": "thirteen",
+    "s": 13.535,
+    "e": 13.923,
+    "timing": "estimated"
+   },
+   {
+    "text": "point",
+    "s": 13.923,
+    "e": 14.164,
+    "timing": "estimated"
+   },
+   {
+    "text": "one",
+    "s": 14.164,
+    "e": 14.31,
+    "timing": "estimated"
+   },
+   {
+    "text": "billion",
+    "s": 14.31,
+    "e": 14.648,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollars,",
+    "s": 14.648,
+    "e": 15.035,
+    "timing": "estimated"
+   },
+   {
+    "text": "while",
+    "s": 16.246,
+    "e": 16.375,
+    "timing": "estimated"
+   },
+   {
+    "text": "Salesforce",
+    "s": 16.375,
+    "e": 16.895,
+    "timing": "transcribed"
+   },
+   {
+    "text": "estimates",
+    "s": 16.895,
+    "e": 17.455,
+    "timing": "transcribed"
+   },
+   {
+    "text": "nineteen",
+    "s": 17.455,
+    "e": 17.956,
+    "timing": "estimated"
+   },
+   {
+    "text": "point",
+    "s": 17.956,
+    "e": 18.269,
+    "timing": "estimated"
+   },
+   {
+    "text": "one",
+    "s": 18.269,
+    "e": 18.457,
+    "timing": "estimated"
+   },
+   {
+    "text": "billion",
+    "s": 18.457,
+    "e": 18.895,
+    "timing": "estimated"
+   },
+   {
+    "text": "for",
+    "s": 18.895,
+    "e": 19.295,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 19.295,
+    "e": 19.415,
+    "timing": "transcribed"
+   },
+   {
+    "text": "same",
+    "s": 19.415,
+    "e": 19.615,
+    "timing": "transcribed"
+   },
+   {
+    "text": "day.",
+    "s": 19.615,
+    "e": 19.975,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Those",
+    "s": 20.683,
+    "e": 20.846,
+    "timing": "estimated"
+   },
+   {
+    "text": "are",
+    "s": 20.846,
+    "e": 21.026,
+    "timing": "transcribed"
+   },
+   {
+    "text": "online",
+    "s": 21.026,
+    "e": 21.386,
+    "timing": "transcribed"
+   },
+   {
+    "text": "purchases,",
+    "s": 21.386,
+    "e": 21.866,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 22.186,
+    "e": 22.466,
+    "timing": "transcribed"
+   },
+   {
+    "text": "store",
+    "s": 22.466,
+    "e": 22.786,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sales,",
+    "s": 22.786,
+    "e": 23.126,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 23.747,
+    "e": 23.826,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 23.826,
+    "e": 23.906,
+    "timing": "transcribed"
+   },
+   {
+    "text": "companies",
+    "s": 23.906,
+    "e": 24.186,
+    "timing": "transcribed"
+   },
+   {
+    "text": "use",
+    "s": 24.186,
+    "e": 24.506,
+    "timing": "transcribed"
+   },
+   {
+    "text": "different",
+    "s": 24.506,
+    "e": 24.846,
+    "timing": "transcribed"
+   },
+   {
+    "text": "data.",
+    "s": 24.846,
+    "e": 25.126,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Adobe's",
+    "s": 25.9,
+    "e": 26.338,
+    "timing": "transcribed"
+   },
+   {
+    "text": "estimate",
+    "s": 26.338,
+    "e": 26.638,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 26.638,
+    "e": 26.898,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 26.898,
+    "e": 27.018,
+    "timing": "transcribed"
+   },
+   {
+    "text": "record,",
+    "s": 27.018,
+    "e": 27.318,
+    "timing": "transcribed"
+   },
+   {
+    "text": "up",
+    "s": 27.886,
+    "e": 28.018,
+    "timing": "estimated"
+   },
+   {
+    "text": "eleven",
+    "s": 28.018,
+    "e": 28.395,
+    "timing": "estimated"
+   },
+   {
+    "text": "point",
+    "s": 28.395,
+    "e": 28.709,
+    "timing": "estimated"
+   },
+   {
+    "text": "one",
+    "s": 28.709,
+    "e": 28.898,
+    "timing": "estimated"
+   },
+   {
+    "text": "percent",
+    "s": 28.898,
+    "e": 29.218,
+    "timing": "transcribed"
+   },
+   {
+    "text": "from",
+    "s": 29.218,
+    "e": 29.458,
+    "timing": "transcribed"
+   },
+   {
+    "text": "eleven",
+    "s": 29.458,
+    "e": 29.744,
+    "timing": "estimated"
+   },
+   {
+    "text": "point",
+    "s": 29.744,
+    "e": 29.984,
+    "timing": "estimated"
+   },
+   {
+    "text": "eight",
+    "s": 29.984,
+    "e": 30.223,
+    "timing": "estimated"
+   },
+   {
+    "text": "billion",
+    "s": 30.223,
+    "e": 30.558,
+    "timing": "estimated"
+   },
+   {
+    "text": "last",
+    "s": 30.558,
+    "e": 30.958,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year.",
+    "s": 30.958,
+    "e": 31.218,
+    "timing": "transcribed"
+   },
+   {
+    "text": "It",
+    "s": 31.954,
+    "e": 32.054,
+    "timing": "transcribed"
+   },
+   {
+    "text": "uses",
+    "s": 32.054,
+    "e": 32.374,
+    "timing": "transcribed"
+   },
+   {
+    "text": "online",
+    "s": 32.374,
+    "e": 32.794,
+    "timing": "transcribed"
+   },
+   {
+    "text": "transaction",
+    "s": 32.794,
+    "e": 33.254,
+    "timing": "transcribed"
+   },
+   {
+    "text": "data",
+    "s": 33.254,
+    "e": 33.594,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 33.594,
+    "e": 33.814,
+    "timing": "transcribed"
+   },
+   {
+    "text": "estimate",
+    "s": 33.814,
+    "e": 34.174,
+    "timing": "transcribed"
+   },
+   {
+    "text": "dollars",
+    "s": 34.174,
+    "e": 34.514,
+    "timing": "transcribed"
+   },
+   {
+    "text": "spent,",
+    "s": 34.514,
+    "e": 34.934,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 35.347,
+    "e": 35.514,
+    "timing": "estimated"
+   },
+   {
+    "text": "items",
+    "s": 35.514,
+    "e": 35.874,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bought.",
+    "s": 35.874,
+    "e": 36.154,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "And",
+    "s": 36.939,
+    "e": 37.034,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 37.034,
+    "e": 37.154,
+    "timing": "transcribed"
+   },
+   {
+    "text": "another",
+    "s": 37.154,
+    "e": 37.534,
+    "timing": "transcribed"
+   },
+   {
+    "text": "record",
+    "s": 37.534,
+    "e": 37.914,
+    "timing": "transcribed"
+   },
+   {
+    "text": "possible",
+    "s": 37.914,
+    "e": 38.294,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 38.294,
+    "e": 38.574,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cyber",
+    "s": 38.574,
+    "e": 38.814,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Monday,",
+    "s": 38.814,
+    "e": 39.134,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 39.699,
+    "e": 39.814,
+    "timing": "estimated"
+   },
+   {
+    "text": "distinction",
+    "s": 39.814,
+    "e": 40.154,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matters",
+    "s": 40.154,
+    "e": 40.654,
+    "timing": "transcribed"
+   },
+   {
+    "text": "when",
+    "s": 40.654,
+    "e": 40.934,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you're",
+    "s": 40.934,
+    "e": 41.094,
+    "timing": "transcribed"
+   },
+   {
+    "text": "looking",
+    "s": 41.094,
+    "e": 41.254,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 41.254,
+    "e": 41.434,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 41.434,
+    "e": 41.574,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sale.",
+    "s": 41.574,
+    "e": 41.734,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Think",
+    "s": 42.565,
+    "e": 42.658,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 42.658,
+    "e": 42.778,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 42.778,
+    "e": 42.978,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cart:",
+    "s": 42.978,
+    "e": 43.058,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 43.72,
+    "e": 43.838,
+    "timing": "estimated"
+   },
+   {
+    "text": "total",
+    "s": 43.838,
+    "e": 44.118,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 44.118,
+    "e": 44.338,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rise",
+    "s": 44.338,
+    "e": 44.598,
+    "timing": "transcribed"
+   },
+   {
+    "text": "if",
+    "s": 44.598,
+    "e": 44.798,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 44.798,
+    "e": 44.918,
+    "timing": "transcribed"
+   },
+   {
+    "text": "add",
+    "s": 44.918,
+    "e": 45.098,
+    "timing": "transcribed"
+   },
+   {
+    "text": "items,",
+    "s": 45.098,
+    "e": 45.458,
+    "timing": "transcribed"
+   },
+   {
+    "text": "if",
+    "s": 45.798,
+    "e": 45.898,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 45.898,
+    "e": 46.058,
+    "timing": "transcribed"
+   },
+   {
+    "text": "same",
+    "s": 46.058,
+    "e": 46.238,
+    "timing": "transcribed"
+   },
+   {
+    "text": "items",
+    "s": 46.238,
+    "e": 46.558,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cost",
+    "s": 46.558,
+    "e": 46.778,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more,",
+    "s": 46.778,
+    "e": 47.138,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 47.633,
+    "e": 47.738,
+    "timing": "estimated"
+   },
+   {
+    "text": "if",
+    "s": 47.738,
+    "e": 47.858,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 47.858,
+    "e": 48.018,
+    "timing": "transcribed"
+   },
+   {
+    "text": "choose",
+    "s": 48.018,
+    "e": 48.178,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 48.178,
+    "e": 48.338,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pricier",
+    "s": 48.338,
+    "e": 48.718,
+    "timing": "transcribed"
+   },
+   {
+    "text": "model.",
+    "s": 48.718,
+    "e": 48.978,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Salesforce",
+    "s": 49.785,
+    "e": 50.198,
+    "timing": "transcribed"
+   },
+   {
+    "text": "counted",
+    "s": 50.198,
+    "e": 50.558,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 50.558,
+    "e": 50.818,
+    "timing": "transcribed"
+   },
+   {
+    "text": "five",
+    "s": 50.818,
+    "e": 51.138,
+    "timing": "transcribed"
+   },
+   {
+    "text": "percent",
+    "s": 51.138,
+    "e": 51.458,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 51.458,
+    "e": 51.678,
+    "timing": "transcribed"
+   },
+   {
+    "text": "U.S.",
+    "s": 51.678,
+    "e": 51.938,
+    "timing": "estimated"
+   },
+   {
+    "text": "online",
+    "s": 51.938,
+    "e": 52.298,
+    "timing": "transcribed"
+   },
+   {
+    "text": "orders",
+    "s": 52.298,
+    "e": 52.598,
+    "timing": "transcribed"
+   },
+   {
+    "text": "than",
+    "s": 52.598,
+    "e": 52.838,
+    "timing": "transcribed"
+   },
+   {
+    "text": "last",
+    "s": 52.838,
+    "e": 53.078,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year.",
+    "s": 53.078,
+    "e": 53.298,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "But",
+    "s": 53.942,
+    "e": 53.987,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 53.987,
+    "e": 54.167,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can't",
+    "s": 54.167,
+    "e": 54.467,
+    "timing": "transcribed"
+   },
+   {
+    "text": "explain",
+    "s": 54.467,
+    "e": 54.787,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Adobe's",
+    "s": 54.787,
+    "e": 55.287,
+    "timing": "transcribed"
+   },
+   {
+    "text": "spending",
+    "s": 55.287,
+    "e": 55.507,
+    "timing": "transcribed"
+   },
+   {
+    "text": "increase:",
+    "s": 55.507,
+    "e": 55.947,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 56.567,
+    "e": 56.627,
+    "timing": "transcribed"
+   },
+   {
+    "text": "companies",
+    "s": 56.627,
+    "e": 56.867,
+    "timing": "transcribed"
+   },
+   {
+    "text": "use",
+    "s": 56.867,
+    "e": 57.167,
+    "timing": "transcribed"
+   },
+   {
+    "text": "different",
+    "s": 57.167,
+    "e": 57.507,
+    "timing": "transcribed"
+   },
+   {
+    "text": "data,",
+    "s": 57.507,
+    "e": 57.807,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 58.327,
+    "e": 58.427,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 58.427,
+    "e": 58.607,
+    "timing": "transcribed"
+   },
+   {
+    "text": "order",
+    "s": 58.607,
+    "e": 58.887,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 58.887,
+    "e": 59.147,
+    "timing": "transcribed"
+   },
+   {
+    "text": "contain",
+    "s": 59.147,
+    "e": 59.487,
+    "timing": "transcribed"
+   },
+   {
+    "text": "several",
+    "s": 59.487,
+    "e": 59.827,
+    "timing": "transcribed"
+   },
+   {
+    "text": "items.",
+    "s": 59.827,
+    "e": 60.267,
+    "timing": "transcribed"
+   },
+   {
+    "text": "So",
+    "s": 60.823,
+    "e": 60.927,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 60.927,
+    "e": 61.047,
+    "timing": "transcribed"
+   },
+   {
+    "text": "record",
+    "s": 61.047,
+    "e": 61.267,
+    "timing": "transcribed"
+   },
+   {
+    "text": "doesn't",
+    "s": 61.267,
+    "e": 61.687,
+    "timing": "transcribed"
+   },
+   {
+    "text": "prove",
+    "s": 61.687,
+    "e": 61.967,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shoppers",
+    "s": 61.967,
+    "e": 62.307,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bought",
+    "s": 62.307,
+    "e": 62.607,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 62.607,
+    "e": 62.827,
+    "timing": "transcribed"
+   },
+   {
+    "text": "items,",
+    "s": 62.827,
+    "e": 63.247,
+    "timing": "transcribed"
+   },
+   {
+    "text": "paid",
+    "s": 63.713,
+    "e": 63.867,
+    "timing": "estimated"
+   },
+   {
+    "text": "more",
+    "s": 63.867,
+    "e": 64.127,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 64.127,
+    "e": 64.287,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 64.287,
+    "e": 64.407,
+    "timing": "transcribed"
+   },
+   {
+    "text": "same",
+    "s": 64.407,
+    "e": 64.567,
+    "timing": "transcribed"
+   },
+   {
+    "text": "goods,",
+    "s": 64.567,
+    "e": 64.947,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 65.107,
+    "e": 65.267,
+    "timing": "transcribed"
+   },
+   {
+    "text": "got",
+    "s": 65.267,
+    "e": 65.447,
+    "timing": "transcribed"
+   },
+   {
+    "text": "better",
+    "s": 65.447,
+    "e": 65.667,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deals.",
+    "s": 65.667,
+    "e": 65.927,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Adobe",
+    "s": 66.841,
+    "e": 67.069,
+    "timing": "transcribed"
+   },
+   {
+    "text": "forecasts",
+    "s": 67.069,
+    "e": 67.569,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifteen",
+    "s": 67.569,
+    "e": 67.902,
+    "timing": "estimated"
+   },
+   {
+    "text": "point",
+    "s": 67.902,
+    "e": 68.14,
+    "timing": "estimated"
+   },
+   {
+    "text": "one",
+    "s": 68.14,
+    "e": 68.283,
+    "timing": "estimated"
+   },
+   {
+    "text": "billion",
+    "s": 68.283,
+    "e": 68.616,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollars",
+    "s": 68.616,
+    "e": 68.949,
+    "timing": "estimated"
+   },
+   {
+    "text": "in",
+    "s": 68.949,
+    "e": 69.629,
+    "timing": "transcribed"
+   },
+   {
+    "text": "U.S.",
+    "s": 69.829,
+    "e": 70.009,
+    "timing": "transcribed"
+   },
+   {
+    "text": "online",
+    "s": 70.089,
+    "e": 70.309,
+    "timing": "transcribed"
+   },
+   {
+    "text": "spending",
+    "s": 70.309,
+    "e": 70.709,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 70.709,
+    "e": 71.029,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cyber",
+    "s": 71.029,
+    "e": 71.249,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Monday.",
+    "s": 71.249,
+    "e": 71.529,
+    "timing": "transcribed"
+   },
+   {
+    "text": "That",
+    "s": 72.384,
+    "e": 72.509,
+    "timing": "estimated"
+   },
+   {
+    "text": "would",
+    "s": 72.509,
+    "e": 72.669,
+    "timing": "transcribed"
+   },
+   {
+    "text": "beat",
+    "s": 72.669,
+    "e": 72.849,
+    "timing": "transcribed"
+   },
+   {
+    "text": "last",
+    "s": 72.849,
+    "e": 73.149,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year's",
+    "s": 73.149,
+    "e": 73.449,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fourteen",
+    "s": 73.449,
+    "e": 73.82,
+    "timing": "estimated"
+   },
+   {
+    "text": "point",
+    "s": 73.82,
+    "e": 74.052,
+    "timing": "estimated"
+   },
+   {
+    "text": "two",
+    "s": 74.052,
+    "e": 74.192,
+    "timing": "estimated"
+   },
+   {
+    "text": "five",
+    "s": 74.192,
+    "e": 74.377,
+    "timing": "estimated"
+   },
+   {
+    "text": "billion,",
+    "s": 74.377,
+    "e": 74.749,
+    "timing": "estimated"
+   },
+   {
+    "text": "but",
+    "s": 75.454,
+    "e": 75.529,
+    "timing": "estimated"
+   },
+   {
+    "text": "we",
+    "s": 75.529,
+    "e": 75.669,
+    "timing": "transcribed"
+   },
+   {
+    "text": "won't",
+    "s": 75.669,
+    "e": 75.849,
+    "timing": "transcribed"
+   },
+   {
+    "text": "know",
+    "s": 75.849,
+    "e": 76.109,
+    "timing": "transcribed"
+   },
+   {
+    "text": "until",
+    "s": 76.109,
+    "e": 76.389,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 76.389,
+    "e": 76.529,
+    "timing": "transcribed"
+   },
+   {
+    "text": "day's",
+    "s": 76.529,
+    "e": 76.769,
+    "timing": "transcribed"
+   },
+   {
+    "text": "total",
+    "s": 76.769,
+    "e": 76.929,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 76.929,
+    "e": 77.129,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in.",
+    "s": 77.129,
+    "e": 77.329,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "For",
+    "s": 78.192,
+    "e": 78.269,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 78.269,
+    "e": 78.449,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deal,",
+    "s": 78.449,
+    "e": 78.689,
+    "timing": "transcribed"
+   },
+   {
+    "text": "compare",
+    "s": 79.212,
+    "e": 79.449,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 79.449,
+    "e": 79.649,
+    "timing": "transcribed"
+   },
+   {
+    "text": "checkout",
+    "s": 79.649,
+    "e": 79.909,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price",
+    "s": 79.909,
+    "e": 80.229,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 80.229,
+    "e": 80.489,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 80.489,
+    "e": 80.649,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 80.649,
+    "e": 80.809,
+    "timing": "transcribed"
+   },
+   {
+    "text": "same",
+    "s": 80.809,
+    "e": 81.049,
+    "timing": "transcribed"
+   },
+   {
+    "text": "item",
+    "s": 81.049,
+    "e": 81.309,
+    "timing": "transcribed"
+   },
+   {
+    "text": "normally",
+    "s": 81.309,
+    "e": 81.709,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sells",
+    "s": 81.709,
+    "e": 81.969,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for,",
+    "s": 81.969,
+    "e": 82.309,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 82.789,
+    "e": 82.929,
+    "timing": "estimated"
+   },
+   {
+    "text": "just",
+    "s": 82.929,
+    "e": 83.169,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 83.169,
+    "e": 83.349,
+    "timing": "transcribed"
+   },
+   {
+    "text": "crossed-out",
+    "s": 83.589,
+    "e": 83.809,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price.",
+    "s": 83.809,
+    "e": 84.109,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Which",
+    "s": 84.905,
+    "e": 85.049,
+    "timing": "estimated"
+   },
+   {
+    "text": "Cyber",
+    "s": 85.049,
+    "e": 85.309,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Monday",
+    "s": 85.309,
+    "e": 85.589,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deal",
+    "s": 85.589,
+    "e": 85.869,
+    "timing": "transcribed"
+   },
+   {
+    "text": "looked",
+    "s": 85.869,
+    "e": 86.149,
+    "timing": "transcribed"
+   },
+   {
+    "text": "different",
+    "s": 86.149,
+    "e": 86.509,
+    "timing": "transcribed"
+   },
+   {
+    "text": "when",
+    "s": 86.509,
+    "e": 86.729,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 86.729,
+    "e": 86.869,
+    "timing": "transcribed"
+   },
+   {
+    "text": "checked",
+    "s": 86.869,
+    "e": 87.069,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 87.069,
+    "e": 87.229,
+    "timing": "transcribed"
+   },
+   {
+    "text": "usual",
+    "s": 87.229,
+    "e": 87.489,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price?",
+    "s": 87.489,
+    "e": 87.809,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 87.991,
+ "duration": 88.669,
+ "pauses": [
+  [
+   4.717,
+   5.364
+  ],
+  [
+   6.213,
+   6.619
+  ],
+  [
+   7.675,
+   8.375
+  ],
+  [
+   10.711,
+   11.411
+  ],
+  [
+   15.721,
+   16.246
+  ],
+  [
+   19.983,
+   20.683
+  ],
+  [
+   23.279,
+   23.747
+  ],
+  [
+   25.199,
+   25.899
+  ],
+  [
+   27.416,
+   27.886
+  ],
+  [
+   31.258,
+   31.958
+  ],
+  [
+   35.097,
+   35.347
+  ],
+  [
+   36.263,
+   36.939
+  ],
+  [
+   39.336,
+   39.699
+  ],
+  [
+   41.865,
+   42.565
+  ],
+  [
+   43.115,
+   43.72
+  ],
+  [
+   47.192,
+   47.633
+  ],
+  [
+   49.125,
+   49.784
+  ],
+  [
+   53.342,
+   53.942
+  ],
+  [
+   56.102,
+   56.552
+  ],
+  [
+   57.855,
+   58.316
+  ],
+  [
+   60.378,
+   60.823
+  ],
+  [
+   63.336,
+   63.713
+  ],
+  [
+   66.141,
+   66.841
+  ],
+  [
+   71.685,
+   72.384
+  ],
+  [
+   74.974,
+   75.454
+  ],
+  [
+   77.381,
+   78.192
+  ],
+  [
+   78.808,
+   79.212
+  ],
+  [
+   82.365,
+   82.789
+  ],
+  [
+   84.24,
+   84.905
+  ],
+  [
+   87.99,
+   88.669
+  ]
+ ],
+ "matched_words": 249,
+ "total_words": 251,
+ "removed": 0.93,
+ "added": 0
+}

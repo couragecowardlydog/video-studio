@@ -1,0 +1,751 @@
+{
+ "audio": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/build/auto_microsoft_code_red_outage/vo_edit_e003969c6033.wav",
+ "onsets": [
+  0.0,
+  3.357,
+  7.477,
+  15.03,
+  19.643,
+  24.514,
+  30.533,
+  35.136
+ ],
+ "lines": [
+  [
+   {
+    "text": "They",
+    "s": 0.0,
+    "e": 0.2,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hit",
+    "s": 0.2,
+    "e": 0.5,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 0.5,
+    "e": 0.84,
+    "timing": "transcribed"
+   },
+   {
+    "text": "panic",
+    "s": 0.84,
+    "e": 1.14,
+    "timing": "transcribed"
+   },
+   {
+    "text": "button...",
+    "s": 1.14,
+    "e": 1.52,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 1.967,
+    "e": 2.068,
+    "timing": "estimated"
+   },
+   {
+    "text": "not",
+    "s": 2.068,
+    "e": 2.328,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 2.328,
+    "e": 2.488,
+    "timing": "transcribed"
+   },
+   {
+    "text": "public.",
+    "s": 2.488,
+    "e": 2.808,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Inside",
+    "s": 3.357,
+    "e": 3.887,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Big",
+    "s": 3.887,
+    "e": 4.407,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tech\u2019s",
+    "s": 4.407,
+    "e": 4.887,
+    "timing": "transcribed"
+   },
+   {
+    "text": "emergency",
+    "s": 4.887,
+    "e": 5.227,
+    "timing": "transcribed"
+   },
+   {
+    "text": "mode.",
+    "s": 5.227,
+    "e": 5.707,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Here\u2019s",
+    "s": 6.158,
+    "e": 6.365,
+    "timing": "estimated"
+   },
+   {
+    "text": "what",
+    "s": 6.365,
+    "e": 6.485,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 6.485,
+    "e": 6.645,
+    "timing": "transcribed"
+   },
+   {
+    "text": "means.",
+    "s": 6.645,
+    "e": 7.005,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Reuters",
+    "s": 7.477,
+    "e": 7.772,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reports",
+    "s": 7.772,
+    "e": 8.232,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Microsoft",
+    "s": 8.232,
+    "e": 9.052,
+    "timing": "transcribed"
+   },
+   {
+    "text": "declared",
+    "s": 9.052,
+    "e": 9.512,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cCode",
+    "s": 9.512,
+    "e": 9.912,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Red\u201d",
+    "s": 9.912,
+    "e": 10.152,
+    "timing": "transcribed"
+   },
+   {
+    "text": "after",
+    "s": 10.613,
+    "e": 10.832,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 10.832,
+    "e": 10.992,
+    "timing": "transcribed"
+   },
+   {
+    "text": "historic",
+    "s": 10.992,
+    "e": 11.372,
+    "timing": "transcribed"
+   },
+   {
+    "text": "outage...",
+    "s": 11.372,
+    "e": 11.872,
+    "timing": "transcribed"
+   },
+   {
+    "text": "internal",
+    "s": 12.384,
+    "e": 12.751,
+    "timing": "estimated"
+   },
+   {
+    "text": "memos",
+    "s": 12.751,
+    "e": 13.091,
+    "timing": "transcribed"
+   },
+   {
+    "text": "show",
+    "s": 13.091,
+    "e": 13.371,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 13.371,
+    "e": 13.551,
+    "timing": "transcribed"
+   },
+   {
+    "text": "company-wide",
+    "s": 13.831,
+    "e": 14.111,
+    "timing": "transcribed"
+   },
+   {
+    "text": "scramble.",
+    "s": 14.111,
+    "e": 14.531,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Finimize",
+    "s": 15.03,
+    "e": 15.431,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 15.431,
+    "e": 15.691,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 15.691,
+    "e": 15.891,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Microsoft",
+    "s": 15.891,
+    "e": 16.351,
+    "timing": "transcribed"
+   },
+   {
+    "text": "three",
+    "s": 16.351,
+    "e": 16.558,
+    "timing": "estimated"
+   },
+   {
+    "text": "sixty",
+    "s": 16.558,
+    "e": 16.764,
+    "timing": "estimated"
+   },
+   {
+    "text": "five",
+    "s": 16.764,
+    "e": 16.971,
+    "timing": "estimated"
+   },
+   {
+    "text": "outage",
+    "s": 16.971,
+    "e": 17.631,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lasted",
+    "s": 17.965,
+    "e": 18.191,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty",
+    "s": 18.191,
+    "e": 18.539,
+    "timing": "estimated"
+   },
+   {
+    "text": "four",
+    "s": 18.539,
+    "e": 18.771,
+    "timing": "estimated"
+   },
+   {
+    "text": "hours.",
+    "s": 18.771,
+    "e": 19.091,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "The",
+    "s": 19.643,
+    "e": 19.721,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Next",
+    "s": 19.721,
+    "e": 19.961,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Web",
+    "s": 19.961,
+    "e": 20.161,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 20.161,
+    "e": 20.481,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cCode",
+    "s": 20.775,
+    "e": 20.941,
+    "timing": "estimated"
+   },
+   {
+    "text": "Red\u201d",
+    "s": 20.941,
+    "e": 21.281,
+    "timing": "transcribed"
+   },
+   {
+    "text": "means",
+    "s": 21.281,
+    "e": 21.701,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 21.701,
+    "e": 21.921,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 21.921,
+    "e": 22.061,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 22.061,
+    "e": 22.221,
+    "timing": "transcribed"
+   },
+   {
+    "text": "highest",
+    "s": 22.221,
+    "e": 22.521,
+    "timing": "transcribed"
+   },
+   {
+    "text": "priority",
+    "s": 22.521,
+    "e": 22.921,
+    "timing": "transcribed"
+   },
+   {
+    "text": "work",
+    "s": 22.921,
+    "e": 23.261,
+    "timing": "transcribed"
+   },
+   {
+    "text": "across",
+    "s": 23.261,
+    "e": 23.541,
+    "timing": "transcribed"
+   },
+   {
+    "text": "teams.",
+    "s": 23.541,
+    "e": 23.961,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "But",
+    "s": 24.514,
+    "e": 24.583,
+    "timing": "transcribed"
+   },
+   {
+    "text": "TradingView",
+    "s": 24.583,
+    "e": 25.123,
+    "timing": "transcribed"
+   },
+   {
+    "text": "argues",
+    "s": 25.123,
+    "e": 25.483,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 25.905,
+    "e": 25.963,
+    "timing": "estimated"
+   },
+   {
+    "text": "alarm",
+    "s": 25.963,
+    "e": 26.263,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reaches",
+    "s": 26.263,
+    "e": 26.563,
+    "timing": "transcribed"
+   },
+   {
+    "text": "beyond",
+    "s": 26.563,
+    "e": 26.983,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Redmond...",
+    "s": 26.983,
+    "e": 27.343,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 27.907,
+    "e": 27.967,
+    "timing": "transcribed"
+   },
+   {
+    "text": "exposes",
+    "s": 27.967,
+    "e": 28.387,
+    "timing": "transcribed"
+   },
+   {
+    "text": "crypto\u2019s",
+    "s": 28.387,
+    "e": 29.047,
+    "timing": "transcribed"
+   },
+   {
+    "text": "own",
+    "s": 29.047,
+    "e": 29.347,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cloud",
+    "s": 29.347,
+    "e": 29.627,
+    "timing": "transcribed"
+   },
+   {
+    "text": "problem.",
+    "s": 29.627,
+    "e": 30.067,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Coinpaper",
+    "s": 30.533,
+    "e": 30.926,
+    "timing": "transcribed"
+   },
+   {
+    "text": "notes",
+    "s": 30.926,
+    "e": 31.226,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 31.226,
+    "e": 31.426,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stock",
+    "s": 31.426,
+    "e": 31.706,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fell",
+    "s": 31.706,
+    "e": 31.906,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seven",
+    "s": 31.906,
+    "e": 32.286,
+    "timing": "transcribed"
+   },
+   {
+    "text": "percent",
+    "s": 32.286,
+    "e": 32.586,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 32.586,
+    "e": 32.746,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 32.746,
+    "e": 32.846,
+    "timing": "transcribed"
+   },
+   {
+    "text": "month",
+    "s": 32.846,
+    "e": 33.066,
+    "timing": "transcribed"
+   },
+   {
+    "text": "after",
+    "s": 33.468,
+    "e": 33.666,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 33.666,
+    "e": 33.806,
+    "timing": "transcribed"
+   },
+   {
+    "text": "disruption.",
+    "s": 33.806,
+    "e": 34.146,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Is",
+    "s": 35.136,
+    "e": 35.309,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 35.309,
+    "e": 35.589,
+    "timing": "transcribed"
+   },
+   {
+    "text": "day-long",
+    "s": 35.909,
+    "e": 36.209,
+    "timing": "transcribed"
+   },
+   {
+    "text": "outage",
+    "s": 36.209,
+    "e": 36.609,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 36.609,
+    "e": 36.869,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price",
+    "s": 36.869,
+    "e": 37.149,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 37.149,
+    "e": 37.349,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cloud",
+    "s": 37.349,
+    "e": 37.629,
+    "timing": "transcribed"
+   },
+   {
+    "text": "convenience\u2014or",
+    "s": 38.049,
+    "e": 38.769,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 38.769,
+    "e": 38.909,
+    "timing": "transcribed"
+   },
+   {
+    "text": "warning",
+    "s": 38.909,
+    "e": 39.129,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shot",
+    "s": 39.129,
+    "e": 39.429,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 39.429,
+    "e": 39.609,
+    "timing": "transcribed"
+   },
+   {
+    "text": "everyone",
+    "s": 39.609,
+    "e": 39.969,
+    "timing": "transcribed"
+   },
+   {
+    "text": "online?",
+    "s": 39.969,
+    "e": 40.369,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tell",
+    "s": 40.955,
+    "e": 41.102,
+    "timing": "estimated"
+   },
+   {
+    "text": "me",
+    "s": 41.102,
+    "e": 41.222,
+    "timing": "transcribed"
+   },
+   {
+    "text": "below.",
+    "s": 41.222,
+    "e": 41.502,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 41.584,
+ "duration": 41.847,
+ "pauses": [
+  [
+   1.517,
+   1.967
+  ],
+  [
+   2.907,
+   3.357
+  ],
+  [
+   5.708,
+   6.158
+  ],
+  [
+   7.027,
+   7.477
+  ],
+  [
+   10.267,
+   10.613
+  ],
+  [
+   11.934,
+   12.384
+  ],
+  [
+   14.58,
+   15.03
+  ],
+  [
+   17.635,
+   17.965
+  ],
+  [
+   19.193,
+   19.643
+  ],
+  [
+   20.505,
+   20.775
+  ],
+  [
+   24.064,
+   24.514
+  ],
+  [
+   25.617,
+   25.905
+  ],
+  [
+   27.444,
+   27.894
+  ],
+  [
+   30.083,
+   30.533
+  ],
+  [
+   33.084,
+   33.468
+  ],
+  [
+   34.336,
+   35.136
+  ],
+  [
+   38.282,
+   38.679
+  ],
+  [
+   40.505,
+   40.955
+  ],
+  [
+   41.584,
+   41.847
+  ]
+ ],
+ "matched_words": 103,
+ "total_words": 106,
+ "removed": 2.88,
+ "added": 0.36
+}

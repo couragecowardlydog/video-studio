@@ -1,0 +1,1089 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 182,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 100,
+    "queries": [
+     "family packing car",
+     "airport crowd",
+     "storm clouds time-lapse"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/airport-crowd/29576548.mp4",
+    "in": 12.083,
+    "speed": 1.0,
+    "luma": 130.5,
+    "query": "airport crowd",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/crowd-of-travelers-lining-up-at-busy-airport-terminal-29576548/"
+    },
+    "motion": "loop"
+   },
+   {
+    "start": 100,
+    "frames": 82,
+    "queries": [
+     "family packing car",
+     "airport crowd",
+     "storm clouds time-lapse"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/family-packing-car/8912983.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 110.5,
+    "query": "family packing car",
+    "credit": {
+     "author": "Kampus Production",
+     "url": "https://www.pexels.com/video/a-family-getting-things-from-the-back-of-their-car-8912983/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Your",
+    "s": 0.25,
+    "e": 0.53,
+    "timing": "transcribed"
+   },
+   {
+    "text": "long\u2011planned",
+    "s": 0.97,
+    "e": 1.43,
+    "timing": "transcribed"
+   },
+   {
+    "text": "holiday",
+    "s": 1.43,
+    "e": 1.79,
+    "timing": "transcribed"
+   },
+   {
+    "text": "week",
+    "s": 1.79,
+    "e": 2.19,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 2.433271,
+    "e": 2.59,
+    "timing": "estimated"
+   },
+   {
+    "text": "face",
+    "s": 2.59,
+    "e": 2.85,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 2.85,
+    "e": 3.03,
+    "timing": "transcribed"
+   },
+   {
+    "text": "last\u2011minute",
+    "s": 3.27,
+    "e": 3.53,
+    "timing": "transcribed"
+   },
+   {
+    "text": "curveball...",
+    "s": 3.53,
+    "e": 4.029999999999999,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 4.555375,
+    "e": 4.65,
+    "timing": "estimated"
+   },
+   {
+    "text": "it",
+    "s": 4.65,
+    "e": 4.75,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 4.75,
+    "e": 4.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 4.89,
+    "e": 5.17,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 5.17,
+    "e": 5.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gravy.",
+    "s": 5.35,
+    "e": 5.63,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "title",
+  "start": 182,
+  "frames": 130,
+  "shots": [
+   {
+    "start": 182,
+    "frames": 72,
+    "queries": [
+     "usa map animation",
+     "holiday dinner table",
+     "news studio closeup"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/usa-map-animation/34343006.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 58.3,
+    "query": "usa map animation",
+    "credit": {
+     "author": "Nicola Narracci",
+     "url": "https://www.pexels.com/video/vibrant-neon-topographic-map-animation-34343006/"
+    }
+   },
+   {
+    "start": 254,
+    "frames": 58,
+    "queries": [
+     "usa map animation",
+     "holiday dinner table",
+     "news studio closeup"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/holiday-dinner-table/5848514.mp4",
+    "in": 5.9,
+    "speed": 1.0,
+    "luma": 125.6,
+    "query": "holiday dinner table",
+    "credit": {
+     "author": "RDNE Stock project",
+     "url": "https://www.pexels.com/video/table-setting-setting-for-the-thanksgiving-dinner-5848514/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Here",
+    "s": 6.16,
+    "e": 6.39,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 6.39,
+    "e": 6.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 6.63,
+    "e": 6.83,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 6.83,
+    "e": 6.99,
+    "timing": "transcribed"
+   },
+   {
+    "text": "expect",
+    "s": 6.99,
+    "e": 7.37,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 7.37,
+    "e": 7.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 7.73,
+    "e": 7.81,
+    "timing": "transcribed"
+   },
+   {
+    "text": "United",
+    "s": 7.81,
+    "e": 8.05,
+    "timing": "transcribed"
+   },
+   {
+    "text": "States",
+    "s": 8.05,
+    "e": 8.55,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 8.55,
+    "e": 9.03,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thanksgiving.",
+    "s": 9.03,
+    "e": 9.55,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "headline",
+  "start": 312,
+  "frames": 149,
+  "shots": [
+   {
+    "start": 312,
+    "frames": 82,
+    "queries": [
+     "satellite storm map",
+     "rain on highway",
+     "windy city street"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/rain-on-highway/12604757.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 131.2,
+    "query": "rain on highway",
+    "credit": {
+     "author": "Zero51  \u2764 \ud83c\uddf5\ud83c\uddf0",
+     "url": "https://www.pexels.com/video/view-from-a-car-driving-along-a-highway-during-rain-islamabad-pakistan-12604757/"
+    }
+   },
+   {
+    "start": 394,
+    "frames": 67,
+    "queries": [
+     "satellite storm map",
+     "rain on highway",
+     "windy city street"
+    ],
+    "punch": 3,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/satellite-storm-map/40822589.mp4",
+    "in": 1.65,
+    "speed": 1.0,
+    "luma": 79.0,
+    "query": "satellite storm map",
+    "credit": {
+     "author": "Amar  Preciado",
+     "url": "https://www.pexels.com/video/editing-3d-map-on-laptop-with-geodesign-software-40822589/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Reuters",
+    "s": 10.496,
+    "e": 10.77,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reports",
+    "s": 10.77,
+    "e": 11.15,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 11.15,
+    "e": 11.33,
+    "timing": "transcribed"
+   },
+   {
+    "text": "East",
+    "s": 11.33,
+    "e": 11.59,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Coast",
+    "s": 11.59,
+    "e": 11.77,
+    "timing": "transcribed"
+   },
+   {
+    "text": "storm",
+    "s": 11.77,
+    "e": 12.17,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bringing",
+    "s": 12.17,
+    "e": 12.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rain",
+    "s": 12.45,
+    "e": 12.79,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 13.194354,
+    "e": 13.27,
+    "timing": "estimated"
+   },
+   {
+    "text": "strong",
+    "s": 13.27,
+    "e": 13.57,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "winds",
+    "s": 13.57,
+    "e": 13.89,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "on",
+    "s": 13.89,
+    "e": 14.21,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thanksgiving.",
+    "s": 14.21,
+    "e": 14.61,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "headline",
+  "start": 461,
+  "frames": 131,
+  "shots": [
+   {
+    "start": 461,
+    "frames": 72,
+    "queries": [
+     "coastal waves storm",
+     "city skyline rain",
+     "wind gust trees"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/city-skyline-rain/18075634.mp4",
+    "in": 25.9,
+    "speed": 1.0,
+    "luma": 165.0,
+    "query": "city skyline rain",
+    "credit": {
+     "author": "Luis Quintero",
+     "url": "https://www.pexels.com/video/a-city-skyline-is-seen-through-a-window-with-rain-18075634/"
+    }
+   },
+   {
+    "start": 533,
+    "frames": 59,
+    "queries": [
+     "coastal waves storm",
+     "city skyline rain",
+     "wind gust trees"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/coastal-waves-storm/34490216.mp4",
+    "in": 9.4,
+    "speed": 1.0,
+    "luma": 116.1,
+    "query": "coastal waves storm",
+    "credit": {
+     "author": "AP Vibes",
+     "url": "https://www.pexels.com/video/dramatic-storm-waves-crashing-on-coastal-tower-34490216/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 15.469,
+    "e": 15.55,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Weather",
+    "s": 15.55,
+    "e": 15.71,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Channel",
+    "s": 15.71,
+    "e": 16.009999999999998,
+    "timing": "transcribed"
+   },
+   {
+    "text": "flags",
+    "s": 16.009999999999998,
+    "e": 16.39,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 16.39,
+    "e": 16.59,
+    "timing": "transcribed"
+   },
+   {
+    "text": "major",
+    "s": 16.59,
+    "e": 16.85,
+    "timing": "transcribed"
+   },
+   {
+    "text": "storm",
+    "s": 16.85,
+    "e": 17.27,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 17.27,
+    "e": 17.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 17.45,
+    "e": 17.55,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Northeast",
+    "s": 17.55,
+    "e": 17.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 18.405292,
+    "e": 18.53,
+    "timing": "estimated"
+   },
+   {
+    "text": "mid\u2011Atlantic.",
+    "s": 18.67,
+    "e": 18.99,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "headline",
+  "start": 592,
+  "frames": 214,
+  "shots": [
+   {
+    "start": 592,
+    "frames": 118,
+    "queries": [
+     "storm surge coast",
+     "flooded street at night",
+     "rain hitting window"
+    ],
+    "punch": 49,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/flooded-street-at-night/39347109.mp4",
+    "in": 1.9,
+    "speed": 1.0,
+    "luma": 76.6,
+    "query": "flooded street at night",
+    "credit": {
+     "author": "Th2city Santana",
+     "url": "https://www.pexels.com/video/city-streets-flooded-during-heavy-night-rain-39347109/"
+    }
+   },
+   {
+    "start": 710,
+    "frames": 96,
+    "queries": [
+     "storm surge coast",
+     "flooded street at night",
+     "rain hitting window"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/flooded-street-at-night/9481659.mp4",
+    "in": 0.9,
+    "speed": 1.0,
+    "luma": 60.9,
+    "query": "flooded street at night",
+    "credit": {
+     "author": "Lone  Pictures",
+     "url": "https://www.pexels.com/video/cars-drive-through-a-flooded-street-at-night-9481659/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Yale",
+    "s": 19.842,
+    "e": 19.842271,
+    "timing": "estimated"
+   },
+   {
+    "text": "Climate",
+    "s": 19.842271,
+    "e": 20.37,
+    "timing": "estimated"
+   },
+   {
+    "text": "Connections",
+    "s": 20.37,
+    "e": 20.91,
+    "timing": "transcribed"
+   },
+   {
+    "text": "calls",
+    "s": 20.91,
+    "e": 21.09,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 21.09,
+    "e": 21.27,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 21.27,
+    "e": 21.39,
+    "timing": "transcribed"
+   },
+   {
+    "text": "nor\u2019easter,",
+    "s": 21.39,
+    "e": 22.32,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "with",
+    "s": 22.320292,
+    "e": 22.43,
+    "timing": "estimated"
+   },
+   {
+    "text": "shrieking",
+    "s": 22.43,
+    "e": 22.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "winds,",
+    "s": 22.87,
+    "e": 23.29,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pounding",
+    "s": 23.673875,
+    "e": 23.91,
+    "timing": "estimated"
+   },
+   {
+    "text": "rain,",
+    "s": 23.91,
+    "e": 24.29,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 24.736167,
+    "e": 24.83,
+    "timing": "estimated"
+   },
+   {
+    "text": "water",
+    "s": 24.83,
+    "e": 25.13,
+    "timing": "transcribed"
+   },
+   {
+    "text": "levels",
+    "s": 25.13,
+    "e": 25.43,
+    "timing": "transcribed"
+   },
+   {
+    "text": "near",
+    "s": 25.43,
+    "e": 25.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "records.",
+    "s": 25.63,
+    "e": 26.05,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "headline",
+  "start": 806,
+  "frames": 212,
+  "shots": [
+   {
+    "start": 806,
+    "frames": 117,
+    "queries": [
+     "Boston skyline rain",
+     "radar weather map",
+     "commuters umbrellas"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/boston-skyline-rain/31286546.mp4",
+    "in": 1.9,
+    "speed": 1.0,
+    "luma": 139.3,
+    "query": "Boston skyline rain",
+    "credit": {
+     "author": "Teju",
+     "url": "https://www.pexels.com/video/scenic-view-of-boston-skyline-across-river-31286546/"
+    }
+   },
+   {
+    "start": 923,
+    "frames": 95,
+    "queries": [
+     "Boston skyline rain",
+     "radar weather map",
+     "commuters umbrellas"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/commuters-umbrellas/28441978.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 107.2,
+    "query": "commuters umbrellas",
+    "credit": {
+     "author": "iddea photo",
+     "url": "https://www.pexels.com/video/a-woman-holding-an-umbrella-in-front-of-a-building-28441978/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "WCVB",
+    "s": 26.974,
+    "e": 27.77,
+    "timing": "transcribed"
+   },
+   {
+    "text": "maps",
+    "s": 28.145375,
+    "e": 28.31,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 28.31,
+    "e": 28.49,
+    "timing": "transcribed"
+   },
+   {
+    "text": "timeline",
+    "s": 28.49,
+    "e": 28.75,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 28.75,
+    "e": 29.05,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cold,",
+    "s": 29.05,
+    "e": 29.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "windy",
+    "s": 29.745208,
+    "e": 30.11,
+    "timing": "estimated"
+   },
+   {
+    "text": "rain",
+    "s": 30.11,
+    "e": 30.31,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 30.31,
+    "e": 30.57,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Massachusetts...",
+    "s": 30.57,
+    "e": 31.13,
+    "timing": "transcribed"
+   },
+   {
+    "text": "timing",
+    "s": 31.962479,
+    "e": 32.27,
+    "timing": "estimated"
+   },
+   {
+    "text": "varies",
+    "s": 32.27,
+    "e": 32.49,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 32.49,
+    "e": 32.71,
+    "timing": "transcribed"
+   },
+   {
+    "text": "location.",
+    "s": 32.71,
+    "e": 33.13,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "headline",
+  "start": 1018,
+  "frames": 255,
+  "shots": [
+   {
+    "start": 1018,
+    "frames": 140,
+    "queries": [
+     "airport departures board delays",
+     "traffic jam rain",
+     "family at gas station umbrellas"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/airport-departures-board-delays/39290127.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 136.4,
+    "query": "airport departures board delays",
+    "credit": {
+     "author": "Emrul Kausar Emon",
+     "url": "https://www.pexels.com/video/bangkok-airport-passengers-at-departure-board-39290127/"
+    }
+   },
+   {
+    "start": 1158,
+    "frames": 115,
+    "queries": [
+     "airport departures board delays",
+     "traffic jam rain",
+     "family at gas station umbrellas"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/traffic-jam-rain/30872622.mp4",
+    "in": 4.4,
+    "speed": 1.0,
+    "luma": 88.6,
+    "query": "traffic jam rain",
+    "credit": {
+     "author": "Hafize  Balc\u0131",
+     "url": "https://www.pexels.com/video/traffic-jam-in-rainy-city-street-view-30872622/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "And",
+    "s": 34.022,
+    "e": 34.11,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 34.11,
+    "e": 34.21,
+    "timing": "transcribed"
+   },
+   {
+    "text": "turn...",
+    "s": 34.21,
+    "e": 34.51,
+    "timing": "transcribed"
+   },
+   {
+    "text": "VPM",
+    "s": 35.231271,
+    "e": 35.71,
+    "timing": "estimated"
+   },
+   {
+    "text": "says",
+    "s": 35.71,
+    "e": 36.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "AAA",
+    "s": 36.01,
+    "e": 36.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "expects",
+    "s": 36.791583,
+    "e": 37.05,
+    "timing": "estimated"
+   },
+   {
+    "text": "slightly",
+    "s": 37.05,
+    "e": 37.41,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fewer",
+    "s": 37.41,
+    "e": 37.83,
+    "timing": "transcribed"
+   },
+   {
+    "text": "travelers",
+    "s": 37.83,
+    "e": 38.17,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 38.17,
+    "e": 38.43,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year",
+    "s": 38.43,
+    "e": 38.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "because",
+    "s": 38.63,
+    "e": 38.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 38.89,
+    "e": 39.07,
+    "timing": "transcribed"
+   },
+   {
+    "text": "costs\u2014yet",
+    "s": 40.307271,
+    "e": 40.43,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 40.43,
+    "e": 40.59,
+    "timing": "transcribed"
+   },
+   {
+    "text": "weather",
+    "s": 40.59,
+    "e": 40.79,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 40.79,
+    "e": 41.03,
+    "timing": "transcribed"
+   },
+   {
+    "text": "still",
+    "s": 41.03,
+    "e": 41.37,
+    "timing": "transcribed"
+   },
+   {
+    "text": "snarl",
+    "s": 41.37,
+    "e": 41.67,
+    "timing": "transcribed"
+   },
+   {
+    "text": "trips.",
+    "s": 41.67,
+    "e": 42.01,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "end",
+  "start": 1273,
+  "frames": 210,
+  "shots": [
+   {
+    "start": 1273,
+    "frames": 116,
+    "queries": [
+     "driving in rain pov",
+     "airplane taxiing in rain",
+     "family at home planning"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/driving-in-rain-pov/40408737.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 138.5,
+    "query": "driving in rain pov",
+    "credit": {
+     "author": "ALKHATTAB AlRASHDI",
+     "url": "https://www.pexels.com/video/driving-through-lush-green-forest-in-rain-40408737/"
+    }
+   },
+   {
+    "start": 1389,
+    "frames": 94,
+    "queries": [
+     "driving in rain pov",
+     "airplane taxiing in rain",
+     "family at home planning"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/airport-crowd/29576548.mp4",
+    "speed": 1.0,
+    "query": "airport crowd",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/crowd-of-travelers-lining-up-at-busy-airport-terminal-29576548/"
+    },
+    "luma": 130.5,
+    "in": 8.95,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Are",
+    "s": 42.523,
+    "e": 42.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 42.63,
+    "e": 42.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "changing",
+    "s": 42.89,
+    "e": 43.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "plans",
+    "s": 43.35,
+    "e": 43.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 44.391458,
+    "e": 44.49,
+    "timing": "estimated"
+   },
+   {
+    "text": "braving",
+    "s": 44.49,
+    "e": 44.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 44.89,
+    "e": 45.05,
+    "timing": "transcribed"
+   },
+   {
+    "text": "roads",
+    "s": 45.05,
+    "e": 45.31,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 45.31,
+    "e": 45.47,
+    "timing": "transcribed"
+   },
+   {
+    "text": "runways?",
+    "s": 45.47,
+    "e": 45.85,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tell",
+    "s": 46.430813,
+    "e": 46.57,
+    "timing": "estimated"
+   },
+   {
+    "text": "me",
+    "s": 46.57,
+    "e": 46.71,
+    "timing": "transcribed"
+   },
+   {
+    "text": "below.",
+    "s": 46.71,
+    "e": 46.97,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1349 @@
+{
+  "run_id": "20261126-192254-ef8e",
+  "started": "2026-11-26T19:22:54",
+  "status": "planned",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 189,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.47,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "A coastal storm postponed the 100th Macy\u2019s Thanksgiving Day Parade, leaving about 240 Hawai\u02bbi student musicians waiting longer and their return flights unsettled.",
+      "threshold": "plain retell + clear hook + resolved ending + a number with scale",
+      "severity": "block",
+      "detail": "The script gives concrete details about the storm forecast and the practical consequences for the delegation, beyond a generic postponement notice."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    }
+  ],
+  "notes": [
+    "showrunner risk: All selected headlines come from TODAY; attribute the first-ever claim to its reporting.",
+    "showrunner risk: The headlines do not give a new parade date or establish the band\u2019s travel plans, costs, or individual reactions.",
+    "showrunner risk: Label archival or illustrative footage so it isn\u2019t mistaken for footage of this year\u2019s parade or the Hawai\u2018i band."
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "today show",
+    "archetype": "breaking_news",
+    "angle": "Tell the Macy\u2019s Thanksgiving Day Parade postponement from the Hawai\u2018i All-State Marching Band\u2019s side: viewers are waiting to watch, but the students are waiting to perform.",
+    "audience_value": "Understand why the parade was rescheduled and what the delay means for performers, not just viewers.",
+    "emotion": "empathy",
+    "why_now": "TODAY reports that inclement weather forced the parade\u2019s first-ever postponement and is hearing from both the Hawai\u2018i All-State Marching Band and a parade producer.",
+    "headline_ids": [
+      61,
+      63,
+      66,
+      67
+    ],
+    "suitability": 8,
+    "risks": [
+      "All selected headlines come from TODAY; attribute the first-ever claim to its reporting.",
+      "The headlines do not give a new parade date or establish the band\u2019s travel plans, costs, or individual reactions.",
+      "Label archival or illustrative footage so it isn\u2019t mistaken for footage of this year\u2019s parade or the Hawai\u2018i band."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 61,
+      "title": "Macy\u2019s Thanksgiving Day Parade Postponed for First Time Ever - TODAY.com",
+      "source": "TODAY.com",
+      "date": "Thu, 26 Nov 2026 12:32:22 GMT",
+      "topic": "today show"
+    },
+    {
+      "id": 63,
+      "title": "Macy\u2019s Thanksgiving Day Parade Is Rescheduled Due to Inclement Weather - TODAY.com",
+      "source": "TODAY.com",
+      "date": "Wed, 25 Nov 2026 20:53:31 GMT",
+      "topic": "today show"
+    },
+    {
+      "id": 66,
+      "title": "Hawai\u2019i All-State Marching Band on Macy\u2019s Parade Postponement - TODAY.com",
+      "source": "TODAY.com",
+      "date": "Thu, 26 Nov 2026 12:42:24 GMT",
+      "topic": "today show"
+    },
+    {
+      "id": 67,
+      "title": "Macy\u2019s Parade Producer Talks Unprecedented Postponement - TODAY.com",
+      "source": "TODAY.com",
+      "date": "Thu, 26 Nov 2026 12:32:22 GMT",
+      "topic": "today show"
+    }
+  ],
+  "host": {
+    "name": "Maya Chen",
+    "role": "News & explainers",
+    "voice_persona": "warm",
+    "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+    "voice_id": "marin",
+    "channel": "Signal & Story"
+  },
+  "playbook": {
+    "archetype": "breaking_news",
+    "version": 1,
+    "slot": "champion"
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: today show\nAngle: Tell the Macy\u2019s Thanksgiving Day Parade postponement from the Hawai\u2018i All-State Marching Band\u2019s side: viewers are waiting to watch, but the students are waiting to perform.\nWhy it matters: Understand why the parade was rescheduled and what the delay means for performers, not just viewers.\nRecent coverage:\n- Macy\u2019s Thanksgiving Day Parade Postponed for First Time Ever - TODAY.com (TODAY.com)\n- Macy\u2019s Thanksgiving Day Parade Is Rescheduled Due to Inclement Weather - TODAY.com (TODAY.com)\n- Hawai\u2019i All-State Marching Band on Macy\u2019s Parade Postponement - TODAY.com (TODAY.com)\n- Macy\u2019s Parade Producer Talks Unprecedented Postponement - TODAY.com (TODAY.com)\n",
+    "answer": "### Story desk\n## Research note: From Hawai\u02bbi\u2019s side of the parade delay\n\n**As of Thursday, November 26, 2026**\n\n### What happened\nThe 100th Macy\u2019s Thanksgiving Day Parade was scheduled for **Thursday, November 26, in New York City**. On **Wednesday, November 25**, Macy\u2019s and city officials postponed it until **Saturday, November 28, at 8:30 a.m. ET**. They cited safety concerns amid forecasts of severe weather, including heavy rain and potentially damaging winds. Organizers described the move as unprecedented; the parade was postponed, not canceled. ([apnews.com](https://apnews.com/article/cdc870899c8dc2d32a0ac3d86119b3ba?utm_source=openai))\n\n### The Hawai\u02bbi performers\nThe **N\u0101 Koa Ali\u02bbi Hawai\u02bbi All-State Marching Band** is traveling with student musicians from across Hawai\u02bbi, alongside hula dancers from **H\u0101lau N\u0101 Maka O Pu\u02bbuwai Aloha**. The band planned to perform **\u201cMele Kalikimaka\u201d and \u201cHawai\u02bbi Aloha.\u201d** Aloha State Daily reported 240 student musicians and about 100 dancers; the nonprofit\u2019s site lists 241 student musicians and 98 dancers, so the exact headcount varies by source. ([alohastatedaily.com](https://alohastatedaily.com/2026/11/25/show-will-go-on-for-hawaii-students-at-macys-thanksgiving-day-parade/?utm_source=openai))\n\n### What the delay means to them\nFor viewers, the change means waiting two more days to watch. For the Hawai\u02bbi delegation, it means trying to keep a large group housed, fed, transported and able to perform\u2014and sorting out return travel during a busy holiday period. **AlohaMusic, the nonprofit that organizes the band, said it had secured lodging, transportation and meals for students for several days.** It estimated the postponement would add **more than $700,000** in costs. Return flights were still being arranged, with limited availability potentially requiring an even longer stay. More than 200 friends and family members traveling separately were not covered by the group\u2019s extension arrangements and were being asked to make their own plans. ([hawaiinewsnow.com](https://www.hawaiinewsnow.com/2026/11/26/hawaii-performers-scramble-after-macys-thanksgiving-day-parade-postponement/?outputType=amp&utm_source=openai))\n\nArtistic director **Ricket Badua** told Hawai\u02bbi News Now that the organization\u2019s priority was getting the students to perform. The band\u2019s preparations had taken about a year, according to the same report. ([hawaiinewsnow.com](https://www.hawaiinewsnow.com/2026/11/26/hawaii-performers-scramble-after-macys-thanksgiving-day-parade-postponement/?outputType=amp&utm_source=openai))\n\n### Timeline\n- **Wednesday, Nov. 25:** Macy\u2019s announces the postponement; the band and its organizers begin working on extended-stay and travel arrangements. ([abcnews.com](https://abcnews.com/US/macys-thanksgiving-day-parade-postponed-sources/story?id=138452401&source=newscura&utm_source=openai))\n- **Thursday, Nov. 26:** Original parade day; no parade is scheduled.\n- **Saturday, Nov. 28, 8:30 a.m. ET:** Rescheduled start time announced by Macy\u2019s. Whether every planned performer can take part was not yet confirmed in the reporting reviewed; Macy\u2019s said operational details were still being worked out. ([yahoo.com](https://www.yahoo.com/news/us/live/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-severe-weather--follow-live-updates-214611617.html?utm_source=openai))\n\n**Story focus:** The contrast in the angle is supported by the reporting: viewers face a changed broadcast date; the students face extra days away from home, unsettled travel and substantial added costs while trying to preserve a year-in-the-making performance. Avoid implying that the band\u2019s Saturday participation or all travel arrangements are guaranteed.\n\n### Numbers desk\n## Research note: **The performers are still waiting**\n\n**As of Thursday, November 26, 2026:** Macy\u2019s moved its 100th Thanksgiving Day Parade from **Thursday, Nov. 26, to Saturday, Nov. 28, at 8:30 a.m.** That is a **two-day, roughly 48-hour delay**\u2014not a cancellation. The decision was announced Nov. 25, the day before the scheduled parade. ([abcnews.com](https://abcnews.com/US/macys-thanksgiving-day-parade-postponed-sources/story?id=138452401&source=newscura))\n\n- **Why it moved:** On Nov. 25, New York City said the forecast included **40\u201345 mph gusts by daybreak**, increasing later; the city warned of possible **60\u201365 mph gusts** in the afternoon and evening. That matters for a parade whose large balloons have wind limits: reports put the limits at about **23 mph sustained wind or 34\u201335 mph gusts**. In plain terms, the daybreak gust forecast alone was already above the balloon gust limit. Officials cited safety for participants and spectators. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n\n- **Who is waiting to perform:** The Hawai\u02bbi delegation, N\u0101 Koa Ali\u02bbi Hawai\u02bbi All-State Marching Band, includes **240 student musicians** and **about 100 hula dancers**\u2014roughly **340 young performers**. The band is set to play \u201cMele Kalikimaka\u201d and \u201cHawai\u02bbi Aloha\u201d along a **2.5-mile route**. Aloha State Daily reported that **192 of the students attend 17 public schools**; the band\u2019s own site lists 240 musicians. ([alohastatedaily.com](https://alohastatedaily.com/2026/11/25/show-will-go-on-for-hawaii-students-at-macys-thanksgiving-day-parade/))\n\n- **The delay\u2019s price tag:** In a statement posted **Nov. 25 at 8:10 p.m. EST**, AlohaMusic, the band\u2019s organizer, estimated the change would cost **more than $700,000**. It said it had secured hotels, coaches and meals \u201cfor the next several days,\u201d but was still arranging return travel; limited holiday flight availability could force a longer stay. As a rough scale comparison\u2014not a quoted per-person bill\u2014that estimate is **more than $2,000 per performer** if divided evenly among the 340 students and dancers. The organization did **not** publish a final cost breakdown. ([nakoaalii.alohamusic.org](https://nakoaalii.alohamusic.org/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaeFSlg-2C6A25mj9q7is-chTDvgzcG9mR_7l7jMG5zE19qGtVu0963475dOlg_aem_4r9BWSedIU-u2owxHgLNOg&utm_content=link_in_bio&utm_medium=social&utm_source=ig))\n\n- **Families are affected too:** AlohaMusic said **more than 200 friends and family members** were traveling on a separate tour and that it could not extend their arrangements through its official travel partner. That is **in addition to** the student-and-dancer delegation. ([nakoaalii.alohamusic.org](https://nakoaalii.alohamusic.org/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaeFSlg-2C6A25mj9q7is-chTDvgzcG9mR_7l7jMG5zE19qGtVu0963475dOlg_aem_4r9BWSedIU-u2owxHgLNOg&utm_content=link_in_bio&utm_medium=social&utm_source=ig))\n\n- **The wait after a year of preparation:** Hawai\u02bbi News Now reported Nov. 25 that hula leader Mandi Scott said her group had **seven flights** bringing performers to New York and that students had spent **an entire year** preparing. She described the immediate reaction as uncertainty about what would happen next. ([hawaiinewsnow.com](https://www.hawaiinewsnow.com/2026/11/26/hawaii-performers-scramble-after-macys-thanksgiving-day-parade-postponement/?outputType=amp))\n\n- **The record, carefully stated:** AP reported Nov. 25 that this is the **first postponement** in the parade\u2019s history. The parade was canceled during **three World War II years\u20141942, 1943 and 1944**\u2014and weather grounded the balloons in **1971**, but the parade itself continued that year. So this is a first for postponing the event, not the first time weather kept balloons from flying. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n**Unknown at publication:** AlohaMusic had not confirmed the final return itinerary or whether limited flights would require a stay beyond the \u201cnext several days.\u201d The final expense total was also not yet known. **Story framing:** For viewers, the parade is a broadcast moved by two days; for these students, it is a year-prepared performance, with lodging, transport and meals still being worked out so they can take the field. ([nakoaalii.alohamusic.org](https://nakoaalii.alohamusic.org/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaeFSlg-2C6A25mj9q7is-chTDvgzcG9mR_7l7jMG5zE19qGtVu0963475dOlg_aem_4r9BWSedIU-u2owxHgLNOg&utm_content=link_in_bio&utm_medium=social&utm_source=ig))\n\n### People desk\n## Research note \u2014 the performers are still waiting to march\n\n**As of Thursday, Nov. 26, 2026:** Macy\u2019s moved its 100th Thanksgiving Day Parade to **Saturday, Nov. 28, at 8:30 a.m. ET**. New York City cited a coastal storm forecast to bring high winds, heavy rain and flooding; officials said safety came first. The change also avoids sending giant balloons into dangerous wind conditions. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n\n**The Hawai\u02bbi case:** N\u0101 Koa Ali\u02bbi Hawai\u02bbi All-State Marching Band traveled from across the islands for the performance. Aloha Music, which organizes the group, said it had secured students\u2019 hotel, coach and meal arrangements for the next several days, but was still working on return flights; limited holiday-week availability could mean a longer stay. The organization estimates the change will cost **more than $700,000**. That is an organizational estimate\u2014not a stated per-family bill. More than 200 friends and family members on a separate tour have to make their own extension arrangements. ([nakoaalii.alohamusic.org](https://nakoaalii.alohamusic.org/))\n\n**A named voice:** Ricket Badua, Aloha Music\u2019s artistic director, said the priority was to get the students to perform: \u201cWe want to finish the job. We want to ku\u2019e and perform.\u201d H\u0101lau kumu Mandi Scott said students had prepared for a year and were worried when they heard the news. ([hawaiinewsnow.com](https://www.hawaiinewsnow.com/2026/11/26/hawaii-performers-scramble-after-macys-thanksgiving-day-parade-postponement/?outputType=amp))\n\n**What changes for viewers:** Thursday-morning viewers get a **rerun of the 2025 parade** on NBC; the live 2026 parade is scheduled for Saturday on NBC and Peacock. Would-be spectators in New York face a changed date, and the city advised people to allow extra travel time and avoid travel Thursday afternoon and evening if possible. Whether any individual viewer\u2019s hotel, ticket or travel costs are refundable is **not established in the sources reviewed**. ([nbcnewyork.com](https://www.nbcnewyork.com/news/local/how-to-watch-rescheduled-macys-thanksgiving-day-parade/6576529/))\n\n**Documentary angle:** Cut between a viewer expecting a Thanksgiving-morning tradition and Hawai\u02bbi students who have already made the long journey and are waiting for their one chance to perform. Keep the distinction clear: the parade\u2019s delay was a safety decision; its extra logistical and financial burden falls concretely on participants and families too.\n\n### Counter desk\n## Research note \u2014 The parade moved; the students\u2019 wait got longer\n\n**Angle:** For viewers, the change means a different morning. For N\u0101 Koa Ali\u02bbi Hawai\u02bbi All-State Marching Band, it means trying to keep a large, island-wide student delegation in New York long enough to perform.\n\n- **Why organizers moved it:** Macy\u2019s, New York City and NBC shifted the 100th parade from **Thursday, Nov. 26, to Saturday, Nov. 28, at 8:30 a.m. ET**, citing safety. Forecasts called for heavy rain and damaging gusts; the reported forecast exceeded the city\u2019s balloon limits of 23-mph sustained winds or 34-mph gusts. This was not just a balloon-flight decision: the storm also raised concerns for performers and spectators. ([yahoo.com](https://www.yahoo.com/news/us/live/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-severe-weather--follow-live-updates-214611617.html?utm_source=openai))\n\n- **The useful counterpoint:** Bad weather has not always stopped the whole parade. In 1971, balloons were grounded but the procession went on. That is evidence that \u201cballoons grounded\u201d and \u201cparade postponed\u201d are different calls\u2014not proof that continuing this year would have been safe, given the broader storm forecast. Forecasts also evolved: an earlier report said rain might hold off until after the parade, while later forecasts raised stronger wind and rain concerns. That looks like changing conditions, not clear expert disagreement. ([apnews.com](https://apnews.com/article/c26a27fd648f766252b54724d8a897a3?utm_source=openai))\n\n- **What the delay means for Hawai\u02bbi:** The delegation includes **240 student musicians and nearly 100 hula dancers**. AlohaMusic, which organizes the band, estimates the date change will cost **more than $700,000** and says it has secured rooms, buses and meals for the extended stay. But limited Thanksgiving flight availability could stretch the stay further. More than 200 family members traveling separately must make their own arrangements. ([alohastatedaily.com](https://alohastatedaily.com/2026/11/25/show-will-go-on-for-hawaii-students-at-macys-thanksgiving-day-parade/?utm_source=openai))\n\n- **The emotional center:** H\u0101lau kumu Mandi Scott told Hawaii News Now students were asking what would happen after the postponement; she said they had prepared for a year. Artistic director Ricket Badua said the group\u2019s priority was to \u201cfinish the job\u201d and perform. Those comments give the story its contrast: the audience\u2019s disrupted tradition versus students\u2019 once-in-a-lifetime performance, now still contingent on logistics. ([hawaiinewsnow.com](https://www.hawaiinewsnow.com/2026/11/26/hawaii-performers-scramble-after-macys-thanksgiving-day-parade-postponement/?outputType=amp&utm_source=openai))\n\n- **Surprising consequence / what\u2019s unresolved:** The delay turns a weather decision into a fundraising and travel problem. Macy\u2019s executive producer said organizers were in contact with participants, but did not confirm whether every act could still perform Saturday; when asked about covering performers\u2019 extra costs, he did not give a commitment. **Unknown:** whether the Hawai\u02bbi group\u2019s final travel costs will exceed its estimate, whether all separately traveling families can stay, and whether every scheduled act will make Saturday\u2019s parade. As of Nov. 26, Saturday\u2019s performance was still in the future. ([yahoo.com](https://www.yahoo.com/news/us/live/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-severe-weather--follow-live-updates-214611617.html?utm_source=openai))\n\n**Documentary framing:** \u201cThe balloons can be grounded and the show can sometimes go on. This time, officials moved the whole parade\u2014and Hawai\u02bbi\u2019s students are spending the extra days trying to make sure they can still take the stage.\u201d",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "## Research note: From Hawai\u02bbi\u2019s side of the parade delay\n\n**As of Thursday, November 26, 2026**\n\n### What happened\nThe 100th Macy\u2019s Thanksgiving Day Parade was scheduled for **Thursday, November 26, in New York City**. On **Wednesday, November 25**, Macy\u2019s and city officials postponed it until **Saturday, November 28, at 8:30 a.m. ET**. They cited safety concerns amid forecasts of severe weather, including heavy rain and potentially damaging winds. Organizers described the move as unprecedented; the parade was postponed, not canceled. ([apnews.com](https://apnews.com/article/cdc870899c8dc2d32a0ac3d86119b3ba?utm_source=openai))\n\n### The Hawai\u02bbi performers\nThe **N\u0101 Koa Ali\u02bbi Hawai\u02bbi All-State Marching Band** is traveling with student musicians from across Hawai\u02bbi, alongside hula dancers from **H\u0101lau N\u0101 Maka O Pu\u02bbuwai Aloha**. The band planned to perform **\u201cMele Kalikimaka\u201d and \u201cHawai\u02bbi Aloha.\u201d** Aloha State Daily reported 240 student musicians and about 100 dancers; the nonprofit\u2019s site lists 241 student musicians and 98 dancers, so the exact headcount varies by source. ([alohastatedaily.com](https://alohastatedaily.com/2026/11/25/show-will-go-on-for-hawaii-students-at-macys-thanksgiving-day-parade/?utm_source=openai))\n\n### What the delay means to them\nFor viewers, the change means waiting two more days to watch. For the Hawai\u02bbi delegation, it means trying to keep a large group housed, fed, transported and able to perform\u2014and sorting out return travel during a busy holiday period. **AlohaMusic, the nonprofit that organizes the band, said it had secured lodging, transportation and meals for students for several days.** It estimated the postponement would add **more than $700,000** in costs. Return flights were still being arranged, with limited availability potentially requiring an even longer stay. More than 200 friends and family members traveling separately were not covered by the group\u2019s extension arrangements and were being asked to make their own plans. ([hawaiinewsnow.com](https://www.hawaiinewsnow.com/2026/11/26/hawaii-performers-scramble-after-macys-thanksgiving-day-parade-postponement/?outputType=amp&utm_source=openai))\n\nArtistic director **Ricket Badua** told Hawai\u02bbi News Now that the organization\u2019s priority was getting the students to perform. The band\u2019s preparations had taken about a year, according to the same report. ([hawaiinewsnow.com](https://www.hawaiinewsnow.com/2026/11/26/hawaii-performers-scramble-after-macys-thanksgiving-day-parade-postponement/?outputType=amp&utm_source=openai))\n\n### Timeline\n- **Wednesday, Nov. 25:** Macy\u2019s announces the postponement; the band and its organizers begin working on extended-stay and travel arrangements. ([abcnews.com](https://abcnews.com/US/macys-thanksgiving-day-parade-postponed-sources/story?id=138452401&source=newscura&utm_source=openai))\n- **Thursday, Nov. 26:** Original parade day; no parade is scheduled.\n- **Saturday, Nov. 28, 8:30 a.m. ET:** Rescheduled start time announced by Macy\u2019s. Whether every planned performer can take part was not yet confirmed in the reporting reviewed; Macy\u2019s said operational details were still being worked out. ([yahoo.com](https://www.yahoo.com/news/us/live/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-severe-weather--follow-live-updates-214611617.html?utm_source=openai))\n\n**Story focus:** The contrast in the angle is supported by the reporting: viewers face a changed broadcast date; the students face extra days away from home, unsettled travel and substantial added costs while trying to preserve a year-in-the-making performance. Avoid implying that the band\u2019s Saturday participation or all travel arrangements are guaranteed.",
+        "sources": [
+          {
+            "title": "Bad weather postpones Macy's Thanksgiving Day Parade for first time ever",
+            "url": "https://apnews.com/article/cdc870899c8dc2d32a0ac3d86119b3ba"
+          },
+          {
+            "title": "Show will go on for Hawai\u02bbi students in postponed Macy\u2019s Thanksgiving\u2026 | Aloha State Daily",
+            "url": "https://alohastatedaily.com/2026/11/25/show-will-go-on-for-hawaii-students-at-macys-thanksgiving-day-parade/"
+          },
+          {
+            "title": "Macy\u2019s Thanksgiving Day Parade delay leaves Hawaii performers scrambling | Hawaii News Now",
+            "url": "https://www.hawaiinewsnow.com/2026/11/26/hawaii-performers-scramble-after-macys-thanksgiving-day-parade-postponement/?outputType=amp"
+          },
+          {
+            "title": "Macy's Thanksgiving Day parade postponed due to weather for 1st time in 100-year history - ABC News",
+            "url": "https://abcnews.com/US/macys-thanksgiving-day-parade-postponed-sources/story?id=138452401&source=newscura"
+          },
+          {
+            "title": "Macy's Thanksgiving Day Parade postponed until Saturday; Mamdani, producers emphasize safety ahead of potentially severe weather \u2014 follow live updates",
+            "url": "https://www.yahoo.com/news/us/live/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-severe-weather--follow-live-updates-214611617.html"
+          }
+        ]
+      },
+      {
+        "desk": "numbers",
+        "answer": "## Research note: **The performers are still waiting**\n\n**As of Thursday, November 26, 2026:** Macy\u2019s moved its 100th Thanksgiving Day Parade from **Thursday, Nov. 26, to Saturday, Nov. 28, at 8:30 a.m.** That is a **two-day, roughly 48-hour delay**\u2014not a cancellation. The decision was announced Nov. 25, the day before the scheduled parade. ([abcnews.com](https://abcnews.com/US/macys-thanksgiving-day-parade-postponed-sources/story?id=138452401&source=newscura))\n\n- **Why it moved:** On Nov. 25, New York City said the forecast included **40\u201345 mph gusts by daybreak**, increasing later; the city warned of possible **60\u201365 mph gusts** in the afternoon and evening. That matters for a parade whose large balloons have wind limits: reports put the limits at about **23 mph sustained wind or 34\u201335 mph gusts**. In plain terms, the daybreak gust forecast alone was already above the balloon gust limit. Officials cited safety for participants and spectators. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n\n- **Who is waiting to perform:** The Hawai\u02bbi delegation, N\u0101 Koa Ali\u02bbi Hawai\u02bbi All-State Marching Band, includes **240 student musicians** and **about 100 hula dancers**\u2014roughly **340 young performers**. The band is set to play \u201cMele Kalikimaka\u201d and \u201cHawai\u02bbi Aloha\u201d along a **2.5-mile route**. Aloha State Daily reported that **192 of the students attend 17 public schools**; the band\u2019s own site lists 240 musicians. ([alohastatedaily.com](https://alohastatedaily.com/2026/11/25/show-will-go-on-for-hawaii-students-at-macys-thanksgiving-day-parade/))\n\n- **The delay\u2019s price tag:** In a statement posted **Nov. 25 at 8:10 p.m. EST**, AlohaMusic, the band\u2019s organizer, estimated the change would cost **more than $700,000**. It said it had secured hotels, coaches and meals \u201cfor the next several days,\u201d but was still arranging return travel; limited holiday flight availability could force a longer stay. As a rough scale comparison\u2014not a quoted per-person bill\u2014that estimate is **more than $2,000 per performer** if divided evenly among the 340 students and dancers. The organization did **not** publish a final cost breakdown. ([nakoaalii.alohamusic.org](https://nakoaalii.alohamusic.org/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaeFSlg-2C6A25mj9q7is-chTDvgzcG9mR_7l7jMG5zE19qGtVu0963475dOlg_aem_4r9BWSedIU-u2owxHgLNOg&utm_content=link_in_bio&utm_medium=social&utm_source=ig))\n\n- **Families are affected too:** AlohaMusic said **more than 200 friends and family members** were traveling on a separate tour and that it could not extend their arrangements through its official travel partner. That is **in addition to** the student-and-dancer delegation. ([nakoaalii.alohamusic.org](https://nakoaalii.alohamusic.org/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaeFSlg-2C6A25mj9q7is-chTDvgzcG9mR_7l7jMG5zE19qGtVu0963475dOlg_aem_4r9BWSedIU-u2owxHgLNOg&utm_content=link_in_bio&utm_medium=social&utm_source=ig))\n\n- **The wait after a year of preparation:** Hawai\u02bbi News Now reported Nov. 25 that hula leader Mandi Scott said her group had **seven flights** bringing performers to New York and that students had spent **an entire year** preparing. She described the immediate reaction as uncertainty about what would happen next. ([hawaiinewsnow.com](https://www.hawaiinewsnow.com/2026/11/26/hawaii-performers-scramble-after-macys-thanksgiving-day-parade-postponement/?outputType=amp))\n\n- **The record, carefully stated:** AP reported Nov. 25 that this is the **first postponement** in the parade\u2019s history. The parade was canceled during **three World War II years\u20141942, 1943 and 1944**\u2014and weather grounded the balloons in **1971**, but the parade itself continued that year. So this is a first for postponing the event, not the first time weather kept balloons from flying. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n**Unknown at publication:** AlohaMusic had not confirmed the final return itinerary or whether limited flights would require a stay beyond the \u201cnext several days.\u201d The final expense total was also not yet known. **Story framing:** For viewers, the parade is a broadcast moved by two days; for these students, it is a year-prepared performance, with lodging, transport and meals still being worked out so they can take the field. ([nakoaalii.alohamusic.org](https://nakoaalii.alohamusic.org/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaeFSlg-2C6A25mj9q7is-chTDvgzcG9mR_7l7jMG5zE19qGtVu0963475dOlg_aem_4r9BWSedIU-u2owxHgLNOg&utm_content=link_in_bio&utm_medium=social&utm_source=ig))",
+        "sources": [
+          {
+            "title": "Macy's Thanksgiving Day parade postponed due to weather for 1st time in 100-year history - ABC News",
+            "url": "https://abcnews.com/US/macys-thanksgiving-day-parade-postponed-sources/story?id=138452401&source=newscura"
+          },
+          {
+            "title": "Mayor Mamdani Issues Travel Advisory for Thanksgiving as Coastal Storm Approaches",
+            "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page"
+          },
+          {
+            "title": "Show will go on for Hawai\u02bbi students in postponed Macy\u2019s Thanksgiving\u2026 | Aloha State Daily",
+            "url": "https://alohastatedaily.com/2026/11/25/show-will-go-on-for-hawaii-students-at-macys-thanksgiving-day-parade/"
+          },
+          {
+            "title": "Home | 2026 Macy's Thanksgiving Day Parade",
+            "url": "https://nakoaalii.alohamusic.org/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaeFSlg-2C6A25mj9q7is-chTDvgzcG9mR_7l7jMG5zE19qGtVu0963475dOlg_aem_4r9BWSedIU-u2owxHgLNOg"
+          },
+          {
+            "title": "Macy\u2019s Thanksgiving Day Parade delay leaves Hawaii performers scrambling | Hawaii News Now",
+            "url": "https://www.hawaiinewsnow.com/2026/11/26/hawaii-performers-scramble-after-macys-thanksgiving-day-parade-postponement/?outputType=amp"
+          },
+          {
+            "title": "Macy\u2019s Thanksgiving Day parade moved to Saturday because of weather | AP News",
+            "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba"
+          }
+        ]
+      },
+      {
+        "desk": "people",
+        "answer": "## Research note \u2014 the performers are still waiting to march\n\n**As of Thursday, Nov. 26, 2026:** Macy\u2019s moved its 100th Thanksgiving Day Parade to **Saturday, Nov. 28, at 8:30 a.m. ET**. New York City cited a coastal storm forecast to bring high winds, heavy rain and flooding; officials said safety came first. The change also avoids sending giant balloons into dangerous wind conditions. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n\n**The Hawai\u02bbi case:** N\u0101 Koa Ali\u02bbi Hawai\u02bbi All-State Marching Band traveled from across the islands for the performance. Aloha Music, which organizes the group, said it had secured students\u2019 hotel, coach and meal arrangements for the next several days, but was still working on return flights; limited holiday-week availability could mean a longer stay. The organization estimates the change will cost **more than $700,000**. That is an organizational estimate\u2014not a stated per-family bill. More than 200 friends and family members on a separate tour have to make their own extension arrangements. ([nakoaalii.alohamusic.org](https://nakoaalii.alohamusic.org/))\n\n**A named voice:** Ricket Badua, Aloha Music\u2019s artistic director, said the priority was to get the students to perform: \u201cWe want to finish the job. We want to ku\u2019e and perform.\u201d H\u0101lau kumu Mandi Scott said students had prepared for a year and were worried when they heard the news. ([hawaiinewsnow.com](https://www.hawaiinewsnow.com/2026/11/26/hawaii-performers-scramble-after-macys-thanksgiving-day-parade-postponement/?outputType=amp))\n\n**What changes for viewers:** Thursday-morning viewers get a **rerun of the 2025 parade** on NBC; the live 2026 parade is scheduled for Saturday on NBC and Peacock. Would-be spectators in New York face a changed date, and the city advised people to allow extra travel time and avoid travel Thursday afternoon and evening if possible. Whether any individual viewer\u2019s hotel, ticket or travel costs are refundable is **not established in the sources reviewed**. ([nbcnewyork.com](https://www.nbcnewyork.com/news/local/how-to-watch-rescheduled-macys-thanksgiving-day-parade/6576529/))\n\n**Documentary angle:** Cut between a viewer expecting a Thanksgiving-morning tradition and Hawai\u02bbi students who have already made the long journey and are waiting for their one chance to perform. Keep the distinction clear: the parade\u2019s delay was a safety decision; its extra logistical and financial burden falls concretely on participants and families too.",
+        "sources": [
+          {
+            "title": "Mayor Mamdani Issues Travel Advisory for Thanksgiving as Coastal Storm Approaches",
+            "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page"
+          },
+          {
+            "title": "Home | 2026 Macy's Thanksgiving Day Parade",
+            "url": "https://nakoaalii.alohamusic.org/"
+          },
+          {
+            "title": "Macy\u2019s Thanksgiving Day Parade delay leaves Hawaii performers scrambling | Hawaii News Now",
+            "url": "https://www.hawaiinewsnow.com/2026/11/26/hawaii-performers-scramble-after-macys-thanksgiving-day-parade-postponement/?outputType=amp"
+          },
+          {
+            "title": "How to watch the rescheduled Macy\u2019s Thanksgiving Day Parade \u2013 NBC New York",
+            "url": "https://www.nbcnewyork.com/news/local/how-to-watch-rescheduled-macys-thanksgiving-day-parade/6576529/"
+          }
+        ]
+      },
+      {
+        "desk": "counter",
+        "answer": "## Research note \u2014 The parade moved; the students\u2019 wait got longer\n\n**Angle:** For viewers, the change means a different morning. For N\u0101 Koa Ali\u02bbi Hawai\u02bbi All-State Marching Band, it means trying to keep a large, island-wide student delegation in New York long enough to perform.\n\n- **Why organizers moved it:** Macy\u2019s, New York City and NBC shifted the 100th parade from **Thursday, Nov. 26, to Saturday, Nov. 28, at 8:30 a.m. ET**, citing safety. Forecasts called for heavy rain and damaging gusts; the reported forecast exceeded the city\u2019s balloon limits of 23-mph sustained winds or 34-mph gusts. This was not just a balloon-flight decision: the storm also raised concerns for performers and spectators. ([yahoo.com](https://www.yahoo.com/news/us/live/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-severe-weather--follow-live-updates-214611617.html?utm_source=openai))\n\n- **The useful counterpoint:** Bad weather has not always stopped the whole parade. In 1971, balloons were grounded but the procession went on. That is evidence that \u201cballoons grounded\u201d and \u201cparade postponed\u201d are different calls\u2014not proof that continuing this year would have been safe, given the broader storm forecast. Forecasts also evolved: an earlier report said rain might hold off until after the parade, while later forecasts raised stronger wind and rain concerns. That looks like changing conditions, not clear expert disagreement. ([apnews.com](https://apnews.com/article/c26a27fd648f766252b54724d8a897a3?utm_source=openai))\n\n- **What the delay means for Hawai\u02bbi:** The delegation includes **240 student musicians and nearly 100 hula dancers**. AlohaMusic, which organizes the band, estimates the date change will cost **more than $700,000** and says it has secured rooms, buses and meals for the extended stay. But limited Thanksgiving flight availability could stretch the stay further. More than 200 family members traveling separately must make their own arrangements. ([alohastatedaily.com](https://alohastatedaily.com/2026/11/25/show-will-go-on-for-hawaii-students-at-macys-thanksgiving-day-parade/?utm_source=openai))\n\n- **The emotional center:** H\u0101lau kumu Mandi Scott told Hawaii News Now students were asking what would happen after the postponement; she said they had prepared for a year. Artistic director Ricket Badua said the group\u2019s priority was to \u201cfinish the job\u201d and perform. Those comments give the story its contrast: the audience\u2019s disrupted tradition versus students\u2019 once-in-a-lifetime performance, now still contingent on logistics. ([hawaiinewsnow.com](https://www.hawaiinewsnow.com/2026/11/26/hawaii-performers-scramble-after-macys-thanksgiving-day-parade-postponement/?outputType=amp&utm_source=openai))\n\n- **Surprising consequence / what\u2019s unresolved:** The delay turns a weather decision into a fundraising and travel problem. Macy\u2019s executive producer said organizers were in contact with participants, but did not confirm whether every act could still perform Saturday; when asked about covering performers\u2019 extra costs, he did not give a commitment. **Unknown:** whether the Hawai\u02bbi group\u2019s final travel costs will exceed its estimate, whether all separately traveling families can stay, and whether every scheduled act will make Saturday\u2019s parade. As of Nov. 26, Saturday\u2019s performance was still in the future. ([yahoo.com](https://www.yahoo.com/news/us/live/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-severe-weather--follow-live-updates-214611617.html?utm_source=openai))\n\n**Documentary framing:** \u201cThe balloons can be grounded and the show can sometimes go on. This time, officials moved the whole parade\u2014and Hawai\u02bbi\u2019s students are spending the extra days trying to make sure they can still take the stage.\u201d",
+        "sources": [
+          {
+            "title": "Macy's Thanksgiving Day Parade postponed until Saturday; Mamdani, producers emphasize safety ahead of potentially severe weather \u2014 follow live updates",
+            "url": "https://www.yahoo.com/news/us/live/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-severe-weather--follow-live-updates-214611617.html"
+          },
+          {
+            "title": "Thanksgiving travel could be messy with storms coming after a week filled with airline glitches",
+            "url": "https://apnews.com/article/c26a27fd648f766252b54724d8a897a3"
+          },
+          {
+            "title": "Show will go on for Hawai\u02bbi students in postponed Macy\u2019s Thanksgiving\u2026 | Aloha State Daily",
+            "url": "https://alohastatedaily.com/2026/11/25/show-will-go-on-for-hawaii-students-at-macys-thanksgiving-day-parade/"
+          },
+          {
+            "title": "Macy\u2019s Thanksgiving Day Parade delay leaves Hawaii performers scrambling | Hawaii News Now",
+            "url": "https://www.hawaiinewsnow.com/2026/11/26/hawaii-performers-scramble-after-macys-thanksgiving-day-parade-postponement/?outputType=amp"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Bad weather postpones Macy's Thanksgiving Day Parade for first time ever",
+        "url": "https://apnews.com/article/cdc870899c8dc2d32a0ac3d86119b3ba"
+      },
+      {
+        "title": "Show will go on for Hawai\u02bbi students in postponed Macy\u2019s Thanksgiving\u2026 | Aloha State Daily",
+        "url": "https://alohastatedaily.com/2026/11/25/show-will-go-on-for-hawaii-students-at-macys-thanksgiving-day-parade/"
+      },
+      {
+        "title": "Macy\u2019s Thanksgiving Day Parade delay leaves Hawaii performers scrambling | Hawaii News Now",
+        "url": "https://www.hawaiinewsnow.com/2026/11/26/hawaii-performers-scramble-after-macys-thanksgiving-day-parade-postponement/?outputType=amp"
+      },
+      {
+        "title": "Macy's Thanksgiving Day parade postponed due to weather for 1st time in 100-year history - ABC News",
+        "url": "https://abcnews.com/US/macys-thanksgiving-day-parade-postponed-sources/story?id=138452401&source=newscura"
+      },
+      {
+        "title": "Macy's Thanksgiving Day Parade postponed until Saturday; Mamdani, producers emphasize safety ahead of potentially severe weather \u2014 follow live updates",
+        "url": "https://www.yahoo.com/news/us/live/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-severe-weather--follow-live-updates-214611617.html"
+      },
+      {
+        "title": "Mayor Mamdani Issues Travel Advisory for Thanksgiving as Coastal Storm Approaches",
+        "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page"
+      },
+      {
+        "title": "Home | 2026 Macy's Thanksgiving Day Parade",
+        "url": "https://nakoaalii.alohamusic.org/?fbclid=PAZXh0bgNhZW0CMTEAcGRvZgJzcnRjBmFwcF9pZA85MzY2MTk3NDMzOTI0NTkAAaeFSlg-2C6A25mj9q7is-chTDvgzcG9mR_7l7jMG5zE19qGtVu0963475dOlg_aem_4r9BWSedIU-u2owxHgLNOg"
+      },
+      {
+        "title": "Macy\u2019s Thanksgiving Day parade moved to Saturday because of weather | AP News",
+        "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba"
+      },
+      {
+        "title": "Home | 2026 Macy's Thanksgiving Day Parade",
+        "url": "https://nakoaalii.alohamusic.org/"
+      },
+      {
+        "title": "How to watch the rescheduled Macy\u2019s Thanksgiving Day Parade \u2013 NBC New York",
+        "url": "https://www.nbcnewyork.com/news/local/how-to-watch-rescheduled-macys-thanksgiving-day-parade/6576529/"
+      },
+      {
+        "title": "Thanksgiving travel could be messy with storms coming after a week filled with airline glitches",
+        "url": "https://apnews.com/article/c26a27fd648f766252b54724d8a897a3"
+      }
+    ],
+    "searches": [
+      "site:today.com \"Macy\u2019s Thanksgiving Day Parade Postponed for First Time Ever\"",
+      "site:today.com \"Hawai\u2019i All-State Marching Band\" parade postponement",
+      "\"Macy\u2019s Thanksgiving Day Parade Is Rescheduled Due to Inclement Weather\"",
+      "Macy's parade postponed Hawaii All-State Marching Band postponement producer",
+      "N\u0101 Koa Ali\u02bbi Hawai\u02bbi All-State Marching Band Macy's Saturday Nov 28 2026 postponement students perform",
+      "Hawaii All-State marching band Macy parade postponement Nov. 25 2026 cost logistics band director",
+      "site:hawaiipublicradio.org Macy's parade Hawaii band postponed 2026",
+      "Macy parade producer Will Coss postponement November 25 2026 Hawaii band",
+      "site:today.com Macy\u2019s Thanksgiving Day Parade Postponed for First Time Ever Hawai\u2018i All-State Marching Band postponement",
+      "\"Hawai\u2019i All-State Marching Band\" \"postponement\" parade TODAY",
+      "Macy's Thanksgiving Day Parade rescheduled due to inclement weather Hawai'i All-State Marching Band producer unprecedented postponement",
+      "site:today.com \"Hawai\u2019i All-State Marching Band on Macy\u2019s Parade Postponement\"",
+      "\"N\u0101 Koa Ali\u02bbi\" \"postponement\" expenses November 26 2026",
+      "Hawaii All-State band parade postponement additional costs hotel transportation 2026",
+      "Macy's parade postponement wind forecast 2026 sustained winds gusts NWS NYC November 26",
+      "\"Macy\u2019s Thanksgiving Day Parade Postponed for First Time Ever\" TODAY.com Nov 2026",
+      "\"Macy\u2019s Thanksgiving Day Parade Is Rescheduled Due to Inclement Weather\" TODAY.com",
+      "\"Hawai\u2019i All-State Marching Band on Macy\u2019s Parade Postponement\"",
+      "\"Macy\u2019s Parade Producer Talks Unprecedented Postponement\" TODAY",
+      "site:today.com \"Macy\u2019s Thanksgiving Day Parade Postponed for First Time Ever\"",
+      "site:today.com \"Hawai\u2019i All-State Marching Band\" \"postponement\" parade",
+      "site:today.com Macy's Parade producer unprecedented postponement weather rescheduled",
+      "Macy's Thanksgiving Day Parade postponed rescheduled Hawai'i All-State Marching Band TODAY",
+      "Hawaii All-State Band Macy's parade postponement cost $700,000 named director quote Nov 2026",
+      "N\u0101 Koa Ali\u02bbi Hawai\u02bbi All-State marching band postponement TODAY.com interview quote Thanksgiving 2026",
+      "Macy parade postponed official Will Coss quote forecast wind 70 mph Nov 2026 New York official",
+      "site:today.com/macys-parade \"Hawai\" postponement Macy's parade 2026",
+      "site:today.com \"Macy\u2019s Thanksgiving Day Parade Postponed for First Time Ever\"",
+      "site:today.com \"Hawai\u2019i All-State Marching Band\" \"postponement\" parade",
+      "\"Macy\u2019s Thanksgiving Day Parade Is Rescheduled Due to Inclement Weather\" TODAY",
+      "Macy's Parade Producer Talks Unprecedented Postponement TODAY.com",
+      "Hawaii All-State Marching Band Macy's parade postponed 2026 interview students TODAY",
+      "Hawai\u2018i All-State Marching Band Macy's parade Saturday Nov 28 postponement 2026 Hawaii band",
+      "Hawaii all state marching band NYC parade postponement costs Saturday parade 2026",
+      "Macy's parade postponed 2026 weather experts disagreement forecast decision wind rule official",
+      "TODAY.com Hawaii All-State Marching Band Macy's Parade Postponement November 2026 \"Hawai\"",
+      "\"Hawai\u2019i All-State Marching Band on Macy\u2019s Parade Postponement\" students",
+      "site:today.com/life/holidays \"Hawai\" \"Macy's\" \"postponement\"",
+      "Hawaii band Macy's parade postponed \"700,000\" band statement November 25 2026"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "The postponement affects the 100th Macy\u2019s Thanksgiving Day Parade in New York City.",
+          "figure": "100th",
+          "comparison": "",
+          "kind": "context",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/macys-thanksgiving-day-parade-postponed-sources/story?id=138452401&source=newscura",
+          "date": "2026-11-25",
+          "confidence": "reported",
+          "id": "F1"
+        },
+        {
+          "claim": "On November 25, organizers moved the parade from Thursday, November 26, to Saturday, November 28, at 8:30 a.m. ET.",
+          "figure": "8:30 a.m. ET",
+          "comparison": "Two days after the original date.",
+          "kind": "timeline",
+          "source": "ABC News",
+          "url": "https://abcnews.com/US/macys-thanksgiving-day-parade-postponed-sources/story?id=138452401&source=newscura",
+          "date": "2026-11-25",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "TODAY described the move as the first postponement in the parade\u2019s history.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "TODAY",
+          "url": "",
+          "date": "",
+          "confidence": "reported",
+          "id": "F3"
+        },
+        {
+          "claim": "New York City cited safety concerns from a forecast coastal storm with high winds, heavy rain and flooding.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "New York City Emergency Management",
+          "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page",
+          "date": "2026-11-25",
+          "confidence": "confirmed",
+          "id": "F4"
+        },
+        {
+          "claim": "The city forecast Thanksgiving Day wind gusts of 40\u201345 mph by daybreak.",
+          "figure": "40\u201345 mph",
+          "comparison": "Already above the reported 34\u201335 mph gust limit for large parade balloons.",
+          "kind": "number",
+          "source": "New York City Emergency Management",
+          "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page",
+          "date": "2026-11-25",
+          "confidence": "estimate",
+          "id": "F5"
+        },
+        {
+          "claim": "The city warned of possible Thanksgiving afternoon and evening gusts of 60\u201365 mph.",
+          "figure": "60\u201365 mph",
+          "comparison": "",
+          "kind": "number",
+          "source": "New York City Emergency Management",
+          "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page",
+          "date": "2026-11-25",
+          "confidence": "estimate",
+          "id": "F6"
+        },
+        {
+          "claim": "The parade went ahead in 1971 even though weather grounded its balloons.",
+          "figure": "1971",
+          "comparison": "",
+          "kind": "counter",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba",
+          "date": "2026-11-25",
+          "confidence": "reported",
+          "id": "F7"
+        },
+        {
+          "claim": "The parade was canceled during World War II in 1942, 1943 and 1944.",
+          "figure": "1942, 1943 and 1944",
+          "comparison": "Three wartime cancellations, not postponements.",
+          "kind": "counter",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba",
+          "date": "2026-11-25",
+          "confidence": "reported",
+          "id": "F8"
+        },
+        {
+          "claim": "N\u0101 Koa Ali\u02bbi Hawai\u02bbi All-State Marching Band brought together about 240 student musicians from across Hawai\u02bbi for the parade.",
+          "figure": "240",
+          "comparison": "",
+          "kind": "human",
+          "source": "Aloha State Daily",
+          "url": "https://alohastatedaily.com/2026/11/25/show-will-go-on-for-hawaii-students-at-macys-thanksgiving-day-parade/",
+          "date": "2026-11-25",
+          "confidence": "reported",
+          "id": "F9"
+        },
+        {
+          "claim": "About 100 hula dancers from H\u0101lau N\u0101 Maka O Pu\u02bbuwai Aloha were part of the Hawai\u02bbi delegation.",
+          "figure": "about 100",
+          "comparison": "Roughly 340 performers together with the student musicians.",
+          "kind": "number",
+          "source": "Aloha State Daily",
+          "url": "https://alohastatedaily.com/2026/11/25/show-will-go-on-for-hawaii-students-at-macys-thanksgiving-day-parade/",
+          "date": "2026-11-25",
+          "confidence": "reported",
+          "id": "F10"
+        },
+        {
+          "claim": "Aloha State Daily reported that 192 students in the delegation attend 17 public schools.",
+          "figure": "192 students; 17 public schools",
+          "comparison": "",
+          "kind": "number",
+          "source": "Aloha State Daily",
+          "url": "https://alohastatedaily.com/2026/11/25/show-will-go-on-for-hawaii-students-at-macys-thanksgiving-day-parade/",
+          "date": "2026-11-25",
+          "confidence": "reported",
+          "id": "F11"
+        },
+        {
+          "claim": "The band planned to play \u201cMele Kalikimaka\u201d and \u201cHawai\u02bbi Aloha\u201d along the 2.5-mile parade route.",
+          "figure": "2.5-mile",
+          "comparison": "",
+          "kind": "context",
+          "source": "Aloha State Daily",
+          "url": "https://alohastatedaily.com/2026/11/25/show-will-go-on-for-hawaii-students-at-macys-thanksgiving-day-parade/",
+          "date": "2026-11-25",
+          "confidence": "reported",
+          "id": "F12"
+        },
+        {
+          "claim": "Hula leader Mandi Scott said students had spent a year preparing for the performance.",
+          "figure": "a year",
+          "comparison": "",
+          "kind": "human",
+          "source": "Hawaii News Now",
+          "url": "https://www.hawaiinewsnow.com/2026/11/26/hawaii-performers-scramble-after-macys-thanksgiving-day-parade-postponement/?outputType=amp",
+          "date": "2026-11-26",
+          "confidence": "reported",
+          "id": "F13"
+        },
+        {
+          "claim": "Scott said her group had seven flights bringing performers to New York.",
+          "figure": "seven flights",
+          "comparison": "",
+          "kind": "number",
+          "source": "Hawaii News Now",
+          "url": "https://www.hawaiinewsnow.com/2026/11/26/hawaii-performers-scramble-after-macys-thanksgiving-day-parade-postponement/?outputType=amp",
+          "date": "2026-11-26",
+          "confidence": "reported",
+          "id": "F14"
+        },
+        {
+          "claim": "AlohaMusic said it had secured hotel rooms, buses and meals for its delegation for several more days.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "AlohaMusic",
+          "url": "https://nakoaalii.alohamusic.org/",
+          "date": "2026-11-25",
+          "confidence": "confirmed",
+          "id": "F15"
+        },
+        {
+          "claim": "AlohaMusic said it was still arranging return flights for the delegation.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "AlohaMusic",
+          "url": "https://nakoaalii.alohamusic.org/",
+          "date": "2026-11-25",
+          "confidence": "confirmed",
+          "id": "F16"
+        },
+        {
+          "claim": "AlohaMusic estimated that the postponement would add more than $700,000 in costs.",
+          "figure": "more than $700,000",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "AlohaMusic",
+          "url": "https://nakoaalii.alohamusic.org/",
+          "date": "2026-11-25",
+          "confidence": "estimate",
+          "id": "F17"
+        },
+        {
+          "claim": "AlohaMusic said more than 200 friends and relatives traveling on a separate tour had to make their own arrangements to extend their stay.",
+          "figure": "more than 200",
+          "comparison": "Separate from the roughly 340 performers.",
+          "kind": "consequence",
+          "source": "AlohaMusic",
+          "url": "https://nakoaalii.alohamusic.org/",
+          "date": "2026-11-25",
+          "confidence": "confirmed",
+          "id": "F18"
+        },
+        {
+          "claim": "NBC scheduled a rerun of the 2025 parade for Thanksgiving morning.",
+          "figure": "2025",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "NBC New York",
+          "url": "https://www.nbcnewyork.com/news/local/how-to-watch-rescheduled-macys-thanksgiving-day-parade/6576529/",
+          "date": "2026-11-26",
+          "confidence": "confirmed",
+          "id": "F19"
+        },
+        {
+          "claim": "The rescheduled live parade was set to air Saturday on NBC and Peacock.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "NBC New York",
+          "url": "https://www.nbcnewyork.com/news/local/how-to-watch-rescheduled-macys-thanksgiving-day-parade/6576529/",
+          "date": "2026-11-26",
+          "confidence": "confirmed",
+          "id": "F20"
+        }
+      ],
+      "surprise": "The parade still went ahead in 1971 even though bad weather kept its balloons on the ground.",
+      "human_stake": "A student musician who spent a year preparing now has to wait two more days for the chance to march, while the band\u2019s organizer is still working out when the student can fly home.",
+      "viewer_relevance": "The Thanksgiving morning broadcast is a rerun; the live parade is scheduled for Saturday at 8:30 a.m. ET. For viewers that means changing when they tune in. For the Hawai\u02bbi students it means staying away from home longer to get their chance to perform.",
+      "open_questions": [
+        "Will the full Hawai\u02bbi delegation be able to perform on Saturday?",
+        "When will the students fly home, and will limited holiday flight availability extend their stay beyond the lodging already arranged?",
+        "What will the final added cost be, and who will cover it?",
+        "How many friends and relatives on the separate tour will be able to stay for the rescheduled parade?",
+        "What is the exact performer headcount? The supplied sources give slightly different totals."
+      ],
+      "visual_world": [
+        "Archival parade balloons tethered above a city avenue, labeled with the year",
+        "Illustrative footage of rain sweeping across a New York crosswalk",
+        "Illustrative close-up of marching-band sheet music clipped to a lyre",
+        "Illustrative footage of musicians packing brass instruments into travel cases",
+        "Illustrative close-up of hula costumes on a garment rack",
+        "Illustrative footage of luggage being loaded into a coach\u2019s cargo bay",
+        "Illustrative footage of a hotel luggage cart stacked with suitcases and instrument cases",
+        "Illustrative footage of an airport departure board without visible airline branding"
+      ]
+    }
+  },
+  "treatment": {
+    "logline": "A coastal storm pushed the 100th Macy\u2019s Thanksgiving Day Parade to Saturday, shifting when viewers tune in and leaving about 240 Hawai\u02bbi student musicians waiting to march while their organizer works out how to get them home.",
+    "central_question": "Why did the Macy\u2019s Thanksgiving Day Parade move, and what does a two-day delay mean for the Hawai\u02bbi students waiting to march?",
+    "surprise": "In 1971, bad weather grounded the balloons, but the parade still went ahead.",
+    "viewer_stakes": "NBC\u2019s Thanksgiving morning broadcast is a rerun of the 2025 parade; the live parade is scheduled for Saturday, November 28, at 8:30 a.m. ET on NBC and Peacock.",
+    "subscribe_promise": "Signal & Story explains why the parade moved, what the Hawai\u02bbi delegation had to rearrange, and what\u2019s still unsettled.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "Lead with what TODAY calls the Macy\u2019s Thanksgiving Day Parade\u2019s first-ever postponement.",
+        "fact_ids": [
+          "F3"
+        ],
+        "seconds": 4.0,
+        "visual": "Parade balloon rising into the vertical frame in archive footage labeled with its year; headline card: \u201cFirst-ever postponement, TODAY reports.\u201d"
+      },
+      {
+        "purpose": "setup",
+        "point": "Introduce about 240 student musicians from across Hawai\u02bbi who came together as the N\u0101 Koa Ali\u02bbi Hawai\u02bbi All-State Marching Band for the 100th parade and now have two more days to wait.",
+        "fact_ids": [
+          "F1",
+          "F2",
+          "F9"
+        ],
+        "seconds": 9.0,
+        "visual": "Close-up of sheet music clipped to a marching-band lyre, labeled \u201cIllustrative footage\u201d; overlay the full band name and \u201cAbout 240 student musicians.\u201d"
+      },
+      {
+        "purpose": "stakes",
+        "point": "Give those two days some weight: hula leader Mandi Scott said students had spent a year preparing for the performance.",
+        "fact_ids": [
+          "F13"
+        ],
+        "seconds": 7.0,
+        "visual": "Timeline card contrasting \u201cA year of preparation\u201d with \u201cTwo more days to wait\u201d; credit Scott via Hawaii News Now."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Explain the safety decision: New York City forecast Thanksgiving gusts of 40\u201345 mph by daybreak, along with heavy rain and flooding from a coastal storm.",
+        "fact_ids": [
+          "F4",
+          "F5"
+        ],
+        "seconds": 10.0,
+        "visual": "Rain sweeping across a New York crosswalk, labeled \u201cIllustrative footage\u201d; city forecast card with \u201c40\u201345 mph gusts by daybreak.\u201d"
+      },
+      {
+        "purpose": "rehook",
+        "point": "Contrast this delay with 1971, when bad weather kept the balloons on the ground but the parade went ahead.",
+        "fact_ids": [
+          "F7"
+        ],
+        "seconds": 7.0,
+        "visual": "\u201c1971\u201d date card with a simple balloon icon staying below a street-level line; source credit: Associated Press."
+      },
+      {
+        "purpose": "turn",
+        "point": "Show what waiting takes for the Hawai\u02bbi delegation: AlohaMusic secured hotel rooms, buses and meals for several more days.",
+        "fact_ids": [
+          "F15"
+        ],
+        "seconds": 8.0,
+        "visual": "Hotel luggage cart with instrument cases, labeled \u201cIllustrative footage\u201d; on-screen checklist for rooms, buses and meals, credited to AlohaMusic."
+      },
+      {
+        "purpose": "escalation",
+        "point": "The extra days were covered, but AlohaMusic said it was still arranging the delegation\u2019s return flights.",
+        "fact_ids": [
+          "F15",
+          "F16"
+        ],
+        "seconds": 6.0,
+        "visual": "Airport departure board labeled \u201cIllustrative footage,\u201d with a separate text overlay: \u201cReturn flights still being arranged.\u201d"
+      },
+      {
+        "purpose": "payoff",
+        "point": "Distinguish the two broadcasts: NBC has a 2025 rerun on Thanksgiving morning, and the live parade is scheduled for Saturday, November 28, at 8:30 a.m. ET on NBC and Peacock.",
+        "fact_ids": [
+          "F2",
+          "F19",
+          "F20"
+        ],
+        "seconds": 12.0,
+        "visual": "Two stacked calendar cards: \u201cThu Nov 26 \u00b7 2025 rerun\u201d and \u201cSat Nov 28 \u00b7 Live at 8:30 a.m. ET \u00b7 NBC + Peacock.\u201d"
+      },
+      {
+        "purpose": "question",
+        "point": "Close on what to watch for Saturday: Will the full Hawai\u02bbi delegation be able to march?",
+        "fact_ids": [
+          "F2",
+          "F9",
+          "F10"
+        ],
+        "seconds": 5.0,
+        "visual": "Saturday calendar card beside an instrument case labeled \u201cIllustrative footage,\u201d with the question on screen."
+      }
+    ],
+    "runtime_reason": "At 68 seconds, the edit gives the students\u2019 year of preparation and the logistics of staying longer room to land while still making the storm forecast and the new live airtime easy to remember.",
+    "runtime_s": 68,
+    "notes": []
+  },
+  "target_duration_s": 68,
+  "cold_viewer": {
+    "understood": true,
+    "retell": "A coastal storm postponed the 100th Macy\u2019s Thanksgiving Day Parade, leaving about 240 Hawai\u02bbi student musicians waiting longer and their return flights unsettled.",
+    "opening_promise": "The opening identifies the parade postponement and its immediate impact on the Hawai\u02bbi musicians, though it does not yet explain the storm risk.",
+    "ending_payoff": "The ending points viewers to Saturday\u2019s live parade and leaves the specific question of whether the full Hawai\u02bbi delegation can march.",
+    "confusion": "",
+    "learned": "The Hawai\u02bbi delegation\u2019s organizer secured hotel rooms, buses, and meals for several extra days, but the group\u2019s return flights are still being arranged.",
+    "number": "About 240 student musicians are in the Hawai\u02bbi delegation.",
+    "worth_following": true,
+    "why": "The script gives concrete details about the storm forecast and the practical consequences for the delegation, beyond a generic postponement notice."
+  },
+  "script": {
+    "title": "The Parade Moved. Hawai\u02bbi\u2019s Band Has to Wait.",
+    "description": "A storm postpones the Macy\u2019s Thanksgiving Day Parade, leaving Hawai\u02bbi student musicians waiting to perform. Sources: TODAY, NYC Emergency Management, AlohaMusic, Associated Press, Hawaii News Now and NBC New York. #MacysParade #Hawaii #Thanksgiving #BreakingNews",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "The hundredth Macy\u2019s Thanksgiving Day Parade has been postponed for the first time, TODAY reports. About two hundred forty Hawai\u02bbi student musicians now have two more days to wait.",
+        "text": "A parade postponed. Musicians waiting.",
+        "kicker": "First-ever postponement",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "TODAY; Aloha State Daily; ABC News",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "parade balloon archive footage",
+          "marching band sheet music close up"
+        ],
+        "emphasis": [
+          "two more days to wait"
+        ],
+        "fact_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "F9"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "They came together from across Hawai\u02bbi as the N\u0101 Koa Ali\u02bbi Hawai\u02bbi All-State Marching Band. The students spent a year preparing for this performance.",
+        "text": "A year of preparation",
+        "kicker": "Illustrative footage",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Aloha State Daily; Hawaii News Now",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "marching band sheet music close up",
+          "musicians practicing brass instruments"
+        ],
+        "emphasis": [
+          "a year preparing"
+        ],
+        "fact_ids": [
+          "F9",
+          "F13"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "New York City cited safety concerns from a coastal storm. Its forecast called for heavy rain, flooding and gusts of forty to forty-five miles per hour by Thanksgiving daybreak.",
+        "text": "",
+        "kicker": "Storm forecast",
+        "value": "40\u201345 mph",
+        "value_cue": "forty to forty-five miles per hour",
+        "label": "Forecast gusts by Thanksgiving daybreak",
+        "source": "New York City Emergency Management",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "rainy city crosswalk wind",
+          "storm clouds city skyline"
+        ],
+        "emphasis": [
+          "safety concerns"
+        ],
+        "fact_ids": [
+          "F4",
+          "F5"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "But bad weather hasn\u2019t always stopped the parade. In nineteen seventy-one, the balloons stayed on the ground, while the parade went ahead.",
+        "text": "1971: Balloons grounded, parade went on",
+        "kicker": "A different outcome",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Associated Press",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "vintage parade footage city",
+          "parade balloon archive footage"
+        ],
+        "emphasis": [
+          "the parade went ahead"
+        ],
+        "fact_ids": [
+          "F7"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "For the Hawai\u02bbi delegation, waiting means staying longer. Its organizer, AlohaMusic, secured hotel rooms, buses and meals for several more days.",
+        "text": "Rooms, buses and meals secured",
+        "kicker": "Illustrative footage",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "AlohaMusic",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "hotel luggage cart suitcases",
+          "luggage loaded coach bus"
+        ],
+        "emphasis": [
+          "staying longer"
+        ],
+        "fact_ids": [
+          "F15"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "But the trip home isn\u2019t settled yet. Return flights for the delegation are still being arranged.",
+        "text": "Return flights still being arranged",
+        "kicker": "Illustrative footage",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "AlohaMusic",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "airport departure board",
+          "musician packing instrument case"
+        ],
+        "emphasis": [
+          "isn\u2019t settled yet"
+        ],
+        "fact_ids": [
+          "F16"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "For viewers, Thanksgiving morning\u2019s broadcast is a rerun of the twenty twenty-five parade. The live parade is scheduled for Saturday, November twenty-eighth, at eight thirty a.m. Eastern, on NBC and Peacock.",
+        "text": "Thanksgiving: rerun \u00b7 Saturday: live",
+        "kicker": "When to watch",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "NBC New York; ABC News",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "calendar date close up",
+          "television remote living room"
+        ],
+        "emphasis": [
+          "a rerun",
+          "Saturday, November twenty-eighth"
+        ],
+        "fact_ids": [
+          "F2",
+          "F19",
+          "F20"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "So tune in Saturday for the live parade. Will the full Hawai\u02bbi delegation be able to march?",
+        "text": "Will the full delegation march?",
+        "kicker": "What to watch",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "NBC New York; Aloha State Daily",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "marching band instruments cases",
+          "calendar page close up"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F2",
+          "F9",
+          "F10",
+          "F20"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "clarity": 8,
+      "emotional_arc": 7,
+      "value": 8,
+      "novelty": 8,
+      "factuality": 8,
+      "pacing": 7,
+      "cta": 4
+    },
+    "issues": [
+      {
+        "id": "n1",
+        "beat": 8,
+        "criterion": "cta",
+        "severity": "major",
+        "problem": "The closing question invites guesses about who will march. The script establishes that return flights are unsettled, not that anyone might miss the performance.",
+        "fix": "Replace the closing VO with: \u201cFor viewers, it\u2019s a two-day wait. For the band, it also means figuring out how to get home. If you\u2019ve traveled for a school performance, what was the hardest thing to rearrange when plans changed?\u201d"
+      },
+      {
+        "id": "n2",
+        "beat": 1,
+        "criterion": "hook",
+        "severity": "major",
+        "problem": "The novel fact gets buried inside a long formal opening. The on-screen kicker also drops TODAY\u2019s attribution.",
+        "fix": "Open with: \u201cFor the first time, the Macy\u2019s Thanksgiving Day Parade is postponed, TODAY reports. For about 240 Hawai\u02bbi student musicians, that means two more days before they get to march.\u201d Set the kicker to \u201cFirst-ever postponement \u00b7 TODAY.\u201d"
+      },
+      {
+        "id": "n3",
+        "beat": 1,
+        "criterion": "factuality",
+        "severity": "minor",
+        "problem": "The opening and weather beats call for archive or stock footage without labels; generic vintage footage could also be mistaken for footage of the 1971 parade.",
+        "fix": "Put \u201cArchive \u00b7 [verified year]\u201d on the opening balloon footage and \u201cIllustrative footage\u201d on the storm shots. For 1971, use a dated graphic with a balloon icon unless the footage is verified as being from that parade."
+      },
+      {
+        "id": "n4",
+        "beat": 2,
+        "criterion": "factuality",
+        "severity": "minor",
+        "problem": "The preparation line drops the named source and reads as a verified claim about every musician in the band.",
+        "fix": "Use: \u201cHula leader Mandi Scott said students had spent a year preparing for the performance.\u201d On screen: \u201cMandi Scott, via Hawaii News Now.\u201d"
+      }
+    ],
+    "rulings": [],
+    "unsupported_claims": [],
+    "strongest_moment": "The turn from hotel rooms, buses and meals already secured to return flights still being arranged. That contrast makes a two-day schedule change tangible without inventing a student\u2019s reaction.",
+    "ship_condition": "Replace the final attendance question with a close that distinguishes the confirmed two-day delay from the unresolved trip home.",
+    "summary": "The performer-first angle delivers more than a rescheduling notice: the 1971 contrast earns the mid-story reset, the travel logistics make the delay concrete, and the broadcast details tell viewers exactly when to tune in. The ending is the main weakness: it raises doubt about who will march when the reporting is clearest about what the delegation still has to arrange.",
+    "weighted": 7.47,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 7.47,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 7,
+        "clarity": 8,
+        "emotional_arc": 7,
+        "value": 8,
+        "novelty": 8,
+        "factuality": 8,
+        "pacing": 7,
+        "cta": 4
+      },
+      "notes": 4
+    }
+  ],
+  "negotiation": {
+    "result": "consensus",
+    "revisions": 0,
+    "arbitration": null,
+    "transcript": []
+  },
+  "sound_plan": {
+    "voice_persona": "warm",
+    "direction": {
+      "character": "Maya Chen, a curious, clear-eyed correspondent speaking to one viewer.",
+      "affect": "Warm and attentive, with empathy for the students and respect for the safety decision.",
+      "tone": "Clear, grounded newsroom urgency without announcer polish or manufactured suspense.",
+      "pacing": "Conversational at roughly 155 words per minute; crisp on the hook, measured through the forecast and logistics, lighter on viewing details.",
+      "emotional_arc": "Begin with the surprising postponement, shift toward the students' long preparation, then let the practical uncertainty land before ending on an open question.",
+      "emphasis": "Use selective, natural stress to clarify contrasts; don't punch every number or dramatize the uncertainty.",
+      "breath_and_pauses": "Breathe between the two hook sentences, give the forecast room, and leave a brief pause before the delegation's changed plans. Let the final question land without a dramatic hold."
+    },
+    "delivery": {
+      "0": {
+        "emotion": "Alert concern",
+        "pace": "brisk",
+        "stress": [
+          "postponed",
+          "wait"
+        ],
+        "note": "Shift from the headline to the students as if noticing what it means for them."
+      },
+      "1": {
+        "emotion": "Warm appreciation",
+        "pace": "conversational",
+        "stress": [
+          "year"
+        ],
+        "note": "Give the band's name care and let the preparation register."
+      },
+      "2": {
+        "emotion": "Sober clarity",
+        "pace": "measured",
+        "stress": [
+          "safety",
+          "forty-five"
+        ],
+        "note": "Lay out the forecast plainly, without sounding alarmist."
+      },
+      "3": {
+        "emotion": "Curious perspective",
+        "pace": "conversational",
+        "stress": [
+          "ground",
+          "ahead"
+        ],
+        "note": "Lean gently into the contrast with the earlier parade."
+      },
+      "4": {
+        "emotion": "Practical empathy",
+        "pace": "measured",
+        "stress": [
+          "longer",
+          "secured"
+        ],
+        "note": "After a small pause, make the logistics feel tangible."
+      },
+      "5": {
+        "emotion": "Quiet uncertainty",
+        "pace": "slow",
+        "stress": [
+          "settled",
+          "arranged"
+        ],
+        "note": "Lower the energy without implying a worse outcome."
+      },
+      "6": {
+        "emotion": "Helpful reassurance",
+        "pace": "measured",
+        "stress": [
+          "rerun",
+          "Saturday"
+        ],
+        "note": "Separate the rerun from the live schedule clearly."
+      },
+      "7": {
+        "emotion": "Hopeful curiosity",
+        "pace": "conversational",
+        "stress": [
+          "Saturday",
+          "full"
+        ],
+        "note": "Offer the invitation warmly, then leave the question genuinely open."
+      }
+    },
+    "music_query": "news ambient pulse",
+    "music_gain_db": -20.0,
+    "drop_at_turn": true,
+    "max_pause": 0.6,
+    "sfx": {
+      "whoosh": "soft whoosh",
+      "hit": "soft impact",
+      "riser": "subtle swell",
+      "drop": "low pulse"
+    },
+    "by_kind": {},
+    "voice_id": "marin",
+    "voice_instructions": "Character: Maya Chen, a curious, clear-eyed correspondent speaking to one viewer.\nAffect: Warm and attentive, with empathy for the students and respect for the safety decision.\nTone: Clear, grounded newsroom urgency without announcer polish or manufactured suspense.\nPacing: Conversational at roughly 155 words per minute; crisp on the hook, measured through the forecast and logistics, lighter on viewing details.\nEmotional arc: Begin with the surprising postponement, shift toward the students' long preparation, then let the practical uncertainty land before ending on an open question.\nEmphasis: Use selective, natural stress to clarify contrasts; don't punch every number or dramatize the uncertainty.\nBreath and pauses: Breathe between the two hook sentences, give the forecast room, and leave a brief pause before the delegation's changed plans. Let the final question land without a dramatic hold.",
+    "host": {
+      "name": "Maya Chen",
+      "role": "News & explainers",
+      "voice_persona": "warm",
+      "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+      "voice_id": "marin",
+      "channel": "Signal & Story"
+    }
+  },
+  "edit_plan": {
+    "beats": [
+      {
+        "index": 0,
+        "kind": "hook",
+        "shots": [
+          {
+            "query": "parade balloon street",
+            "at": ""
+          },
+          {
+            "query": "parade crowd barriers",
+            "at": "postponed"
+          },
+          {
+            "query": "marching band students",
+            "at": "two hundred forty"
+          },
+          {
+            "query": "brass instruments cases",
+            "at": "two more days to wait"
+          }
+        ],
+        "montage": true,
+        "captions": false,
+        "emphasis": [
+          "two more days to wait"
+        ],
+        "pause_before": 0,
+        "ambience": "parade crowd"
+      },
+      {
+        "index": 1,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "Hawaii coastline aerial",
+            "at": ""
+          },
+          {
+            "query": "marching band rehearsal",
+            "at": "All-State Marching Band"
+          },
+          {
+            "query": "sheet music stand",
+            "at": "a year preparing"
+          },
+          {
+            "query": "brass musicians practicing",
+            "at": "this performance"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "a year preparing"
+        ],
+        "pause_before": 0,
+        "ambience": "band rehearsal"
+      },
+      {
+        "index": 2,
+        "kind": "stat",
+        "shots": [
+          {
+            "query": "New York skyline",
+            "at": ""
+          },
+          {
+            "query": "rainy city crosswalk",
+            "at": "coastal storm"
+          },
+          {
+            "query": "street flooding rain",
+            "at": "heavy rain, flooding"
+          },
+          {
+            "query": "trees wind storm",
+            "at": "forty to forty-five miles per hour"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "safety concerns"
+        ],
+        "pause_before": 0,
+        "ambience": "rain wind"
+      },
+      {
+        "index": 3,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "parade rain umbrellas",
+            "at": ""
+          },
+          {
+            "query": "parade balloons street",
+            "at": "nineteen seventy-one"
+          },
+          {
+            "query": "parade balloon ground",
+            "at": "the balloons stayed on the ground"
+          },
+          {
+            "query": "marching band parade",
+            "at": "the parade went ahead"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "the parade went ahead"
+        ],
+        "pause_before": 0,
+        "ambience": "parade crowd"
+      },
+      {
+        "index": 4,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "musicians instrument cases",
+            "at": ""
+          },
+          {
+            "query": "hotel luggage cart",
+            "at": "hotel rooms"
+          },
+          {
+            "query": "coach bus luggage",
+            "at": "buses"
+          },
+          {
+            "query": "cafeteria meal trays",
+            "at": "meals"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "staying longer"
+        ],
+        "pause_before": 0.7,
+        "ambience": "hotel lobby"
+      },
+      {
+        "index": 5,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "airport departure board",
+            "at": ""
+          },
+          {
+            "query": "airplane airport gate",
+            "at": "Return flights"
+          },
+          {
+            "query": "musician packing instrument",
+            "at": "still being arranged"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "isn\u2019t settled yet"
+        ],
+        "pause_before": 0,
+        "ambience": "airport terminal"
+      },
+      {
+        "index": 6,
+        "kind": "headline",
+        "shots": [
+          {
+            "query": "television living room",
+            "at": ""
+          },
+          {
+            "query": "parade balloon street",
+            "at": "twenty twenty-five parade"
+          },
+          {
+            "query": "calendar date closeup",
+            "at": "Saturday, November twenty-eighth"
+          },
+          {
+            "query": "television remote control",
+            "at": "eight thirty a.m. Eastern"
+          },
+          {
+            "query": "marching band parade",
+            "at": "NBC and Peacock"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "a rerun",
+          "Saturday, November twenty-eighth"
+        ],
+        "pause_before": 0,
+        "ambience": ""
+      },
+      {
+        "index": 7,
+        "kind": "end",
+        "shots": [
+          {
+            "query": "parade balloon street",
+            "at": ""
+          },
+          {
+            "query": "marching band instruments",
+            "at": "Hawai\u02bbi delegation"
+          },
+          {
+            "query": "marching band parade",
+            "at": "be able to march"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [],
+        "pause_before": 0.8,
+        "ambience": "parade crowd"
+      }
+    ],
+    "thumbnail_prompt": "Vertical 9:16 image of a giant colorful parade balloon above a rain-soaked New York street, with brass instruments and a closed umbrella in the foreground; vivid high contrast, no people, no text, no logos.",
+    "style_note": "Brisk breaking-news treatment. Use source-credited headline cards and date kickers; show the 40\u201345 mph forecast as a stat card, 1971 as a date graphic, and the broadcast schedule as stacked calendar cards. Label generic band, weather and travel footage illustrative; date any genuine archival footage."
+  },
+  "story_path": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261126-192254-ef8e/story.json",
+  "name": "the_parade_moved_hawai_i_s_band_",
+  "finished": "2026-11-26T19:27:34",
+  "cost_usd": 0.252403,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.017538,
+    "research": 0.114315,
+    "fact_desk": 0.040794,
+    "treatment": 0.024518,
+    "writing": 0.042247,
+    "script_qa": 0.000172,
+    "sound": 0.005804,
+    "direction": 0.007015,
+    "assemble": 0.0
+  },
+  "ai_calls": 13,
+  "export_errors": [],
+  "errors": []
+}

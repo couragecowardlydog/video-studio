@@ -1,0 +1,161 @@
+{
+  "exclude": [
+    39890727,
+    40409469,
+    5849632,
+    4708340
+  ],
+  "title": "SanDisk: Boom or Bubble?",
+  "description": "The AI memory boom made SanDisk a Wall Street star. Then it lost 44% in a month. Bubble, or the backbone of AI?\n\nSources: Zacks (Nov 24, 2026), Trefis (Nov 10, 2026), Reuters (Nov 20, 2026).\n#SanDisk #AI #StockMarket #Nvidia #Tech #Shorts",
+  "narration": {
+    "provider": "openai",
+    "model": "gpt-4o-mini-tts",
+    "voice": "cedar",
+    "instructions": "Voice Affect: Calm, low, and authoritative, like an investigative documentary narrator. Controlled, with quiet tension underneath.\n\nTone: Serious, intelligent, and slightly ominous. A rise-and-fall story told by someone who suspects how it ends. Never hype, never salesy.\n\nPacing: Measured and deliberate, but not slow (about 150 words per minute). Tighten slightly through the rising numbers to build momentum, then slow down after \"But memory got expensive\" as the story turns.\n\nEmotion: Restrained. Quiet curiosity in the opening, rising awe through the growth figures, then a cooler, heavier delivery from \"But memory got expensive\" onward. Unease, not panic.\n\nEmphasis: Lean into the numbers and turning-point words: \"four point eight billion,\" \"sixteen hundred percent,\" \"record high,\" \"But,\" \"twenty-two percent... in a single day,\" \"forty-four percent,\" \"the SEC is probing.\" Let each figure land with weight.\n\nPronunciation: Crisp and clear, especially numbers and names (\"SanDisk,\" \"Nvidia,\" \"Reuters,\" \"S-E-C\"). Neutral American accent. No vocal fry, no upspeak.\n\nPauses: Short pause after \"has to live somewhere.\" A beat before \"But is it a bubble?\" A noticeable pause after \"But memory got expensive.\" A dramatic pause before \"in a single day.\" The longest pause comes before the final line: \"So... bubble, or the backbone of AI?\" Then deliver \"Tell me below\" lighter and warmer, as a direct invitation."
+  },
+  "music": {
+    "id": 387223,
+    "gain_db": -9,
+    "note": "Orchestral Suspense Loop 1 (CC0). Or use {\"query\": \"dark cinematic ambient\"}"
+  },
+  "sfx": {
+    "sounds": {
+      "whoosh": {
+        "id": 683096,
+        "gain_db": -10
+      },
+      "hit": {
+        "id": 701308,
+        "gain_db": -9
+      }
+    },
+    "by_kind": {
+      "title": "whoosh",
+      "stat": "hit",
+      "end": "whoosh"
+    }
+  },
+  "beats": [
+    {
+      "kind": "hook",
+      "text": "Every answer AI gives you has to live somewhere.",
+      "queries": [
+        "server room lights",
+        "data center"
+      ],
+      "vo": "Every answer AI gives you... has to live somewhere."
+    },
+    {
+      "kind": "title",
+      "kicker": "Wall Street · November 2026",
+      "text": "SanDisk: Boom or Bubble?",
+      "queries": [
+        "new york stock exchange",
+        "wall street"
+      ],
+      "vo": "One company cashed in. But is it a bubble?"
+    },
+    {
+      "kind": "text",
+      "kicker": "The company",
+      "text": "SanDisk makes flash memory: the chips that store your photos, and now, AI.",
+      "queries": [
+        "computer chip macro",
+        "memory card"
+      ],
+      "vo": "SanDisk makes flash memory. The chips inside your phone... and now, inside AI."
+    },
+    {
+      "kind": "stat",
+      "kicker": "Fiscal Q1 2027",
+      "value": "$4.8B",
+      "label": "Data-center sales in a single quarter",
+      "source": "Zacks",
+      "queries": [
+        "server rack",
+        "data center servers"
+      ],
+      "vo": "Four point eight billion dollars, from data centers alone."
+    },
+    {
+      "kind": "stat",
+      "kicker": "In one year",
+      "value": "+1,682%",
+      "label": "Data-center growth, driven by AI demand",
+      "source": "Zacks",
+      "queries": [
+        "artificial intelligence",
+        "neural network"
+      ],
+      "vo": "Up more than sixteen hundred percent in a year."
+    },
+    {
+      "kind": "stat",
+      "kicker": "June 25, 2026",
+      "value": "$2,335",
+      "label": "Record closing price per share",
+      "source": "Trefis",
+      "queries": [
+        "stock market chart",
+        "trading screen"
+      ],
+      "vo": "In June, the stock hit a record high."
+    },
+    {
+      "kind": "text",
+      "kicker": "The catch",
+      "text": "Memory got expensive. Consumer sales fell 39% as buyers pushed back.",
+      "source": "Zacks",
+      "queries": [
+        "shopping electronics store",
+        "smartphone hands"
+      ],
+      "vo": "But memory got expensive. Consumer sales fell thirty-nine percent."
+    },
+    {
+      "kind": "stat",
+      "kicker": "November 5, 2026",
+      "value": "-22%",
+      "label": "Lost in a single day as chip stocks sold off",
+      "source": "Trefis",
+      "queries": [
+        "stock market crash",
+        "stressed businessman"
+      ],
+      "vo": "On November fifth, it lost twenty-two percent... in a single day."
+    },
+    {
+      "kind": "stat",
+      "kicker": "The past month",
+      "value": "-44%",
+      "label": "Investors fear the profit boom has peaked",
+      "source": "Zacks",
+      "queries": [
+        "stock ticker",
+        "financial district night"
+      ],
+      "vo": "In one month, it's down forty-four percent."
+    },
+    {
+      "kind": "text",
+      "kicker": "Chip sector on edge",
+      "text": "Days ago, Reuters reported the SEC is probing Nvidia's accounting.",
+      "source": "Reuters, Nov 20",
+      "queries": [
+        "circuit board",
+        "microchip"
+      ],
+      "vo": "And days ago, Reuters reported the SEC is probing Nvidia's accounting."
+    },
+    {
+      "kind": "end",
+      "text": "Bubble, or the backbone of AI?",
+      "cta": "What do you think? Comment below.",
+      "queries": [
+        "city lights aerial night",
+        "server room"
+      ],
+      "vo": "So... bubble, or the backbone of AI? Tell me below."
+    }
+  ]
+}

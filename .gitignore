@@ -1,0 +1,14 @@
+# videos/audio/images are never kept on the state branch
+*.aac
+*.gif
+*.jpeg
+*.jpg
+*.m4a
+*.mov
+*.mp3
+*.mp4
+*.part
+*.png
+*.wav
+*.webp
+__pycache__/

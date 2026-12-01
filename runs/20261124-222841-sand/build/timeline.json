@@ -1,0 +1,1103 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 110,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 69,
+    "queries": [
+     "woman using smartphone at night"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/woman-using-smartphone-at-night/6092718.mp4",
+    "in": 3.2,
+    "speed": 1.0,
+    "luma": 76.2,
+    "query": "woman using smartphone at night",
+    "credit": {
+     "author": "Anna Shvets",
+     "url": "https://www.pexels.com/video/short-hair-woman-using-smartphone-6092718/"
+    },
+    "motion": "loop"
+   },
+   {
+    "start": 69,
+    "frames": 41,
+    "queries": [
+     "database server",
+     "server cables"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/database-server/5028622.mp4",
+    "in": 5.9,
+    "speed": 1.0,
+    "luma": 84.1,
+    "query": "database server",
+    "credit": {
+     "author": "ALL IZ Well",
+     "url": "https://www.pexels.com/video/database-storage-of-a-server-5028622/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Every",
+    "s": 0.25,
+    "e": 0.55,
+    "timing": "transcribed"
+   },
+   {
+    "text": "answer",
+    "s": 0.55,
+    "e": 0.97,
+    "timing": "transcribed"
+   },
+   {
+    "text": "AI",
+    "s": 0.97,
+    "e": 1.33,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gives",
+    "s": 1.33,
+    "e": 1.67,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you...",
+    "s": 1.67,
+    "e": 2.2270000000000003,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 2.409,
+    "e": 2.546,
+    "timing": "estimated"
+   },
+   {
+    "text": "to",
+    "s": 2.546,
+    "e": 2.687,
+    "timing": "transcribed"
+   },
+   {
+    "text": "live",
+    "s": 2.687,
+    "e": 2.866,
+    "timing": "transcribed"
+   },
+   {
+    "text": "somewhere.",
+    "s": 2.866,
+    "e": 3.247,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "title",
+  "start": 110,
+  "frames": 81,
+  "shots": [
+   {
+    "start": 110,
+    "frames": 81,
+    "queries": [
+     "new york stock exchange",
+     "wall street"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/wall-street/13801266.mp4",
+    "in": 4.4,
+    "speed": 1.0,
+    "luma": 140.9,
+    "query": "wall street",
+    "credit": {
+     "author": "Mizuno K",
+     "url": "https://www.pexels.com/video/street-signs-on-the-corner-of-broad-st-and-wall-st-new-york-city-13801266/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "One",
+    "s": 3.753,
+    "e": 3.894,
+    "timing": "transcribed"
+   },
+   {
+    "text": "company",
+    "s": 3.894,
+    "e": 4.194,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cashed",
+    "s": 4.194,
+    "e": 4.554,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in.",
+    "s": 4.554,
+    "e": 4.854,
+    "timing": "transcribed"
+   },
+   {
+    "text": "But",
+    "s": 5.302,
+    "e": 5.359,
+    "timing": "estimated"
+   },
+   {
+    "text": "is",
+    "s": 5.359,
+    "e": 5.499,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 5.499,
+    "e": 5.599,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 5.599,
+    "e": 5.719,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bubble?",
+    "s": 5.719,
+    "e": 5.919,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "text",
+  "start": 191,
+  "frames": 159,
+  "shots": [
+   {
+    "start": 191,
+    "frames": 58,
+    "queries": [
+     "memory card"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/memory-card/38096885.mp4",
+    "in": 8.4,
+    "speed": 1.0,
+    "luma": 58.7,
+    "query": "memory card",
+    "credit": {
+     "author": "Jakub Zerdzicki",
+     "url": "https://www.pexels.com/video/organizing-memory-cards-in-a-professional-case-38096885/"
+    }
+   },
+   {
+    "start": 249,
+    "frames": 31,
+    "queries": [
+     "smartphone in hand"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/smartphone-in-hand/6258450.mp4",
+    "in": 16.15,
+    "speed": 1.0,
+    "luma": 121.8,
+    "query": "smartphone in hand",
+    "credit": {
+     "author": "RDNE Stock project",
+     "url": "https://www.pexels.com/video/a-hand-holding-a-smartphone-6258450/"
+    }
+   },
+   {
+    "start": 280,
+    "frames": 70,
+    "queries": [
+     "hard drive storage",
+     "server cables"
+    ],
+    "punch": 28,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/hard-drive-storage/38496192.mp4",
+    "in": 1.15,
+    "speed": 1.0,
+    "luma": 100.7,
+    "query": "hard drive storage",
+    "credit": {
+     "author": "Media Hopper Studio",
+     "url": "https://www.pexels.com/video/inserting-hard-drive-into-storage-device-38496192/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "SanDisk",
+    "s": 6.482,
+    "e": 6.931,
+    "timing": "transcribed"
+   },
+   {
+    "text": "makes",
+    "s": 6.931,
+    "e": 7.231,
+    "timing": "transcribed"
+   },
+   {
+    "text": "flash",
+    "s": 7.231,
+    "e": 7.531,
+    "timing": "transcribed"
+   },
+   {
+    "text": "memory.",
+    "s": 7.531,
+    "e": 7.891,
+    "timing": "transcribed"
+   },
+   {
+    "text": "The",
+    "s": 8.413,
+    "e": 8.499,
+    "timing": "estimated"
+   },
+   {
+    "text": "chips",
+    "s": 8.499,
+    "e": 8.659,
+    "timing": "transcribed"
+   },
+   {
+    "text": "inside",
+    "s": 8.659,
+    "e": 8.999,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 8.999,
+    "e": 9.159,
+    "timing": "transcribed"
+   },
+   {
+    "text": "phone...",
+    "s": 9.159,
+    "e": 9.419,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 9.419,
+    "e": 10.065,
+    "timing": "transcribed"
+   },
+   {
+    "text": "now,",
+    "s": 10.065,
+    "e": 10.305,
+    "timing": "transcribed"
+   },
+   {
+    "text": "inside",
+    "s": 10.305,
+    "e": 10.865,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "AI.",
+    "s": 10.865,
+    "e": 11.285,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "stat",
+  "start": 350,
+  "frames": 93,
+  "shots": [
+   {
+    "start": 350,
+    "frames": 93,
+    "queries": [
+     "database server",
+     "data storage hard drives"
+    ],
+    "punch": 52,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/data-storage-hard-drives/38496193.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 72.4,
+    "query": "data storage hard drives",
+    "credit": {
+     "author": "Media Hopper Studio",
+     "url": "https://www.pexels.com/video/secure-data-storage-with-metal-hard-drives-38496193/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Four",
+    "s": 11.782,
+    "e": 12.076,
+    "timing": "estimated"
+   },
+   {
+    "text": "point",
+    "s": 12.076,
+    "e": 12.224,
+    "timing": "estimated"
+   },
+   {
+    "text": "eight",
+    "s": 12.224,
+    "e": 12.372,
+    "timing": "estimated"
+   },
+   {
+    "text": "billion",
+    "s": 12.372,
+    "e": 12.58,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollars,",
+    "s": 12.58,
+    "e": 12.817,
+    "timing": "estimated"
+   },
+   {
+    "text": "from",
+    "s": 12.817,
+    "e": 13.417,
+    "timing": "transcribed"
+   },
+   {
+    "text": "data",
+    "s": 13.417,
+    "e": 13.657,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "centers",
+    "s": 13.657,
+    "e": 13.977,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "alone.",
+    "s": 13.977,
+    "e": 14.357,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "stat",
+  "start": 443,
+  "frames": 81,
+  "shots": [
+   {
+    "start": 443,
+    "frames": 27,
+    "queries": [
+     "server cables"
+    ],
+    "punch": 18,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/server-cables/1085656.mp4",
+    "in": 5.15,
+    "speed": 1.0,
+    "luma": 45.0,
+    "query": "server cables",
+    "credit": {
+     "author": "Dima Krivoy",
+     "url": "https://www.pexels.com/video/blue-colored-cables-1085656/"
+    }
+   },
+   {
+    "start": 470,
+    "frames": 27,
+    "queries": [
+     "fiber optic"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/fiber-optic/39687794.mp4",
+    "in": 5.4,
+    "speed": 1.0,
+    "luma": 67.5,
+    "query": "fiber optic",
+    "credit": {
+     "author": "Nicola Narracci",
+     "url": "https://www.pexels.com/video/vibrant-green-fiber-optic-light-display-39687794/"
+    }
+   },
+   {
+    "start": 497,
+    "frames": 27,
+    "queries": [
+     "circuit board"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/circuit-board/7423951.mp4",
+    "in": 7.65,
+    "speed": 1.0,
+    "luma": 127.5,
+    "query": "circuit board",
+    "credit": {
+     "author": "Gustavo Fring",
+     "url": "https://www.pexels.com/video/a-technician-repairing-a-circuit-board-7423951/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Up",
+    "s": 14.868,
+    "e": 14.985,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 14.985,
+    "e": 15.205,
+    "timing": "transcribed"
+   },
+   {
+    "text": "than",
+    "s": 15.205,
+    "e": 15.405,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sixteen",
+    "s": 15.405,
+    "e": 15.655,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "hundred",
+    "s": 15.655,
+    "e": 15.905,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "percent",
+    "s": 15.905,
+    "e": 16.405,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "in",
+    "s": 16.405,
+    "e": 16.745,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 16.745,
+    "e": 16.865,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year.",
+    "s": 16.865,
+    "e": 17.085,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "chart",
+  "start": 524,
+  "frames": 75,
+  "shots": [
+   {
+    "start": 524,
+    "frames": 75,
+    "queries": null,
+    "punch": null,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "In",
+    "s": 17.578,
+    "e": 17.694,
+    "timing": "transcribed"
+   },
+   {
+    "text": "June,",
+    "s": 17.694,
+    "e": 17.954,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 18.394,
+    "e": 18.474,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stock",
+    "s": 18.474,
+    "e": 18.754,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hit",
+    "s": 18.754,
+    "e": 18.914,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 18.914,
+    "e": 19.034,
+    "timing": "transcribed"
+   },
+   {
+    "text": "record",
+    "s": 19.034,
+    "e": 19.274,
+    "timing": "transcribed"
+   },
+   {
+    "text": "high.",
+    "s": 19.274,
+    "e": 19.594,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "text",
+  "start": 599,
+  "frames": 112,
+  "shots": [
+   {
+    "start": 599,
+    "frames": 46,
+    "queries": [
+     "electronics store",
+     "shopping for smartphone"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/electronics-store/5699957.mp4",
+    "in": 1.15,
+    "speed": 1.0,
+    "luma": 72.8,
+    "query": "electronics store",
+    "credit": {
+     "author": "RDNE Stock project",
+     "url": "https://www.pexels.com/video/girl-with-face-mask-in-a-store-5699957/"
+    }
+   },
+   {
+    "start": 645,
+    "frames": 66,
+    "queries": [
+     "price tag"
+    ],
+    "punch": 27,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/price-tag/5924999.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 127.7,
+    "query": "price tag",
+    "credit": {
+     "author": "Sora Shimazaki",
+     "url": "https://www.pexels.com/video/person-holding-a-tag-5924999/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "But",
+    "s": 20.076,
+    "e": 20.157,
+    "timing": "transcribed"
+   },
+   {
+    "text": "memory",
+    "s": 20.157,
+    "e": 20.417,
+    "timing": "transcribed"
+   },
+   {
+    "text": "got",
+    "s": 20.417,
+    "e": 20.577,
+    "timing": "transcribed"
+   },
+   {
+    "text": "expensive.",
+    "s": 20.577,
+    "e": 21.077,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Consumer",
+    "s": 21.609,
+    "e": 21.887,
+    "timing": "estimated"
+   },
+   {
+    "text": "sales",
+    "s": 21.887,
+    "e": 22.187,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fell",
+    "s": 22.187,
+    "e": 22.427,
+    "timing": "transcribed"
+   },
+   {
+    "text": "thirty-nine",
+    "s": 22.427,
+    "e": 23.12,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "percent.",
+    "s": 23.12,
+    "e": 23.467,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "chart",
+  "start": 711,
+  "frames": 107,
+  "shots": [
+   {
+    "start": 711,
+    "frames": 107,
+    "queries": null,
+    "punch": null,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "On",
+    "s": 23.789,
+    "e": 23.875,
+    "timing": "transcribed"
+   },
+   {
+    "text": "November",
+    "s": 23.875,
+    "e": 24.155,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifth,",
+    "s": 24.155,
+    "e": 24.635,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 24.655,
+    "e": 24.735,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lost",
+    "s": 24.735,
+    "e": 24.915,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty-two",
+    "s": 24.915,
+    "e": 25.415,
+    "timing": "transcribed"
+   },
+   {
+    "text": "percent...",
+    "s": 25.415,
+    "e": 25.715,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 26.16,
+    "e": 26.235,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 26.235,
+    "e": 26.355,
+    "timing": "transcribed"
+   },
+   {
+    "text": "single",
+    "s": 26.355,
+    "e": 26.575,
+    "timing": "transcribed"
+   },
+   {
+    "text": "day.",
+    "s": 26.575,
+    "e": 26.875,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 8,
+  "kind": "chart",
+  "start": 818,
+  "frames": 131,
+  "shots": [
+   {
+    "start": 818,
+    "frames": 131,
+    "queries": null,
+    "punch": null,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Within",
+    "s": 27.359,
+    "e": 27.495,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 27.495,
+    "e": 27.695,
+    "timing": "transcribed"
+   },
+   {
+    "text": "month,",
+    "s": 27.695,
+    "e": 27.895,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 28.219,
+    "e": 28.315,
+    "timing": "estimated"
+   },
+   {
+    "text": "lost",
+    "s": 28.315,
+    "e": 28.515,
+    "timing": "transcribed"
+   },
+   {
+    "text": "half",
+    "s": 28.515,
+    "e": 28.775,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 28.775,
+    "e": 28.955,
+    "timing": "transcribed"
+   },
+   {
+    "text": "value.",
+    "s": 28.955,
+    "e": 29.275,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Nearly",
+    "s": 29.782,
+    "e": 29.982,
+    "timing": "transcribed"
+   },
+   {
+    "text": "three",
+    "s": 29.982,
+    "e": 30.282,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quarters,",
+    "s": 30.282,
+    "e": 30.562,
+    "timing": "transcribed"
+   },
+   {
+    "text": "from",
+    "s": 30.562,
+    "e": 30.822,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 30.822,
+    "e": 30.962,
+    "timing": "transcribed"
+   },
+   {
+    "text": "peak.",
+    "s": 30.962,
+    "e": 31.242,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 9,
+  "kind": "headline",
+  "start": 949,
+  "frames": 142,
+  "shots": [
+   {
+    "start": 949,
+    "frames": 78,
+    "queries": [
+     "newspaper",
+     "office building night"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/newspaper/8134314.mp4",
+    "in": 12.9,
+    "speed": 1.0,
+    "luma": 130.3,
+    "query": "newspaper",
+    "credit": {
+     "author": "kaboompics",
+     "url": "https://www.pexels.com/video/man-reading-a-newspaper-8134314/"
+    }
+   },
+   {
+    "start": 1027,
+    "frames": 64,
+    "queries": [
+     "newspaper",
+     "office building night"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/office-building-night/40806780.mp4",
+    "in": 1.9,
+    "speed": 1.0,
+    "luma": 74.3,
+    "query": "office building night",
+    "credit": {
+     "author": "\uc815\uaddc\uc1a1 Nui MALAMA",
+     "url": "https://www.pexels.com/video/modern-office-building-at-night-40806780/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "And",
+    "s": 31.718,
+    "e": 31.832,
+    "timing": "transcribed"
+   },
+   {
+    "text": "days",
+    "s": 31.832,
+    "e": 32.012,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ago,",
+    "s": 32.012,
+    "e": 32.352,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Reuters",
+    "s": 32.766,
+    "e": 32.992,
+    "timing": "estimated"
+   },
+   {
+    "text": "reported",
+    "s": 32.992,
+    "e": 33.432,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 33.432,
+    "e": 33.632,
+    "timing": "transcribed"
+   },
+   {
+    "text": "SEC",
+    "s": 33.632,
+    "e": 33.992,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 33.992,
+    "e": 34.312,
+    "timing": "transcribed"
+   },
+   {
+    "text": "probing",
+    "s": 34.312,
+    "e": 34.632,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Nvidia's",
+    "s": 34.632,
+    "e": 35.212,
+    "timing": "transcribed"
+   },
+   {
+    "text": "accounting.",
+    "s": 35.212,
+    "e": 35.592,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 10,
+  "kind": "end",
+  "start": 1091,
+  "frames": 199,
+  "shots": [
+   {
+    "start": 1091,
+    "frames": 109,
+    "queries": [
+     "city lights aerial night"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/city-lights-aerial-night/33637800.mp4",
+    "in": 7.65,
+    "speed": 1.0,
+    "luma": 41.0,
+    "query": "city lights aerial night",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/stunning-aerial-timelapse-of-city-lights-at-night-33637800/"
+    }
+   },
+   {
+    "start": 1200,
+    "frames": 90,
+    "queries": [
+     "city lights aerial night"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/woman-using-smartphone-at-night/6092718.mp4",
+    "speed": 1.0,
+    "query": "woman using smartphone at night",
+    "credit": {
+     "author": "Anna Shvets",
+     "url": "https://www.pexels.com/video/short-hair-woman-using-smartphone-6092718/"
+    },
+    "luma": 76.2,
+    "in": 0.2,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "So...",
+    "s": 36.472,
+    "e": 36.855,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bubble,",
+    "s": 37.333,
+    "e": 37.595,
+    "timing": "estimated"
+   },
+   {
+    "text": "or",
+    "s": 38.21,
+    "e": 38.375,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 38.375,
+    "e": 38.595,
+    "timing": "transcribed"
+   },
+   {
+    "text": "backbone",
+    "s": 38.595,
+    "e": 38.975,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 38.975,
+    "e": 39.255,
+    "timing": "transcribed"
+   },
+   {
+    "text": "AI?",
+    "s": 39.255,
+    "e": 39.515,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tell",
+    "s": 40.104,
+    "e": 40.249,
+    "timing": "estimated"
+   },
+   {
+    "text": "me",
+    "s": 40.249,
+    "e": 40.389,
+    "timing": "transcribed"
+   },
+   {
+    "text": "below.",
+    "s": 40.389,
+    "e": 40.669,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]

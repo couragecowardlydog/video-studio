@@ -1,0 +1,775 @@
+{
+  "run_id": "20261125-151634-6589",
+  "started": "2026-11-25T15:16:34",
+  "status": "delivered",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 121,
+      "threshold": [
+        28,
+        266
+      ],
+      "severity": "block",
+      "detail": "publishable range for the target platforms"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.26,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.exists",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.has_video",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.has_audio",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": "no audio stream: video would ship silent"
+    },
+    {
+      "gate": "media.audio_level",
+      "ok": true,
+      "value": -18.0,
+      "threshold": -40,
+      "severity": "block",
+      "detail": "mean volume (dB)"
+    },
+    {
+      "gate": "media.silence",
+      "ok": true,
+      "value": 0.0,
+      "threshold": 0.35,
+      "severity": "block",
+      "detail": "fraction of runtime below -45 dB"
+    },
+    {
+      "gate": "media.duration",
+      "ok": true,
+      "value": 48.3,
+      "threshold": [
+        15,
+        90
+      ],
+      "severity": "block",
+      "detail": "publishable on youtube_shorts, instagram_reels, facebook_reels"
+    },
+    {
+      "gate": "media.resolution",
+      "ok": true,
+      "value": "1080x1920",
+      "threshold": "1080x1920",
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.black_frames",
+      "ok": true,
+      "value": 0.0,
+      "threshold": 0.05,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.narration_alignment",
+      "ok": true,
+      "value": 0.992,
+      "threshold": 0.85,
+      "severity": "block",
+      "detail": "share of script words found in the narration audio"
+    }
+  ],
+  "notes": [
+    "showrunner risk: Attribute the under-$50 roundup to CNET and the up-to-57% headphone figure to WIRED; do not imply they describe the same products.",
+    "showrunner risk: Treat \u201cup to\u201d as a maximum, not a typical saving, and do not infer price history, current stock, or checkout totals from the headlines.",
+    "showrunner risk: Use generic shopping footage rather than showing specific products as verified deals."
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "Black Friday deals under $50",
+    "archetype": "explainer",
+    "angle": "Put \u201cunder $50\u201d next to \u201cup to 57% off\u201d to show why a spending cap is a better starting point than the biggest discount in a Black Friday roundup.",
+    "audience_value": "A simple way to cut through sale lists: set a budget, compare final prices on items you already wanted, then check whether the advertised discount is meaningful.",
+    "emotion": "curiosity",
+    "why_now": "Early Black Friday roundups are already live, giving shoppers budget-based and percentage-based lists to sort through before Friday.",
+    "headline_ids": [
+      38,
+      41,
+      42,
+      43
+    ],
+    "suitability": 9,
+    "target_duration_s": 45,
+    "risks": [
+      "Attribute the under-$50 roundup to CNET and the up-to-57% headphone figure to WIRED; do not imply they describe the same products.",
+      "Treat \u201cup to\u201d as a maximum, not a typical saving, and do not infer price history, current stock, or checkout totals from the headlines.",
+      "Use generic shopping footage rather than showing specific products as verified deals."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 38,
+      "title": "We\u2019re Live Tracking The 94 Best Black Friday Deals Right Now - Forbes",
+      "source": "Forbes",
+      "date": "Wed, 25 Nov 2026 09:26:54 GMT",
+      "topic": "best"
+    },
+    {
+      "id": 41,
+      "title": "Best Black Friday Deals Under $50: Apple, Sony, JBL and More - CNET",
+      "source": "CNET",
+      "date": "Wed, 25 Nov 2026 07:08:34 GMT",
+      "topic": "best"
+    },
+    {
+      "id": 42,
+      "title": "Save Up to 57% on the Best Black Friday Headphone Deals - WIRED",
+      "source": "WIRED",
+      "date": "Tue, 24 Nov 2026 22:22:00 GMT",
+      "topic": "best"
+    },
+    {
+      "id": 43,
+      "title": "The 140-Plus Best Early Black Friday Deals - New York Magazine",
+      "source": "New York Magazine",
+      "date": "Tue, 24 Nov 2026 22:50:00 GMT",
+      "topic": "best"
+    }
+  ],
+  "playbook": {
+    "archetype": "explainer",
+    "version": 1,
+    "slot": "champion"
+  },
+  "target_duration_s": 45,
+  "script": {
+    "title": "Black Friday: Price Cap or Big Discount?",
+    "description": "A spending cap and a discount percentage tell you different things. Sources: CNET and WIRED. #BlackFriday #Shopping #Deals #Budget",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "CNET says under fifty dollars. WIRED says headphones up to fifty seven percent off. Which tells you what you can afford?",
+        "text": "CNET: under $50 | WIRED headphones: up to 57% off",
+        "kicker": "Separate roundups",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "online shopping phone",
+          "person browsing laptop"
+        ],
+        "emphasis": [
+          "what you can afford"
+        ]
+      },
+      {
+        "kind": "title",
+        "vo": "Black Friday: price cap or big discount?",
+        "text": "Black Friday: Price Cap or Big Discount?",
+        "kicker": "Sale season",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "shopping sale signs",
+          "person scrolling phone"
+        ],
+        "emphasis": []
+      },
+      {
+        "kind": "text",
+        "vo": "Start with a spending cap. Think of it as a filter: anything above it stays out.",
+        "text": "Set your spending limit first",
+        "kicker": "The mechanism",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "person writing budget",
+          "calculator notebook"
+        ],
+        "emphasis": [
+          "spending cap"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "CNET's roundup is organized around deals under fifty dollars. That's a price limit, not a discount claim.",
+        "text": "",
+        "kicker": "Price limit",
+        "value": "Under $50",
+        "value_cue": "under fifty dollars",
+        "label": "CNET's deal roundup",
+        "source": "CNET",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "shopping on laptop",
+          "person checking price tag"
+        ],
+        "emphasis": [
+          "price limit"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "But WIRED's headphone roundup advertises up to fifty seven percent off. That's a maximum, not every deal.",
+        "text": "",
+        "kicker": "Discount claim",
+        "value": "Up to 57% off",
+        "value_cue": "up to fifty seven percent off",
+        "label": "WIRED's headphone deals",
+        "source": "WIRED",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "headphones on table",
+          "online shopping laptop"
+        ],
+        "emphasis": [
+          "a maximum"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "A percentage describes the reduction, not the final price. And these are separate lists, not necessarily the same products.",
+        "text": "Discount isn't the final price",
+        "kicker": "The difference",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "person comparing prices",
+          "calculator shopping"
+        ],
+        "emphasis": [
+          "not the final price"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "So compare final prices on things you already wanted. What would you buy this Black Friday, and what's your price cap? Tell me below",
+        "text": "Name the item and your price cap",
+        "kicker": "Your next shop",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "What do you think? Comment below.",
+        "cta_cue": "Tell me below",
+        "turn": false,
+        "queries": [
+          "person shopping on phone",
+          "writing shopping list"
+        ],
+        "emphasis": [
+          "things you already wanted"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "clarity": 9,
+      "emotional_arc": 5,
+      "value": 6,
+      "novelty": 6,
+      "factuality": 10,
+      "pacing": 5,
+      "cta": 8
+    },
+    "issues": [
+      {
+        "id": "n2",
+        "beat": 1,
+        "criterion": "pacing",
+        "severity": "major",
+        "problem": "The shorter title still repeats the hook\u2019s question. The title card can stay, but its voiceover needs to move the story forward.",
+        "fix": "Keep the on-screen title. Replace the title VO with \u201cStart with what you\u2019re willing to spend.\u201d Then open beat 2 with \u201cAnything above that cap stays off your list.\u201d"
+      },
+      {
+        "id": "n4",
+        "beat": 6,
+        "criterion": "value",
+        "severity": "major",
+        "problem": "The revision drops the final step: checking whether the advertised discount is meaningful after comparing prices.",
+        "fix": "Use: \u201cCompare checkout totals for things you already wanted. Then check what the sale price is actually being compared with. What\u2019s one item you\u2019d buy, and what\u2019s the most you\u2019d pay? Tell me below.\u201d"
+      },
+      {
+        "id": "n5",
+        "beat": 6,
+        "criterion": "cta",
+        "severity": "minor",
+        "problem": "The CTA field still says \u201cWhat do you think?\u201d even though the voiceover and main text now give viewers a specific question.",
+        "fix": "Set the CTA field to \u201cComment with one item and your price cap.\u201d"
+      }
+    ],
+    "rulings": [
+      {
+        "id": "n2",
+        "decision": "concede",
+        "reason": "The format requirement is a sound reason to keep the standalone title beat, but it doesn\u2019t require the voiceover to ask the hook\u2019s question again."
+      }
+    ],
+    "unsupported_claims": [],
+    "strongest_moment": "The opening side-by-side: CNET\u2019s under-$50 roundup tells you the price range; WIRED\u2019s up-to-57%-off headphone roundup tells you the maximum advertised discount. The source labels keep the two lists distinct.",
+    "ship_condition": "Restore the final step: after comparing checkout totals, tell viewers to check what price the advertised discount is measured against.",
+    "summary": "The sourced numbers make the hook stronger, and asking for an item and a price cap gives viewers something concrete to comment with. The title still stalls the answer, and the ending now stops one step short of the brief\u2019s shopping method.",
+    "weighted": 7.26,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 6.75,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 4,
+        "clarity": 9,
+        "emotional_arc": 5,
+        "value": 7,
+        "novelty": 6,
+        "factuality": 10,
+        "pacing": 5,
+        "cta": 4
+      },
+      "notes": 3
+    },
+    {
+      "attempt": 2,
+      "weighted": 7.26,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 7,
+        "clarity": 9,
+        "emotional_arc": 5,
+        "value": 6,
+        "novelty": 6,
+        "factuality": 10,
+        "pacing": 5,
+        "cta": 8
+      },
+      "notes": 3
+    }
+  ],
+  "negotiation": {
+    "result": "consensus",
+    "revisions": 1,
+    "arbitration": null,
+    "transcript": [
+      {
+        "round": 1,
+        "angle": "A price cap and a headline discount answer different shopping questions: one sets a limit, while the other describes a reduction.",
+        "gain": 0.51,
+        "fixed_hard_failures": false,
+        "responses": [
+          {
+            "id": "n1",
+            "decision": "accept",
+            "reason": "The hook now leads with both figures and identifies their separate sources."
+          },
+          {
+            "id": "n2",
+            "decision": "push_back",
+            "reason": "A standalone title beat is required by the format. I shortened its question so the script moves quickly to the spending cap."
+          },
+          {
+            "id": "n3",
+            "decision": "accept",
+            "reason": "The closing question now asks for an item and a price cap, matching the on-screen prompt."
+          }
+        ],
+        "rulings": [
+          {
+            "id": "n2",
+            "decision": "concede",
+            "reason": "The format requirement is a sound reason to keep the standalone title beat, but it doesn\u2019t require the voiceover to ask the hook\u2019s question again."
+          }
+        ]
+      }
+    ]
+  },
+  "edit_plan": {
+    "beats": [
+      {
+        "index": 0,
+        "kind": "hook",
+        "shots": [
+          {
+            "query": "bright headphones and price tags on colorful background",
+            "at": ""
+          },
+          {
+            "query": "headphones on bright table close up",
+            "at": "WIRED"
+          },
+          {
+            "query": "person checking prices on phone",
+            "at": "Which tells you"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "what you can afford"
+        ],
+        "pause_before": 0,
+        "ambience": "soft retail store ambience"
+      },
+      {
+        "index": 1,
+        "kind": "title",
+        "shots": [
+          {
+            "query": "bright shopping sale signs in store",
+            "at": ""
+          },
+          {
+            "query": "hand holding price tag close up",
+            "at": "price cap"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [],
+        "pause_before": 0,
+        "ambience": ""
+      },
+      {
+        "index": 2,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "person writing budget in notebook at bright desk",
+            "at": ""
+          },
+          {
+            "query": "calculator and shopping list on white table",
+            "at": "filter"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "spending cap"
+        ],
+        "pause_before": 0,
+        "ambience": "quiet desk room tone"
+      },
+      {
+        "index": 3,
+        "kind": "stat",
+        "shots": [
+          {
+            "query": "person browsing shopping website on laptop in bright room",
+            "at": ""
+          },
+          {
+            "query": "hand checking price tag close up",
+            "at": "under fifty dollars"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "price limit"
+        ],
+        "pause_before": 0,
+        "ambience": "soft indoor room tone"
+      },
+      {
+        "index": 4,
+        "kind": "stat",
+        "shots": [
+          {
+            "query": "headphones on bright table close up",
+            "at": ""
+          },
+          {
+            "query": "discount price tags in brightly lit store",
+            "at": "up to fifty seven percent off"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "a maximum"
+        ],
+        "pause_before": 0.6,
+        "ambience": "soft retail store ambience"
+      },
+      {
+        "index": 5,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "calculator and price tags on white table",
+            "at": ""
+          },
+          {
+            "query": "person comparing shopping lists on paper",
+            "at": "separate lists"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "not the final price"
+        ],
+        "pause_before": 0,
+        "ambience": "quiet desk room tone"
+      },
+      {
+        "index": 6,
+        "kind": "end",
+        "shots": [
+          {
+            "query": "person comparing prices on phone in bright room",
+            "at": ""
+          },
+          {
+            "query": "hand writing shopping list in notebook",
+            "at": "What would you buy"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "things you already wanted"
+        ],
+        "pause_before": 0.6,
+        "ambience": "soft indoor room tone"
+      }
+    ],
+    "thumbnail_prompt": "Vertical 9:16 editorial still life: bright headphones beside two oversized blank price tags, one framed by a bold red discount shape and the other by a crisp green budget boundary, vivid high-contrast lighting, clean uncluttered composition, no text, no logos, no people.",
+    "style_note": "Steady, clean explainer with high-contrast stat cards; clearly distinguish the under-$50 price limit from the up-to-57% discount. Use source labels on the relevant cards."
+  },
+  "sound_plan": {
+    "voice_persona": "authoritative",
+    "direction": {
+      "character": "A savvy shopping guide talking one-to-one with a curious viewer.",
+      "affect": "Engaged and thoughtful, never salesy.",
+      "tone": "Clear, conversational and quietly skeptical of big discount claims.",
+      "pacing": "Around 150 words per minute; move briskly through the setup, then slow slightly for the distinction at the turn.",
+      "emotional_arc": "Open with curiosity, sharpen into a useful distinction, and end with an inviting question.",
+      "emphasis": "Stress the contrast between the price cap and the maximum discount without suggesting the lists cover the same products.",
+      "breath_and_pauses": "Take a short breath between the two sources, pause before the question and let the maximum-discount clarification land."
+    },
+    "delivery": {
+      "0": {
+        "emotion": "Curious challenge",
+        "pace": "conversational",
+        "stress": [
+          "under",
+          "afford"
+        ],
+        "note": "Give each source its own space, then ask the question directly."
+      },
+      "1": {
+        "emotion": "Inviting curiosity",
+        "pace": "brisk",
+        "stress": [
+          "cap",
+          "discount"
+        ],
+        "note": "Frame it as a choice, not a headline announcement."
+      },
+      "2": {
+        "emotion": "Practical reassurance",
+        "pace": "conversational",
+        "stress": [
+          "cap",
+          "filter"
+        ],
+        "note": "Sound as if offering a simple tip to a friend."
+      },
+      "3": {
+        "emotion": "Calm clarity",
+        "pace": "measured",
+        "stress": [
+          "limit",
+          "not"
+        ],
+        "note": "Let the distinction land without overplaying it."
+      },
+      "4": {
+        "emotion": "Cautious skepticism",
+        "pace": "measured",
+        "stress": [
+          "maximum",
+          "every"
+        ],
+        "note": "Cool the delivery and hold briefly before the clarification."
+      },
+      "5": {
+        "emotion": "Helpful precision",
+        "pace": "conversational",
+        "stress": [
+          "final",
+          "separate"
+        ],
+        "note": "Make the two corrections distinct and matter-of-fact."
+      },
+      "6": {
+        "emotion": "Warm invitation",
+        "pace": "conversational",
+        "stress": [
+          "wanted",
+          "cap"
+        ],
+        "note": "Lift into the question and make the final invitation personal."
+      }
+    },
+    "music_query": "minimal electronic documentary",
+    "music_gain_db": -18.0,
+    "drop_at_turn": true,
+    "max_pause": 0.6,
+    "sfx": {
+      "whoosh": "soft transition",
+      "hit": "subtle pulse",
+      "riser": "soft tension",
+      "drop": "muted bass"
+    },
+    "by_kind": {
+      "title": "whoosh"
+    },
+    "voice_id": "cedar",
+    "voice_instructions": "Character: A savvy shopping guide talking one-to-one with a curious viewer.\nAffect: Engaged and thoughtful, never salesy.\nTone: Clear, conversational and quietly skeptical of big discount claims.\nPacing: Around 150 words per minute; move briskly through the setup, then slow slightly for the distinction at the turn.\nEmotional arc: Open with curiosity, sharpen into a useful distinction, and end with an inviting question.\nEmphasis: Stress the contrast between the price cap and the maximum discount without suggesting the lists cover the same products.\nBreath and pauses: Take a short breath between the two sources, pause before the question and let the maximum-discount clarification land."
+  },
+  "story_path": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261125-151634-6589/story.json",
+  "name": "black_friday_price_cap_or_big_di",
+  "video": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261125-151634-6589/video.mp4",
+  "build_dir": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261125-151634-6589/build",
+  "render_log_tail": "elow\n2/7 Timeline: 7 beats, 15 shots, 48.3s\n3/7 Footage (Pexels) + cut points\n    'bright headphones and price tags on colorful background': 3 clip(s), best: video-of-paper-bags-with-sale-tag-5644250\n    'headphones on bright table close up': 3 clip(s), best: close-up-on-hand-taking-cup-and-cleaning-stain-10568255\n    'person checking prices on phone': 3 clip(s), best: elderly-woman-checking-pulse-oximeter-while-on-a-person-s-finger-8088987\n    'bright shopping sale signs in store': 3 clip(s), best: shopping-bag-with-sale-sign-5924971\n    'hand holding price tag close up': 3 clip(s), best: hand-holding-percent-tag-7563824\n    'person writing budget in notebook at bright desk': 3 clip(s), best: a-person-writing-on-notebook-6781988\n    'calculator and shopping list on white table': 3 clip(s), best: a-man-sitting-at-a-table-with-a-calculator-6794403\n    'person browsing shopping website on laptop in bright room': 3 clip(s), best: person-browsing-on-laptop-5586006\n    'hand checking price tag close up': 3 clip(s), best: person-holding-a-tag-5924999\n    'discount price tags in brightly lit store': 3 clip(s), best: a-red-card-for-price-discount-5644247\n    'calculator and price tags on white table': 3 clip(s), best: a-man-sitting-at-a-table-with-a-calculator-6794403\n    'person comparing shopping lists on paper': 3 clip(s), best: writing-to-do-list-on-a-notebook-for-reminders-3832194\n    'person comparing prices on phone in bright room': 3 clip(s), best: person-holding-a-mobile-phone-with-white-screen-6376036\n4/7 Rendering shots\n5/7 Graphics + captions + grain\n      0.0s / 48.3s\n      5.0s / 48.3s\n     10.0s / 48.3s\n     15.0s / 48.3s\n     20.0s / 48.3s\n     25.0s / 48.3s\n     30.0s / 48.3s\n     35.0s / 48.3s\n     40.0s / 48.3s\n     45.0s / 48.3s\n6/7 Sound design + mix\n    freesound 'soft transition': 1 sound(s)\n    freesound 'subtle pulse': 1 sound(s)\n    freesound 'soft tension': 1 sound(s)\n    freesound 'muted bass': 1 sound(s)\n    freesound 'minimal electronic documentary': 0 sound(s)\n    freesound 'minimal electronic': 1 sound(s)\n    freesound 'soft retail store ambience': 0 sound(s)\n    freesound 'soft retail store': 0 sound(s)\n    freesound 'soft retail': 0 sound(s)\n    freesound 'quiet desk room tone': 0 sound(s)\n    freesound 'quiet desk room': 1 sound(s)\n    freesound 'soft indoor room tone': 1 sound(s)\n    freesound 'soft retail store ambience': 0 sound(s)\n    freesound 'soft retail store': 0 sound(s)\n    freesound 'soft retail': 0 sound(s)\n    freesound 'quiet desk room tone': 0 sound(s)\n    narration + music + 6 ambience + 4 sfx\n    music bed: -18.0 LU vs processed VO, source 0.00\u201348.30s\n7/7 Contact sheet + credits\n\nDone: /Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261125-151634-6589/video.mp4 (48.30s)\n\n[2026-11-25 15:18:59.616] [ctranslate2] [thread 1066398] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device=\"mps\".\n",
+  "media": {
+    "exists": true,
+    "duration_s": 48.3,
+    "width": 1080,
+    "height": 1920,
+    "has_video": true,
+    "has_audio": true,
+    "audio_mean_db": -18.0,
+    "audio_max_db": -1.3,
+    "silent_ratio": 0.0,
+    "black_ratio": 0.0,
+    "size_mb": 37.022122
+  },
+  "thumbnail": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261125-151634-6589/thumbnail.png",
+  "finished": "2026-11-25T15:23:01",
+  "cost_usd": 0.129978,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.016918,
+    "writing": 0.046932,
+    "script_qa": 0.0,
+    "direction": 0.006109,
+    "sound": 0.005182,
+    "assemble": 0.0,
+    "render": 0.020272,
+    "media_qa": 0.0,
+    "thumbnail": 0.034565
+  },
+  "ai_calls": 10,
+  "export_errors": [],
+  "errors": []
+}

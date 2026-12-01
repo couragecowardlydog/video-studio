@@ -1,0 +1,8 @@
+file '/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/build/test_thanksgiving_no_narration/shot_7414f0770f87.mp4'
+file '/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/build/test_thanksgiving_no_narration/shot_85afc7834acf.mp4'
+file '/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/build/test_thanksgiving_no_narration/shot_b0bdb946c24b.mp4'
+file '/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/build/test_thanksgiving_no_narration/shot_6de52cef021a.mp4'
+file '/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/build/test_thanksgiving_no_narration/shot_f8f80f9740a8.mp4'
+file '/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/build/test_thanksgiving_no_narration/shot_f85a5e12a572.mp4'
+file '/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/build/test_thanksgiving_no_narration/shot_61dcef3efa65.mp4'
+file '/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/build/test_thanksgiving_no_narration/shot_8c3a50832cc2.mp4'

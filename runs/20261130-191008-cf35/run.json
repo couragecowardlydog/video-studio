@@ -1,0 +1,2583 @@
+{
+  "run_id": "20261130-191008-cf35",
+  "started": "2026-11-30T19:10:08",
+  "status": "delivered",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 281,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 8.2,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "After one player in India had GTA six crash at least seven times on a PlayStation five, Sony India recommended refunding the game, but that recommendation did not diagnose the console or prove the game caused lasting damage.",
+      "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+      "severity": "block",
+      "detail": "The script gives a specific crash count, distinguishes a game refund from a console diagnosis, and explains practical refund and warranty limits."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "track.duration",
+      "ok": false,
+      "value": 86.49,
+      "threshold": [
+        "youtube_shorts",
+        "instagram_reels"
+      ],
+      "severity": "warn",
+      "detail": "92s: publishable on youtube_shorts, instagram_reels; outside the upload window for facebook_reels (max 90s) (publish manually or trim in a later edit)"
+    },
+    {
+      "gate": "media.exists",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.has_video",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.has_audio",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": "no audio stream: video would ship silent"
+    },
+    {
+      "gate": "media.audio_level",
+      "ok": true,
+      "value": -17.1,
+      "threshold": -40,
+      "severity": "block",
+      "detail": "mean volume (dB)"
+    },
+    {
+      "gate": "media.silence",
+      "ok": true,
+      "value": 0.0,
+      "threshold": 0.35,
+      "severity": "block",
+      "detail": "fraction of runtime below -45 dB"
+    },
+    {
+      "gate": "media.duration",
+      "ok": true,
+      "value": 88.97,
+      "threshold": [
+        "youtube_shorts",
+        "instagram_reels",
+        "facebook_reels"
+      ],
+      "severity": "warn",
+      "detail": "89s: publishable on youtube_shorts, instagram_reels, facebook_reels"
+    },
+    {
+      "gate": "media.resolution",
+      "ok": true,
+      "value": "1080x1920",
+      "threshold": "1080x1920",
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.black_frames",
+      "ok": true,
+      "value": 0.006,
+      "threshold": 0.05,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.narration_alignment",
+      "ok": true,
+      "value": 0.993,
+      "threshold": 0.85,
+      "severity": "block",
+      "detail": "share of script words found in the narration audio"
+    },
+    {
+      "gate": "footage.relevance",
+      "ok": true,
+      "value": 5,
+      "threshold": 5,
+      "severity": "warn",
+      "detail": ""
+    }
+  ],
+  "notes": [
+    "showrunner risk: Attribute the refund offer and investigation to the reporting; don't imply that every buyer qualifies or invent eligibility rules.",
+    "showrunner risk: Distinguish reported shutdowns from proven hardware damage; don't claim GTA 6 caused console failures.",
+    "showrunner risk: Keep game refunds separate from warranty repairs, which depend on coverage and whether the fault is a defect.",
+    "script received one bounded quality repair before the final comprehension check"
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "orchestration": "lean",
+  "render": true,
+  "seed": null,
+  "brief": {
+    "topic": "gta 6 playstation 5 refund",
+    "archetype": "explainer",
+    "angle": "Use the reported GTA 6 refunds to show why getting your money back for a crashing game is a separate question from whether the game damaged your PS5.",
+    "audience_value": "Viewers learn what the reported refunds mean for affected PS5 buyers and why a console shutdown alone doesn't establish hardware damage.",
+    "emotion": "curiosity",
+    "why_now": "November 30 reports say Sony is investigating the PS5 error and offering refunds to some affected players, after crashes reportedly persisted through the first update.",
+    "headline_ids": [
+      0,
+      1,
+      2,
+      4,
+      8
+    ],
+    "suitability": 9,
+    "risks": [
+      "Attribute the refund offer and investigation to the reporting; don't imply that every buyer qualifies or invent eligibility rules.",
+      "Distinguish reported shutdowns from proven hardware damage; don't claim GTA 6 caused console failures.",
+      "Keep game refunds separate from warranty repairs, which depend on coverage and whether the fault is a defect."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 0,
+      "title": "GTA 6 players become eligible for refund on PlayStation 5 following 'blackout' error code - GAMINGbible",
+      "source": "GAMINGbible",
+      "date": "Mon, 30 Nov 2026 10:30:00 GMT",
+      "topic": "gta 6 playstation 5 refund"
+    },
+    {
+      "id": 1,
+      "title": "Sony confirms GTA 6 PS5 error is under investigation along with a refund offer - TweakTown",
+      "source": "TweakTown",
+      "date": "Mon, 30 Nov 2026 06:46:10 GMT",
+      "topic": "gta 6 playstation 5 refund"
+    },
+    {
+      "id": 2,
+      "title": "PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck",
+      "source": "Notebookcheck",
+      "date": "Sun, 29 Nov 2026 20:46:00 GMT",
+      "topic": "gta 6 playstation 5 refund"
+    },
+    {
+      "id": 4,
+      "title": "Is GTA 6 breaking PS5 consoles? Players report shutdowns, but no link is proven - Nacionale",
+      "source": "Nacionale",
+      "date": "Sun, 29 Nov 2026 23:28:26 GMT",
+      "topic": "gta 6 playstation 5 refund"
+    },
+    {
+      "id": 8,
+      "title": "Will Sony fix a PS5 that died playing GTA 6? Free if it's under warranty and the fault is a defect - Nacionale",
+      "source": "Nacionale",
+      "date": "Mon, 30 Nov 2026 00:29:00 GMT",
+      "topic": "gta 6 playstation 5 refund"
+    }
+  ],
+  "host": {
+    "name": "Maya Chen",
+    "role": "News & explainers",
+    "voice_persona": "warm",
+    "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+    "voice_id": "marin",
+    "channel": "Signal & Story",
+    "sign_on": {
+      "placement": "after_hook",
+      "line": "I'm Maya Chen, for Signal and Story."
+    }
+  },
+  "playbook": {
+    "archetype": "explainer",
+    "version": 1,
+    "slot": "champion"
+  },
+  "lean": {
+    "steps": {
+      "pick": {
+        "standard_usd": 0.02,
+        "actual_usd": 0.017476,
+        "runs": 1
+      },
+      "evidence": {
+        "standard_usd": 0.3,
+        "actual_usd": 0.366028,
+        "runs": 1
+      },
+      "spine": {
+        "standard_usd": 0.04,
+        "actual_usd": 0.027244,
+        "runs": 1
+      },
+      "script": {
+        "standard_usd": 0.15,
+        "actual_usd": 0.113162,
+        "runs": 1
+      },
+      "sound": {
+        "standard_usd": 0.015,
+        "actual_usd": 0.00715,
+        "runs": 1
+      },
+      "voice": {
+        "standard_usd": 0.0432,
+        "actual_usd": 0.03695,
+        "runs": 1
+      },
+      "visuals": {
+        "standard_usd": 0.05,
+        "actual_usd": 0.022075,
+        "runs": 1
+      },
+      "render": {
+        "standard_usd": 0.03,
+        "actual_usd": 0.013773,
+        "runs": 1
+      },
+      "qa": {
+        "standard_usd": 0.07,
+        "actual_usd": 0.03454,
+        "runs": 1
+      },
+      "publish": {
+        "standard_usd": 0.01,
+        "actual_usd": 0.002741,
+        "runs": 1
+      }
+    },
+    "andon": [],
+    "acknowledged": []
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: gta 6 playstation 5 refund\nAngle: Use the reported GTA 6 refunds to show why getting your money back for a crashing game is a separate question from whether the game damaged your PS5.\nWhy it matters: Viewers learn what the reported refunds mean for affected PS5 buyers and why a console shutdown alone doesn't establish hardware damage.\nRecent coverage:\n- GTA 6 players become eligible for refund on PlayStation 5 following 'blackout' error code - GAMINGbible (GAMINGbible)\n- Sony confirms GTA 6 PS5 error is under investigation along with a refund offer - TweakTown (TweakTown)\n- PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck (Notebookcheck)\n- Is GTA 6 breaking PS5 consoles? Players report shutdowns, but no link is proven - Nacionale (Nacionale)\n- Will Sony fix a PS5 that died playing GTA 6? Free if it's under warranty and the fault is a defect - Nacionale (Nacionale)\nThe finished video must answer these viewer questions; find sourced answers to the ones your desk covers:\n- what: What is it, in plain words?\n- how: How does it work?\n- why_now: Why is it in the news now?\n- scale: How big is it - money, people, size? - with every number that shows its size\n- you: What does it mean for me?\n- myth: What do most people get wrong about it? (if the facts allow)\n- next: What happens next? (if the facts allow)\n",
+    "answer": "### Story desk\nThe reported story is a specific customer-support case: after repeated GTA 6 crashes, Sony India reportedly said no further troubleshooting was available and recommended a faulty-content refund; coverage says the problem persisted after Rockstar\u2019s November 23 update. That is not evidence of a blanket refund policy, and the reported refund addresses the game purchase\u2014not whether a console was damaged. Sony\u2019s US policy generally excludes downloaded games from ordinary change-of-mind refunds but allows an exception for faulty content; the reviewed reports do not establish how many buyers are affected or whether GTA 6 caused any PS5 hardware failures.\n- The reported refund story concerns a PlayStation 5 player in India whose digital copy of GTA 6 repeatedly crashed with error CE-108255-1; the reports trace the case to a support email shared by the player on Reddit. [One player\u2019s case is described in detail.] (Published November 30, 2026) Source: Sony confirms GTA 6 PS5 error is under investigation along with a refund offer <https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html>\n- The player\u2019s PS5 error history reportedly showed GTA 6 crashing with CE-108255-1 at least seven times between the game\u2019s November 19 launch and November 28. [At least 7 crashes; November 19\u201328, 2026] (November 19\u201328, 2026) Source: Sony confirms GTA 6 PS5 error is under investigation along with a refund offer <https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html>\n- According to the support email quoted by TweakTown, Sony India said the error had been reported by multiple users and its technical teams were investigating; the player\u2019s case was escalated to the PlayStation Network team in London, which said no further troubleshooting steps were available for that case. (Published November 30, 2026) Source: Sony confirms GTA 6 PS5 error is under investigation along with a refund offer <https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html>\n- TweakTown reports that Sony recommended a refund under its faulty-digital-content policy after troubleshooting was exhausted, while Notebookcheck describes the player as having received a refund; the coverage does not establish a general refund program. [One reported case] (Published November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- Rockstar\u2019s first post-release update did not resolve the crashes described in the reports. (November 23, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- Sony\u2019s US PlayStation Store policy says a downloaded or streamed game generally cannot be refunded unless it is faulty, and directs customers with faulty content to contact Sony; it also says local law may provide additional rights. [14 days is the usual cancellation window for a game only if downloading or streaming has not started.] Source: PlayStation Store cancellation policy (US) <https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy>\n- The refund reports concern faulty digital content, not a finding that GTA 6 physically damaged a PS5; Nacionale reports that no cause has been established for players\u2019 separate console shutdown or failure reports. (Published November 29, 2026) Source: PS5 shutdowns in GTA 6: cause unproven, Sony silent <https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do>\nNot found: How many players have experienced the CE-108255-1 crash or qualify for a refund: the reports reviewed give no total.; Whether Sony has announced a blanket refund offer, or whether US buyers will receive the same case-by-case treatment described for a Sony India customer: no such announcement was found in the sources reviewed.; Whether the player\u2019s refund was fully processed: TweakTown describes Sony\u2019s email as recommending a refund, while Notebookcheck says the player was refunded.; How many PS5 consoles have shut down or failed during GTA 6, and whether the game caused any hardware damage: Nacionale says those figures and a causal link have not been established.; A public Sony or Rockstar statement about GTA 6 causing PS5 hardware damage: Nacionale reports neither company had addressed hardware failures in the coverage it reviewed.\n\n### Context desk\nThe verifiable distinction is between a Store remedy for a game that may be faulty and a separate question of whether the console itself has a hardware fault. PlayStation\u2019s published U.S. policy gives the ordinary digital-game refund conditions, while the specific GTA VI refund reports and their scope were not confirmed by the official pages reviewed; a law firm describes crash complaints and says it is investigating refund denials. PlayStation\u2019s own launch figures show why the issue drew attention\u2014more than 39 million PS5 players in the launch window\u2014but they do not establish how widespread the crashes were or prove that a shutdown damaged hardware.\n- Rockstar says Grand Theft Auto VI became available worldwide for PlayStation 5 and Xbox Series X|S on November 19, 2026. (November 19, 2026) Source: Grand Theft Auto VI: Out Now <https://www.rockstargames.com/VI/out-now>\n- PlayStation\u2019s U.S. Store policy says a digital game purchase can generally be canceled within 14 days only if downloading or streaming has not started; if the content is faulty, it may still be eligible for a refund. [14 days] Source: PlayStation Store cancellation policy (US) <https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy>\n- PlayStation says refunds may take 30 to 60 days and are normally returned to the original payment method when possible, or credited to the wallet if that is not possible. [30 to 60 days] Source: How to request a refund for a purchase on PlayStation Store <https://www.playstation.com/en-us/support/store/ps-store-refund-request>\n- PlayStation\u2019s cancellation policy covers purchases from the Store and treats physical items separately, so a refund for a game purchase is not, by itself, a finding about whether a PS5 has been damaged. Source: PlayStation Store cancellation policy (US) <https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy>\n- PlayStation said GTA VI was its biggest game launch in its history and reported that more than 39 million unique players had played it on PS5 during its launch period. [More than 39 million unique players] (Launch window ending November 22, 2026) Source: Thank you for making Grand Theft Auto VI the biggest launch in PlayStation history \u2013 PlayStation.Blog <https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history>\n- PlayStation reported 683 million cumulative hours of GTA VI play on PS5 and an average of 17.4 hours per player in the opening days. [683 million hours; 17.4 hours per player] (November 19\u201322, 2026) Source: Thank you for making Grand Theft Auto VI the biggest launch in PlayStation history \u2013 PlayStation.Blog <https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history>\n- PlayStation said GTA VI was the first game played on 70% of newly connected PS5 consoles during the launch period. [70%] (November 19\u201322, 2026) Source: Thank you for making Grand Theft Auto VI the biggest launch in PlayStation history \u2013 PlayStation.Blog <https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history>\n- PlayStation said its partnership with Rockstar reaches back to Grand Theft Auto III on PlayStation 2, placing GTA VI within a relationship spanning five console generations. [Five console generations] (November 23, 2026) Source: Thank you for making Grand Theft Auto VI the biggest launch in PlayStation history \u2013 PlayStation.Blog <https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history>\n- A law firm seeking reports from affected U.S. customers says some PS5 players reported repeated crashes at the same early-story point, and says Rockstar\u2019s November 23 update addressed several crash and story-progression issues; this is the firm\u2019s account, not an official finding about the cause. (November 23, 2026) Source: GTA VI Players Report Repeated PS5 Crashes and Refund Denials | Shub Johns & Holbrook LLP - t.co / X <https://t.co/LR5BDaCLjR>\nNot found: I could not verify from the official PlayStation or Rockstar pages I reviewed whether Sony made a special GTA VI refund offer, who qualified, whether it applied in the United States, or how many customers received refunds. The official PlayStation pages I found publish the general Store policy, not GTA-specific refund terms.; I found no published figure for how many players encountered the reported crash, what share of PS5 buyers were affected, or how many consoles were damaged.; I found no official diagnostic evidence establishing that GTA VI crashes or a console shutdown caused hardware damage, nor a published test ruling out such damage. A shutdown report alone does not establish either conclusion.; I did not find a source in this search that establishes PS5 hardware-warranty coverage for consoles affected while playing GTA VI.\n\n### Numbers desk\nThe reporting describes refunds as case-by-case exceptions for a game Sony Support accepts as faulty\u2014not as proof that every crash qualifies for a refund. One specific refund was reported, but no refund total or affected-player count was published in the sources reviewed. Separately, reports of shutdowns do not establish that GTA 6 damaged PS5 hardware; the coverage itself says a causal link has not been proven.\n- PlayStation Store\u2019s usual refund route is not the same as a guarantee of a refund for a crashing game: Nacionale reported that a downloaded game is normally ineligible for a refund unless it is faulty, and that PlayStation Support must agree the faulty-game exception applies. (November 21, 2026) Source: GTA 6 crash refunds: only via Sony's faulty-game rule <https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code>\n- Nacionale described the ordinary cancellation period as 14 days, but reported that downloading GTA 6 before release would remove buyers from that standard route; the 14-day period is not a promise that a downloaded copy can be returned. [14 days] (November 21, 2026) Source: GTA 6 crash refunds: only via Sony's faulty-game rule <https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code>\n- As a comparison, Notebookcheck reported that Steam gives buyers up to 2 hours to identify a critical problem or decide against a game, while PlayStation Store generally does not offer its normal refund once a title begins downloading. [2 hours] (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- Notebookcheck described at least one specific GTA 6 refund case: a player shared a Sony India support response after troubleshooting did not stop the crashes, and Sony\u2019s final resolution was a refund because the digital game was faulty; the report gives neither the refund amount nor a total count of refunds. [1 documented case in the report] (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- Notebookcheck reported that Rockstar\u2019s first post-release patch did not resolve the reported crashes and that Sony had acknowledged error CE-108255-1 and said the issue was under investigation. [1 first post-release patch] (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- Nacionale reported that, as of November 20, neither Sony nor Rockstar had publicly identified the cause of the crashes or confirmed a fix, so it said refund claims were being handled individually rather than under a confirmed game-wide fault finding. (November 21, 2026) Source: GTA 6 crash refunds: only via Sony's faulty-game rule <https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code>\n- For context on the number of people potentially exposed to the game\u2014not the number affected by crashes\u2014TweakTown reported more than 39 million unique PS5 players, over 684 million hours played, and an average of 17.4 hours per player; that average is a little more than two eight-hour workdays. [More than 39 million unique PS5 players; over 684 million hours; 17.4 hours per player] (November 24, 2026) Source: GTA 6 had 39 million players on PS5 with high penetration rate, Sony confirms <https://www.tweaktown.com/news/114846/gta-6-had-39-million-players-on-ps5-with-high-penetration-rate-sony-confirms/index.html>\n- LADbible reported that one PS5 with shutdown problems showed three named error messages, but also said there was no conclusive evidence that GTA 6 had directly caused permanent console damage. [3 reported error messages on one console] (November 26, 2026) Source: PS5s are blacking out while playing GTA 6, questions asked over who pays if console breaks <https://www.ladbible.com/entertainment/gaming/ps5-blacking-out-playing-gta-6-faq-229859-20261126>\n- GAMINGbible described player reports of PS5 shutdowns but also cautioned that there could be many reasons for a console failure and that the game should not be blamed without evidence. (November 25, 2026) Source: GTA 6 'blackouts begin' on PS5 as consoles shut down amid silence from Sony and Rockstar - GAMINGbible <https://www.gamingbible.com/news/gta-6-blackouts-begin-ps5-consoles-shut-down-293316-20261125>\nNot found: I could not find a published total for GTA 6 PS5 refunds, the dollar value returned, or the percentage of buyers who received refunds in the reports reviewed. The reported individual case does not establish how common refunds are.; I could not find a count or rate for PS5 crashes, shutdowns, or permanently damaged consoles attributable to GTA 6. The coverage reports incidents but does not establish a causal link between the game and hardware damage.; I did not verify the applicable US-specific refund, warranty, or repair rules from an official US Sony source in the pages reviewed. The UK warranty and consumer-rights discussion in the coverage should not be presented as US policy.; I did not verify the US purchase price or the amount of any reported refund from the opened sources.\n\n### People desk\nThe documented refund is a case-by-case remedy for a persistently crashing digital game, not proof that the game damaged a console and not a promise of automatic reimbursement. For viewers, the practical distinction is that seeking money back for faulty software and getting a failed PS5 repaired are separate routes; the reporting does not establish a hardware cause, the number of affected buyers, or a U.S. refund outcome. A shutdown or crash alone does not show that the PS5 has been permanently harmed.\n- A reported GTA 6 refund was for a digital game that kept crashing after troubleshooting; it was not compensation for a damaged PS5. (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- Notebookcheck reported that a Reddit user identified as Altruistic-Swan-3958 shared a Sony India support response saying crashes continued after troubleshooting, the PSN team in London had no further suggestions, and the digital game was refunded as faulty. (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- The reported refund was an exception, not an automatic entitlement: Nacionale says a downloaded PlayStation Store game is normally ineligible for a refund unless it is faulty, and PlayStation Support must agree that the exception applies. (November 21, 2026) Source: GTA 6 crash refunds: only via Sony's faulty-game rule <https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code>\n- The crashing reports include error CE-108255-1, which can send the game back to the PS5 dashboard or freeze play; Rockstar\u2019s first post-release update did not resolve the reported problem. [November 23 (date of first update)] (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- A separate reported incident involved streamer shivjam\u2019s PS5 freezing with visual artifacts and then failing to boot, but the coverage does not establish that GTA 6 caused the hardware failure. (November 24, 2026) Source: PS5 console dies during GTA 6 stream with unusually high power usage measured - Notebookcheck News <https://www.notebookcheck.net/PS5-console-dies-during-GTA-6-stream-with-unusually-high-power-usage-measured.1459165.0.html>\n- Nacionale says a failed console is a hardware-support or retailer-warranty matter, separate from asking PlayStation Store to refund the game. (November 29, 2026) Source: PS5 shutdowns in GTA 6: cause unproven, Sony silent <https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do>\n- A named Polish repair technician who posts as Modyfikator89 reported shutdowns and failed consoles, but Nacionale says the cause is unproven and the technician\u2019s reported power measurement was not independently checked. [About 220 watts at the wall, as reported by the technician] (November 29, 2026) Source: PS5 shutdowns in GTA 6: cause unproven, Sony silent <https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do>\n- The available reporting distinguishes a game crash, a forced restart, and a console that will no longer power on; it says no diagnostic logs or other published evidence confirm that GTA 6 permanently damages PS5 consoles. (November 25, 2026) Source: GTA 6 Is Stress Testing PS5 Consoles To The Limit. Reports of Shutdowns and Consoles Dying, & Graphics Artifacts <https://tech.yahoo.com/gaming/articles/gta-6-stress-testing-ps5-170050303.html>\nNot found: How many PS5 buyers have been refunded, how many consoles have shut down or failed, and how those rates compare with normal failures: Nacionale says no company has published these figures.; The refund amount in the documented case, or whether U.S. buyers have received the same exception: the opened coverage describes a Sony India case but provides no amount or U.S.-specific case.; Whether GTA 6 caused any reported PS5 hardware failure: the opened coverage reports incidents but no confirmed cause or diagnostic evidence.; A verbatim quote from a named expert or publicly issued Sony official on the refund or hardware cause: the refund account paraphrases a support response shared by a Reddit user, and the opened reporting says Sony has not publicly commented on hardware failures.\n\n### Counter desk\nThe reported refunds are an exception for a digital game that keeps crashing, not compensation for a console shown to have been damaged. The reports describe an error-code investigation and at least one refund account, but no published refund totals or confirmed PS5 damage count. Shutdown anecdotes\u2014including a technician\u2019s unverified power reading\u2014do not establish that GTA 6 caused hardware failure; the cause and scale remain unknown.\n- A reported PlayStation refund concerns the digital game purchase after persistent crashes; it is not evidence that Sony accepted responsibility for damage to a PS5. (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- Notebookcheck\u2019s example is a Sony India support response shared by a player on Reddit: after troubleshooting did not stop the crashes, support said the PSN team in London had no further suggestions and the reported resolution was a refund because the digital game was faulty. (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- The refund account is an individual case reported secondhand, not a published Sony policy change or a tally of approved claims. [1 detailed Reddit-shared case] (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- The reported PS5 game crash is associated with error CE-108255-1, which can return the game to the dashboard or freeze it during a cutscene or mission. [CE-108255-1] (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- Notebookcheck reported that Rockstar\u2019s first post-release patch did not resolve the reported crashes. [November 23] (November 23, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- PlayStation\u2019s ordinary digital-game refund route generally closes once a game has started downloading or streaming, while the reported crash refunds rely on the exception for faulty content and support accepting that claim. [14 days] (November 21, 2026) Source: GTA 6 crash refunds: only via Sony's faulty-game rule <https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code>\n- Reports of PS5s shutting down or failing while GTA 6 runs do not establish that the game caused hardware damage; the report says neither Sony nor Rockstar had named a cause or commented on hardware failures. (November 29, 2026) Source: PS5 shutdowns in GTA 6: cause unproven, Sony silent <https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do>\n- Nacionale said it could not establish how many consoles had shut down or failed, whether that rate was unusual, or whether GTA 6 played any part. (November 29, 2026) Source: PS5 shutdowns in GTA 6: cause unproven, Sony silent <https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do>\n- A repair technician\u2019s reported measurement of a PS5 drawing about 220 watts while the player stood beside a parked car was the technician\u2019s own reading and had not been independently checked. [about 220 watts] (November 29, 2026) Source: PS5 shutdowns in GTA 6: cause unproven, Sony silent <https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do>\n- The technician\u2019s reports and suggested explanations are not proof of a GTA 6-caused defect; the coverage also points to dust or manufacturing faults as possible alternative explanations, without establishing a cause. (November 29, 2026) Source: PS5 shutdowns in GTA 6: cause unproven, Sony silent <https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do>\nNot found: I looked for a total number of GTA 6 crash-related refunds and the total amount paid back; the reports reviewed publish neither.; I looked for a count of PS5 shutdowns or confirmed hardware failures, a comparison with normal failure rates, and evidence proving the game caused damage; Nacionale says these figures and a causal link have not been established.; The refund example comes from a Sony India support response shared on Reddit. I could not verify whether US PlayStation Support is granting refunds on the same terms or how many US buyers qualify.; I looked for a public Sony or Rockstar statement identifying the cause of the hardware shutdown reports or confirming a hardware fix; the coverage reviewed reports no such statement.; I could not verify the US warranty terms for a PS5 that fails during gameplay from the opened warranty page, which returned an access error.\n\n### Follow_up_1_consumer_policy desk\nSony\u2019s U.S. PS5 limited warranty is conditional: it covers material defects in materials and workmanship for one year from purchase, and Sony must determine the console is materially defective during that period. If it does, the stated remedy is repair or a factory-recertified replacement at Sony\u2019s option, with the specified console shipping at no charge. A crash or shutdown by itself is not identified on the warranty page as proof of a covered hardware defect.\n- PlayStation\u2019s U.S. PS5 limited hardware warranty covers the original purchaser\u2019s PS5 hardware, including components in the retail box, against material defects in materials and workmanship. Source: PlayStation\u00ae5 Warranties | PlayStation (US) <https://www.playstation.com/en-us/legal/warranties/ps5>\n- The warranty period is one year from the original purchase date, and the warranty is valid only in the United States and Canada. [One year] Source: PlayStation\u00ae5 Warranties | PlayStation (US) <https://www.playstation.com/en-us/legal/warranties/ps5>\n- A repair or replacement is not automatic: if Sony determines the product is materially defective during the warranty period, the stated remedy is repair or replacement with a factory-recertified product, at Sony\u2019s option, at no charge. Source: PlayStation\u00ae5 Warranties | PlayStation (US) <https://www.playstation.com/en-us/legal/warranties/ps5>\n- The warranty also provides no-charge return shipping for the console to an authorized service facility using a prepaid label provided by Sony, and shipping the repaired or factory-recertified replacement console back; that shipping provision excludes peripherals, controllers, accessories and cables. Source: PlayStation\u00ae5 Warranties | PlayStation (US) <https://www.playstation.com/en-us/legal/warranties/ps5>\n- The warranty excludes damage caused by causes unrelated to defective materials or workmanship, including misuse, abuse, negligence, accident or unreasonable use; it also excludes specified damage involving incompatible products or unlicensed peripherals, unauthorized modifications, altered or removed serial numbers, and unauthorized service or opening the product. Source: PlayStation\u00ae5 Warranties | PlayStation (US) <https://www.playstation.com/en-us/legal/warranties/ps5>\nNot found: The PlayStation warranty page does not specify what evidence Sony uses to decide whether a particular console shutdown or crash is a material defect, or whether any GTA 6-related incident qualifies for warranty service. I checked the official U.S. PS5 warranty page; it gives general coverage and exclusions, not a game-specific rule.",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "The reported story is a specific customer-support case: after repeated GTA 6 crashes, Sony India reportedly said no further troubleshooting was available and recommended a faulty-content refund; coverage says the problem persisted after Rockstar\u2019s November 23 update. That is not evidence of a blanket refund policy, and the reported refund addresses the game purchase\u2014not whether a console was damaged. Sony\u2019s US policy generally excludes downloaded games from ordinary change-of-mind refunds but allows an exception for faulty content; the reviewed reports do not establish how many buyers are affected or whether GTA 6 caused any PS5 hardware failures.\n- The reported refund story concerns a PlayStation 5 player in India whose digital copy of GTA 6 repeatedly crashed with error CE-108255-1; the reports trace the case to a support email shared by the player on Reddit. [One player\u2019s case is described in detail.] (Published November 30, 2026) Source: Sony confirms GTA 6 PS5 error is under investigation along with a refund offer <https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html>\n- The player\u2019s PS5 error history reportedly showed GTA 6 crashing with CE-108255-1 at least seven times between the game\u2019s November 19 launch and November 28. [At least 7 crashes; November 19\u201328, 2026] (November 19\u201328, 2026) Source: Sony confirms GTA 6 PS5 error is under investigation along with a refund offer <https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html>\n- According to the support email quoted by TweakTown, Sony India said the error had been reported by multiple users and its technical teams were investigating; the player\u2019s case was escalated to the PlayStation Network team in London, which said no further troubleshooting steps were available for that case. (Published November 30, 2026) Source: Sony confirms GTA 6 PS5 error is under investigation along with a refund offer <https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html>\n- TweakTown reports that Sony recommended a refund under its faulty-digital-content policy after troubleshooting was exhausted, while Notebookcheck describes the player as having received a refund; the coverage does not establish a general refund program. [One reported case] (Published November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- Rockstar\u2019s first post-release update did not resolve the crashes described in the reports. (November 23, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- Sony\u2019s US PlayStation Store policy says a downloaded or streamed game generally cannot be refunded unless it is faulty, and directs customers with faulty content to contact Sony; it also says local law may provide additional rights. [14 days is the usual cancellation window for a game only if downloading or streaming has not started.] Source: PlayStation Store cancellation policy (US) <https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy>\n- The refund reports concern faulty digital content, not a finding that GTA 6 physically damaged a PS5; Nacionale reports that no cause has been established for players\u2019 separate console shutdown or failure reports. (Published November 29, 2026) Source: PS5 shutdowns in GTA 6: cause unproven, Sony silent <https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do>\nNot found: How many players have experienced the CE-108255-1 crash or qualify for a refund: the reports reviewed give no total.; Whether Sony has announced a blanket refund offer, or whether US buyers will receive the same case-by-case treatment described for a Sony India customer: no such announcement was found in the sources reviewed.; Whether the player\u2019s refund was fully processed: TweakTown describes Sony\u2019s email as recommending a refund, while Notebookcheck says the player was refunded.; How many PS5 consoles have shut down or failed during GTA 6, and whether the game caused any hardware damage: Nacionale says those figures and a causal link have not been established.; A public Sony or Rockstar statement about GTA 6 causing PS5 hardware damage: Nacionale reports neither company had addressed hardware failures in the coverage it reviewed.",
+        "findings": [
+          {
+            "claim": "The reported refund story concerns a PlayStation 5 player in India whose digital copy of GTA 6 repeatedly crashed with error CE-108255-1; the reports trace the case to a support email shared by the player on Reddit.",
+            "figure": "One player\u2019s case is described in detail.",
+            "source_url": "https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html",
+            "date": "Published November 30, 2026"
+          },
+          {
+            "claim": "The player\u2019s PS5 error history reportedly showed GTA 6 crashing with CE-108255-1 at least seven times between the game\u2019s November 19 launch and November 28.",
+            "figure": "At least 7 crashes; November 19\u201328, 2026",
+            "source_url": "https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html",
+            "date": "November 19\u201328, 2026"
+          },
+          {
+            "claim": "According to the support email quoted by TweakTown, Sony India said the error had been reported by multiple users and its technical teams were investigating; the player\u2019s case was escalated to the PlayStation Network team in London, which said no further troubleshooting steps were available for that case.",
+            "figure": "",
+            "source_url": "https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html",
+            "date": "Published November 30, 2026"
+          },
+          {
+            "claim": "TweakTown reports that Sony recommended a refund under its faulty-digital-content policy after troubleshooting was exhausted, while Notebookcheck describes the player as having received a refund; the coverage does not establish a general refund program.",
+            "figure": "One reported case",
+            "source_url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+            "date": "Published November 29, 2026"
+          },
+          {
+            "claim": "Rockstar\u2019s first post-release update did not resolve the crashes described in the reports.",
+            "figure": "",
+            "source_url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+            "date": "November 23, 2026"
+          },
+          {
+            "claim": "Sony\u2019s US PlayStation Store policy says a downloaded or streamed game generally cannot be refunded unless it is faulty, and directs customers with faulty content to contact Sony; it also says local law may provide additional rights.",
+            "figure": "14 days is the usual cancellation window for a game only if downloading or streaming has not started.",
+            "source_url": "https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy",
+            "date": ""
+          },
+          {
+            "claim": "The refund reports concern faulty digital content, not a finding that GTA 6 physically damaged a PS5; Nacionale reports that no cause has been established for players\u2019 separate console shutdown or failure reports.",
+            "figure": "",
+            "source_url": "https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do",
+            "date": "Published November 29, 2026"
+          }
+        ],
+        "unknown": [
+          "How many players have experienced the CE-108255-1 crash or qualify for a refund: the reports reviewed give no total.",
+          "Whether Sony has announced a blanket refund offer, or whether US buyers will receive the same case-by-case treatment described for a Sony India customer: no such announcement was found in the sources reviewed.",
+          "Whether the player\u2019s refund was fully processed: TweakTown describes Sony\u2019s email as recommending a refund, while Notebookcheck says the player was refunded.",
+          "How many PS5 consoles have shut down or failed during GTA 6, and whether the game caused any hardware damage: Nacionale says those figures and a causal link have not been established.",
+          "A public Sony or Rockstar statement about GTA 6 causing PS5 hardware damage: Nacionale reports neither company had addressed hardware failures in the coverage it reviewed."
+        ],
+        "sources": [
+          {
+            "title": "Sony confirms GTA 6 PS5 error is under investigation along with a refund offer",
+            "url": "https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html"
+          },
+          {
+            "title": "PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News",
+            "url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html"
+          },
+          {
+            "title": "PlayStation Store cancellation policy (US)",
+            "url": "https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy"
+          },
+          {
+            "title": "PS5 shutdowns in GTA 6: cause unproven, Sony silent",
+            "url": "https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "context",
+        "answer": "The verifiable distinction is between a Store remedy for a game that may be faulty and a separate question of whether the console itself has a hardware fault. PlayStation\u2019s published U.S. policy gives the ordinary digital-game refund conditions, while the specific GTA VI refund reports and their scope were not confirmed by the official pages reviewed; a law firm describes crash complaints and says it is investigating refund denials. PlayStation\u2019s own launch figures show why the issue drew attention\u2014more than 39 million PS5 players in the launch window\u2014but they do not establish how widespread the crashes were or prove that a shutdown damaged hardware.\n- Rockstar says Grand Theft Auto VI became available worldwide for PlayStation 5 and Xbox Series X|S on November 19, 2026. (November 19, 2026) Source: Grand Theft Auto VI: Out Now <https://www.rockstargames.com/VI/out-now>\n- PlayStation\u2019s U.S. Store policy says a digital game purchase can generally be canceled within 14 days only if downloading or streaming has not started; if the content is faulty, it may still be eligible for a refund. [14 days] Source: PlayStation Store cancellation policy (US) <https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy>\n- PlayStation says refunds may take 30 to 60 days and are normally returned to the original payment method when possible, or credited to the wallet if that is not possible. [30 to 60 days] Source: How to request a refund for a purchase on PlayStation Store <https://www.playstation.com/en-us/support/store/ps-store-refund-request>\n- PlayStation\u2019s cancellation policy covers purchases from the Store and treats physical items separately, so a refund for a game purchase is not, by itself, a finding about whether a PS5 has been damaged. Source: PlayStation Store cancellation policy (US) <https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy>\n- PlayStation said GTA VI was its biggest game launch in its history and reported that more than 39 million unique players had played it on PS5 during its launch period. [More than 39 million unique players] (Launch window ending November 22, 2026) Source: Thank you for making Grand Theft Auto VI the biggest launch in PlayStation history \u2013 PlayStation.Blog <https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history>\n- PlayStation reported 683 million cumulative hours of GTA VI play on PS5 and an average of 17.4 hours per player in the opening days. [683 million hours; 17.4 hours per player] (November 19\u201322, 2026) Source: Thank you for making Grand Theft Auto VI the biggest launch in PlayStation history \u2013 PlayStation.Blog <https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history>\n- PlayStation said GTA VI was the first game played on 70% of newly connected PS5 consoles during the launch period. [70%] (November 19\u201322, 2026) Source: Thank you for making Grand Theft Auto VI the biggest launch in PlayStation history \u2013 PlayStation.Blog <https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history>\n- PlayStation said its partnership with Rockstar reaches back to Grand Theft Auto III on PlayStation 2, placing GTA VI within a relationship spanning five console generations. [Five console generations] (November 23, 2026) Source: Thank you for making Grand Theft Auto VI the biggest launch in PlayStation history \u2013 PlayStation.Blog <https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history>\n- A law firm seeking reports from affected U.S. customers says some PS5 players reported repeated crashes at the same early-story point, and says Rockstar\u2019s November 23 update addressed several crash and story-progression issues; this is the firm\u2019s account, not an official finding about the cause. (November 23, 2026) Source: GTA VI Players Report Repeated PS5 Crashes and Refund Denials | Shub Johns & Holbrook LLP - t.co / X <https://t.co/LR5BDaCLjR>\nNot found: I could not verify from the official PlayStation or Rockstar pages I reviewed whether Sony made a special GTA VI refund offer, who qualified, whether it applied in the United States, or how many customers received refunds. The official PlayStation pages I found publish the general Store policy, not GTA-specific refund terms.; I found no published figure for how many players encountered the reported crash, what share of PS5 buyers were affected, or how many consoles were damaged.; I found no official diagnostic evidence establishing that GTA VI crashes or a console shutdown caused hardware damage, nor a published test ruling out such damage. A shutdown report alone does not establish either conclusion.; I did not find a source in this search that establishes PS5 hardware-warranty coverage for consoles affected while playing GTA VI.",
+        "findings": [
+          {
+            "claim": "Rockstar says Grand Theft Auto VI became available worldwide for PlayStation 5 and Xbox Series X|S on November 19, 2026.",
+            "figure": "",
+            "source_url": "https://www.rockstargames.com/VI/out-now",
+            "date": "November 19, 2026"
+          },
+          {
+            "claim": "PlayStation\u2019s U.S. Store policy says a digital game purchase can generally be canceled within 14 days only if downloading or streaming has not started; if the content is faulty, it may still be eligible for a refund.",
+            "figure": "14 days",
+            "source_url": "https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy",
+            "date": ""
+          },
+          {
+            "claim": "PlayStation says refunds may take 30 to 60 days and are normally returned to the original payment method when possible, or credited to the wallet if that is not possible.",
+            "figure": "30 to 60 days",
+            "source_url": "https://www.playstation.com/en-us/support/store/ps-store-refund-request",
+            "date": ""
+          },
+          {
+            "claim": "PlayStation\u2019s cancellation policy covers purchases from the Store and treats physical items separately, so a refund for a game purchase is not, by itself, a finding about whether a PS5 has been damaged.",
+            "figure": "",
+            "source_url": "https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy",
+            "date": ""
+          },
+          {
+            "claim": "PlayStation said GTA VI was its biggest game launch in its history and reported that more than 39 million unique players had played it on PS5 during its launch period.",
+            "figure": "More than 39 million unique players",
+            "source_url": "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history",
+            "date": "Launch window ending November 22, 2026"
+          },
+          {
+            "claim": "PlayStation reported 683 million cumulative hours of GTA VI play on PS5 and an average of 17.4 hours per player in the opening days.",
+            "figure": "683 million hours; 17.4 hours per player",
+            "source_url": "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history",
+            "date": "November 19\u201322, 2026"
+          },
+          {
+            "claim": "PlayStation said GTA VI was the first game played on 70% of newly connected PS5 consoles during the launch period.",
+            "figure": "70%",
+            "source_url": "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history",
+            "date": "November 19\u201322, 2026"
+          },
+          {
+            "claim": "PlayStation said its partnership with Rockstar reaches back to Grand Theft Auto III on PlayStation 2, placing GTA VI within a relationship spanning five console generations.",
+            "figure": "Five console generations",
+            "source_url": "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history",
+            "date": "November 23, 2026"
+          },
+          {
+            "claim": "A law firm seeking reports from affected U.S. customers says some PS5 players reported repeated crashes at the same early-story point, and says Rockstar\u2019s November 23 update addressed several crash and story-progression issues; this is the firm\u2019s account, not an official finding about the cause.",
+            "figure": "",
+            "source_url": "https://t.co/LR5BDaCLjR",
+            "date": "November 23, 2026"
+          }
+        ],
+        "unknown": [
+          "I could not verify from the official PlayStation or Rockstar pages I reviewed whether Sony made a special GTA VI refund offer, who qualified, whether it applied in the United States, or how many customers received refunds. The official PlayStation pages I found publish the general Store policy, not GTA-specific refund terms.",
+          "I found no published figure for how many players encountered the reported crash, what share of PS5 buyers were affected, or how many consoles were damaged.",
+          "I found no official diagnostic evidence establishing that GTA VI crashes or a console shutdown caused hardware damage, nor a published test ruling out such damage. A shutdown report alone does not establish either conclusion.",
+          "I did not find a source in this search that establishes PS5 hardware-warranty coverage for consoles affected while playing GTA VI."
+        ],
+        "sources": [
+          {
+            "title": "Grand Theft Auto VI: Out Now",
+            "url": "https://www.rockstargames.com/VI/out-now"
+          },
+          {
+            "title": "PlayStation Store cancellation policy (US)",
+            "url": "https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy"
+          },
+          {
+            "title": "How to request a refund for a purchase on PlayStation Store",
+            "url": "https://www.playstation.com/en-us/support/store/ps-store-refund-request"
+          },
+          {
+            "title": "Thank you for making Grand Theft Auto VI the biggest launch in PlayStation history \u2013 PlayStation.Blog",
+            "url": "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history"
+          },
+          {
+            "title": "GTA VI Players Report Repeated PS5 Crashes and Refund Denials | Shub Johns & Holbrook LLP - t.co / X",
+            "url": "https://t.co/LR5BDaCLjR"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "numbers",
+        "answer": "The reporting describes refunds as case-by-case exceptions for a game Sony Support accepts as faulty\u2014not as proof that every crash qualifies for a refund. One specific refund was reported, but no refund total or affected-player count was published in the sources reviewed. Separately, reports of shutdowns do not establish that GTA 6 damaged PS5 hardware; the coverage itself says a causal link has not been proven.\n- PlayStation Store\u2019s usual refund route is not the same as a guarantee of a refund for a crashing game: Nacionale reported that a downloaded game is normally ineligible for a refund unless it is faulty, and that PlayStation Support must agree the faulty-game exception applies. (November 21, 2026) Source: GTA 6 crash refunds: only via Sony's faulty-game rule <https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code>\n- Nacionale described the ordinary cancellation period as 14 days, but reported that downloading GTA 6 before release would remove buyers from that standard route; the 14-day period is not a promise that a downloaded copy can be returned. [14 days] (November 21, 2026) Source: GTA 6 crash refunds: only via Sony's faulty-game rule <https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code>\n- As a comparison, Notebookcheck reported that Steam gives buyers up to 2 hours to identify a critical problem or decide against a game, while PlayStation Store generally does not offer its normal refund once a title begins downloading. [2 hours] (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- Notebookcheck described at least one specific GTA 6 refund case: a player shared a Sony India support response after troubleshooting did not stop the crashes, and Sony\u2019s final resolution was a refund because the digital game was faulty; the report gives neither the refund amount nor a total count of refunds. [1 documented case in the report] (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- Notebookcheck reported that Rockstar\u2019s first post-release patch did not resolve the reported crashes and that Sony had acknowledged error CE-108255-1 and said the issue was under investigation. [1 first post-release patch] (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- Nacionale reported that, as of November 20, neither Sony nor Rockstar had publicly identified the cause of the crashes or confirmed a fix, so it said refund claims were being handled individually rather than under a confirmed game-wide fault finding. (November 21, 2026) Source: GTA 6 crash refunds: only via Sony's faulty-game rule <https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code>\n- For context on the number of people potentially exposed to the game\u2014not the number affected by crashes\u2014TweakTown reported more than 39 million unique PS5 players, over 684 million hours played, and an average of 17.4 hours per player; that average is a little more than two eight-hour workdays. [More than 39 million unique PS5 players; over 684 million hours; 17.4 hours per player] (November 24, 2026) Source: GTA 6 had 39 million players on PS5 with high penetration rate, Sony confirms <https://www.tweaktown.com/news/114846/gta-6-had-39-million-players-on-ps5-with-high-penetration-rate-sony-confirms/index.html>\n- LADbible reported that one PS5 with shutdown problems showed three named error messages, but also said there was no conclusive evidence that GTA 6 had directly caused permanent console damage. [3 reported error messages on one console] (November 26, 2026) Source: PS5s are blacking out while playing GTA 6, questions asked over who pays if console breaks <https://www.ladbible.com/entertainment/gaming/ps5-blacking-out-playing-gta-6-faq-229859-20261126>\n- GAMINGbible described player reports of PS5 shutdowns but also cautioned that there could be many reasons for a console failure and that the game should not be blamed without evidence. (November 25, 2026) Source: GTA 6 'blackouts begin' on PS5 as consoles shut down amid silence from Sony and Rockstar - GAMINGbible <https://www.gamingbible.com/news/gta-6-blackouts-begin-ps5-consoles-shut-down-293316-20261125>\nNot found: I could not find a published total for GTA 6 PS5 refunds, the dollar value returned, or the percentage of buyers who received refunds in the reports reviewed. The reported individual case does not establish how common refunds are.; I could not find a count or rate for PS5 crashes, shutdowns, or permanently damaged consoles attributable to GTA 6. The coverage reports incidents but does not establish a causal link between the game and hardware damage.; I did not verify the applicable US-specific refund, warranty, or repair rules from an official US Sony source in the pages reviewed. The UK warranty and consumer-rights discussion in the coverage should not be presented as US policy.; I did not verify the US purchase price or the amount of any reported refund from the opened sources.",
+        "findings": [
+          {
+            "claim": "PlayStation Store\u2019s usual refund route is not the same as a guarantee of a refund for a crashing game: Nacionale reported that a downloaded game is normally ineligible for a refund unless it is faulty, and that PlayStation Support must agree the faulty-game exception applies.",
+            "figure": "",
+            "source_url": "https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code",
+            "date": "November 21, 2026"
+          },
+          {
+            "claim": "Nacionale described the ordinary cancellation period as 14 days, but reported that downloading GTA 6 before release would remove buyers from that standard route; the 14-day period is not a promise that a downloaded copy can be returned.",
+            "figure": "14 days",
+            "source_url": "https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code",
+            "date": "November 21, 2026"
+          },
+          {
+            "claim": "As a comparison, Notebookcheck reported that Steam gives buyers up to 2 hours to identify a critical problem or decide against a game, while PlayStation Store generally does not offer its normal refund once a title begins downloading.",
+            "figure": "2 hours",
+            "source_url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "Notebookcheck described at least one specific GTA 6 refund case: a player shared a Sony India support response after troubleshooting did not stop the crashes, and Sony\u2019s final resolution was a refund because the digital game was faulty; the report gives neither the refund amount nor a total count of refunds.",
+            "figure": "1 documented case in the report",
+            "source_url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "Notebookcheck reported that Rockstar\u2019s first post-release patch did not resolve the reported crashes and that Sony had acknowledged error CE-108255-1 and said the issue was under investigation.",
+            "figure": "1 first post-release patch",
+            "source_url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "Nacionale reported that, as of November 20, neither Sony nor Rockstar had publicly identified the cause of the crashes or confirmed a fix, so it said refund claims were being handled individually rather than under a confirmed game-wide fault finding.",
+            "figure": "",
+            "source_url": "https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code",
+            "date": "November 21, 2026"
+          },
+          {
+            "claim": "For context on the number of people potentially exposed to the game\u2014not the number affected by crashes\u2014TweakTown reported more than 39 million unique PS5 players, over 684 million hours played, and an average of 17.4 hours per player; that average is a little more than two eight-hour workdays.",
+            "figure": "More than 39 million unique PS5 players; over 684 million hours; 17.4 hours per player",
+            "source_url": "https://www.tweaktown.com/news/114846/gta-6-had-39-million-players-on-ps5-with-high-penetration-rate-sony-confirms/index.html",
+            "date": "November 24, 2026"
+          },
+          {
+            "claim": "LADbible reported that one PS5 with shutdown problems showed three named error messages, but also said there was no conclusive evidence that GTA 6 had directly caused permanent console damage.",
+            "figure": "3 reported error messages on one console",
+            "source_url": "https://www.ladbible.com/entertainment/gaming/ps5-blacking-out-playing-gta-6-faq-229859-20261126",
+            "date": "November 26, 2026"
+          },
+          {
+            "claim": "GAMINGbible described player reports of PS5 shutdowns but also cautioned that there could be many reasons for a console failure and that the game should not be blamed without evidence.",
+            "figure": "",
+            "source_url": "https://www.gamingbible.com/news/gta-6-blackouts-begin-ps5-consoles-shut-down-293316-20261125",
+            "date": "November 25, 2026"
+          }
+        ],
+        "unknown": [
+          "I could not find a published total for GTA 6 PS5 refunds, the dollar value returned, or the percentage of buyers who received refunds in the reports reviewed. The reported individual case does not establish how common refunds are.",
+          "I could not find a count or rate for PS5 crashes, shutdowns, or permanently damaged consoles attributable to GTA 6. The coverage reports incidents but does not establish a causal link between the game and hardware damage.",
+          "I did not verify the applicable US-specific refund, warranty, or repair rules from an official US Sony source in the pages reviewed. The UK warranty and consumer-rights discussion in the coverage should not be presented as US policy.",
+          "I did not verify the US purchase price or the amount of any reported refund from the opened sources."
+        ],
+        "sources": [
+          {
+            "title": "GTA 6 crash refunds: only via Sony's faulty-game rule",
+            "url": "https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code"
+          },
+          {
+            "title": "PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News",
+            "url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html"
+          },
+          {
+            "title": "GTA 6 had 39 million players on PS5 with high penetration rate, Sony confirms",
+            "url": "https://www.tweaktown.com/news/114846/gta-6-had-39-million-players-on-ps5-with-high-penetration-rate-sony-confirms/index.html"
+          },
+          {
+            "title": "PS5s are blacking out while playing GTA 6, questions asked over who pays if console breaks",
+            "url": "https://www.ladbible.com/entertainment/gaming/ps5-blacking-out-playing-gta-6-faq-229859-20261126"
+          },
+          {
+            "title": "GTA 6 'blackouts begin' on PS5 as consoles shut down amid silence from Sony and Rockstar - GAMINGbible",
+            "url": "https://www.gamingbible.com/news/gta-6-blackouts-begin-ps5-consoles-shut-down-293316-20261125"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "people",
+        "answer": "The documented refund is a case-by-case remedy for a persistently crashing digital game, not proof that the game damaged a console and not a promise of automatic reimbursement. For viewers, the practical distinction is that seeking money back for faulty software and getting a failed PS5 repaired are separate routes; the reporting does not establish a hardware cause, the number of affected buyers, or a U.S. refund outcome. A shutdown or crash alone does not show that the PS5 has been permanently harmed.\n- A reported GTA 6 refund was for a digital game that kept crashing after troubleshooting; it was not compensation for a damaged PS5. (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- Notebookcheck reported that a Reddit user identified as Altruistic-Swan-3958 shared a Sony India support response saying crashes continued after troubleshooting, the PSN team in London had no further suggestions, and the digital game was refunded as faulty. (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- The reported refund was an exception, not an automatic entitlement: Nacionale says a downloaded PlayStation Store game is normally ineligible for a refund unless it is faulty, and PlayStation Support must agree that the exception applies. (November 21, 2026) Source: GTA 6 crash refunds: only via Sony's faulty-game rule <https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code>\n- The crashing reports include error CE-108255-1, which can send the game back to the PS5 dashboard or freeze play; Rockstar\u2019s first post-release update did not resolve the reported problem. [November 23 (date of first update)] (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- A separate reported incident involved streamer shivjam\u2019s PS5 freezing with visual artifacts and then failing to boot, but the coverage does not establish that GTA 6 caused the hardware failure. (November 24, 2026) Source: PS5 console dies during GTA 6 stream with unusually high power usage measured - Notebookcheck News <https://www.notebookcheck.net/PS5-console-dies-during-GTA-6-stream-with-unusually-high-power-usage-measured.1459165.0.html>\n- Nacionale says a failed console is a hardware-support or retailer-warranty matter, separate from asking PlayStation Store to refund the game. (November 29, 2026) Source: PS5 shutdowns in GTA 6: cause unproven, Sony silent <https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do>\n- A named Polish repair technician who posts as Modyfikator89 reported shutdowns and failed consoles, but Nacionale says the cause is unproven and the technician\u2019s reported power measurement was not independently checked. [About 220 watts at the wall, as reported by the technician] (November 29, 2026) Source: PS5 shutdowns in GTA 6: cause unproven, Sony silent <https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do>\n- The available reporting distinguishes a game crash, a forced restart, and a console that will no longer power on; it says no diagnostic logs or other published evidence confirm that GTA 6 permanently damages PS5 consoles. (November 25, 2026) Source: GTA 6 Is Stress Testing PS5 Consoles To The Limit. Reports of Shutdowns and Consoles Dying, & Graphics Artifacts <https://tech.yahoo.com/gaming/articles/gta-6-stress-testing-ps5-170050303.html>\nNot found: How many PS5 buyers have been refunded, how many consoles have shut down or failed, and how those rates compare with normal failures: Nacionale says no company has published these figures.; The refund amount in the documented case, or whether U.S. buyers have received the same exception: the opened coverage describes a Sony India case but provides no amount or U.S.-specific case.; Whether GTA 6 caused any reported PS5 hardware failure: the opened coverage reports incidents but no confirmed cause or diagnostic evidence.; A verbatim quote from a named expert or publicly issued Sony official on the refund or hardware cause: the refund account paraphrases a support response shared by a Reddit user, and the opened reporting says Sony has not publicly commented on hardware failures.",
+        "findings": [
+          {
+            "claim": "A reported GTA 6 refund was for a digital game that kept crashing after troubleshooting; it was not compensation for a damaged PS5.",
+            "figure": "",
+            "source_url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "Notebookcheck reported that a Reddit user identified as Altruistic-Swan-3958 shared a Sony India support response saying crashes continued after troubleshooting, the PSN team in London had no further suggestions, and the digital game was refunded as faulty.",
+            "figure": "",
+            "source_url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "The reported refund was an exception, not an automatic entitlement: Nacionale says a downloaded PlayStation Store game is normally ineligible for a refund unless it is faulty, and PlayStation Support must agree that the exception applies.",
+            "figure": "",
+            "source_url": "https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code",
+            "date": "November 21, 2026"
+          },
+          {
+            "claim": "The crashing reports include error CE-108255-1, which can send the game back to the PS5 dashboard or freeze play; Rockstar\u2019s first post-release update did not resolve the reported problem.",
+            "figure": "November 23 (date of first update)",
+            "source_url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "A separate reported incident involved streamer shivjam\u2019s PS5 freezing with visual artifacts and then failing to boot, but the coverage does not establish that GTA 6 caused the hardware failure.",
+            "figure": "",
+            "source_url": "https://www.notebookcheck.net/PS5-console-dies-during-GTA-6-stream-with-unusually-high-power-usage-measured.1459165.0.html",
+            "date": "November 24, 2026"
+          },
+          {
+            "claim": "Nacionale says a failed console is a hardware-support or retailer-warranty matter, separate from asking PlayStation Store to refund the game.",
+            "figure": "",
+            "source_url": "https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "A named Polish repair technician who posts as Modyfikator89 reported shutdowns and failed consoles, but Nacionale says the cause is unproven and the technician\u2019s reported power measurement was not independently checked.",
+            "figure": "About 220 watts at the wall, as reported by the technician",
+            "source_url": "https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "The available reporting distinguishes a game crash, a forced restart, and a console that will no longer power on; it says no diagnostic logs or other published evidence confirm that GTA 6 permanently damages PS5 consoles.",
+            "figure": "",
+            "source_url": "https://tech.yahoo.com/gaming/articles/gta-6-stress-testing-ps5-170050303.html",
+            "date": "November 25, 2026"
+          }
+        ],
+        "unknown": [
+          "How many PS5 buyers have been refunded, how many consoles have shut down or failed, and how those rates compare with normal failures: Nacionale says no company has published these figures.",
+          "The refund amount in the documented case, or whether U.S. buyers have received the same exception: the opened coverage describes a Sony India case but provides no amount or U.S.-specific case.",
+          "Whether GTA 6 caused any reported PS5 hardware failure: the opened coverage reports incidents but no confirmed cause or diagnostic evidence.",
+          "A verbatim quote from a named expert or publicly issued Sony official on the refund or hardware cause: the refund account paraphrases a support response shared by a Reddit user, and the opened reporting says Sony has not publicly commented on hardware failures."
+        ],
+        "sources": [
+          {
+            "title": "PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News",
+            "url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html"
+          },
+          {
+            "title": "GTA 6 crash refunds: only via Sony's faulty-game rule",
+            "url": "https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code"
+          },
+          {
+            "title": "PS5 console dies during GTA 6 stream with unusually high power usage measured - Notebookcheck News",
+            "url": "https://www.notebookcheck.net/PS5-console-dies-during-GTA-6-stream-with-unusually-high-power-usage-measured.1459165.0.html"
+          },
+          {
+            "title": "PS5 shutdowns in GTA 6: cause unproven, Sony silent",
+            "url": "https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do"
+          },
+          {
+            "title": "GTA 6 Is Stress Testing PS5 Consoles To The Limit. Reports of Shutdowns and Consoles Dying, & Graphics Artifacts",
+            "url": "https://tech.yahoo.com/gaming/articles/gta-6-stress-testing-ps5-170050303.html"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "counter",
+        "answer": "The reported refunds are an exception for a digital game that keeps crashing, not compensation for a console shown to have been damaged. The reports describe an error-code investigation and at least one refund account, but no published refund totals or confirmed PS5 damage count. Shutdown anecdotes\u2014including a technician\u2019s unverified power reading\u2014do not establish that GTA 6 caused hardware failure; the cause and scale remain unknown.\n- A reported PlayStation refund concerns the digital game purchase after persistent crashes; it is not evidence that Sony accepted responsibility for damage to a PS5. (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- Notebookcheck\u2019s example is a Sony India support response shared by a player on Reddit: after troubleshooting did not stop the crashes, support said the PSN team in London had no further suggestions and the reported resolution was a refund because the digital game was faulty. (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- The refund account is an individual case reported secondhand, not a published Sony policy change or a tally of approved claims. [1 detailed Reddit-shared case] (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- The reported PS5 game crash is associated with error CE-108255-1, which can return the game to the dashboard or freeze it during a cutscene or mission. [CE-108255-1] (November 29, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- Notebookcheck reported that Rockstar\u2019s first post-release patch did not resolve the reported crashes. [November 23] (November 23, 2026) Source: PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News <https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html>\n- PlayStation\u2019s ordinary digital-game refund route generally closes once a game has started downloading or streaming, while the reported crash refunds rely on the exception for faulty content and support accepting that claim. [14 days] (November 21, 2026) Source: GTA 6 crash refunds: only via Sony's faulty-game rule <https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code>\n- Reports of PS5s shutting down or failing while GTA 6 runs do not establish that the game caused hardware damage; the report says neither Sony nor Rockstar had named a cause or commented on hardware failures. (November 29, 2026) Source: PS5 shutdowns in GTA 6: cause unproven, Sony silent <https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do>\n- Nacionale said it could not establish how many consoles had shut down or failed, whether that rate was unusual, or whether GTA 6 played any part. (November 29, 2026) Source: PS5 shutdowns in GTA 6: cause unproven, Sony silent <https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do>\n- A repair technician\u2019s reported measurement of a PS5 drawing about 220 watts while the player stood beside a parked car was the technician\u2019s own reading and had not been independently checked. [about 220 watts] (November 29, 2026) Source: PS5 shutdowns in GTA 6: cause unproven, Sony silent <https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do>\n- The technician\u2019s reports and suggested explanations are not proof of a GTA 6-caused defect; the coverage also points to dust or manufacturing faults as possible alternative explanations, without establishing a cause. (November 29, 2026) Source: PS5 shutdowns in GTA 6: cause unproven, Sony silent <https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do>\nNot found: I looked for a total number of GTA 6 crash-related refunds and the total amount paid back; the reports reviewed publish neither.; I looked for a count of PS5 shutdowns or confirmed hardware failures, a comparison with normal failure rates, and evidence proving the game caused damage; Nacionale says these figures and a causal link have not been established.; The refund example comes from a Sony India support response shared on Reddit. I could not verify whether US PlayStation Support is granting refunds on the same terms or how many US buyers qualify.; I looked for a public Sony or Rockstar statement identifying the cause of the hardware shutdown reports or confirming a hardware fix; the coverage reviewed reports no such statement.; I could not verify the US warranty terms for a PS5 that fails during gameplay from the opened warranty page, which returned an access error.",
+        "findings": [
+          {
+            "claim": "A reported PlayStation refund concerns the digital game purchase after persistent crashes; it is not evidence that Sony accepted responsibility for damage to a PS5.",
+            "figure": "",
+            "source_url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "Notebookcheck\u2019s example is a Sony India support response shared by a player on Reddit: after troubleshooting did not stop the crashes, support said the PSN team in London had no further suggestions and the reported resolution was a refund because the digital game was faulty.",
+            "figure": "",
+            "source_url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "The refund account is an individual case reported secondhand, not a published Sony policy change or a tally of approved claims.",
+            "figure": "1 detailed Reddit-shared case",
+            "source_url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "The reported PS5 game crash is associated with error CE-108255-1, which can return the game to the dashboard or freeze it during a cutscene or mission.",
+            "figure": "CE-108255-1",
+            "source_url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "Notebookcheck reported that Rockstar\u2019s first post-release patch did not resolve the reported crashes.",
+            "figure": "November 23",
+            "source_url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+            "date": "November 23, 2026"
+          },
+          {
+            "claim": "PlayStation\u2019s ordinary digital-game refund route generally closes once a game has started downloading or streaming, while the reported crash refunds rely on the exception for faulty content and support accepting that claim.",
+            "figure": "14 days",
+            "source_url": "https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code",
+            "date": "November 21, 2026"
+          },
+          {
+            "claim": "Reports of PS5s shutting down or failing while GTA 6 runs do not establish that the game caused hardware damage; the report says neither Sony nor Rockstar had named a cause or commented on hardware failures.",
+            "figure": "",
+            "source_url": "https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "Nacionale said it could not establish how many consoles had shut down or failed, whether that rate was unusual, or whether GTA 6 played any part.",
+            "figure": "",
+            "source_url": "https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "A repair technician\u2019s reported measurement of a PS5 drawing about 220 watts while the player stood beside a parked car was the technician\u2019s own reading and had not been independently checked.",
+            "figure": "about 220 watts",
+            "source_url": "https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "The technician\u2019s reports and suggested explanations are not proof of a GTA 6-caused defect; the coverage also points to dust or manufacturing faults as possible alternative explanations, without establishing a cause.",
+            "figure": "",
+            "source_url": "https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do",
+            "date": "November 29, 2026"
+          }
+        ],
+        "unknown": [
+          "I looked for a total number of GTA 6 crash-related refunds and the total amount paid back; the reports reviewed publish neither.",
+          "I looked for a count of PS5 shutdowns or confirmed hardware failures, a comparison with normal failure rates, and evidence proving the game caused damage; Nacionale says these figures and a causal link have not been established.",
+          "The refund example comes from a Sony India support response shared on Reddit. I could not verify whether US PlayStation Support is granting refunds on the same terms or how many US buyers qualify.",
+          "I looked for a public Sony or Rockstar statement identifying the cause of the hardware shutdown reports or confirming a hardware fix; the coverage reviewed reports no such statement.",
+          "I could not verify the US warranty terms for a PS5 that fails during gameplay from the opened warranty page, which returned an access error."
+        ],
+        "sources": [
+          {
+            "title": "PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News",
+            "url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html"
+          },
+          {
+            "title": "GTA 6 crash refunds: only via Sony's faulty-game rule",
+            "url": "https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code"
+          },
+          {
+            "title": "PS5 shutdowns in GTA 6: cause unproven, Sony silent",
+            "url": "https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "follow_up_1_consumer_policy",
+        "answer": "Sony\u2019s U.S. PS5 limited warranty is conditional: it covers material defects in materials and workmanship for one year from purchase, and Sony must determine the console is materially defective during that period. If it does, the stated remedy is repair or a factory-recertified replacement at Sony\u2019s option, with the specified console shipping at no charge. A crash or shutdown by itself is not identified on the warranty page as proof of a covered hardware defect.\n- PlayStation\u2019s U.S. PS5 limited hardware warranty covers the original purchaser\u2019s PS5 hardware, including components in the retail box, against material defects in materials and workmanship. Source: PlayStation\u00ae5 Warranties | PlayStation (US) <https://www.playstation.com/en-us/legal/warranties/ps5>\n- The warranty period is one year from the original purchase date, and the warranty is valid only in the United States and Canada. [One year] Source: PlayStation\u00ae5 Warranties | PlayStation (US) <https://www.playstation.com/en-us/legal/warranties/ps5>\n- A repair or replacement is not automatic: if Sony determines the product is materially defective during the warranty period, the stated remedy is repair or replacement with a factory-recertified product, at Sony\u2019s option, at no charge. Source: PlayStation\u00ae5 Warranties | PlayStation (US) <https://www.playstation.com/en-us/legal/warranties/ps5>\n- The warranty also provides no-charge return shipping for the console to an authorized service facility using a prepaid label provided by Sony, and shipping the repaired or factory-recertified replacement console back; that shipping provision excludes peripherals, controllers, accessories and cables. Source: PlayStation\u00ae5 Warranties | PlayStation (US) <https://www.playstation.com/en-us/legal/warranties/ps5>\n- The warranty excludes damage caused by causes unrelated to defective materials or workmanship, including misuse, abuse, negligence, accident or unreasonable use; it also excludes specified damage involving incompatible products or unlicensed peripherals, unauthorized modifications, altered or removed serial numbers, and unauthorized service or opening the product. Source: PlayStation\u00ae5 Warranties | PlayStation (US) <https://www.playstation.com/en-us/legal/warranties/ps5>\nNot found: The PlayStation warranty page does not specify what evidence Sony uses to decide whether a particular console shutdown or crash is a material defect, or whether any GTA 6-related incident qualifies for warranty service. I checked the official U.S. PS5 warranty page; it gives general coverage and exclusions, not a game-specific rule.",
+        "findings": [
+          {
+            "claim": "PlayStation\u2019s U.S. PS5 limited hardware warranty covers the original purchaser\u2019s PS5 hardware, including components in the retail box, against material defects in materials and workmanship.",
+            "figure": "",
+            "source_url": "https://www.playstation.com/en-us/legal/warranties/ps5",
+            "date": ""
+          },
+          {
+            "claim": "The warranty period is one year from the original purchase date, and the warranty is valid only in the United States and Canada.",
+            "figure": "One year",
+            "source_url": "https://www.playstation.com/en-us/legal/warranties/ps5",
+            "date": ""
+          },
+          {
+            "claim": "A repair or replacement is not automatic: if Sony determines the product is materially defective during the warranty period, the stated remedy is repair or replacement with a factory-recertified product, at Sony\u2019s option, at no charge.",
+            "figure": "",
+            "source_url": "https://www.playstation.com/en-us/legal/warranties/ps5",
+            "date": ""
+          },
+          {
+            "claim": "The warranty also provides no-charge return shipping for the console to an authorized service facility using a prepaid label provided by Sony, and shipping the repaired or factory-recertified replacement console back; that shipping provision excludes peripherals, controllers, accessories and cables.",
+            "figure": "",
+            "source_url": "https://www.playstation.com/en-us/legal/warranties/ps5",
+            "date": ""
+          },
+          {
+            "claim": "The warranty excludes damage caused by causes unrelated to defective materials or workmanship, including misuse, abuse, negligence, accident or unreasonable use; it also excludes specified damage involving incompatible products or unlicensed peripherals, unauthorized modifications, altered or removed serial numbers, and unauthorized service or opening the product.",
+            "figure": "",
+            "source_url": "https://www.playstation.com/en-us/legal/warranties/ps5",
+            "date": ""
+          }
+        ],
+        "unknown": [
+          "The PlayStation warranty page does not specify what evidence Sony uses to decide whether a particular console shutdown or crash is a material defect, or whether any GTA 6-related incident qualifies for warranty service. I checked the official U.S. PS5 warranty page; it gives general coverage and exclusions, not a game-specific rule."
+        ],
+        "sources": [
+          {
+            "title": "PlayStation\u00ae5 Warranties | PlayStation (US)",
+            "url": "https://www.playstation.com/en-us/legal/warranties/ps5"
+          }
+        ],
+        "dropped_uncited": 0
+      }
+    ],
+    "sources": [
+      {
+        "title": "Sony confirms GTA 6 PS5 error is under investigation along with a refund offer",
+        "url": "https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html"
+      },
+      {
+        "title": "PS Store issues rare GTA 6 PS5 refunds, as crashes persist after first update - Notebookcheck News",
+        "url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html"
+      },
+      {
+        "title": "PlayStation Store cancellation policy (US)",
+        "url": "https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy"
+      },
+      {
+        "title": "PS5 shutdowns in GTA 6: cause unproven, Sony silent",
+        "url": "https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do"
+      },
+      {
+        "title": "Grand Theft Auto VI: Out Now",
+        "url": "https://www.rockstargames.com/VI/out-now"
+      },
+      {
+        "title": "How to request a refund for a purchase on PlayStation Store",
+        "url": "https://www.playstation.com/en-us/support/store/ps-store-refund-request"
+      },
+      {
+        "title": "Thank you for making Grand Theft Auto VI the biggest launch in PlayStation history \u2013 PlayStation.Blog",
+        "url": "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history"
+      },
+      {
+        "title": "GTA VI Players Report Repeated PS5 Crashes and Refund Denials | Shub Johns & Holbrook LLP - t.co / X",
+        "url": "https://t.co/LR5BDaCLjR"
+      },
+      {
+        "title": "GTA 6 crash refunds: only via Sony's faulty-game rule",
+        "url": "https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code"
+      },
+      {
+        "title": "GTA 6 had 39 million players on PS5 with high penetration rate, Sony confirms",
+        "url": "https://www.tweaktown.com/news/114846/gta-6-had-39-million-players-on-ps5-with-high-penetration-rate-sony-confirms/index.html"
+      },
+      {
+        "title": "PS5s are blacking out while playing GTA 6, questions asked over who pays if console breaks",
+        "url": "https://www.ladbible.com/entertainment/gaming/ps5-blacking-out-playing-gta-6-faq-229859-20261126"
+      },
+      {
+        "title": "GTA 6 'blackouts begin' on PS5 as consoles shut down amid silence from Sony and Rockstar - GAMINGbible",
+        "url": "https://www.gamingbible.com/news/gta-6-blackouts-begin-ps5-consoles-shut-down-293316-20261125"
+      },
+      {
+        "title": "PS5 console dies during GTA 6 stream with unusually high power usage measured - Notebookcheck News",
+        "url": "https://www.notebookcheck.net/PS5-console-dies-during-GTA-6-stream-with-unusually-high-power-usage-measured.1459165.0.html"
+      },
+      {
+        "title": "GTA 6 Is Stress Testing PS5 Consoles To The Limit. Reports of Shutdowns and Consoles Dying, & Graphics Artifacts",
+        "url": "https://tech.yahoo.com/gaming/articles/gta-6-stress-testing-ps5-170050303.html"
+      },
+      {
+        "title": "PlayStation\u00ae5 Warranties | PlayStation (US)",
+        "url": "https://www.playstation.com/en-us/legal/warranties/ps5"
+      }
+    ],
+    "searches": [
+      "Sony PlayStation Store cancellation policy refund game download official",
+      "GTA 6 PS5 refund blackout error eligible refunds Sony November 2026 number price",
+      "PlayStation Store refund policy official games download refund 14 days",
+      "Sony PlayStation 5 sold units latest official 2026",
+      "TweakTown Sony confirms GTA 6 PS5 error under investigation refund offer",
+      "GAMINGbible GTA 6 players eligible refund PlayStation 5 blackout error code",
+      "Notebookcheck PS Store GTA 6 PS5 refunds crashes persist first update",
+      "GTA VI official release date PlayStation 5 Rockstar November 2026",
+      "GTA 6 PS5 crash refunds shutdown evidence hardware damage expert Sony statement",
+      "GTA 6 PS5 shutdown hardware damage refunds reports Nov 2026",
+      "Sony PlayStation GTA VI PS5 error investigation refund statement blackout code",
+      "GTA 6 PS5 shutdown hardware damage warranty expert player case",
+      "GTA 6 PS5 refund blackout error code Sony refund offer named player case 2026",
+      "GTA 6 PS5 refund blackout error code PlayStation Store Sony investigation refund date",
+      "GTA 6 PS5 refund blackout error Sony investigation refund offer official",
+      "PlayStation Store GTA 6 refund policy blackout error refund eligible PS5 November 2026",
+      "GTA 6 PS5 shutdown refund first update crashes Notebookcheck",
+      "GTA 6 PS5 shutdown hardware damage no link proven warranty repair Nacionale",
+      "GTA 6 PS5 refunds blackout error Sony investigation November 2026",
+      "GTA 6 PS5 price $69.99 November 2026 Rockstar official PlayStation Store",
+      "site:playstation.com refund policy faulty game downloaded 14 days PlayStation Store",
+      "site:gamingbible.com GTA 6 eligible refund PlayStation 5 blackout error code November 2026",
+      "site:tweaktown.com Sony confirms GTA 6 PS5 error investigation refund offer November 2026",
+      "Sony PlayStation Store cancellation policy refund game download official",
+      "GTA 6 PS5 refund blackout error eligible refunds Sony November 2026 number price",
+      "PlayStation Store refund policy official games download refund 14 days",
+      "Sony PlayStation 5 sold units latest official 2026",
+      "TweakTown Sony confirms GTA 6 PS5 error under investigation refund offer",
+      "GAMINGbible GTA 6 players eligible refund PlayStation 5 blackout error code",
+      "Notebookcheck PS Store GTA 6 PS5 refunds crashes persist first update",
+      "GTA VI official release date PlayStation 5 Rockstar November 2026",
+      "GTA 6 PS5 crash refunds shutdown evidence hardware damage expert Sony statement",
+      "GTA 6 PS5 shutdown hardware damage refunds reports Nov 2026",
+      "Sony PlayStation GTA VI PS5 error investigation refund statement blackout code",
+      "GTA 6 PS5 shutdown hardware damage warranty expert player case",
+      "GTA 6 PS5 refund blackout error code Sony refund offer named player case 2026",
+      "GTA 6 PS5 refund blackout error code PlayStation Store Sony investigation refund date",
+      "GTA 6 PS5 refund blackout error Sony investigation refund offer official",
+      "PlayStation Store GTA 6 refund policy blackout error refund eligible PS5 November 2026",
+      "GTA 6 PS5 shutdown refund first update crashes Notebookcheck",
+      "GTA 6 PS5 shutdown hardware damage no link proven warranty repair Nacionale",
+      "GTA 6 PS5 refunds blackout error Sony investigation November 2026",
+      "GTA 6 PS5 price $69.99 November 2026 Rockstar official PlayStation Store",
+      "site:playstation.com refund policy faulty game downloaded 14 days PlayStation Store",
+      "site:gamingbible.com GTA 6 eligible refund PlayStation 5 blackout error code November 2026",
+      "site:tweaktown.com Sony confirms GTA 6 PS5 error investigation refund offer November 2026",
+      "site:playstation.com/en-us/support/hardware/limited-warranty PS5 limited hardware warranty defects materials workmanship exclusions United States",
+      "PlayStation US PS5 warranty official limited warranty defects materials workmanship warranty period exclusions",
+      "site:playstation.com/en-us/legal/warranties/ps5 \"TO DAMAGE CAUSED BY\" \"opening the Product\""
+    ],
+    "pages_read": [
+      "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+      "https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do",
+      "https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code",
+      "https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html",
+      "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+      "https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy",
+      "https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do",
+      "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+      "https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do",
+      "https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code",
+      "https://www.notebookcheck.net/PS5-console-dies-during-GTA-6-stream-with-unusually-high-power-usage-measured.1459165.0.html",
+      "https://tech.yahoo.com/gaming/articles/gta-6-stress-testing-ps5-170050303.html",
+      "https://www.playstation.com/en-us/support/store/ps-store-refund-request",
+      "https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy",
+      "https://www.rockstargames.com/VI/out-now",
+      "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history",
+      "https://www.take2games.com/ir/news/rockstar-games-announces-grand-theft-auto-vi-now-available",
+      "https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy",
+      "https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html",
+      "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+      "https://www.nacionale.com/en/articles/can-you-get-refund-gta-6-crashing-ps5-faulty-game-sony-policy-xbox-boxed-code",
+      "https://www.ladbible.com/entertainment/gaming/ps5-blacking-out-playing-gta-6-faq-229859-20261126",
+      "https://www.gamingbible.com/news/gta-6-blackouts-begin-ps5-consoles-shut-down-293316-20261125",
+      "https://www.tweaktown.com/news/114846/gta-6-had-39-million-players-on-ps5-with-high-penetration-rate-sony-confirms/index.html",
+      "https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy",
+      "https://www.playstation.com/en-us/support/store/ps-store-refund-request",
+      "https://t.co/LR5BDaCLjR",
+      "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "Rockstar released Grand Theft Auto VI worldwide for PS5 and Xbox Series X|S on November 19, 2026.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Rockstar Games",
+          "url": "https://www.rockstargames.com/VI/out-now",
+          "date": "November 19, 2026",
+          "confidence": "confirmed",
+          "id": "F1"
+        },
+        {
+          "claim": "One PS5 player in India reportedly logged at least seven GTA 6 crashes with error CE-108255-1 between November 19 and 28.",
+          "figure": "at least 7 crashes",
+          "comparison": "",
+          "kind": "human",
+          "source": "TweakTown",
+          "url": "https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html",
+          "date": "November 19\u201328, 2026",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "The reported crashes persisted after Rockstar\u2019s first post-release update on November 23.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+          "date": "November 23, 2026",
+          "confidence": "reported",
+          "id": "F3"
+        },
+        {
+          "claim": "In a support email shared by the player, Sony India reportedly said multiple users had reported the error.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "TweakTown",
+          "url": "https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F4"
+        },
+        {
+          "claim": "Sony India reportedly told the player that its technical teams were investigating the error.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "TweakTown",
+          "url": "https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F5"
+        },
+        {
+          "claim": "After the case was escalated to the PlayStation Network team in London, that team reportedly had no further troubleshooting steps for the player.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "TweakTown",
+          "url": "https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F6"
+        },
+        {
+          "claim": "Sony India reportedly recommended refunding the player\u2019s digital copy as faulty content.",
+          "figure": "1 reported case",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "TweakTown",
+          "url": "https://www.tweaktown.com/news/114974/sony-confirms-gta-6-ps5-error-is-under-investigation-along-with-a-refund-offer/index.html",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F7"
+        },
+        {
+          "claim": "Notebookcheck described the same player as having received a refund.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "Notebookcheck",
+          "url": "https://www.notebookcheck.net/PS-Store-issues-rare-GTA-6-PS5-refunds-as-crashes-persist-after-first-update.1462912.0.html",
+          "date": "November 29, 2026",
+          "confidence": "reported",
+          "id": "F8"
+        },
+        {
+          "claim": "The U.S. PlayStation Store\u2019s ordinary cancellation window for digital games is 14 days, provided downloading or streaming has not started.",
+          "figure": "14 days",
+          "comparison": "",
+          "kind": "context",
+          "source": "PlayStation",
+          "url": "https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F9"
+        },
+        {
+          "claim": "The U.S. PlayStation Store policy allows a faulty-content exception even after a game starts downloading or streaming.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "PlayStation",
+          "url": "https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F10"
+        },
+        {
+          "claim": "PlayStation\u2019s U.S. policy directs customers who believe their digital content is faulty to contact PlayStation Support.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "PlayStation",
+          "url": "https://www.playstation.com/en-us/legal/playstation-store-cancellation-policy",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F11"
+        },
+        {
+          "claim": "PlayStation says Store refunds may take 30 to 60 days.",
+          "figure": "30 to 60 days",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "PlayStation",
+          "url": "https://www.playstation.com/en-us/support/store/ps-store-refund-request",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F12"
+        },
+        {
+          "claim": "PlayStation reported more than 39 million unique GTA 6 players on PS5 during the launch window ending November 22.",
+          "figure": "more than 39 million unique players",
+          "comparison": "",
+          "kind": "number",
+          "source": "PlayStation.Blog",
+          "url": "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history",
+          "date": "November 19\u201322, 2026",
+          "confidence": "confirmed",
+          "id": "F13"
+        },
+        {
+          "claim": "Some players reported that their PS5 consoles shut down while running GTA 6.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "Nacionale",
+          "url": "https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do",
+          "date": "November 29, 2026",
+          "confidence": "reported",
+          "id": "F14"
+        },
+        {
+          "claim": "The reported shutdowns do not establish that GTA 6 caused permanent PS5 hardware damage.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "Nacionale",
+          "url": "https://www.nacionale.com/en/articles/is-gta-6-breaking-ps5-consoles-shutting-down-overheating-what-to-do",
+          "date": "November 29, 2026",
+          "confidence": "reported",
+          "id": "F15"
+        },
+        {
+          "claim": "Sony\u2019s PS5 limited hardware warranty covers the original purchaser against material defects in materials or workmanship for one year from purchase in the United States and Canada.",
+          "figure": "one year",
+          "comparison": "",
+          "kind": "context",
+          "source": "PlayStation",
+          "url": "https://www.playstation.com/en-us/legal/warranties/ps5",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F16"
+        },
+        {
+          "claim": "If Sony determines a PS5 has a covered defect, it can repair it or provide a factory-recertified replacement at no charge.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "PlayStation",
+          "url": "https://www.playstation.com/en-us/legal/warranties/ps5",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F17"
+        }
+      ],
+      "answers": [
+        {
+          "id": "what",
+          "answer": "The reported GTA 6 refund concerns a digital copy that repeatedly crashed on one player\u2019s PS5 in India, not compensation for damage to the console.",
+          "fact_ids": [
+            "F2",
+            "F7"
+          ]
+        },
+        {
+          "id": "how",
+          "answer": "The U.S. PlayStation Store generally stops allowing ordinary cancellations once a download or stream starts, but buyers can contact support to ask for a refund if the game is faulty.",
+          "fact_ids": [
+            "F9",
+            "F10",
+            "F11"
+          ]
+        },
+        {
+          "id": "why_now",
+          "answer": "After the first update failed to stop the reported crashes, Sony India reportedly told one player that it was investigating the error and recommended a refund.",
+          "fact_ids": [
+            "F3",
+            "F5",
+            "F7"
+          ]
+        },
+        {
+          "id": "scale",
+          "answer": "More than 39 million people played GTA 6 on PS5 at launch, but the reporting details one refund case involving at least seven crashes and gives no totals for affected players, refunds, or damaged consoles.",
+          "fact_ids": [
+            "F13",
+            "F7",
+            "F2"
+          ]
+        },
+        {
+          "id": "you",
+          "answer": "If your digital copy keeps crashing, contact PlayStation Store support about a refund; if your PS5 keeps shutting down or won\u2019t turn on, seek a separate hardware assessment.",
+          "fact_ids": [
+            "F11",
+            "F14",
+            "F15",
+            "F16",
+            "F17"
+          ]
+        },
+        {
+          "id": "myth",
+          "answer": "A shutdown during GTA 6 does not prove the game damaged the console, and a refund for the game does not settle that question.",
+          "fact_ids": [
+            "F7",
+            "F14",
+            "F15"
+          ]
+        },
+        {
+          "id": "next",
+          "answer": "Sony\u2019s technical teams were reportedly investigating the crash error.",
+          "fact_ids": [
+            "F5"
+          ]
+        }
+      ],
+      "connections": [
+        "F2 + F3 + F6 -> F7: The crashes persisted after the update and support ran out of troubleshooting steps, so Sony India reportedly recommended a refund for the digital purchase.",
+        "F9 + F10 -> F11: Starting a download generally closes the ordinary cancellation route, but a buyer who believes the game is faulty can still contact support.",
+        "F7 + F15 + F16 -> F17: A refund addresses the game purchase; a no-charge warranty repair or replacement depends on Sony finding a covered defect in the console.",
+        "F13 -> F2: The launch figure counts players, not crashes, so it cannot show how common the error was."
+      ],
+      "surprise": "Under PlayStation\u2019s U.S. policy, a download can close the ordinary cancellation route without closing the refund route for faulty content.",
+      "human_stake": "The player in India reportedly logged at least seven crashes before support recommended returning the money spent on the digital game.",
+      "viewer_relevance": "If the game keeps crashing or the console itself cuts out, knowing which problem to report helps you ask for the right remedy without assuming either a refund or a repair is guaranteed.",
+      "open_questions": [
+        "How many players experienced CE-108255-1, and how many received refunds?",
+        "Was the refund in the India case fully processed, and for how much?",
+        "Are U.S. buyers receiving the same case-by-case treatment, or is there any broader GTA 6 refund program?",
+        "What caused the repeated crashes, and when will there be a fix for the error?",
+        "How many consoles shut down or failed, was that rate unusual, and did GTA 6 cause any hardware damage?",
+        "What diagnostic evidence would Sony use to decide whether a specific shutdown reflects a covered hardware defect?"
+      ],
+      "visual_world": [
+        "Hands setting down a wireless controller",
+        "A disc-free game console on a TV stand",
+        "A TV returning from gameplay to a home menu",
+        "A generic error history with several dated entries",
+        "A game update progress bar",
+        "A digital purchase receipt on a phone",
+        "A customer typing an error code into a support chat",
+        "A console power light going dark in a labeled illustration",
+        "A console on a technician\u2019s workbench"
+      ],
+      "follow_up": [
+        {
+          "desk": "source_check",
+          "task": "Locate the original Reddit post and inspect the full, redacted Sony India support email before quoting it or showing it on screen."
+        }
+      ]
+    }
+  },
+  "research_rounds": 1,
+  "treatment": {
+    "logline": "After GTA 6 kept crashing on one PS5 even after the first update, Sony India reportedly recommended a refund for the digital game\u2014a remedy that doesn\u2019t tell buyers whether the game damaged their console.",
+    "central_question": "What does the reported GTA 6 refund tell you about the game purchase, and what does it leave unanswered about your PS5?",
+    "surprise": "Under the U.S. PlayStation Store policy, starting a download generally closes the ordinary cancellation route, but it doesn\u2019t rule out a refund for faulty content.",
+    "viewer_stakes": "If GTA 6 keeps crashing, you can ask about a game refund; if your PS5 keeps shutting down or won\u2019t turn on, you need a separate hardware assessment.",
+    "subscribe_promise": "Signal & Story shows what the reported case actually establishes, what PlayStation\u2019s written policies say, and which support route fits your problem.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "A reported GTA 6 refund isn\u2019t a PS5 diagnosis.",
+        "fact_ids": [
+          "F7",
+          "F14",
+          "F15"
+        ],
+        "answers": [],
+        "seconds": 4.0,
+        "visual": "Split screen: an illustrative GTA 6 digital receipt on a phone and a PS5 power light going dark, labeled as a shutdown illustration."
+      },
+      {
+        "purpose": "setup",
+        "point": "After Maya\u2019s sign-on, establish that one PS5 player in India reportedly logged at least seven GTA 6 crashes and that Sony India\u2019s refund recommendation concerned the digital copy.",
+        "fact_ids": [
+          "F2",
+          "F7"
+        ],
+        "answers": [
+          "what"
+        ],
+        "seconds": 13.0,
+        "visual": "Maya to camera for the sign-on, then a reconstructed error history labeled \u201cOne player in India \u00b7 at least 7 crashes,\u201d beside a digital purchase receipt."
+      },
+      {
+        "purpose": "stakes",
+        "point": "Give viewers the first decision: a game that keeps crashing and a console that keeps losing power are two different problems to bring to support.",
+        "fact_ids": [
+          "F11",
+          "F14",
+          "F16"
+        ],
+        "answers": [],
+        "seconds": 7.0,
+        "visual": "Side-by-side illustrations: the TV returns to the PS5 home menu on one side, while the console power light goes out on the other."
+      },
+      {
+        "purpose": "evidence",
+        "point": "The crashes reportedly continued after Rockstar\u2019s first update, so the player still had the problem even after installing the update.",
+        "fact_ids": [
+          "F2",
+          "F3"
+        ],
+        "answers": [],
+        "seconds": 6.0,
+        "visual": "A November 23 update marker appears on the reconstructed error timeline, with crash entries continuing to its right."
+      },
+      {
+        "purpose": "escalation",
+        "point": "Sony India reportedly said its technical teams were investigating the error and recommended refunding the game as faulty content after support ran out of troubleshooting steps.",
+        "fact_ids": [
+          "F3",
+          "F5",
+          "F6",
+          "F7"
+        ],
+        "answers": [
+          "why_now",
+          "next"
+        ],
+        "seconds": 12.0,
+        "visual": "A support-path graphic advances from troubleshooting to \u201cNo further steps,\u201d then branches to \u201cError under investigation\u201d and \u201cRefund recommended\u201d; credit TweakTown on screen without recreating the email as a quotation."
+      },
+      {
+        "purpose": "evidence",
+        "point": "PlayStation counted more than 39 million PS5 players at launch, but that counts players, not crashes, and one documented refund case doesn\u2019t tell us how many buyers were affected or refunded.",
+        "fact_ids": [
+          "F2",
+          "F7",
+          "F13"
+        ],
+        "answers": [
+          "scale"
+        ],
+        "seconds": 10.0,
+        "visual": "Stat card: \u201c39M+ PS5 launch players,\u201d credited to PlayStation.Blog, with a separate strip reading \u201cAffected players and refunds: totals unknown.\u201d"
+      },
+      {
+        "purpose": "rehook",
+        "point": "The India case doesn\u2019t establish a broader refund program, so turn to the written U.S. Store policy to see why a download matters.",
+        "fact_ids": [
+          "F7",
+          "F9",
+          "F10"
+        ],
+        "answers": [],
+        "seconds": 6.0,
+        "visual": "A thumb taps Download on an illustrative purchase screen; cut to the official U.S. PlayStation Store policy with its region label visible."
+      },
+      {
+        "purpose": "turn",
+        "point": "The U.S. Store\u2019s ordinary 14-day cancellation window requires that downloading or streaming hasn\u2019t started, but the faulty-content exception means buyers who\u2019ve already started can still ask PlayStation Support for a refund.",
+        "fact_ids": [
+          "F9",
+          "F10",
+          "F11"
+        ],
+        "answers": [
+          "how"
+        ],
+        "seconds": 14.0,
+        "visual": "Two policy paths: the \u201cOrdinary cancellation\u201d path closes at \u201cDownload or stream starts,\u201d while \u201cFaulty content\u201d still leads to \u201cContact Support,\u201d not \u201cRefund approved.\u201d"
+      },
+      {
+        "purpose": "payoff",
+        "point": "A game refund addresses the purchase; a shutdown during play establishes when the console cut out, not whether GTA 6 caused permanent hardware damage.",
+        "fact_ids": [
+          "F7",
+          "F14",
+          "F15"
+        ],
+        "answers": [
+          "myth"
+        ],
+        "seconds": 10.0,
+        "visual": "Move the digital receipt to one side and place the console on a technician\u2019s bench on the other, labeled \u201cPurchase remedy\u201d and \u201cCause not established.\u201d"
+      },
+      {
+        "purpose": "takeaway",
+        "point": "Ask Store support about a repeatedly crashing digital copy, but seek a separate hardware assessment if the PS5 keeps shutting down or won\u2019t power on, because no-charge warranty service depends on coverage and Sony finding a covered defect.",
+        "fact_ids": [
+          "F11",
+          "F14",
+          "F15",
+          "F16",
+          "F17"
+        ],
+        "answers": [
+          "you"
+        ],
+        "seconds": 16.0,
+        "visual": "Two action cards: \u201cGame crashes \u2192 Store support\u201d and \u201cConsole keeps shutting down or won\u2019t turn on \u2192 hardware assessment\u201d; the second card notes the one-year U.S./Canada limited warranty for the original purchaser."
+      },
+      {
+        "purpose": "question",
+        "point": "Ask affected viewers whether GTA 6 sent them back to the PS5 home screen or the console itself lost power.",
+        "fact_ids": [
+          "F2",
+          "F14"
+        ],
+        "answers": [],
+        "seconds": 6.0,
+        "visual": "Return to the two symptom illustrations with the on-screen question \u201cBack to home screen, or console power off?\u201d"
+      }
+    ],
+    "runtime_reason": "The 104-second cut gives the reported case enough room to establish its limits, then separates the U.S. refund exception from the hardware warranty so viewers know which problem to report.",
+    "runtime_s": 104,
+    "notes": []
+  },
+  "target_duration_s": 104,
+  "script": {
+    "title": "A GTA 6 Refund Won't Diagnose Your PS5",
+    "description": "One reported GTA 6 refund case, the U.S. PlayStation Store\u2019s faulty-content exception, and what a shutdown does\u2014and doesn\u2019t\u2014tell you. Sources: TweakTown, Notebookcheck, PlayStation.Blog, PlayStation and Nacionale. #GTA6 #PS5 #PlayStation #GamingNews",
+    "narration": "GTA six crashed at least seven times on one PlayStation five in India. I'm Maya Chen, for Signal and Story. TweakTown says Sony India recommended a refund for that player's digital copy. But what does that tell you about the console? The crashes didn't stop when the first game update arrived. Support had no more troubleshooting steps for that player, while Sony India's technical teams were investigating the error. So the recommendation was to refund the game as faulty content. PlayStation says more than thirty nine million people played on PlayStation five at launch, but we don't know how many had crashes or refunds. Some players say their consoles shut down during the game, but a shutdown doesn't prove the game caused permanent damage. Already downloaded GTA six? In the United States, that usually closes one refund route, but not the one for a faulty game. Normally, you have fourteen days to cancel a digital game purchase, but only if you haven't started downloading or streaming it. If the content is faulty, you can still ask PlayStation Support about a refund after you start. It's not an automatic yes. If your digital copy keeps crashing, ask PlayStation Store support about a refund. If your console also keeps shutting down or won't turn on, get it checked separately. In the United States and Canada, the one year limited warranty covers the original purchaser against certain defects. A free repair or replacement depends on coverage and Sony finding a covered defect. The refund is about the game, not a diagnosis of your console. If you've had trouble, did the game send you back to the home screen, or did your console lose power?",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "GTA six crashed at least seven times on one PlayStation five in India. I'm Maya Chen, for Signal and Story.",
+        "text": "Seven crashes on one PS5",
+        "kicker": "One player",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "TweakTown",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "video game error screen",
+          "gaming controller television"
+        ],
+        "emphasis": [
+          "at least seven times"
+        ],
+        "fact_ids": [
+          "F2"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "TweakTown says Sony India recommended a refund for that player's digital copy. But what does that tell you about the console?",
+        "text": "A game refund. What about the console?",
+        "kicker": "The question",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "TweakTown",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "digital purchase receipt phone",
+          "gaming console power light"
+        ],
+        "emphasis": [
+          "what does that tell you"
+        ],
+        "fact_ids": [
+          "F7",
+          "F15"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "The crashes didn't stop when the first game update arrived. Support had no more troubleshooting steps for that player, while Sony India's technical teams were investigating the error.",
+        "text": "Crashes continued after first update",
+        "kicker": "The support case",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Notebookcheck; TweakTown",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "software update progress screen",
+          "customer support chat laptop"
+        ],
+        "emphasis": [
+          "no more troubleshooting steps"
+        ],
+        "fact_ids": [
+          "F3",
+          "F5",
+          "F6"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "So the recommendation was to refund the game as faulty content.",
+        "text": "Refund recommended for faulty game",
+        "kicker": "Support response",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "TweakTown",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "person using phone receipt",
+          "customer support chat phone"
+        ],
+        "emphasis": [
+          "faulty content"
+        ],
+        "fact_ids": [
+          "F7"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "PlayStation says more than thirty nine million people played on PlayStation five at launch, but we don't know how many had crashes or refunds.",
+        "text": "",
+        "kicker": "Launch window",
+        "value": "39M+",
+        "value_cue": "more than thirty nine million",
+        "label": "Unique PS5 players, Nov 19\u201322. Crash and refund totals unknown.",
+        "source": "PlayStation.Blog",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "people playing video games",
+          "gaming controller hands"
+        ],
+        "emphasis": [
+          "we don't know how many"
+        ],
+        "fact_ids": [
+          "F13",
+          "F2",
+          "F7"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Some players say their consoles shut down during the game, but a shutdown doesn't prove the game caused permanent damage.",
+        "text": "Shutdown \u2260 proven hardware damage",
+        "kicker": "Separate question",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Nacionale",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "gaming console power light",
+          "television dark screen"
+        ],
+        "emphasis": [
+          "doesn't prove"
+        ],
+        "fact_ids": [
+          "F14",
+          "F15"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Already downloaded GTA six? In the United States, that usually closes one refund route, but not the one for a faulty game.",
+        "text": "Downloaded? A refund route may remain",
+        "kicker": "U.S. Store policy",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "PlayStation",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "download progress screen",
+          "online purchase smartphone"
+        ],
+        "emphasis": [
+          "not the one for a faulty game"
+        ],
+        "fact_ids": [
+          "F9",
+          "F10"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Normally, you have fourteen days to cancel a digital game purchase, but only if you haven't started downloading or streaming it. If the content is faulty, you can still ask PlayStation Support about a refund after you start.",
+        "text": "Faulty game? Ask Support",
+        "kicker": "The exception",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "PlayStation",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "customer support chat phone",
+          "person using laptop at home"
+        ],
+        "emphasis": [
+          "you can still ask"
+        ],
+        "fact_ids": [
+          "F9",
+          "F10",
+          "F11"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "It's not an automatic yes. If your digital copy keeps crashing, ask PlayStation Store support about a refund.",
+        "text": "Game purchase \u2192 Store support",
+        "kicker": "Your next step",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "PlayStation",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "person typing customer support",
+          "gaming controller television"
+        ],
+        "emphasis": [
+          "not an automatic yes"
+        ],
+        "fact_ids": [
+          "F10",
+          "F11"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "If your console also keeps shutting down or won't turn on, get it checked separately. In the United States and Canada, the one year limited warranty covers the original purchaser against certain defects.",
+        "text": "Console power \u2192 hardware assessment",
+        "kicker": "Separate check",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "PlayStation; Nacionale",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "technician inspecting electronics",
+          "gaming console power light"
+        ],
+        "emphasis": [
+          "checked separately"
+        ],
+        "fact_ids": [
+          "F14",
+          "F15",
+          "F16"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "A free repair or replacement depends on coverage and Sony finding a covered defect.",
+        "text": "Coverage depends on the defect",
+        "kicker": "Hardware warranty",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "PlayStation",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "electronics repair workbench",
+          "technician examining device"
+        ],
+        "emphasis": [
+          "a covered defect"
+        ],
+        "fact_ids": [
+          "F16",
+          "F17"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "The refund is about the game, not a diagnosis of your console. If you've had trouble, did the game send you back to the home screen, or did your console lose power?",
+        "text": "Refund or hardware assessment?",
+        "kicker": "The takeaway",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "TweakTown; Nacionale",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "Home screen or console power off?",
+        "cta_cue": "did the game send you back to the home screen, or did your console lose power?",
+        "turn": false,
+        "queries": [
+          "gaming console television",
+          "person holding game controller"
+        ],
+        "emphasis": [
+          "not a diagnosis of your console"
+        ],
+        "fact_ids": [
+          "F7",
+          "F14",
+          "F15"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "clarity": 9,
+      "emotional_arc": 7,
+      "value": 8,
+      "novelty": 8,
+      "factuality": 10,
+      "pacing": 7,
+      "cta": 9
+    },
+    "issues": [
+      {
+        "id": "n4",
+        "beat": 3,
+        "criterion": "pacing",
+        "severity": "major",
+        "problem": "The refund recommendation is already the reveal in beat 1. Giving it a second full beat delays the answer to the question about the console.",
+        "fix": "Fold beats 2 and 3 into one: \u201cThe crashes kept happening after the first update. Sony India was still investigating, but support had run out of steps for this player. That\u2019s why it recommended a refund under its faulty-content policy.\u201d"
+      },
+      {
+        "id": "n2",
+        "beat": 4,
+        "criterion": "pacing",
+        "severity": "minor",
+        "problem": "The spoken figure is worth keeping, but at beat 4 it interrupts the case just before the script answers what a shutdown means. It also arrives too late to give the opening its broader scale.",
+        "fix": "Move the stat card to the end of beat 1, before the question about the console. Say: \u201cMore than thirty-nine million people played GTA six on PS5 at launch. That\u2019s the player count, not the crash count.\u201d Keep \u201cCrash and refund totals unknown\u201d on screen."
+      }
+    ],
+    "rulings": [
+      {
+        "id": "n2",
+        "decision": "concede",
+        "reason": "The agreed treatment calls for a spoken launch figure, and the revised download question gives the policy turn a reason to keep watching. Keep the number in the voice; improve where it lands."
+      }
+    ],
+    "unsupported_claims": [],
+    "strongest_moment": "\u201cAlready downloaded GTA six?\u201d turns a dry policy distinction into a question buyers actually have. The answer is useful and precise: the U.S. faulty-content exception lets you ask for a refund after downloading, but it doesn't guarantee one.",
+    "ship_condition": "Fold the repeated refund recommendation into the troubleshooting beat so the story moves forward after the opening reveal.",
+    "summary": "The seven-crash opening gives viewers a concrete reason to stop, and the revised support directions make clear that a buyer can pursue a game refund and a hardware assessment separately. The script stays within the evidence: one reported recommendation, no proven link to permanent hardware damage, and no promise of a refund or free repair.",
+    "weighted": 8.2,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 7.5,
+      "lint": 1,
+      "unsupported": 0,
+      "scores": {
+        "hook": 5,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 8,
+        "novelty": 8,
+        "factuality": 10,
+        "pacing": 6,
+        "cta": 9
+      },
+      "notes": 3
+    },
+    {
+      "attempt": 2,
+      "weighted": 8.2,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 7,
+        "clarity": 9,
+        "emotional_arc": 7,
+        "value": 8,
+        "novelty": 8,
+        "factuality": 10,
+        "pacing": 7,
+        "cta": 9
+      },
+      "notes": 2,
+      "quality_repair": true
+    }
+  ],
+  "negotiation": {
+    "result": "exhausted",
+    "revisions": 0,
+    "arbitration": null,
+    "transcript": [
+      {
+        "round": 1,
+        "gain": 0,
+        "angle": "A refund for a crashing game addresses the purchase, while a console shutdown raises a separate hardware question that the refund cannot answer.",
+        "quality_repair": true,
+        "responses": [
+          {
+            "id": "lint1",
+            "decision": "accept",
+            "reason": "The case is attributed once to TweakTown, with other source credits on screen."
+          },
+          {
+            "id": "n1",
+            "decision": "accept",
+            "reason": "The seven crashes now open the story. Maya\u2019s sign-on follows the first sentence, as required."
+          },
+          {
+            "id": "n2",
+            "decision": "push_back",
+            "reason": "The stat card needs its figure spoken for the value cue, and the brief requires a spoken scale figure. I shortened the narration and used the proposed policy transition."
+          },
+          {
+            "id": "n3",
+            "decision": "accept",
+            "reason": "The two support routes are now presented as separate, not mutually exclusive."
+          }
+        ],
+        "rulings": [
+          {
+            "id": "n2",
+            "decision": "concede",
+            "reason": "The agreed treatment calls for a spoken launch figure, and the revised download question gives the policy turn a reason to keep watching. Keep the number in the voice; improve where it lands."
+          }
+        ]
+      }
+    ]
+  },
+  "cold_viewer": {
+    "understood": true,
+    "retell": "After one player in India had GTA six crash at least seven times on a PlayStation five, Sony India recommended refunding the game, but that recommendation did not diagnose the console or prove the game caused lasting damage.",
+    "opening_promise": "The opening identifies repeated GTA six crashes on a PlayStation five in India and asks what they tell us about the console.",
+    "ending_payoff": "The ending clarifies that a game refund is not a console diagnosis and asks whether players saw a return to the home screen or a loss of power.",
+    "confusion": "",
+    "learned": "Sony India recommended a refund for one player after the crashes continued despite the first game update and support had no further troubleshooting steps.",
+    "number": "At least seven crashes on one PlayStation five.",
+    "answers": [
+      {
+        "id": "what",
+        "heard": "A player\u2019s digital copy of GTA six repeatedly crashed on their PlayStation five."
+      },
+      {
+        "id": "how",
+        "heard": "It crashed at least seven times, including after the first game update. The script does not explain what caused the crashes."
+      },
+      {
+        "id": "why_now",
+        "heard": "Sony India\u2019s refund recommendation and technical investigation are discussed, but the script does not say why this is in the news now."
+      },
+      {
+        "id": "scale",
+        "heard": "The specific case involved one player and at least seven crashes. PlayStation said more than 39 million people played on PlayStation five at launch, but the number of people with crashes or refunds is unknown."
+      },
+      {
+        "id": "you",
+        "heard": "In the United States, downloading usually closes the standard 14-day cancellation route, but you can still ask PlayStation Support for a refund if the game is faulty. Console shutdowns or failure to turn on should be checked separately; certain defects may be covered by a one-year limited warranty in the United States and Canada."
+      },
+      {
+        "id": "myth",
+        "heard": "A console shutting down during the game does not prove the game caused permanent damage, and a game refund is not a diagnosis of the console."
+      },
+      {
+        "id": "next",
+        "heard": "The player can ask PlayStation Store support about a refund. A console that keeps shutting down or will not turn on can be checked separately; repair or replacement depends on warranty coverage and Sony finding a covered defect."
+      }
+    ],
+    "presenter": "Maya Chen, for Signal and Story.",
+    "worth_following": true,
+    "why": "The script gives a specific crash count, distinguishes a game refund from a console diagnosis, and explains practical refund and warranty limits.",
+    "readings": "1/1 clear",
+    "unanswered": [],
+    "unspoken_figures": {}
+  },
+  "finished": "2026-11-30T19:35:50",
+  "cost_usd": 0.64391,
+  "cost_by_stage": {
+    "showrunner": 0.017476,
+    "research": 0.239307,
+    "fact_desk": 0.093242,
+    "follow_up_research": 0.033479,
+    "treatment": 0.027244,
+    "writing": 0.050962,
+    "script_qa": 0.000367,
+    "script_repair": 0.061833,
+    "overhead": 0.0,
+    "sound": 0.00715,
+    "voice_track": 0.03695,
+    "direction": 0.022075,
+    "render": 0.013773,
+    "thumbnail": 0.03454,
+    "publish": 0.005512
+  },
+  "ai_calls": 88,
+  "model_requests": 111,
+  "rework": {
+    "script_repairs": 1,
+    "voice_takes": 1,
+    "renders": 1,
+    "direction_runs": 1,
+    "follow_up_research": 1,
+    "template_builds": 0,
+    "writer_runs": 2,
+    "critic_runs": 2
+  },
+  "export_errors": [],
+  "errors": [],
+  "approved_script": "script@2",
+  "resumes": 1,
+  "cost_before_resume": 0.52391,
+  "ai_calls_before": 51,
+  "requests_before": 74,
+  "sound_plan": {
+    "voice_persona": "warm",
+    "direction": {
+      "character": "Maya Chen, a curious, clear-eyed correspondent explaining a complicated distinction to one viewer.",
+      "affect": "Engaged and thoughtful, with grounded concern rather than alarm.",
+      "tone": "Warm, precise and conversational; never a generic news announcer.",
+      "pacing": "Around 150 words per minute; make room for the caveats and slow slightly for the refund and warranty distinctions.",
+      "emotional_arc": "Start with curiosity about the crash report, become more careful around the evidence, then turn practical and reassuring without promising an outcome.",
+      "emphasis": "Use selective, natural stress to distinguish a faulty game from a damaged console; avoid punching every number.",
+      "breath_and_pauses": "Breathe after the hook and before the policy explanation. Leave a short beat at the turn and let the final question land. Test alignment on a short sample before recording the full script."
+    },
+    "delivery": {
+      "0": {
+        "emotion": "Curious concern",
+        "pace": "conversational",
+        "stress": [
+          "seven",
+          "one"
+        ],
+        "note": "Treat the sign-on as a natural introduction, not a reset."
+      },
+      "1": {
+        "emotion": "Inquisitive",
+        "pace": "conversational",
+        "stress": [
+          "refund",
+          "console"
+        ],
+        "note": "Lean gently into the question."
+      },
+      "2": {
+        "emotion": "Measured concern",
+        "pace": "measured",
+        "stress": [
+          "didn't",
+          "investigating"
+        ],
+        "note": "Keep the investigation attributed and matter-of-fact."
+      },
+      "3": {
+        "emotion": "Clarity",
+        "pace": "measured",
+        "stress": [
+          "game",
+          "faulty"
+        ],
+        "note": "Land the distinction without overstating it."
+      },
+      "4": {
+        "emotion": "Cautious perspective",
+        "pace": "measured",
+        "stress": [
+          "million",
+          "don't"
+        ],
+        "note": "Give the unknown as much weight as the launch figure."
+      },
+      "5": {
+        "emotion": "Clear-eyed caution",
+        "pace": "measured",
+        "stress": [
+          "shutdown",
+          "prove"
+        ],
+        "note": "Firm up slightly on what the shutdown cannot establish."
+      },
+      "6": {
+        "emotion": "Practical curiosity",
+        "pace": "conversational",
+        "stress": [
+          "usually",
+          "faulty"
+        ],
+        "note": "Pause briefly after the question, then make the turn inviting."
+      },
+      "7": {
+        "emotion": "Patient explanation",
+        "pace": "measured",
+        "stress": [
+          "fourteen",
+          "faulty"
+        ],
+        "note": "Separate the normal rule from the faulty-content route."
+      },
+      "8": {
+        "emotion": "Realistic reassurance",
+        "pace": "conversational",
+        "stress": [
+          "automatic",
+          "ask"
+        ],
+        "note": "Keep the first sentence firm and the advice approachable."
+      },
+      "9": {
+        "emotion": "Practical concern",
+        "pace": "measured",
+        "stress": [
+          "separately",
+          "defects"
+        ],
+        "note": "Shift attention from the game to the console without suggesting a diagnosis."
+      },
+      "10": {
+        "emotion": "Careful qualification",
+        "pace": "measured",
+        "stress": [
+          "coverage",
+          "covered"
+        ],
+        "note": "Let both conditions register without sounding legalistic."
+      },
+      "11": {
+        "emotion": "Warm curiosity",
+        "pace": "conversational",
+        "stress": [
+          "game",
+          "console"
+        ],
+        "note": "Land the distinction, then ask the final question person to person."
+      }
+    },
+    "music_query": "minimal electronic documentary",
+    "music_gain_db": -20.0,
+    "drop_at_turn": true,
+    "max_pause": 0.6,
+    "sfx": {
+      "whoosh": "soft transition",
+      "hit": "muted impact",
+      "riser": "subtle tension",
+      "drop": "soft sub"
+    },
+    "by_kind": {},
+    "voice_id": "marin",
+    "voice_instructions": "Character: Maya Chen, a curious, clear-eyed correspondent explaining a complicated distinction to one viewer.\nAffect: Engaged and thoughtful, with grounded concern rather than alarm.\nTone: Warm, precise and conversational; never a generic news announcer.\nPacing: Around 150 words per minute; make room for the caveats and slow slightly for the refund and warranty distinctions.\nEmotional arc: Start with curiosity about the crash report, become more careful around the evidence, then turn practical and reassuring without promising an outcome.\nEmphasis: Use selective, natural stress to distinguish a faulty game from a damaged console; avoid punching every number.\nBreath and pauses: Breathe after the hook and before the policy explanation. Leave a short beat at the turn and let the final question land. Test alignment on a short sample before recording the full script.",
+    "host": {
+      "name": "Maya Chen",
+      "role": "News & explainers",
+      "voice_persona": "warm",
+      "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+      "voice_id": "marin",
+      "channel": "Signal & Story",
+      "sign_on": {
+        "placement": "after_hook",
+        "line": "I'm Maya Chen, for Signal and Story."
+      }
+    }
+  },
+  "voice_track": {
+    "seconds": 86.494,
+    "beat_seconds": [
+      6.93,
+      6.82,
+      8.74,
+      3.66,
+      7.28,
+      5.76,
+      7.11,
+      11.51,
+      6.08,
+      10.06,
+      4.72,
+      7.82
+    ]
+  },
+  "graphic_requests": [
+    {
+      "name": "faulty_content_refund_paths",
+      "beat": 7,
+      "purpose": "Explain the U.S. ordinary cancellation rule and the separate faulty-content support route without implying a refund is guaranteed.",
+      "inputs": "Ordinary digital game cancellation: 14 days, only if downloading or streaming has not started. Faulty content: after downloading or streaming starts, ask PlayStation Support about a refund. Source: PlayStation."
+    }
+  ],
+  "template_builds": [],
+  "edit_plan": {
+    "beats": [
+      {
+        "index": 0,
+        "kind": "hook",
+        "shots": [
+          {
+            "query": "game controller television",
+            "at": ""
+          },
+          {
+            "query": "game console television",
+            "at": "PlayStation five"
+          },
+          {
+            "query": "digital purchase phone",
+            "at": "I'm Maya Chen"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "at least seven times"
+        ],
+        "pause_before": 0,
+        "ambience": "living room ambience",
+        "graphic": {
+          "template": "none",
+          "title": "One player in India",
+          "note": "At least 7 reported crashes \u00b7 TweakTown",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 1,
+        "kind": "headline",
+        "shots": [
+          {
+            "query": "digital purchase phone",
+            "at": ""
+          },
+          {
+            "query": "game console television",
+            "at": "But"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "what does that tell you"
+        ],
+        "pause_before": 0,
+        "ambience": "living room ambience",
+        "graphic": {
+          "template": "none",
+          "title": "TweakTown: Refund recommended for digital game",
+          "note": "One reported case",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 2,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "software update screen",
+            "at": ""
+          },
+          {
+            "query": "customer support chat",
+            "at": "Support"
+          },
+          {
+            "query": "technician computer screen",
+            "at": "Sony India's technical teams"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "no more troubleshooting steps"
+        ],
+        "pause_before": 0,
+        "ambience": "keyboard typing",
+        "graphic": {
+          "template": "none",
+          "title": "",
+          "note": "",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 3,
+        "kind": "headline",
+        "shots": [
+          {
+            "query": "digital purchase phone",
+            "at": ""
+          },
+          {
+            "query": "customer support chat",
+            "at": "faulty content"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "faulty content"
+        ],
+        "pause_before": 0,
+        "ambience": "",
+        "graphic": {
+          "template": "none",
+          "title": "Refund recommended for faulty game",
+          "note": "TweakTown",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 4,
+        "kind": "graphic",
+        "shots": [
+          {
+            "query": "people playing videogames",
+            "at": ""
+          },
+          {
+            "query": "game controller hands",
+            "at": "but"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "we don't know how many"
+        ],
+        "pause_before": 0,
+        "ambience": "",
+        "graphic": {
+          "template": "counter",
+          "title": "GTA 6 on PS5 at launch",
+          "note": "PlayStation.Blog \u00b7 Crash and refund totals unknown",
+          "highlight": 0,
+          "route": "none",
+          "items": [
+            {
+              "label": "unique players on PS5",
+              "value": 39000000,
+              "display": "More than 39 million",
+              "when": "",
+              "place": "",
+              "cue": "more than thirty nine million"
+            }
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "game console television",
+            "at": ""
+          },
+          {
+            "query": "technician inspecting electronics",
+            "at": "but"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "doesn't prove"
+        ],
+        "pause_before": 0,
+        "ambience": "living room ambience",
+        "graphic": {
+          "template": "none",
+          "title": "Shutdown \u2260 proven hardware damage",
+          "note": "Nacionale",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 6,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "download progress screen",
+            "at": ""
+          },
+          {
+            "query": "online purchase smartphone",
+            "at": "United States"
+          },
+          {
+            "query": "customer support chat",
+            "at": "but not"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "not the one for a faulty game"
+        ],
+        "pause_before": 0.6,
+        "ambience": "",
+        "graphic": {
+          "template": "none",
+          "title": "U.S. Store policy",
+          "note": "PlayStation",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 7,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "online purchase smartphone",
+            "at": ""
+          },
+          {
+            "query": "download progress screen",
+            "at": "only if"
+          },
+          {
+            "query": "customer support chat",
+            "at": "If the content is faulty"
+          },
+          {
+            "query": "person typing laptop",
+            "at": "PlayStation Support"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "you can still ask"
+        ],
+        "pause_before": 0,
+        "ambience": "keyboard typing",
+        "graphic": {
+          "template": "none",
+          "title": "U.S. Store cancellation policy",
+          "note": "PlayStation",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 8,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "customer support chat",
+            "at": ""
+          },
+          {
+            "query": "game controller television",
+            "at": "digital copy"
+          },
+          {
+            "query": "person typing laptop",
+            "at": "ask PlayStation Store support"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "not an automatic yes"
+        ],
+        "pause_before": 0,
+        "ambience": "keyboard typing",
+        "graphic": {
+          "template": "none",
+          "title": "Game crashes \u2192 Store support",
+          "note": "Refund not guaranteed",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 9,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "game console television",
+            "at": ""
+          },
+          {
+            "query": "technician inspecting electronics",
+            "at": "get it checked separately"
+          },
+          {
+            "query": "warranty document hands",
+            "at": "United States and Canada"
+          },
+          {
+            "query": "electronics repair workbench",
+            "at": "original purchaser"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "checked separately"
+        ],
+        "pause_before": 0,
+        "ambience": "electronics workshop ambience",
+        "graphic": {
+          "template": "none",
+          "title": "One-year limited warranty",
+          "note": "U.S. and Canada \u00b7 Original purchaser \u00b7 PlayStation",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 10,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "electronics repair workbench",
+            "at": ""
+          },
+          {
+            "query": "technician inspecting electronics",
+            "at": "Sony finding"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "a covered defect"
+        ],
+        "pause_before": 0,
+        "ambience": "electronics workshop ambience",
+        "graphic": {
+          "template": "none",
+          "title": "",
+          "note": "",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 11,
+        "kind": "end",
+        "shots": [
+          {
+            "query": "digital purchase phone",
+            "at": ""
+          },
+          {
+            "query": "game console television",
+            "at": "not a diagnosis"
+          },
+          {
+            "query": "game controller television",
+            "at": "home screen"
+          },
+          {
+            "query": "game console power",
+            "at": "or did your console lose power"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "not a diagnosis of your console"
+        ],
+        "pause_before": 0.8,
+        "ambience": "",
+        "graphic": {
+          "template": "none",
+          "title": "Home screen or console power off?",
+          "note": "",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      }
+    ],
+    "graphic_requests": [
+      {
+        "name": "faulty_content_refund_paths",
+        "beat": 7,
+        "purpose": "Explain the U.S. ordinary cancellation rule and the separate faulty-content support route without implying a refund is guaranteed.",
+        "inputs": "Ordinary digital game cancellation: 14 days, only if downloading or streaming has not started. Faulty content: after downloading or streaming starts, ask PlayStation Support about a refund. Source: PlayStation."
+      }
+    ],
+    "thumbnail_prompt": "Vertical 9:16 close-up of a white disc-free game console beside a controller and a brightly lit television displaying a generic error symbol, contrasted with a digital receipt on a phone; vivid colors, clean composition, no text, no logos, no people.",
+    "style_note": "Steady, meaning-led cuts. Label reconstructed screens as illustrative. Keep source credits and the distinction between a game refund and hardware diagnosis legible on a phone; never imply the reported case proves console damage."
+  },
+  "graphics": [
+    "counter"
+  ],
+  "story_path": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261130-191008-cf35/story.json",
+  "name": "a_gta_6_refund_won_t_diagnose_yo",
+  "video": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261130-191008-cf35/video.mp4",
+  "build_dir": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261130-191008-cf35/build",
+  "render_log_tail": "ontroller television': 17 candidates -> close-up-of-a-person-playing-video-games-12715476 (fit 8)\n    'person typing laptop': 19 candidates -> a-black-and-white-photo-of-a-woman-typing-on-a-laptop-6799745 (fit 7)\n    'game console television': 17 candidates -> father-and-son-playing-video-game-at-home-6557562 (fit 6)\n    'technician inspecting electronics': 21 candidates -> technician-assembling-electronic-device-on-desk-39014670 (fit 9)\n    'warranty document hands': 19 candidates -> a-person-handing-over-the-document-to-the-client-8814711 (fit 8)\n    'electronics repair workbench': 26 candidates -> technician-assembling-electronic-device-on-desk-39014670 (fit 8)\n    'electronics repair workbench': 26 candidates -> a-man-repairing-a-cellphone-6754829 (fit 8)\n    'technician inspecting electronics': 21 candidates -> technician-assembling-electronic-device-on-desk-39014670 (fit 9)\n    'digital purchase phone': 14 candidates -> letter-dice-on-a-smartphone-6214217 (fit 7)\n    'game console television': 17 candidates -> father-and-son-playing-video-game-at-home-6557562 (fit 7)\n    'game controller television': 17 candidates -> close-up-of-a-person-playing-video-games-12715476 (fit 8)\n4/7 Rendering shots\n5/7 Graphics + captions + grain\n      0.0s / 89.0s\n      5.0s / 89.0s\n     10.0s / 89.0s\n     15.0s / 89.0s\n     20.0s / 89.0s\n     25.0s / 89.0s\n     30.0s / 89.0s\n     35.0s / 89.0s\n     40.0s / 89.0s\n     45.0s / 89.0s\n     50.0s / 89.0s\n     55.0s / 89.0s\n     60.0s / 89.0s\n     65.0s / 89.0s\n     70.0s / 89.0s\n     75.0s / 89.0s\n     80.0s / 89.0s\n     85.0s / 89.0s\n6/7 Sound design + mix\n    ! sfx 'drop' skipped: Sound is silent or too quiet to normalise safely: /Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/freesound/soft-sub/221364.mp3\n    ! ambience skipped for beat 1: Freesound unreachable (HTTP Error 403: Forbidden) and nothing cached for 'living'\n    ! ambience skipped for beat 2: Freesound unreachable (HTTP Error 403: Forbidden) and nothing cached for 'living'\n    ! ambience skipped for beat 3: Freesound unreachable (HTTP Error 403: Forbidden) and nothing cached for 'keyboard'\n    ! ambience skipped for beat 6: Freesound unreachable (HTTP Error 403: Forbidden) and nothing cached for 'living'\n    ! ambience skipped for beat 8: Freesound unreachable (HTTP Error 403: Forbidden) and nothing cached for 'keyboard'\n    ! ambience skipped for beat 9: Freesound unreachable (HTTP Error 403: Forbidden) and nothing cached for 'keyboard'\n    ! ambience skipped for beat 10: Freesound unreachable (HTTP Error 403: Forbidden) and nothing cached for 'electronics'\n    ! ambience skipped for beat 11: Freesound unreachable (HTTP Error 403: Forbidden) and nothing cached for 'electronics'\n    narration + music + 0 ambience + 2 sfx\n    music bed: -20.0 LU vs processed VO, source 0.00\u201388.97s\n7/7 Contact sheet + credits\n\nDone: /Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261130-191008-cf35/video.mp4 (88.97s)\n\n",
+  "footage": {
+    "shots": 32,
+    "judged": 32,
+    "mean_fit": 7.34,
+    "min_fit": 5,
+    "misses": []
+  },
+  "media": {
+    "exists": true,
+    "duration_s": 88.967,
+    "width": 1080,
+    "height": 1920,
+    "has_video": true,
+    "has_audio": true,
+    "audio_mean_db": -17.1,
+    "audio_max_db": -1.4,
+    "silent_ratio": 0.0,
+    "black_ratio": 0.005620061371070172,
+    "size_mb": 72.598402
+  },
+  "thumbnail": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261130-191008-cf35/thumbnail.png",
+  "publish": {
+    "status": "published",
+    "url": "https://www.facebook.com/reel/1170183632034138",
+    "post_id": "1170183632034138",
+    "format": "reel",
+    "detail": "",
+    "title": "GTA 6 PS5 refund: 7 crashes don't diagnose a console",
+    "description": "Sony India reportedly recommended a GTA 6 refund after one player had at least 7 PS5 crashes.\nA shutdown alone doesn't prove permanent console damage; a game refund won't diagnose your PS5.\nIn the US, faulty digital games may qualify for a refund even after downloading. Contact PlayStation Support.\n\nIf GTA 6 crashed on your PS5, did it return to the home screen or did the console lose power?\n\nSources: rockstargames.com, tweaktown.com, notebookcheck.net\n\n#Gaming #GTA6 #PS5 #PlayStationRefund #SignalAndStory",
+    "hashtags": [
+      "Gaming",
+      "GTA6",
+      "PS5",
+      "PlayStationRefund",
+      "SignalAndStory"
+    ],
+    "place_name": "",
+    "place": "",
+    "ai_disclosure": true,
+    "dropped": [],
+    "at": "2026-11-30T19:41:21",
+    "platform": "facebook_reels"
+  },
+  "agent_versions": {
+    "director": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "director@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "publicist": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "publicist@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "sound": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "sound@explainer": {
+      "version": 1,
+      "slot": "champion"
+    }
+  },
+  "lessons_shown": {
+    "director": [
+      "L-33d4639c26",
+      "L-77a22a9ef9"
+    ],
+    "sound": [
+      "L-de08383e67"
+    ]
+  },
+  "eval_case": "20261130-191008-cf35"
+}

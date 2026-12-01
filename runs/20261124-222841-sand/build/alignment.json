@@ -1,0 +1,816 @@
+{
+ "audio": "build/sandisk/vo_edit_83365bbf84e8.wav",
+ "onsets": [
+  0.0,
+  3.503,
+  6.232,
+  11.532,
+  14.618,
+  17.328,
+  19.826,
+  23.539,
+  27.109,
+  31.468,
+  36.222
+ ],
+ "lines": [
+  [
+   {
+    "text": "Every",
+    "s": 0.0,
+    "e": 0.3,
+    "timing": "transcribed"
+   },
+   {
+    "text": "answer",
+    "s": 0.3,
+    "e": 0.72,
+    "timing": "transcribed"
+   },
+   {
+    "text": "AI",
+    "s": 0.72,
+    "e": 1.08,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gives",
+    "s": 1.08,
+    "e": 1.42,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you...",
+    "s": 1.42,
+    "e": 1.977,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 2.159,
+    "e": 2.296,
+    "timing": "estimated"
+   },
+   {
+    "text": "to",
+    "s": 2.296,
+    "e": 2.437,
+    "timing": "transcribed"
+   },
+   {
+    "text": "live",
+    "s": 2.437,
+    "e": 2.616,
+    "timing": "transcribed"
+   },
+   {
+    "text": "somewhere.",
+    "s": 2.616,
+    "e": 2.997,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "One",
+    "s": 3.503,
+    "e": 3.644,
+    "timing": "transcribed"
+   },
+   {
+    "text": "company",
+    "s": 3.644,
+    "e": 3.944,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cashed",
+    "s": 3.944,
+    "e": 4.304,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in.",
+    "s": 4.304,
+    "e": 4.604,
+    "timing": "transcribed"
+   },
+   {
+    "text": "But",
+    "s": 5.052,
+    "e": 5.109,
+    "timing": "estimated"
+   },
+   {
+    "text": "is",
+    "s": 5.109,
+    "e": 5.249,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 5.249,
+    "e": 5.349,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 5.349,
+    "e": 5.469,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bubble?",
+    "s": 5.469,
+    "e": 5.669,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "SanDisk",
+    "s": 6.232,
+    "e": 6.681,
+    "timing": "transcribed"
+   },
+   {
+    "text": "makes",
+    "s": 6.681,
+    "e": 6.981,
+    "timing": "transcribed"
+   },
+   {
+    "text": "flash",
+    "s": 6.981,
+    "e": 7.281,
+    "timing": "transcribed"
+   },
+   {
+    "text": "memory.",
+    "s": 7.281,
+    "e": 7.641,
+    "timing": "transcribed"
+   },
+   {
+    "text": "The",
+    "s": 8.163,
+    "e": 8.249,
+    "timing": "estimated"
+   },
+   {
+    "text": "chips",
+    "s": 8.249,
+    "e": 8.409,
+    "timing": "transcribed"
+   },
+   {
+    "text": "inside",
+    "s": 8.409,
+    "e": 8.749,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 8.749,
+    "e": 8.909,
+    "timing": "transcribed"
+   },
+   {
+    "text": "phone...",
+    "s": 8.909,
+    "e": 9.169,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 9.169,
+    "e": 9.815,
+    "timing": "transcribed"
+   },
+   {
+    "text": "now,",
+    "s": 9.815,
+    "e": 10.055,
+    "timing": "transcribed"
+   },
+   {
+    "text": "inside",
+    "s": 10.055,
+    "e": 10.615,
+    "timing": "transcribed"
+   },
+   {
+    "text": "AI.",
+    "s": 10.615,
+    "e": 11.035,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Four",
+    "s": 11.532,
+    "e": 11.826,
+    "timing": "estimated"
+   },
+   {
+    "text": "point",
+    "s": 11.826,
+    "e": 11.974,
+    "timing": "estimated"
+   },
+   {
+    "text": "eight",
+    "s": 11.974,
+    "e": 12.122,
+    "timing": "estimated"
+   },
+   {
+    "text": "billion",
+    "s": 12.122,
+    "e": 12.33,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollars,",
+    "s": 12.33,
+    "e": 12.567,
+    "timing": "estimated"
+   },
+   {
+    "text": "from",
+    "s": 12.567,
+    "e": 13.167,
+    "timing": "transcribed"
+   },
+   {
+    "text": "data",
+    "s": 13.167,
+    "e": 13.407,
+    "timing": "transcribed"
+   },
+   {
+    "text": "centers",
+    "s": 13.407,
+    "e": 13.727,
+    "timing": "transcribed"
+   },
+   {
+    "text": "alone.",
+    "s": 13.727,
+    "e": 14.107,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Up",
+    "s": 14.618,
+    "e": 14.735,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 14.735,
+    "e": 14.955,
+    "timing": "transcribed"
+   },
+   {
+    "text": "than",
+    "s": 14.955,
+    "e": 15.155,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sixteen",
+    "s": 15.155,
+    "e": 15.405,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 15.405,
+    "e": 15.655,
+    "timing": "estimated"
+   },
+   {
+    "text": "percent",
+    "s": 15.655,
+    "e": 16.155,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 16.155,
+    "e": 16.495,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 16.495,
+    "e": 16.615,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year.",
+    "s": 16.615,
+    "e": 16.835,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "In",
+    "s": 17.328,
+    "e": 17.444,
+    "timing": "transcribed"
+   },
+   {
+    "text": "June,",
+    "s": 17.444,
+    "e": 17.704,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 18.144,
+    "e": 18.224,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stock",
+    "s": 18.224,
+    "e": 18.504,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hit",
+    "s": 18.504,
+    "e": 18.664,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 18.664,
+    "e": 18.784,
+    "timing": "transcribed"
+   },
+   {
+    "text": "record",
+    "s": 18.784,
+    "e": 19.024,
+    "timing": "transcribed"
+   },
+   {
+    "text": "high.",
+    "s": 19.024,
+    "e": 19.344,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "But",
+    "s": 19.826,
+    "e": 19.907,
+    "timing": "transcribed"
+   },
+   {
+    "text": "memory",
+    "s": 19.907,
+    "e": 20.167,
+    "timing": "transcribed"
+   },
+   {
+    "text": "got",
+    "s": 20.167,
+    "e": 20.327,
+    "timing": "transcribed"
+   },
+   {
+    "text": "expensive.",
+    "s": 20.327,
+    "e": 20.827,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Consumer",
+    "s": 21.359,
+    "e": 21.637,
+    "timing": "estimated"
+   },
+   {
+    "text": "sales",
+    "s": 21.637,
+    "e": 21.937,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fell",
+    "s": 21.937,
+    "e": 22.177,
+    "timing": "transcribed"
+   },
+   {
+    "text": "thirty-nine",
+    "s": 22.177,
+    "e": 22.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "percent.",
+    "s": 22.87,
+    "e": 23.217,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "On",
+    "s": 23.539,
+    "e": 23.625,
+    "timing": "transcribed"
+   },
+   {
+    "text": "November",
+    "s": 23.625,
+    "e": 23.905,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifth,",
+    "s": 23.905,
+    "e": 24.385,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 24.405,
+    "e": 24.485,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lost",
+    "s": 24.485,
+    "e": 24.665,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty-two",
+    "s": 24.665,
+    "e": 25.165,
+    "timing": "transcribed"
+   },
+   {
+    "text": "percent...",
+    "s": 25.165,
+    "e": 25.465,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 25.91,
+    "e": 25.985,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 25.985,
+    "e": 26.105,
+    "timing": "transcribed"
+   },
+   {
+    "text": "single",
+    "s": 26.105,
+    "e": 26.325,
+    "timing": "transcribed"
+   },
+   {
+    "text": "day.",
+    "s": 26.325,
+    "e": 26.625,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Within",
+    "s": 27.109,
+    "e": 27.245,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 27.245,
+    "e": 27.445,
+    "timing": "transcribed"
+   },
+   {
+    "text": "month,",
+    "s": 27.445,
+    "e": 27.645,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 27.969,
+    "e": 28.065,
+    "timing": "estimated"
+   },
+   {
+    "text": "lost",
+    "s": 28.065,
+    "e": 28.265,
+    "timing": "transcribed"
+   },
+   {
+    "text": "half",
+    "s": 28.265,
+    "e": 28.525,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 28.525,
+    "e": 28.705,
+    "timing": "transcribed"
+   },
+   {
+    "text": "value.",
+    "s": 28.705,
+    "e": 29.025,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Nearly",
+    "s": 29.532,
+    "e": 29.732,
+    "timing": "transcribed"
+   },
+   {
+    "text": "three",
+    "s": 29.732,
+    "e": 30.032,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quarters,",
+    "s": 30.032,
+    "e": 30.312,
+    "timing": "transcribed"
+   },
+   {
+    "text": "from",
+    "s": 30.312,
+    "e": 30.572,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 30.572,
+    "e": 30.712,
+    "timing": "transcribed"
+   },
+   {
+    "text": "peak.",
+    "s": 30.712,
+    "e": 30.992,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "And",
+    "s": 31.468,
+    "e": 31.582,
+    "timing": "transcribed"
+   },
+   {
+    "text": "days",
+    "s": 31.582,
+    "e": 31.762,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ago,",
+    "s": 31.762,
+    "e": 32.102,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Reuters",
+    "s": 32.516,
+    "e": 32.742,
+    "timing": "estimated"
+   },
+   {
+    "text": "reported",
+    "s": 32.742,
+    "e": 33.182,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 33.182,
+    "e": 33.382,
+    "timing": "transcribed"
+   },
+   {
+    "text": "SEC",
+    "s": 33.382,
+    "e": 33.742,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 33.742,
+    "e": 34.062,
+    "timing": "transcribed"
+   },
+   {
+    "text": "probing",
+    "s": 34.062,
+    "e": 34.382,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Nvidia's",
+    "s": 34.382,
+    "e": 34.962,
+    "timing": "transcribed"
+   },
+   {
+    "text": "accounting.",
+    "s": 34.962,
+    "e": 35.342,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "So...",
+    "s": 36.222,
+    "e": 36.605,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bubble,",
+    "s": 37.083,
+    "e": 37.345,
+    "timing": "estimated"
+   },
+   {
+    "text": "or",
+    "s": 37.96,
+    "e": 38.125,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 38.125,
+    "e": 38.345,
+    "timing": "transcribed"
+   },
+   {
+    "text": "backbone",
+    "s": 38.345,
+    "e": 38.725,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 38.725,
+    "e": 39.005,
+    "timing": "transcribed"
+   },
+   {
+    "text": "AI?",
+    "s": 39.005,
+    "e": 39.265,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tell",
+    "s": 39.854,
+    "e": 39.999,
+    "timing": "estimated"
+   },
+   {
+    "text": "me",
+    "s": 39.999,
+    "e": 40.139,
+    "timing": "transcribed"
+   },
+   {
+    "text": "below.",
+    "s": 40.139,
+    "e": 40.419,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 40.535,
+ "duration": 40.889,
+ "pauses": [
+  [
+   1.709,
+   2.159
+  ],
+  [
+   3.054,
+   3.504
+  ],
+  [
+   4.602,
+   5.052
+  ],
+  [
+   5.782,
+   6.232
+  ],
+  [
+   7.713,
+   8.163
+  ],
+  [
+   9.272,
+   9.722
+  ],
+  [
+   11.082,
+   11.532
+  ],
+  [
+   14.168,
+   14.618
+  ],
+  [
+   16.878,
+   17.328
+  ],
+  [
+   17.799,
+   18.151
+  ],
+  [
+   19.376,
+   19.826
+  ],
+  [
+   20.909,
+   21.359
+  ],
+  [
+   23.089,
+   23.539
+  ],
+  [
+   25.57,
+   25.91
+  ],
+  [
+   26.659,
+   27.109
+  ],
+  [
+   27.675,
+   27.969
+  ],
+  [
+   29.089,
+   29.539
+  ],
+  [
+   31.019,
+   31.469
+  ],
+  [
+   32.114,
+   32.516
+  ],
+  [
+   35.422,
+   36.222
+  ],
+  [
+   36.783,
+   37.083
+  ],
+  [
+   37.565,
+   37.96
+  ],
+  [
+   39.404,
+   39.854
+  ],
+  [
+   40.535,
+   40.889
+  ]
+ ],
+ "matched_words": 112,
+ "total_words": 112,
+ "removed": 2.9,
+ "added": 0.34
+}

@@ -1,0 +1,862 @@
+{
+  "run_id": "20261126-095814-d2d4",
+  "started": "2026-11-26T09:58:14",
+  "status": "failed_render",
+  "region": "US",
+  "requested_topic": "How to tell if a Black Friday deal is actually a discount",
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 127,
+      "threshold": [
+        28,
+        266
+      ],
+      "severity": "block",
+      "detail": "publishable range for the target platforms"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.03,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "For Black Friday, check an item\u2019s price history rather than its claimed discount, since prices may fall further after the holidays, and buy now only if you need it and the price is near its past low and within budget.",
+      "threshold": "plain retell + clear hook + resolved ending",
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "render.ok",
+      "ok": false,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": "g for line 7, word 'need'; check the transcript before rendering.; skipping narration\n\n[2026-11-26 10:01:33.626] [ctranslate2] [thread 1538502] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device=\"mps\".\nNarration failed; refusing to render a video without its voice-over (pass --allow-silent to override).\n"
+    }
+  ],
+  "notes": [
+    "showrunner risk: The only candidate is an exact match for a topic already covered twice recently.",
+    "showrunner risk: The headlines do not establish any specific item's price history or guarantee a post-holiday price drop; label any on-screen price example as illustrative.",
+    "script received one bounded quality repair before the final comprehension check",
+    "beat 5: headline lacks required fields; kept text"
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "How to tell if a Black Friday deal is actually a discount",
+    "archetype": "explainer",
+    "angle": "A Black Friday price can be a real discount and still be a bad time to buy: price history tells you whether it dropped, not whether waiting could save you more.",
+    "audience_value": "Viewers learn to separate two shopping decisions: whether the price is genuinely lower and whether it's low enough to buy now.",
+    "emotion": "curiosity",
+    "why_now": "Black Friday deals are already live, and experts caution that some items may cost less after the holidays.",
+    "headline_ids": [
+      0,
+      3,
+      8,
+      9
+    ],
+    "suitability": 8,
+    "target_duration_s": 45,
+    "risks": [
+      "The only candidate is an exact match for a topic already covered twice recently.",
+      "The headlines do not establish any specific item's price history or guarantee a post-holiday price drop; label any on-screen price example as illustrative."
+    ],
+    "ticker": "",
+    "skip": true
+  },
+  "headlines": [
+    {
+      "id": 0,
+      "title": "The New York Times. . Shop smarter this Black Friday. Our Deals team tracks prices on thousands of Wirecutter picks all year round and has been monitoring early sales, vetting every ostensible discount for quality. - Facebook",
+      "source": "Facebook",
+      "date": "Wed, 25 Nov 2026 20:40:24 GMT",
+      "topic": "How to tell if a Black Friday deal is actually a discount"
+    },
+    {
+      "id": 3,
+      "title": "Searching for Black Friday deals? Here's how to tell if you're really getting a bargain - NBC Chicago",
+      "source": "NBC Chicago",
+      "date": "Tue, 24 Nov 2026 23:47:15 GMT",
+      "topic": "How to tell if a Black Friday deal is actually a discount"
+    },
+    {
+      "id": 8,
+      "title": "Black Friday deals can be tempting, but experts say some items are cheaper after the holidays - ABC7 New York",
+      "source": "ABC7 New York",
+      "date": "Thu, 26 Nov 2026 00:22:43 GMT",
+      "topic": "How to tell if a Black Friday deal is actually a discount"
+    },
+    {
+      "id": 9,
+      "title": "The 150 Best Black Friday Deals Live Right Now | Reviews by Wirecutter - The New York Times",
+      "source": "The New York Times",
+      "date": "Wed, 25 Nov 2026 21:26:07 GMT",
+      "topic": "How to tell if a Black Friday deal is actually a discount"
+    }
+  ],
+  "host": {
+    "name": "Maya Chen",
+    "role": "News & explainers",
+    "voice_persona": "warm",
+    "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+    "voice_id": "marin",
+    "channel": "Signal & Story"
+  },
+  "playbook": {
+    "archetype": "explainer",
+    "version": 1,
+    "slot": "champion"
+  },
+  "target_duration_s": 45,
+  "research": {
+    "query": "Research a short-form news explainer for US viewers.\nTopic: How to tell if a Black Friday deal is actually a discount\nAngle: A Black Friday price can be a real discount and still be a bad time to buy: price history tells you whether it dropped, not whether waiting could save you more.\nWhy it matters: Viewers learn to separate two shopping decisions: whether the price is genuinely lower and whether it's low enough to buy now.\nRecent coverage:\n- The New York Times. . Shop smarter this Black Friday. Our Deals team tracks prices on thousands of Wirecutter picks all year round and has been monitoring early sales, vetting every ostensible discount for quality. - Facebook (Facebook)\n- Searching for Black Friday deals? Here's how to tell if you're really getting a bargain - NBC Chicago (NBC Chicago)\n- Black Friday deals can be tempting, but experts say some items are cheaper after the holidays - ABC7 New York (ABC7 New York)\n- The 150 Best Black Friday Deals Live Right Now | Reviews by Wirecutter - The New York Times (The New York Times)\nFind the primary reporting or authoritative sources. Establish what happened, who is affected, the key facts and numbers, necessary context, what remains uncertain, and why this matters. Do not infer missing facts. Return a concise, sourced explanation.",
+    "answer": "## Short-form explainer: Is that Black Friday deal actually a deal?\n\n**The key distinction:** A price can be lower than it used to be and still not be the lowest price you could get\u2014or a good enough price to buy now. Price history helps answer **\u201cDid it drop?\u201d** It cannot, by itself, answer **\u201cShould I buy today or wait?\u201d**\n\nA recent study offers a cautionary example. Groundwork Collaborative, an advocacy group, tracked **351 products Amazon promoted for Black Friday and Cyber Monday in 2024 and 2025**, using price data from Keepa. It found **29.1%** were no cheaper than a price available in the previous 30 days; **9.4%** actually cost more than their recent low. Looking back 90 days, **57.3%** were no cheaper than the previous low. That\u2019s a sample of Amazon-promoted deals\u2014not every Amazon listing, every retailer, or this year\u2019s offers. ([groundworkcollaborative.org](https://groundworkcollaborative.org/work/amazon/))\n\nThe basic check: Look up the **exact product and model** in a price-history tracker, then compare the sale price with its recent prices\u2014not just the crossed-out \u201cregular\u201d price. The FTC\u2019s pricing guide says an advertised former price should be genuine, not an inflated price set to make a markdown look bigger; it does **not** establish a universal 30-day test. ([govinfo.gov](https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol1/xhtml/CFR-2024-title16-vol1-part233.html))\n\nThen make the second decision separately: **Is this low enough for you to buy now?** A chart shows past prices, not future ones. If you can wait, compare other sellers and keep watching; if you need the item now, the deal is within budget, and it\u2019s near the product\u2019s historical low, that may be enough. Price trackers also have limits: Groundwork\u2019s analysis relied on third-party data and reflects selected Amazon sale pages from 2024\u201325, so it can\u2019t establish what will happen to a particular item this season. ([groundworkcollaborative.org](https://groundworkcollaborative.org/work/amazon/))\n\n**Bottom line:** Don\u2019t let a big \u201cpercent off\u201d settle both questions. Verify that the price is genuinely low\u2014and decide separately whether waiting is worth it. For 2026, Black Friday is **November 27**. ([nerdwallet.com](https://www.nerdwallet.com/finance/learn/when-is-black-friday?msockid=3868c1f4d13365d536f7d78cd039640f&utm_source=openai))",
+    "sources": [
+      {
+        "title": "Deal or Decoy? Amazon\u2019s Deceptive Discounts - Groundwork Collaborative",
+        "url": "https://groundworkcollaborative.org/work/amazon/"
+      },
+      {
+        "title": "Code of Federal Regulations",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol1/xhtml/CFR-2024-title16-vol1-part233.html"
+      },
+      {
+        "title": "When Is Black Friday? Plus, What Shoppers Should Know - NerdWallet",
+        "url": "https://www.nerdwallet.com/finance/learn/when-is-black-friday?msockid=3868c1f4d13365d536f7d78cd039640f"
+      }
+    ],
+    "searches": [
+      "FTC Black Friday reference pricing former price deceptive discounts guidance",
+      "Black Friday 2026 price history deals post holiday prices authoritative consumer advice",
+      "Consumer Reports Black Friday deals price history prices after holidays data",
+      "Wirecutter Black Friday how we track prices price history deal methodology",
+      "site:groundworkcollaborative.org Black Friday Amazon deals 2024 2025 report one in three",
+      "FTC Guides Against Deceptive Pricing former price 16 CFR 233.1 former price bona fide",
+      "site:consumerreports.org Black Friday price history post holiday prices buy now wait",
+      "site:wirecutter.com \"price history\" Black Friday deal price drops after holidays"
+    ]
+  },
+  "cold_viewer": {
+    "understood": true,
+    "retell": "For Black Friday, check an item\u2019s price history rather than its claimed discount, since prices may fall further after the holidays, and buy now only if you need it and the price is near its past low and within budget.",
+    "opening_promise": "The opening asks whether a sale is worth buying now; the script answers by explaining how to check the item\u2019s price history.",
+    "ending_payoff": "It advises buying if you need the item soon and its price is near its past low and within budget; otherwise, keep watching.",
+    "confusion": ""
+  },
+  "script": {
+    "title": "Is That Black Friday Deal Really Worth It?",
+    "description": "A real discount isn't always the best time to buy. Sources: Groundwork Collaborative and ABC7 New York. #BlackFriday #Shopping #PriceHistory #ConsumerTips",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "That sale tag may show a real discount, but is it worth buying now?",
+        "text": "A real discount. But buy now?",
+        "kicker": "Shopping smarter",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "sale price tag",
+          "person shopping laptop"
+        ],
+        "emphasis": [
+          "worth buying now"
+        ]
+      },
+      {
+        "kind": "title",
+        "vo": "For Black Friday, check the price, not the percent off.",
+        "text": "Is this Black Friday deal real?",
+        "kicker": "The price check",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "black friday sale sign",
+          "shopping on phone"
+        ],
+        "emphasis": [
+          "the price"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Look up the exact model in a price history tracker. Compare today's price with recent prices, not the crossed-out price.",
+        "text": "Check the exact model's history",
+        "kicker": "First decision",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "laptop shopping research",
+          "price tag close up"
+        ],
+        "emphasis": [
+          "not the crossed-out price"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "Advocacy group Groundwork Collaborative found nearly three in ten selected Amazon holiday deals matched or exceeded a price in the previous month.",
+        "text": "",
+        "kicker": "Selected Amazon deals",
+        "value": "29.1%",
+        "value_cue": "nearly three in ten",
+        "label": "No cheaper than a price in the previous 30 days",
+        "source": "Groundwork Collaborative \u00b7 2024\u201325 sample",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "online shopping laptop",
+          "sale price tags"
+        ],
+        "emphasis": [
+          "matched or exceeded"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "But a real drop doesn't tell you what comes next.",
+        "text": "A real drop isn't a forecast",
+        "kicker": "The catch",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "person checking phone",
+          "shopping website laptop"
+        ],
+        "emphasis": [
+          "what comes next"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "ABC Seven New York reports some items are cheaper after the holidays. But a chart can't promise that for yours.",
+        "text": "Waiting could save more",
+        "kicker": "Second decision",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "holiday shopping bags",
+          "person comparing prices phone"
+        ],
+        "emphasis": [
+          "can't promise"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "If you need it soon, a price near its past low and within budget may be enough; otherwise, keep watching. What are you tracking, and at what price would you buy?",
+        "text": "Check the drop. Then decide.",
+        "kicker": "Your call",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "thoughtful shopper laptop",
+          "online shopping phone"
+        ],
+        "emphasis": [
+          "within budget",
+          "keep watching"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 5,
+      "clarity": 8,
+      "emotional_arc": 6,
+      "value": 8,
+      "novelty": 5,
+      "factuality": 9,
+      "pacing": 6,
+      "cta": 8
+    },
+    "issues": [
+      {
+        "id": "n3",
+        "beat": 3,
+        "criterion": "pacing",
+        "severity": "major",
+        "problem": "The rounded figure is easier to hear, but the full group name and comparison still crowd the beat before the turn. The script remains roughly 130 spoken words, about 175 words per minute before pauses.",
+        "fix": "Replace the VO with: \u201cIn one study of Amazon holiday deals, nearly three in ten weren\u2019t cheaper than a recent price.\u201d Keep the exact percentage, 30-day window and dated Groundwork attribution on screen."
+      },
+      {
+        "id": "n5",
+        "beat": 0,
+        "criterion": "hook",
+        "severity": "major",
+        "problem": "The revision trades the sharper surprise of a real discount worth skipping for a generic shopping question. The first spoken line still doesn\u2019t name Black Friday.",
+        "fix": "Replace the VO with: \u201cThat Black Friday discount can be real and still be worth skipping.\u201d"
+      }
+    ],
+    "rulings": [],
+    "unsupported_claims": [],
+    "strongest_moment": "Beat 4: \u201cA real drop isn\u2019t a forecast.\u201d It turns the price check into a separate buy-or-wait decision in six words.",
+    "ship_condition": "Honor the repeat-topic skip. If the desk overrides it, ship only after a timed read delivers the buy-or-wait rule without rushing and fits within 45 seconds.",
+    "summary": "The closing question now gives viewers something specific to answer: the item and the price they\u2019d pay. The statistic is easier to hear, but the overall read is still tight, and the revised opener loses some of the original surprise. The two-decision framework is useful; the brief still calls for skipping a topic covered twice recently.",
+    "weighted": 7.03,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 6.43,
+      "lint": 1,
+      "unsupported": 0,
+      "scores": {
+        "hook": 5,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 6,
+        "novelty": 5,
+        "factuality": 9,
+        "pacing": 5,
+        "cta": 4
+      },
+      "notes": 3
+    },
+    {
+      "attempt": 2,
+      "weighted": 6.98,
+      "lint": 1,
+      "unsupported": 0,
+      "scores": {
+        "hook": 5,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 8,
+        "novelty": 5,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 7
+      },
+      "notes": 2
+    },
+    {
+      "attempt": 3,
+      "weighted": 7.11,
+      "lint": 1,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 8,
+        "novelty": 5,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 6
+      },
+      "notes": 2
+    },
+    {
+      "attempt": 4,
+      "weighted": 7.03,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 5,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 8,
+        "novelty": 5,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 8
+      },
+      "notes": 2,
+      "quality_repair": true
+    }
+  ],
+  "negotiation": {
+    "result": "stalemate",
+    "revisions": 3,
+    "arbitration": null,
+    "transcript": [
+      {
+        "round": 1,
+        "angle": "A price history can verify a discount, but it can't tell you whether waiting will save more.",
+        "gain": 0.55,
+        "fixed_hard_failures": false,
+        "responses": [
+          {
+            "id": "lint1",
+            "decision": "accept",
+            "reason": "Trimmed the narration to fit the requested length."
+          },
+          {
+            "id": "n1",
+            "decision": "accept",
+            "reason": "Added a budget and past-low test, a reason to keep watching, and a specific closing question."
+          },
+          {
+            "id": "n2",
+            "decision": "push_back",
+            "reason": "The required structure calls for a topic-free hook followed by a separate title beat. The hook is sharper, and the title no longer repeats it."
+          },
+          {
+            "id": "n3",
+            "decision": "accept",
+            "reason": "Shortened the study setup and removed the separate sample caveat. The exact figure and attribution remain in the narration."
+          }
+        ],
+        "rulings": [
+          {
+            "id": "n2",
+            "decision": "hold",
+            "reason": "Keep the separate title beat: it now gives viewers a useful instruction rather than repeating the hook. But the supplied brief doesn't require a topic-free hook, and the opening still delays naming Black Friday."
+          }
+        ]
+      },
+      {
+        "round": 2,
+        "angle": "A price history can show whether a Black Friday discount is real, but it cannot tell you whether waiting will save more.",
+        "gain": 0.13,
+        "fixed_hard_failures": false,
+        "responses": [
+          {
+            "id": "lint1",
+            "decision": "accept",
+            "reason": "Shortened the narration to fit the target range."
+          },
+          {
+            "id": "n3",
+            "decision": "accept",
+            "reason": "Shortened the statistic and ending while keeping the spoken attribution and an exact match between the stat and its cue."
+          },
+          {
+            "id": "n2",
+            "decision": "push_back",
+            "reason": "Naming Black Friday in the hook conflicts with the required topic-free opening. The revised hook uses a concrete sale tag; the title beat names Black Friday."
+          }
+        ],
+        "rulings": [
+          {
+            "id": "n2",
+            "decision": "concede",
+            "reason": "The sale tag makes the shopping stakes concrete without breaking the topic-free opening. The next beat names Black Friday, so the viewer isn't left guessing."
+          }
+        ]
+      },
+      {
+        "round": 3,
+        "gain": 0,
+        "angle": "A genuine price drop is not a forecast: check the price history, then decide separately whether the price is low enough to buy now.",
+        "quality_repair": true,
+        "responses": [
+          {
+            "id": "lint1",
+            "decision": "accept",
+            "reason": "Trimmed narration to fit the word limit."
+          },
+          {
+            "id": "n3",
+            "decision": "accept",
+            "reason": "Used the rounded figure and retained the study attribution and comparison window in the narration."
+          },
+          {
+            "id": "n4",
+            "decision": "accept",
+            "reason": "Replaced the closing question with the suggested wording."
+          },
+          {
+            "id": "word-budget",
+            "decision": "accept",
+            "reason": "Cut spoken words while preserving the study and the distinction between a discount and a buying decision."
+          }
+        ],
+        "rulings": []
+      }
+    ]
+  },
+  "edit_plan": {
+    "beats": [
+      {
+        "index": 0,
+        "kind": "hook",
+        "shots": [
+          {
+            "query": "sale tag closeup",
+            "at": ""
+          },
+          {
+            "query": "shopper holding phone",
+            "at": "but"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "worth buying now"
+        ],
+        "pause_before": 0,
+        "ambience": "store ambience"
+      },
+      {
+        "index": 1,
+        "kind": "title",
+        "shots": [
+          {
+            "query": "sale sign store",
+            "at": ""
+          },
+          {
+            "query": "price tag closeup",
+            "at": "check the price"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "the price"
+        ],
+        "pause_before": 0,
+        "ambience": "store ambience"
+      },
+      {
+        "index": 2,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "laptop online shopping",
+            "at": ""
+          },
+          {
+            "query": "shopper checking phone",
+            "at": "Compare today's price"
+          },
+          {
+            "query": "price tag closeup",
+            "at": "not the crossed-out price"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "not the crossed-out price"
+        ],
+        "pause_before": 0,
+        "ambience": "quiet room tone"
+      },
+      {
+        "index": 3,
+        "kind": "stat",
+        "shots": [
+          {
+            "query": "laptop online shopping",
+            "at": ""
+          },
+          {
+            "query": "sale tags closeup",
+            "at": "nearly three in ten"
+          },
+          {
+            "query": "shopper checking phone",
+            "at": "previous month"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "nearly three in ten",
+          "matched or exceeded"
+        ],
+        "pause_before": 0,
+        "ambience": "quiet room tone"
+      },
+      {
+        "index": 4,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "sale tag closeup",
+            "at": ""
+          },
+          {
+            "query": "shopper checking phone",
+            "at": "what comes next"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "what comes next"
+        ],
+        "pause_before": 0.6,
+        "ambience": "store ambience"
+      },
+      {
+        "index": 5,
+        "kind": "headline",
+        "shots": [
+          {
+            "query": "shopping bags store",
+            "at": ""
+          },
+          {
+            "query": "sale sign store",
+            "at": "cheaper after the holidays"
+          },
+          {
+            "query": "laptop online shopping",
+            "at": "But a chart"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "can't promise"
+        ],
+        "pause_before": 0,
+        "ambience": "store ambience"
+      },
+      {
+        "index": 6,
+        "kind": "end",
+        "shots": [
+          {
+            "query": "shopper using laptop",
+            "at": ""
+          },
+          {
+            "query": "phone online shopping",
+            "at": "otherwise, keep watching"
+          },
+          {
+            "query": "price tag closeup",
+            "at": "at what price"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "within budget",
+          "keep watching"
+        ],
+        "pause_before": 0.6,
+        "ambience": "quiet room tone"
+      }
+    ],
+    "thumbnail_prompt": "Vertical 9:16 close-up of a bright red blank sale tag beside a smartphone showing a simple price line, on a clean white retail counter. Bold contrast, vivid colors, no text, no logos, no people.",
+    "style_note": "Use clean retail typography, a sourced 29.1% stat card, and an ABC Seven New York headline card. Keep graphics legible on mobile and avoid implying a predicted price."
+  },
+  "sound_plan": {
+    "voice_persona": "warm",
+    "direction": {
+      "character": "Maya Chen, a curious, clear-eyed correspondent talking directly to one viewer.",
+      "affect": "Engaged and practical, with genuine curiosity rather than sales-season hype.",
+      "tone": "Warm, clear and lightly skeptical; reassuring without promising savings.",
+      "pacing": "Conversational and economical, around 150 words per minute; give the statistic room, then slow slightly at the turn.",
+      "emotional_arc": "Start with an inviting question, build confidence through a practical check, pivot to uncertainty, and end with a useful personal choice.",
+      "emphasis": "Stress the distinction between a real discount and the right time to buy; avoid punching every fact.",
+      "breath_and_pauses": "Take a small breath before the statistic, hold briefly after the turn, and let the final question land naturally."
+    },
+    "delivery": {
+      "0": {
+        "emotion": "Curious skepticism",
+        "pace": "conversational",
+        "stress": [
+          "real",
+          "now"
+        ],
+        "note": "Ask as if you have just spotted the catch."
+      },
+      "1": {
+        "emotion": "Confident clarity",
+        "pace": "brisk",
+        "stress": [
+          "price",
+          "percent"
+        ],
+        "note": "Make the contrast crisp, not slogan-like."
+      },
+      "2": {
+        "emotion": "Helpful focus",
+        "pace": "conversational",
+        "stress": [
+          "exact",
+          "recent"
+        ],
+        "note": "Guide the viewer through the check like a friend."
+      },
+      "3": {
+        "emotion": "Measured concern",
+        "pace": "measured",
+        "stress": [
+          "ten",
+          "exceeded"
+        ],
+        "note": "Give the finding space without overstating it."
+      },
+      "4": {
+        "emotion": "Quiet realization",
+        "pace": "slow",
+        "stress": [
+          "next"
+        ],
+        "note": "Let the thought change direction on But."
+      },
+      "5": {
+        "emotion": "Careful skepticism",
+        "pace": "measured",
+        "stress": [
+          "some",
+          "promise"
+        ],
+        "note": "Keep the caveat gentle but unmistakable."
+      },
+      "6": {
+        "emotion": "Practical reassurance",
+        "pace": "conversational",
+        "stress": [
+          "budget",
+          "watching"
+        ],
+        "note": "Offer a choice, then invite a genuine response."
+      }
+    },
+    "music_query": "minimal electronic documentary",
+    "music_gain_db": -17.0,
+    "drop_at_turn": true,
+    "max_pause": 0.6,
+    "sfx": {
+      "whoosh": "soft whoosh",
+      "hit": "muted impact",
+      "riser": "subtle swell",
+      "drop": "soft bass drop"
+    },
+    "by_kind": {
+      "title": "whoosh"
+    },
+    "voice_id": "marin",
+    "voice_instructions": "Character: Maya Chen, a curious, clear-eyed correspondent talking directly to one viewer.\nAffect: Engaged and practical, with genuine curiosity rather than sales-season hype.\nTone: Warm, clear and lightly skeptical; reassuring without promising savings.\nPacing: Conversational and economical, around 150 words per minute; give the statistic room, then slow slightly at the turn.\nEmotional arc: Start with an inviting question, build confidence through a practical check, pivot to uncertainty, and end with a useful personal choice.\nEmphasis: Stress the distinction between a real discount and the right time to buy; avoid punching every fact.\nBreath and pauses: Take a small breath before the statistic, hold briefly after the turn, and let the final question land naturally.",
+    "host": {
+      "name": "Maya Chen",
+      "role": "News & explainers",
+      "voice_persona": "warm",
+      "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+      "voice_id": "marin",
+      "channel": "Signal & Story"
+    }
+  },
+  "story_path": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261126-095814-d2d4/story.json",
+  "name": "is_that_black_friday_deal_really",
+  "video": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261126-095814-d2d4/video.mp4",
+  "build_dir": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261126-095814-d2d4/build",
+  "render_log_tail": "Run folder: runs/20261126-095814-d2d4\n1/7 Narration\n    TTS (openai:gpt-realtime-2.1-mini, voice=marin, 7 directed lines)\n    ! alignment line 7: estimating 'need'\n    ! Narration error: Narration: invalid timing for line 7, word 'need'; check the transcript before rendering.; skipping narration\n\n[2026-11-26 10:01:33.626] [ctranslate2] [thread 1538502] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device=\"mps\".\nNarration failed; refusing to render a video without its voice-over (pass --allow-silent to override).\n",
+  "reason": "renderer failed; see render_log_tail",
+  "finished": "2026-11-26T10:01:38",
+  "cost_usd": 0.195716,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.006682,
+    "research": 0.023189,
+    "writing": 0.09857,
+    "script_repair": 0.035445,
+    "script_qa": 0.035547,
+    "direction": 0.006197,
+    "sound": 0.005151,
+    "assemble": 0.0,
+    "render": 0.02038
+  },
+  "ai_calls": 16,
+  "export_errors": [],
+  "errors": [
+    {
+      "span": "stage.render",
+      "error": " runs/20261126-095814-d2d4\n1/7 Narration\n    TTS (openai:gpt-realtime-2.1-mini, voice=marin, 7 directed lines)\n    ! alignment line 7: estimating 'need'\n    ! Narration error: Narration: invalid timing for line 7, word 'need'; check the transcript before rendering.; skipping narration\n\n[2026-11-26 10:01:33.626] [ctranslate2] [thread 1538502] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device=\"mps\".\nNarration failed; refusing to render a video without its voice-over (pass --allow-silent to override).\n"
+    }
+  ]
+}

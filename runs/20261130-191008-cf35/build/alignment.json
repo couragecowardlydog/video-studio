@@ -1,0 +1,1841 @@
+{
+ "audio": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261130-191008-cf35/build/vo_edit_df8bfd681d29.wav",
+ "onsets": [
+  0.0,
+  6.926,
+  13.748,
+  22.483,
+  26.143,
+  33.422,
+  39.207,
+  46.319,
+  57.833,
+  63.913,
+  73.976,
+  78.697
+ ],
+ "lines": [
+  [
+   {
+    "text": "GTA",
+    "s": 0.0,
+    "e": 0.32,
+    "timing": "transcribed"
+   },
+   {
+    "text": "six",
+    "s": 0.32,
+    "e": 0.72,
+    "timing": "estimated"
+   },
+   {
+    "text": "crashed",
+    "s": 0.72,
+    "e": 1.1,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 1.1,
+    "e": 1.3,
+    "timing": "transcribed"
+   },
+   {
+    "text": "least",
+    "s": 1.3,
+    "e": 1.44,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seven",
+    "s": 1.44,
+    "e": 1.76,
+    "timing": "transcribed"
+   },
+   {
+    "text": "times",
+    "s": 1.76,
+    "e": 2.16,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 2.16,
+    "e": 2.44,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 2.44,
+    "e": 2.74,
+    "timing": "transcribed"
+   },
+   {
+    "text": "PlayStation",
+    "s": 2.74,
+    "e": 3.04,
+    "timing": "transcribed"
+   },
+   {
+    "text": "five",
+    "s": 3.04,
+    "e": 3.48,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 3.48,
+    "e": 3.66,
+    "timing": "transcribed"
+   },
+   {
+    "text": "India.",
+    "s": 3.66,
+    "e": 4.0,
+    "timing": "transcribed"
+   },
+   {
+    "text": "I'm",
+    "s": 4.625,
+    "e": 4.811,
+    "timing": "estimated"
+   },
+   {
+    "text": "Maya",
+    "s": 4.811,
+    "e": 5.011,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chen,",
+    "s": 5.011,
+    "e": 5.271,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 5.271,
+    "e": 5.611,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Signal",
+    "s": 5.611,
+    "e": 5.851,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 5.851,
+    "e": 6.011,
+    "timing": "estimated"
+   },
+   {
+    "text": "Story.",
+    "s": 6.011,
+    "e": 6.291,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "TweakTown",
+    "s": 6.926,
+    "e": 7.391,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 7.391,
+    "e": 7.851,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Sony",
+    "s": 7.851,
+    "e": 8.211,
+    "timing": "transcribed"
+   },
+   {
+    "text": "India",
+    "s": 8.211,
+    "e": 8.531,
+    "timing": "transcribed"
+   },
+   {
+    "text": "recommended",
+    "s": 8.531,
+    "e": 8.971,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 8.971,
+    "e": 9.151,
+    "timing": "transcribed"
+   },
+   {
+    "text": "refund",
+    "s": 9.151,
+    "e": 9.491,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 9.491,
+    "e": 9.771,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 9.771,
+    "e": 9.931,
+    "timing": "transcribed"
+   },
+   {
+    "text": "player's",
+    "s": 9.931,
+    "e": 10.311,
+    "timing": "transcribed"
+   },
+   {
+    "text": "digital",
+    "s": 10.311,
+    "e": 10.571,
+    "timing": "transcribed"
+   },
+   {
+    "text": "copy.",
+    "s": 10.571,
+    "e": 10.931,
+    "timing": "transcribed"
+   },
+   {
+    "text": "But",
+    "s": 11.571,
+    "e": 11.651,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 11.651,
+    "e": 11.811,
+    "timing": "transcribed"
+   },
+   {
+    "text": "does",
+    "s": 11.811,
+    "e": 11.951,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 11.951,
+    "e": 12.071,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tell",
+    "s": 12.071,
+    "e": 12.251,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 12.251,
+    "e": 12.431,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 12.431,
+    "e": 12.631,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 12.631,
+    "e": 12.811,
+    "timing": "transcribed"
+   },
+   {
+    "text": "console?",
+    "s": 12.811,
+    "e": 13.051,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "The",
+    "s": 13.748,
+    "e": 13.831,
+    "timing": "transcribed"
+   },
+   {
+    "text": "crashes",
+    "s": 13.831,
+    "e": 14.111,
+    "timing": "transcribed"
+   },
+   {
+    "text": "didn't",
+    "s": 14.111,
+    "e": 14.411,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stop",
+    "s": 14.411,
+    "e": 14.691,
+    "timing": "transcribed"
+   },
+   {
+    "text": "when",
+    "s": 14.691,
+    "e": 14.871,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 14.871,
+    "e": 14.991,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first",
+    "s": 14.991,
+    "e": 15.191,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 15.191,
+    "e": 15.431,
+    "timing": "transcribed"
+   },
+   {
+    "text": "update",
+    "s": 15.431,
+    "e": 15.691,
+    "timing": "transcribed"
+   },
+   {
+    "text": "arrived.",
+    "s": 15.691,
+    "e": 16.091,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Support",
+    "s": 16.629,
+    "e": 16.911,
+    "timing": "estimated"
+   },
+   {
+    "text": "had",
+    "s": 16.911,
+    "e": 17.131,
+    "timing": "transcribed"
+   },
+   {
+    "text": "no",
+    "s": 17.131,
+    "e": 17.351,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 17.351,
+    "e": 17.531,
+    "timing": "transcribed"
+   },
+   {
+    "text": "troubleshooting",
+    "s": 17.531,
+    "e": 17.971,
+    "timing": "transcribed"
+   },
+   {
+    "text": "steps",
+    "s": 17.971,
+    "e": 18.271,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 18.271,
+    "e": 18.471,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 18.471,
+    "e": 18.611,
+    "timing": "transcribed"
+   },
+   {
+    "text": "player,",
+    "s": 18.611,
+    "e": 18.891,
+    "timing": "transcribed"
+   },
+   {
+    "text": "while",
+    "s": 19.338,
+    "e": 19.431,
+    "timing": "estimated"
+   },
+   {
+    "text": "Sony",
+    "s": 19.431,
+    "e": 19.711,
+    "timing": "transcribed"
+   },
+   {
+    "text": "India's",
+    "s": 19.711,
+    "e": 20.091,
+    "timing": "transcribed"
+   },
+   {
+    "text": "technical",
+    "s": 20.091,
+    "e": 20.331,
+    "timing": "transcribed"
+   },
+   {
+    "text": "teams",
+    "s": 20.331,
+    "e": 20.711,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 20.711,
+    "e": 20.931,
+    "timing": "transcribed"
+   },
+   {
+    "text": "investigating",
+    "s": 20.931,
+    "e": 21.371,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 21.371,
+    "e": 21.611,
+    "timing": "transcribed"
+   },
+   {
+    "text": "error.",
+    "s": 21.611,
+    "e": 21.871,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "So",
+    "s": 22.483,
+    "e": 22.611,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 22.611,
+    "e": 22.731,
+    "timing": "transcribed"
+   },
+   {
+    "text": "recommendation",
+    "s": 22.731,
+    "e": 23.091,
+    "timing": "transcribed"
+   },
+   {
+    "text": "was",
+    "s": 23.091,
+    "e": 23.591,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 23.591,
+    "e": 23.771,
+    "timing": "transcribed"
+   },
+   {
+    "text": "refund",
+    "s": 23.771,
+    "e": 24.111,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 24.111,
+    "e": 24.331,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 24.331,
+    "e": 24.511,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 24.511,
+    "e": 24.691,
+    "timing": "transcribed"
+   },
+   {
+    "text": "faulty",
+    "s": 24.691,
+    "e": 24.911,
+    "timing": "transcribed"
+   },
+   {
+    "text": "content.",
+    "s": 24.911,
+    "e": 25.411,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "PlayStation",
+    "s": 26.143,
+    "e": 26.414,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 26.414,
+    "e": 26.814,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 26.814,
+    "e": 27.014,
+    "timing": "transcribed"
+   },
+   {
+    "text": "than",
+    "s": 27.014,
+    "e": 27.654,
+    "timing": "transcribed"
+   },
+   {
+    "text": "thirty",
+    "s": 27.654,
+    "e": 27.725,
+    "timing": "estimated"
+   },
+   {
+    "text": "nine",
+    "s": 27.725,
+    "e": 27.772,
+    "timing": "estimated"
+   },
+   {
+    "text": "million",
+    "s": 27.772,
+    "e": 27.854,
+    "timing": "estimated"
+   },
+   {
+    "text": "people",
+    "s": 27.854,
+    "e": 28.314,
+    "timing": "transcribed"
+   },
+   {
+    "text": "played",
+    "s": 28.314,
+    "e": 28.614,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 28.614,
+    "e": 28.794,
+    "timing": "transcribed"
+   },
+   {
+    "text": "PlayStation",
+    "s": 28.794,
+    "e": 29.154,
+    "timing": "transcribed"
+   },
+   {
+    "text": "five",
+    "s": 29.154,
+    "e": 29.514,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 29.514,
+    "e": 29.694,
+    "timing": "transcribed"
+   },
+   {
+    "text": "launch,",
+    "s": 29.694,
+    "e": 29.994,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 30.541,
+    "e": 30.614,
+    "timing": "estimated"
+   },
+   {
+    "text": "we",
+    "s": 30.614,
+    "e": 30.734,
+    "timing": "transcribed"
+   },
+   {
+    "text": "don't",
+    "s": 30.734,
+    "e": 30.934,
+    "timing": "transcribed"
+   },
+   {
+    "text": "know",
+    "s": 30.934,
+    "e": 31.114,
+    "timing": "transcribed"
+   },
+   {
+    "text": "how",
+    "s": 31.114,
+    "e": 31.294,
+    "timing": "transcribed"
+   },
+   {
+    "text": "many",
+    "s": 31.294,
+    "e": 31.434,
+    "timing": "transcribed"
+   },
+   {
+    "text": "had",
+    "s": 31.434,
+    "e": 31.654,
+    "timing": "transcribed"
+   },
+   {
+    "text": "crashes",
+    "s": 31.654,
+    "e": 32.034,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 32.034,
+    "e": 32.254,
+    "timing": "transcribed"
+   },
+   {
+    "text": "refunds.",
+    "s": 32.254,
+    "e": 32.594,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Some",
+    "s": 33.422,
+    "e": 33.614,
+    "timing": "transcribed"
+   },
+   {
+    "text": "players",
+    "s": 33.614,
+    "e": 33.874,
+    "timing": "transcribed"
+   },
+   {
+    "text": "say",
+    "s": 33.874,
+    "e": 34.114,
+    "timing": "transcribed"
+   },
+   {
+    "text": "their",
+    "s": 34.114,
+    "e": 34.274,
+    "timing": "transcribed"
+   },
+   {
+    "text": "consoles",
+    "s": 34.274,
+    "e": 34.554,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shut",
+    "s": 34.554,
+    "e": 34.814,
+    "timing": "transcribed"
+   },
+   {
+    "text": "down",
+    "s": 34.814,
+    "e": 35.074,
+    "timing": "transcribed"
+   },
+   {
+    "text": "during",
+    "s": 35.074,
+    "e": 35.234,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 35.234,
+    "e": 35.414,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game,",
+    "s": 35.414,
+    "e": 35.634,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 35.874,
+    "e": 36.054,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 36.054,
+    "e": 36.154,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shutdown",
+    "s": 36.154,
+    "e": 36.474,
+    "timing": "transcribed"
+   },
+   {
+    "text": "doesn't",
+    "s": 36.474,
+    "e": 36.814,
+    "timing": "transcribed"
+   },
+   {
+    "text": "prove",
+    "s": 36.814,
+    "e": 37.034,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 37.034,
+    "e": 37.214,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 37.214,
+    "e": 37.394,
+    "timing": "transcribed"
+   },
+   {
+    "text": "caused",
+    "s": 37.394,
+    "e": 37.694,
+    "timing": "transcribed"
+   },
+   {
+    "text": "permanent",
+    "s": 37.694,
+    "e": 38.034,
+    "timing": "transcribed"
+   },
+   {
+    "text": "damage.",
+    "s": 38.034,
+    "e": 38.534,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Already",
+    "s": 39.207,
+    "e": 39.421,
+    "timing": "transcribed"
+   },
+   {
+    "text": "downloaded",
+    "s": 39.421,
+    "e": 39.861,
+    "timing": "transcribed"
+   },
+   {
+    "text": "GTA",
+    "s": 39.861,
+    "e": 40.181,
+    "timing": "transcribed"
+   },
+   {
+    "text": "six?",
+    "s": 40.181,
+    "e": 40.501,
+    "timing": "transcribed"
+   },
+   {
+    "text": "In",
+    "s": 41.255,
+    "e": 41.341,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 41.341,
+    "e": 41.441,
+    "timing": "transcribed"
+   },
+   {
+    "text": "United",
+    "s": 41.441,
+    "e": 41.641,
+    "timing": "transcribed"
+   },
+   {
+    "text": "States,",
+    "s": 41.641,
+    "e": 42.021,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 42.141,
+    "e": 42.321,
+    "timing": "transcribed"
+   },
+   {
+    "text": "usually",
+    "s": 42.321,
+    "e": 42.581,
+    "timing": "transcribed"
+   },
+   {
+    "text": "closes",
+    "s": 42.581,
+    "e": 42.961,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 42.961,
+    "e": 43.281,
+    "timing": "transcribed"
+   },
+   {
+    "text": "refund",
+    "s": 43.281,
+    "e": 43.621,
+    "timing": "transcribed"
+   },
+   {
+    "text": "route,",
+    "s": 43.621,
+    "e": 43.901,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 44.247,
+    "e": 44.341,
+    "timing": "estimated"
+   },
+   {
+    "text": "not",
+    "s": 44.341,
+    "e": 44.541,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 44.541,
+    "e": 44.681,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 44.681,
+    "e": 44.841,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 44.841,
+    "e": 45.041,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 45.041,
+    "e": 45.181,
+    "timing": "transcribed"
+   },
+   {
+    "text": "faulty",
+    "s": 45.181,
+    "e": 45.341,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game.",
+    "s": 45.341,
+    "e": 45.681,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Normally,",
+    "s": 46.319,
+    "e": 46.601,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 46.601,
+    "e": 46.821,
+    "timing": "transcribed"
+   },
+   {
+    "text": "have",
+    "s": 46.821,
+    "e": 46.981,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fourteen",
+    "s": 46.981,
+    "e": 47.341,
+    "timing": "transcribed"
+   },
+   {
+    "text": "days",
+    "s": 47.341,
+    "e": 47.561,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 47.561,
+    "e": 47.801,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cancel",
+    "s": 47.801,
+    "e": 47.981,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 47.981,
+    "e": 48.241,
+    "timing": "transcribed"
+   },
+   {
+    "text": "digital",
+    "s": 48.241,
+    "e": 48.461,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 48.461,
+    "e": 48.701,
+    "timing": "transcribed"
+   },
+   {
+    "text": "purchase,",
+    "s": 48.701,
+    "e": 49.081,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 49.65,
+    "e": 49.761,
+    "timing": "estimated"
+   },
+   {
+    "text": "only",
+    "s": 49.761,
+    "e": 50.021,
+    "timing": "transcribed"
+   },
+   {
+    "text": "if",
+    "s": 50.021,
+    "e": 50.261,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 50.261,
+    "e": 50.401,
+    "timing": "transcribed"
+   },
+   {
+    "text": "haven't",
+    "s": 50.401,
+    "e": 50.661,
+    "timing": "transcribed"
+   },
+   {
+    "text": "started",
+    "s": 50.661,
+    "e": 50.921,
+    "timing": "transcribed"
+   },
+   {
+    "text": "downloading",
+    "s": 50.921,
+    "e": 51.361,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 51.361,
+    "e": 51.641,
+    "timing": "transcribed"
+   },
+   {
+    "text": "streaming",
+    "s": 51.641,
+    "e": 51.921,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it.",
+    "s": 51.921,
+    "e": 52.221,
+    "timing": "transcribed"
+   },
+   {
+    "text": "If",
+    "s": 52.791,
+    "e": 52.901,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 52.901,
+    "e": 53.041,
+    "timing": "transcribed"
+   },
+   {
+    "text": "content",
+    "s": 53.041,
+    "e": 53.321,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 53.321,
+    "e": 53.501,
+    "timing": "transcribed"
+   },
+   {
+    "text": "faulty,",
+    "s": 53.501,
+    "e": 53.821,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 54.041,
+    "e": 54.201,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 54.201,
+    "e": 54.341,
+    "timing": "transcribed"
+   },
+   {
+    "text": "still",
+    "s": 54.341,
+    "e": 54.561,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ask",
+    "s": 54.561,
+    "e": 54.841,
+    "timing": "transcribed"
+   },
+   {
+    "text": "PlayStation",
+    "s": 54.841,
+    "e": 55.261,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Support",
+    "s": 55.261,
+    "e": 55.681,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 55.681,
+    "e": 55.981,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 55.981,
+    "e": 56.101,
+    "timing": "transcribed"
+   },
+   {
+    "text": "refund",
+    "s": 56.101,
+    "e": 56.381,
+    "timing": "transcribed"
+   },
+   {
+    "text": "after",
+    "s": 56.381,
+    "e": 56.661,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 56.661,
+    "e": 56.841,
+    "timing": "transcribed"
+   },
+   {
+    "text": "start.",
+    "s": 56.841,
+    "e": 57.101,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "It's",
+    "s": 57.833,
+    "e": 57.96,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 57.96,
+    "e": 58.08,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 58.08,
+    "e": 58.22,
+    "timing": "transcribed"
+   },
+   {
+    "text": "automatic",
+    "s": 58.22,
+    "e": 58.54,
+    "timing": "transcribed"
+   },
+   {
+    "text": "yes.",
+    "s": 58.54,
+    "e": 58.82,
+    "timing": "transcribed"
+   },
+   {
+    "text": "If",
+    "s": 59.24,
+    "e": 59.34,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 59.34,
+    "e": 59.48,
+    "timing": "transcribed"
+   },
+   {
+    "text": "digital",
+    "s": 59.48,
+    "e": 59.78,
+    "timing": "transcribed"
+   },
+   {
+    "text": "copy",
+    "s": 59.78,
+    "e": 60.06,
+    "timing": "transcribed"
+   },
+   {
+    "text": "keeps",
+    "s": 60.06,
+    "e": 60.36,
+    "timing": "transcribed"
+   },
+   {
+    "text": "crashing,",
+    "s": 60.36,
+    "e": 60.82,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ask",
+    "s": 61.21,
+    "e": 61.44,
+    "timing": "estimated"
+   },
+   {
+    "text": "PlayStation",
+    "s": 61.44,
+    "e": 61.86,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Store",
+    "s": 61.86,
+    "e": 62.2,
+    "timing": "transcribed"
+   },
+   {
+    "text": "support",
+    "s": 62.2,
+    "e": 62.5,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 62.5,
+    "e": 62.76,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 62.76,
+    "e": 62.88,
+    "timing": "transcribed"
+   },
+   {
+    "text": "refund.",
+    "s": 62.88,
+    "e": 63.18,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "If",
+    "s": 63.913,
+    "e": 64.021,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 64.021,
+    "e": 64.161,
+    "timing": "transcribed"
+   },
+   {
+    "text": "console",
+    "s": 64.161,
+    "e": 64.401,
+    "timing": "transcribed"
+   },
+   {
+    "text": "also",
+    "s": 64.401,
+    "e": 64.741,
+    "timing": "transcribed"
+   },
+   {
+    "text": "keeps",
+    "s": 64.741,
+    "e": 64.921,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shutting",
+    "s": 64.921,
+    "e": 65.161,
+    "timing": "transcribed"
+   },
+   {
+    "text": "down",
+    "s": 65.161,
+    "e": 65.461,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 65.461,
+    "e": 65.721,
+    "timing": "transcribed"
+   },
+   {
+    "text": "won't",
+    "s": 65.721,
+    "e": 65.901,
+    "timing": "transcribed"
+   },
+   {
+    "text": "turn",
+    "s": 65.901,
+    "e": 66.061,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on,",
+    "s": 66.061,
+    "e": 66.341,
+    "timing": "transcribed"
+   },
+   {
+    "text": "get",
+    "s": 66.725,
+    "e": 66.801,
+    "timing": "estimated"
+   },
+   {
+    "text": "it",
+    "s": 66.801,
+    "e": 66.921,
+    "timing": "transcribed"
+   },
+   {
+    "text": "checked",
+    "s": 66.921,
+    "e": 67.081,
+    "timing": "transcribed"
+   },
+   {
+    "text": "separately.",
+    "s": 67.081,
+    "e": 67.441,
+    "timing": "transcribed"
+   },
+   {
+    "text": "In",
+    "s": 68.044,
+    "e": 68.121,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 68.121,
+    "e": 68.201,
+    "timing": "transcribed"
+   },
+   {
+    "text": "United",
+    "s": 68.201,
+    "e": 68.381,
+    "timing": "transcribed"
+   },
+   {
+    "text": "States",
+    "s": 68.381,
+    "e": 68.701,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 68.701,
+    "e": 68.881,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Canada,",
+    "s": 68.881,
+    "e": 69.241,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 69.521,
+    "e": 69.601,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 69.601,
+    "e": 69.761,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year",
+    "s": 69.761,
+    "e": 69.961,
+    "timing": "transcribed"
+   },
+   {
+    "text": "limited",
+    "s": 69.961,
+    "e": 70.201,
+    "timing": "transcribed"
+   },
+   {
+    "text": "warranty",
+    "s": 70.201,
+    "e": 70.681,
+    "timing": "transcribed"
+   },
+   {
+    "text": "covers",
+    "s": 70.681,
+    "e": 71.041,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 71.041,
+    "e": 71.261,
+    "timing": "transcribed"
+   },
+   {
+    "text": "original",
+    "s": 71.261,
+    "e": 71.601,
+    "timing": "transcribed"
+   },
+   {
+    "text": "purchaser",
+    "s": 71.601,
+    "e": 72.021,
+    "timing": "transcribed"
+   },
+   {
+    "text": "against",
+    "s": 72.021,
+    "e": 72.401,
+    "timing": "transcribed"
+   },
+   {
+    "text": "certain",
+    "s": 72.401,
+    "e": 72.761,
+    "timing": "transcribed"
+   },
+   {
+    "text": "defects.",
+    "s": 72.761,
+    "e": 73.121,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "A",
+    "s": 73.976,
+    "e": 74.062,
+    "timing": "transcribed"
+   },
+   {
+    "text": "free",
+    "s": 74.062,
+    "e": 74.242,
+    "timing": "transcribed"
+   },
+   {
+    "text": "repair",
+    "s": 74.242,
+    "e": 74.562,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 74.562,
+    "e": 74.722,
+    "timing": "transcribed"
+   },
+   {
+    "text": "replacement",
+    "s": 74.722,
+    "e": 75.062,
+    "timing": "transcribed"
+   },
+   {
+    "text": "depends",
+    "s": 75.062,
+    "e": 75.522,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 75.522,
+    "e": 75.762,
+    "timing": "transcribed"
+   },
+   {
+    "text": "coverage",
+    "s": 75.762,
+    "e": 76.062,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 76.062,
+    "e": 76.382,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Sony",
+    "s": 76.382,
+    "e": 76.622,
+    "timing": "transcribed"
+   },
+   {
+    "text": "finding",
+    "s": 76.622,
+    "e": 76.962,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 76.962,
+    "e": 77.182,
+    "timing": "transcribed"
+   },
+   {
+    "text": "covered",
+    "s": 77.182,
+    "e": 77.342,
+    "timing": "transcribed"
+   },
+   {
+    "text": "defect.",
+    "s": 77.342,
+    "e": 77.742,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "The",
+    "s": 78.697,
+    "e": 78.774,
+    "timing": "transcribed"
+   },
+   {
+    "text": "refund",
+    "s": 78.774,
+    "e": 79.094,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 79.094,
+    "e": 79.274,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 79.274,
+    "e": 79.454,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 79.454,
+    "e": 79.614,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game,",
+    "s": 79.614,
+    "e": 79.834,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 80.054,
+    "e": 80.234,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 80.234,
+    "e": 80.714,
+    "timing": "transcribed"
+   },
+   {
+    "text": "diagnosis",
+    "s": 80.714,
+    "e": 80.734,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 80.734,
+    "e": 81.014,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 81.014,
+    "e": 81.134,
+    "timing": "transcribed"
+   },
+   {
+    "text": "console.",
+    "s": 81.134,
+    "e": 81.434,
+    "timing": "transcribed"
+   },
+   {
+    "text": "If",
+    "s": 82.155,
+    "e": 82.254,
+    "timing": "estimated"
+   },
+   {
+    "text": "you've",
+    "s": 82.254,
+    "e": 82.414,
+    "timing": "transcribed"
+   },
+   {
+    "text": "had",
+    "s": 82.414,
+    "e": 82.534,
+    "timing": "transcribed"
+   },
+   {
+    "text": "trouble,",
+    "s": 82.534,
+    "e": 82.834,
+    "timing": "transcribed"
+   },
+   {
+    "text": "did",
+    "s": 83.174,
+    "e": 83.254,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 83.254,
+    "e": 83.394,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 83.394,
+    "e": 83.554,
+    "timing": "transcribed"
+   },
+   {
+    "text": "send",
+    "s": 83.554,
+    "e": 83.794,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 83.794,
+    "e": 83.954,
+    "timing": "transcribed"
+   },
+   {
+    "text": "back",
+    "s": 83.954,
+    "e": 84.134,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 84.134,
+    "e": 84.274,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 84.274,
+    "e": 84.374,
+    "timing": "transcribed"
+   },
+   {
+    "text": "home",
+    "s": 84.374,
+    "e": 84.494,
+    "timing": "transcribed"
+   },
+   {
+    "text": "screen,",
+    "s": 84.494,
+    "e": 84.774,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 85.229,
+    "e": 85.294,
+    "timing": "estimated"
+   },
+   {
+    "text": "did",
+    "s": 85.294,
+    "e": 85.434,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 85.434,
+    "e": 85.574,
+    "timing": "transcribed"
+   },
+   {
+    "text": "console",
+    "s": 85.574,
+    "e": 85.894,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lose",
+    "s": 85.894,
+    "e": 86.094,
+    "timing": "transcribed"
+   },
+   {
+    "text": "power?",
+    "s": 86.094,
+    "e": 86.414,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 86.521,
+ "duration": 86.854,
+ "pauses": [
+  [
+   4.025,
+   4.625
+  ],
+  [
+   6.381,
+   6.926
+  ],
+  [
+   11.045,
+   11.574
+  ],
+  [
+   13.216,
+   13.748
+  ],
+  [
+   16.145,
+   16.629
+  ],
+  [
+   18.957,
+   19.338
+  ],
+  [
+   21.954,
+   22.483
+  ],
+  [
+   25.543,
+   26.143
+  ],
+  [
+   30.077,
+   30.541
+  ],
+  [
+   32.859,
+   33.422
+  ],
+  [
+   38.608,
+   39.208
+  ],
+  [
+   40.685,
+   41.255
+  ],
+  [
+   43.954,
+   44.247
+  ],
+  [
+   45.752,
+   46.32
+  ],
+  [
+   49.224,
+   49.65
+  ],
+  [
+   52.216,
+   52.791
+  ],
+  [
+   57.233,
+   57.833
+  ],
+  [
+   60.921,
+   61.21
+  ],
+  [
+   63.314,
+   63.914
+  ],
+  [
+   66.367,
+   66.725
+  ],
+  [
+   67.602,
+   68.044
+  ],
+  [
+   73.377,
+   73.977
+  ],
+  [
+   77.897,
+   78.697
+  ],
+  [
+   81.564,
+   82.155
+  ],
+  [
+   84.9,
+   85.229
+  ],
+  [
+   86.521,
+   86.854
+  ]
+ ],
+ "matched_words": 279,
+ "total_words": 281,
+ "removed": 0.57,
+ "added": 0.22
+}

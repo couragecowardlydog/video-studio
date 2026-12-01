@@ -1,0 +1,1631 @@
+{
+  "run_id": "20261126-200700-d336",
+  "started": "2026-11-26T20:07:01",
+  "status": "planned",
+  "region": "US",
+  "requested_topic": "Macy's Thanksgiving Day Parade balloons grounded by high winds",
+  "requested_archetype": "breaking_news",
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 217,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.51,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "Macy\u2019s moved its hundredth Thanksgiving Day Parade from Thursday to Saturday because a coastal storm could bring dangerous rain, flooding, and winds, though the Saturday lineup and balloon flights remain uncertain.",
+      "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered",
+      "severity": "block",
+      "detail": "The script gives concrete storm and wind details, explains the balloon wind limit, and distinguishes this postponement from earlier weather disruptions."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    }
+  ],
+  "notes": [
+    "showrunner risk: Do not say the balloons were grounded or are confirmed to fly Saturday; the headlines establish a forecast risk and a parade postponement.",
+    "showrunner risk: Qualify the reported first as a postponement due to weather, not the first weather disruption.",
+    "showrunner risk: Verify the Saturday schedule before publishing, omit any unconfirmed start time, and label archival footage.",
+    "beat 1: stat lacks required fields; kept text"
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "Macy\u2019s Thanksgiving Day Parade postponed to Saturday",
+    "archetype": "breaking_news",
+    "angle": "Wind has disrupted the parade\u2019s balloons before, but this time the weather changed the day of the parade, not just what might fly.",
+    "audience_value": "Viewers learn when to tune in and why past balloon disruptions don\u2019t contradict reports of a first-ever weather postponement.",
+    "emotion": "surprise",
+    "why_now": "Thanksgiving Day coverage reports that the storm pushed the parade to Saturday, a schedule change viewers could miss if they only saw the earlier balloon forecasts.",
+    "headline_ids": [
+      3,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "suitability": 8,
+    "risks": [
+      "Do not say the balloons were grounded or are confirmed to fly Saturday; the headlines establish a forecast risk and a parade postponement.",
+      "Qualify the reported first as a postponement due to weather, not the first weather disruption.",
+      "Verify the Saturday schedule before publishing, omit any unconfirmed start time, and label archival footage."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 3,
+      "title": "Macy's Parade forecast: High winds could ground balloons - The Weather Channel",
+      "source": "The Weather Channel",
+      "date": "Wed, 25 Nov 2026 23:38:00 GMT",
+      "topic": "Macy's Thanksgiving Day Parade balloons grounded by high winds"
+    },
+    {
+      "id": 5,
+      "title": "Macy's Thanksgiving Day Parade is postponed. Past weather incidents have disrupted it before. - Business Insider",
+      "source": "Business Insider",
+      "date": "Thu, 26 Nov 2026 08:11:00 GMT",
+      "topic": "Macy's Thanksgiving Day Parade balloons grounded by high winds"
+    },
+    {
+      "id": 6,
+      "title": "Macy's Thanksgiving Day Parade postponed until Saturday due to weather for first time in its 100-year history - CBS News",
+      "source": "CBS News",
+      "date": "Wed, 25 Nov 2026 20:51:00 GMT",
+      "topic": "Macy's Thanksgiving Day Parade balloons grounded by high winds"
+    },
+    {
+      "id": 7,
+      "title": "NYC postpones Thanksgiving parade to Saturday as wind gusts threaten disaster - Gothamist",
+      "source": "Gothamist",
+      "date": "Thu, 26 Nov 2026 12:00:00 GMT",
+      "topic": "Macy's Thanksgiving Day Parade balloons grounded by high winds"
+    },
+    {
+      "id": 8,
+      "title": "Live Updates: Macy\u2019s Thanksgiving Day Parade Postponed as NYC Faces Storm - The New York Times",
+      "source": "The New York Times",
+      "date": "Thu, 26 Nov 2026 03:18:00 GMT",
+      "topic": "Macy's Thanksgiving Day Parade balloons grounded by high winds"
+    },
+    {
+      "id": 9,
+      "title": "High winds disrupted Macy's parade balloons in the past. Will it happen again? - USA Today",
+      "source": "USA Today",
+      "date": "Wed, 25 Nov 2026 19:58:00 GMT",
+      "topic": "Macy's Thanksgiving Day Parade balloons grounded by high winds"
+    }
+  ],
+  "host": {
+    "name": "Maya Chen",
+    "role": "News & explainers",
+    "voice_persona": "warm",
+    "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+    "voice_id": "marin",
+    "channel": "Signal & Story",
+    "sign_on": {
+      "placement": "after_hook",
+      "line": "I'm Maya Chen, for Signal and Story."
+    }
+  },
+  "playbook": {
+    "archetype": "breaking_news",
+    "version": 1,
+    "slot": "champion"
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: Macy\u2019s Thanksgiving Day Parade postponed to Saturday\nAngle: Wind has disrupted the parade\u2019s balloons before, but this time the weather changed the day of the parade, not just what might fly.\nWhy it matters: Viewers learn when to tune in and why past balloon disruptions don\u2019t contradict reports of a first-ever weather postponement.\nRecent coverage:\n- Macy's Parade forecast: High winds could ground balloons - The Weather Channel (The Weather Channel)\n- Macy's Thanksgiving Day Parade is postponed. Past weather incidents have disrupted it before. - Business Insider (Business Insider)\n- Macy's Thanksgiving Day Parade postponed until Saturday due to weather for first time in its 100-year history - CBS News (CBS News)\n- NYC postpones Thanksgiving parade to Saturday as wind gusts threaten disaster - Gothamist (Gothamist)\n- Live Updates: Macy\u2019s Thanksgiving Day Parade Postponed as NYC Faces Storm - The New York Times (The New York Times)\n- High winds disrupted Macy's parade balloons in the past. Will it happen again? - USA Today (USA Today)\nThe finished video must answer these viewer questions; find sourced answers to the ones your desk covers:\n- what: What happened, in plain words?\n- where: Where is this, and what is the place or thing involved?\n- why: Why did it happen?\n- who: Who is affected, and how many?\n- you: What does it mean for me - should I do anything?\n- next: What happens next, and what is still unknown?\n- when: When did it happen? (if the facts allow)\n",
+    "answer": "### Story desk\n## Research note \u2014 story desk  \n**As of Thursday, November 26, 2026**\n\n- **What / when:** Macy\u2019s and New York City officials moved the 100th Macy\u2019s Thanksgiving Day Parade from **Thursday, November 26, to Saturday, November 28**. Macy\u2019s announced the change on **Wednesday, November 25**. The parade is scheduled to start at **8:30 a.m. ET** Saturday. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n- **Where:** The parade takes place in **Manhattan**, from the Upper West Side down Central Park West and Sixth Avenue to Macy\u2019s Herald Square. ([new.streetinsider.com](https://new.streetinsider.com/Reuters/Macys%2BThanksgiving%2BDay%2BParade%2Bpostponed%2Bdue%2Bto%2Bweather%2Bfor%2Bfirst%2Btime%2Bin%2B100%2Byears/27403011.html))\n- **Why:** The decision was made for safety after forecasts called for a coastal storm with heavy rain and dangerous winds\u2014gusts up to **65 mph** were possible in New York City. Macy\u2019s said it acted after consulting with the city and agency partners. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n- **Who / how many:** Macy\u2019s, city agencies and the NYPD coordinated the move. It affects parade participants, volunteers, spectators and viewers. Macy\u2019s cited **thousands of volunteers, performers and partners** and millions of viewers in a typical year; an exact count of people affected by this schedule change has not been reported. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n- **Why past balloon disruptions don\u2019t contradict \u201cfirst postponement\u201d:** Weather has affected the **balloons** before without moving the **parade**. In 1971, the giant balloons stayed grounded while the rest of the parade went ahead; in 1997, wind pushed a balloon into a lamppost, injuring spectators. The reported \u201cfirst\u201d is the first weather-related postponement of the parade itself\u2014not the first time weather changed how it was staged. ([nbcnewyork.com](https://www.nbcnewyork.com/news/local/how-to-watch-rescheduled-macys-thanksgiving-day-parade/6576529/))\n- **What viewers should do / next:** Tune in **Saturday at 8:30 a.m. ET** on NBC or stream on Peacock. NBC says it will show last year\u2019s parade on Thanksgiving morning instead. Saturday\u2019s forecast and event plans should be checked for updates; the sources reviewed do not establish that every planned performer or element is unchanged. ([nbcnewyork.com](https://www.nbcnewyork.com/news/local/how-to-watch-rescheduled-macys-thanksgiving-day-parade/6576529/))\n\n**Clean framing:** *This time, organizers didn\u2019t just ground the balloons; they moved the whole parade.* Earlier balloon restrictions or groundings are precedents for weather disruption, not for postponing the event. ([new.streetinsider.com](https://new.streetinsider.com/Reuters/Macys%2BThanksgiving%2BDay%2BParade%2Bpostponed%2Bdue%2Bto%2Bweather%2Bfor%2Bfirst%2Btime%2Bin%2B100%2Byears/27403011.html))\n\n### Context desk\n## Research note \u2014 context desk\n\n**Core distinction:** **balloons grounded \u2260 parade postponed.** Earlier weather disruptions changed what could fly while the parade went ahead; on **November 25, 2026**, organizers moved the parade itself from Thanksgiving Day to Saturday.\n\n### Cause \u2192 effect links\n\n- **Macy\u2019s created the parade as a holiday-season event \u2192 it became a New York tradition.** It began in 1924 as a Christmas-season parade, and its route has since been shortened to about 2.5 miles through Manhattan, from the Upper West Side to Herald Square. ([history.com](https://www.history.com/articles/the-first-macys-thanksgiving-day-parade))\n- **The 2026 event is its 100th march, not its 100th calendar year \u2192 \u201c100-year history\u201d is shorthand.** The parade began in 1924, but was canceled in 1942\u201344 during World War II; 2026 is the 100th time it has marched. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))\n- **High winds can make giant balloons unsafe \u2192 past weather responses focused on the balloons, not the event date.** The balloons were grounded once before, in 1971, while the parade continued. After a 1997 wind-driven balloon hit a lamppost and seriously injured a spectator, the city established safety measures for flying the balloons. So those past incidents do **not** contradict this being the first weather postponement of the parade itself. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n- **A coastal storm was forecast for Thanksgiving \u2192 Macy\u2019s and city partners moved the whole parade for safety.** New York City warned of strong winds, heavy rain and coastal flooding; the mayor said gusts could reach 65 mph. Macy\u2019s said it made the decision after consulting city and agency partners. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n\n### Viewer answers\n\n- **What / when:** Macy\u2019s postponed its 100th parade from **Thursday, November 26, to Saturday, November 28, 2026**\u2014the first weather-related postponement, according to Macy\u2019s and the city. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))\n- **Where:** The parade runs through Manhattan, from the Upper West Side toward Macy\u2019s Herald Square; the route is about 2.5 miles. ([macysinc.com](https://macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/?utm_source=openai))\n- **Who / how many:** The change affects performers, volunteers, spectators and viewers. The city had forecast **more than 3.5 million spectators** along the route; last year\u2019s NBC/Peacock broadcast reached **34.3 million viewers**. Those are scale indicators, not counts of people whose plans were disrupted. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))\n- **What should viewers do?** Tune in **Saturday, November 28**: NBC, Peacock and Telemundo air the live parade at **8:30 a.m. Eastern, Central and Mountain; 7:30 a.m. Pacific**. NBC and Peacock are airing a 2025 encore on Thanksgiving morning. In-person visitors should check Macy\u2019s and city updates before traveling; do not rely on the original Thanksgiving-day street-closure plan. ([nbcuniversal.com](https://www.nbcuniversal.com/article/100th-macys-thanksgiving-day-parader-air-live-nbc-and-peacock-saturday-nov-28))\n- **What\u2019s next / unknown:** Organizers say they are working with performers and bands and aim to preserve the planned show. Saturday\u2019s actual weather and any final operational changes remain unknown. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n**Editorial guardrail:** Describe this as the first **weather postponement of the parade date**, not the first time weather affected the parade\u2014and not the first time the parade was ever canceled. The World War II cancellations were for a different reason. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n### Numbers desk\n## Research note \u2014 the numbers behind the postponement\n\n**Bottom line:** Macy\u2019s moved its 100th parade from Thanksgiving, **Thursday, November 26, 2026**, to **Saturday, November 28, at 8:30 a.m. ET**. The decision was about the safety of the whole event\u2014not merely whether the balloons could fly. The move is a first-time weather postponement; earlier wind-related balloon problems did not move the parade to another day. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))\n\n| Figure | What it measures; source and date | Why it matters |\n|---|---|---|\n| **100th parade; 102 years since 1924** | Macy\u2019s said the event marked its 100th march in 2026. It began in 1924 and was suspended in **1942\u201344** during World War II. CBS, Nov. 26, 2026; AP, Nov. 25, 2026. | Say \u201c100th parade\u201d or \u201c100th march,\u201d not \u201c100th anniversary.\u201d The count of parades and the years since the first parade differ because of the three-year wartime suspension. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623)) |\n| **40\u201345 mph gusts by daybreak; 60\u201365 mph gusts possible later** | NYC Emergency Management\u2019s **Nov. 25 forecast** for the city on Thanksgiving. It forecast the strongest winds in the afternoon and evening, with sustained winds of **30\u201340 mph**; the High Wind Warning ran from 10 a.m. Thursday to 1 a.m. Friday. These are forecasts, not observed measurements. | The city\u2019s balloon limits were **23 mph sustained wind or 34 mph gusts**. The forecast peak gusts were nearly twice the gust threshold, making this more than a routine balloon-only decision. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page)) |\n| **1971; one prior weather grounding of the balloons** | AP\u2019s Nov. 25, 2026 report says the parade balloons had previously been grounded for weather only once, in 1971. The parade itself still went ahead. | This is the key distinction: **balloons grounded \u2260 parade postponed**. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba)) |\n| **1997; four spectators injured** | CBS\u2019s Nov. 26, 2026 account says high winds sent the Cat in the Hat balloon into a lamppost; falling debris injured four spectators, including a woman who suffered a fractured skull and went into a coma. | Earlier wind incidents show why balloon safety rules matter; they do not contradict reports that this is the first weather postponement. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623)) |\n| **More than 3.5 million in person; 50 million at home** | NYC\u2019s parade information lists these as the event\u2019s annual audience estimates\u2014not a verified count for the rescheduled Saturday event. | The disruption affects both people planning to watch along the route and people watching from home. No actual Saturday attendance figure is available yet. ([nyc.gov](https://www.nyc.gov/main/events?id=270017&permalinkName=macys-thanksgiving-day-parade&sequence=1&utm_source=openai)) |\n| **34.3 million viewers in 2025; up 8%** | NBCUniversal\u2019s **Dec. 1, 2025** report: combined NBC-and-Peacock audience for the 99th parade, **2.5 million more** than the previous year. The original NBC airing drew **25.4 million**. | This is a measured recent audience benchmark, not a forecast for the 2026 Saturday broadcast. ([nbcuniversal.com](https://www.nbcuniversal.com/article/nbcs-macys-thanksgiving-day-parade-set-all-time-viewership-record?utm_source=openai)) |\n| **More than 1,000 officers; about 24 hours** | CBS reported on Nov. 26 that the NYPD would call in **over 1,000 officers** who had been scheduled off Saturday. Macy\u2019s said balloon preparation\u2014normally a weeks-long process\u2014would be compressed to about **24 hours**. | Shows the scale of the rescheduling and why the final lineup and logistics were still being worked out. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623)) |\n\n**For viewers:** NBC said it would air a **rerun of the 2025 parade in Thursday\u2019s Thanksgiving slot**; the 2026 parade is rescheduled for **Saturday, November 28, at 8:30 a.m. ET**. People planning to attend should check Macy\u2019s and city updates before traveling: organizers said operational details were still being finalized. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n**Still unknown:** Macy\u2019s had not finalized how much of the planned lineup would appear Saturday. The reporting reviewed here gives no verified cost for the postponement, and no actual Saturday crowd or TV audience count exists yet. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n### People desk\n## Research note \u2014 People desk\n\n**Bottom line:** The parade was moved from Thanksgiving Day, Thursday, Nov. 26, to Saturday, Nov. 28, after a severe coastal storm forecast for New York City. This was a safety decision affecting people on the route as well as travelers, performers, workers and viewers\u2014not just a decision to keep some balloons grounded. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))\n\n- **Who is concretely affected:** Florida visitor Dustin Sims and his family had traveled to New York to see his daughter perform with the Great American Marching Band. After the change, Sims said they had to decide whether to stay another night. Another tourist, Juan Fradera, told CBS he had already spent thousands on the trip, but his flight home left Saturday morning; he was looking at his options. These are documented examples of disrupted time and travel plans\u2014not evidence that all costs are refundable or reimbursed. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/))\n\n- **Bands and workers:** The University of Illinois Marching Illini had 410 people and was scrambling to work out logistics, a parent told CBS. A Florida-based makeup artist, Amanda Anderson, said she rebooked her flights to stay an extra day. Macy\u2019s executive Will Coss said organizers were in contact with participants, including those from out of state. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/))\n\n- **Official voice / safety rationale:** Mayor Zohran Mamdani said Thursday\u2019s forecast included winds up to 65 mph, heavy rain and coastal flooding, and that \u201csafety has to come first.\u201d NYC Emergency Management also urged people traveling in the city to allow extra time and, if possible, avoid travel Thursday afternoon and evening. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))\n\n- **Why past balloon incidents don\u2019t contradict \u201cfirst postponement\u201d:** In 1971, high winds grounded the parade\u2019s balloons\u2014but the parade itself was not postponed to another day. In 1997, a wind-driven Cat in the Hat balloon hit a lamppost; four spectators were injured, and one woman suffered a fractured skull and coma. Those examples show earlier weather-related balloon restrictions and hazards. The reported first is a **weather-related postponement of the event to a different day**. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n- **What viewers should do:** The live parade is scheduled for **Saturday, Nov. 28, at 8:30 a.m. ET / 7:30 a.m. CT**, simulcast by NBC and Telemundo. NBC says it will air the **2025 parade rerun** Thursday morning instead\u2014so don\u2019t mistake that for the live 100th parade. ([nbcuniversalnewsgroup.com](https://nbcuniversalnewsgroup.com/telemundo/2026/11/26/telemundo-announces-the-macys-thanksgiving-day-parade-has-been-postponed-to-saturday-november-28-due-to-severe-weather-conditions/))\n\n- **What remains uncertain:** Macy\u2019s said it was still working through operational logistics; the available reporting does not establish whether every originally scheduled performer will make Saturday\u2019s event. It also does not establish a general refund or reimbursement policy for visitors whose travel plans no longer fit. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))\n\n### Counter desk\n## Research note \u2014 counter angle\n\n**Bottom line:** The important distinction is **balloons grounded versus the whole parade postponed**. Wind had previously changed how balloons flew; on **Wednesday, November 25, 2026**, Macy\u2019s and city officials moved the full parade from Thanksgiving Day to **Saturday, November 28, at 8:30 a.m.**\u2014the first weather-related postponement, not the first weather disruption. The 100th parade is in New York City, along its Manhattan route. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))\n\n- **What happened, and why:** Macy\u2019s said it changed the date after consulting city and agency partners, citing expected severe weather and participant and spectator safety. The National Weather Service had a high-wind warning in effect for New York City on Thanksgiving Day; rain and coastal flooding were also concerns. This was a decision made ahead of the storm\u2014not evidence that balloons alone could not be flown. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))\n\n- **The counter-evidence\u2014and the limit of the \u201cfirst ever\u201d claim:** In **1971**, organizers grounded all the giant balloons but held the parade; other years saw balloons fly lower. In **1997**, a windblown balloon hit a pole and injured a spectator; subsequent rules limited full-height balloon flight above set wind thresholds. Those precedents show weather had disrupted parade elements before. They do **not** contradict reports that 2026 was the first weather postponement of the whole parade. The event was also suspended in 1942\u201344 during World War II, but that was not a weather postponement. ([weather.com](https://weather.com/2026/11/26/holiday/thanksgiving/macys-thanksgiving-day-parade-weather-forecast-winds-rain))\n\n- **What the forecast coverage leaves uncertain:** Published forecast figures varied: ABC reported a Thursday-morning forecast of **20\u201322 mph sustained winds and gusts up to 40 mph**; NBC New York\u2019s forecast said gusts would exceed the **34 mph** balloon-safety threshold; Weather Channel coverage described a higher range. These are not proof of experts disagreeing about whether the parade should proceed\u2014the forecasts may reflect different update times or forecast products. I found no sourced expert arguing that the parade was safe to hold. ([abcnews.com](https://abcnews.com/US/macys-thanksgiving-day-parade-postponed-sources/story?id=138452401&source=newscura))\n\n- **Who is affected / non-obvious consequence:** Macy\u2019s had said more than **11,000 volunteers and participants** would bring the parade to life. A date change immediately disrupted travel and performance plans: for example, Alabama\u2019s Million Dollar Band said it would return home for a football game, while some other bands and performers expected to stay. Macy\u2019s said lineup logistics were still being worked out; the final Saturday lineup was therefore not yet certain in the cited reporting. ([nbcuniversal.com](https://www.nbcuniversal.com/article/your-guide-thanksgiving-2026-programming-across-nbc-peacock-and-telemundo?utm_source=openai))\n\n- **What viewers should do / what\u2019s next:** Watch the live parade **Saturday, November 28, at 8:30 a.m. on NBC or Peacock**. NBC said it would air the **2025 parade** on Thanksgiving morning instead. If attending in person, check current city and parade updates: Saturday\u2019s operating details and full lineup were still being finalized in the cited reports. ([nbcuniversal.com](https://www.nbcuniversal.com/article/your-guide-thanksgiving-2026-programming-across-nbc-peacock-and-telemundo?utm_source=openai))\n\n**Useful narration line:** \u201cPast wind rules could keep balloons low\u2014or on the ground\u2014while the parade continued. This time, officials moved the entire event because the storm threatened the event around the balloons, too.\u201d The final clause is an inference from the reported wind, rain, flooding and safety rationale, not a separate official explanation. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "## Research note \u2014 story desk  \n**As of Thursday, November 26, 2026**\n\n- **What / when:** Macy\u2019s and New York City officials moved the 100th Macy\u2019s Thanksgiving Day Parade from **Thursday, November 26, to Saturday, November 28**. Macy\u2019s announced the change on **Wednesday, November 25**. The parade is scheduled to start at **8:30 a.m. ET** Saturday. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n- **Where:** The parade takes place in **Manhattan**, from the Upper West Side down Central Park West and Sixth Avenue to Macy\u2019s Herald Square. ([new.streetinsider.com](https://new.streetinsider.com/Reuters/Macys%2BThanksgiving%2BDay%2BParade%2Bpostponed%2Bdue%2Bto%2Bweather%2Bfor%2Bfirst%2Btime%2Bin%2B100%2Byears/27403011.html))\n- **Why:** The decision was made for safety after forecasts called for a coastal storm with heavy rain and dangerous winds\u2014gusts up to **65 mph** were possible in New York City. Macy\u2019s said it acted after consulting with the city and agency partners. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n- **Who / how many:** Macy\u2019s, city agencies and the NYPD coordinated the move. It affects parade participants, volunteers, spectators and viewers. Macy\u2019s cited **thousands of volunteers, performers and partners** and millions of viewers in a typical year; an exact count of people affected by this schedule change has not been reported. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n- **Why past balloon disruptions don\u2019t contradict \u201cfirst postponement\u201d:** Weather has affected the **balloons** before without moving the **parade**. In 1971, the giant balloons stayed grounded while the rest of the parade went ahead; in 1997, wind pushed a balloon into a lamppost, injuring spectators. The reported \u201cfirst\u201d is the first weather-related postponement of the parade itself\u2014not the first time weather changed how it was staged. ([nbcnewyork.com](https://www.nbcnewyork.com/news/local/how-to-watch-rescheduled-macys-thanksgiving-day-parade/6576529/))\n- **What viewers should do / next:** Tune in **Saturday at 8:30 a.m. ET** on NBC or stream on Peacock. NBC says it will show last year\u2019s parade on Thanksgiving morning instead. Saturday\u2019s forecast and event plans should be checked for updates; the sources reviewed do not establish that every planned performer or element is unchanged. ([nbcnewyork.com](https://www.nbcnewyork.com/news/local/how-to-watch-rescheduled-macys-thanksgiving-day-parade/6576529/))\n\n**Clean framing:** *This time, organizers didn\u2019t just ground the balloons; they moved the whole parade.* Earlier balloon restrictions or groundings are precedents for weather disruption, not for postponing the event. ([new.streetinsider.com](https://new.streetinsider.com/Reuters/Macys%2BThanksgiving%2BDay%2BParade%2Bpostponed%2Bdue%2Bto%2Bweather%2Bfor%2Bfirst%2Btime%2Bin%2B100%2Byears/27403011.html))",
+        "sources": [
+          {
+            "title": "Mayor Mamdani Issues Travel Advisory for Thanksgiving as Coastal Storm Approaches",
+            "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page"
+          },
+          {
+            "title": "Macy's Thanksgiving Day Parade postponed due to weather for first time in 100 years",
+            "url": "https://new.streetinsider.com/Reuters/Macys%2BThanksgiving%2BDay%2BParade%2Bpostponed%2Bdue%2Bto%2Bweather%2Bfor%2Bfirst%2Btime%2Bin%2B100%2Byears/27403011.html"
+          },
+          {
+            "title": "How to watch the rescheduled Macy\u2019s Thanksgiving Day Parade \u2013 NBC New York",
+            "url": "https://www.nbcnewyork.com/news/local/how-to-watch-rescheduled-macys-thanksgiving-day-parade/6576529/"
+          }
+        ]
+      },
+      {
+        "desk": "context",
+        "answer": "## Research note \u2014 context desk\n\n**Core distinction:** **balloons grounded \u2260 parade postponed.** Earlier weather disruptions changed what could fly while the parade went ahead; on **November 25, 2026**, organizers moved the parade itself from Thanksgiving Day to Saturday.\n\n### Cause \u2192 effect links\n\n- **Macy\u2019s created the parade as a holiday-season event \u2192 it became a New York tradition.** It began in 1924 as a Christmas-season parade, and its route has since been shortened to about 2.5 miles through Manhattan, from the Upper West Side to Herald Square. ([history.com](https://www.history.com/articles/the-first-macys-thanksgiving-day-parade))\n- **The 2026 event is its 100th march, not its 100th calendar year \u2192 \u201c100-year history\u201d is shorthand.** The parade began in 1924, but was canceled in 1942\u201344 during World War II; 2026 is the 100th time it has marched. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))\n- **High winds can make giant balloons unsafe \u2192 past weather responses focused on the balloons, not the event date.** The balloons were grounded once before, in 1971, while the parade continued. After a 1997 wind-driven balloon hit a lamppost and seriously injured a spectator, the city established safety measures for flying the balloons. So those past incidents do **not** contradict this being the first weather postponement of the parade itself. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n- **A coastal storm was forecast for Thanksgiving \u2192 Macy\u2019s and city partners moved the whole parade for safety.** New York City warned of strong winds, heavy rain and coastal flooding; the mayor said gusts could reach 65 mph. Macy\u2019s said it made the decision after consulting city and agency partners. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n\n### Viewer answers\n\n- **What / when:** Macy\u2019s postponed its 100th parade from **Thursday, November 26, to Saturday, November 28, 2026**\u2014the first weather-related postponement, according to Macy\u2019s and the city. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))\n- **Where:** The parade runs through Manhattan, from the Upper West Side toward Macy\u2019s Herald Square; the route is about 2.5 miles. ([macysinc.com](https://macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/?utm_source=openai))\n- **Who / how many:** The change affects performers, volunteers, spectators and viewers. The city had forecast **more than 3.5 million spectators** along the route; last year\u2019s NBC/Peacock broadcast reached **34.3 million viewers**. Those are scale indicators, not counts of people whose plans were disrupted. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))\n- **What should viewers do?** Tune in **Saturday, November 28**: NBC, Peacock and Telemundo air the live parade at **8:30 a.m. Eastern, Central and Mountain; 7:30 a.m. Pacific**. NBC and Peacock are airing a 2025 encore on Thanksgiving morning. In-person visitors should check Macy\u2019s and city updates before traveling; do not rely on the original Thanksgiving-day street-closure plan. ([nbcuniversal.com](https://www.nbcuniversal.com/article/100th-macys-thanksgiving-day-parader-air-live-nbc-and-peacock-saturday-nov-28))\n- **What\u2019s next / unknown:** Organizers say they are working with performers and bands and aim to preserve the planned show. Saturday\u2019s actual weather and any final operational changes remain unknown. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n**Editorial guardrail:** Describe this as the first **weather postponement of the parade date**, not the first time weather affected the parade\u2014and not the first time the parade was ever canceled. The World War II cancellations were for a different reason. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))",
+        "sources": [
+          {
+            "title": "The First Macy\u2019s Thanksgiving Day Parade | HISTORY",
+            "url": "https://www.history.com/articles/the-first-macys-thanksgiving-day-parade"
+          },
+          {
+            "title": "Macy's Thanksgiving Day Parade postponed until Saturday due to weather for first time in its 100-year history - CBS New York",
+            "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623"
+          },
+          {
+            "title": "Macy\u2019s Thanksgiving Day parade moved to Saturday because of weather | AP News",
+            "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba"
+          },
+          {
+            "title": "Mayor Mamdani Issues Travel Advisory for Thanksgiving as Coastal Storm Approaches",
+            "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page"
+          },
+          {
+            "title": "The 100th Macy\u2019s Thanksgiving Day Parade\u00ae Brings Holiday Magic to Life Through a Celebration of Culture and Creativity :: Macy's, Inc.",
+            "url": "https://macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/"
+          },
+          {
+            "title": "100th Macy\u2019s Thanksgiving Day Parade\u00ae to Air Live on NBC and Peacock Saturday, Nov. 28 | NBCUNIVERSAL MEDIA",
+            "url": "https://www.nbcuniversal.com/article/100th-macys-thanksgiving-day-parader-air-live-nbc-and-peacock-saturday-nov-28"
+          }
+        ]
+      },
+      {
+        "desk": "numbers",
+        "answer": "## Research note \u2014 the numbers behind the postponement\n\n**Bottom line:** Macy\u2019s moved its 100th parade from Thanksgiving, **Thursday, November 26, 2026**, to **Saturday, November 28, at 8:30 a.m. ET**. The decision was about the safety of the whole event\u2014not merely whether the balloons could fly. The move is a first-time weather postponement; earlier wind-related balloon problems did not move the parade to another day. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))\n\n| Figure | What it measures; source and date | Why it matters |\n|---|---|---|\n| **100th parade; 102 years since 1924** | Macy\u2019s said the event marked its 100th march in 2026. It began in 1924 and was suspended in **1942\u201344** during World War II. CBS, Nov. 26, 2026; AP, Nov. 25, 2026. | Say \u201c100th parade\u201d or \u201c100th march,\u201d not \u201c100th anniversary.\u201d The count of parades and the years since the first parade differ because of the three-year wartime suspension. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623)) |\n| **40\u201345 mph gusts by daybreak; 60\u201365 mph gusts possible later** | NYC Emergency Management\u2019s **Nov. 25 forecast** for the city on Thanksgiving. It forecast the strongest winds in the afternoon and evening, with sustained winds of **30\u201340 mph**; the High Wind Warning ran from 10 a.m. Thursday to 1 a.m. Friday. These are forecasts, not observed measurements. | The city\u2019s balloon limits were **23 mph sustained wind or 34 mph gusts**. The forecast peak gusts were nearly twice the gust threshold, making this more than a routine balloon-only decision. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page)) |\n| **1971; one prior weather grounding of the balloons** | AP\u2019s Nov. 25, 2026 report says the parade balloons had previously been grounded for weather only once, in 1971. The parade itself still went ahead. | This is the key distinction: **balloons grounded \u2260 parade postponed**. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba)) |\n| **1997; four spectators injured** | CBS\u2019s Nov. 26, 2026 account says high winds sent the Cat in the Hat balloon into a lamppost; falling debris injured four spectators, including a woman who suffered a fractured skull and went into a coma. | Earlier wind incidents show why balloon safety rules matter; they do not contradict reports that this is the first weather postponement. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623)) |\n| **More than 3.5 million in person; 50 million at home** | NYC\u2019s parade information lists these as the event\u2019s annual audience estimates\u2014not a verified count for the rescheduled Saturday event. | The disruption affects both people planning to watch along the route and people watching from home. No actual Saturday attendance figure is available yet. ([nyc.gov](https://www.nyc.gov/main/events?id=270017&permalinkName=macys-thanksgiving-day-parade&sequence=1&utm_source=openai)) |\n| **34.3 million viewers in 2025; up 8%** | NBCUniversal\u2019s **Dec. 1, 2025** report: combined NBC-and-Peacock audience for the 99th parade, **2.5 million more** than the previous year. The original NBC airing drew **25.4 million**. | This is a measured recent audience benchmark, not a forecast for the 2026 Saturday broadcast. ([nbcuniversal.com](https://www.nbcuniversal.com/article/nbcs-macys-thanksgiving-day-parade-set-all-time-viewership-record?utm_source=openai)) |\n| **More than 1,000 officers; about 24 hours** | CBS reported on Nov. 26 that the NYPD would call in **over 1,000 officers** who had been scheduled off Saturday. Macy\u2019s said balloon preparation\u2014normally a weeks-long process\u2014would be compressed to about **24 hours**. | Shows the scale of the rescheduling and why the final lineup and logistics were still being worked out. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623)) |\n\n**For viewers:** NBC said it would air a **rerun of the 2025 parade in Thursday\u2019s Thanksgiving slot**; the 2026 parade is rescheduled for **Saturday, November 28, at 8:30 a.m. ET**. People planning to attend should check Macy\u2019s and city updates before traveling: organizers said operational details were still being finalized. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n**Still unknown:** Macy\u2019s had not finalized how much of the planned lineup would appear Saturday. The reporting reviewed here gives no verified cost for the postponement, and no actual Saturday crowd or TV audience count exists yet. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))",
+        "sources": [
+          {
+            "title": "Macy's Thanksgiving Day Parade postponed until Saturday due to weather for first time in its 100-year history - CBS New York",
+            "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623"
+          },
+          {
+            "title": "Mayor Mamdani Issues Travel Advisory for Thanksgiving as Coastal Storm Approaches",
+            "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page"
+          },
+          {
+            "title": "Macy\u2019s Thanksgiving Day parade moved to Saturday because of weather | AP News",
+            "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba"
+          },
+          {
+            "title": "Macy's Thanksgiving Day Parade - NYC Events - nyc.gov",
+            "url": "https://www.nyc.gov/main/events?id=270017&permalinkName=macys-thanksgiving-day-parade&sequence=1"
+          },
+          {
+            "title": "NBC\u2019s Macy\u2019s Thanksgiving Day Parade Set All-Time Viewership Record | NBCUNIVERSAL MEDIA",
+            "url": "https://www.nbcuniversal.com/article/nbcs-macys-thanksgiving-day-parade-set-all-time-viewership-record"
+          }
+        ]
+      },
+      {
+        "desk": "people",
+        "answer": "## Research note \u2014 People desk\n\n**Bottom line:** The parade was moved from Thanksgiving Day, Thursday, Nov. 26, to Saturday, Nov. 28, after a severe coastal storm forecast for New York City. This was a safety decision affecting people on the route as well as travelers, performers, workers and viewers\u2014not just a decision to keep some balloons grounded. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))\n\n- **Who is concretely affected:** Florida visitor Dustin Sims and his family had traveled to New York to see his daughter perform with the Great American Marching Band. After the change, Sims said they had to decide whether to stay another night. Another tourist, Juan Fradera, told CBS he had already spent thousands on the trip, but his flight home left Saturday morning; he was looking at his options. These are documented examples of disrupted time and travel plans\u2014not evidence that all costs are refundable or reimbursed. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/))\n\n- **Bands and workers:** The University of Illinois Marching Illini had 410 people and was scrambling to work out logistics, a parent told CBS. A Florida-based makeup artist, Amanda Anderson, said she rebooked her flights to stay an extra day. Macy\u2019s executive Will Coss said organizers were in contact with participants, including those from out of state. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/))\n\n- **Official voice / safety rationale:** Mayor Zohran Mamdani said Thursday\u2019s forecast included winds up to 65 mph, heavy rain and coastal flooding, and that \u201csafety has to come first.\u201d NYC Emergency Management also urged people traveling in the city to allow extra time and, if possible, avoid travel Thursday afternoon and evening. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))\n\n- **Why past balloon incidents don\u2019t contradict \u201cfirst postponement\u201d:** In 1971, high winds grounded the parade\u2019s balloons\u2014but the parade itself was not postponed to another day. In 1997, a wind-driven Cat in the Hat balloon hit a lamppost; four spectators were injured, and one woman suffered a fractured skull and coma. Those examples show earlier weather-related balloon restrictions and hazards. The reported first is a **weather-related postponement of the event to a different day**. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n- **What viewers should do:** The live parade is scheduled for **Saturday, Nov. 28, at 8:30 a.m. ET / 7:30 a.m. CT**, simulcast by NBC and Telemundo. NBC says it will air the **2025 parade rerun** Thursday morning instead\u2014so don\u2019t mistake that for the live 100th parade. ([nbcuniversalnewsgroup.com](https://nbcuniversalnewsgroup.com/telemundo/2026/11/26/telemundo-announces-the-macys-thanksgiving-day-parade-has-been-postponed-to-saturday-november-28-due-to-severe-weather-conditions/))\n\n- **What remains uncertain:** Macy\u2019s said it was still working through operational logistics; the available reporting does not establish whether every originally scheduled performer will make Saturday\u2019s event. It also does not establish a general refund or reimbursement policy for visitors whose travel plans no longer fit. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))",
+        "sources": [
+          {
+            "title": "Macy's Thanksgiving Day Parade postponed until Saturday due to weather for first time in its 100-year history - CBS New York",
+            "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623"
+          },
+          {
+            "title": "Macy's Thanksgiving Day Parade postponement leaves participants, tourists scrambling to change plans - CBS New York",
+            "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/"
+          },
+          {
+            "title": "Macy\u2019s Thanksgiving Day parade moved to Saturday because of weather | AP News",
+            "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba"
+          },
+          {
+            "title": "Telemundo Announces the Macy\u2019s Thanksgiving Day Parade Has Been Postponed to Saturday, November 28 Due to Severe Weather Conditions - NBCUniversal Telemundo Enterprises Press Releases",
+            "url": "https://nbcuniversalnewsgroup.com/telemundo/2026/11/26/telemundo-announces-the-macys-thanksgiving-day-parade-has-been-postponed-to-saturday-november-28-due-to-severe-weather-conditions/"
+          }
+        ]
+      },
+      {
+        "desk": "counter",
+        "answer": "## Research note \u2014 counter angle\n\n**Bottom line:** The important distinction is **balloons grounded versus the whole parade postponed**. Wind had previously changed how balloons flew; on **Wednesday, November 25, 2026**, Macy\u2019s and city officials moved the full parade from Thanksgiving Day to **Saturday, November 28, at 8:30 a.m.**\u2014the first weather-related postponement, not the first weather disruption. The 100th parade is in New York City, along its Manhattan route. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))\n\n- **What happened, and why:** Macy\u2019s said it changed the date after consulting city and agency partners, citing expected severe weather and participant and spectator safety. The National Weather Service had a high-wind warning in effect for New York City on Thanksgiving Day; rain and coastal flooding were also concerns. This was a decision made ahead of the storm\u2014not evidence that balloons alone could not be flown. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623))\n\n- **The counter-evidence\u2014and the limit of the \u201cfirst ever\u201d claim:** In **1971**, organizers grounded all the giant balloons but held the parade; other years saw balloons fly lower. In **1997**, a windblown balloon hit a pole and injured a spectator; subsequent rules limited full-height balloon flight above set wind thresholds. Those precedents show weather had disrupted parade elements before. They do **not** contradict reports that 2026 was the first weather postponement of the whole parade. The event was also suspended in 1942\u201344 during World War II, but that was not a weather postponement. ([weather.com](https://weather.com/2026/11/26/holiday/thanksgiving/macys-thanksgiving-day-parade-weather-forecast-winds-rain))\n\n- **What the forecast coverage leaves uncertain:** Published forecast figures varied: ABC reported a Thursday-morning forecast of **20\u201322 mph sustained winds and gusts up to 40 mph**; NBC New York\u2019s forecast said gusts would exceed the **34 mph** balloon-safety threshold; Weather Channel coverage described a higher range. These are not proof of experts disagreeing about whether the parade should proceed\u2014the forecasts may reflect different update times or forecast products. I found no sourced expert arguing that the parade was safe to hold. ([abcnews.com](https://abcnews.com/US/macys-thanksgiving-day-parade-postponed-sources/story?id=138452401&source=newscura))\n\n- **Who is affected / non-obvious consequence:** Macy\u2019s had said more than **11,000 volunteers and participants** would bring the parade to life. A date change immediately disrupted travel and performance plans: for example, Alabama\u2019s Million Dollar Band said it would return home for a football game, while some other bands and performers expected to stay. Macy\u2019s said lineup logistics were still being worked out; the final Saturday lineup was therefore not yet certain in the cited reporting. ([nbcuniversal.com](https://www.nbcuniversal.com/article/your-guide-thanksgiving-2026-programming-across-nbc-peacock-and-telemundo?utm_source=openai))\n\n- **What viewers should do / what\u2019s next:** Watch the live parade **Saturday, November 28, at 8:30 a.m. on NBC or Peacock**. NBC said it would air the **2025 parade** on Thanksgiving morning instead. If attending in person, check current city and parade updates: Saturday\u2019s operating details and full lineup were still being finalized in the cited reports. ([nbcuniversal.com](https://www.nbcuniversal.com/article/your-guide-thanksgiving-2026-programming-across-nbc-peacock-and-telemundo?utm_source=openai))\n\n**Useful narration line:** \u201cPast wind rules could keep balloons low\u2014or on the ground\u2014while the parade continued. This time, officials moved the entire event because the storm threatened the event around the balloons, too.\u201d The final clause is an inference from the reported wind, rain, flooding and safety rationale, not a separate official explanation. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))",
+        "sources": [
+          {
+            "title": "Macy's Thanksgiving Day Parade postponed until Saturday due to weather for first time in its 100-year history - CBS New York",
+            "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623"
+          },
+          {
+            "title": "Macy's Thanksgiving Day Parade postponed to Saturday",
+            "url": "https://weather.com/2026/11/26/holiday/thanksgiving/macys-thanksgiving-day-parade-weather-forecast-winds-rain"
+          },
+          {
+            "title": "Macy's Thanksgiving Day parade postponed due to weather for 1st time in 100-year history - ABC News",
+            "url": "https://abcnews.com/US/macys-thanksgiving-day-parade-postponed-sources/story?id=138452401&source=newscura"
+          },
+          {
+            "title": "Your Guide to Thanksgiving 2026 Programming Across NBC, Peacock, Telemundo and Universal Pictures | NBCUNIVERSAL MEDIA",
+            "url": "https://www.nbcuniversal.com/article/your-guide-thanksgiving-2026-programming-across-nbc-peacock-and-telemundo"
+          },
+          {
+            "title": "Macy\u2019s Thanksgiving Day parade moved to Saturday because of weather | AP News",
+            "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Mayor Mamdani Issues Travel Advisory for Thanksgiving as Coastal Storm Approaches",
+        "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page"
+      },
+      {
+        "title": "Macy's Thanksgiving Day Parade postponed due to weather for first time in 100 years",
+        "url": "https://new.streetinsider.com/Reuters/Macys%2BThanksgiving%2BDay%2BParade%2Bpostponed%2Bdue%2Bto%2Bweather%2Bfor%2Bfirst%2Btime%2Bin%2B100%2Byears/27403011.html"
+      },
+      {
+        "title": "How to watch the rescheduled Macy\u2019s Thanksgiving Day Parade \u2013 NBC New York",
+        "url": "https://www.nbcnewyork.com/news/local/how-to-watch-rescheduled-macys-thanksgiving-day-parade/6576529/"
+      },
+      {
+        "title": "The First Macy\u2019s Thanksgiving Day Parade | HISTORY",
+        "url": "https://www.history.com/articles/the-first-macys-thanksgiving-day-parade"
+      },
+      {
+        "title": "Macy's Thanksgiving Day Parade postponed until Saturday due to weather for first time in its 100-year history - CBS New York",
+        "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623"
+      },
+      {
+        "title": "Macy\u2019s Thanksgiving Day parade moved to Saturday because of weather | AP News",
+        "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba"
+      },
+      {
+        "title": "The 100th Macy\u2019s Thanksgiving Day Parade\u00ae Brings Holiday Magic to Life Through a Celebration of Culture and Creativity :: Macy's, Inc.",
+        "url": "https://macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/"
+      },
+      {
+        "title": "100th Macy\u2019s Thanksgiving Day Parade\u00ae to Air Live on NBC and Peacock Saturday, Nov. 28 | NBCUNIVERSAL MEDIA",
+        "url": "https://www.nbcuniversal.com/article/100th-macys-thanksgiving-day-parader-air-live-nbc-and-peacock-saturday-nov-28"
+      },
+      {
+        "title": "Macy's Thanksgiving Day Parade - NYC Events - nyc.gov",
+        "url": "https://www.nyc.gov/main/events?id=270017&permalinkName=macys-thanksgiving-day-parade&sequence=1"
+      },
+      {
+        "title": "NBC\u2019s Macy\u2019s Thanksgiving Day Parade Set All-Time Viewership Record | NBCUNIVERSAL MEDIA",
+        "url": "https://www.nbcuniversal.com/article/nbcs-macys-thanksgiving-day-parade-set-all-time-viewership-record"
+      },
+      {
+        "title": "Macy's Thanksgiving Day Parade postponement leaves participants, tourists scrambling to change plans - CBS New York",
+        "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/"
+      },
+      {
+        "title": "Telemundo Announces the Macy\u2019s Thanksgiving Day Parade Has Been Postponed to Saturday, November 28 Due to Severe Weather Conditions - NBCUniversal Telemundo Enterprises Press Releases",
+        "url": "https://nbcuniversalnewsgroup.com/telemundo/2026/11/26/telemundo-announces-the-macys-thanksgiving-day-parade-has-been-postponed-to-saturday-november-28-due-to-severe-weather-conditions/"
+      },
+      {
+        "title": "Macy's Thanksgiving Day Parade postponed to Saturday",
+        "url": "https://weather.com/2026/11/26/holiday/thanksgiving/macys-thanksgiving-day-parade-weather-forecast-winds-rain"
+      },
+      {
+        "title": "Macy's Thanksgiving Day parade postponed due to weather for 1st time in 100-year history - ABC News",
+        "url": "https://abcnews.com/US/macys-thanksgiving-day-parade-postponed-sources/story?id=138452401&source=newscura"
+      },
+      {
+        "title": "Your Guide to Thanksgiving 2026 Programming Across NBC, Peacock, Telemundo and Universal Pictures | NBCUNIVERSAL MEDIA",
+        "url": "https://www.nbcuniversal.com/article/your-guide-thanksgiving-2026-programming-across-nbc-peacock-and-telemundo"
+      }
+    ],
+    "searches": [
+      "Macy's Thanksgiving Day Parade postponed Saturday first time 100-year history 2026",
+      "site:macys.com Thanksgiving Day Parade postponed Saturday weather 2026 Macy's official",
+      "NYC postpones Thanksgiving parade to Saturday wind gusts 2026",
+      "Macy's parade forecast high winds balloons postponed Saturday November 2026",
+      "site:macys.com/parade 2026 \"Saturday\" \"November 28\" parade postponed",
+      "site:macysinc.com 100th Macy's Thanksgiving Day Parade Saturday November 28 2026 weather",
+      "Macy's 2026 parade postponed Saturday official statement November 25 wind gusts city officials",
+      "Macy's parade past weather incidents balloon restrictions 1997 injured spectator parade history official",
+      "\"Macy's Thanksgiving Day Parade is postponed\" Saturday first time 100-year history CBS News",
+      "Macy's parade postponed Saturday due to weather first time 100-year history date",
+      "Macy's Thanksgiving Day Parade weather postponed to Saturday wind 2025",
+      "site:macys.com Thanksgiving Day Parade history route 2.5 miles 1924 2026",
+      "Macy's Thanksgiving parade 1971 balloons grounded wind 1997 lowered balloons history source",
+      "NYC parade balloon wind limit 23 mph sustained 35 gusts official 2026 Macy's postponed Saturday",
+      "Macy's Thanksgiving parade postponed November 28 2026 wind gusts attendance viewers officials source",
+      "Macy's Thanksgiving Day Parade official history first parade 1924 route 2.5 miles crowds 2026",
+      "site:macys.com/social/macys-thanksgiving-day-parade 100th parade 2026 history route",
+      "Macy's parade postponed weather first time history Saturday Nov 28 8:30 official statement Macy's 2026",
+      "Macy's parade past weather disruptions 1971 balloons grounded parade continued 1997 pole woman coma reliable news",
+      "Macy's Thanksgiving parade 2 million spectators 50 million viewers 2026 route 2.5 miles NBC official",
+      "site:macys.com \"2.5-mile\" parade route Macy's 2026",
+      "Macy's Thanksgiving Day Parade 2026 in person spectators how many people crowd estimate postponement",
+      "National Weather Service New York Thanksgiving 2026 forecast 60 mph gusts parade wind Nov 26",
+      "1971 Macy's parade balloons grounded parade still went on 1971 weather AP 1971",
+      "Macy's 1971 parade balloons did not fly but parade continued weather 1971 reliable source",
+      "1997 Macy's parade Cat in Hat balloon injured spectator wind new rules source AP",
+      "Macy's Thanksgiving Day Parade postponed to Saturday due to weather first time 100-year history",
+      "site:cbsnews.com Macy's Thanksgiving Day Parade postponed until Saturday due to weather first time 100-year history",
+      "Macy's Thanksgiving Day Parade postponed Saturday wind storm November 2026",
+      "Macy's Thanksgiving Day Parade postponed Saturday 2025 weather",
+      "Macy's Thanksgiving parade postponed 2026 attendance 3.5 million viewers 2025 Saturday 8:30",
+      "Macy's parade balloon wind restrictions 23 mph 2026 NWS gusts 60 mph",
+      "Macy's Thanksgiving Day Parade past balloon wind incidents 1997 2005 2019 restrictions counts injuries source",
+      "NYC NWS Thanksgiving 2026 wind warning forecast gusts parade November 26",
+      "site:nyc.gov Macy's Thanksgiving Day Parade route 2.5 miles 2026 3.5 million",
+      "site:macys.com parade 2026 100 balloons 50 million 3.5 million spectators",
+      "2025 Macy's Parade 34.3 million viewers source NBC 2025 record",
+      "Macy's parade 1971 balloons grounded wind history official source",
+      "Macy's Thanksgiving Day Parade postponed Saturday 2026 wind first time 100-year history CBS November 26 2026",
+      "site:nyc.gov Macy's Thanksgiving Day Parade postponed Saturday wind 2026",
+      "Macy's Parade forecast High winds balloons Weather Channel 2026 postponed Saturday",
+      "Macy's Thanksgiving parade postponed Saturday real case affected spectators ticket travel 2026",
+      "Macy's 2026 parade Saturday Nov 28 8:30 NBC live broadcast postponed telecast Thursday rerun NBC",
+      "Macy's Thanksgiving parade postponement first ever weather postponed not balloon grounding 1971 historical 2026",
+      "2026 Thanksgiving parade postponement marching band families added costs tour official participant quote",
+      "Macy's Thanksgiving Day Parade postponed Saturday 2026 weather first time November 26 2026",
+      "Macy's Thanksgiving Day Parade postponed Saturday due to weather first time 100-year history CBS News",
+      "Macy's parade forecast high winds could ground balloons Weather Channel 2026",
+      "Macy's Thanksgiving parade wind history balloon restrictions postponement Saturday expert disagreement NYC storm",
+      "site:macys.com Thanksgiving parade postponed Saturday November 28 2026 8:30 announcement",
+      "site:nyc.gov Macy's parade wind limits 23 mph 34 mph balloon rules 2026",
+      "Macy parade postponement Saturday 2026 experts forecast gusts uncertainty wind disagreement storm",
+      "Macy's Thanksgiving parade 2026 postponed consequence bands performers costs Saturday 2026",
+      "site:macys.com/social/parade 2026 parade Saturday November 28 8:30 NBC Peacock",
+      "site:nbc.com Macy's Thanksgiving Day Parade Saturday November 28 2026 Peacock",
+      "NBC parade Saturday November 28 2026 8:30 rerun Thursday NBC broadcast Peacock official",
+      "site:weather.gov NYC high wind warning November 26 2026 forecast New York Central Park"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "The parade began in 1924 as a Christmas-season celebration in New York City.",
+          "figure": "1924",
+          "comparison": "",
+          "kind": "context",
+          "source": "HISTORY",
+          "url": "https://www.history.com/articles/the-first-macys-thanksgiving-day-parade",
+          "date": "1924",
+          "confidence": "reported",
+          "id": "F1"
+        },
+        {
+          "claim": "The 2026 event is the 100th Macy\u2019s Thanksgiving Day Parade.",
+          "figure": "100th",
+          "comparison": "",
+          "kind": "context",
+          "source": "Macy\u2019s",
+          "url": "https://macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/",
+          "date": "2026",
+          "confidence": "confirmed",
+          "id": "F2"
+        },
+        {
+          "claim": "Macy\u2019s announced on November 25 that it was moving the parade from Thanksgiving Day to Saturday, November 28, 2026.",
+          "figure": "Thursday, November 26, to Saturday, November 28",
+          "comparison": "Two days later",
+          "kind": "timeline",
+          "source": "NYC Emergency Management",
+          "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page",
+          "date": "November 25, 2026",
+          "confidence": "confirmed",
+          "id": "F3"
+        },
+        {
+          "claim": "The parade\u2019s roughly 2.5-mile Manhattan route runs from the Upper West Side to Herald Square.",
+          "figure": "about 2.5 miles",
+          "comparison": "",
+          "kind": "context",
+          "source": "Macy\u2019s",
+          "url": "https://macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/",
+          "date": "2026",
+          "confidence": "confirmed",
+          "id": "F4"
+        },
+        {
+          "claim": "Macy\u2019s postponed the parade for safety after a coastal storm forecast warned of heavy rain, strong winds and coastal flooding.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "NYC Emergency Management",
+          "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page",
+          "date": "November 25, 2026",
+          "confidence": "confirmed",
+          "id": "F5"
+        },
+        {
+          "claim": "New York City\u2019s Thanksgiving forecast called for gusts of 40\u201345 mph by daybreak and possible gusts of 60\u201365 mph later in the day.",
+          "figure": "40\u201345 mph; 60\u201365 mph",
+          "comparison": "The forecast peak was nearly twice the 34 mph balloon gust limit.",
+          "kind": "number",
+          "source": "NYC Emergency Management",
+          "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page",
+          "date": "November 25, 2026",
+          "confidence": "estimate",
+          "id": "F6"
+        },
+        {
+          "claim": "New York City\u2019s wind limits for flying the parade balloons are 23 mph sustained winds or 34 mph gusts.",
+          "figure": "23 mph; 34 mph",
+          "comparison": "",
+          "kind": "number",
+          "source": "NYC Emergency Management",
+          "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page",
+          "date": "November 25, 2026",
+          "confidence": "confirmed",
+          "id": "F7"
+        },
+        {
+          "claim": "The move to Saturday is the first reported weather-related postponement of the parade itself.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba",
+          "date": "November 25, 2026",
+          "confidence": "reported",
+          "id": "F8"
+        },
+        {
+          "claim": "In 1971, high winds kept the giant balloons on the ground, but the parade went ahead.",
+          "figure": "1971",
+          "comparison": "",
+          "kind": "counter",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba",
+          "date": "1971",
+          "confidence": "reported",
+          "id": "F9"
+        },
+        {
+          "claim": "In 1997, four spectators were injured after wind blew the Cat in the Hat balloon into a lamppost.",
+          "figure": "four spectators",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623",
+          "date": "1997",
+          "confidence": "reported",
+          "id": "F10"
+        },
+        {
+          "claim": "The parade was canceled from 1942 through 1944 during World War II.",
+          "figure": "1942\u201344",
+          "comparison": "Three consecutive years",
+          "kind": "counter",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba",
+          "date": "1942\u201344",
+          "confidence": "reported",
+          "id": "F11"
+        },
+        {
+          "claim": "Macy\u2019s expected more than 11,000 volunteers and participants for the 2026 parade.",
+          "figure": "more than 11,000 volunteers and participants",
+          "comparison": "",
+          "kind": "number",
+          "source": "NBCUniversal",
+          "url": "",
+          "date": "2026",
+          "confidence": "estimate",
+          "id": "F12"
+        },
+        {
+          "claim": "New York City estimates that the parade typically draws more than 3.5 million spectators in person.",
+          "figure": "more than 3.5 million spectators",
+          "comparison": "A typical-year estimate, not a count for Saturday",
+          "kind": "number",
+          "source": "NYC Events",
+          "url": "https://www.nyc.gov/main/events?id=270017&permalinkName=macys-thanksgiving-day-parade&sequence=1",
+          "date": "",
+          "confidence": "estimate",
+          "id": "F13"
+        },
+        {
+          "claim": "The 2025 parade reached 34.3 million viewers across NBC and Peacock.",
+          "figure": "34.3 million viewers",
+          "comparison": "Up 8%, or 2.5 million viewers, from the previous year",
+          "kind": "number",
+          "source": "NBCUniversal",
+          "url": "https://www.nbcuniversal.com/article/nbcs-macys-thanksgiving-day-parade-set-all-time-viewership-record",
+          "date": "December 1, 2025",
+          "confidence": "confirmed",
+          "id": "F14"
+        },
+        {
+          "claim": "Florida visitor Dustin Sims said his family had to decide whether to stay an extra night to see his daughter march.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/",
+          "date": "",
+          "confidence": "reported",
+          "id": "F15"
+        },
+        {
+          "claim": "The NYPD planned to call in more than 1,000 officers who had been scheduled off Saturday.",
+          "figure": "more than 1,000 officers",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623",
+          "date": "November 26, 2026",
+          "confidence": "reported",
+          "id": "F16"
+        },
+        {
+          "claim": "Macy\u2019s said balloon preparation would be compressed to about 24 hours.",
+          "figure": "about 24 hours",
+          "comparison": "Normally a weeks-long process",
+          "kind": "consequence",
+          "source": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponed/?intcid=CNR-02-0623",
+          "date": "November 26, 2026",
+          "confidence": "reported",
+          "id": "F17"
+        },
+        {
+          "claim": "NBC and Peacock list the live parade for Saturday, November 28, at 8:30 a.m. Eastern.",
+          "figure": "8:30 a.m. ET",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "NBCUniversal",
+          "url": "https://www.nbcuniversal.com/article/100th-macys-thanksgiving-day-parader-air-live-nbc-and-peacock-saturday-nov-28",
+          "date": "November 28, 2026",
+          "confidence": "confirmed",
+          "id": "F18"
+        },
+        {
+          "claim": "NBC scheduled an encore of the 2025 parade for Thanksgiving morning.",
+          "figure": "2025",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "NBCUniversal",
+          "url": "https://www.nbcuniversal.com/article/100th-macys-thanksgiving-day-parader-air-live-nbc-and-peacock-saturday-nov-28",
+          "date": "November 26, 2026",
+          "confidence": "confirmed",
+          "id": "F19"
+        },
+        {
+          "claim": "Organizers were still working with performers and bands on the Saturday lineup after the postponement.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Associated Press",
+          "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba",
+          "date": "November 25, 2026",
+          "confidence": "reported",
+          "id": "F20"
+        }
+      ],
+      "answers": [
+        {
+          "id": "what",
+          "answer": "Macy\u2019s moved its 100th Thanksgiving Day Parade to Saturday in the first reported weather postponement of the parade itself.",
+          "fact_ids": [
+            "F2",
+            "F3",
+            "F8"
+          ]
+        },
+        {
+          "id": "where",
+          "answer": "The parade follows a roughly 2.5-mile route through Manhattan from the Upper West Side to Herald Square.",
+          "fact_ids": [
+            "F4"
+          ]
+        },
+        {
+          "id": "why",
+          "answer": "Macy\u2019s moved the parade for safety after a coastal storm forecast warned of heavy rain, coastal flooding and possible gusts up to 65 mph.",
+          "fact_ids": [
+            "F5",
+            "F6"
+          ]
+        },
+        {
+          "id": "who",
+          "answer": "The move affects volunteers, performers, spectators and viewers: more than 11,000 volunteers and participants were expected, the route typically draws more than 3.5 million spectators, and last year\u2019s broadcast reached 34.3 million viewers.",
+          "fact_ids": [
+            "F12",
+            "F13",
+            "F14",
+            "F15"
+          ]
+        },
+        {
+          "id": "you",
+          "answer": "For the live parade, tune in Saturday at 8:30 a.m. Eastern on NBC or Peacock; NBC\u2019s Thanksgiving morning broadcast is a rerun.",
+          "fact_ids": [
+            "F18",
+            "F19"
+          ]
+        },
+        {
+          "id": "next",
+          "answer": "The live parade is scheduled for Saturday morning, but organizers were still working out the performer and band lineup.",
+          "fact_ids": [
+            "F18",
+            "F20"
+          ]
+        },
+        {
+          "id": "when",
+          "answer": "Macy\u2019s announced the change on Wednesday, November 25, moving the parade from Thursday, November 26, to Saturday, November 28, 2026.",
+          "fact_ids": [
+            "F3"
+          ]
+        }
+      ],
+      "connections": [
+        "F5 + F6 + F7 -> F3: Forecast gusts put the balloons at risk, but the decision to move the whole parade also reflected the broader threat from heavy rain and coastal flooding.",
+        "F9 + F11 -> F8: The 1971 balloon grounding and the wartime cancellations don\u2019t contradict the reported first: one left the parade date intact, and the others weren\u2019t weather postponements.",
+        "F3 -> F15 + F16: Moving the parade by two days left one family weighing an extra night in New York and the NYPD planning to call in officers who had Saturday off."
+      ],
+      "surprise": "In 1971, high winds kept the giant balloons on the ground, but the parade went ahead anyway.",
+      "human_stake": "Dustin Sims\u2019s family traveled from Florida to watch his daughter march; the postponement left them deciding whether to stay an extra night.",
+      "viewer_relevance": "The Thanksgiving morning broadcast is last year\u2019s parade, not the live event; NBC and Peacock list the live parade for Saturday at 8:30 a.m. Eastern.",
+      "open_questions": [
+        "Does the latest official schedule still list Saturday at 8:30 a.m. Eastern? Recheck before publication.",
+        "Will Saturday\u2019s wind conditions allow the giant balloons to fly, and will any flight restrictions apply?",
+        "Which originally scheduled performers and bands will appear Saturday?",
+        "What street closures and access arrangements will apply Saturday?",
+        "What will the postponement cost, and will affected travelers receive any refunds or reimbursement?"
+      ],
+      "visual_world": [
+        "Calendar close-up marking Thursday, November 26, and Saturday, November 28",
+        "Central Park West looking down the parade route",
+        "Street-level wide shot of Herald Square",
+        "Heavy rain pooling along a Manhattan curb, labeled as illustrative footage if not from the storm",
+        "Giant parade balloon tether lines held by handlers, labeled as archival footage",
+        "Marching band members carrying instruments, labeled as archival footage",
+        "Metal crowd-control barriers along a city sidewalk",
+        "Rolling suitcases at an airport departure board"
+      ]
+    }
+  },
+  "treatment": {
+    "logline": "A coastal storm forecast pushed Macy\u2019s 100th Thanksgiving Day Parade to Saturday, so viewers who tune in Thursday morning will see last year\u2019s parade, not the live event.",
+    "central_question": "Why did this storm move the entire Macy\u2019s parade when high winds had grounded its balloons before?",
+    "surprise": "In 1971, high winds kept the giant balloons on the ground, but the parade went ahead as scheduled.",
+    "viewer_stakes": "If you want to watch live, switch your plans from Thursday to Saturday; if you\u2019re going in person, the two-day shift can mean changing travel or lodging.",
+    "subscribe_promise": "Signal & Story separates the live schedule from the rerun and shows why a balloon grounding and a weather postponement are two different things.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "The 100th Macy\u2019s Thanksgiving Day Parade moves to Saturday.",
+        "fact_ids": [
+          "F2",
+          "F3"
+        ],
+        "answers": [
+          "what"
+        ],
+        "seconds": 4.0,
+        "visual": "Snap from THURSDAY to SATURDAY on a calendar over archival giant-balloon footage labeled ARCHIVE."
+      },
+      {
+        "purpose": "setup",
+        "point": "After the required Maya Chen sign-on, orient viewers to the roughly 2.5-mile Manhattan route from the Upper West Side to Herald Square.",
+        "fact_ids": [
+          "F4"
+        ],
+        "answers": [
+          "where"
+        ],
+        "seconds": 9.0,
+        "visual": "Maya on camera for the sign-on, then a vertical route map connecting Central Park West and Herald Square."
+      },
+      {
+        "purpose": "stakes",
+        "point": "Thursday morning\u2019s NBC broadcast is a 2025 encore; the live parade is listed for Saturday, November 28, at 8:30 a.m. Eastern on NBC and Peacock.",
+        "fact_ids": [
+          "F3",
+          "F18",
+          "F19"
+        ],
+        "answers": [
+          "when",
+          "you"
+        ],
+        "seconds": 12.0,
+        "visual": "Split schedule card: THU NOV 26 \u2014 2025 ENCORE / SAT NOV 28, 2026 \u2014 LIVE, 8:30 A.M. ET, NBC + PEACOCK; recheck official listings before publishing and remove the time if it cannot be confirmed."
+      },
+      {
+        "purpose": "stakes",
+        "point": "The two-day move affects more than 11,000 expected volunteers and participants, and left Florida visitor Dustin Sims\u2019s family weighing an extra night to see his daughter march.",
+        "fact_ids": [
+          "F3",
+          "F12",
+          "F15"
+        ],
+        "answers": [
+          "who"
+        ],
+        "seconds": 11.0,
+        "visual": "Rolling suitcases under a departure board, labeled ILLUSTRATIVE, followed by an expected-participation stat card."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Macy\u2019s moved the parade for safety because the coastal storm forecast called for heavy rain and coastal flooding as well as strong winds.",
+        "fact_ids": [
+          "F3",
+          "F5"
+        ],
+        "answers": [
+          "why"
+        ],
+        "seconds": 9.0,
+        "visual": "Rain pooling along a Manhattan curb, labeled ILLUSTRATIVE, with NYC Emergency Management credited on screen."
+      },
+      {
+        "purpose": "rehook",
+        "point": "Thanksgiving gusts could reach 65 mph, nearly twice the city\u2019s 34 mph balloon gust limit, but that limit governs balloons, not the parade date.",
+        "fact_ids": [
+          "F6",
+          "F7"
+        ],
+        "answers": [],
+        "seconds": 10.0,
+        "visual": "Show handlers gripping tether lines in footage labeled ARCHIVE, then compare POSSIBLE THURSDAY GUSTS: 65 MPH with BALLOON GUST LIMIT: 34 MPH."
+      },
+      {
+        "purpose": "turn",
+        "point": "In 1971, high winds kept the giant balloons grounded, but the parade went ahead.",
+        "fact_ids": [
+          "F9"
+        ],
+        "answers": [],
+        "seconds": 6.0,
+        "visual": "A 1971 timeline card separates BALLOONS GROUNDED from PARADE WENT AHEAD."
+      },
+      {
+        "purpose": "payoff",
+        "point": "Attribute the distinction to the Associated Press: this is the first reported weather postponement of the parade itself, not its first weather disruption.",
+        "fact_ids": [
+          "F3",
+          "F8",
+          "F9"
+        ],
+        "answers": [],
+        "seconds": 6.0,
+        "visual": "Return to the calendar move, with the label FIRST REPORTED WEATHER POSTPONEMENT OF THE PARADE and an AP source credit."
+      },
+      {
+        "purpose": "takeaway",
+        "point": "The Saturday listing tells viewers when to watch, not whether the giant balloons will fly; organizers were still finalizing the performer and band lineup.",
+        "fact_ids": [
+          "F18",
+          "F20"
+        ],
+        "answers": [
+          "next"
+        ],
+        "seconds": 7.0,
+        "visual": "Saturday schedule card beside separate labels BALLOON FLIGHT NOT CONFIRMED and LINEUP STILL IN PROGRESS."
+      }
+    ],
+    "runtime_reason": "The 74-second cut gives viewers the live-versus-encore distinction up front, then uses one family and the 1971 precedent to explain what changed and what remains unknown.",
+    "runtime_s": 74,
+    "notes": []
+  },
+  "target_duration_s": 74,
+  "cold_viewer": {
+    "understood": true,
+    "retell": "Macy\u2019s moved its hundredth Thanksgiving Day Parade from Thursday to Saturday because a coastal storm could bring dangerous rain, flooding, and winds, though the Saturday lineup and balloon flights remain uncertain.",
+    "opening_promise": "The first line clearly says the parade moved from Thursday to Saturday, and identifies the event.",
+    "ending_payoff": "The ending recommends checking Saturday listings and says the lineup and balloon flights are not yet confirmed; it directly returns to the Thursday-versus-Saturday viewing choice.",
+    "confusion": "",
+    "learned": "The parade\u2019s roughly two-and-a-half-mile route runs through Manhattan, and the city\u2019s 34-mile-an-hour balloon gust limit applies to balloons\u2014not to whether the parade can proceed.",
+    "number": "More than 11,000 volunteers and participants were expected.",
+    "answers": [
+      {
+        "id": "what",
+        "heard": "The hundredth Macy\u2019s Thanksgiving Day Parade was moved from Thursday to Saturday because of a forecast coastal storm."
+      },
+      {
+        "id": "where",
+        "heard": "It follows a roughly two-and-a-half-mile route through Manhattan, from the Upper West Side to Herald Square."
+      },
+      {
+        "id": "why",
+        "heard": "Macy\u2019s moved it for safety because the storm forecast warned of heavy rain, coastal flooding, and strong winds."
+      },
+      {
+        "id": "who",
+        "heard": "More than 11,000 volunteers and participants were expected; one visiting Florida family had to decide whether to stay an extra night to see their daughter march."
+      },
+      {
+        "id": "you",
+        "heard": "Check the latest Saturday listings for the live parade. You can watch an encore of last year\u2019s parade Thursday morning on NBC; the live event is listed for Saturday on NBC and Peacock."
+      },
+      {
+        "id": "next",
+        "heard": "The live parade is listed for Saturday, November 28. The lineup is still being worked out, and whether the balloons will fly is unconfirmed."
+      },
+      {
+        "id": "when",
+        "heard": "The live parade is listed for Saturday, November 28; an encore of last year\u2019s parade airs Thursday morning."
+      }
+    ],
+    "presenter": "Maya Chen, for Signal and Story.",
+    "worth_following": true,
+    "why": "The script gives concrete storm and wind details, explains the balloon wind limit, and distinguishes this postponement from earlier weather disruptions.",
+    "unanswered": []
+  },
+  "script": {
+    "title": "Why Macy\u2019s Moved the Parade, Not Just the Balloons",
+    "description": "The live parade has moved to Saturday; Thursday\u2019s NBC broadcast is an encore. Sources: NYC Emergency Management, NBCUniversal, Associated Press and CBS New York. Check official listings for the latest schedule. #MacysParade #Thanksgiving #Weather #BreakingNews",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "The hundredth Macy\u2019s Thanksgiving Day Parade has moved from Thursday to Saturday. I'm Maya Chen, for Signal and Story.",
+        "text": "PARADE MOVED TO SATURDAY",
+        "kicker": "Schedule change",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "NYC Emergency Management; Macy\u2019s",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "calendar date change",
+          "parade balloon crowd"
+        ],
+        "emphasis": [
+          "moved from Thursday to Saturday"
+        ],
+        "fact_ids": [
+          "F2",
+          "F3"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "The parade follows a roughly two-and-a-half-mile route through Manhattan, from the Upper West Side to Herald Square.",
+        "text": "MANHATTAN: ABOUT 2.5 MILES",
+        "kicker": "The route",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Macy\u2019s",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "Manhattan street aerial",
+          "New York city square"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F4"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "If you tune in Thursday morning on NBC, you\u2019ll see an encore of last year\u2019s parade. For the live event, NBC and Peacock list Saturday, November twenty-eighth.",
+        "text": "THURSDAY: ENCORE / SATURDAY: LIVE",
+        "kicker": "How to watch",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "NBCUniversal",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "family watching television",
+          "calendar weekend"
+        ],
+        "emphasis": [
+          "an encore of last year\u2019s parade"
+        ],
+        "fact_ids": [
+          "F18",
+          "F19"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "Macy\u2019s expected more than eleven thousand volunteers and participants. One visiting family from Florida had to decide whether to stay an extra night to see their daughter march.",
+        "text": "",
+        "kicker": "Plans disrupted",
+        "value": "11,000+",
+        "value_cue": "more than eleven thousand",
+        "label": "Expected volunteers and participants",
+        "source": "NBCUniversal; CBS New York",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "rolling suitcase airport",
+          "marching band parade"
+        ],
+        "emphasis": [
+          "stay an extra night"
+        ],
+        "fact_ids": [
+          "F12",
+          "F15"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Macy\u2019s moved the parade for safety: a coastal storm forecast warned of heavy rain and coastal flooding, as well as strong winds.",
+        "text": "RAIN, FLOODING AND WIND",
+        "kicker": "Why it moved",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "NYC Emergency Management",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "heavy rain city street",
+          "flooded sidewalk"
+        ],
+        "emphasis": [
+          "heavy rain and coastal flooding"
+        ],
+        "fact_ids": [
+          "F5"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "Thursday\u2019s forecast included possible gusts up to sixty-five miles an hour later in the day, nearly twice the city\u2019s thirty-four-mile-an-hour balloon gust limit. But that limit governs the balloons, not the parade date.",
+        "text": "",
+        "kicker": "Wind risk",
+        "value": "65 MPH",
+        "value_cue": "sixty-five miles an hour",
+        "label": "Possible later Thursday gusts; balloon gust limit: 34 mph",
+        "source": "NYC Emergency Management",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "wind blowing trees city",
+          "parade balloon ropes"
+        ],
+        "emphasis": [
+          "the balloons, not the parade date"
+        ],
+        "fact_ids": [
+          "F6",
+          "F7"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "In nineteen seventy-one, high winds kept the giant balloons on the ground, but the parade went ahead.",
+        "text": "1971: NO BALLOONS, PARADE CONTINUED",
+        "kicker": "The distinction",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Associated Press",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "vintage parade footage",
+          "parade balloon handlers"
+        ],
+        "emphasis": [
+          "the parade went ahead"
+        ],
+        "fact_ids": [
+          "F9"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "The Associated Press reports this is the first weather postponement of the parade itself, not its first weather disruption.",
+        "text": "FIRST WEATHER POSTPONEMENT",
+        "kicker": "What\u2019s different",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Associated Press",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "calendar date change",
+          "parade crowd city"
+        ],
+        "emphasis": [
+          "the parade itself"
+        ],
+        "fact_ids": [
+          "F8",
+          "F9"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "So check the latest Saturday listings for the live parade. The lineup is still being worked out, and whether the balloons will fly isn\u2019t confirmed. Will you watch the Thursday encore or wait for Saturday?",
+        "text": "ENCORE THURSDAY OR LIVE SATURDAY?",
+        "kicker": "What to watch",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "NBCUniversal; Associated Press",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "family watching television",
+          "parade balloon handlers"
+        ],
+        "emphasis": [
+          "wait for Saturday"
+        ],
+        "fact_ids": [
+          "F18",
+          "F19",
+          "F20"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "clarity": 8,
+      "emotional_arc": 7,
+      "value": 7,
+      "novelty": 8,
+      "factuality": 9,
+      "pacing": 6,
+      "cta": 5
+    },
+    "issues": [
+      {
+        "id": "n1",
+        "beat": 2,
+        "criterion": "pacing",
+        "severity": "major",
+        "problem": "The route mileage interrupts the schedule reveal. Viewers need to know what they'll see on Thursday before they need the route.",
+        "fix": "Move the viewing information into beat 2: \u201cIn New York City, the parade is off Thursday, but NBC will still show last year\u2019s parade that morning. The live parade is scheduled for Saturday, November 28, on NBC and Peacock.\u201d Put the Manhattan route on the map instead of reading it aloud."
+      },
+      {
+        "id": "n2",
+        "beat": 6,
+        "criterion": "emotional_arc",
+        "severity": "major",
+        "problem": "The wind comparison is strong, but the script leaves viewers to connect the balloon rule to the broader safety decision. Say the distinction aloud and use it to tee up 1971.",
+        "fix": "\u201cThursday\u2019s gusts could reach 65 miles an hour later in the day\u2014nearly twice the city\u2019s limit for flying the giant balloons. But that limit doesn\u2019t decide whether the parade goes ahead. Macy\u2019s was also preparing for heavy rain and coastal flooding.\u201d Then cut straight to 1971."
+      },
+      {
+        "id": "n3",
+        "beat": 9,
+        "criterion": "cta",
+        "severity": "minor",
+        "problem": "Encore or live is a closed poll; it doesn't invite viewers to tell a story about what the change means for them.",
+        "fix": "Keep the listings advice and the balloon caveat, then ask: \u201cWhat did you have to rearrange to catch the parade live on Saturday?\u201d"
+      },
+      {
+        "id": "n4",
+        "beat": 7,
+        "criterion": "factuality",
+        "severity": "minor",
+        "problem": "The vintage-footage query has no label, so generic archival footage could be mistaken for footage of the 1971 parade.",
+        "fix": "Use the on-screen card \u201c1971: GIANT BALLOONS GROUNDED / PARADE WENT AHEAD.\u201d Label any archival footage \u201cARCHIVE,\u201d and identify it as 1971 only if the date is verified."
+      }
+    ],
+    "rulings": [],
+    "unsupported_claims": [],
+    "strongest_moment": "\u201cIn nineteen seventy-one, high winds kept the giant balloons on the ground, but the parade went ahead.\u201d That one sentence makes the reported first easy to understand without overstating it.",
+    "ship_condition": "Put a freshly verified NBC/Peacock schedule immediately after the hook, including the Saturday start time only if the official listing still confirms it.",
+    "summary": "The script gives viewers a reason to stay beyond the headline: Thursday\u2019s broadcast is a rerun, and the 1971 precedent explains why grounding balloons isn\u2019t the same as postponing the parade. The facts are well scoped, especially the forecast gusts and Saturday\u2019s uncertain balloon status. The main drag is sequencing: give viewers the schedule before the route, then make the broader storm risk the bridge into the historical turn.",
+    "weighted": 7.51,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 7.51,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 7,
+        "clarity": 8,
+        "emotional_arc": 7,
+        "value": 7,
+        "novelty": 8,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 5
+      },
+      "notes": 4
+    }
+  ],
+  "negotiation": {
+    "result": "consensus",
+    "revisions": 0,
+    "arbitration": null,
+    "transcript": []
+  },
+  "sound_plan": {
+    "voice_persona": "warm",
+    "direction": {
+      "character": "Maya Chen, a curious, clear-eyed correspondent speaking to one viewer.",
+      "affect": "Alert and human, with genuine surprise rather than alarm.",
+      "tone": "Warm, credible and conversational; never a generic newsreader.",
+      "pacing": "Around 155 words per minute; brisk on the hook, more measured for listings and weather details.",
+      "emotional_arc": "Start with surprise, settle into practical information, sharpen the historical distinction, then close with useful caution and a friendly question.",
+      "emphasis": "Stress the changed day and the distinction between balloons and the parade; let numbers register without punching every one.",
+      "breath_and_pauses": "Breathe after the hook and between dense facts. Leave a brief beat before the historical turn and land the final question lightly."
+    },
+    "delivery": {
+      "0": {
+        "emotion": "Alert surprise",
+        "pace": "brisk",
+        "stress": [
+          "Thursday",
+          "Saturday"
+        ],
+        "note": "Let the change land, then make the sign-on personal."
+      },
+      "1": {
+        "emotion": "Grounded clarity",
+        "pace": "conversational",
+        "stress": [
+          "Manhattan"
+        ],
+        "note": "Picture the route for the viewer."
+      },
+      "2": {
+        "emotion": "Practical reassurance",
+        "pace": "measured",
+        "stress": [
+          "encore",
+          "Saturday"
+        ],
+        "note": "Make the two viewing options easy to distinguish."
+      },
+      "3": {
+        "emotion": "Human concern",
+        "pace": "conversational",
+        "stress": [
+          "volunteers",
+          "daughter"
+        ],
+        "note": "Warm slightly when you reach the family."
+      },
+      "4": {
+        "emotion": "Serious concern",
+        "pace": "measured",
+        "stress": [
+          "safety",
+          "flooding"
+        ],
+        "note": "Keep the weather risks sober, not dramatic."
+      },
+      "5": {
+        "emotion": "Careful clarification",
+        "pace": "measured",
+        "stress": [
+          "balloons",
+          "date"
+        ],
+        "note": "Slow slightly for the numbers; pivot clearly at 'But'."
+      },
+      "6": {
+        "emotion": "Curious perspective",
+        "pace": "conversational",
+        "stress": [
+          "ground",
+          "ahead"
+        ],
+        "note": "Give the contrast a small, knowing lift."
+      },
+      "7": {
+        "emotion": "Clear-eyed certainty",
+        "pace": "measured",
+        "stress": [
+          "postponement",
+          "disruption"
+        ],
+        "note": "Draw the distinction without overstating the first."
+      },
+      "8": {
+        "emotion": "Warm caution",
+        "pace": "conversational",
+        "stress": [
+          "listings",
+          "confirmed"
+        ],
+        "note": "Keep the uncertainty clear, then invite an answer."
+      }
+    },
+    "music_query": "news tension pulse",
+    "music_gain_db": -21.0,
+    "drop_at_turn": true,
+    "max_pause": 0.6,
+    "sfx": {
+      "whoosh": "soft whoosh",
+      "hit": "low impact",
+      "riser": "subtle riser",
+      "drop": "soft sub"
+    },
+    "by_kind": {
+      "title": "hit",
+      "headline": "whoosh"
+    },
+    "voice_id": "marin",
+    "voice_instructions": "Character: Maya Chen, a curious, clear-eyed correspondent speaking to one viewer.\nAffect: Alert and human, with genuine surprise rather than alarm.\nTone: Warm, credible and conversational; never a generic newsreader.\nPacing: Around 155 words per minute; brisk on the hook, more measured for listings and weather details.\nEmotional arc: Start with surprise, settle into practical information, sharpen the historical distinction, then close with useful caution and a friendly question.\nEmphasis: Stress the changed day and the distinction between balloons and the parade; let numbers register without punching every one.\nBreath and pauses: Breathe after the hook and between dense facts. Leave a brief beat before the historical turn and land the final question lightly.",
+    "host": {
+      "name": "Maya Chen",
+      "role": "News & explainers",
+      "voice_persona": "warm",
+      "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+      "voice_id": "marin",
+      "channel": "Signal & Story",
+      "sign_on": {
+        "placement": "after_hook",
+        "line": "I'm Maya Chen, for Signal and Story."
+      }
+    }
+  },
+  "edit_plan": {
+    "beats": [
+      {
+        "index": 0,
+        "kind": "hook",
+        "shots": [
+          {
+            "query": "parade balloon crowd",
+            "at": ""
+          },
+          {
+            "query": "calendar date",
+            "at": "moved from Thursday to Saturday"
+          },
+          {
+            "query": "parade crowd Manhattan",
+            "at": "I'm Maya Chen"
+          }
+        ],
+        "montage": true,
+        "captions": false,
+        "emphasis": [
+          "moved from Thursday to Saturday"
+        ],
+        "pause_before": 0,
+        "ambience": "parade crowd"
+      },
+      {
+        "index": 1,
+        "kind": "stat",
+        "shots": [
+          {
+            "query": "parade Manhattan street",
+            "at": ""
+          },
+          {
+            "query": "Manhattan streets aerial",
+            "at": "two-and-a-half-mile route"
+          },
+          {
+            "query": "Herald Square Manhattan",
+            "at": "Herald Square"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "two-and-a-half-mile route"
+        ],
+        "pause_before": 0,
+        "ambience": "city traffic"
+      },
+      {
+        "index": 2,
+        "kind": "headline",
+        "shots": [
+          {
+            "query": "television viewing family",
+            "at": ""
+          },
+          {
+            "query": "parade balloon crowd",
+            "at": "an encore of last year\u2019s parade"
+          },
+          {
+            "query": "parade marching band",
+            "at": "For the live event"
+          },
+          {
+            "query": "television remote control",
+            "at": "NBC and Peacock"
+          },
+          {
+            "query": "calendar date",
+            "at": "Saturday, November twenty-eighth"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "an encore of last year\u2019s parade"
+        ],
+        "pause_before": 0,
+        "ambience": ""
+      },
+      {
+        "index": 3,
+        "kind": "stat",
+        "shots": [
+          {
+            "query": "parade volunteers",
+            "at": ""
+          },
+          {
+            "query": "parade participants",
+            "at": "more than eleven thousand"
+          },
+          {
+            "query": "family suitcase hotel",
+            "at": "One visiting family from Florida"
+          },
+          {
+            "query": "hotel room suitcase",
+            "at": "stay an extra night"
+          },
+          {
+            "query": "marching band parade",
+            "at": "see their daughter march"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "stay an extra night"
+        ],
+        "pause_before": 0,
+        "ambience": ""
+      },
+      {
+        "index": 4,
+        "kind": "headline",
+        "shots": [
+          {
+            "query": "parade balloon handlers",
+            "at": ""
+          },
+          {
+            "query": "coastal storm waves",
+            "at": "a coastal storm forecast"
+          },
+          {
+            "query": "rain city street",
+            "at": "heavy rain"
+          },
+          {
+            "query": "coastal flooding street",
+            "at": "coastal flooding"
+          },
+          {
+            "query": "wind blowing trees",
+            "at": "strong winds"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "heavy rain and coastal flooding"
+        ],
+        "pause_before": 0,
+        "ambience": "rain wind"
+      },
+      {
+        "index": 5,
+        "kind": "stat",
+        "shots": [
+          {
+            "query": "wind blowing trees",
+            "at": ""
+          },
+          {
+            "query": "trees strong wind",
+            "at": "sixty-five miles an hour"
+          },
+          {
+            "query": "parade balloon ropes",
+            "at": "nearly twice"
+          },
+          {
+            "query": "parade balloon handlers",
+            "at": "thirty-four-mile-an-hour balloon gust limit"
+          },
+          {
+            "query": "parade balloon crowd",
+            "at": "But that limit governs the balloons"
+          },
+          {
+            "query": "calendar date",
+            "at": "not the parade date"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "sixty-five miles an hour",
+          "the balloons, not the parade date"
+        ],
+        "pause_before": 0,
+        "ambience": "wind gusts"
+      },
+      {
+        "index": 6,
+        "kind": "headline",
+        "shots": [
+          {
+            "query": "vintage parade footage",
+            "at": ""
+          },
+          {
+            "query": "parade balloon handlers",
+            "at": "the giant balloons on the ground"
+          },
+          {
+            "query": "marching band parade",
+            "at": "but the parade went ahead"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "the parade went ahead"
+        ],
+        "pause_before": 0.7,
+        "ambience": ""
+      },
+      {
+        "index": 7,
+        "kind": "headline",
+        "shots": [
+          {
+            "query": "parade crowd Manhattan",
+            "at": ""
+          },
+          {
+            "query": "calendar date",
+            "at": "first weather postponement"
+          },
+          {
+            "query": "parade balloon handlers",
+            "at": "not its first weather disruption"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "the parade itself"
+        ],
+        "pause_before": 0,
+        "ambience": ""
+      },
+      {
+        "index": 8,
+        "kind": "end",
+        "shots": [
+          {
+            "query": "television remote control",
+            "at": ""
+          },
+          {
+            "query": "parade crowd Manhattan",
+            "at": "the live parade"
+          },
+          {
+            "query": "marching band parade",
+            "at": "The lineup is still being worked out"
+          },
+          {
+            "query": "parade balloon handlers",
+            "at": "whether the balloons will fly isn\u2019t confirmed"
+          },
+          {
+            "query": "family watching television",
+            "at": "Will you watch the Thursday encore"
+          },
+          {
+            "query": "parade balloon crowd",
+            "at": "wait for Saturday"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "wait for Saturday"
+        ],
+        "pause_before": 0.8,
+        "ambience": "parade crowd"
+      }
+    ],
+    "thumbnail_prompt": "Vertical 9:16, a giant colorful unbranded parade balloon floating above a bright Manhattan avenue, with rain clouds on one side and a sunlit calendar with two highlighted dates on the other. No people, text, numbers or logos.",
+    "style_note": "Use source-credited headline cards and dated lower-thirds; show the route as a vertical map. Label illustrative and archive footage clearly. Compare 65 mph and 34 mph without implying the balloon limit determines the parade date. Use a 1971 distinction card and separate unconfirmed balloon-flight and lineup labels. Recheck listings before adding a broadcast time."
+  },
+  "story_path": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261126-200700-d336/story.json",
+  "name": "why_macy_s_moved_the_parade_not_",
+  "finished": "2026-11-26T20:13:06",
+  "cost_usd": 0.32206,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.007318,
+    "research": 0.174214,
+    "fact_desk": 0.051666,
+    "treatment": 0.027128,
+    "writing": 0.045291,
+    "script_qa": 0.000327,
+    "sound": 0.006106,
+    "direction": 0.01001,
+    "assemble": 0.0
+  },
+  "ai_calls": 14,
+  "export_errors": [],
+  "errors": []
+}

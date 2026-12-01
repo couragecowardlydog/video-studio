@@ -1,0 +1,11 @@
+{
+ "id": "patch-20261128-155233-5913",
+ "proposal": "evolution/decisions/opposing_signed_metrics.md",
+ "proposal_key": "graphic:opposing_signed_metrics",
+ "status": "failed",
+ "attempts": [],
+ "summary": "I need the existing compare and counter implementations before writing the template and its offline registration test.",
+ "root_cause": "The registry can discover the new template without code changes, but it also runs the Python fallback\u2019s validation. I need to confirm how compare handles negative values and inspect the layout and cue patterns the brief asks to reuse.",
+ "risk": "low",
+ "cost_usd": 0.060352
+}

@@ -1,0 +1,876 @@
+{
+  "run_id": "20261126-105735-3579",
+  "started": "2026-11-26T10:57:36",
+  "status": "rejected_script",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 144,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 8.17,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": false,
+      "value": "Sidy Cissoko\u2019s two-handed dunk over Victor Wembanyama draws attention, but the script argues his defense\u2014shown by a credited block and the way he guards bigger wings and picks up ball handlers\u2014is what to watch as he gets more minutes for Portland.",
+      "threshold": "plain retell + clear hook + resolved ending",
+      "severity": "block",
+      "detail": "The script offers a concrete game example, but its broader claims about Cissoko\u2019s defensive value are attributed to a report rather than supported with detailed evidence."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    }
+  ],
+  "notes": [
+    "showrunner risk: Attribute the defensive assessment to Rip City Project; the headlines alone do not establish an elite ranking or prove causation.",
+    "showrunner risk: Use court diagrams or clearly illustrative stock footage; do not present generic footage as the actual dunk or use unlicensed NBA clips.",
+    "script received one bounded quality repair before the final comprehension check"
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "sidy cissoko",
+    "archetype": "sport",
+    "angle": "Use Sidy Cissoko\u2019s two-handed dunk over Victor Wembanyama to show what a highlight reel leaves out: the defensive work that may matter more to Portland than the play everyone sees.",
+    "audience_value": "Viewers get a reason to watch Cissoko on the next defensive possession, not just on the dunk replay.",
+    "emotion": "surprise",
+    "why_now": "ESPN\u2019s dunk highlight gives fans a fresh reason to look up Cissoko, just after Rip City Project spotlighted his defense.",
+    "headline_ids": [
+      0,
+      1,
+      2
+    ],
+    "suitability": 8,
+    "risks": [
+      "Attribute the defensive assessment to Rip City Project; the headlines alone do not establish an elite ranking or prove causation.",
+      "Use court diagrams or clearly illustrative stock footage; do not present generic footage as the actual dunk or use unlicensed NBA clips."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 0,
+      "title": "Wemby posterized by Sidy Cissoko with massive two-handed jam - ESPN",
+      "source": "ESPN",
+      "date": "Thu, 26 Nov 2026 05:08:08 GMT",
+      "topic": "sidy cissoko"
+    },
+    {
+      "id": 1,
+      "title": "Sidy Cissoko is quietly taking Trail Blazers' defense from good to elite - Rip City Project",
+      "source": "Rip City Project",
+      "date": "Wed, 25 Nov 2026 19:00:01 GMT",
+      "topic": "sidy cissoko"
+    },
+    {
+      "id": 2,
+      "title": "Spurs Trail Blazers Basketball - Corsicana Daily Sun",
+      "source": "Corsicana Daily Sun",
+      "date": "Thu, 26 Nov 2026 04:54:45 GMT",
+      "topic": "sidy cissoko"
+    }
+  ],
+  "host": {
+    "name": "Leo Brooks",
+    "role": "Sport",
+    "voice_persona": "energetic",
+    "character": "an enthusiastic sports correspondent who respects the players and knows the stakes",
+    "voice_id": "verse",
+    "channel": "Signal & Story"
+  },
+  "playbook": {
+    "archetype": "sport",
+    "version": 1,
+    "slot": "champion"
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: sidy cissoko\nAngle: Use Sidy Cissoko\u2019s two-handed dunk over Victor Wembanyama to show what a highlight reel leaves out: the defensive work that may matter more to Portland than the play everyone sees.\nWhy it matters: Viewers get a reason to watch Cissoko on the next defensive possession, not just on the dunk replay.\nRecent coverage:\n- Wemby posterized by Sidy Cissoko with massive two-handed jam - ESPN (ESPN)\n- Sidy Cissoko is quietly taking Trail Blazers' defense from good to elite - Rip City Project (Rip City Project)\n- Spurs Trail Blazers Basketball - Corsicana Daily Sun (Corsicana Daily Sun)\n",
+    "answer": "### Story desk\n## Research note \u2014 Sidy Cissoko\n\n**What happened:** The dunk was in the Portland Trail Blazers\u2013San Antonio Spurs NBA Cup game on **Wednesday, November 25, 2026, at Portland\u2019s Moda Center**. The supplied ESPN headline and circulating game footage describe Cissoko driving for a two-handed dunk with Victor Wembanyama contesting. The official NBA game page confirms the matchup and date, but the text records I could verify don\u2019t identify the dunk\u2019s exact quarter or clock time\u2014or establish whether Wembanyama was Cissoko\u2019s primary defender rather than help defense. Confirm those details against the video before narrating them. ([nba.com](https://www.nba.com/spurs/game/0022600063-spurs-vs-blazers-portland-or-11-25-2026/box-score))\n\n**What the dunk leaves out:** A *Rip City Project* analysis published earlier that day argues Cissoko\u2019s value is his flexible perimeter defense: guarding bigger wings and taking point-of-attack assignments, while contributing without needing a featured offensive role. Treat that as the outlet\u2019s analysis, not an established causal finding. Its \u201c107.9\u201d defensive figure needs a clear definition and independent verification before use. ([ripcityproject.com](https://ripcityproject.com/sidy-cissoko-quietly-taking-trail-blazers-defense-good-elite?utm_source=openai))\n\n**Useful documentary move:** Let the dunk replay finish, then stay with Cissoko through Portland\u2019s next defensive possession. That delivers the proposed contrast\u2014spectacle versus the work Portland values\u2014without pretending the dunk itself proves his defensive impact. **I could not verify from the text play-by-play what he did on that specific next possession**, so describe it only after checking game footage. ([nba.com](https://www.nba.com/spurs/game/0022600063-spurs-vs-blazers-portland-or-11-25-2026/box-score))\n\n### Numbers desk\n## Research note \u2014 Sidy Cissoko  \n*Figures checked through November 25, 2026.*\n\n**Editorial point:** The dunk is the hook; Cissoko\u2019s value is the less visible work between highlights. Give viewers a reason to stay with him on the next defensive possession\u2014but don\u2019t present one short on/off sample as proof that he transformed Portland\u2019s defense.\n\n- **Season role:** As of **November 25, 2026**, Cissoko had played **17 games**, averaging **24.6 minutes** and **7.9 points** per game. That\u2019s roughly half a game on court, with scoring still below 10 points a night. The same stat page lists **0.6 steals** and **0.3 blocks** per game: useful defensive activity to watch for, not huge counting totals. *Source: BlazersArgento, citing NBA.com data as of Nov. 25, 2026.* ([blazersargento.com](https://www.blazersargento.com/en/players/sidy-cissoko))\n\n- **The defense claim\u2014and a data caveat:** *Rip City Project* reported on **November 25, 2026** that Portland scored **107.9** \u201cwhen he is on the court,\u201d versus **116.8** overall, and said the team was conceding **107.9**, which would rank fourth in the league. The article does not specify the sample or calculation behind those on-court figures. A separate season-stat page, also dated **Nov. 25**, lists **107.9 as Cissoko\u2019s individual defensive rating**, ranking him **75th among eligible NBA players**\u2014not fourth. Those are not interchangeable claims; don\u2019t narrate \u201cfourth-best defense\u201d as settled fact. ([ripcityproject.com](https://ripcityproject.com/sidy-cissoko-quietly-taking-trail-blazers-defense-good-elite))\n\n- **Why the defensive possession matters:** The same season page lists Cissoko at **0.6 steals and 0.3 blocks per game**. A useful film beat is to follow the dunk replay with a possession where viewers can judge his positioning, matchup, and contest for themselves. The season averages establish the scale of the box-score production; they don\u2019t by themselves show the full defensive contribution. ([blazersargento.com](https://www.blazersargento.com/en/players/sidy-cissoko))\n\n- **The dunk\u2019s scale:** The postgame highlight circulated on **November 26**, after Portland\u2019s **November 25** game against San Antonio. One clean comparison for viewers: Wembanyama is listed at **7\u20324\u2033** in NBA coverage; Cissoko is listed at **6\u20326\u2033** on the season-stat page\u2014a **10-inch listed height difference**. ([reddit.com](https://www.reddit.com/r/nba/comments/1y5slpa/highlight_france_on_france_violence_as_sidy/?utm_source=openai))\n\n**Unknown / verify before scripting:** I could not confirm an official play-by-play entry for the dunk or independently validate the article\u2019s \u201cfourth-best\u201d on-court defense comparison. Treat that ranking as *Rip City Project\u2019s claim*, not a verified league standing.\n\n### People desk\n## Research note \u2014 Sidy Cissoko: the dunk, then the defense\n\n**What\u2019s documented.** The supplied ESPN headline identifies the two-handed dunk over Victor Wembanyama. The game record for **November 25, 2026** independently logs a Cissoko driving dunk, but the play-by-play I could verify does **not** identify who was defending him. In that game, Cissoko also recorded **two steals and a block in 23 minutes**\u2014alongside a **\u221214 plus/minus**. Those numbers show defensive activity, not proof that he improved Portland\u2019s defense overall. ([cbssports.com](https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261125_SA@POR/))\n\n**Who\u2019s affected, concretely.** Cissoko\u2019s role matters to Portland because the team uses him as a wing defender; Rip City Project argues his minutes have helped the Blazers defend, citing a **107.9 points-per-100-possessions** figure with him on court. That is the outlet\u2019s analysis, not proof that Cissoko alone caused the result. The same article says his opportunity grew after Shaedon Sharpe\u2019s knee injury. ([ripcityproject.com](https://ripcityproject.com/sidy-cissoko-quietly-taking-trail-blazers-defense-good-elite))\n\n**Named coach\u2019s perspective.** After Portland\u2019s November 23 win over Philadelphia, coach **Micah Nori** said the Blazers put \u201cour good defenders on their main guys, and that really slowed them down.\u201d He also acknowledged Philadelphia missed open looks\u2014an important caveat against crediting defense for every opponent miss. ([talkbasket.net](https://www.talkbasket.net/229863-micah-nori-explains-how-trail-blazers-exposed-76ers-defense))\n\n**Viewer payoff.** After the replay, watch one live defensive possession: track Cissoko\u2019s matchup through the screen, then see whether he stays with the ball or helps and recovers. That\u2019s a concrete viewing tip, not a claim of measurable impact on viewers\u2019 money, health, or safety; I found no documented effect in those areas. **Unknown:** the sources reviewed do not establish that the dunk itself changed the game, or that Cissoko alone made Portland\u2019s defense better.\n\n### Counter desk\n## Research note: Sidy Cissoko \u2014 the dunk is the door, not the argument\n\n**Best counter-angle:** Treat the two-handed dunk as a hook, not proof that Cissoko is already a defensive difference-maker. The more interesting question for viewers is whether he can keep creating disruption after the replay ends.\n\n- **What the box score supports:** In Portland\u2019s November 25 game against San Antonio, Cissoko recorded **11 points, one steal and one block in 18:09**. Play-by-play also logs a Cissoko steal and a block on a drive by Julian Champagnie. Those are concrete defensive moments to point viewers toward; they don\u2019t, by themselves, establish elite defense. ([nba.com](https://www.nba.com/spurs/game/0022600063-spurs-vs-blazers-portland-or-11-25-2026/box-score))\n\n- **The \u201celite\u201d claim needs a caveat:** Rip City Project says Portland allowed 107.9 points per 100 possessions with Cissoko on the floor and describes that as a top-tier rate. But a separate on/off tracker, through **November 23** and 17 games, shows Portland allowing **111.4 per 100 with him on, 113.4 off**\u2014a modest difference, with a wide uncertainty range. The tracker also shows the team\u2019s overall on/off net swing was negative. These figures use different snapshots and may not be directly comparable; neither proves Cissoko caused Portland\u2019s defensive results. ([ripcityproject.com](https://ripcityproject.com/sidy-cissoko-quietly-taking-trail-blazers-defense-good-elite))\n\n- **Expert disagreement, in miniature:** Blazer\u2019s Edge credits Cissoko\u2019s size and defense as reasons he fits a starting lineup. That supports the case for his role, but it\u2019s analysis\u2014not independent evidence that he has transformed the team defense. ([blazersedge.com](https://www.blazersedge.com/trail-blazers-analysis/118400/portland-trail-blazers-sidy-cissoko-starter-stats-jrue-holiday-scoot-henderson))\n\n- **Uncertainty worth keeping on screen:** The available play-by-play confirms Cissoko\u2019s driving dunk, but doesn\u2019t identify Wembanyama as the defender on that scoring entry. To call it a dunk *over* Wembanyama, verify the video itself; the play log alone can\u2019t settle that framing. ([cbssports.com](https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261125_SA@POR/))\n\n**Non-obvious link / next-possession prompt:** Cissoko\u2019s case may turn on what he does between the headline plays: can a low-usage wing create steals and blocks without giving up easy chances elsewhere? On the next defensive possession, watch his assignment, where he positions himself when the ball moves, and whether he finishes the stop\u2014not just whether he makes a spectacular play.\n\n**Suggested narration:** *\u201cThe dunk is the clip. The test is the next possession: can Cissoko disrupt the play, then help Portland finish the stop?\u201d*",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "## Research note \u2014 Sidy Cissoko\n\n**What happened:** The dunk was in the Portland Trail Blazers\u2013San Antonio Spurs NBA Cup game on **Wednesday, November 25, 2026, at Portland\u2019s Moda Center**. The supplied ESPN headline and circulating game footage describe Cissoko driving for a two-handed dunk with Victor Wembanyama contesting. The official NBA game page confirms the matchup and date, but the text records I could verify don\u2019t identify the dunk\u2019s exact quarter or clock time\u2014or establish whether Wembanyama was Cissoko\u2019s primary defender rather than help defense. Confirm those details against the video before narrating them. ([nba.com](https://www.nba.com/spurs/game/0022600063-spurs-vs-blazers-portland-or-11-25-2026/box-score))\n\n**What the dunk leaves out:** A *Rip City Project* analysis published earlier that day argues Cissoko\u2019s value is his flexible perimeter defense: guarding bigger wings and taking point-of-attack assignments, while contributing without needing a featured offensive role. Treat that as the outlet\u2019s analysis, not an established causal finding. Its \u201c107.9\u201d defensive figure needs a clear definition and independent verification before use. ([ripcityproject.com](https://ripcityproject.com/sidy-cissoko-quietly-taking-trail-blazers-defense-good-elite?utm_source=openai))\n\n**Useful documentary move:** Let the dunk replay finish, then stay with Cissoko through Portland\u2019s next defensive possession. That delivers the proposed contrast\u2014spectacle versus the work Portland values\u2014without pretending the dunk itself proves his defensive impact. **I could not verify from the text play-by-play what he did on that specific next possession**, so describe it only after checking game footage. ([nba.com](https://www.nba.com/spurs/game/0022600063-spurs-vs-blazers-portland-or-11-25-2026/box-score))",
+        "sources": [
+          {
+            "title": "San Antonio Spurs vs Portland Trail Blazers Nov 25, 2026 Game Details",
+            "url": "https://www.nba.com/spurs/game/0022600063-spurs-vs-blazers-portland-or-11-25-2026/box-score"
+          },
+          {
+            "title": "Sidy Cissoko is quietly taking Trail Blazers' defense from good to elite",
+            "url": "https://ripcityproject.com/sidy-cissoko-quietly-taking-trail-blazers-defense-good-elite"
+          }
+        ]
+      },
+      {
+        "desk": "numbers",
+        "answer": "## Research note \u2014 Sidy Cissoko  \n*Figures checked through November 25, 2026.*\n\n**Editorial point:** The dunk is the hook; Cissoko\u2019s value is the less visible work between highlights. Give viewers a reason to stay with him on the next defensive possession\u2014but don\u2019t present one short on/off sample as proof that he transformed Portland\u2019s defense.\n\n- **Season role:** As of **November 25, 2026**, Cissoko had played **17 games**, averaging **24.6 minutes** and **7.9 points** per game. That\u2019s roughly half a game on court, with scoring still below 10 points a night. The same stat page lists **0.6 steals** and **0.3 blocks** per game: useful defensive activity to watch for, not huge counting totals. *Source: BlazersArgento, citing NBA.com data as of Nov. 25, 2026.* ([blazersargento.com](https://www.blazersargento.com/en/players/sidy-cissoko))\n\n- **The defense claim\u2014and a data caveat:** *Rip City Project* reported on **November 25, 2026** that Portland scored **107.9** \u201cwhen he is on the court,\u201d versus **116.8** overall, and said the team was conceding **107.9**, which would rank fourth in the league. The article does not specify the sample or calculation behind those on-court figures. A separate season-stat page, also dated **Nov. 25**, lists **107.9 as Cissoko\u2019s individual defensive rating**, ranking him **75th among eligible NBA players**\u2014not fourth. Those are not interchangeable claims; don\u2019t narrate \u201cfourth-best defense\u201d as settled fact. ([ripcityproject.com](https://ripcityproject.com/sidy-cissoko-quietly-taking-trail-blazers-defense-good-elite))\n\n- **Why the defensive possession matters:** The same season page lists Cissoko at **0.6 steals and 0.3 blocks per game**. A useful film beat is to follow the dunk replay with a possession where viewers can judge his positioning, matchup, and contest for themselves. The season averages establish the scale of the box-score production; they don\u2019t by themselves show the full defensive contribution. ([blazersargento.com](https://www.blazersargento.com/en/players/sidy-cissoko))\n\n- **The dunk\u2019s scale:** The postgame highlight circulated on **November 26**, after Portland\u2019s **November 25** game against San Antonio. One clean comparison for viewers: Wembanyama is listed at **7\u20324\u2033** in NBA coverage; Cissoko is listed at **6\u20326\u2033** on the season-stat page\u2014a **10-inch listed height difference**. ([reddit.com](https://www.reddit.com/r/nba/comments/1y5slpa/highlight_france_on_france_violence_as_sidy/?utm_source=openai))\n\n**Unknown / verify before scripting:** I could not confirm an official play-by-play entry for the dunk or independently validate the article\u2019s \u201cfourth-best\u201d on-court defense comparison. Treat that ranking as *Rip City Project\u2019s claim*, not a verified league standing.",
+        "sources": [
+          {
+            "title": "Sidy Cissoko: Portland Trail Blazers stats \u00b7 BlazersArgento",
+            "url": "https://www.blazersargento.com/en/players/sidy-cissoko"
+          },
+          {
+            "title": "Sidy Cissoko is quietly taking Trail Blazers' defense from good to elite",
+            "url": "https://ripcityproject.com/sidy-cissoko-quietly-taking-trail-blazers-defense-good-elite"
+          },
+          {
+            "title": "[Highlight] France on France violence as Sidy Cissoko drives it in and dunks it on Wemby",
+            "url": "https://www.reddit.com/r/nba/comments/1y5slpa/highlight_france_on_france_violence_as_sidy/"
+          }
+        ]
+      },
+      {
+        "desk": "people",
+        "answer": "## Research note \u2014 Sidy Cissoko: the dunk, then the defense\n\n**What\u2019s documented.** The supplied ESPN headline identifies the two-handed dunk over Victor Wembanyama. The game record for **November 25, 2026** independently logs a Cissoko driving dunk, but the play-by-play I could verify does **not** identify who was defending him. In that game, Cissoko also recorded **two steals and a block in 23 minutes**\u2014alongside a **\u221214 plus/minus**. Those numbers show defensive activity, not proof that he improved Portland\u2019s defense overall. ([cbssports.com](https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261125_SA@POR/))\n\n**Who\u2019s affected, concretely.** Cissoko\u2019s role matters to Portland because the team uses him as a wing defender; Rip City Project argues his minutes have helped the Blazers defend, citing a **107.9 points-per-100-possessions** figure with him on court. That is the outlet\u2019s analysis, not proof that Cissoko alone caused the result. The same article says his opportunity grew after Shaedon Sharpe\u2019s knee injury. ([ripcityproject.com](https://ripcityproject.com/sidy-cissoko-quietly-taking-trail-blazers-defense-good-elite))\n\n**Named coach\u2019s perspective.** After Portland\u2019s November 23 win over Philadelphia, coach **Micah Nori** said the Blazers put \u201cour good defenders on their main guys, and that really slowed them down.\u201d He also acknowledged Philadelphia missed open looks\u2014an important caveat against crediting defense for every opponent miss. ([talkbasket.net](https://www.talkbasket.net/229863-micah-nori-explains-how-trail-blazers-exposed-76ers-defense))\n\n**Viewer payoff.** After the replay, watch one live defensive possession: track Cissoko\u2019s matchup through the screen, then see whether he stays with the ball or helps and recovers. That\u2019s a concrete viewing tip, not a claim of measurable impact on viewers\u2019 money, health, or safety; I found no documented effect in those areas. **Unknown:** the sources reviewed do not establish that the dunk itself changed the game, or that Cissoko alone made Portland\u2019s defense better.",
+        "sources": [
+          {
+            "title": "San Antonio Spurs vs. Portland Trail Blazers Live Score and Stats - November 25, 2026 Gametracker - CBS Sports",
+            "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261125_SA@POR/"
+          },
+          {
+            "title": "Sidy Cissoko is quietly taking Trail Blazers' defense from good to elite",
+            "url": "https://ripcityproject.com/sidy-cissoko-quietly-taking-trail-blazers-defense-good-elite"
+          },
+          {
+            "title": "Micah Nori explains how Trail Blazers exposed 76ers\u2019 defense - TalkBasket.net",
+            "url": "https://www.talkbasket.net/229863-micah-nori-explains-how-trail-blazers-exposed-76ers-defense"
+          }
+        ]
+      },
+      {
+        "desk": "counter",
+        "answer": "## Research note: Sidy Cissoko \u2014 the dunk is the door, not the argument\n\n**Best counter-angle:** Treat the two-handed dunk as a hook, not proof that Cissoko is already a defensive difference-maker. The more interesting question for viewers is whether he can keep creating disruption after the replay ends.\n\n- **What the box score supports:** In Portland\u2019s November 25 game against San Antonio, Cissoko recorded **11 points, one steal and one block in 18:09**. Play-by-play also logs a Cissoko steal and a block on a drive by Julian Champagnie. Those are concrete defensive moments to point viewers toward; they don\u2019t, by themselves, establish elite defense. ([nba.com](https://www.nba.com/spurs/game/0022600063-spurs-vs-blazers-portland-or-11-25-2026/box-score))\n\n- **The \u201celite\u201d claim needs a caveat:** Rip City Project says Portland allowed 107.9 points per 100 possessions with Cissoko on the floor and describes that as a top-tier rate. But a separate on/off tracker, through **November 23** and 17 games, shows Portland allowing **111.4 per 100 with him on, 113.4 off**\u2014a modest difference, with a wide uncertainty range. The tracker also shows the team\u2019s overall on/off net swing was negative. These figures use different snapshots and may not be directly comparable; neither proves Cissoko caused Portland\u2019s defensive results. ([ripcityproject.com](https://ripcityproject.com/sidy-cissoko-quietly-taking-trail-blazers-defense-good-elite))\n\n- **Expert disagreement, in miniature:** Blazer\u2019s Edge credits Cissoko\u2019s size and defense as reasons he fits a starting lineup. That supports the case for his role, but it\u2019s analysis\u2014not independent evidence that he has transformed the team defense. ([blazersedge.com](https://www.blazersedge.com/trail-blazers-analysis/118400/portland-trail-blazers-sidy-cissoko-starter-stats-jrue-holiday-scoot-henderson))\n\n- **Uncertainty worth keeping on screen:** The available play-by-play confirms Cissoko\u2019s driving dunk, but doesn\u2019t identify Wembanyama as the defender on that scoring entry. To call it a dunk *over* Wembanyama, verify the video itself; the play log alone can\u2019t settle that framing. ([cbssports.com](https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261125_SA@POR/))\n\n**Non-obvious link / next-possession prompt:** Cissoko\u2019s case may turn on what he does between the headline plays: can a low-usage wing create steals and blocks without giving up easy chances elsewhere? On the next defensive possession, watch his assignment, where he positions himself when the ball moves, and whether he finishes the stop\u2014not just whether he makes a spectacular play.\n\n**Suggested narration:** *\u201cThe dunk is the clip. The test is the next possession: can Cissoko disrupt the play, then help Portland finish the stop?\u201d*",
+        "sources": [
+          {
+            "title": "San Antonio Spurs vs Portland Trail Blazers Nov 25, 2026 Game Details",
+            "url": "https://www.nba.com/spurs/game/0022600063-spurs-vs-blazers-portland-or-11-25-2026/box-score"
+          },
+          {
+            "title": "Sidy Cissoko is quietly taking Trail Blazers' defense from good to elite",
+            "url": "https://ripcityproject.com/sidy-cissoko-quietly-taking-trail-blazers-defense-good-elite"
+          },
+          {
+            "title": "The Curious Case of Sidy Cissoko at Shooting Guard | Blazer's Edge",
+            "url": "https://www.blazersedge.com/trail-blazers-analysis/118400/portland-trail-blazers-sidy-cissoko-starter-stats-jrue-holiday-scoot-henderson"
+          },
+          {
+            "title": "San Antonio Spurs vs. Portland Trail Blazers Live Score and Stats - November 25, 2026 Gametracker - CBS Sports",
+            "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261125_SA@POR/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "San Antonio Spurs vs Portland Trail Blazers Nov 25, 2026 Game Details",
+        "url": "https://www.nba.com/spurs/game/0022600063-spurs-vs-blazers-portland-or-11-25-2026/box-score"
+      },
+      {
+        "title": "Sidy Cissoko is quietly taking Trail Blazers' defense from good to elite",
+        "url": "https://ripcityproject.com/sidy-cissoko-quietly-taking-trail-blazers-defense-good-elite"
+      },
+      {
+        "title": "Sidy Cissoko: Portland Trail Blazers stats \u00b7 BlazersArgento",
+        "url": "https://www.blazersargento.com/en/players/sidy-cissoko"
+      },
+      {
+        "title": "[Highlight] France on France violence as Sidy Cissoko drives it in and dunks it on Wemby",
+        "url": "https://www.reddit.com/r/nba/comments/1y5slpa/highlight_france_on_france_violence_as_sidy/"
+      },
+      {
+        "title": "San Antonio Spurs vs. Portland Trail Blazers Live Score and Stats - November 25, 2026 Gametracker - CBS Sports",
+        "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261125_SA@POR/"
+      },
+      {
+        "title": "Micah Nori explains how Trail Blazers exposed 76ers\u2019 defense - TalkBasket.net",
+        "url": "https://www.talkbasket.net/229863-micah-nori-explains-how-trail-blazers-exposed-76ers-defense"
+      },
+      {
+        "title": "The Curious Case of Sidy Cissoko at Shooting Guard | Blazer's Edge",
+        "url": "https://www.blazersedge.com/trail-blazers-analysis/118400/portland-trail-blazers-sidy-cissoko-starter-stats-jrue-holiday-scoot-henderson"
+      }
+    ],
+    "searches": [
+      "Sidy Cissoko dunk Victor Wembanyama ESPN Trail Blazers Spurs date",
+      "site:nba.com Sidy Cissoko Wembanyama dunk Trail Blazers Spurs",
+      "Sidy Cissoko defense Trail Blazers defense good to elite Rip City Project",
+      "Spurs Trail Blazers basketball Sidy Cissoko Corsicana Daily Sun",
+      "site:espn.com/nba/recap Spurs Trail Blazers November 25 2026 Sidy Cissoko Wembanyama",
+      "site:nba.com/game/sas-vs-por-0022600063 Cissoko Wembanyama dunk highlights",
+      "Sidy Cissoko dunk over Wembanyama November 25 2026 Portland",
+      "\"Wemby posterized by Sidy Cissoko\" ESPN",
+      "\"Cissoko\" \"Wembanyama\" \"two-handed\" dunk April 28 2026",
+      "site:nba.com/game \"Apr 28, 2026\" \"Trail Blazers\" \"Spurs\" Cissoko dunk",
+      "site:statsdmz.nba.com/pdfs/20260428 PORSAS",
+      "site:espn.com/video/clip Sidy Cissoko Victor Wembanyama April 28 2026 dunk",
+      "\"Sidy Cissoko\" \"Wemby\" \"Apr 28, 2026\" dunk ESPN",
+      "\"posterized\" \"Sidy Cissoko\" Wembanyama April 2026 ESPN",
+      "\"Sidy Cissoko\" dunk Wembanyama April 2026 Rip City Project defense",
+      "\"Wemby posterized by Sidy Cissoko with massive two-handed jam\"",
+      "\"Sidy Cissoko\" \"Nov 25, 2026\" dunk Wembanyama",
+      "site:espn.com/video/clip \"Wemby posterized\" Sidy Cissoko",
+      "site:statsdmz.nba.com/pdfs/20261125 Spurs Portland game book",
+      "20261125_PORSAS_book.pdf NBA official play-by-play",
+      "20261125 PORSAS pdf Spurs Trail Blazers box score NBA Nov 25 2026",
+      "NBA.com Spurs Trail Blazers November 25 2026 final 2026 Cissoko dunk Wembanyama",
+      "site:espn.com/nba/recap/_/gameId Spurs Trail Blazers Nov 25 2026",
+      "\"Wemby posterized\" \"Sidy Cissoko\" ESPN",
+      "\"Cissoko\" \"over Wemby\" \"Nov 25\" dunk",
+      "Sidy Cissoko two-handed dunk Wembanyama November 25 Portland defense clip",
+      "Sidy Cissoko poster dunk Wembanyama ESPN November 26 2026",
+      "NBAclips Sidy Cissoko dunk Wembanyama Nov 25 2026",
+      "\"France on France\" Cissoko Wembanyama dunk video Nov 25 2026",
+      "\"Sidy Cissoko\" \"Victor Wembanyama\" \"November 25, 2026\" poster",
+      "\"Sidy Cissoko\" \"dunks it on Wemby\"",
+      "Sidy Cissoko two handed dunk Victor Wembanyama date ESPN",
+      "Sidy Cissoko Portland defense good to elite defensive stats Rip City Project",
+      "Sidy Cissoko 2025-26 stats Portland Trail Blazers defense",
+      "Spurs Trail Blazers basketball Sidy Cissoko Corsicana Daily Sun",
+      "\"Wemby posterized by Sidy Cissoko\" ESPN",
+      "\"Cissoko\" \"Wembanyama\" November 25 2026 dunk",
+      "site:espn.com/video Sidy Cissoko Wembanyama dunk",
+      "site:nba.com Sidy Cissoko Wembanyama dunk Portland Spurs November 2026",
+      "Sidy Cissoko Wemby poster dunk November 25 2026 Trail Blazers Spurs highlights",
+      "\"Wemby posterized\" Sidy Cissoko",
+      "\"Sidy Cissoko\" \"two-handed\" Wembanyama November 2026",
+      "site:espn.com/nba/recap Spurs Trail Blazers November 25 2026 Cissoko",
+      "site:statsdmz.nba.com/pdfs/20261125 PORSAS 20261125 NBA box score",
+      "November 25 2026 Spurs Trail Blazers 2026 Cissoko box score official NBA",
+      "Rip City Project Cissoko defense 107.9 116.8 date published",
+      "Cissoko defensive rating on court 107.9 Portland 2026",
+      "site: corsicanadailysun.com Spurs Trail Blazers Basketball November 25 2026 Cissoko",
+      "\"Spurs Trail Blazers Basketball\" \"Cissoko\" \"Corsicana\"",
+      "Portland Spurs November 25 2026 Cissoko dunk recap AP",
+      "Sidy Cissoko dunk over Victor Wembanyama ESPN two handed dunk defense Trail Blazers",
+      "Sidy Cissoko quietly taking Trail Blazers defense from good to elite Rip City Project",
+      "Spurs Trail Blazers Basketball Corsicana Daily Sun Sidy Cissoko",
+      "Sidy Cissoko defensive quote coach Trail Blazers defense interview",
+      "site:espn.com/nba Sidy Cissoko Wembanyama dunk November 2026",
+      "Sidy Cissoko Wembanyama dunk Nov 25 2026 Blazers Spurs recap",
+      "Micah Nori Sidy Cissoko defense quote 2026 Trail Blazers",
+      "Sidy Cissoko defensive stats 2026 NBA official Portland Blazers November",
+      "\"Wemby posterized by Sidy Cissoko\" ESPN",
+      "site:nba.com/game \"Sidy Cissoko\" \"Wembanyama\" \"Nov 25\" 2026",
+      "Portland Trail Blazers Spurs November 25 2026 recap Cissoko dunk Wembanyama quote",
+      "\"Sidy Cissoko is quietly taking\" defense good elite stats",
+      "\"Sidy Cissoko\" \"posterized\" Wemby dunk ESPN",
+      "Sidy Cissoko dunk Wembanyama two-handed April 2026 Portland San Antonio playoff",
+      "\"Sidy Cissoko\" \"Wembanyama\" \"two-handed\" dunk",
+      "site:espn.com/video/clip Sidy Cissoko Wembanyama dunk",
+      "Portland Spurs Nov 25 2026 Cissoko dunk Wembanyama Associated Press recap",
+      "Portland beats San Antonio November 25 2026 Sidy Cissoko Wembanyama dunk score recap",
+      "Sidy Cissoko dunk on Victor Wembanyama November 25 2026 ESPN video",
+      "Micah Nori quote defense Cissoko November 2026 Portland Spurs",
+      "site:espn.com/video/clip \"Wemby posterized\" \"Sidy Cissoko\"",
+      "site:espn.com/nba/story \"Sidy Cissoko\" \"Wembanyama\" dunk",
+      "site:nba.com/watch \"Sidy Cissoko\" \"Wembanyama\" dunk",
+      "Sidy Cissoko Wembanyama poster dunk November 25 Portland highlights clip",
+      "Micah Nori \"Sidy\" Cissoko defense \"November\" 2026 quote Portland",
+      "\"That's Micah, right there\" Sidy Cissoko Jason Quick Nov 2026",
+      "Portland coach Micah Nori Cissoko defensive quote defense Nov 2026 Athletic",
+      "Sidy Cissoko quote defense Portland interview coach Tiago Splitter",
+      "\"Victor Wembanyama turnover\" \"Sidy Cissoko steals\" Nov 25 2026",
+      "\"Wembanyama\" \"Cissoko\" \"steals\" \"November 25, 2026\" Portland game",
+      "Sidy Cissoko Wemby dunk Nov 25 2026 highlight clip Trail Blazers Spurs exact dunk stats",
+      "Sidy Cissoko Wembanyama two handed dunk ESPN Trail Blazers defense elite Rip City Project",
+      "Sidy Cissoko defense Portland Trail Blazers defensive rating on off 2025 2026",
+      "Sidy Cissoko stats defense scouting Trail Blazers Spurs game Wembanyama dunk",
+      "Portland Trail Blazers Sidy Cissoko defense expert analysis 2026",
+      "Sidy Cissoko dunk Wembanyama November 25 2026 Portland Spurs game recap",
+      "site:espn.com Sidy Cissoko Wembanyama dunk Nov 25 2026",
+      "Spurs Trail Blazers Basketball Corsicana Daily Sun November 25 2026 Cissoko",
+      "Portland Trail Blazers Spurs November 25 2026 box score Sidy Cissoko defense",
+      "\"Wemby posterized by Sidy Cissoko\"",
+      "\"Cissoko\" \"Wembanyama\" \"two-handed\" dunk November 25 2026",
+      "\"Sidy Cissoko\" \"defensive rating\" \"107.9\" 2026 Portland",
+      "NBA official Portland Spurs Nov 25 2026 recap Cissoko Wembanyama game"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "Portland hosted San Antonio at Moda Center on November 25, 2026.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "NBA",
+          "url": "https://www.nba.com/spurs/game/0022600063-spurs-vs-blazers-portland-or-11-25-2026/box-score",
+          "date": "November 25, 2026",
+          "confidence": "confirmed",
+          "id": "F1"
+        },
+        {
+          "claim": "The game play-by-play records a driving dunk by Sidy Cissoko.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/nba/gametracker/boxscore/NBA_20261125_SA@POR/",
+          "date": "November 25, 2026",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "The supplied ESPN headline describes Cissoko's play as a two-handed dunk over Victor Wembanyama.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "ESPN",
+          "url": "",
+          "date": "",
+          "confidence": "reported",
+          "id": "F3"
+        },
+        {
+          "claim": "The NBA play-by-play credits Cissoko with blocking a drive by Julian Champagnie in the same game.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "NBA",
+          "url": "https://www.nba.com/spurs/game/0022600063-spurs-vs-blazers-portland-or-11-25-2026/box-score",
+          "date": "November 25, 2026",
+          "confidence": "confirmed",
+          "id": "F4"
+        },
+        {
+          "claim": "Rip City Project identified guarding bigger wings as part of Cissoko's defensive value to Portland.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "Rip City Project",
+          "url": "https://ripcityproject.com/sidy-cissoko-quietly-taking-trail-blazers-defense-good-elite",
+          "date": "November 25, 2026",
+          "confidence": "reported",
+          "id": "F5"
+        },
+        {
+          "claim": "Rip City Project highlighted Cissoko's work defending the ball handler at the start of possessions.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Rip City Project",
+          "url": "https://ripcityproject.com/sidy-cissoko-quietly-taking-trail-blazers-defense-good-elite",
+          "date": "November 25, 2026",
+          "confidence": "reported",
+          "id": "F6"
+        },
+        {
+          "claim": "Rip City Project reported that Cissoko got more opportunity after Shaedon Sharpe's knee injury.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "Rip City Project",
+          "url": "https://ripcityproject.com/sidy-cissoko-quietly-taking-trail-blazers-defense-good-elite",
+          "date": "November 25, 2026",
+          "confidence": "reported",
+          "id": "F7"
+        },
+        {
+          "claim": "BlazersArgento listed Cissoko at 24.6 minutes per game through November 25, 2026.",
+          "figure": "24.6 minutes per game",
+          "comparison": "About half a regulation game",
+          "kind": "number",
+          "source": "BlazersArgento",
+          "url": "https://www.blazersargento.com/en/players/sidy-cissoko",
+          "date": "November 25, 2026",
+          "confidence": "reported",
+          "id": "F8"
+        },
+        {
+          "claim": "BlazersArgento listed Cissoko at 7.9 points per game through November 25, 2026.",
+          "figure": "7.9 points per game",
+          "comparison": "",
+          "kind": "number",
+          "source": "BlazersArgento",
+          "url": "https://www.blazersargento.com/en/players/sidy-cissoko",
+          "date": "November 25, 2026",
+          "confidence": "reported",
+          "id": "F9"
+        }
+      ],
+      "surprise": "In the same game as the driving dunk, the NBA play-by-play records Cissoko on the other end of a drive, blocking Julian Champagnie's shot.",
+      "human_stake": "No concrete effect on an ordinary person's money, time, health or safety is documented. The personal stake here is Cissoko's role: Rip City Project reported that he got more opportunity after Shaedon Sharpe's knee injury.",
+      "viewer_relevance": "The ESPN highlight gives fans a reason to look up Cissoko. On Portland's next defensive possession, watch him instead of the ball: find his assignment, then see whether he stays with his player through a screen or steps in to help and gets back.",
+      "open_questions": [
+        "What quarter and clock time did the dunk occur at, and was Wembanyama the primary defender or a help defender? Check the footage before calling either detail.",
+        "What did Cissoko actually do on Portland's next defensive possession?",
+        "Why do the NBA and CBS game figures cited in the notes disagree on Cissoko's minutes and steals? Reconcile them before using either total.",
+        "What sample and calculation underpin Rip City Project's 107.9 figure? The notes also cite 107.9 as an individual defensive rating, which is not the same as a team on-court rate.",
+        "How much of Portland's defensive performance in Cissoko's minutes can be attributed to him rather than lineups or opponents?"
+      ],
+      "visual_world": [
+        "Empty indoor basketball court seen from the baseline",
+        "Close-up of a rim, net and backboard",
+        "Illustrative overhead court diagram showing a drive and a help defender",
+        "Illustrative overhead court diagram tracing a defender around a screen",
+        "Unbranded shoes sliding laterally across hardwood",
+        "Illustrative drill footage of a defender stepping toward the lane and recovering to the perimeter",
+        "Illustrative drill footage of a defender turning to box out after a shot",
+        "Close-up of painted lane markings and the restricted-area arc"
+      ]
+    }
+  },
+  "treatment": {
+    "logline": "ESPN\u2019s headline about Sidy Cissoko\u2019s two-handed dunk over Victor Wembanyama gives fans a reason to look him up, but his work before a shot goes up may tell them more about his value to Portland.",
+    "central_question": "What does Cissoko do for Portland that the dunk replay can\u2019t show?",
+    "surprise": "In the same game as the dunk, the NBA play-by-play credits Cissoko with stopping a drive at the other end by blocking Julian Champagnie.",
+    "viewer_stakes": "Fans get a concrete way to judge Cissoko\u2019s role for themselves: spend one Portland defensive possession watching him instead of the ball.",
+    "subscribe_promise": "Signal & Story checks the play-by-play behind the headline and gives fans one off-ball detail to watch the next time they tune in.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "Cissoko\u2019s two-handed dunk over Wembanyama is only half the story.",
+        "fact_ids": [
+          "F3",
+          "F4"
+        ],
+        "seconds": 4.0,
+        "visual": "An ESPN-attributed headline card snaps into frame over an original close-up of an empty rim."
+      },
+      {
+        "purpose": "setup",
+        "point": "Portland hosted San Antonio at Moda Center, where CBS logged Cissoko\u2019s basket as a driving dunk.",
+        "fact_ids": [
+          "F1",
+          "F2"
+        ],
+        "seconds": 6.0,
+        "visual": "A Portland\u2013San Antonio matchup card gives way to a CBS-attributed play-by-play card with \u2018driving dunk\u2019 highlighted."
+      },
+      {
+        "purpose": "stakes",
+        "point": "Rip City Project reported that Cissoko got more opportunity after Shaedon Sharpe\u2019s knee injury, making what he does with those minutes worth watching.",
+        "fact_ids": [
+          "F7"
+        ],
+        "seconds": 8.0,
+        "visual": "On a magnetic lineup board, a hand slides Cissoko\u2019s name from the sideline into the lineup area; source credit stays on screen."
+      },
+      {
+        "purpose": "turn",
+        "point": "The NBA log flips Cissoko\u2019s role in the same game: this time Julian Champagnie drives, and Cissoko blocks him.",
+        "fact_ids": [
+          "F4"
+        ],
+        "seconds": 7.0,
+        "visual": "Cut on \u2018driving dunk\u2019 to the NBA-attributed block entry, with Champagnie and Cissoko highlighted in contrasting colors."
+      },
+      {
+        "purpose": "rehook",
+        "point": "The block still leaves a question: what does Cissoko do before anyone shoots?",
+        "fact_ids": [
+          "F4",
+          "F6"
+        ],
+        "seconds": 5.0,
+        "visual": "The block entry clears to a diagram labeled \u2018Illustration,\u2019 with the ball handler and defender at the top of the arc."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Rip City Project singles out Cissoko\u2019s ability to take on bigger wings.",
+        "fact_ids": [
+          "F5"
+        ],
+        "seconds": 5.0,
+        "visual": "On the illustrative diagram, a matchup line connects Cissoko\u2019s marker to a marker labeled \u2018bigger wing.\u2019"
+      },
+      {
+        "purpose": "payoff",
+        "point": "Rip City Project also points to his work picking up the ball handler at the start of a possession, a job the dunk replay never shows.",
+        "fact_ids": [
+          "F3",
+          "F6"
+        ],
+        "seconds": 8.0,
+        "visual": "The illustrative diagram resets to the start of a possession and follows only the defender as he picks up the ball handler."
+      },
+      {
+        "purpose": "takeaway",
+        "point": "On Portland\u2019s next defensive trip, find Cissoko\u2019s assignment and watch whether he stays with his player through a screen or helps and gets back.",
+        "fact_ids": [
+          "F5",
+          "F6"
+        ],
+        "seconds": 8.0,
+        "visual": "Two quick diagram examples labeled \u2018Illustration\u2019 trace a defender around a screen, then into the lane and back out."
+      },
+      {
+        "purpose": "question",
+        "point": "Ask viewers who Cissoko picks up on the next Portland possession they watch.",
+        "fact_ids": [],
+        "seconds": 4.0,
+        "visual": "Hold on a half-court diagram with a question mark over the offensive player Cissoko\u2019s marker is facing."
+      }
+    ],
+    "runtime_reason": "At 55 seconds, the edit has room to establish the dunk, flip the action with the same-game block, and show viewers exactly where to look before the next shot.",
+    "runtime_s": 55,
+    "notes": []
+  },
+  "target_duration_s": 55,
+  "cold_viewer": {
+    "understood": true,
+    "retell": "Sidy Cissoko\u2019s two-handed dunk over Victor Wembanyama draws attention, but the script argues his defense\u2014shown by a credited block and the way he guards bigger wings and picks up ball handlers\u2014is what to watch as he gets more minutes for Portland.",
+    "opening_promise": "The first line clearly names Cissoko and the dunk, then asks what he contributes on defense; it sets up a specific contrast.",
+    "ending_payoff": "It answers that question by pointing to defensive work beyond highlights and gives viewers a specific thing to watch: whether Cissoko stays with his man or switches when a screen comes.",
+    "confusion": "",
+    "learned": "CBS logged Cissoko\u2019s dunk over Wembanyama as a driving dunk, and the NBA log credits him with a block on Julian Champagnie in the same game.",
+    "worth_following": false,
+    "why": "The script offers a concrete game example, but its broader claims about Cissoko\u2019s defensive value are attributed to a report rather than supported with detailed evidence."
+  },
+  "script": {
+    "title": "What Cissoko's Dunk Replay Leaves Out",
+    "description": "Sidy Cissoko's dunk made the highlight. Here's what to watch when Portland defends. Sources: ESPN, CBS Sports, NBA and Rip City Project. #NBA #TrailBlazers #Basketball #Defense",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "Sidy Cissoko dunks over Victor Wembanyama with two hands. But what does he give Portland on defense?",
+        "text": "What the dunk leaves out",
+        "kicker": "Portland vs San Antonio",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "ESPN",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "basketball hoop close up empty court",
+          "basketball net indoor gym"
+        ],
+        "emphasis": [
+          "what does he give Portland on defense"
+        ],
+        "fact_ids": [
+          "F3"
+        ]
+      },
+      {
+        "kind": "title",
+        "vo": "CBS logged it as a driving dunk. Remember the drive.",
+        "text": "Portland vs San Antonio",
+        "kicker": "Beyond the highlight",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "CBS Sports",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "empty basketball arena wide shot",
+          "basketball court baseline markings"
+        ],
+        "emphasis": [
+          "Remember the drive"
+        ],
+        "fact_ids": [
+          "F2"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Rip City Project reports Cissoko got more opportunity after Shaedon Sharpe's knee injury. So the dunk isn't the only way to judge what he does with those minutes.",
+        "text": "A bigger opportunity",
+        "kicker": "",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Rip City Project",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "basketball coach tactics board",
+          "basketball players bench sideline"
+        ],
+        "emphasis": [
+          "more opportunity"
+        ],
+        "fact_ids": [
+          "F7"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Now flip ends. In the same game, Julian Champagnie drives, and the NBA log credits Cissoko with the block.",
+        "text": "Same game. Other end.",
+        "kicker": "",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "NBA",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "basketball court diagram overhead",
+          "basketball rim backboard close up"
+        ],
+        "emphasis": [
+          "Cissoko with the block"
+        ],
+        "fact_ids": [
+          "F4"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "But a block is a highlight too. What about the work before anyone shoots?",
+        "text": "Before the shot",
+        "kicker": "Illustration",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "basketball tactics board overhead",
+          "basketball defender footwork drill"
+        ],
+        "emphasis": [
+          "before anyone shoots"
+        ],
+        "fact_ids": []
+      },
+      {
+        "kind": "text",
+        "vo": "Rip City Project points to his ability to guard bigger wings. It also highlights how he picks up the ball handler at the start of possessions.",
+        "text": "The defensive assignment",
+        "kicker": "Illustration",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Rip City Project",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "basketball defense drill indoor court",
+          "basketball tactics board markers"
+        ],
+        "emphasis": [
+          "guard bigger wings",
+          "picks up the ball handler"
+        ],
+        "fact_ids": [
+          "F5",
+          "F6"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "That's the work the dunk replay leaves out. Next time Cissoko defends, watch him instead of the ball. When a screen comes, does he stick with his man or switch?",
+        "text": "Stick or switch?",
+        "kicker": "Watch the defender",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "basketball defense screen drill",
+          "basketball defender lateral movement"
+        ],
+        "emphasis": [
+          "watch him instead of the ball"
+        ],
+        "fact_ids": []
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "clarity": 9,
+      "emotional_arc": 8,
+      "value": 7,
+      "novelty": 8,
+      "factuality": 9,
+      "pacing": 8,
+      "cta": 8
+    },
+    "issues": [
+      {
+        "id": "n2",
+        "beat": 6,
+        "criterion": "cta",
+        "severity": "minor",
+        "problem": "The new question is answerable from the game, but it jumps from who Cissoko picks up to how he handles a screen. That leaves the script\u2019s most distinctive defensive detail out of the viewer\u2019s assignment.",
+        "fix": "Replace the closing VO with: \u201cNext time Portland defends, watch Cissoko instead of the ball. Who does he pick up first? Tell us what you saw.\u201d Change the on-screen text to \u201cWho does he pick up first?\u201d and show a diagram labeled \u201cIllustration\u201d of the start of a possession."
+      },
+      {
+        "id": "n4",
+        "beat": 1,
+        "criterion": "pacing",
+        "severity": "minor",
+        "problem": "\u201cRemember the drive\u201d asks viewers to hold onto a detail through the injury setup. The parallel will land faster if they see the two play-by-play entries together.",
+        "fix": "Trim the VO to \u201cCBS logged it as a driving dunk.\u201d Highlight \u201cdriving dunk\u201d on the CBS card, then match-cut that phrase to the NBA block entry when Champagnie drives."
+      }
+    ],
+    "rulings": [],
+    "unsupported_claims": [],
+    "strongest_moment": "\u201cBut a block is a highlight too.\u201d Just when the same-game block seems to answer the hook, this line sends viewers looking for the defensive work that happens before a shot.",
+    "ship_condition": "",
+    "summary": "Publishable. Cutting the minutes stat gets to the same-game reversal faster, and the ending now asks for an observation rather than a prediction. The payoff is a useful way to watch Cissoko, not a claim that he single-handedly made Portland\u2019s defense elite.",
+    "weighted": 8.17,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 7.64,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 8,
+        "clarity": 8,
+        "emotional_arc": 7,
+        "value": 7,
+        "novelty": 8,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 6
+      },
+      "notes": 3
+    },
+    {
+      "attempt": 2,
+      "weighted": 8.17,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 8,
+        "clarity": 9,
+        "emotional_arc": 8,
+        "value": 7,
+        "novelty": 8,
+        "factuality": 9,
+        "pacing": 8,
+        "cta": 8
+      },
+      "notes": 2,
+      "quality_repair": true
+    }
+  ],
+  "negotiation": {
+    "result": "consensus",
+    "revisions": 1,
+    "arbitration": null,
+    "transcript": [
+      {
+        "round": 1,
+        "gain": 0,
+        "angle": "A dunk over Victor Wembanyama opens the door to a closer look at Sidy Cissoko's defensive role for Portland, from a same-game block to the work before a shot.",
+        "quality_repair": true,
+        "responses": [
+          {
+            "id": "n1",
+            "decision": "accept",
+            "reason": "Cut the minutes stat so the injury context leads directly into the same-game block."
+          },
+          {
+            "id": "n2",
+            "decision": "accept",
+            "reason": "The ending now asks viewers to report what they observe when a screen comes."
+          },
+          {
+            "id": "n3",
+            "decision": "accept",
+            "reason": "Trimmed the setup and kept the driving dunk as a link to the defensive play."
+          },
+          {
+            "id": "cold-viewer",
+            "decision": "accept",
+            "reason": "The hook now names Cissoko and asks what he gives Portland on defense. The opportunity beat connects his minutes to that question, and the ending pays it off."
+          }
+        ],
+        "rulings": []
+      }
+    ]
+  },
+  "reason": "script.cold_viewer=Sidy Cissoko\u2019s two-handed dunk over Victor Wembanyama draws attention, but the script argues his defense\u2014shown by a credited block and the way he guards bigger wings and picks up ball handlers\u2014is what to watch as he gets more minutes for Portland.",
+  "finished": "2026-11-26T11:04:01",
+  "cost_usd": 0.400245,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.016448,
+    "research": 0.27394,
+    "fact_desk": 0.022642,
+    "treatment": 0.018046,
+    "writing": 0.031727,
+    "script_repair": 0.037259,
+    "script_qa": 0.037442
+  },
+  "ai_calls": 14,
+  "export_errors": [],
+  "errors": []
+}

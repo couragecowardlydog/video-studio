@@ -1,0 +1,11 @@
+{
+ "id": "patch-20261128-155155-3775",
+ "proposal": "evolution/decisions/two_cart_example.md",
+ "proposal_key": "graphic:two_cart_example",
+ "status": "failed",
+ "attempts": [],
+ "summary": "Please provide the Python compare template and the generated-template registry so I can match compare\u2019s layout and verify its fallback contract before patching.",
+ "root_cause": "The existing compare graphic shows totals but not gift counts or separate narration-timed reveals. The supplied web loader also validates each spec against its Python fallback, so the new example must satisfy compare\u2019s input contract.",
+ "risk": "low",
+ "cost_usd": 0.068648
+}

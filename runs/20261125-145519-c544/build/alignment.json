@@ -1,0 +1,686 @@
+{
+ "audio": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261125-145519-c544/build/vo_edit_2d6668efca3b.wav",
+ "onsets": [
+  0.0,
+  5.706,
+  12.139,
+  16.021,
+  20.89,
+  27.222,
+  32.984
+ ],
+ "lines": [
+  [
+   {
+    "text": "Many,",
+    "s": 0.0,
+    "e": 0.4,
+    "timing": "transcribed"
+   },
+   {
+    "text": "many",
+    "s": 0.4,
+    "e": 1.02,
+    "timing": "transcribed"
+   },
+   {
+    "text": "miles",
+    "s": 1.02,
+    "e": 1.44,
+    "timing": "transcribed"
+   },
+   {
+    "text": "together.",
+    "s": 1.44,
+    "e": 1.88,
+    "timing": "transcribed"
+   },
+   {
+    "text": "That's",
+    "s": 2.556,
+    "e": 2.82,
+    "timing": "estimated"
+   },
+   {
+    "text": "what",
+    "s": 2.82,
+    "e": 2.96,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bob",
+    "s": 2.96,
+    "e": 3.24,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Seger",
+    "s": 3.24,
+    "e": 3.6,
+    "timing": "estimated"
+   },
+   {
+    "text": "remembered",
+    "s": 3.6,
+    "e": 4.08,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 4.08,
+    "e": 4.42,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chris",
+    "s": 4.42,
+    "e": 4.66,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Campbell.",
+    "s": 4.66,
+    "e": 5.0,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Bob",
+    "s": 5.706,
+    "e": 5.86,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Seger",
+    "s": 5.86,
+    "e": 6.24,
+    "timing": "estimated"
+   },
+   {
+    "text": "was",
+    "s": 6.24,
+    "e": 6.54,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 6.54,
+    "e": 6.7,
+    "timing": "transcribed"
+   },
+   {
+    "text": "familiar",
+    "s": 6.7,
+    "e": 7.04,
+    "timing": "transcribed"
+   },
+   {
+    "text": "name.",
+    "s": 7.04,
+    "e": 7.4,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chris",
+    "s": 8.0,
+    "e": 8.2,
+    "timing": "estimated"
+   },
+   {
+    "text": "Campbell",
+    "s": 8.2,
+    "e": 8.56,
+    "timing": "transcribed"
+   },
+   {
+    "text": "was",
+    "s": 8.56,
+    "e": 8.8,
+    "timing": "transcribed"
+   },
+   {
+    "text": "his",
+    "s": 8.8,
+    "e": 9.0,
+    "timing": "transcribed"
+   },
+   {
+    "text": "longtime",
+    "s": 9.0,
+    "e": 9.42,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bassist",
+    "s": 9.42,
+    "e": 10.02,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 10.02,
+    "e": 10.24,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 10.24,
+    "e": 10.34,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Silver",
+    "s": 10.34,
+    "e": 10.7,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bullet",
+    "s": 10.7,
+    "e": 10.98,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Band.",
+    "s": 10.98,
+    "e": 11.42,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Rolling",
+    "s": 12.139,
+    "e": 12.436,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Stone",
+    "s": 12.436,
+    "e": 12.696,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reports",
+    "s": 12.696,
+    "e": 13.136,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 13.136,
+    "e": 13.456,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Campbell",
+    "s": 13.456,
+    "e": 13.755,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 13.755,
+    "e": 14.015,
+    "timing": "transcribed"
+   },
+   {
+    "text": "died",
+    "s": 14.015,
+    "e": 14.335,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 14.335,
+    "e": 14.575,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seventy",
+    "s": 14.575,
+    "e": 14.888,
+    "timing": "estimated"
+   },
+   {
+    "text": "eight.",
+    "s": 14.888,
+    "e": 15.155,
+    "timing": "estimated"
+   }
+  ],
+  [
+   {
+    "text": "GuitarPlayer",
+    "s": 16.021,
+    "e": 16.022,
+    "timing": "estimated"
+   },
+   {
+    "text": "reports",
+    "s": 16.022,
+    "e": 16.995,
+    "timing": "estimated"
+   },
+   {
+    "text": "Seger",
+    "s": 16.995,
+    "e": 17.335,
+    "timing": "estimated"
+   },
+   {
+    "text": "said,",
+    "s": 17.335,
+    "e": 17.655,
+    "timing": "transcribed"
+   },
+   {
+    "text": "'We",
+    "s": 18.026,
+    "e": 18.116,
+    "timing": "estimated"
+   },
+   {
+    "text": "drove",
+    "s": 18.116,
+    "e": 18.375,
+    "timing": "transcribed"
+   },
+   {
+    "text": "many,",
+    "s": 18.375,
+    "e": 18.896,
+    "timing": "transcribed"
+   },
+   {
+    "text": "many",
+    "s": 18.896,
+    "e": 19.355,
+    "timing": "transcribed"
+   },
+   {
+    "text": "miles",
+    "s": 19.355,
+    "e": 19.776,
+    "timing": "transcribed"
+   },
+   {
+    "text": "together.'",
+    "s": 19.776,
+    "e": 20.195,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "It's",
+    "s": 20.89,
+    "e": 21.055,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 21.055,
+    "e": 21.175,
+    "timing": "transcribed"
+   },
+   {
+    "text": "simple",
+    "s": 21.175,
+    "e": 21.436,
+    "timing": "transcribed"
+   },
+   {
+    "text": "memory.",
+    "s": 21.436,
+    "e": 21.816,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Not",
+    "s": 22.336,
+    "e": 22.555,
+    "timing": "estimated"
+   },
+   {
+    "text": "just",
+    "s": 22.555,
+    "e": 22.855,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 22.855,
+    "e": 23.035,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 23.035,
+    "e": 23.136,
+    "timing": "transcribed"
+   },
+   {
+    "text": "musician",
+    "s": 23.136,
+    "e": 23.416,
+    "timing": "transcribed"
+   },
+   {
+    "text": "onstage,",
+    "s": 23.416,
+    "e": 24.544,
+    "timing": "estimated"
+   },
+   {
+    "text": "but",
+    "s": 24.545,
+    "e": 24.616,
+    "timing": "estimated"
+   },
+   {
+    "text": "of",
+    "s": 24.616,
+    "e": 24.736,
+    "timing": "transcribed"
+   },
+   {
+    "text": "someone",
+    "s": 24.736,
+    "e": 25.076,
+    "timing": "transcribed"
+   },
+   {
+    "text": "alongside",
+    "s": 25.076,
+    "e": 25.535,
+    "timing": "transcribed"
+   },
+   {
+    "text": "him",
+    "s": 25.535,
+    "e": 25.916,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 25.916,
+    "e": 26.055,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 26.055,
+    "e": 26.175,
+    "timing": "transcribed"
+   },
+   {
+    "text": "road.",
+    "s": 26.175,
+    "e": 26.436,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "And",
+    "s": 27.222,
+    "e": 27.297,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 27.297,
+    "e": 27.417,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shifts",
+    "s": 27.417,
+    "e": 27.657,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 27.657,
+    "e": 27.877,
+    "timing": "transcribed"
+   },
+   {
+    "text": "picture.",
+    "s": 27.877,
+    "e": 28.197,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Behind",
+    "s": 28.78,
+    "e": 29.037,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 29.037,
+    "e": 29.217,
+    "timing": "transcribed"
+   },
+   {
+    "text": "familiar",
+    "s": 29.217,
+    "e": 29.457,
+    "timing": "transcribed"
+   },
+   {
+    "text": "voice,",
+    "s": 29.457,
+    "e": 29.877,
+    "timing": "transcribed"
+   },
+   {
+    "text": "there",
+    "s": 29.877,
+    "e": 30.337,
+    "timing": "transcribed"
+   },
+   {
+    "text": "are",
+    "s": 30.337,
+    "e": 30.497,
+    "timing": "transcribed"
+   },
+   {
+    "text": "other",
+    "s": 30.497,
+    "e": 30.777,
+    "timing": "transcribed"
+   },
+   {
+    "text": "people",
+    "s": 30.777,
+    "e": 31.117,
+    "timing": "transcribed"
+   },
+   {
+    "text": "worth",
+    "s": 31.117,
+    "e": 31.437,
+    "timing": "transcribed"
+   },
+   {
+    "text": "remembering,",
+    "s": 31.437,
+    "e": 31.877,
+    "timing": "transcribed"
+   },
+   {
+    "text": "too.",
+    "s": 31.877,
+    "e": 32.337,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Next",
+    "s": 32.984,
+    "e": 33.137,
+    "timing": "transcribed"
+   },
+   {
+    "text": "time",
+    "s": 33.137,
+    "e": 33.457,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 33.457,
+    "e": 33.717,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hear",
+    "s": 33.717,
+    "e": 33.977,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 33.977,
+    "e": 34.157,
+    "timing": "transcribed"
+   },
+   {
+    "text": "familiar",
+    "s": 34.157,
+    "e": 34.437,
+    "timing": "transcribed"
+   },
+   {
+    "text": "song,",
+    "s": 34.437,
+    "e": 34.857,
+    "timing": "transcribed"
+   },
+   {
+    "text": "who",
+    "s": 35.362,
+    "e": 35.497,
+    "timing": "estimated"
+   },
+   {
+    "text": "else",
+    "s": 35.497,
+    "e": 35.717,
+    "timing": "transcribed"
+   },
+   {
+    "text": "will",
+    "s": 35.717,
+    "e": 35.937,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 35.937,
+    "e": 36.077,
+    "timing": "transcribed"
+   },
+   {
+    "text": "listen",
+    "s": 36.077,
+    "e": 36.297,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for?",
+    "s": 36.297,
+    "e": 36.677,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tell",
+    "s": 37.192,
+    "e": 37.357,
+    "timing": "estimated"
+   },
+   {
+    "text": "me",
+    "s": 37.357,
+    "e": 37.517,
+    "timing": "transcribed"
+   },
+   {
+    "text": "below",
+    "s": 37.517,
+    "e": 37.737,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 37.917,
+ "duration": 37.917,
+ "pauses": [
+  [
+   1.98,
+   2.556
+  ],
+  [
+   5.064,
+   5.706
+  ],
+  [
+   7.493,
+   8.0
+  ],
+  [
+   11.44,
+   12.14
+  ],
+  [
+   15.318,
+   16.022
+  ],
+  [
+   17.706,
+   18.026
+  ],
+  [
+   20.275,
+   20.89
+  ],
+  [
+   21.893,
+   22.336
+  ],
+  [
+   24.175,
+   24.545
+  ],
+  [
+   26.523,
+   27.223
+  ],
+  [
+   28.266,
+   28.78
+  ],
+  [
+   32.398,
+   32.985
+  ],
+  [
+   34.965,
+   35.362
+  ],
+  [
+   36.706,
+   37.192
+  ]
+ ],
+ "matched_words": 94,
+ "total_words": 99,
+ "removed": 0.02,
+ "added": 0.14
+}

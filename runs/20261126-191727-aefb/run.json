@@ -1,0 +1,1007 @@
+{
+  "run_id": "20261126-191727-aefb",
+  "started": "2026-11-26T19:17:27",
+  "status": "rejected_script",
+  "region": "US",
+  "requested_topic": "commodore barry bridge",
+  "requested_archetype": "breaking_news",
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": false,
+      "value": 1,
+      "threshold": 0,
+      "severity": "block",
+      "detail": "beats [1, 4, 5] narrate who reported what ('according to', 'reported', 'update'): tell the story itself, name a source in voice at most 2 times and let on-screen labels carry the rest"
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 148,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": false,
+      "value": 6.94,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": false,
+      "value": "On Thanksgiving, high winds reportedly loosened equipment used to repaint the Commodore Barry Bridge, and fallen netting stopped traffic in both directions, disrupting a heavily used crossing.",
+      "threshold": "plain retell + clear hook + resolved ending + a number with scale",
+      "severity": "block",
+      "detail": "The script says netting fell but does not establish which part of the painting equipment failed first; it clearly flags that uncertainty."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    }
+  ],
+  "notes": [
+    "showrunner risk: This exact topic was covered recently; the supplied headlines do not establish a new development.",
+    "showrunner risk: Do not imply structural damage or present the reported closure as current without checking official traffic updates.",
+    "showrunner risk: Label generic bridge or storm footage as illustrative.",
+    "treatment uses none of the dossier's numbers ['F2', 'F3', 'F4', 'F5', 'F7']: the story has no scale",
+    "script received one bounded quality repair before the final comprehension check"
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "commodore barry bridge",
+    "archetype": "breaking_news",
+    "angle": "Use the Thanksgiving shutdown to show why temporary painting equipment, not just the bridge itself, matters to keeping a crossing open.",
+    "audience_value": "Viewers learn what reportedly prompted the two-way closure and why they should check official traffic updates before relying on the crossing.",
+    "emotion": "curiosity",
+    "why_now": "The headlines report a two-way closure on Thanksgiving after painting equipment came loose, but offer no reopening time or substantive update that warrants repeating the story.",
+    "headline_ids": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "suitability": 6,
+    "risks": [
+      "This exact topic was covered recently; the supplied headlines do not establish a new development.",
+      "Do not imply structural damage or present the reported closure as current without checking official traffic updates.",
+      "Label generic bridge or storm footage as illustrative."
+    ],
+    "ticker": "",
+    "skip": true
+  },
+  "headlines": [
+    {
+      "id": 0,
+      "title": "Commodore Barry Bridge shut down for emergency repairs - 6abc Philadelphia",
+      "source": "6abc Philadelphia",
+      "date": "Thu, 26 Nov 2026 12:07:30 GMT",
+      "topic": "commodore barry bridge"
+    },
+    {
+      "id": 1,
+      "title": "Commodore Barry Bridge shut down in both directions after painting project setup comes loose - CBS News",
+      "source": "CBS News",
+      "date": "Thu, 26 Nov 2026 11:29:00 GMT",
+      "topic": "commodore barry bridge"
+    },
+    {
+      "id": 2,
+      "title": "Commodore Barry Bridge closed to traffic - Delco Times",
+      "source": "Delco Times",
+      "date": "Thu, 26 Nov 2026 13:39:52 GMT",
+      "topic": "commodore barry bridge"
+    },
+    {
+      "id": 3,
+      "title": "Is the Commodore Barry Bridge closed? Yes, both ways, after wind loosened painting gear on Thanksgiving - Nacionale",
+      "source": "Nacionale",
+      "date": "Thu, 26 Nov 2026 13:21:42 GMT",
+      "topic": "commodore barry bridge"
+    },
+    {
+      "id": 4,
+      "title": "N.J. bridge closes as storm begins hammering the state with high winds, rain and flooding - NJ.com",
+      "source": "NJ.com",
+      "date": "Thu, 26 Nov 2026 12:54:00 GMT",
+      "topic": "commodore barry bridge"
+    }
+  ],
+  "host": {
+    "name": "Maya Chen",
+    "role": "News & explainers",
+    "voice_persona": "warm",
+    "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+    "voice_id": "marin",
+    "channel": "Signal & Story"
+  },
+  "playbook": {
+    "archetype": "breaking_news",
+    "version": 1,
+    "slot": "champion"
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: commodore barry bridge\nAngle: Use the Thanksgiving shutdown to show why temporary painting equipment, not just the bridge itself, matters to keeping a crossing open.\nWhy it matters: Viewers learn what reportedly prompted the two-way closure and why they should check official traffic updates before relying on the crossing.\nRecent coverage:\n- Commodore Barry Bridge shut down for emergency repairs - 6abc Philadelphia (6abc Philadelphia)\n- Commodore Barry Bridge shut down in both directions after painting project setup comes loose - CBS News (CBS News)\n- Commodore Barry Bridge closed to traffic - Delco Times (Delco Times)\n- Is the Commodore Barry Bridge closed? Yes, both ways, after wind loosened painting gear on Thanksgiving - Nacionale (Nacionale)\n- N.J. bridge closes as storm begins hammering the state with high winds, rain and flooding - NJ.com (NJ.com)\n",
+    "answer": "### Story desk\n## Research note \u2014 Commodore Barry Bridge Thanksgiving closure\n\n**Bottom line:** On Thanksgiving morning, **Thursday, November 26, 2026**, the Delaware River Port Authority (DRPA) closed the Commodore Barry Bridge in both directions after high winds loosened equipment for a painting project. 6abc reported that netting fell onto the travel lanes; the authority said crews were making emergency repairs and gave no reopening estimate in the coverage reviewed. ([6abc.com](https://6abc.com/post/commodore-barry-bridge-shut-down-emergency-repairs/20084527/?utm_source=openai))\n\n### What happened and when\n- **Where:** The bridge carries U.S. 322 over the Delaware River, linking Chester, Pennsylvania, and Bridgeport, New Jersey. ([drpa.org](https://drpa.org/projects/commodore-barry-bridge-rehabilitation.html?utm_source=openai))\n- **Early Thanksgiving morning:** A Delaware County dispatch log records fire-police assistance with closing bridge ramps and entrances at **5:44 a.m.** It corroborates the closure operation, but doesn\u2019t establish when the equipment first came loose. ([api.delcodispatch.com](https://api.delcodispatch.com/Pages/Simple?utm_source=openai))\n- **Closure cause:** DRPA attributed the problem to high winds loosening setup for the painting project. 6abc reported that netting fell onto the lanes; the bridge had been scheduled for lane closures for repair work, but the falling netting prompted a full closure. ([cbsnews.com](https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/?intcid=CNR-01-0623&utm_source=openai))\n- **Status in morning coverage:** CBS reported no estimated reopening time. Later coverage cited an 8:15 a.m. DRPA update saying loosened cables and tarps made the roadway unsafe. Treat that as a time-stamped snapshot, not a current status. ([cbsnews.com](https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/?intcid=CNR-01-0623&utm_source=openai))\n\n### Why the equipment matters\nThe DRPA describes the work as a **$220 million rehabilitation and painting project**, scheduled to run into early 2028. Its project information says painting and steel repairs are intended to preserve the bridge and prevent deterioration. A Coast Guard notice for mariners describes temporary under-deck shielding and work platforms as part of the maintenance work. The incident illustrates that temporary work gear can itself become a roadway hazard; the available reports do **not** establish whether the bridge structure was damaged. ([drpa.org](https://drpa.org/projects/commodore-barry-bridge-rehabilitation.html?utm_source=openai))\n\n### What\u2019s unknown\nThe reviewed sources don\u2019t establish when the rigging first loosened, whether anyone was injured, whether the bridge structure was damaged, or exactly when it reopened. Don\u2019t state those as facts without further confirmation.\n\n### Viewer takeaway\nBefore relying on this crossing, check the **DRPA\u2019s travel advisories and official updates**; the authority warns that unscheduled closures can occur and schedules may change with weather or operational needs. ([drpa.org](https://www.drpa.org/travel/travel-advisories.asp?utm_source=openai))\n\n### Numbers desk\n## Commodore Barry Bridge \u2014 numbers desk  \n*For a short documentary; current-incident reporting reviewed for Thanksgiving, November 26, 2026.*\n\n### What reportedly triggered the closure\n- **November 26, 2026:** CBS Philadelphia reported that high winds loosened equipment for an upcoming painting project; the Delaware River Port Authority (DRPA) said it had **no estimated reopening time**. At **10:57 a.m.**, 6abc reported that netting had fallen onto the travel lanes, forcing a full closure after lane closures for repairs had been planned. The reports describe the equipment differently; the specific failure mechanism is **not independently established** in the coverage reviewed. ([cbsnews.com](https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/?utm_source=openai))\n- **Useful framing:** This was reported as a hazard from **temporary painting-project equipment**, not as a confirmed structural failure of the bridge. Don\u2019t say the bridge was undamaged: the reports reviewed do not establish that. The latest cited 6abc update was at **10:57 a.m.**; the reopening time and closure duration were unknown in the cited reports. ([6abc.com](https://6abc.com/post/commodore-barry-bridge-shut-down-emergency-repairs/20084527/?utm_source=openai))\n\n### Figures for the story\n- **$220 million** \u2014 DRPA\u2019s stated cost for the multiyear bridge rehabilitation; DRPA project page, accessed for this note. It includes painting and other rehabilitation, so don\u2019t describe the full amount as painting-only. DRPA estimates completion in **early 2028**. ([drpa.org](https://drpa.org/projects/commodore-barry-bridge-rehabilitation.html?utm_source=openai))\n- **1996** \u2014 DRPA says the bridge\u2019s steel had not received maintenance painting since 1996; DRPA project description, accessed for this note. That gives the project a clear preservation rationale: repainting is intended to prevent steel deterioration. ([drpa.org](https://www.drpa.org/projects/commodore-barry-bridge-painting.html?utm_source=openai))\n- **15.1 million vehicles in 2024; over 41,000 per day** \u2014 DRPA rehabilitation-project page. That\u2019s roughly the equivalent of **one crossing every two seconds**, averaged across the whole year. **Caveat:** DRPA\u2019s separate bridge-profile page lists **15.3 million** two-way vehicles for 2024, so the authority\u2019s pages conflict; use one figure with attribution, or flag the discrepancy. ([drpa.org](https://drpa.org/projects/commodore-barry-bridge-rehabilitation.html?utm_source=openai))\n- **13,912 feet long; five lanes; 49,000 tons of structural steel** \u2014 DRPA bridge profile, accessed for this note. The length is about **2.6 miles**; the five-lane count helps explain how a hazard affecting the travel lanes can disrupt the whole crossing. ([drpa.org](https://www.drpa.org/bridges/commodore-barry-bridge.asp?utm_source=openai))\n- **Nearly 4,900 concrete blocks, each 39 inches; barrier spans three miles** \u2014 DRPA, May 1, 2025, describing the movable barrier being replaced as part of the rehabilitation. These figures help convey the scale of work happening alongside ordinary traffic. ([drpa.org](https://www.drpa.org/news/news.asp?num=9911&param=2&utm_source=openai))\n- **Temporary shielding and work platforms** \u2014 A U.S. Coast Guard notice published in 2026 describes project shielding and platforms under the bridge; it says they can reduce vertical clearance by **up to 5 feet**. This is a measurable example of how temporary work equipment affects the crossing\u2019s operating environment, though it is **not identified as the specific gear involved in the Thanksgiving closure**. ([navcen.uscg.gov](https://www.navcen.uscg.gov/sites/default/files/pdf/lnms/lnm05012026.pdf?utm_source=openai))\n\n### Reporting guardrails\n- Don\u2019t claim the bridge itself failed, that anyone was injured, or that the bridge reopened at a particular time; the sources reviewed don\u2019t establish those facts.\n- For viewers planning a trip, point them to **DRPA\u2019s travel advisories** before departure. DRPA says unscheduled closures can occur and lane schedules can change; 6abc advised drivers to use alternate routes during the Thanksgiving closure. ([drpa.org](https://www.drpa.org/travel/travel-advisories.asp?utm_source=openai))\n\n### People desk\n## Research note \u2014 Commodore Barry Bridge Thanksgiving closure\n\n**What reportedly happened:** On Thanksgiving morning, **November 26, 2026**, the Delaware River Port Authority closed the Commodore Barry Bridge in both directions after high winds loosened equipment for the bridge-painting project. 6abc reported that netting fell onto the roadway; CBS quoted the authority saying crews were making repairs and **\u201cThere is no estimated reopening time.\u201d** The reports describe a hazard involving temporary work gear\u2014not confirmed damage to the bridge itself. ([6abc.com](https://6abc.com/post/commodore-barry-bridge-shut-down-emergency-repairs/20084527/?utm_source=openai))\n\n**Why the gear matters:** The painting and rehabilitation work uses platforms and containment systems around the bridge\u2019s steel. In *ENR*, DRPA spokesperson **Mike Williams** said the containment system\u2019s exposure to wind can require lane closures; he said the truss must be painted in phases planned around wind-load analysis. That helps explain the documentary\u2019s central point: equipment installed to preserve the bridge can itself affect whether traffic can safely pass. ([enr.com](https://www.enr.com/articles/60344-windy-conditions-require-intricate-phasing-for-commodore-barry-bridge-blast-cleaning-and-repainting-project?utm_source=openai))\n\n**Who is affected, concretely:** The crossing links Chester, Pennsylvania, and Bridgeport, New Jersey, and carried **15.1 million vehicles in 2024**\u2014over 41,000 a day, according to *ENR*. For a documented example of disruption from the same rehabilitation, the *Philadelphia Inquirer* reported that summer work squeezed traffic to one lane each way overnight, with residual morning delays for commuters and Shore-bound travelers. That is evidence of real travel impacts from the project, **not** a measured delay or named traveler from the Thanksgiving shutdown. ([enr.com](https://www.enr.com/articles/60344-windy-conditions-require-intricate-phasing-for-commodore-barry-bridge-blast-cleaning-and-repainting-project?utm_source=openai))\n\n**What an ordinary viewer should take away:** On November 26, 6abc advised drivers to use alternate routes and said delays were expected; CBS reported no reopening estimate at its 6:48 a.m. update. A detour could mean extra time, but the reports do not quantify Thanksgiving delays or any added cost. They also do not report an injury; that does not establish that none occurred. The closure was a direct safety issue: officials said loose netting had reached travel lanes, and the authority described the roadway as unsafe. ([6abc.com](https://6abc.com/post/commodore-barry-bridge-shut-down-emergency-repairs/20084527/?utm_source=openai))\n\n**Viewer guidance:** Check DRPA\u2019s official travel advisories before setting out, rather than assuming the crossing\u2014or a detour\u2014is open and unrestricted. The authority warns that unscheduled closures can occur. The reports available for this note do not establish when the bridge reopened, whether one direction reopened first, or the actual travel-time and toll effects on diverted drivers. ([drpa.org](https://drpa.org/travel/travel-advisories.asp?utm_source=openai))\n\n### Counter desk\n## Research note \u2014 Commodore Barry Bridge, Thanksgiving closure\n\n**Reported trigger.** On Thanksgiving, **November 26, 2026**, the DRPA closed the bridge in both directions after high winds loosened equipment associated with the painting project. Reports differ in their level of detail: CBS described the painting \u201csetup\u201d coming loose; 6abc said netting fell onto the lanes, turning planned lane closures into a full closure. The closure was reported as having no estimated reopening time. ([cbsnews.com](https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/?utm_source=openai))\n\n**What the quick headlines miss.** The temporary enclosure isn\u2019t just a contractor\u2019s tarp: DRPA says sealed containment is used to capture debris and **lead-based paint** during blasting, protecting travelers and the surrounding environment. So the non-obvious link is that keeping the crossing safe during maintenance depends on keeping the worksite\u2019s containment secure\u2014not only on the bridge\u2019s permanent structure. ([drpa.org](https://drpa.org/news/news.asp?Archive=1&num=10232&param=2&utm_source=openai))\n\n**Counter-evidence / disagreement.** I found **no substantive expert disagreement** about the reported immediate trigger; the coverage appears to trace back to DRPA statements, rather than independent engineering investigations. But it would overstate the evidence to call this a bridge-structure failure: the reports describe loosened project equipment and a roadway hazard, and do not report structural damage. That absence is not proof that the bridge had no damage. Separately, an engineering trade report says the painting enclosure\u2019s wind loads were analyzed and some truss members strengthened for project loads\u2014but it does not say whether that analysis or strengthening relates to this incident. ([cbsnews.com](https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/?utm_source=openai))\n\n**Still unknown.** The reviewed reports don\u2019t establish exactly what component failed, why it came loose, whether anyone was injured, whether the bridge itself was damaged, or when it reopened. The accounts\u2019 differing descriptions\u2014\u201csetup,\u201d \u201cnetting,\u201d and cables/tarps\u2014shouldn\u2019t be treated as a confirmed engineering diagnosis. ([cbsnews.com](https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/?utm_source=openai))\n\n**Why viewers should care.** DRPA says the bridge carried **15.1 million vehicles in 2024**, averaging more than 41,000 daily crossings. The practical takeaway: a crossing\u2019s status can change because of temporary work equipment and weather, so check **DRPA\u2019s official travel advisories** before setting out; the authority warns that unscheduled closures can occur. ([drpa.org](https://www.drpa.org/travel/travel-advisories.asp?utm_source=openai))",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "## Research note \u2014 Commodore Barry Bridge Thanksgiving closure\n\n**Bottom line:** On Thanksgiving morning, **Thursday, November 26, 2026**, the Delaware River Port Authority (DRPA) closed the Commodore Barry Bridge in both directions after high winds loosened equipment for a painting project. 6abc reported that netting fell onto the travel lanes; the authority said crews were making emergency repairs and gave no reopening estimate in the coverage reviewed. ([6abc.com](https://6abc.com/post/commodore-barry-bridge-shut-down-emergency-repairs/20084527/?utm_source=openai))\n\n### What happened and when\n- **Where:** The bridge carries U.S. 322 over the Delaware River, linking Chester, Pennsylvania, and Bridgeport, New Jersey. ([drpa.org](https://drpa.org/projects/commodore-barry-bridge-rehabilitation.html?utm_source=openai))\n- **Early Thanksgiving morning:** A Delaware County dispatch log records fire-police assistance with closing bridge ramps and entrances at **5:44 a.m.** It corroborates the closure operation, but doesn\u2019t establish when the equipment first came loose. ([api.delcodispatch.com](https://api.delcodispatch.com/Pages/Simple?utm_source=openai))\n- **Closure cause:** DRPA attributed the problem to high winds loosening setup for the painting project. 6abc reported that netting fell onto the lanes; the bridge had been scheduled for lane closures for repair work, but the falling netting prompted a full closure. ([cbsnews.com](https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/?intcid=CNR-01-0623&utm_source=openai))\n- **Status in morning coverage:** CBS reported no estimated reopening time. Later coverage cited an 8:15 a.m. DRPA update saying loosened cables and tarps made the roadway unsafe. Treat that as a time-stamped snapshot, not a current status. ([cbsnews.com](https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/?intcid=CNR-01-0623&utm_source=openai))\n\n### Why the equipment matters\nThe DRPA describes the work as a **$220 million rehabilitation and painting project**, scheduled to run into early 2028. Its project information says painting and steel repairs are intended to preserve the bridge and prevent deterioration. A Coast Guard notice for mariners describes temporary under-deck shielding and work platforms as part of the maintenance work. The incident illustrates that temporary work gear can itself become a roadway hazard; the available reports do **not** establish whether the bridge structure was damaged. ([drpa.org](https://drpa.org/projects/commodore-barry-bridge-rehabilitation.html?utm_source=openai))\n\n### What\u2019s unknown\nThe reviewed sources don\u2019t establish when the rigging first loosened, whether anyone was injured, whether the bridge structure was damaged, or exactly when it reopened. Don\u2019t state those as facts without further confirmation.\n\n### Viewer takeaway\nBefore relying on this crossing, check the **DRPA\u2019s travel advisories and official updates**; the authority warns that unscheduled closures can occur and schedules may change with weather or operational needs. ([drpa.org](https://www.drpa.org/travel/travel-advisories.asp?utm_source=openai))",
+        "sources": [
+          {
+            "title": "Commodore Barry Bridge shut down for emergency repairs",
+            "url": "https://6abc.com/post/commodore-barry-bridge-shut-down-emergency-repairs/20084527/"
+          },
+          {
+            "title": "DRPA | Projects | Commodore Barry Bridge Rehabilitation",
+            "url": "https://drpa.org/projects/commodore-barry-bridge-rehabilitation.html"
+          },
+          {
+            "title": "Delaware County Dispatches",
+            "url": "https://api.delcodispatch.com/Pages/Simple"
+          },
+          {
+            "title": "Commodore Barry Bridge shut down in both directions after painting project setup comes loose - CBS Philadelphia",
+            "url": "https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/?intcid=CNR-01-0623"
+          },
+          {
+            "title": "DRPA - Travel Info",
+            "url": "https://www.drpa.org/travel/travel-advisories.asp"
+          }
+        ]
+      },
+      {
+        "desk": "numbers",
+        "answer": "## Commodore Barry Bridge \u2014 numbers desk  \n*For a short documentary; current-incident reporting reviewed for Thanksgiving, November 26, 2026.*\n\n### What reportedly triggered the closure\n- **November 26, 2026:** CBS Philadelphia reported that high winds loosened equipment for an upcoming painting project; the Delaware River Port Authority (DRPA) said it had **no estimated reopening time**. At **10:57 a.m.**, 6abc reported that netting had fallen onto the travel lanes, forcing a full closure after lane closures for repairs had been planned. The reports describe the equipment differently; the specific failure mechanism is **not independently established** in the coverage reviewed. ([cbsnews.com](https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/?utm_source=openai))\n- **Useful framing:** This was reported as a hazard from **temporary painting-project equipment**, not as a confirmed structural failure of the bridge. Don\u2019t say the bridge was undamaged: the reports reviewed do not establish that. The latest cited 6abc update was at **10:57 a.m.**; the reopening time and closure duration were unknown in the cited reports. ([6abc.com](https://6abc.com/post/commodore-barry-bridge-shut-down-emergency-repairs/20084527/?utm_source=openai))\n\n### Figures for the story\n- **$220 million** \u2014 DRPA\u2019s stated cost for the multiyear bridge rehabilitation; DRPA project page, accessed for this note. It includes painting and other rehabilitation, so don\u2019t describe the full amount as painting-only. DRPA estimates completion in **early 2028**. ([drpa.org](https://drpa.org/projects/commodore-barry-bridge-rehabilitation.html?utm_source=openai))\n- **1996** \u2014 DRPA says the bridge\u2019s steel had not received maintenance painting since 1996; DRPA project description, accessed for this note. That gives the project a clear preservation rationale: repainting is intended to prevent steel deterioration. ([drpa.org](https://www.drpa.org/projects/commodore-barry-bridge-painting.html?utm_source=openai))\n- **15.1 million vehicles in 2024; over 41,000 per day** \u2014 DRPA rehabilitation-project page. That\u2019s roughly the equivalent of **one crossing every two seconds**, averaged across the whole year. **Caveat:** DRPA\u2019s separate bridge-profile page lists **15.3 million** two-way vehicles for 2024, so the authority\u2019s pages conflict; use one figure with attribution, or flag the discrepancy. ([drpa.org](https://drpa.org/projects/commodore-barry-bridge-rehabilitation.html?utm_source=openai))\n- **13,912 feet long; five lanes; 49,000 tons of structural steel** \u2014 DRPA bridge profile, accessed for this note. The length is about **2.6 miles**; the five-lane count helps explain how a hazard affecting the travel lanes can disrupt the whole crossing. ([drpa.org](https://www.drpa.org/bridges/commodore-barry-bridge.asp?utm_source=openai))\n- **Nearly 4,900 concrete blocks, each 39 inches; barrier spans three miles** \u2014 DRPA, May 1, 2025, describing the movable barrier being replaced as part of the rehabilitation. These figures help convey the scale of work happening alongside ordinary traffic. ([drpa.org](https://www.drpa.org/news/news.asp?num=9911&param=2&utm_source=openai))\n- **Temporary shielding and work platforms** \u2014 A U.S. Coast Guard notice published in 2026 describes project shielding and platforms under the bridge; it says they can reduce vertical clearance by **up to 5 feet**. This is a measurable example of how temporary work equipment affects the crossing\u2019s operating environment, though it is **not identified as the specific gear involved in the Thanksgiving closure**. ([navcen.uscg.gov](https://www.navcen.uscg.gov/sites/default/files/pdf/lnms/lnm05012026.pdf?utm_source=openai))\n\n### Reporting guardrails\n- Don\u2019t claim the bridge itself failed, that anyone was injured, or that the bridge reopened at a particular time; the sources reviewed don\u2019t establish those facts.\n- For viewers planning a trip, point them to **DRPA\u2019s travel advisories** before departure. DRPA says unscheduled closures can occur and lane schedules can change; 6abc advised drivers to use alternate routes during the Thanksgiving closure. ([drpa.org](https://www.drpa.org/travel/travel-advisories.asp?utm_source=openai))",
+        "sources": [
+          {
+            "title": "Commodore Barry Bridge shut down in both directions after painting project setup comes loose - CBS Philadelphia",
+            "url": "https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/"
+          },
+          {
+            "title": "Commodore Barry Bridge shut down for emergency repairs",
+            "url": "https://6abc.com/post/commodore-barry-bridge-shut-down-emergency-repairs/20084527/"
+          },
+          {
+            "title": "DRPA | Projects | Commodore Barry Bridge Rehabilitation",
+            "url": "https://drpa.org/projects/commodore-barry-bridge-rehabilitation.html"
+          },
+          {
+            "title": "DRPA - Projects",
+            "url": "https://www.drpa.org/projects/commodore-barry-bridge-painting.html"
+          },
+          {
+            "title": "DRPA | Bridges | Commodore Barry Bridge",
+            "url": "https://www.drpa.org/bridges/commodore-barry-bridge.asp"
+          },
+          {
+            "title": "DRPA - News and Media",
+            "url": "https://www.drpa.org/news/news.asp?num=9911&param=2"
+          },
+          {
+            "title": "1/7/26, 12:37 PM",
+            "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/lnms/lnm05012026.pdf"
+          },
+          {
+            "title": "DRPA - Travel Info",
+            "url": "https://www.drpa.org/travel/travel-advisories.asp"
+          }
+        ]
+      },
+      {
+        "desk": "people",
+        "answer": "## Research note \u2014 Commodore Barry Bridge Thanksgiving closure\n\n**What reportedly happened:** On Thanksgiving morning, **November 26, 2026**, the Delaware River Port Authority closed the Commodore Barry Bridge in both directions after high winds loosened equipment for the bridge-painting project. 6abc reported that netting fell onto the roadway; CBS quoted the authority saying crews were making repairs and **\u201cThere is no estimated reopening time.\u201d** The reports describe a hazard involving temporary work gear\u2014not confirmed damage to the bridge itself. ([6abc.com](https://6abc.com/post/commodore-barry-bridge-shut-down-emergency-repairs/20084527/?utm_source=openai))\n\n**Why the gear matters:** The painting and rehabilitation work uses platforms and containment systems around the bridge\u2019s steel. In *ENR*, DRPA spokesperson **Mike Williams** said the containment system\u2019s exposure to wind can require lane closures; he said the truss must be painted in phases planned around wind-load analysis. That helps explain the documentary\u2019s central point: equipment installed to preserve the bridge can itself affect whether traffic can safely pass. ([enr.com](https://www.enr.com/articles/60344-windy-conditions-require-intricate-phasing-for-commodore-barry-bridge-blast-cleaning-and-repainting-project?utm_source=openai))\n\n**Who is affected, concretely:** The crossing links Chester, Pennsylvania, and Bridgeport, New Jersey, and carried **15.1 million vehicles in 2024**\u2014over 41,000 a day, according to *ENR*. For a documented example of disruption from the same rehabilitation, the *Philadelphia Inquirer* reported that summer work squeezed traffic to one lane each way overnight, with residual morning delays for commuters and Shore-bound travelers. That is evidence of real travel impacts from the project, **not** a measured delay or named traveler from the Thanksgiving shutdown. ([enr.com](https://www.enr.com/articles/60344-windy-conditions-require-intricate-phasing-for-commodore-barry-bridge-blast-cleaning-and-repainting-project?utm_source=openai))\n\n**What an ordinary viewer should take away:** On November 26, 6abc advised drivers to use alternate routes and said delays were expected; CBS reported no reopening estimate at its 6:48 a.m. update. A detour could mean extra time, but the reports do not quantify Thanksgiving delays or any added cost. They also do not report an injury; that does not establish that none occurred. The closure was a direct safety issue: officials said loose netting had reached travel lanes, and the authority described the roadway as unsafe. ([6abc.com](https://6abc.com/post/commodore-barry-bridge-shut-down-emergency-repairs/20084527/?utm_source=openai))\n\n**Viewer guidance:** Check DRPA\u2019s official travel advisories before setting out, rather than assuming the crossing\u2014or a detour\u2014is open and unrestricted. The authority warns that unscheduled closures can occur. The reports available for this note do not establish when the bridge reopened, whether one direction reopened first, or the actual travel-time and toll effects on diverted drivers. ([drpa.org](https://drpa.org/travel/travel-advisories.asp?utm_source=openai))",
+        "sources": [
+          {
+            "title": "Commodore Barry Bridge shut down for emergency repairs",
+            "url": "https://6abc.com/post/commodore-barry-bridge-shut-down-emergency-repairs/20084527/"
+          },
+          {
+            "title": "Windy Conditions Require Intricate Phasing for Commodore Barry Bridge Blast Cleaning and Repainting Project",
+            "url": "https://www.enr.com/articles/60344-windy-conditions-require-intricate-phasing-for-commodore-barry-bridge-blast-cleaning-and-repainting-project"
+          },
+          {
+            "title": "DRPA - Travel Info",
+            "url": "https://drpa.org/travel/travel-advisories.asp"
+          }
+        ]
+      },
+      {
+        "desk": "counter",
+        "answer": "## Research note \u2014 Commodore Barry Bridge, Thanksgiving closure\n\n**Reported trigger.** On Thanksgiving, **November 26, 2026**, the DRPA closed the bridge in both directions after high winds loosened equipment associated with the painting project. Reports differ in their level of detail: CBS described the painting \u201csetup\u201d coming loose; 6abc said netting fell onto the lanes, turning planned lane closures into a full closure. The closure was reported as having no estimated reopening time. ([cbsnews.com](https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/?utm_source=openai))\n\n**What the quick headlines miss.** The temporary enclosure isn\u2019t just a contractor\u2019s tarp: DRPA says sealed containment is used to capture debris and **lead-based paint** during blasting, protecting travelers and the surrounding environment. So the non-obvious link is that keeping the crossing safe during maintenance depends on keeping the worksite\u2019s containment secure\u2014not only on the bridge\u2019s permanent structure. ([drpa.org](https://drpa.org/news/news.asp?Archive=1&num=10232&param=2&utm_source=openai))\n\n**Counter-evidence / disagreement.** I found **no substantive expert disagreement** about the reported immediate trigger; the coverage appears to trace back to DRPA statements, rather than independent engineering investigations. But it would overstate the evidence to call this a bridge-structure failure: the reports describe loosened project equipment and a roadway hazard, and do not report structural damage. That absence is not proof that the bridge had no damage. Separately, an engineering trade report says the painting enclosure\u2019s wind loads were analyzed and some truss members strengthened for project loads\u2014but it does not say whether that analysis or strengthening relates to this incident. ([cbsnews.com](https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/?utm_source=openai))\n\n**Still unknown.** The reviewed reports don\u2019t establish exactly what component failed, why it came loose, whether anyone was injured, whether the bridge itself was damaged, or when it reopened. The accounts\u2019 differing descriptions\u2014\u201csetup,\u201d \u201cnetting,\u201d and cables/tarps\u2014shouldn\u2019t be treated as a confirmed engineering diagnosis. ([cbsnews.com](https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/?utm_source=openai))\n\n**Why viewers should care.** DRPA says the bridge carried **15.1 million vehicles in 2024**, averaging more than 41,000 daily crossings. The practical takeaway: a crossing\u2019s status can change because of temporary work equipment and weather, so check **DRPA\u2019s official travel advisories** before setting out; the authority warns that unscheduled closures can occur. ([drpa.org](https://www.drpa.org/travel/travel-advisories.asp?utm_source=openai))",
+        "sources": [
+          {
+            "title": "Commodore Barry Bridge shut down in both directions after painting project setup comes loose - CBS Philadelphia",
+            "url": "https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/"
+          },
+          {
+            "title": "DRPA - News and Media",
+            "url": "https://drpa.org/news/news.asp?Archive=1&num=10232&param=2"
+          },
+          {
+            "title": "DRPA - Travel Info",
+            "url": "https://www.drpa.org/travel/travel-advisories.asp"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Commodore Barry Bridge shut down for emergency repairs",
+        "url": "https://6abc.com/post/commodore-barry-bridge-shut-down-emergency-repairs/20084527/"
+      },
+      {
+        "title": "DRPA | Projects | Commodore Barry Bridge Rehabilitation",
+        "url": "https://drpa.org/projects/commodore-barry-bridge-rehabilitation.html"
+      },
+      {
+        "title": "Delaware County Dispatches",
+        "url": "https://api.delcodispatch.com/Pages/Simple"
+      },
+      {
+        "title": "Commodore Barry Bridge shut down in both directions after painting project setup comes loose - CBS Philadelphia",
+        "url": "https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/?intcid=CNR-01-0623"
+      },
+      {
+        "title": "DRPA - Travel Info",
+        "url": "https://www.drpa.org/travel/travel-advisories.asp"
+      },
+      {
+        "title": "Commodore Barry Bridge shut down in both directions after painting project setup comes loose - CBS Philadelphia",
+        "url": "https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/"
+      },
+      {
+        "title": "DRPA - Projects",
+        "url": "https://www.drpa.org/projects/commodore-barry-bridge-painting.html"
+      },
+      {
+        "title": "DRPA | Bridges | Commodore Barry Bridge",
+        "url": "https://www.drpa.org/bridges/commodore-barry-bridge.asp"
+      },
+      {
+        "title": "DRPA - News and Media",
+        "url": "https://www.drpa.org/news/news.asp?num=9911&param=2"
+      },
+      {
+        "title": "1/7/26, 12:37 PM",
+        "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/lnms/lnm05012026.pdf"
+      },
+      {
+        "title": "Windy Conditions Require Intricate Phasing for Commodore Barry Bridge Blast Cleaning and Repainting Project",
+        "url": "https://www.enr.com/articles/60344-windy-conditions-require-intricate-phasing-for-commodore-barry-bridge-blast-cleaning-and-repainting-project"
+      },
+      {
+        "title": "DRPA - Travel Info",
+        "url": "https://drpa.org/travel/travel-advisories.asp"
+      },
+      {
+        "title": "DRPA - News and Media",
+        "url": "https://drpa.org/news/news.asp?Archive=1&num=10232&param=2"
+      }
+    ],
+    "searches": [
+      "Commodore Barry Bridge Thanksgiving shut down painting gear wind 2026",
+      "Commodore Barry Bridge shut down emergency repairs Thanksgiving painting equipment loosened",
+      "site:drpa.org Commodore Barry Bridge closure Thanksgiving painting equipment wind",
+      "Commodore Barry Bridge closed to traffic wind painting gear November",
+      "site:drpa.org \"Commodore Barry Bridge\" \"November 26, 2026\" closed",
+      "DRPA Facebook Commodore Barry Bridge November 26 2026 6:15",
+      "site:drpa.org/news Commodore Barry Bridge painting project closure Thanksgiving 2026",
+      "Commodore Barry Bridge shut down for emergency repairs Thanksgiving painting gear wind loose 6abc",
+      "Commodore Barry Bridge painting project setup comes loose Thanksgiving CBS News",
+      "Commodore Barry Bridge closed Thanksgiving high winds painting equipment numbers bridge length cost traffic",
+      "Commodore Barry Bridge closure Thanksgiving painting gear Delco Times NJ.com",
+      "site:drpa.org Commodore Barry Bridge facts length 13,912 feet lanes 2024 vehicles 15.1 million",
+      "site:drpa.org Commodore Barry Bridge Thanksgiving November 26 2026 closure netting loose",
+      "Commodore Barry Bridge opened 1974 cost length official DRPA facts",
+      "Commodore Barry Bridge project $220 million exact painting work April 2025 early 2028 DRPA",
+      "site:delcotimes.com \"Commodore Barry Bridge\" \"Thanksgiving\" closed painting netting November 26 2026",
+      "site:nj.com \"N.J. bridge closes\" Commodore Barry Thanksgiving painting gear wind November 26 2026",
+      "Delco Times Commodore Barry Bridge closed traffic November 26 2026 netting",
+      "DRPA Commodore Barry Bridge closure Thanksgiving Nov 26 2026 official Facebook update",
+      "Commodore Barry Bridge shut down emergency repairs painting equipment Thanksgiving wind official Delaware River Port Authority",
+      "\"Commodore Barry Bridge\" \"Thanksgiving\" painting gear quote official",
+      "Commodore Barry Bridge closure Thanksgiving 2026 painting equipment closure affected drivers detour",
+      "site:drpa.org Commodore Barry Bridge closure painting equipment wind Thanksgiving",
+      "\"Commodore Barry Bridge\" \"November 26, 2026\" delay drivers Thanksgiving",
+      "\"Commodore Barry Bridge\" \"no estimated reopening\" November 26 2026 DRPA",
+      "\"Commodore Barry Bridge\" Thanksgiving closure drivers affected quote 6abc November 26",
+      "Commodore Barry Bridge closed Thanksgiving 2026 NJ.com high winds painting netting traffic detour",
+      "Commodore Barry bridge Thanksgiving closure \"said\" official named DRPA November 26 2026",
+      "Commodore Barry Bridge painting project Rebecca Clark quote wind temporary platforms ENR",
+      "site:delcotimes.com Commodore Barry Bridge closed Thanksgiving November 26 2026",
+      "NJ.com Commodore Barry Bridge closed painting equipment Thanksgiving 2026 quote",
+      "Commodore Barry Bridge Thanksgiving 2026 painting gear wind closed both directions",
+      "\"Commodore Barry Bridge\" \"painting\" Thanksgiving wind loose gear",
+      "site:drpa.org Commodore Barry Bridge closure Thanksgiving painting equipment",
+      "Commodore Barry Bridge painting project setup comes loose CBS News Thanksgiving",
+      "site:drpa.org \"Commodore Barry Bridge\" \"November 26, 2026\" closed",
+      "\"Commodore Barry Bridge\" \"netting fell\" November 26 2026",
+      "Commodore Barry Bridge painting containment netting blast cleaning environmental official DRPA",
+      "Commodore Barry Bridge painting project wind containment temporary platform interview Skanska ENR",
+      "DRPA Commodore Barry Bridge closure Thanksgiving November 26 2026 update reopen official",
+      "site:drpa.org \"closed\" \"Commodore Barry\" \"November 26\"",
+      "Commodore Barry Bridge closed reopened Nov 26 2026 latest Thanksgiving"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "The Commodore Barry Bridge carries U.S. 322 across the Delaware River between Chester, Pennsylvania, and Bridgeport, New Jersey.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Delaware River Port Authority",
+          "url": "https://drpa.org/projects/commodore-barry-bridge-rehabilitation.html",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F1"
+        },
+        {
+          "claim": "The bridge is 13,912 feet long.",
+          "figure": "13,912 feet",
+          "comparison": "About 2.6 miles",
+          "kind": "number",
+          "source": "Delaware River Port Authority",
+          "url": "https://www.drpa.org/bridges/commodore-barry-bridge.asp",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F2"
+        },
+        {
+          "claim": "The bridge has five lanes.",
+          "figure": "five lanes",
+          "comparison": "",
+          "kind": "number",
+          "source": "Delaware River Port Authority",
+          "url": "https://www.drpa.org/bridges/commodore-barry-bridge.asp",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F3"
+        },
+        {
+          "claim": "The bridge contains 49,000 tons of structural steel.",
+          "figure": "49,000 tons",
+          "comparison": "",
+          "kind": "number",
+          "source": "Delaware River Port Authority",
+          "url": "https://www.drpa.org/bridges/commodore-barry-bridge.asp",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F4"
+        },
+        {
+          "claim": "The authority's rehabilitation page puts 2024 bridge traffic at 15.1 million vehicles.",
+          "figure": "15.1 million vehicles",
+          "comparison": "More than 41,000 a day, or roughly one crossing every two seconds averaged over the year",
+          "kind": "number",
+          "source": "Delaware River Port Authority",
+          "url": "https://drpa.org/projects/commodore-barry-bridge-rehabilitation.html",
+          "date": "2024",
+          "confidence": "confirmed",
+          "id": "F5"
+        },
+        {
+          "claim": "The authority's separate bridge profile puts 2024 two-way traffic at 15.3 million vehicles.",
+          "figure": "15.3 million vehicles",
+          "comparison": "",
+          "kind": "counter",
+          "source": "Delaware River Port Authority",
+          "url": "https://www.drpa.org/bridges/commodore-barry-bridge.asp",
+          "date": "2024",
+          "confidence": "confirmed",
+          "id": "F6"
+        },
+        {
+          "claim": "The authority lists the cost of the full rehabilitation project, which includes painting, at $220 million.",
+          "figure": "$220 million",
+          "comparison": "",
+          "kind": "number",
+          "source": "Delaware River Port Authority",
+          "url": "https://drpa.org/projects/commodore-barry-bridge-rehabilitation.html",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F7"
+        },
+        {
+          "claim": "The authority expects the rehabilitation project to be completed in early 2028.",
+          "figure": "early 2028",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Delaware River Port Authority",
+          "url": "https://drpa.org/projects/commodore-barry-bridge-rehabilitation.html",
+          "date": "early 2028",
+          "confidence": "estimate",
+          "id": "F8"
+        },
+        {
+          "claim": "Before this project, the bridge's steel had not received maintenance painting since 1996.",
+          "figure": "1996",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Delaware River Port Authority",
+          "url": "https://www.drpa.org/projects/commodore-barry-bridge-painting.html",
+          "date": "1996",
+          "confidence": "confirmed",
+          "id": "F9"
+        },
+        {
+          "claim": "Repainting is intended to protect the bridge's steel from deterioration.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Delaware River Port Authority",
+          "url": "https://drpa.org/projects/commodore-barry-bridge-rehabilitation.html",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F10"
+        },
+        {
+          "claim": "The project uses sealed containment to catch lead-based paint debris during blasting.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Delaware River Port Authority",
+          "url": "https://drpa.org/news/news.asp?Archive=1&num=10232&param=2",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F11"
+        },
+        {
+          "claim": "The project's temporary under-deck equipment can reduce clearance for vessels by up to 5 feet.",
+          "figure": "up to 5 feet",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "U.S. Coast Guard",
+          "url": "https://www.navcen.uscg.gov/sites/default/files/pdf/lnms/lnm05012026.pdf",
+          "date": "2026",
+          "confidence": "confirmed",
+          "id": "F12"
+        },
+        {
+          "claim": "The authority attributed the loosening of the painting equipment on Thanksgiving morning to high winds.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "CBS Philadelphia",
+          "url": "https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/",
+          "date": "November 26, 2026",
+          "confidence": "reported",
+          "id": "F13"
+        },
+        {
+          "claim": "Netting from the painting setup reportedly fell onto the travel lanes.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "6abc",
+          "url": "https://6abc.com/post/commodore-barry-bridge-shut-down-emergency-repairs/20084527/",
+          "date": "November 26, 2026",
+          "confidence": "reported",
+          "id": "F14"
+        },
+        {
+          "claim": "The bridge was closed in both directions on Thanksgiving morning.",
+          "figure": "both directions",
+          "comparison": "A full shutdown rather than the planned lane closures",
+          "kind": "timeline",
+          "source": "6abc",
+          "url": "https://6abc.com/post/commodore-barry-bridge-shut-down-emergency-repairs/20084527/",
+          "date": "November 26, 2026",
+          "confidence": "reported",
+          "id": "F15"
+        },
+        {
+          "claim": "A county dispatch log recorded fire-police assistance with closing bridge ramps and entrances at 5:44 a.m.",
+          "figure": "5:44 a.m.",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Delaware County Dispatches",
+          "url": "https://api.delcodispatch.com/Pages/Simple",
+          "date": "November 26, 2026",
+          "confidence": "confirmed",
+          "id": "F16"
+        },
+        {
+          "claim": "The authority said crews were making emergency repairs that morning.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "6abc",
+          "url": "https://6abc.com/post/commodore-barry-bridge-shut-down-emergency-repairs/20084527/",
+          "date": "November 26, 2026",
+          "confidence": "reported",
+          "id": "F17"
+        },
+        {
+          "claim": "The authority had no reopening estimate at the time of the morning coverage.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "CBS Philadelphia",
+          "url": "https://www.cbsnews.com/philadelphia/news/commodore-barry-bridge-closed-both-directions-high-winds/",
+          "date": "November 26, 2026",
+          "confidence": "reported",
+          "id": "F18"
+        },
+        {
+          "claim": "The authority warns that unscheduled closures can occur.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "Delaware River Port Authority",
+          "url": "https://www.drpa.org/travel/travel-advisories.asp",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F19"
+        }
+      ],
+      "surprise": "The bridge's painting project uses a temporary enclosure to keep lead-based paint debris from escaping during blasting.",
+      "human_stake": "A driver headed across the river during the shutdown had to wait or find another crossing, without a reopening estimate in the morning reports.",
+      "viewer_relevance": "Check DRPA's official travel advisories before setting out: weather and temporary work equipment can affect whether the crossing is open. The supplied coverage does not establish current conditions or a new development that warrants another breaking-news report.",
+      "open_questions": [
+        "When did the bridge reopen, and did both directions reopen at once?",
+        "Which component came loose first, and how did it fail?",
+        "Was any part of the permanent bridge structure damaged?",
+        "Was anyone injured?",
+        "How much extra time or cost did diverted drivers face?",
+        "Why do the authority's two pages give different traffic totals for 2024?"
+      ],
+      "visual_world": [
+        "Wide shot of the steel truss crossing the Delaware River",
+        "U.S. 322 approach sign near the bridge",
+        "Traffic moving across a bridge deck in both directions",
+        "Temporary containment sheeting around steelwork, labeled illustrative unless verified as this project",
+        "Work platform suspended beneath a bridge deck, labeled illustrative unless verified as this project",
+        "Close-up of netting fastened to a work frame, labeled illustrative",
+        "Barricades across a bridge entrance ramp, labeled illustrative unless verified as the Thanksgiving closure",
+        "Wind moving temporary sheeting, labeled illustrative and not presented as footage of the failure"
+      ]
+    }
+  },
+  "treatment": {
+    "logline": "Hold the repeat reel: loose painting equipment reportedly shut the Commodore Barry Bridge in both directions on Thanksgiving, but the supplied coverage establishes neither a new development nor whether drivers can use the crossing now.",
+    "central_question": "How did temporary painting equipment reportedly shut down both directions of the Commodore Barry Bridge?",
+    "surprise": "Crews use a temporary sealed enclosure to catch lead-based paint debris while blasting old paint off the bridge\u2019s steel.",
+    "viewer_stakes": "Drivers should check the Delaware River Port Authority\u2019s official travel advisories before relying on the U.S. 322 crossing; the Thanksgiving reports do not establish current conditions.",
+    "subscribe_promise": "Separate what the painting equipment was designed to do, what reportedly went wrong, and what drivers can verify before leaving.",
+    "beats": [],
+    "runtime_reason": "No runtime is assigned because the brief flags this as a repeat and the supplied material offers no substantive update that warrants another breaking-news reel.",
+    "runtime_s": 0,
+    "notes": [
+      "treatment uses none of the dossier's numbers ['F2', 'F3', 'F4', 'F5', 'F7']: the story has no scale"
+    ]
+  },
+  "target_duration_s": 52,
+  "cold_viewer": {
+    "understood": true,
+    "retell": "On Thanksgiving, high winds reportedly loosened equipment used to repaint the Commodore Barry Bridge, and fallen netting stopped traffic in both directions, disrupting a heavily used crossing.",
+    "opening_promise": "The opening clearly identifies the bridge, the equipment incident, and the immediate stakes: traffic stopped both ways.",
+    "ending_payoff": "The ending advises checking travel advisories because the reports don\u2019t say whether the bridge is open, then asks what drivers would do; it doesn\u2019t resolve the bridge\u2019s status.",
+    "confusion": "The script says netting fell but does not establish which part of the painting equipment failed first; it clearly flags that uncertainty.",
+    "learned": "The repainting project uses sealed containment to catch lead-based paint debris during blasting.",
+    "number": "15.1 million vehicles crossed the bridge in 2024.",
+    "worth_following": true,
+    "why": "The traffic volume and the specific lead-containment detail add concrete information beyond a generic traffic alert."
+  },
+  "script": {
+    "title": "HOLD: How Painting Gear Shut a Bridge",
+    "description": "HOLD: Publish a follow-up only when DRPA confirms a substantive change that affects drivers. Thanksgiving reports do not establish whether the bridge is open now. Sources: Delaware River Port Authority, CBS Philadelphia, 6abc. #CommodoreBarryBridge #TrafficUpdates #DelawareRiver",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "On Thanksgiving, gear used to repaint the Commodore Barry Bridge reportedly came loose. Traffic stopped in both directions.",
+        "text": "Painting gear, two-way shutdown",
+        "kicker": "Thanksgiving closure",
+        "value": "",
+        "value_cue": "",
+        "label": "Illustrative footage",
+        "source": "CBS Philadelphia; 6abc",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "steel bridge aerial",
+          "bridge road closure"
+        ],
+        "emphasis": [
+          "both directions"
+        ],
+        "fact_ids": [
+          "F13",
+          "F15"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "This crossing between Pennsylvania and New Jersey carried fifteen point one million vehicles in twenty twenty-four, according to the Delaware River Port Authority. That's more than forty-one thousand a day on average.",
+        "text": "",
+        "kicker": "Crossing traffic",
+        "value": "15.1M",
+        "value_cue": "fifteen point one million",
+        "label": "Vehicles in 2024",
+        "source": "Delaware River Port Authority project page",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "bridge traffic aerial",
+          "cars crossing river"
+        ],
+        "emphasis": [
+          "more than forty-one thousand a day"
+        ],
+        "fact_ids": [
+          "F1",
+          "F5"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Crews are repainting the steel to protect it from deterioration. The authority said high winds loosened painting equipment that morning.",
+        "text": "Wind loosened equipment",
+        "kicker": "What happened",
+        "value": "",
+        "value_cue": "",
+        "label": "Illustrative footage",
+        "source": "DRPA; CBS Philadelphia",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "bridge maintenance painting",
+          "wind construction covering"
+        ],
+        "emphasis": [
+          "high winds"
+        ],
+        "fact_ids": [
+          "F10",
+          "F13"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Netting reportedly fell onto the travel lanes. Instead of planned lane closures, drivers lost the whole crossing.",
+        "text": "The whole crossing shut",
+        "kicker": "The disruption",
+        "value": "",
+        "value_cue": "",
+        "label": "Illustrative footage",
+        "source": "6abc",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "construction netting close up",
+          "bridge road closure"
+        ],
+        "emphasis": [
+          "the whole crossing"
+        ],
+        "fact_ids": [
+          "F14",
+          "F15"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Here's the overlooked detail: the project uses sealed containment to catch lead-based paint debris during blasting. The reports don't establish which component failed first.",
+        "text": "Containment catches paint debris",
+        "kicker": "The complication",
+        "value": "",
+        "value_cue": "",
+        "label": "Illustrative footage",
+        "source": "Delaware River Port Authority",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "bridge painting enclosure",
+          "industrial blasting containment"
+        ],
+        "emphasis": [
+          "lead-based paint debris"
+        ],
+        "fact_ids": [
+          "F11"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "Those reports don't tell us whether the bridge is open now, so check the port authority's travel advisories before you leave. If both directions shut down, would you wait for a reopening estimate or take another crossing?",
+        "text": "Check advisories before leaving",
+        "kicker": "What to watch",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "DRPA travel advisories",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "Wait or take another crossing?",
+        "cta_cue": "If both directions shut down, would you wait for a reopening estimate or take another crossing?",
+        "turn": false,
+        "queries": [
+          "phone traffic information",
+          "highway bridge entrance"
+        ],
+        "emphasis": [
+          "whether the bridge is open now"
+        ],
+        "fact_ids": [
+          "F19"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "clarity": 6,
+      "emotional_arc": 6,
+      "value": 7,
+      "novelty": 6,
+      "factuality": 9,
+      "pacing": 6,
+      "cta": 6
+    },
+    "issues": [
+      {
+        "id": "n2",
+        "beat": 5,
+        "criterion": "clarity",
+        "severity": "major",
+        "problem": "The hook now makes sense on first listen, but the turn introduces technical language and can still make viewers assume the fallen netting was part of the sealed enclosure.",
+        "fix": "Replace the VO with: \u201cWhen crews blast old paint off the steel, they use a sealed enclosure to catch debris from the lead-based paint. The reports don\u2019t say whether that enclosure came loose.\u201d"
+      },
+      {
+        "id": "n3",
+        "beat": 2,
+        "criterion": "pacing",
+        "severity": "minor",
+        "problem": "Combining geography and scale helps, but reading out the annual total and then its daily equivalent delays the answer to the hook. The daily average does the work on its own.",
+        "fix": "Use this VO: \u201cMore than forty-one thousand vehicles a day used this Pennsylvania\u2013New Jersey crossing on average in 2024.\u201d Keep 15.1M and the DRPA project-page attribution on screen."
+      },
+      {
+        "id": "n5",
+        "beat": 6,
+        "criterion": "factuality",
+        "severity": "minor",
+        "problem": "The incident beats now label generic footage, but the final beat still has no label. A generic shot of a bridge entrance could be read as showing current conditions.",
+        "fix": "If using an unverified bridge-entrance shot, set the on-screen label to \u201cIllustrative footage.\u201d"
+      }
+    ],
+    "rulings": [],
+    "unsupported_claims": [],
+    "strongest_moment": "Beat 4 makes the consequence concrete: netting reportedly fell onto the travel lanes, and what was supposed to be a lane restriction became a shutdown in both directions.",
+    "ship_condition": "Hold until the Delaware River Port Authority confirms a substantive change that affects drivers, then lead with that verified update.",
+    "summary": "The revision correctly restores the hold and improves the opener, puts traffic scale earlier, and gives drivers a specific choice to discuss. The equipment angle adds value, but it isn\u2019t new reporting. Make the distinction between the fallen netting and the project\u2019s sealed enclosure explicit before this airs.",
+    "weighted": 6.94,
+    "lint": [
+      "beats [1, 4, 5] narrate who reported what ('according to', 'reported', 'update'): tell the story itself, name a source in voice at most 2 times and let on-screen labels carry the rest"
+    ],
+    "verdict": "revise"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 2.99,
+      "lint": 1,
+      "unsupported": 0,
+      "scores": {
+        "hook": 0,
+        "clarity": 4,
+        "emotional_arc": 0,
+        "value": 3,
+        "novelty": 0,
+        "factuality": 9,
+        "pacing": 0,
+        "cta": 0
+      },
+      "notes": 0
+    },
+    {
+      "attempt": 2,
+      "weighted": 5.94,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 4,
+        "emotional_arc": 5,
+        "value": 6,
+        "novelty": 6,
+        "factuality": 9,
+        "pacing": 4,
+        "cta": 4
+      },
+      "notes": 5
+    },
+    {
+      "attempt": 3,
+      "weighted": 6.98,
+      "lint": 1,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 7,
+        "emotional_arc": 6,
+        "value": 7,
+        "novelty": 6,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 7
+      },
+      "notes": 3
+    },
+    {
+      "attempt": 4,
+      "weighted": 6.94,
+      "lint": 1,
+      "unsupported": 0,
+      "scores": {
+        "hook": 7,
+        "clarity": 6,
+        "emotional_arc": 6,
+        "value": 7,
+        "novelty": 6,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 6
+      },
+      "notes": 3,
+      "quality_repair": true
+    }
+  ],
+  "negotiation": {
+    "result": "stalemate",
+    "revisions": 3,
+    "arbitration": null,
+    "transcript": [
+      {
+        "round": 1,
+        "angle": "A look back at how temporary painting equipment reportedly shut the crossing, without presenting the closure as a new development.",
+        "gain": 2.95,
+        "fixed_hard_failures": true,
+        "responses": [
+          {
+            "id": "lint1",
+            "decision": "accept",
+            "reason": "Added a complete, clearly dated script that distinguishes the Thanksgiving shutdown from current conditions."
+          }
+        ],
+        "rulings": []
+      },
+      {
+        "round": 2,
+        "angle": "On hold: explain how temporary painting equipment reportedly disrupted a major crossing, without presenting the Thanksgiving closure as current.",
+        "gain": 1.04,
+        "fixed_hard_failures": false,
+        "responses": [
+          {
+            "id": "n1",
+            "decision": "accept",
+            "reason": "The script remains on hold; the description includes the requested publication condition."
+          },
+          {
+            "id": "n2",
+            "decision": "accept",
+            "reason": "The hook introduces the painting gear first. Netting and sealed containment are described separately."
+          },
+          {
+            "id": "n3",
+            "decision": "accept",
+            "reason": "The geography and traffic scale are merged, and the consequence beat contrasts the shutdown with planned lane closures."
+          },
+          {
+            "id": "n4",
+            "decision": "accept",
+            "reason": "The ending keeps the advisory instruction and asks the more specific question."
+          },
+          {
+            "id": "n5",
+            "decision": "accept",
+            "reason": "Each beat carries an illustrative-footage label for generic visuals."
+          }
+        ],
+        "rulings": []
+      },
+      {
+        "round": 3,
+        "gain": 0,
+        "angle": "Held follow-up: explain how temporary painting gear reportedly affected the crossing, while separating the known shutdown from unverified current conditions.",
+        "quality_repair": true,
+        "responses": [
+          {
+            "id": "n1",
+            "decision": "accept",
+            "reason": "The script is held, not cleared for publication. The description carries the requested follow-up condition."
+          },
+          {
+            "id": "n2",
+            "decision": "accept",
+            "reason": "The hook introduces the painting gear; the netting and sealed containment are described separately."
+          },
+          {
+            "id": "n3",
+            "decision": "accept",
+            "reason": "Geography and traffic scale are combined, and the consequence beat contrasts the shutdown with planned lane closures."
+          },
+          {
+            "id": "n4",
+            "decision": "accept",
+            "reason": "The ending keeps the advisory instruction and asks about the driver's choice."
+          },
+          {
+            "id": "n5",
+            "decision": "accept",
+            "reason": "Beats using generic work, weather or closure footage carry an illustrative-footage label."
+          },
+          {
+            "id": "cold-viewer",
+            "decision": "accept",
+            "reason": "The hook names the bridge, the painting gear and the two-way shutdown without claiming which component failed first."
+          }
+        ],
+        "rulings": []
+      }
+    ]
+  },
+  "reason": "script.lint=1; script.critic_score=6.94; script.cold_viewer=On Thanksgiving, high winds reportedly loosened equipment used to repaint the Commodore Barry Bridge, and fallen netting stopped traffic in both directions, disrupting a heavily used crossing.",
+  "finished": "2026-11-26T19:22:22",
+  "cost_usd": 0.312091,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.006446,
+    "research": 0.122565,
+    "fact_desk": 0.033088,
+    "treatment": 0.01158,
+    "writing": 0.097199,
+    "script_repair": 0.041043,
+    "script_qa": 0.041213
+  },
+  "ai_calls": 18,
+  "export_errors": [],
+  "errors": []
+}

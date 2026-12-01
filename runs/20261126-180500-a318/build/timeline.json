@@ -1,0 +1,1415 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 140,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 28,
+    "queries": [
+     "construction safety netting"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/construction-safety-netting/32244799.mp4",
+    "in": 6.067,
+    "speed": 1.0,
+    "luma": 129.0,
+    "query": "construction safety netting",
+    "credit": {
+     "author": "Usman AbdulrasheedGambo",
+     "url": "https://www.pexels.com/video/construction-workers-on-an-elevated-platform-32244799/"
+    },
+    "fit": 6,
+    "why": "Workers beside green construction safety netting",
+    "judged": "vision",
+    "motion": "loop"
+   },
+   {
+    "start": 28,
+    "frames": 28,
+    "queries": [
+     "river bridge aerial"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/river-bridge-aerial/31279826.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 98.2,
+    "query": "river bridge aerial",
+    "credit": {
+     "author": "Jabriel",
+     "url": "https://www.pexels.com/video/aerial-view-of-river-with-parallel-bridges-31279826/"
+    },
+    "fit": 7,
+    "why": "Top-down bridge roadway with vehicles",
+    "judged": "vision"
+   },
+   {
+    "start": 56,
+    "frames": 28,
+    "queries": [
+     "bridge road barriers"
+    ],
+    "punch": 15,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bridge-road-barriers/28872834.mp4",
+    "in": 7.15,
+    "speed": 1.0,
+    "luma": 77.7,
+    "query": "bridge road barriers",
+    "credit": {
+     "author": "AP Vibes",
+     "url": "https://www.pexels.com/video/city-night-construction-zone-with-traffic-28872834/"
+    },
+    "fit": 8,
+    "why": "Road barricades closing a city street",
+    "judged": "vision"
+   },
+   {
+    "start": 84,
+    "frames": 28,
+    "queries": [
+     "bridge road traffic"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bridge-road-traffic/34779266.mp4",
+    "in": 2.15,
+    "speed": 1.0,
+    "luma": 101.6,
+    "query": "bridge road traffic",
+    "credit": {
+     "author": "Adnan Karimi",
+     "url": "https://www.pexels.com/video/driving-across-the-iconic-sydney-harbour-bridge-34779266/"
+    },
+    "fit": 8,
+    "why": "Cars driving beneath a steel bridge structure",
+    "judged": "vision"
+   },
+   {
+    "start": 112,
+    "frames": 28,
+    "queries": [
+     "construction safety netting"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/construction-safety-netting/32244801.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 150.8,
+    "query": "construction safety netting",
+    "credit": {
+     "author": "Usman AbdulrasheedGambo",
+     "url": "https://www.pexels.com/video/construction-worker-securing-scaffolding-cables-32244801/"
+    },
+    "fit": 6,
+    "why": "Workers handle netting at a construction site",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Fallen",
+    "s": 0.25,
+    "e": 0.55,
+    "timing": "transcribed"
+   },
+   {
+    "text": "netting",
+    "s": 0.55,
+    "e": 0.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shut",
+    "s": 0.93,
+    "e": 1.21,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 1.21,
+    "e": 1.41,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Commodore",
+    "s": 1.41,
+    "e": 1.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Barry",
+    "s": 1.73,
+    "e": 1.99,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bridge",
+    "s": 1.99,
+    "e": 2.39,
+    "timing": "transcribed"
+   },
+   {
+    "text": "both",
+    "s": 2.39,
+    "e": 2.67,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "ways",
+    "s": 2.67,
+    "e": 3.07,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "on",
+    "s": 3.07,
+    "e": 3.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thanksgiving",
+    "s": 3.35,
+    "e": 3.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "morning.",
+    "s": 3.73,
+    "e": 4.109999999999999,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "title",
+  "start": 140,
+  "frames": 148,
+  "shots": [
+   {
+    "start": 140,
+    "frames": 49,
+    "queries": [
+     "river bridge aerial"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/river-bridge-aerial/12107267.mp4",
+    "in": 3.9,
+    "speed": 1.0,
+    "luma": 105.1,
+    "query": "river bridge aerial",
+    "credit": {
+     "author": "utopia 36",
+     "url": "https://www.pexels.com/video/river-in-kiev-12107267/"
+    },
+    "fit": 8,
+    "why": "Aerial river bridge between wooded banks",
+    "judged": "vision"
+   },
+   {
+    "start": 189,
+    "frames": 48,
+    "queries": [
+     "Chester Pennsylvania waterfront"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/chester-pennsylvania-waterfront/4687307.mp4",
+    "in": 15.4,
+    "speed": 1.0,
+    "luma": 102.2,
+    "query": "Chester Pennsylvania waterfront",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/drone-footage-of-a-city-4687307/"
+    },
+    "fit": 4,
+    "why": "Philadelphia skyline across waterfront",
+    "judged": "vision"
+   },
+   {
+    "start": 237,
+    "frames": 51,
+    "queries": [
+     "Bridgeport New Jersey waterfront"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bridgeport-new-jersey-waterfront/28465172.mp4",
+    "in": 4.4,
+    "speed": 1.0,
+    "luma": 157.7,
+    "query": "Bridgeport New Jersey waterfront",
+    "credit": {
+     "author": "Nika Navi",
+     "url": "https://www.pexels.com/video/white-sailboat-in-new-york-city-28465172/"
+    },
+    "fit": 4,
+    "why": "Sailboats near a low waterfront",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 4.778,
+    "e": 4.85,
+    "timing": "transcribed"
+   },
+   {
+    "text": "port",
+    "s": 4.85,
+    "e": 5.03,
+    "timing": "transcribed"
+   },
+   {
+    "text": "authority",
+    "s": 5.03,
+    "e": 5.37,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 5.37,
+    "e": 5.67,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 5.67,
+    "e": 5.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bridge",
+    "s": 5.89,
+    "e": 6.05,
+    "timing": "transcribed"
+   },
+   {
+    "text": "links",
+    "s": 6.05,
+    "e": 6.39,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chester,",
+    "s": 6.39,
+    "e": 6.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Pennsylvania,",
+    "s": 7.33,
+    "e": 7.37,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 7.922,
+    "e": 8.01,
+    "timing": "estimated"
+   },
+   {
+    "text": "Bridgeport,",
+    "s": 8.01,
+    "e": 8.53,
+    "timing": "transcribed"
+   },
+   {
+    "text": "New",
+    "s": 8.63,
+    "e": 8.75,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Jersey.",
+    "s": 8.75,
+    "e": 9.09,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "headline",
+  "start": 288,
+  "frames": 161,
+  "shots": [
+   {
+    "start": 288,
+    "frames": 50,
+    "queries": [
+     "bridge approach traffic"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bridge-approach-traffic/14691527.mp4",
+    "in": 25.9,
+    "speed": 1.0,
+    "luma": 85.8,
+    "query": "bridge approach traffic",
+    "credit": {
+     "author": "Marc Espejo",
+     "url": "https://www.pexels.com/video/drone-footage-of-vehicles-crossing-a-bridge-14691527/"
+    },
+    "fit": 8,
+    "why": "Aerial view of traffic crossing bridge",
+    "judged": "vision"
+   },
+   {
+    "start": 338,
+    "frames": 42,
+    "queries": [
+     "highway exit traffic"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/highway-exit-traffic/4036023.mp4",
+    "in": 15.4,
+    "speed": 1.0,
+    "luma": 166.8,
+    "query": "highway exit traffic",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/drone-footage-of-cars-on-the-road-4036023/"
+    },
+    "fit": 9,
+    "why": "Exit and alternate route signs over highway",
+    "judged": "vision"
+   },
+   {
+    "start": 380,
+    "frames": 69,
+    "queries": [
+     "road direction signs"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/road-direction-signs/38952664.mp4",
+    "in": 12.4,
+    "speed": 1.0,
+    "luma": 126.3,
+    "query": "road direction signs",
+    "credit": {
+     "author": "Sammy Marrco",
+     "url": "https://www.pexels.com/video/bustling-city-intersection-with-traffic-flow-38952664/"
+    },
+    "fit": 9,
+    "why": "Overhead green direction signs at intersection",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Six",
+    "s": 9.715,
+    "e": 9.99,
+    "timing": "transcribed"
+   },
+   {
+    "text": "A",
+    "s": 9.99,
+    "e": 10.123,
+    "timing": "estimated"
+   },
+   {
+    "text": "B",
+    "s": 10.123,
+    "e": 10.257,
+    "timing": "estimated"
+   },
+   {
+    "text": "C",
+    "s": 10.257,
+    "e": 10.39,
+    "timing": "estimated"
+   },
+   {
+    "text": "reported",
+    "s": 10.39,
+    "e": 11.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 11.01,
+    "e": 11.37,
+    "timing": "transcribed"
+   },
+   {
+    "text": "drivers",
+    "s": 11.37,
+    "e": 11.67,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 11.67,
+    "e": 11.95,
+    "timing": "transcribed"
+   },
+   {
+    "text": "advised",
+    "s": 11.95,
+    "e": 12.33,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 12.33,
+    "e": 12.55,
+    "timing": "transcribed"
+   },
+   {
+    "text": "take",
+    "s": 12.55,
+    "e": 12.75,
+    "timing": "transcribed"
+   },
+   {
+    "text": "another",
+    "s": 12.75,
+    "e": 13.19,
+    "timing": "transcribed"
+   },
+   {
+    "text": "route",
+    "s": 13.19,
+    "e": 13.55,
+    "timing": "transcribed"
+   },
+   {
+    "text": "during",
+    "s": 13.55,
+    "e": 13.85,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 13.85,
+    "e": 14.05,
+    "timing": "transcribed"
+   },
+   {
+    "text": "closure.",
+    "s": 14.05,
+    "e": 14.35,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "headline",
+  "start": 449,
+  "frames": 156,
+  "shots": [
+   {
+    "start": 449,
+    "frames": 80,
+    "queries": [
+     "bridge maintenance workers"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bridge-maintenance-workers/36536334.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 115.1,
+    "query": "bridge maintenance workers",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/aerial-view-of-workers-on-blue-steel-bridge-36536334/"
+    },
+    "fit": 8,
+    "why": "Workers servicing blue steel bridge",
+    "judged": "vision"
+   },
+   {
+    "start": 529,
+    "frames": 31,
+    "queries": [
+     "road construction cones"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/road-construction-cones/28001192.mp4",
+    "in": 8.9,
+    "speed": 1.0,
+    "luma": 123.0,
+    "query": "road construction cones",
+    "credit": {
+     "author": "Grigoriy Bunkov",
+     "url": "https://www.pexels.com/video/a-road-with-construction-vehicles-and-traffic-cones-28001192/"
+    },
+    "fit": 8,
+    "why": "Highway work with traffic in open lanes",
+    "judged": "vision"
+   },
+   {
+    "start": 560,
+    "frames": 45,
+    "queries": [
+     "closed road barrier"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/closed-road-barrier/15101188.mp4",
+    "in": 9.4,
+    "speed": 1.0,
+    "luma": 112.9,
+    "query": "closed road barrier",
+    "credit": {
+     "author": "Chandra Phuyal",
+     "url": "https://www.pexels.com/video/metal-fence-and-concrete-barriers-on-asphalt-road-15101188/"
+    },
+    "fit": 9,
+    "why": "Road closed sign behind barricades",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "But",
+    "s": 15.051,
+    "e": 15.174,
+    "timing": "transcribed"
+   },
+   {
+    "text": "according",
+    "s": 15.174,
+    "e": 15.474,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 15.474,
+    "e": 15.794,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Six",
+    "s": 15.794,
+    "e": 15.974,
+    "timing": "transcribed"
+   },
+   {
+    "text": "A",
+    "s": 15.974,
+    "e": 16.267,
+    "timing": "estimated"
+   },
+   {
+    "text": "B",
+    "s": 16.267,
+    "e": 16.561,
+    "timing": "estimated"
+   },
+   {
+    "text": "C,",
+    "s": 16.561,
+    "e": 16.854,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 16.854,
+    "e": 16.894,
+    "timing": "transcribed"
+   },
+   {
+    "text": "work",
+    "s": 16.894,
+    "e": 17.094,
+    "timing": "transcribed"
+   },
+   {
+    "text": "had",
+    "s": 17.094,
+    "e": 17.274,
+    "timing": "transcribed"
+   },
+   {
+    "text": "called",
+    "s": 17.274,
+    "e": 17.494,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 17.494,
+    "e": 17.734,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lane",
+    "s": 17.734,
+    "e": 17.974,
+    "timing": "transcribed"
+   },
+   {
+    "text": "closures,",
+    "s": 17.974,
+    "e": 18.434,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 18.754,
+    "e": 18.894,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "a",
+    "s": 18.894,
+    "e": 19.034,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "full",
+    "s": 19.034,
+    "e": 19.214,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "shutdown.",
+    "s": 19.214,
+    "e": 19.574,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "headline",
+  "start": 605,
+  "frames": 202,
+  "shots": [
+   {
+    "start": 605,
+    "frames": 78,
+    "queries": [
+     "river bridge aerial"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/river-bridge-aerial/2256133.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 112.7,
+    "query": "river bridge aerial",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/bridges-as-road-connectors-2256133/"
+    },
+    "fit": 8,
+    "why": "River bridge with apparent construction covering",
+    "judged": "vision"
+   },
+   {
+    "start": 683,
+    "frames": 30,
+    "queries": [
+     "river water wind"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/river-water-wind/5579250.mp4",
+    "in": 13.9,
+    "speed": 1.0,
+    "luma": 116.7,
+    "query": "river water wind",
+    "credit": {
+     "author": "Mayara Llave",
+     "url": "https://www.pexels.com/video/the-river-in-galway-ireland-5579250/"
+    },
+    "fit": 5,
+    "why": "Urban river with buildings along its banks",
+    "judged": "vision"
+   },
+   {
+    "start": 713,
+    "frames": 51,
+    "queries": [
+     "bridge maintenance equipment"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bridge-maintenance-equipment/36536332.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 137.6,
+    "query": "bridge maintenance equipment",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/workers-on-walnut-street-bridge-construction-36536332/"
+    },
+    "fit": 9,
+    "why": "Crew working on bridge scaffolding",
+    "judged": "vision"
+   },
+   {
+    "start": 764,
+    "frames": 43,
+    "queries": [
+     "bridge painting workers"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bridge-painting-workers/36536333.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 109.5,
+    "query": "bridge painting workers",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/construction-workers-on-walnut-street-bridge-36536333/"
+    },
+    "fit": 8,
+    "why": "Workers and equipment beside blue bridge",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 20.251,
+    "e": 20.334,
+    "timing": "transcribed"
+   },
+   {
+    "text": "port",
+    "s": 20.334,
+    "e": 20.514,
+    "timing": "transcribed"
+   },
+   {
+    "text": "authority",
+    "s": 20.514,
+    "e": 20.874,
+    "timing": "transcribed"
+   },
+   {
+    "text": "told",
+    "s": 20.874,
+    "e": 21.194,
+    "timing": "transcribed"
+   },
+   {
+    "text": "CBS",
+    "s": 21.194,
+    "e": 21.714,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Philadelphia",
+    "s": 21.714,
+    "e": 22.214,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 22.751,
+    "e": 22.854,
+    "timing": "estimated"
+   },
+   {
+    "text": "high",
+    "s": 22.854,
+    "e": 23.134,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "winds",
+    "s": 23.134,
+    "e": 23.414,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "loosened",
+    "s": 23.414,
+    "e": 23.854,
+    "timing": "transcribed"
+   },
+   {
+    "text": "equipment",
+    "s": 23.854,
+    "e": 24.314,
+    "timing": "transcribed"
+   },
+   {
+    "text": "set",
+    "s": 24.629,
+    "e": 24.794,
+    "timing": "estimated"
+   },
+   {
+    "text": "up",
+    "s": 24.794,
+    "e": 24.954,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 24.954,
+    "e": 25.094,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 25.094,
+    "e": 25.194,
+    "timing": "transcribed"
+   },
+   {
+    "text": "upcoming",
+    "s": 25.194,
+    "e": 25.554,
+    "timing": "transcribed"
+   },
+   {
+    "text": "painting",
+    "s": 25.554,
+    "e": 25.854,
+    "timing": "transcribed"
+   },
+   {
+    "text": "project.",
+    "s": 25.854,
+    "e": 26.434,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "headline",
+  "start": 807,
+  "frames": 142,
+  "shots": [
+   {
+    "start": 807,
+    "frames": 67,
+    "queries": [
+     "river bridge aerial"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/river-bridge-aerial/30305461.mp4",
+    "in": 2.9,
+    "speed": 1.0,
+    "luma": 109.2,
+    "query": "river bridge aerial",
+    "credit": {
+     "author": "Aleksandar Rasic",
+     "url": "https://www.pexels.com/video/aerial-drone-view-of-busy-highway-traffic-flow-30305461/"
+    },
+    "fit": 8,
+    "why": "Top-down view of traffic on river bridge",
+    "judged": "vision"
+   },
+   {
+    "start": 874,
+    "frames": 75,
+    "queries": [
+     "bridge repair workers"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bridge-repair-workers/36536331.mp4",
+    "in": 2.65,
+    "speed": 1.0,
+    "luma": 115.4,
+    "query": "bridge repair workers",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/historic-walnut-street-bridge-construction-views-36536331/"
+    },
+    "fit": 9,
+    "why": "Workers repairing blue bridge structure",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "By",
+    "s": 27.001,
+    "e": 27.094,
+    "timing": "transcribed"
+   },
+   {
+    "text": "CBS",
+    "s": 27.094,
+    "e": 27.494,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Philadelphia's",
+    "s": 27.494,
+    "e": 28.194,
+    "timing": "transcribed"
+   },
+   {
+    "text": "morning",
+    "s": 28.194,
+    "e": 28.334,
+    "timing": "transcribed"
+   },
+   {
+    "text": "update,",
+    "s": 28.334,
+    "e": 28.794,
+    "timing": "transcribed"
+   },
+   {
+    "text": "emergency",
+    "s": 29.219,
+    "e": 29.494,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "repairs",
+    "s": 29.494,
+    "e": 30.134,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "were",
+    "s": 30.134,
+    "e": 30.354,
+    "timing": "transcribed"
+   },
+   {
+    "text": "already",
+    "s": 30.354,
+    "e": 30.694,
+    "timing": "transcribed"
+   },
+   {
+    "text": "underway.",
+    "s": 30.694,
+    "e": 31.114,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "headline",
+  "start": 949,
+  "frames": 181,
+  "shots": [
+   {
+    "start": 949,
+    "frames": 80,
+    "queries": [
+     "bridge approach traffic"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bridge-approach-traffic/41026975.mp4",
+    "in": 36.15,
+    "speed": 1.0,
+    "luma": 114.4,
+    "query": "bridge approach traffic",
+    "credit": {
+     "author": "Marc Espejo",
+     "url": "https://www.pexels.com/video/aerial-view-of-busy-city-highway-and-river-41026975/"
+    },
+    "fit": 8,
+    "why": "Aerial traffic on bridge over water",
+    "judged": "vision"
+   },
+   {
+    "start": 1029,
+    "frames": 35,
+    "queries": [
+     "closed road barrier"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/closed-road-barrier/28872837.mp4",
+    "in": 2.15,
+    "speed": 1.0,
+    "luma": 73.1,
+    "query": "closed road barrier",
+    "credit": {
+     "author": "AP Vibes",
+     "url": "https://www.pexels.com/video/urban-night-roadwork-scene-with-barricades-28872837/"
+    },
+    "fit": 8,
+    "why": "Nighttime road barricades block traffic",
+    "judged": "vision"
+   },
+   {
+    "start": 1064,
+    "frames": 66,
+    "queries": [
+     "bridge traffic signs"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bridge-traffic-signs/12251611.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 139.8,
+    "query": "bridge traffic signs",
+    "credit": {
+     "author": "utopia 36",
+     "url": "https://www.pexels.com/video/man-on-bridge-in-chernobyl-12251611/"
+    },
+    "fit": 8,
+    "why": "Do not pass sign beside roadway",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Later",
+    "s": 31.744,
+    "e": 31.954,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 31.954,
+    "e": 32.194,
+    "timing": "transcribed"
+   },
+   {
+    "text": "morning,",
+    "s": 32.194,
+    "e": 32.534,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Six",
+    "s": 32.754,
+    "e": 32.994,
+    "timing": "transcribed"
+   },
+   {
+    "text": "A",
+    "s": 32.994,
+    "e": 33.207,
+    "timing": "estimated"
+   },
+   {
+    "text": "B",
+    "s": 33.207,
+    "e": 33.421,
+    "timing": "estimated"
+   },
+   {
+    "text": "C",
+    "s": 33.421,
+    "e": 33.634,
+    "timing": "estimated"
+   },
+   {
+    "text": "still",
+    "s": 33.634,
+    "e": 33.854,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reported",
+    "s": 33.854,
+    "e": 34.214,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 34.214,
+    "e": 34.414,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bridge",
+    "s": 34.414,
+    "e": 34.594,
+    "timing": "transcribed"
+   },
+   {
+    "text": "closed,",
+    "s": 34.594,
+    "e": 35.034,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 35.479,
+    "e": 35.554,
+    "timing": "estimated"
+   },
+   {
+    "text": "no",
+    "s": 35.554,
+    "e": 35.834,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "estimate",
+    "s": 35.834,
+    "e": 36.174,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "for",
+    "s": 36.174,
+    "e": 36.434,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "reopening.",
+    "s": 36.434,
+    "e": 36.774,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "end",
+  "start": 1130,
+  "frames": 307,
+  "shots": [
+   {
+    "start": 1130,
+    "frames": 44,
+    "queries": [
+     "highway bridge approach"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/highway-bridge-approach/16809995.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 105.3,
+    "query": "highway bridge approach",
+    "credit": {
+     "author": "Marc Espejo",
+     "url": "https://www.pexels.com/video/a-bridge-over-a-body-of-water-with-a-bike-path-16809995/"
+    },
+    "fit": 9,
+    "why": "Aerial views of bridge over water",
+    "judged": "vision"
+   },
+   {
+    "start": 1174,
+    "frames": 87,
+    "queries": [
+     "phone navigation car"
+    ],
+    "punch": 36,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/phone-navigation-car/27374055.mp4",
+    "in": 1.9,
+    "speed": 1.0,
+    "luma": 119.3,
+    "query": "phone navigation car",
+    "credit": {
+     "author": "Furkan Elveren",
+     "url": "https://www.pexels.com/video/a-car-driving-on-the-highway-with-the-words-the-best-way-to-travel-27374055/"
+    },
+    "fit": 8,
+    "why": "Car approaches bridge with mounted phone",
+    "judged": "vision"
+   },
+   {
+    "start": 1261,
+    "frames": 60,
+    "queries": [
+     "bridge approach traffic"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bridge-approach-traffic/36190721.mp4",
+    "in": 0.9,
+    "speed": 1.0,
+    "luma": 164.1,
+    "query": "bridge approach traffic",
+    "credit": {
+     "author": "Tatianaa Co",
+     "url": "https://www.pexels.com/video/cars-driving-across-suspension-bridge-on-sunny-day-36190721/"
+    },
+    "fit": 9,
+    "why": "Driver's view approaching bridge towers",
+    "judged": "vision"
+   },
+   {
+    "start": 1321,
+    "frames": 116,
+    "queries": [
+     "river bridge aerial"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/construction-safety-netting/32244799.mp4",
+    "speed": 1.0,
+    "query": "construction safety netting",
+    "credit": {
+     "author": "Usman AbdulrasheedGambo",
+     "url": "https://www.pexels.com/video/construction-workers-on-an-elevated-platform-32244799/"
+    },
+    "luma": 129.0,
+    "fit": 6,
+    "why": "Workers beside green construction safety netting",
+    "judged": "vision",
+    "in": 2.2,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Before",
+    "s": 37.766,
+    "e": 37.989,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 37.989,
+    "e": 38.169,
+    "timing": "transcribed"
+   },
+   {
+    "text": "next",
+    "s": 38.169,
+    "e": 38.449,
+    "timing": "transcribed"
+   },
+   {
+    "text": "crossing,",
+    "s": 38.449,
+    "e": 38.869,
+    "timing": "transcribed"
+   },
+   {
+    "text": "check",
+    "s": 39.249,
+    "e": 39.449,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 39.449,
+    "e": 39.649,
+    "timing": "transcribed"
+   },
+   {
+    "text": "port",
+    "s": 39.649,
+    "e": 39.809,
+    "timing": "transcribed"
+   },
+   {
+    "text": "authority's",
+    "s": 39.809,
+    "e": 40.369,
+    "timing": "transcribed"
+   },
+   {
+    "text": "live",
+    "s": 40.369,
+    "e": 40.589,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "travel",
+    "s": 40.589,
+    "e": 40.989,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "advisories.",
+    "s": 40.989,
+    "e": 41.529,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "If",
+    "s": 42.129,
+    "e": 42.249,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 42.249,
+    "e": 42.429,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 42.429,
+    "e": 42.569,
+    "timing": "transcribed"
+   },
+   {
+    "text": "headed",
+    "s": 42.569,
+    "e": 42.769,
+    "timing": "transcribed"
+   },
+   {
+    "text": "across",
+    "s": 42.769,
+    "e": 43.089,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 43.089,
+    "e": 43.309,
+    "timing": "transcribed"
+   },
+   {
+    "text": "morning,",
+    "s": 43.309,
+    "e": 43.649,
+    "timing": "transcribed"
+   },
+   {
+    "text": "which",
+    "s": 44.149,
+    "e": 44.289,
+    "timing": "transcribed"
+   },
+   {
+    "text": "crossing",
+    "s": 44.289,
+    "e": 44.649,
+    "timing": "transcribed"
+   },
+   {
+    "text": "did",
+    "s": 44.649,
+    "e": 44.849,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 44.849,
+    "e": 45.009,
+    "timing": "transcribed"
+   },
+   {
+    "text": "use",
+    "s": 45.009,
+    "e": 45.249,
+    "timing": "transcribed"
+   },
+   {
+    "text": "instead?",
+    "s": 45.249,
+    "e": 45.589,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]

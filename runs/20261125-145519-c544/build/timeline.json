@@ -1,0 +1,926 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 176,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 137,
+    "queries": [
+     "sunlit open highway through windshield mountains"
+    ],
+    "punch": 7,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/sunlit-open-highway-through-windshield-mountains/33623639.mp4",
+    "in": 14.067,
+    "speed": 1.0,
+    "luma": 125.6,
+    "query": "sunlit open highway through windshield mountains",
+    "credit": {
+     "author": "Lindsey Mateo",
+     "url": "https://www.pexels.com/video/scenic-mountain-highway-drive-under-cloudy-skies-33623639/"
+    },
+    "motion": "loop"
+   },
+   {
+    "start": 137,
+    "frames": 39,
+    "queries": [
+     "tour bus driving on highway daytime"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/tour-bus-driving-on-highway-daytime/39371399.mp4",
+    "in": 3.4,
+    "speed": 1.0,
+    "luma": 80.3,
+    "query": "tour bus driving on highway daytime",
+    "credit": {
+     "author": "Erik Mclean",
+     "url": "https://www.pexels.com/video/sporty-orange-car-driving-on-highway-at-daytime-39371399/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Many,",
+    "s": 0.25,
+    "e": 0.65,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "many",
+    "s": 0.65,
+    "e": 1.27,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "miles",
+    "s": 1.27,
+    "e": 1.69,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "together.",
+    "s": 1.69,
+    "e": 2.13,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "That's",
+    "s": 2.806,
+    "e": 3.07,
+    "timing": "estimated"
+   },
+   {
+    "text": "what",
+    "s": 3.07,
+    "e": 3.21,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bob",
+    "s": 3.21,
+    "e": 3.49,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Seger",
+    "s": 3.49,
+    "e": 3.85,
+    "timing": "estimated"
+   },
+   {
+    "text": "remembered",
+    "s": 3.85,
+    "e": 4.33,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 4.33,
+    "e": 4.67,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chris",
+    "s": 4.67,
+    "e": 4.91,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Campbell.",
+    "s": 4.91,
+    "e": 5.25,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "title",
+  "start": 176,
+  "frames": 193,
+  "shots": [
+   {
+    "start": 176,
+    "frames": 68,
+    "queries": [
+     "empty concert stage warm lights microphone"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/empty-concert-stage-warm-lights-microphone/6274529.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 93.8,
+    "query": "empty concert stage warm lights microphone",
+    "credit": {
+     "author": "Artem Podrez",
+     "url": "https://www.pexels.com/video/microphone-in-the-stage-6274529/"
+    }
+   },
+   {
+    "start": 244,
+    "frames": 125,
+    "queries": [
+     "bass guitar close up hands playing stage lights"
+    ],
+    "punch": 27,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bass-guitar-close-up-hands-playing-stage-lights/7722387.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 59.9,
+    "query": "bass guitar close up hands playing stage lights",
+    "credit": {
+     "author": "Alena Darmel",
+     "url": "https://www.pexels.com/video/close-up-video-of-a-person-playing-a-bass-guitar-7722387/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Bob",
+    "s": 5.956,
+    "e": 6.11,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Seger",
+    "s": 6.11,
+    "e": 6.49,
+    "timing": "estimated"
+   },
+   {
+    "text": "was",
+    "s": 6.49,
+    "e": 6.79,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 6.79,
+    "e": 6.95,
+    "timing": "transcribed"
+   },
+   {
+    "text": "familiar",
+    "s": 6.95,
+    "e": 7.29,
+    "timing": "transcribed"
+   },
+   {
+    "text": "name.",
+    "s": 7.29,
+    "e": 7.65,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chris",
+    "s": 8.25,
+    "e": 8.45,
+    "timing": "estimated"
+   },
+   {
+    "text": "Campbell",
+    "s": 8.45,
+    "e": 8.81,
+    "timing": "transcribed"
+   },
+   {
+    "text": "was",
+    "s": 8.81,
+    "e": 9.05,
+    "timing": "transcribed"
+   },
+   {
+    "text": "his",
+    "s": 9.05,
+    "e": 9.25,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "longtime",
+    "s": 9.25,
+    "e": 9.67,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "bassist",
+    "s": 9.67,
+    "e": 10.27,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "in",
+    "s": 10.27,
+    "e": 10.49,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 10.49,
+    "e": 10.59,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Silver",
+    "s": 10.59,
+    "e": 10.95,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bullet",
+    "s": 10.95,
+    "e": 11.23,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Band.",
+    "s": 11.23,
+    "e": 11.67,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "headline",
+  "start": 369,
+  "frames": 116,
+  "shots": [
+   {
+    "start": 369,
+    "frames": 116,
+    "queries": [
+     "bass guitar on stand empty stage warm light"
+    ],
+    "punch": 58,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bass-guitar-on-stand-empty-stage-warm-light/8116774.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 60.2,
+    "query": "bass guitar on stand empty stage warm light",
+    "credit": {
+     "author": "Ivan S",
+     "url": "https://www.pexels.com/video/man-playing-a-bass-guitar-8116774/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Rolling",
+    "s": 12.389,
+    "e": 12.686,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Stone",
+    "s": 12.686,
+    "e": 12.946,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reports",
+    "s": 12.946,
+    "e": 13.386,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 13.386,
+    "e": 13.706,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Campbell",
+    "s": 13.706,
+    "e": 14.005,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 14.005,
+    "e": 14.265,
+    "timing": "transcribed"
+   },
+   {
+    "text": "died",
+    "s": 14.265,
+    "e": 14.585,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "at",
+    "s": 14.585,
+    "e": 14.825,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "seventy",
+    "s": 14.825,
+    "e": 15.138,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "eight.",
+    "s": 15.138,
+    "e": 15.405,
+    "timing": "estimated",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "text",
+  "start": 485,
+  "frames": 146,
+  "shots": [
+   {
+    "start": 485,
+    "frames": 71,
+    "queries": [
+     "sunlit highway through bus window"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/sunlit-highway-through-bus-window/36538096.mp4",
+    "in": 2.9,
+    "speed": 1.0,
+    "luma": 76.2,
+    "query": "sunlit highway through bus window",
+    "credit": {
+     "author": "Earth Photart",
+     "url": "https://www.pexels.com/video/driving-a-city-bus-through-urban-streets-36538096/"
+    }
+   },
+   {
+    "start": 556,
+    "frames": 75,
+    "queries": [
+     "open road through countryside golden hour"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/open-road-through-countryside-golden-hour/11001238.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 119.9,
+    "query": "open road through countryside golden hour",
+    "credit": {
+     "author": "Juan Monroy",
+     "url": "https://www.pexels.com/video/countryside-with-dirt-road-at-sunset-11001238/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "GuitarPlayer",
+    "s": 16.271,
+    "e": 16.272,
+    "timing": "estimated"
+   },
+   {
+    "text": "reports",
+    "s": 16.272,
+    "e": 17.245,
+    "timing": "estimated"
+   },
+   {
+    "text": "Seger",
+    "s": 17.245,
+    "e": 17.585,
+    "timing": "estimated"
+   },
+   {
+    "text": "said,",
+    "s": 17.585,
+    "e": 17.905,
+    "timing": "transcribed"
+   },
+   {
+    "text": "'We",
+    "s": 18.276,
+    "e": 18.366,
+    "timing": "estimated"
+   },
+   {
+    "text": "drove",
+    "s": 18.366,
+    "e": 18.625,
+    "timing": "transcribed"
+   },
+   {
+    "text": "many,",
+    "s": 18.625,
+    "e": 19.146,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "many",
+    "s": 19.146,
+    "e": 19.605,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "miles",
+    "s": 19.605,
+    "e": 20.026,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "together.'",
+    "s": 20.026,
+    "e": 20.445,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "text",
+  "start": 631,
+  "frames": 190,
+  "shots": [
+   {
+    "start": 631,
+    "frames": 110,
+    "queries": [
+     "bass guitar and microphone empty concert stage"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bass-guitar-and-microphone-empty-concert-stage/8116779.mp4",
+    "in": 2.9,
+    "speed": 1.0,
+    "luma": 70.8,
+    "query": "bass guitar and microphone empty concert stage",
+    "credit": {
+     "author": "Ivan S",
+     "url": "https://www.pexels.com/video/man-playing-the-bass-guitar-8116779/"
+    }
+   },
+   {
+    "start": 741,
+    "frames": 80,
+    "queries": [
+     "two empty seats bus window daylight highway"
+    ],
+    "punch": 18,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/two-empty-seats-bus-window-daylight-highway/35518781.mp4",
+    "in": 9.4,
+    "speed": 1.0,
+    "luma": 95.1,
+    "query": "two empty seats bus window daylight highway",
+    "credit": {
+     "author": "David Lomax",
+     "url": "https://www.pexels.com/video/empty-bus-interior-with-green-seats-35518781/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "It's",
+    "s": 21.14,
+    "e": 21.305,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 21.305,
+    "e": 21.425,
+    "timing": "transcribed"
+   },
+   {
+    "text": "simple",
+    "s": 21.425,
+    "e": 21.686,
+    "timing": "transcribed"
+   },
+   {
+    "text": "memory.",
+    "s": 21.686,
+    "e": 22.066,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Not",
+    "s": 22.586,
+    "e": 22.805,
+    "timing": "estimated"
+   },
+   {
+    "text": "just",
+    "s": 22.805,
+    "e": 23.105,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 23.105,
+    "e": 23.285,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 23.285,
+    "e": 23.386,
+    "timing": "transcribed"
+   },
+   {
+    "text": "musician",
+    "s": 23.386,
+    "e": 23.666,
+    "timing": "transcribed"
+   },
+   {
+    "text": "onstage,",
+    "s": 23.666,
+    "e": 24.794,
+    "timing": "estimated"
+   },
+   {
+    "text": "but",
+    "s": 24.795,
+    "e": 24.866,
+    "timing": "estimated"
+   },
+   {
+    "text": "of",
+    "s": 24.866,
+    "e": 24.986,
+    "timing": "transcribed"
+   },
+   {
+    "text": "someone",
+    "s": 24.986,
+    "e": 25.326,
+    "timing": "transcribed"
+   },
+   {
+    "text": "alongside",
+    "s": 25.326,
+    "e": 25.785,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "him",
+    "s": 25.785,
+    "e": 26.166,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "on",
+    "s": 26.166,
+    "e": 26.305,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "the",
+    "s": 26.305,
+    "e": 26.425,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "road.",
+    "s": 26.425,
+    "e": 26.686,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "text",
+  "start": 821,
+  "frames": 173,
+  "shots": [
+   {
+    "start": 821,
+    "frames": 98,
+    "queries": [
+     "microphone on empty stage warm spotlight"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/microphone-on-empty-stage-warm-spotlight/9419258.mp4",
+    "in": 3.65,
+    "speed": 1.0,
+    "luma": 91.8,
+    "query": "microphone on empty stage warm spotlight",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/man-drinking-looking-at-the-woman-singing-on-thee-stage-9419258/"
+    }
+   },
+   {
+    "start": 919,
+    "frames": 75,
+    "queries": [
+     "hands playing bass guitar close up warm stage lights"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/hands-playing-bass-guitar-close-up-warm-stage-ligh/38320895.mp4",
+    "in": 6.15,
+    "speed": 1.0,
+    "luma": 106.7,
+    "query": "hands playing bass guitar close up warm stage lights",
+    "credit": {
+     "author": "Paul Bill",
+     "url": "https://www.pexels.com/video/close-up-of-musician-playing-electric-bass-guitar-38320895/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "And",
+    "s": 27.472,
+    "e": 27.547,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 27.547,
+    "e": 27.667,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shifts",
+    "s": 27.667,
+    "e": 27.907,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 27.907,
+    "e": 28.127,
+    "timing": "transcribed"
+   },
+   {
+    "text": "picture.",
+    "s": 28.127,
+    "e": 28.447,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Behind",
+    "s": 29.03,
+    "e": 29.287,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 29.287,
+    "e": 29.467,
+    "timing": "transcribed"
+   },
+   {
+    "text": "familiar",
+    "s": 29.467,
+    "e": 29.707,
+    "timing": "transcribed"
+   },
+   {
+    "text": "voice,",
+    "s": 29.707,
+    "e": 30.127,
+    "timing": "transcribed"
+   },
+   {
+    "text": "there",
+    "s": 30.127,
+    "e": 30.587,
+    "timing": "transcribed"
+   },
+   {
+    "text": "are",
+    "s": 30.587,
+    "e": 30.747,
+    "timing": "transcribed"
+   },
+   {
+    "text": "other",
+    "s": 30.747,
+    "e": 31.027,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "people",
+    "s": 31.027,
+    "e": 31.367,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "worth",
+    "s": 31.367,
+    "e": 31.687,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "remembering,",
+    "s": 31.687,
+    "e": 32.126999999999995,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "too.",
+    "s": 32.126999999999995,
+    "e": 32.587,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "end",
+  "start": 994,
+  "frames": 217,
+  "shots": [
+   {
+    "start": 994,
+    "frames": 71,
+    "queries": [
+     "vinyl record spinning turntable warm daylight close up"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/vinyl-record-spinning-turntable-warm-daylight-clos/34175820.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 96.5,
+    "query": "vinyl record spinning turntable warm daylight close up",
+    "credit": {
+     "author": "Eugen  Ol",
+     "url": "https://www.pexels.com/video/close-up-of-vinyl-record-spinning-on-turntable-34175820/"
+    }
+   },
+   {
+    "start": 1065,
+    "frames": 146,
+    "queries": [
+     "bass guitar on stand warm stage light"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/sunlit-open-highway-through-windshield-mountains/33623639.mp4",
+    "speed": 1.0,
+    "query": "sunlit open highway through windshield mountains",
+    "credit": {
+     "author": "Lindsey Mateo",
+     "url": "https://www.pexels.com/video/scenic-mountain-highway-drive-under-cloudy-skies-33623639/"
+    },
+    "luma": 125.6,
+    "in": 9.2,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Next",
+    "s": 33.234,
+    "e": 33.387,
+    "timing": "transcribed"
+   },
+   {
+    "text": "time",
+    "s": 33.387,
+    "e": 33.707,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 33.707,
+    "e": 33.967,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hear",
+    "s": 33.967,
+    "e": 34.227,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 34.227,
+    "e": 34.407,
+    "timing": "transcribed"
+   },
+   {
+    "text": "familiar",
+    "s": 34.407,
+    "e": 34.687,
+    "timing": "transcribed"
+   },
+   {
+    "text": "song,",
+    "s": 34.687,
+    "e": 35.107,
+    "timing": "transcribed"
+   },
+   {
+    "text": "who",
+    "s": 35.612,
+    "e": 35.747,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "else",
+    "s": 35.747,
+    "e": 35.967,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "will",
+    "s": 35.967,
+    "e": 36.187,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "you",
+    "s": 36.187,
+    "e": 36.327,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "listen",
+    "s": 36.327,
+    "e": 36.547,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "for?",
+    "s": 36.547,
+    "e": 36.927,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Tell",
+    "s": 37.442,
+    "e": 37.607,
+    "timing": "estimated"
+   },
+   {
+    "text": "me",
+    "s": 37.607,
+    "e": 37.767,
+    "timing": "transcribed"
+   },
+   {
+    "text": "below",
+    "s": 37.767,
+    "e": 37.987,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]

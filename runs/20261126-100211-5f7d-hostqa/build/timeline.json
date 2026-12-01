@@ -1,0 +1,1236 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 134,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 82,
+    "queries": [
+     "sale tag closeup"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/sale-tag-closeup/5924999.mp4",
+    "in": 6.833,
+    "speed": 1.0,
+    "luma": 127.7,
+    "query": "sale tag closeup",
+    "credit": {
+     "author": "Sora Shimazaki",
+     "url": "https://www.pexels.com/video/person-holding-a-tag-5924999/"
+    },
+    "fit": 10,
+    "why": "Hand holds a clear SALE tag",
+    "judged": "vision",
+    "motion": "loop"
+   },
+   {
+    "start": 82,
+    "frames": 52,
+    "queries": [
+     "shopper holding phone"
+    ],
+    "punch": 11,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/shopper-holding-phone/5889747.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 154.2,
+    "query": "shopper holding phone",
+    "credit": {
+     "author": "Max Fischer",
+     "url": "https://www.pexels.com/video/a-woman-holding-shopping-bags-while-taking-selfie-5889747/"
+    },
+    "fit": 8,
+    "why": "Black Friday shopper poses with sale bags",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "That",
+    "s": 0.25,
+    "e": 0.47,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sale",
+    "s": 0.47,
+    "e": 0.81,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tag",
+    "s": 0.81,
+    "e": 1.1099999999999999,
+    "timing": "transcribed"
+   },
+   {
+    "text": "may",
+    "s": 1.1099999999999999,
+    "e": 1.39,
+    "timing": "transcribed"
+   },
+   {
+    "text": "show",
+    "s": 1.39,
+    "e": 1.65,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 1.65,
+    "e": 1.81,
+    "timing": "transcribed"
+   },
+   {
+    "text": "real",
+    "s": 1.81,
+    "e": 2.0300000000000002,
+    "timing": "transcribed"
+   },
+   {
+    "text": "discount,",
+    "s": 2.0300000000000002,
+    "e": 2.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 2.85,
+    "e": 2.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 2.93,
+    "e": 3.05,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 3.05,
+    "e": 3.15,
+    "timing": "transcribed"
+   },
+   {
+    "text": "worth",
+    "s": 3.15,
+    "e": 3.29,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "buying",
+    "s": 3.29,
+    "e": 3.59,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "now?",
+    "s": 3.59,
+    "e": 3.966,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "title",
+  "start": 134,
+  "frames": 111,
+  "shots": [
+   {
+    "start": 134,
+    "frames": 31,
+    "queries": [
+     "sale sign store"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/sale-sign-store/6114646.mp4",
+    "in": 17.9,
+    "speed": 1.0,
+    "luma": 95.3,
+    "query": "sale sign store",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/a-woman-holding-a-poster-6114646/"
+    },
+    "fit": 8,
+    "why": "Woman holds a Black Friday sale sign",
+    "judged": "vision"
+   },
+   {
+    "start": 165,
+    "frames": 80,
+    "queries": [
+     "price tag closeup"
+    ],
+    "punch": 7,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/price-tag-closeup/31168812.mp4",
+    "in": 4.9,
+    "speed": 1.0,
+    "luma": 88.4,
+    "query": "price tag closeup",
+    "credit": {
+     "author": "Efrem  Efre",
+     "url": "https://www.pexels.com/video/easter-decorations-with-feathers-and-price-sign-31168812/"
+    },
+    "fit": 7,
+    "why": "Price tag reads 99 beside merchandise",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "For",
+    "s": 4.566,
+    "e": 4.66,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Black",
+    "s": 4.66,
+    "e": 4.86,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Friday,",
+    "s": 4.86,
+    "e": 5.18,
+    "timing": "transcribed"
+   },
+   {
+    "text": "check",
+    "s": 5.605,
+    "e": 5.76,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 5.76,
+    "e": 5.98,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "price,",
+    "s": 5.98,
+    "e": 6.36,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "not",
+    "s": 6.7,
+    "e": 6.82,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 6.82,
+    "e": 6.98,
+    "timing": "transcribed"
+   },
+   {
+    "text": "percent",
+    "s": 6.98,
+    "e": 7.28,
+    "timing": "transcribed"
+   },
+   {
+    "text": "off.",
+    "s": 7.28,
+    "e": 7.58,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "text",
+  "start": 245,
+  "frames": 218,
+  "shots": [
+   {
+    "start": 245,
+    "frames": 91,
+    "queries": [
+     "laptop online shopping"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/laptop-online-shopping/5586006.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 113.6,
+    "query": "laptop online shopping",
+    "credit": {
+     "author": "Polina Tankilevitch",
+     "url": "https://www.pexels.com/video/person-browsing-on-laptop-5586006/"
+    },
+    "fit": 8,
+    "why": "Laptop displaying online shopping listings",
+    "judged": "vision"
+   },
+   {
+    "start": 336,
+    "frames": 73,
+    "queries": [
+     "shopper checking phone"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/shopper-checking-phone/4121685.mp4",
+    "in": 17.4,
+    "speed": 1.0,
+    "luma": 140.2,
+    "query": "shopper checking phone",
+    "credit": {
+     "author": "Jack Sparrow",
+     "url": "https://www.pexels.com/video/a-couple-buying-groceries-4121685/"
+    },
+    "fit": 6,
+    "why": "Shopper checks phone beside grocery cart",
+    "judged": "vision"
+   },
+   {
+    "start": 409,
+    "frames": 54,
+    "queries": [
+     "price tag closeup"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/price-tag-closeup/6114641.mp4",
+    "in": 11.4,
+    "speed": 1.0,
+    "luma": 130.9,
+    "query": "price tag closeup",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/sale-signs-flatlay-6114641/"
+    },
+    "fit": 5,
+    "why": "Store shelf covered with price labels",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Look",
+    "s": 8.279,
+    "e": 8.425,
+    "timing": "transcribed"
+   },
+   {
+    "text": "up",
+    "s": 8.425,
+    "e": 8.545,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 8.545,
+    "e": 8.705,
+    "timing": "transcribed"
+   },
+   {
+    "text": "exact",
+    "s": 8.705,
+    "e": 9.085,
+    "timing": "transcribed"
+   },
+   {
+    "text": "model",
+    "s": 9.085,
+    "e": 9.405,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 9.405,
+    "e": 9.605,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 9.605,
+    "e": 9.725,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price",
+    "s": 9.725,
+    "e": 9.885,
+    "timing": "transcribed"
+   },
+   {
+    "text": "history",
+    "s": 9.885,
+    "e": 10.245,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tracker.",
+    "s": 10.245,
+    "e": 10.665,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Compare",
+    "s": 11.301,
+    "e": 11.545,
+    "timing": "estimated"
+   },
+   {
+    "text": "today's",
+    "s": 11.545,
+    "e": 11.945,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price",
+    "s": 11.945,
+    "e": 12.165,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 12.165,
+    "e": 12.405,
+    "timing": "transcribed"
+   },
+   {
+    "text": "recent",
+    "s": 12.405,
+    "e": 12.745,
+    "timing": "transcribed"
+   },
+   {
+    "text": "prices,",
+    "s": 12.745,
+    "e": 13.165,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 13.722,
+    "e": 13.885,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "the",
+    "s": 13.885,
+    "e": 14.045,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "crossed-out",
+    "s": 14.245,
+    "e": 14.465,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "price.",
+    "s": 14.465,
+    "e": 14.805,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "stat",
+  "start": 463,
+  "frames": 249,
+  "shots": [
+   {
+    "start": 463,
+    "frames": 68,
+    "queries": [
+     "laptop online shopping"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/laptop-online-shopping/8937986.mp4",
+    "in": 18.9,
+    "speed": 1.0,
+    "luma": 164.6,
+    "query": "laptop online shopping",
+    "credit": {
+     "author": "Leeloo The First",
+     "url": "https://www.pexels.com/video/a-person-browsing-on-a-laptop-8937986/"
+    },
+    "fit": 8,
+    "why": "Hands shopping on laptop",
+    "judged": "vision"
+   },
+   {
+    "start": 531,
+    "frames": 144,
+    "queries": [
+     "sale tags closeup"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/sale-tags-closeup/5889450.mp4",
+    "in": 3.4,
+    "speed": 1.0,
+    "luma": 159.1,
+    "query": "sale tags closeup",
+    "credit": {
+     "author": "Max Fischer",
+     "url": "https://www.pexels.com/video/red-color-sale-tags-5889450/"
+    },
+    "fit": 8,
+    "why": "Closeup sale tags showing 50% off",
+    "judged": "vision"
+   },
+   {
+    "start": 675,
+    "frames": 37,
+    "queries": [
+     "shopper checking phone"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/shopper-checking-phone/5801992.mp4",
+    "in": 2.4,
+    "speed": 1.0,
+    "luma": 173.5,
+    "query": "shopper checking phone",
+    "credit": {
+     "author": "Ivan S",
+     "url": "https://www.pexels.com/video/woman-with-string-shopping-bag-5801992/"
+    },
+    "fit": 7,
+    "why": "Woman checks phone carrying shopping bag",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Advocacy",
+    "s": 15.524,
+    "e": 15.99,
+    "timing": "transcribed"
+   },
+   {
+    "text": "group",
+    "s": 15.99,
+    "e": 16.21,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Groundwork",
+    "s": 16.21,
+    "e": 16.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Collaborative",
+    "s": 16.69,
+    "e": 17.31,
+    "timing": "transcribed"
+   },
+   {
+    "text": "found",
+    "s": 17.637,
+    "e": 17.79,
+    "timing": "estimated"
+   },
+   {
+    "text": "nearly",
+    "s": 17.79,
+    "e": 18.11,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "three",
+    "s": 18.11,
+    "e": 18.49,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "in",
+    "s": 18.49,
+    "e": 18.75,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "ten",
+    "s": 18.75,
+    "e": 18.99,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "selected",
+    "s": 18.99,
+    "e": 19.49,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Amazon",
+    "s": 19.49,
+    "e": 19.95,
+    "timing": "transcribed"
+   },
+   {
+    "text": "holiday",
+    "s": 19.95,
+    "e": 20.23,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deals",
+    "s": 20.23,
+    "e": 20.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matched",
+    "s": 20.69,
+    "e": 21.09,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "or",
+    "s": 21.09,
+    "e": 21.39,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "exceeded",
+    "s": 21.39,
+    "e": 21.83,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "a",
+    "s": 21.83,
+    "e": 22.05,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price",
+    "s": 22.05,
+    "e": 22.29,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 22.29,
+    "e": 22.51,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 22.51,
+    "e": 22.61,
+    "timing": "transcribed"
+   },
+   {
+    "text": "previous",
+    "s": 22.61,
+    "e": 22.85,
+    "timing": "transcribed"
+   },
+   {
+    "text": "month.",
+    "s": 22.85,
+    "e": 23.19,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "text",
+  "start": 712,
+  "frames": 80,
+  "shots": [
+   {
+    "start": 712,
+    "frames": 40,
+    "queries": [
+     "sale tag closeup"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/sale-tag-closeup/5836824.mp4",
+    "in": 12.9,
+    "speed": 1.0,
+    "luma": 195.3,
+    "query": "sale tag closeup",
+    "credit": {
+     "author": "Gustavo Fring",
+     "url": "https://www.pexels.com/video/person-holding-a-tag-5836824/"
+    },
+    "fit": 9,
+    "why": "Black Friday bags and sale tags",
+    "judged": "vision"
+   },
+   {
+    "start": 752,
+    "frames": 40,
+    "queries": [
+     "shopper checking phone"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/shopper-checking-phone/6667261.mp4",
+    "in": 2.9,
+    "speed": 1.0,
+    "luma": 149.3,
+    "query": "shopper checking phone",
+    "credit": {
+     "author": "Kampus Production",
+     "url": "https://www.pexels.com/video/elderly-woman-checking-her-vegetable-deliveries-6667261/"
+    },
+    "fit": 8,
+    "why": "Shopper checks phone in grocery store",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "But",
+    "s": 23.841,
+    "e": 23.906,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 23.906,
+    "e": 24.006,
+    "timing": "transcribed"
+   },
+   {
+    "text": "real",
+    "s": 24.006,
+    "e": 24.186,
+    "timing": "transcribed"
+   },
+   {
+    "text": "drop",
+    "s": 24.186,
+    "e": 24.446,
+    "timing": "transcribed"
+   },
+   {
+    "text": "doesn't",
+    "s": 24.446,
+    "e": 24.846,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tell",
+    "s": 24.846,
+    "e": 25.006,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 25.006,
+    "e": 25.166,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 25.166,
+    "e": 25.306,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "comes",
+    "s": 25.306,
+    "e": 25.506,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "next.",
+    "s": 25.506,
+    "e": 25.946,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "text",
+  "start": 792,
+  "frames": 202,
+  "shots": [
+   {
+    "start": 792,
+    "frames": 73,
+    "queries": [
+     "shopping bags store"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/shopping-bags-store/5700362.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 121.0,
+    "query": "shopping bags store",
+    "credit": {
+     "author": "RDNE Stock project",
+     "url": "https://www.pexels.com/video/woman-walking-inside-a-store-5700362/"
+    },
+    "fit": 8,
+    "why": "Shopper browsing inside a retail store",
+    "judged": "vision"
+   },
+   {
+    "start": 865,
+    "frames": 60,
+    "queries": [
+     "sale sign store"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/sale-sign-store/6114643.mp4",
+    "in": 16.15,
+    "speed": 1.0,
+    "luma": 130.0,
+    "query": "sale sign store",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/sale-signs-flatlay-6114643/"
+    },
+    "fit": 8,
+    "why": "Store wall covered in sale signs",
+    "judged": "vision"
+   },
+   {
+    "start": 925,
+    "frames": 69,
+    "queries": [
+     "laptop online shopping"
+    ],
+    "punch": 12,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/laptop-online-shopping/8937985.mp4",
+    "in": 2.15,
+    "speed": 1.0,
+    "luma": 169.8,
+    "query": "laptop online shopping",
+    "credit": {
+     "author": "Leeloo The First",
+     "url": "https://www.pexels.com/video/a-person-shopping-online-holding-a-credit-card-8937985/"
+    },
+    "fit": 9,
+    "why": "Customer uses card while shopping online",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "ABC",
+    "s": 26.51,
+    "e": 26.766,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Seven",
+    "s": 26.766,
+    "e": 27.246,
+    "timing": "transcribed"
+   },
+   {
+    "text": "New",
+    "s": 27.246,
+    "e": 27.406,
+    "timing": "transcribed"
+   },
+   {
+    "text": "York",
+    "s": 27.406,
+    "e": 27.626,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reports",
+    "s": 27.626,
+    "e": 28.006,
+    "timing": "transcribed"
+   },
+   {
+    "text": "some",
+    "s": 28.006,
+    "e": 28.366,
+    "timing": "transcribed"
+   },
+   {
+    "text": "items",
+    "s": 28.366,
+    "e": 28.706,
+    "timing": "transcribed"
+   },
+   {
+    "text": "are",
+    "s": 28.706,
+    "e": 28.926,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cheaper",
+    "s": 28.926,
+    "e": 29.206,
+    "timing": "transcribed"
+   },
+   {
+    "text": "after",
+    "s": 29.206,
+    "e": 29.626,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 29.626,
+    "e": 29.786,
+    "timing": "transcribed"
+   },
+   {
+    "text": "holidays.",
+    "s": 29.786,
+    "e": 30.146,
+    "timing": "transcribed"
+   },
+   {
+    "text": "But",
+    "s": 30.923,
+    "e": 31.001,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 31.001,
+    "e": 31.101,
+    "timing": "transcribed"
+   },
+   {
+    "text": "chart",
+    "s": 31.101,
+    "e": 31.281,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can't",
+    "s": 31.281,
+    "e": 31.621,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "promise",
+    "s": 31.621,
+    "e": 31.861,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "that",
+    "s": 31.861,
+    "e": 32.041,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 32.041,
+    "e": 32.221000000000004,
+    "timing": "transcribed"
+   },
+   {
+    "text": "yours.",
+    "s": 32.221000000000004,
+    "e": 32.401,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "end",
+  "start": 994,
+  "frames": 366,
+  "shots": [
+   {
+    "start": 994,
+    "frames": 155,
+    "queries": [
+     "shopper using laptop"
+    ],
+    "punch": 97,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/shopper-using-laptop/6995101.mp4",
+    "in": 3.4,
+    "speed": 1.0,
+    "luma": 136.6,
+    "query": "shopper using laptop",
+    "credit": {
+     "author": "Kindel Media",
+     "url": "https://www.pexels.com/video/man-holding-credit-card-doing-online-shopping-6995101/"
+    },
+    "fit": 9,
+    "why": "Man holds card while using laptop",
+    "judged": "vision"
+   },
+   {
+    "start": 1149,
+    "frames": 102,
+    "queries": [
+     "phone online shopping"
+    ],
+    "punch": 21,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/phone-online-shopping/5700371.mp4",
+    "in": 4.9,
+    "speed": 1.0,
+    "luma": 130.2,
+    "query": "phone online shopping",
+    "credit": {
+     "author": "RDNE Stock project",
+     "url": "https://www.pexels.com/video/person-scrolling-through-an-online-application-5700371/"
+    },
+    "fit": 8,
+    "why": "Browses product listings on a phone",
+    "judged": "vision"
+   },
+   {
+    "start": 1251,
+    "frames": 109,
+    "queries": [
+     "price tag closeup"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/sale-tag-closeup/5924999.mp4",
+    "speed": 1.0,
+    "query": "sale tag closeup",
+    "credit": {
+     "author": "Sora Shimazaki",
+     "url": "https://www.pexels.com/video/person-holding-a-tag-5924999/"
+    },
+    "luma": 127.7,
+    "fit": 10,
+    "why": "Hand holds a clear SALE tag",
+    "judged": "vision",
+    "in": 3.2,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "If",
+    "s": 33.243,
+    "e": 33.337,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 33.337,
+    "e": 33.457,
+    "timing": "transcribed"
+   },
+   {
+    "text": "plan",
+    "s": 33.457,
+    "e": 33.657,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 33.657,
+    "e": 33.837,
+    "timing": "transcribed"
+   },
+   {
+    "text": "buy",
+    "s": 33.837,
+    "e": 33.957,
+    "timing": "transcribed"
+   },
+   {
+    "text": "soon,",
+    "s": 33.957,
+    "e": 34.277,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 34.617,
+    "e": 34.657,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price",
+    "s": 34.657,
+    "e": 34.937,
+    "timing": "transcribed"
+   },
+   {
+    "text": "near",
+    "s": 34.937,
+    "e": 35.217,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 35.217,
+    "e": 35.437,
+    "timing": "transcribed"
+   },
+   {
+    "text": "past",
+    "s": 35.437,
+    "e": 35.777,
+    "timing": "transcribed"
+   },
+   {
+    "text": "low",
+    "s": 35.777,
+    "e": 36.137,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 36.137,
+    "e": 36.397,
+    "timing": "transcribed"
+   },
+   {
+    "text": "within",
+    "s": 36.397,
+    "e": 36.637,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "budget",
+    "s": 36.637,
+    "e": 36.977,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "may",
+    "s": 36.977,
+    "e": 37.257,
+    "timing": "transcribed"
+   },
+   {
+    "text": "be",
+    "s": 37.257,
+    "e": 37.397,
+    "timing": "transcribed"
+   },
+   {
+    "text": "enough;",
+    "s": 37.397,
+    "e": 37.697,
+    "timing": "transcribed"
+   },
+   {
+    "text": "otherwise,",
+    "s": 38.39,
+    "e": 38.757,
+    "timing": "estimated"
+   },
+   {
+    "text": "keep",
+    "s": 39.017,
+    "e": 39.277,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "watching.",
+    "s": 39.277,
+    "e": 39.677,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "What",
+    "s": 40.382,
+    "e": 40.53,
+    "timing": "estimated"
+   },
+   {
+    "text": "are",
+    "s": 40.53,
+    "e": 40.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 40.63,
+    "e": 40.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tracking,",
+    "s": 40.73,
+    "e": 41.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 41.505,
+    "e": 41.79,
+    "timing": "estimated"
+   },
+   {
+    "text": "at",
+    "s": 41.79,
+    "e": 42.03,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 42.03,
+    "e": 42.27,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price",
+    "s": 42.27,
+    "e": 42.55,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 42.55,
+    "e": 42.75,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 42.75,
+    "e": 42.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "buy?",
+    "s": 42.87,
+    "e": 43.07,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]

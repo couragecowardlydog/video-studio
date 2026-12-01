@@ -1,0 +1,2741 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 263,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 66,
+    "queries": [
+     "parliament chamber seats"
+    ],
+    "punch": 7,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/parliament-chamber-seats/35004968.mp4",
+    "in": 19.767,
+    "speed": 1.0,
+    "luma": 105.6,
+    "query": "parliament chamber seats",
+    "credit": {
+     "author": "Joolsmagools  \u00ae\ufe0f",
+     "url": "https://www.pexels.com/video/state-library-victoria-s-historic-reading-room-35004968/"
+    },
+    "fit": 10,
+    "why": "Overhead view of parliamentary seating",
+    "judged": "vision",
+    "motion": "loop"
+   },
+   {
+    "start": 66,
+    "frames": 94,
+    "queries": [
+     "parliament building India"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/parliament-building-india/40043202.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 138.7,
+    "query": "parliament building India",
+    "credit": {
+     "author": "Ivan Chumak",
+     "url": "https://www.pexels.com/video/reichstag-dome-in-berlin-architectural-landmark-40043202/"
+    },
+    "fit": 8,
+    "why": "Indian Parliament building with central dome",
+    "judged": "vision"
+   },
+   {
+    "start": 160,
+    "frames": 103,
+    "queries": [
+     "parliament chamber rows"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/parliament-chamber-rows/36199323.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 69.1,
+    "query": "parliament chamber rows",
+    "credit": {
+     "author": "Florian Del\u00e9e",
+     "url": "https://www.pexels.com/video/historic-lecture-hall-with-a-single-attendee-36199323/"
+    },
+    "fit": 8,
+    "why": "Person seated among parliamentary chamber rows",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "More",
+    "s": 0.25,
+    "e": 0.55,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "seats,",
+    "s": 0.55,
+    "e": 0.95,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "same",
+    "s": 1.37,
+    "e": 1.47,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "share:",
+    "s": 1.47,
+    "e": 1.83,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "India\u2019s",
+    "s": 2.288,
+    "e": 2.75,
+    "timing": "estimated"
+   },
+   {
+    "text": "revised",
+    "s": 2.75,
+    "e": 3.25,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Lok",
+    "s": 3.25,
+    "e": 3.49,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Sabha",
+    "s": 3.49,
+    "e": 3.79,
+    "timing": "transcribed"
+   },
+   {
+    "text": "proposal",
+    "s": 3.79,
+    "e": 4.33,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 4.33,
+    "e": 4.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "give",
+    "s": 4.69,
+    "e": 4.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "states",
+    "s": 4.93,
+    "e": 5.13,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 5.13,
+    "e": 5.43,
+    "timing": "transcribed"
+   },
+   {
+    "text": "members",
+    "s": 5.43,
+    "e": 5.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 5.69,
+    "e": 5.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Parliament",
+    "s": 5.93,
+    "e": 6.25,
+    "timing": "transcribed"
+   },
+   {
+    "text": "without",
+    "s": 6.727,
+    "e": 6.95,
+    "timing": "estimated"
+   },
+   {
+    "text": "giving",
+    "s": 6.95,
+    "e": 7.19,
+    "timing": "transcribed"
+   },
+   {
+    "text": "them",
+    "s": 7.19,
+    "e": 7.41,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 7.41,
+    "e": 7.61,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 7.61,
+    "e": 7.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 7.73,
+    "e": 7.83,
+    "timing": "transcribed"
+   },
+   {
+    "text": "House.",
+    "s": 7.83,
+    "e": 8.11,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "graphic",
+  "start": 263,
+  "frames": 224,
+  "shots": [
+   {
+    "start": 263,
+    "frames": 224,
+    "queries": null,
+    "punch": null,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "I'm",
+    "s": 8.864,
+    "e": 9.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Maya",
+    "s": 9.35,
+    "e": 9.37,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chen,",
+    "s": 9.37,
+    "e": 9.59,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 9.59,
+    "e": 10.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Signal",
+    "s": 10.01,
+    "e": 10.27,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 10.27,
+    "e": 10.47,
+    "timing": "estimated"
+   },
+   {
+    "text": "Story.",
+    "s": 10.47,
+    "e": 10.75,
+    "timing": "transcribed"
+   },
+   {
+    "text": "The",
+    "s": 11.337,
+    "e": 11.41,
+    "timing": "estimated"
+   },
+   {
+    "text": "Lok",
+    "s": 11.41,
+    "e": 11.61,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Sabha,",
+    "s": 11.61,
+    "e": 11.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "India\u2019s",
+    "s": 12.314,
+    "e": 12.69,
+    "timing": "estimated"
+   },
+   {
+    "text": "elected",
+    "s": 12.69,
+    "e": 12.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lower",
+    "s": 12.93,
+    "e": 13.17,
+    "timing": "transcribed"
+   },
+   {
+    "text": "house,",
+    "s": 13.17,
+    "e": 13.55,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 13.77,
+    "e": 13.95,
+    "timing": "transcribed"
+   },
+   {
+    "text": "five",
+    "s": 13.95,
+    "e": 14.25,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 14.25,
+    "e": 14.55,
+    "timing": "estimated"
+   },
+   {
+    "text": "and",
+    "s": 14.55,
+    "e": 14.85,
+    "timing": "estimated"
+   },
+   {
+    "text": "forty-three",
+    "s": 14.85,
+    "e": 15.15,
+    "timing": "estimated"
+   },
+   {
+    "text": "seats.",
+    "s": 15.15,
+    "e": 15.53,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "headline",
+  "start": 487,
+  "frames": 267,
+  "shots": [
+   {
+    "start": 487,
+    "frames": 73,
+    "queries": [
+     "parliament building India"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/parliament-building-india/35842144.mp4",
+    "in": 7.65,
+    "speed": 1.0,
+    "luma": 150.9,
+    "query": "parliament building India",
+    "credit": {
+     "author": "Raaj Ugar",
+     "url": "https://www.pexels.com/video/vidhana-soudha-bangalore-architectural-landmark-35842144/"
+    },
+    "fit": 6,
+    "why": "Indian legislative building and grounds",
+    "judged": "vision"
+   },
+   {
+    "start": 560,
+    "frames": 64,
+    "queries": [
+     "legislative chamber seats"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/legislative-chamber-seats/36199322.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 57.8,
+    "query": "legislative chamber seats",
+    "credit": {
+     "author": "Florian Del\u00e9e",
+     "url": "https://www.pexels.com/video/historic-lecture-hall-in-central-paris-36199322/"
+    },
+    "fit": 8,
+    "why": "Sparse wooden seats in a legislative chamber",
+    "judged": "vision"
+   },
+   {
+    "start": 624,
+    "frames": 85,
+    "queries": [
+     "parliament chamber debate"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/parliament-chamber-debate/37451040.mp4",
+    "in": 5.15,
+    "speed": 1.0,
+    "luma": 132.7,
+    "query": "parliament chamber debate",
+    "credit": {
+     "author": "This And No Internet 25",
+     "url": "https://www.pexels.com/video/lecture-hall-with-engaged-university-students-37451040/"
+    },
+    "fit": 9,
+    "why": "Modern parliamentary chamber filled with seated members",
+    "judged": "vision"
+   },
+   {
+    "start": 709,
+    "frames": 45,
+    "queries": [
+     "bill document pages"
+    ],
+    "punch": 8,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bill-document-pages/6746602.mp4",
+    "in": 7.65,
+    "speed": 1.0,
+    "luma": 147.5,
+    "query": "bill document pages",
+    "credit": {
+     "author": "G\u00fcl I\u015f\u0131k",
+     "url": "https://www.pexels.com/video/a-person-holding-a-book-6746602/"
+    },
+    "fit": 7,
+    "why": "Open book with printed pages",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "On",
+    "s": 16.332,
+    "e": 16.43,
+    "timing": "transcribed"
+   },
+   {
+    "text": "November",
+    "s": 16.43,
+    "e": 16.65,
+    "timing": "transcribed"
+   },
+   {
+    "text": "thirtieth,",
+    "s": 16.65,
+    "e": 17.329,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty",
+    "s": 17.329,
+    "e": 18.008,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-six,",
+    "s": 18.008,
+    "e": 18.686,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 18.686,
+    "e": 18.77,
+    "timing": "estimated"
+   },
+   {
+    "text": "government",
+    "s": 18.77,
+    "e": 18.97,
+    "timing": "transcribed"
+   },
+   {
+    "text": "introduced",
+    "s": 18.97,
+    "e": 19.49,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 19.49,
+    "e": 19.67,
+    "timing": "transcribed"
+   },
+   {
+    "text": "new",
+    "s": 19.67,
+    "e": 19.85,
+    "timing": "transcribed"
+   },
+   {
+    "text": "version",
+    "s": 19.85,
+    "e": 20.19,
+    "timing": "transcribed"
+   },
+   {
+    "text": "after",
+    "s": 20.19,
+    "e": 20.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 20.69,
+    "e": 20.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "previous",
+    "s": 20.89,
+    "e": 21.31,
+    "timing": "transcribed"
+   },
+   {
+    "text": "constitutional",
+    "s": 21.31,
+    "e": 21.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "amendment",
+    "s": 21.87,
+    "e": 22.33,
+    "timing": "transcribed"
+   },
+   {
+    "text": "failed",
+    "s": 22.33,
+    "e": 22.75,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 22.75,
+    "e": 22.95,
+    "timing": "transcribed"
+   },
+   {
+    "text": "April.",
+    "s": 22.95,
+    "e": 23.23,
+    "timing": "transcribed"
+   },
+   {
+    "text": "It\u2019s",
+    "s": 23.745,
+    "e": 23.93,
+    "timing": "estimated"
+   },
+   {
+    "text": "not",
+    "s": 23.93,
+    "e": 24.19,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "law.",
+    "s": 24.19,
+    "e": 24.47,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "text",
+  "start": 754,
+  "frames": 306,
+  "shots": [
+   {
+    "start": 754,
+    "frames": 39,
+    "queries": [
+     "parliament chamber seats"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/parliament-chamber-seats/36199319.mp4",
+    "in": 11.9,
+    "speed": 1.0,
+    "luma": 57.9,
+    "query": "parliament chamber seats",
+    "credit": {
+     "author": "Florian Del\u00e9e",
+     "url": "https://www.pexels.com/video/historic-amphitheatre-with-ornate-ceiling-36199319/"
+    },
+    "fit": 6,
+    "why": "Interior chamber and empty seating",
+    "judged": "vision"
+   },
+   {
+    "start": 793,
+    "frames": 80,
+    "queries": [
+     "electoral map boundaries"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/electoral-map-boundaries/6257869.mp4",
+    "in": 7.4,
+    "speed": 1.0,
+    "luma": 108.9,
+    "query": "electoral map boundaries",
+    "credit": {
+     "author": "ArtHouse Studio",
+     "url": "https://www.pexels.com/video/woman-explaining-on-map-6257869/"
+    },
+    "fit": 9,
+    "why": "Person points to a map divided into regions.",
+    "judged": "vision"
+   },
+   {
+    "start": 873,
+    "frames": 92,
+    "queries": [
+     "electoral map closeup"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/electoral-map-closeup/3723551.mp4",
+    "in": 15.9,
+    "speed": 1.0,
+    "luma": 158.5,
+    "query": "electoral map closeup",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/close-up-of-a-sierra-leone-map-3723551/"
+    },
+    "fit": 7,
+    "why": "Closeup of a district map",
+    "judged": "vision"
+   },
+   {
+    "start": 965,
+    "frames": 39,
+    "queries": [
+     "parliament chamber rows"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/parliament-chamber-rows/36199321.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 77.4,
+    "query": "parliament chamber rows",
+    "credit": {
+     "author": "Florian Del\u00e9e",
+     "url": "https://www.pexels.com/video/elegant-lecture-theatre-in-historic-paris-setting-36199321/"
+    },
+    "fit": 6,
+    "why": "Empty legislative chamber with tiered benches",
+    "judged": "vision"
+   },
+   {
+    "start": 1004,
+    "frames": 56,
+    "queries": [
+     "India map states"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/india-map-states/8829615.mp4",
+    "in": 11.4,
+    "speed": 1.0,
+    "luma": 167.8,
+    "query": "India map states",
+    "credit": {
+     "author": "Lara Jameson",
+     "url": "https://www.pexels.com/video/person-putting-pin-flag-on-the-map-8829615/"
+    },
+    "fit": 6,
+    "why": "Hand places a marker on map boundaries",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 25.233,
+    "e": 25.299,
+    "timing": "transcribed"
+   },
+   {
+    "text": "plan",
+    "s": 25.299,
+    "e": 25.519,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 25.519,
+    "e": 25.699,
+    "timing": "transcribed"
+   },
+   {
+    "text": "add",
+    "s": 25.699,
+    "e": 25.919,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seats",
+    "s": 25.919,
+    "e": 26.239,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 26.239,
+    "e": 26.519,
+    "timing": "transcribed"
+   },
+   {
+    "text": "redraw",
+    "s": 26.519,
+    "e": 26.899,
+    "timing": "transcribed"
+   },
+   {
+    "text": "electoral",
+    "s": 26.899,
+    "e": 27.399,
+    "timing": "transcribed"
+   },
+   {
+    "text": "boundaries,",
+    "s": 27.399,
+    "e": 27.899,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 28.448,
+    "e": 28.499,
+    "timing": "estimated"
+   },
+   {
+    "text": "process",
+    "s": 28.499,
+    "e": 28.859,
+    "timing": "transcribed"
+   },
+   {
+    "text": "called",
+    "s": 28.859,
+    "e": 29.199,
+    "timing": "transcribed"
+   },
+   {
+    "text": "delimitation.",
+    "s": 29.199,
+    "e": 29.919,
+    "timing": "transcribed"
+   },
+   {
+    "text": "So",
+    "s": 30.712,
+    "e": 30.839,
+    "timing": "estimated"
+   },
+   {
+    "text": "ask",
+    "s": 30.839,
+    "e": 31.079,
+    "timing": "transcribed"
+   },
+   {
+    "text": "two",
+    "s": 31.079,
+    "e": 31.319,
+    "timing": "transcribed"
+   },
+   {
+    "text": "questions:",
+    "s": 31.319,
+    "e": 31.719,
+    "timing": "transcribed"
+   },
+   {
+    "text": "how",
+    "s": 32.259,
+    "e": 32.359,
+    "timing": "transcribed"
+   },
+   {
+    "text": "big",
+    "s": 32.359,
+    "e": 32.519,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 32.519,
+    "e": 32.639,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 32.639,
+    "e": 32.739,
+    "timing": "transcribed"
+   },
+   {
+    "text": "House,",
+    "s": 32.739,
+    "e": 32.979,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 33.478,
+    "e": 33.559,
+    "timing": "estimated"
+   },
+   {
+    "text": "what",
+    "s": 33.559,
+    "e": 33.719,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "share",
+    "s": 33.719,
+    "e": 33.959,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "does",
+    "s": 33.959,
+    "e": 34.139,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "your",
+    "s": 34.139,
+    "e": 34.279,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "state",
+    "s": 34.279,
+    "e": 34.479,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "get?",
+    "s": 34.479,
+    "e": 34.709,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "graphic",
+  "start": 1060,
+  "frames": 208,
+  "shots": [
+   {
+    "start": 1060,
+    "frames": 208,
+    "queries": null,
+    "punch": null,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Here\u2019s",
+    "s": 35.419,
+    "e": 35.639,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 35.639,
+    "e": 35.739,
+    "timing": "transcribed"
+   },
+   {
+    "text": "illustration,",
+    "s": 35.739,
+    "e": 36.179,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 36.709,
+    "e": 36.939,
+    "timing": "estimated"
+   },
+   {
+    "text": "actual",
+    "s": 36.939,
+    "e": 37.379,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Lok",
+    "s": 37.379,
+    "e": 37.559,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Sabha",
+    "s": 37.559,
+    "e": 37.859,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seats.",
+    "s": 37.859,
+    "e": 38.099,
+    "timing": "transcribed"
+   },
+   {
+    "text": "A",
+    "s": 38.733,
+    "e": 38.819,
+    "timing": "estimated"
+   },
+   {
+    "text": "group",
+    "s": 38.819,
+    "e": 38.999,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 38.999,
+    "e": 39.199,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 39.199,
+    "e": 39.519,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seats",
+    "s": 39.519,
+    "e": 39.739,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 39.739,
+    "e": 39.919,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 39.919,
+    "e": 40.019,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hundred-seat",
+    "s": 40.259,
+    "e": 40.459,
+    "timing": "transcribed"
+   },
+   {
+    "text": "chamber",
+    "s": 40.459,
+    "e": 40.799,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 40.799,
+    "e": 41.059,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 41.059,
+    "e": 41.619,
+    "timing": "transcribed"
+   },
+   {
+    "text": "percent.",
+    "s": 41.619,
+    "e": 41.846,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "graphic",
+  "start": 1268,
+  "frames": 197,
+  "shots": [
+   {
+    "start": 1268,
+    "frames": 197,
+    "queries": null,
+    "punch": 89,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Give",
+    "s": 42.357,
+    "e": 42.499,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 42.499,
+    "e": 42.639,
+    "timing": "transcribed"
+   },
+   {
+    "text": "thirty",
+    "s": 42.639,
+    "e": 42.899,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seats",
+    "s": 42.899,
+    "e": 43.239,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 43.239,
+    "e": 43.379,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 43.379,
+    "e": 43.479,
+    "timing": "transcribed"
+   },
+   {
+    "text": "chamber",
+    "s": 43.479,
+    "e": 43.719,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 43.719,
+    "e": 43.879,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 43.879,
+    "e": 44.169,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 44.169,
+    "e": 44.459,
+    "timing": "estimated"
+   },
+   {
+    "text": "and",
+    "s": 44.459,
+    "e": 44.749,
+    "timing": "estimated"
+   },
+   {
+    "text": "fifty,",
+    "s": 44.749,
+    "e": 45.039,
+    "timing": "estimated"
+   },
+   {
+    "text": "and",
+    "s": 45.039,
+    "e": 45.179,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 45.179,
+    "e": 45.279,
+    "timing": "transcribed"
+   },
+   {
+    "text": "still",
+    "s": 45.279,
+    "e": 45.479,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "has",
+    "s": 45.479,
+    "e": 45.679,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "twenty",
+    "s": 45.679,
+    "e": 46.319,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "percent.",
+    "s": 46.319,
+    "e": 46.623,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Both",
+    "s": 47.008,
+    "e": 47.174,
+    "timing": "estimated"
+   },
+   {
+    "text": "grew",
+    "s": 47.174,
+    "e": 47.454,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 47.454,
+    "e": 47.654,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 47.654,
+    "e": 47.774,
+    "timing": "transcribed"
+   },
+   {
+    "text": "same",
+    "s": 47.774,
+    "e": 47.954,
+    "timing": "transcribed"
+   },
+   {
+    "text": "proportion.",
+    "s": 47.954,
+    "e": 48.394,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "stat",
+  "start": 1465,
+  "frames": 247,
+  "shots": [
+   {
+    "start": 1465,
+    "frames": 74,
+    "queries": [
+     "bill document pages"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bill-document-pages/7821618.mp4",
+    "in": 2.15,
+    "speed": 1.0,
+    "luma": 153.4,
+    "query": "bill document pages",
+    "credit": {
+     "author": "RDNE Stock project",
+     "url": "https://www.pexels.com/video/person-at-office-holding-a-document-7821618/"
+    },
+    "fit": 7,
+    "why": "Person holding up a printed document",
+    "judged": "vision"
+   },
+   {
+    "start": 1539,
+    "frames": 45,
+    "queries": [
+     "India map states"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/india-map-states/8828779.mp4",
+    "in": 8.9,
+    "speed": 1.0,
+    "luma": 190.5,
+    "query": "India map states",
+    "credit": {
+     "author": "Lara Jameson",
+     "url": "https://www.pexels.com/video/person-looking-a-world-map-8828779/"
+    },
+    "fit": 6,
+    "why": "Magnifying glass examines map",
+    "judged": "vision"
+   },
+   {
+    "start": 1584,
+    "frames": 68,
+    "queries": [
+     "parliament chamber seats"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/parliament-chamber-seats/35004968.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 107.2,
+    "query": "parliament chamber seats",
+    "credit": {
+     "author": "Joolsmagools  \u00ae\ufe0f",
+     "url": "https://www.pexels.com/video/state-library-victoria-s-historic-reading-room-35004968/"
+    },
+    "fit": 8,
+    "why": "Large parliamentary chamber with arranged member seats",
+    "judged": "vision"
+   },
+   {
+    "start": 1652,
+    "frames": 60,
+    "queries": [
+     "parliament chamber rows"
+    ],
+    "punch": 15,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/parliament-chamber-rows/36199321.mp4",
+    "in": 22.4,
+    "speed": 1.0,
+    "luma": 78.8,
+    "query": "parliament chamber rows",
+    "credit": {
+     "author": "Florian Del\u00e9e",
+     "url": "https://www.pexels.com/video/elegant-lecture-theatre-in-historic-paris-setting-36199321/"
+    },
+    "fit": 8,
+    "why": "Empty parliamentary chamber with rows of seats",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "At",
+    "s": 48.949,
+    "e": 49.034,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 49.034,
+    "e": 49.134,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first",
+    "s": 49.134,
+    "e": 49.334,
+    "timing": "transcribed"
+   },
+   {
+    "text": "redrawing,",
+    "s": 49.334,
+    "e": 49.874,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 49.954,
+    "e": 50.034,
+    "timing": "transcribed"
+   },
+   {
+    "text": "draft",
+    "s": 50.034,
+    "e": 50.254,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 50.254,
+    "e": 50.434,
+    "timing": "transcribed"
+   },
+   {
+    "text": "add",
+    "s": 50.434,
+    "e": 50.574,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifty",
+    "s": 50.574,
+    "e": 50.894,
+    "timing": "transcribed"
+   },
+   {
+    "text": "percent",
+    "s": 50.894,
+    "e": 51.194,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 51.194,
+    "e": 51.394,
+    "timing": "transcribed"
+   },
+   {
+    "text": "each",
+    "s": 51.394,
+    "e": 51.554,
+    "timing": "transcribed"
+   },
+   {
+    "text": "state",
+    "s": 51.554,
+    "e": 51.834,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 51.834,
+    "e": 52.034,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Union",
+    "s": 52.034,
+    "e": 52.294,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Territory\u2019s",
+    "s": 52.294,
+    "e": 52.914,
+    "timing": "transcribed"
+   },
+   {
+    "text": "current",
+    "s": 52.914,
+    "e": 53.114,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seat",
+    "s": 53.114,
+    "e": 53.354,
+    "timing": "transcribed"
+   },
+   {
+    "text": "count.",
+    "s": 53.354,
+    "e": 53.574,
+    "timing": "transcribed"
+   },
+   {
+    "text": "The",
+    "s": 54.319,
+    "e": 54.394,
+    "timing": "estimated"
+   },
+   {
+    "text": "aim",
+    "s": 54.394,
+    "e": 54.674,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 54.674,
+    "e": 54.874,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 54.874,
+    "e": 54.994,
+    "timing": "transcribed"
+   },
+   {
+    "text": "keep",
+    "s": 54.994,
+    "e": 55.154,
+    "timing": "transcribed"
+   },
+   {
+    "text": "their",
+    "s": 55.154,
+    "e": 55.354,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shares",
+    "s": 55.354,
+    "e": 55.614,
+    "timing": "transcribed"
+   },
+   {
+    "text": "roughly",
+    "s": 55.614,
+    "e": 55.974,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "the",
+    "s": 55.974,
+    "e": 56.254,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "same.",
+    "s": 56.254,
+    "e": 56.494,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "graphic",
+  "start": 1712,
+  "frames": 341,
+  "shots": [
+   {
+    "start": 1712,
+    "frames": 341,
+    "queries": null,
+    "punch": 231,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 57.183,
+    "e": 57.274,
+    "timing": "transcribed"
+   },
+   {
+    "text": "law",
+    "s": 57.274,
+    "e": 57.434,
+    "timing": "transcribed"
+   },
+   {
+    "text": "minister",
+    "s": 57.434,
+    "e": 57.734,
+    "timing": "transcribed"
+   },
+   {
+    "text": "projects",
+    "s": 57.734,
+    "e": 58.174,
+    "timing": "transcribed"
+   },
+   {
+    "text": "eight",
+    "s": 58.174,
+    "e": 58.449,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 58.449,
+    "e": 58.724,
+    "timing": "estimated"
+   },
+   {
+    "text": "and",
+    "s": 58.724,
+    "e": 58.999,
+    "timing": "estimated"
+   },
+   {
+    "text": "sixteen",
+    "s": 58.999,
+    "e": 59.274,
+    "timing": "estimated"
+   },
+   {
+    "text": "seats,",
+    "s": 59.274,
+    "e": 59.834,
+    "timing": "transcribed"
+   },
+   {
+    "text": "while",
+    "s": 60.225,
+    "e": 60.454,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 60.454,
+    "e": 60.614,
+    "timing": "transcribed"
+   },
+   {
+    "text": "draft",
+    "s": 60.614,
+    "e": 60.894,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sets",
+    "s": 60.894,
+    "e": 61.134,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 61.134,
+    "e": 61.294,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cap",
+    "s": 61.294,
+    "e": 61.494,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 61.494,
+    "e": 61.654,
+    "timing": "transcribed"
+   },
+   {
+    "text": "eight",
+    "s": 61.654,
+    "e": 62.064,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 62.064,
+    "e": 62.474,
+    "timing": "estimated"
+   },
+   {
+    "text": "and",
+    "s": 62.474,
+    "e": 62.884,
+    "timing": "estimated"
+   },
+   {
+    "text": "fifty.",
+    "s": 62.884,
+    "e": 63.294,
+    "timing": "estimated"
+   },
+   {
+    "text": "But",
+    "s": 63.295,
+    "e": 63.374,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 63.374,
+    "e": 63.454,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifty",
+    "s": 63.454,
+    "e": 63.694,
+    "timing": "transcribed"
+   },
+   {
+    "text": "percent",
+    "s": 63.694,
+    "e": 64.01400000000001,
+    "timing": "transcribed"
+   },
+   {
+    "text": "increase",
+    "s": 64.01400000000001,
+    "e": 64.394,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 64.394,
+    "e": 64.654,
+    "timing": "transcribed"
+   },
+   {
+    "text": "leave",
+    "s": 64.654,
+    "e": 64.814,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fractions",
+    "s": 64.814,
+    "e": 65.234,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "of",
+    "s": 65.234,
+    "e": 65.434,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "a",
+    "s": 65.434,
+    "e": 65.574,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "seat,",
+    "s": 65.574,
+    "e": 65.734,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "and",
+    "s": 66.206,
+    "e": 66.294,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 66.294,
+    "e": 66.394,
+    "timing": "transcribed"
+   },
+   {
+    "text": "draft",
+    "s": 66.394,
+    "e": 66.634,
+    "timing": "transcribed"
+   },
+   {
+    "text": "doesn\u2019t",
+    "s": 66.634,
+    "e": 66.974,
+    "timing": "transcribed"
+   },
+   {
+    "text": "say",
+    "s": 66.974,
+    "e": 67.194,
+    "timing": "transcribed"
+   },
+   {
+    "text": "how",
+    "s": 67.194,
+    "e": 67.394,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "to",
+    "s": 67.394,
+    "e": 67.514,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "round",
+    "s": 67.514,
+    "e": 67.674,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "them.",
+    "s": 67.674,
+    "e": 67.934,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 8,
+  "kind": "text",
+  "start": 2053,
+  "frames": 209,
+  "shots": [
+   {
+    "start": 2053,
+    "frames": 109,
+    "queries": [
+     "neighborhood houses India"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/neighborhood-houses-india/30808380.mp4",
+    "in": 18.15,
+    "speed": 1.0,
+    "luma": 155.2,
+    "query": "neighborhood houses India",
+    "credit": {
+     "author": "ANBALAGAN K",
+     "url": "https://www.pexels.com/video/aerial-view-of-busy-bengaluru-streets-and-buildings-30808380/"
+    },
+    "fit": 8,
+    "why": "Dense Indian residential neighborhood aerial",
+    "judged": "vision"
+   },
+   {
+    "start": 2162,
+    "frames": 39,
+    "queries": [
+     "residential street houses"
+    ],
+    "punch": 1,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/residential-street-houses/40115131.mp4",
+    "in": 12.9,
+    "speed": 1.0,
+    "luma": 107.7,
+    "query": "residential street houses",
+    "credit": {
+     "author": "Altaf Shah",
+     "url": "https://www.pexels.com/video/black-and-white-suburban-street-view-drive-40115131/"
+    },
+    "fit": 8,
+    "why": "Street-level view of houses and parked cars",
+    "judged": "vision"
+   },
+   {
+    "start": 2201,
+    "frames": 61,
+    "queries": [
+     "polling station entrance"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/polling-station-entrance/7103447.mp4",
+    "in": 18.4,
+    "speed": 1.0,
+    "luma": 137.7,
+    "query": "polling station entrance",
+    "credit": {
+     "author": "Edmond Dant\u00e8s",
+     "url": "https://www.pexels.com/video/a-person-voting-7103447/"
+    },
+    "fit": 8,
+    "why": "Hand marks a ballot beside voting booth",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "And",
+    "s": 68.539,
+    "e": 68.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 68.63,
+    "e": 68.77,
+    "timing": "transcribed"
+   },
+   {
+    "text": "steady",
+    "s": 68.77,
+    "e": 68.97,
+    "timing": "transcribed"
+   },
+   {
+    "text": "state",
+    "s": 68.97,
+    "e": 69.23,
+    "timing": "transcribed"
+   },
+   {
+    "text": "share",
+    "s": 69.23,
+    "e": 69.51,
+    "timing": "transcribed"
+   },
+   {
+    "text": "wouldn\u2019t",
+    "s": 69.51,
+    "e": 69.91,
+    "timing": "transcribed"
+   },
+   {
+    "text": "mean",
+    "s": 69.91,
+    "e": 70.09,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 70.09,
+    "e": 70.25,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fixed",
+    "s": 70.25,
+    "e": 70.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "map.",
+    "s": 70.45,
+    "e": 70.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "You",
+    "s": 71.494,
+    "e": 71.57,
+    "timing": "estimated"
+   },
+   {
+    "text": "could",
+    "s": 71.57,
+    "e": 71.71,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stay",
+    "s": 71.71,
+    "e": 71.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 71.93,
+    "e": 72.03,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 72.03,
+    "e": 72.15,
+    "timing": "transcribed"
+   },
+   {
+    "text": "same",
+    "s": 72.15,
+    "e": 72.31,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "address",
+    "s": 72.31,
+    "e": 72.73,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "and",
+    "s": 72.73,
+    "e": 72.99,
+    "timing": "transcribed"
+   },
+   {
+    "text": "vote",
+    "s": 72.99,
+    "e": 73.15,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 73.15,
+    "e": 73.33,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 73.33,
+    "e": 73.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "different",
+    "s": 73.45,
+    "e": 73.69,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "parliamentary",
+    "s": 73.69,
+    "e": 74.09,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "contest.",
+    "s": 74.09,
+    "e": 74.65,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 9,
+  "kind": "text",
+  "start": 2262,
+  "frames": 279,
+  "shots": [
+   {
+    "start": 2262,
+    "frames": 53,
+    "queries": [
+     "electoral map boundaries"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/electoral-map-boundaries/7103504.mp4",
+    "in": 4.9,
+    "speed": 1.0,
+    "luma": 110.1,
+    "query": "electoral map boundaries",
+    "credit": {
+     "author": "Edmond Dant\u00e8s",
+     "url": "https://www.pexels.com/video/a-person-giving-a-voting-ballot-7103504/"
+    },
+    "fit": 8,
+    "why": "Hands trace boundaries on a paper map",
+    "judged": "vision"
+   },
+   {
+    "start": 2315,
+    "frames": 51,
+    "queries": [
+     "census data table"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/census-data-table/7687646.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 159.3,
+    "query": "census data table",
+    "credit": {
+     "author": "Kindel Media",
+     "url": "https://www.pexels.com/video/a-person-discussing-statistics-report-7687646/"
+    },
+    "fit": 7,
+    "why": "Printed charts and data tables close up",
+    "judged": "vision"
+   },
+   {
+    "start": 2366,
+    "frames": 56,
+    "queries": [
+     "bill document pages"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bill-document-pages/7546417.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 129.4,
+    "query": "bill document pages",
+    "credit": {
+     "author": "SHVETS production",
+     "url": "https://www.pexels.com/video/elderly-woman-looking-at-the-invoice-while-on-the-table-7546417/"
+    },
+    "fit": 7,
+    "why": "Person reviewing printed document pages",
+    "judged": "vision"
+   },
+   {
+    "start": 2422,
+    "frames": 119,
+    "queries": [
+     "parliament chamber seats"
+    ],
+    "punch": 15,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/parliament-chamber-seats/36199322.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 57.5,
+    "query": "parliament chamber seats",
+    "credit": {
+     "author": "Florian Del\u00e9e",
+     "url": "https://www.pexels.com/video/historic-lecture-hall-in-central-paris-36199322/"
+    },
+    "fit": 6,
+    "why": "Empty chamber with curved wooden seating",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 75.515,
+    "e": 75.59,
+    "timing": "transcribed"
+   },
+   {
+    "text": "draft",
+    "s": 75.59,
+    "e": 75.83,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 75.83,
+    "e": 76.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "redraw",
+    "s": 76.01,
+    "e": 76.33,
+    "timing": "transcribed"
+   },
+   {
+    "text": "boundaries",
+    "s": 76.33,
+    "e": 76.75,
+    "timing": "transcribed"
+   },
+   {
+    "text": "using",
+    "s": 76.75,
+    "e": 77.09,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 77.09,
+    "e": 77.27,
+    "timing": "transcribed"
+   },
+   {
+    "text": "latest",
+    "s": 77.27,
+    "e": 77.51,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "census",
+    "s": 77.51,
+    "e": 77.81,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "figures",
+    "s": 77.81,
+    "e": 78.21,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "published",
+    "s": 78.21,
+    "e": 78.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "when",
+    "s": 78.63,
+    "e": 78.85,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 78.85,
+    "e": 78.95,
+    "timing": "transcribed"
+   },
+   {
+    "text": "amendment",
+    "s": 78.95,
+    "e": 79.17,
+    "timing": "transcribed"
+   },
+   {
+    "text": "comes",
+    "s": 79.17,
+    "e": 79.51,
+    "timing": "transcribed"
+   },
+   {
+    "text": "into",
+    "s": 79.51,
+    "e": 79.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "force.",
+    "s": 79.73,
+    "e": 80.05,
+    "timing": "transcribed"
+   },
+   {
+    "text": "A",
+    "s": 80.754,
+    "e": 80.85,
+    "timing": "estimated"
+   },
+   {
+    "text": "Lok",
+    "s": 80.85,
+    "e": 80.99,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Sabha",
+    "s": 80.99,
+    "e": 81.25,
+    "timing": "transcribed"
+   },
+   {
+    "text": "vote",
+    "s": 81.25,
+    "e": 81.53,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "is",
+    "s": 81.53,
+    "e": 81.75,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "scheduled",
+    "s": 81.75,
+    "e": 81.97,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "for",
+    "s": 81.97,
+    "e": 82.27,
+    "timing": "transcribed"
+   },
+   {
+    "text": "four",
+    "s": 82.27,
+    "e": 82.49,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 82.49,
+    "e": 82.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 82.63,
+    "e": 82.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "afternoon",
+    "s": 82.73,
+    "e": 83.09,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 83.09,
+    "e": 83.39,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 83.39,
+    "e": 83.65,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first.",
+    "s": 83.65,
+    "e": 83.97,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 10,
+  "kind": "text",
+  "start": 2541,
+  "frames": 227,
+  "shots": [
+   {
+    "start": 2541,
+    "frames": 91,
+    "queries": [
+     "parliament chamber seats"
+    ],
+    "punch": 30,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/parliament-chamber-seats/36199319.mp4",
+    "in": 0.9,
+    "speed": 1.0,
+    "luma": 86.6,
+    "query": "parliament chamber seats",
+    "credit": {
+     "author": "Florian Del\u00e9e",
+     "url": "https://www.pexels.com/video/historic-amphitheatre-with-ornate-ceiling-36199319/"
+    },
+    "fit": 6,
+    "why": "Dome and empty chamber seating",
+    "judged": "vision"
+   },
+   {
+    "start": 2632,
+    "frames": 88,
+    "queries": [
+     "legislative chamber seats"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/legislative-chamber-seats/36199323.mp4",
+    "in": 22.9,
+    "speed": 1.0,
+    "luma": 72.3,
+    "query": "legislative chamber seats",
+    "credit": {
+     "author": "Florian Del\u00e9e",
+     "url": "https://www.pexels.com/video/historic-lecture-hall-with-a-single-attendee-36199323/"
+    },
+    "fit": 8,
+    "why": "Legislator seated among wooden chamber benches",
+    "judged": "vision"
+   },
+   {
+    "start": 2720,
+    "frames": 48,
+    "queries": [
+     "document signing closeup"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/document-signing-closeup/8061461.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 118.4,
+    "query": "document signing closeup",
+    "credit": {
+     "author": "Pavel Danilyuk",
+     "url": "https://www.pexels.com/video/top-view-of-a-people-talking-about-contract-8061461/"
+    },
+    "fit": 8,
+    "why": "Several people signing documents at a table",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 84.815,
+    "e": 84.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "amendment",
+    "s": 84.89,
+    "e": 85.15,
+    "timing": "transcribed"
+   },
+   {
+    "text": "still",
+    "s": 85.15,
+    "e": 85.55,
+    "timing": "transcribed"
+   },
+   {
+    "text": "needs",
+    "s": 85.55,
+    "e": 85.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "special",
+    "s": 85.73,
+    "e": 86.17,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "majorities",
+    "s": 86.17,
+    "e": 86.61,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "in",
+    "s": 86.61,
+    "e": 86.81,
+    "timing": "transcribed"
+   },
+   {
+    "text": "both",
+    "s": 86.81,
+    "e": 86.99,
+    "timing": "transcribed"
+   },
+   {
+    "text": "houses,",
+    "s": 86.99,
+    "e": 87.41,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ratification",
+    "s": 87.85,
+    "e": 88.27,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 88.27,
+    "e": 88.77,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 88.77,
+    "e": 88.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "least",
+    "s": 88.87,
+    "e": 89.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "half",
+    "s": 89.01,
+    "e": 89.29,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 89.29,
+    "e": 89.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "state",
+    "s": 89.45,
+    "e": 89.71,
+    "timing": "transcribed"
+   },
+   {
+    "text": "legislatures,",
+    "s": 89.71,
+    "e": 90.21,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 90.21,
+    "e": 90.65,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 90.65,
+    "e": 90.77,
+    "timing": "transcribed"
+   },
+   {
+    "text": "president\u2019s",
+    "s": 90.77,
+    "e": 91.21,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "assent.",
+    "s": 91.21,
+    "e": 91.49,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 11,
+  "kind": "end",
+  "start": 2768,
+  "frames": 380,
+  "shots": [
+   {
+    "start": 2768,
+    "frames": 106,
+    "queries": [
+     "parliament chamber seats"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/parliament-chamber-seats/36199321.mp4",
+    "in": 1.9,
+    "speed": 1.0,
+    "luma": 77.8,
+    "query": "parliament chamber seats",
+    "credit": {
+     "author": "Florian Del\u00e9e",
+     "url": "https://www.pexels.com/video/elegant-lecture-theatre-in-historic-paris-setting-36199321/"
+    },
+    "fit": 7,
+    "why": "Wide view of wooden chamber seats",
+    "judged": "vision"
+   },
+   {
+    "start": 2874,
+    "frames": 87,
+    "queries": [
+     "electoral map boundaries"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/electoral-map-boundaries/7009786.mp4",
+    "in": 8.4,
+    "speed": 1.0,
+    "luma": 103.8,
+    "query": "electoral map boundaries",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/people-finger-pointing-to-map-7009786/"
+    },
+    "fit": 9,
+    "why": "Hands point to lines on a map",
+    "judged": "vision"
+   },
+   {
+    "start": 2961,
+    "frames": 80,
+    "queries": [
+     "neighborhood houses India"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/neighborhood-houses-india/19656285.mp4",
+    "in": 11.15,
+    "speed": 1.0,
+    "luma": 128.5,
+    "query": "neighborhood houses India",
+    "credit": {
+     "author": "Jaspal Khalsa",
+     "url": "https://www.pexels.com/video/surat-bridge-row-house-top-view-skyline-view-fast-skyline-city-view-landscape-drone-shot-top-view-surat-drone-shot-aerial-view-19656285/"
+    },
+    "fit": 8,
+    "why": "Dense residential blocks beside a road",
+    "judged": "vision"
+   },
+   {
+    "start": 3041,
+    "frames": 107,
+    "queries": [
+     "residential street houses"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/parliament-chamber-seats/35004968.mp4",
+    "speed": 1.0,
+    "query": "parliament chamber seats",
+    "credit": {
+     "author": "Joolsmagools  \u00ae\ufe0f",
+     "url": "https://www.pexels.com/video/state-library-victoria-s-historic-reading-room-35004968/"
+    },
+    "luma": 105.6,
+    "fit": 10,
+    "why": "Overhead view of parliamentary seating",
+    "judged": "vision",
+    "in": 16.2,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "When",
+    "s": 92.377,
+    "e": 92.496,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 92.496,
+    "e": 92.616,
+    "timing": "transcribed"
+   },
+   {
+    "text": "numbers",
+    "s": 92.616,
+    "e": 92.796,
+    "timing": "transcribed"
+   },
+   {
+    "text": "are",
+    "s": 92.796,
+    "e": 93.016,
+    "timing": "transcribed"
+   },
+   {
+    "text": "final,",
+    "s": 93.016,
+    "e": 93.316,
+    "timing": "transcribed"
+   },
+   {
+    "text": "compare",
+    "s": 93.596,
+    "e": 93.776,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 93.776,
+    "e": 93.976,
+    "timing": "transcribed"
+   },
+   {
+    "text": "state\u2019s",
+    "s": 93.976,
+    "e": 94.316,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seats",
+    "s": 94.316,
+    "e": 94.516,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 94.516,
+    "e": 94.716,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 94.716,
+    "e": 94.816,
+    "timing": "transcribed"
+   },
+   {
+    "text": "whole",
+    "s": 94.816,
+    "e": 95.016,
+    "timing": "transcribed"
+   },
+   {
+    "text": "House,",
+    "s": 95.016,
+    "e": 95.356,
+    "timing": "transcribed"
+   },
+   {
+    "text": "then",
+    "s": 95.767,
+    "e": 95.916,
+    "timing": "estimated"
+   },
+   {
+    "text": "check",
+    "s": 95.916,
+    "e": 96.076,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "the",
+    "s": 96.076,
+    "e": 96.256,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "map.",
+    "s": 96.256,
+    "e": 96.416,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "If",
+    "s": 97.118,
+    "e": 97.216,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 97.216,
+    "e": 97.356,
+    "timing": "transcribed"
+   },
+   {
+    "text": "map",
+    "s": 97.356,
+    "e": 97.516,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 97.516,
+    "e": 97.676,
+    "timing": "transcribed"
+   },
+   {
+    "text": "redrawn,",
+    "s": 97.676,
+    "e": 98.076,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what\u2019s",
+    "s": 98.551,
+    "e": 98.816,
+    "timing": "estimated"
+   },
+   {
+    "text": "one",
+    "s": 98.816,
+    "e": 98.996,
+    "timing": "transcribed"
+   },
+   {
+    "text": "place",
+    "s": 98.996,
+    "e": 99.216,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you\u2019d",
+    "s": 99.216,
+    "e": 99.476,
+    "timing": "transcribed"
+   },
+   {
+    "text": "want",
+    "s": 99.476,
+    "e": 99.576,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 99.576,
+    "e": 99.716,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stay",
+    "s": 99.716,
+    "e": 99.976,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 99.976,
+    "e": 100.196,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 100.196,
+    "e": 100.316,
+    "timing": "transcribed"
+   },
+   {
+    "text": "same",
+    "s": 100.316,
+    "e": 100.516,
+    "timing": "transcribed"
+   },
+   {
+    "text": "constituency",
+    "s": 100.516,
+    "e": 101.056,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 101.056,
+    "e": 101.456,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 101.456,
+    "e": 101.576,
+    "timing": "transcribed"
+   },
+   {
+    "text": "neighborhood,",
+    "s": 101.576,
+    "e": 101.876,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 102.307,
+    "e": 102.416,
+    "timing": "estimated"
+   },
+   {
+    "text": "why?",
+    "s": 102.416,
+    "e": 102.636,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]

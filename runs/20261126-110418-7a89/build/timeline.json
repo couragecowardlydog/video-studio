@@ -1,0 +1,2406 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 256,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 28,
+    "queries": [
+     "cinema marquee"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/cinema-marquee/5895076.mp4",
+    "in": 4.683,
+    "speed": 1.0,
+    "luma": 88.2,
+    "query": "cinema marquee",
+    "credit": {
+     "author": "Adam Fackelman",
+     "url": "https://www.pexels.com/video/theater-in-downtown-chicago-5895076/"
+    },
+    "fit": 5,
+    "why": "Chicago theater marquee and entrance",
+    "judged": "vision",
+    "motion": "loop"
+   },
+   {
+    "start": 28,
+    "frames": 29,
+    "queries": [
+     "paper cast cards"
+    ],
+    "punch": 5,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-cast-cards/3838403.mp4",
+    "in": 5.15,
+    "speed": 1.0,
+    "luma": 114.8,
+    "query": "paper cast cards",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/stamping-letters-on-a-paper-to-convey-a-message-3838403/"
+    },
+    "fit": 4,
+    "why": "Overhead view of papers across desk",
+    "judged": "vision"
+   },
+   {
+    "start": 57,
+    "frames": 28,
+    "queries": [
+     "movie theater screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/movie-theater-screen/8262690.mp4",
+    "in": 5.4,
+    "speed": 1.0,
+    "luma": 75.4,
+    "query": "movie theater screen",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/lights-walking-dark-friends-8262690/"
+    },
+    "fit": 4,
+    "why": "People gathered beside large bright screens",
+    "judged": "vision"
+   },
+   {
+    "start": 85,
+    "frames": 29,
+    "queries": [
+     "hands arranging cards"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/hands-arranging-cards/8035618.mp4",
+    "in": 2.65,
+    "speed": 1.0,
+    "luma": 141.6,
+    "query": "hands arranging cards",
+    "credit": {
+     "author": "Ron Lach",
+     "url": "https://www.pexels.com/video/a-person-placing-papers-on-the-table-8035618/"
+    },
+    "fit": 8,
+    "why": "Hands organize rows of wall notes",
+    "judged": "vision"
+   },
+   {
+    "start": 114,
+    "frames": 28,
+    "queries": [
+     "cinema marquee"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/cinema-marquee/19193239.mp4",
+    "in": 0.9,
+    "speed": 1.0,
+    "luma": 111.7,
+    "query": "cinema marquee",
+    "credit": {
+     "author": "Rafael Fernanz",
+     "url": "https://www.pexels.com/video/the-front-of-a-theater-with-a-sign-that-says-rita-s-19193239/"
+    },
+    "fit": 4,
+    "why": "Old theater exterior with marquee",
+    "judged": "vision"
+   },
+   {
+    "start": 142,
+    "frames": 29,
+    "queries": [
+     "paper cast cards"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-cast-cards/6653411.mp4",
+    "in": 4.65,
+    "speed": 1.0,
+    "luma": 167.1,
+    "query": "paper cast cards",
+    "credit": {
+     "author": "kaboompics",
+     "url": "https://www.pexels.com/video/crop-person-writing-on-a-card-6653411/"
+    },
+    "fit": 4,
+    "why": "Hand writes on a sheet of paper",
+    "judged": "vision"
+   },
+   {
+    "start": 171,
+    "frames": 28,
+    "queries": [
+     "movie theater screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/movie-theater-screen/8262690.mp4",
+    "in": 7.4,
+    "speed": 1.0,
+    "luma": 79.4,
+    "query": "movie theater screen",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/lights-walking-dark-friends-8262690/"
+    },
+    "fit": 4,
+    "why": "People standing beside bright theater screens",
+    "judged": "vision"
+   },
+   {
+    "start": 199,
+    "frames": 29,
+    "queries": [
+     "hands arranging cards"
+    ],
+    "punch": 6,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/hands-arranging-cards/8035625.mp4",
+    "in": 13.65,
+    "speed": 1.0,
+    "luma": 144.1,
+    "query": "hands arranging cards",
+    "credit": {
+     "author": "Ron Lach",
+     "url": "https://www.pexels.com/video/a-person-arranging-pieces-of-paper-8035625/"
+    },
+    "fit": 8,
+    "why": "Hands organize a wall of story-planning cards",
+    "judged": "vision"
+   },
+   {
+    "start": 228,
+    "frames": 28,
+    "queries": [
+     "cinema marquee"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/cinema-marquee/33903073.mp4",
+    "in": 5.65,
+    "speed": 1.0,
+    "luma": 140.5,
+    "query": "cinema marquee",
+    "credit": {
+     "author": "Airam Dato-on",
+     "url": "https://www.pexels.com/video/iconic-chicago-theatre-marquee-in-urban-setting-33903073/"
+    },
+    "fit": 5,
+    "why": "Vertical cinema sign on city street",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Variety",
+    "s": 0.25,
+    "e": 0.6699999999999999,
+    "timing": "transcribed"
+   },
+   {
+    "text": "counts",
+    "s": 0.6699999999999999,
+    "e": 1.15,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seven",
+    "s": 1.15,
+    "e": 1.75,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "returning",
+    "s": 1.75,
+    "e": 2.27,
+    "timing": "transcribed"
+   },
+   {
+    "text": "X-Men-linked",
+    "s": 2.71,
+    "e": 2.97,
+    "timing": "transcribed"
+   },
+   {
+    "text": "actors",
+    "s": 2.97,
+    "e": 3.37,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 3.37,
+    "e": 3.59,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Avengers:",
+    "s": 3.59,
+    "e": 4.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Doomsday.",
+    "s": 4.01,
+    "e": 4.49,
+    "timing": "transcribed"
+   },
+   {
+    "text": "But",
+    "s": 5.165,
+    "e": 5.33,
+    "timing": "estimated"
+   },
+   {
+    "text": "how",
+    "s": 5.33,
+    "e": 5.61,
+    "timing": "transcribed"
+   },
+   {
+    "text": "many",
+    "s": 5.61,
+    "e": 5.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "actually",
+    "s": 5.93,
+    "e": 6.51,
+    "timing": "transcribed"
+   },
+   {
+    "text": "get",
+    "s": 6.51,
+    "e": 6.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 6.87,
+    "e": 7.03,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "job",
+    "s": 7.03,
+    "e": 7.31,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "in",
+    "s": 7.31,
+    "e": 7.49,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "the",
+    "s": 7.49,
+    "e": 7.61,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "story?",
+    "s": 7.61,
+    "e": 7.95,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "title",
+  "start": 256,
+  "frames": 259,
+  "shots": [
+   {
+    "start": 256,
+    "frames": 26,
+    "queries": [
+     "paper cast cards"
+    ],
+    "punch": 15,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-cast-cards/35379516.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 135.9,
+    "query": "paper cast cards",
+    "credit": {
+     "author": "Zakaria HANIF",
+     "url": "https://www.pexels.com/video/elegant-setup-with-thank-you-cards-on-table-35379516/"
+    },
+    "fit": 7,
+    "why": "Handwritten cards and envelopes on table",
+    "judged": "vision"
+   },
+   {
+    "start": 282,
+    "frames": 26,
+    "queries": [
+     "movie theater screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/movie-theater-screen/7988638.mp4",
+    "in": 2.9,
+    "speed": 1.0,
+    "luma": 29.1,
+    "query": "movie theater screen",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/an-empty-movie-theater-7988638/"
+    },
+    "fit": 7,
+    "why": "Dark theater with movie screens",
+    "judged": "vision"
+   },
+   {
+    "start": 308,
+    "frames": 26,
+    "queries": [
+     "playing cards"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/playing-cards/8086825.mp4",
+    "in": 3.9,
+    "speed": 1.0,
+    "luma": 139.4,
+    "query": "playing cards",
+    "credit": {
+     "author": "Yaroslav Shuraev",
+     "url": "https://www.pexels.com/video/person-giving-the-cards-to-the-players-8086825/"
+    },
+    "fit": 5,
+    "why": "Older adults handle cards at table",
+    "judged": "vision"
+   },
+   {
+    "start": 334,
+    "frames": 26,
+    "queries": [
+     "hands arranging cards"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/hands-arranging-cards/7689255.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 76.0,
+    "query": "hands arranging cards",
+    "credit": {
+     "author": "KoolShooters",
+     "url": "https://www.pexels.com/video/a-hand-flipping-tarot-cards-7689255/"
+    },
+    "fit": 7,
+    "why": "People sort cards across a table",
+    "judged": "vision"
+   },
+   {
+    "start": 360,
+    "frames": 26,
+    "queries": [
+     "paper cast cards"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-cast-cards/7317427.mp4",
+    "in": 5.65,
+    "speed": 1.0,
+    "luma": 127.7,
+    "query": "paper cast cards",
+    "credit": {
+     "author": "Angela Roma",
+     "url": "https://www.pexels.com/video/person-holding-a-blank-piece-of-paper-7317427/"
+    },
+    "fit": 6,
+    "why": "Hands hold a blank white card",
+    "judged": "vision"
+   },
+   {
+    "start": 386,
+    "frames": 25,
+    "queries": [
+     "movie theater screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/movie-theater-screen/8273667.mp4",
+    "in": 8.4,
+    "speed": 1.0,
+    "luma": 73.5,
+    "query": "movie theater screen",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/a-man-sitting-alone-at-the-cinema-8273667/"
+    },
+    "fit": 6,
+    "why": "Audience facing a large blank screen",
+    "judged": "vision"
+   },
+   {
+    "start": 411,
+    "frames": 26,
+    "queries": [
+     "playing cards"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/playing-cards/8058265.mp4",
+    "in": 4.9,
+    "speed": 1.0,
+    "luma": 119.3,
+    "query": "playing cards",
+    "credit": {
+     "author": "Pavel Danilyuk",
+     "url": "https://www.pexels.com/video/friends-playing-cards-8058265/"
+    },
+    "fit": 5,
+    "why": "Group holds cards around a table",
+    "judged": "vision"
+   },
+   {
+    "start": 437,
+    "frames": 26,
+    "queries": [
+     "hands arranging cards"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/hands-arranging-cards/8035622.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 144.2,
+    "query": "hands arranging cards",
+    "credit": {
+     "author": "Ron Lach",
+     "url": "https://www.pexels.com/video/a-person-destroying-the-paper-formations-8035622/"
+    },
+    "fit": 7,
+    "why": "Cards are moved across a wall",
+    "judged": "vision"
+   },
+   {
+    "start": 463,
+    "frames": 26,
+    "queries": [
+     "paper cast cards"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-cast-cards/35379516.mp4",
+    "in": 3.4,
+    "speed": 1.0,
+    "luma": 136.5,
+    "query": "paper cast cards",
+    "credit": {
+     "author": "Zakaria HANIF",
+     "url": "https://www.pexels.com/video/elegant-setup-with-thank-you-cards-on-table-35379516/"
+    },
+    "fit": 7,
+    "why": "Handwritten cards and envelopes on table",
+    "judged": "vision"
+   },
+   {
+    "start": 489,
+    "frames": 26,
+    "queries": [
+     "movie theater screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/movie-theater-screen/7988642.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 28.7,
+    "query": "movie theater screen",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/an-empty-movie-theater-7988642/"
+    },
+    "fit": 7,
+    "why": "Empty cinema and illuminated screens",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "That\u2019s",
+    "s": 8.625,
+    "e": 9.061,
+    "timing": "transcribed"
+   },
+   {
+    "text": "six",
+    "s": 9.061,
+    "e": 9.381,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "actors",
+    "s": 9.381,
+    "e": 9.821,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "from",
+    "s": 9.821,
+    "e": 10.081,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 10.081,
+    "e": 10.221,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Fox",
+    "s": 10.221,
+    "e": 10.481,
+    "timing": "transcribed"
+   },
+   {
+    "text": "X-Men",
+    "s": 10.781,
+    "e": 10.961,
+    "timing": "transcribed"
+   },
+   {
+    "text": "films,",
+    "s": 10.961,
+    "e": 11.381,
+    "timing": "transcribed"
+   },
+   {
+    "text": "plus",
+    "s": 11.716,
+    "e": 11.961,
+    "timing": "estimated"
+   },
+   {
+    "text": "Channing",
+    "s": 11.961,
+    "e": 12.401,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tatum",
+    "s": 12.401,
+    "e": 12.701,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 12.701,
+    "e": 12.881,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Gambit.",
+    "s": 12.881,
+    "e": 13.241,
+    "timing": "transcribed"
+   },
+   {
+    "text": "A",
+    "s": 13.829,
+    "e": 13.941,
+    "timing": "estimated"
+   },
+   {
+    "text": "cast",
+    "s": 13.941,
+    "e": 14.161,
+    "timing": "transcribed"
+   },
+   {
+    "text": "list",
+    "s": 14.161,
+    "e": 14.501,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tells",
+    "s": 14.501,
+    "e": 14.681,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 14.681,
+    "e": 14.881,
+    "timing": "transcribed"
+   },
+   {
+    "text": "who\u2019s",
+    "s": 14.881,
+    "e": 15.121,
+    "timing": "transcribed"
+   },
+   {
+    "text": "back,",
+    "s": 15.121,
+    "e": 15.441,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 15.681,
+    "e": 15.881,
+    "timing": "transcribed"
+   },
+   {
+    "text": "whether",
+    "s": 15.881,
+    "e": 16.101,
+    "timing": "transcribed"
+   },
+   {
+    "text": "they",
+    "s": 16.101,
+    "e": 16.321,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matter.",
+    "s": 16.321,
+    "e": 16.601,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "text",
+  "start": 515,
+  "frames": 325,
+  "shots": [
+   {
+    "start": 515,
+    "frames": 39,
+    "queries": [
+     "paper cast cards"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-cast-cards/6802238.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 181.7,
+    "query": "paper cast cards",
+    "credit": {
+     "author": "Artem Podrez",
+     "url": "https://www.pexels.com/video/person-placing-black-piece-of-paper-on-a-table-6802238/"
+    },
+    "fit": 2,
+    "why": "Hand places card into display box",
+    "judged": "vision"
+   },
+   {
+    "start": 554,
+    "frames": 60,
+    "queries": [
+     "hands arranging cards"
+    ],
+    "punch": 41,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/hands-arranging-cards/8974499.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 71.1,
+    "query": "hands arranging cards",
+    "credit": {
+     "author": "KoolShooters",
+     "url": "https://www.pexels.com/video/person-shuffling-card-8974499/"
+    },
+    "fit": 5,
+    "why": "Hands arranging playing cards on a table",
+    "judged": "vision"
+   },
+   {
+    "start": 614,
+    "frames": 23,
+    "queries": [
+     "paper cast cards"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-cast-cards/13084156.mp4",
+    "in": 7.4,
+    "speed": 1.0,
+    "luma": 171.2,
+    "query": "paper cast cards",
+    "credit": {
+     "author": "Towfiqu barbhuiya",
+     "url": "https://www.pexels.com/video/writing-thank-you-on-card-13084156/"
+    },
+    "fit": 2,
+    "why": "Hands fold paper into envelope",
+    "judged": "vision"
+   },
+   {
+    "start": 637,
+    "frames": 59,
+    "queries": [
+     "movie theater screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/movie-theater-screen/7988180.mp4",
+    "in": 17.15,
+    "speed": 1.0,
+    "luma": 40.8,
+    "query": "movie theater screen",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/people-watching-a-movie-inside-a-cinema-7988180/"
+    },
+    "fit": 6,
+    "why": "Audience seated in red theater seats",
+    "judged": "vision"
+   },
+   {
+    "start": 696,
+    "frames": 26,
+    "queries": [
+     "cinema ticket kiosk"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/cinema-ticket-kiosk/39528010.mp4",
+    "in": 2.4,
+    "speed": 1.0,
+    "luma": 60.3,
+    "query": "cinema ticket kiosk",
+    "credit": {
+     "author": "Cl\u00e9ment Proust",
+     "url": "https://www.pexels.com/video/friendly-museum-guide-assisting-visitors-39528010/"
+    },
+    "fit": 8,
+    "why": "Moviegoers queue at a theater",
+    "judged": "vision"
+   },
+   {
+    "start": 722,
+    "frames": 118,
+    "queries": [
+     "empty cinema seats"
+    ],
+    "punch": 63,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/empty-cinema-seats/7988175.mp4",
+    "in": 7.4,
+    "speed": 1.0,
+    "luma": 27.4,
+    "query": "empty cinema seats",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/an-empty-movie-theater-7988175/"
+    },
+    "fit": 9,
+    "why": "Rows of empty red cinema seats",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "James",
+    "s": 17.268,
+    "e": 17.596,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Marsden",
+    "s": 17.596,
+    "e": 18.076,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 18.076,
+    "e": 18.336,
+    "timing": "transcribed"
+   },
+   {
+    "text": "his",
+    "s": 18.336,
+    "e": 18.576,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cyclops",
+    "s": 18.576,
+    "e": 19.116,
+    "timing": "transcribed"
+   },
+   {
+    "text": "often",
+    "s": 19.116,
+    "e": 19.496,
+    "timing": "transcribed"
+   },
+   {
+    "text": "took",
+    "s": 19.496,
+    "e": 19.716,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 19.716,
+    "e": 19.876,
+    "timing": "transcribed"
+   },
+   {
+    "text": "back",
+    "s": 19.876,
+    "e": 20.116,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "seat",
+    "s": 20.116,
+    "e": 20.356,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "to",
+    "s": 20.356,
+    "e": 20.576,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Wolverine",
+    "s": 20.576,
+    "e": 20.876,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 20.876,
+    "e": 21.236,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 21.236,
+    "e": 21.336,
+    "timing": "transcribed"
+   },
+   {
+    "text": "earlier",
+    "s": 21.336,
+    "e": 21.636,
+    "timing": "transcribed"
+   },
+   {
+    "text": "films.",
+    "s": 21.636,
+    "e": 22.076,
+    "timing": "transcribed"
+   },
+   {
+    "text": "So",
+    "s": 22.665,
+    "e": 22.956,
+    "timing": "estimated"
+   },
+   {
+    "text": "if",
+    "s": 22.956,
+    "e": 23.156,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you\u2019re",
+    "s": 23.156,
+    "e": 23.316,
+    "timing": "transcribed"
+   },
+   {
+    "text": "buying",
+    "s": 23.316,
+    "e": 23.516,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 23.516,
+    "e": 23.656,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ticket",
+    "s": 23.656,
+    "e": 23.796,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 23.796,
+    "e": 24.016,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 24.016,
+    "e": 24.156,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reunion,",
+    "s": 24.156,
+    "e": 24.536,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 25.062,
+    "e": 25.156,
+    "timing": "estimated"
+   },
+   {
+    "text": "question",
+    "s": 25.156,
+    "e": 25.416,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is:",
+    "s": 25.416,
+    "e": 25.796,
+    "timing": "transcribed"
+   },
+   {
+    "text": "does",
+    "s": 26.191,
+    "e": 26.316,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "Cyclops",
+    "s": 26.316,
+    "e": 26.876,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "get",
+    "s": 26.876,
+    "e": 27.056,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "to",
+    "s": 27.056,
+    "e": 27.216,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "drive?",
+    "s": 27.216,
+    "e": 27.456,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "text",
+  "start": 840,
+  "frames": 218,
+  "shots": [
+   {
+    "start": 840,
+    "frames": 60,
+    "queries": [
+     "magazine pages"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/magazine-pages/7394113.mp4",
+    "in": 9.9,
+    "speed": 1.0,
+    "luma": 126.3,
+    "query": "magazine pages",
+    "credit": {
+     "author": "Max Vakhtbovych",
+     "url": "https://www.pexels.com/video/looking-at-interior-designs-in-a-magazine-7394113/"
+    },
+    "fit": 8,
+    "why": "Magazine being read beside coffee",
+    "judged": "vision"
+   },
+   {
+    "start": 900,
+    "frames": 50,
+    "queries": [
+     "paper cast card"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-cast-card/6763331.mp4",
+    "in": 4.65,
+    "speed": 1.0,
+    "luma": 118.3,
+    "query": "paper cast card",
+    "credit": {
+     "author": "Michelle Leman",
+     "url": "https://www.pexels.com/video/young-woman-opening-a-heart-shaped-card-6763331/"
+    },
+    "fit": 3,
+    "why": "Woman holds a heart-themed card",
+    "judged": "vision"
+   },
+   {
+    "start": 950,
+    "frames": 40,
+    "queries": [
+     "magazine pages"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/magazine-pages/8279678.mp4",
+    "in": 3.15,
+    "speed": 1.0,
+    "luma": 114.8,
+    "query": "magazine pages",
+    "credit": {
+     "author": "RDNE Stock project",
+     "url": "https://www.pexels.com/video/a-woman-reading-a-magazine-8279678/"
+    },
+    "fit": 8,
+    "why": "Open magazine displaying photo spreads",
+    "judged": "vision"
+   },
+   {
+    "start": 990,
+    "frames": 68,
+    "queries": [
+     "paper cast card"
+    ],
+    "punch": 25,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-cast-card/6653411.mp4",
+    "in": 7.65,
+    "speed": 1.0,
+    "luma": 166.5,
+    "query": "paper cast card",
+    "credit": {
+     "author": "kaboompics",
+     "url": "https://www.pexels.com/video/crop-person-writing-on-a-card-6653411/"
+    },
+    "fit": 4,
+    "why": "Hand writes on a paper card",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Marsden",
+    "s": 28.109,
+    "e": 28.556,
+    "timing": "transcribed"
+   },
+   {
+    "text": "told",
+    "s": 28.556,
+    "e": 28.756,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Sharp",
+    "s": 28.756,
+    "e": 29.096,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Magazine",
+    "s": 29.096,
+    "e": 29.556,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he",
+    "s": 29.556,
+    "e": 29.796,
+    "timing": "transcribed"
+   },
+   {
+    "text": "wanted",
+    "s": 29.796,
+    "e": 30.096,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cyclops\u2019s",
+    "s": 30.096,
+    "e": 30.696,
+    "timing": "transcribed"
+   },
+   {
+    "text": "return",
+    "s": 30.836,
+    "e": 31.216,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 31.216,
+    "e": 31.476,
+    "timing": "transcribed"
+   },
+   {
+    "text": "have",
+    "s": 31.476,
+    "e": 31.616,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 31.616,
+    "e": 31.756,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cgenuine",
+    "s": 31.756,
+    "e": 32.116,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "purpose,\u201d",
+    "s": 32.116,
+    "e": 32.636,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "not",
+    "s": 33.101,
+    "e": 33.316,
+    "timing": "estimated"
+   },
+   {
+    "text": "just",
+    "s": 33.316,
+    "e": 33.516,
+    "timing": "transcribed"
+   },
+   {
+    "text": "be",
+    "s": 33.516,
+    "e": 33.736,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 33.736,
+    "e": 33.856,
+    "timing": "transcribed"
+   },
+   {
+    "text": "nostalgia",
+    "s": 33.856,
+    "e": 34.276,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "cameo.",
+    "s": 34.276,
+    "e": 34.736,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "text",
+  "start": 1058,
+  "frames": 320,
+  "shots": [
+   {
+    "start": 1058,
+    "frames": 47,
+    "queries": [
+     "magazine pages"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/magazine-pages/27958181.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 105.7,
+    "query": "magazine pages",
+    "credit": {
+     "author": "Mila Mir",
+     "url": "https://www.pexels.com/video/a-magazine-on-a-table-with-a-book-on-it-27958181/"
+    },
+    "fit": 5,
+    "why": "Illustrated magazine cover and pages",
+    "judged": "vision"
+   },
+   {
+    "start": 1105,
+    "frames": 28,
+    "queries": [
+     "cinema projector"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/cinema-projector/6552600.mp4",
+    "in": 1.9,
+    "speed": 1.0,
+    "luma": 88.1,
+    "query": "cinema projector",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/people-watching-together-6552600/"
+    },
+    "fit": 6,
+    "why": "Audience watching a projected film",
+    "judged": "vision"
+   },
+   {
+    "start": 1133,
+    "frames": 52,
+    "queries": [
+     "paper cast cards"
+    ],
+    "punch": 38,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-cast-cards/6335709.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 149.9,
+    "query": "paper cast cards",
+    "credit": {
+     "author": "Liza Summer",
+     "url": "https://www.pexels.com/video/top-view-of-envelopes-and-addresses-6335709/"
+    },
+    "fit": 3,
+    "why": "Scattered papers and handwritten documents",
+    "judged": "vision"
+   },
+   {
+    "start": 1185,
+    "frames": 58,
+    "queries": [
+     "hands arranging cards"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/hands-arranging-cards/8035628.mp4",
+    "in": 15.15,
+    "speed": 1.0,
+    "luma": 144.2,
+    "query": "hands arranging cards",
+    "credit": {
+     "author": "Ron Lach",
+     "url": "https://www.pexels.com/video/a-person-holding-papers-8035628/"
+    },
+    "fit": 5,
+    "why": "Several hands organize cards on a board",
+    "judged": "vision"
+   },
+   {
+    "start": 1243,
+    "frames": 32,
+    "queries": [
+     "paper cast cards"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-cast-cards/3838403.mp4",
+    "in": 1.15,
+    "speed": 1.0,
+    "luma": 118.8,
+    "query": "paper cast cards",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/stamping-letters-on-a-paper-to-convey-a-message-3838403/"
+    },
+    "fit": 4,
+    "why": "Hands sort papers across a desk",
+    "judged": "vision"
+   },
+   {
+    "start": 1275,
+    "frames": 51,
+    "queries": [
+     "paper decision diagram"
+    ],
+    "punch": 4,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-decision-diagram/7660019.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 106.9,
+    "query": "paper decision diagram",
+    "credit": {
+     "author": "Alena Darmel",
+     "url": "https://www.pexels.com/video/a-person-drawing-a-light-bulb-on-a-paper-7660019/"
+    },
+    "fit": 7,
+    "why": "Team collaborates over diagrams and charts",
+    "judged": "vision"
+   },
+   {
+    "start": 1326,
+    "frames": 52,
+    "queries": [
+     "hand placing card"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/hand-placing-card/8035629.mp4",
+    "in": 15.15,
+    "speed": 1.0,
+    "luma": 136.7,
+    "query": "hand placing card",
+    "credit": {
+     "author": "Ron Lach",
+     "url": "https://www.pexels.com/video/a-person-putting-papers-on-the-table-8035629/"
+    },
+    "fit": 5,
+    "why": "Hand reaches across organized planning notes",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "And",
+    "s": 35.37,
+    "e": 35.496,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Variety",
+    "s": 35.496,
+    "e": 35.816,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reports",
+    "s": 35.816,
+    "e": 36.316,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 36.316,
+    "e": 36.596,
+    "timing": "transcribed"
+   },
+   {
+    "text": "final",
+    "s": 36.596,
+    "e": 36.936,
+    "timing": "transcribed"
+   },
+   {
+    "text": "trailer",
+    "s": 36.936,
+    "e": 37.296,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gives",
+    "s": 37.296,
+    "e": 37.556,
+    "timing": "transcribed"
+   },
+   {
+    "text": "him",
+    "s": 37.556,
+    "e": 37.756,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 37.756,
+    "e": 37.876,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rallying",
+    "s": 37.876,
+    "e": 38.216,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cry,",
+    "s": 38.216,
+    "e": 38.656,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cTo",
+    "s": 39.056,
+    "e": 39.156,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "me,",
+    "s": 39.156,
+    "e": 39.416,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "my",
+    "s": 39.616,
+    "e": 39.656,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "X-Men.\u201d",
+    "s": 39.896,
+    "e": 40.096,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "That",
+    "s": 40.776,
+    "e": 40.956,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sounds",
+    "s": 40.956,
+    "e": 41.296,
+    "timing": "transcribed"
+   },
+   {
+    "text": "like",
+    "s": 41.296,
+    "e": 41.536,
+    "timing": "transcribed"
+   },
+   {
+    "text": "leadership...",
+    "s": 41.536,
+    "e": 42.036,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 42.586,
+    "e": 42.656,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 42.656,
+    "e": 42.776,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "great",
+    "s": 42.776,
+    "e": 42.996,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "line",
+    "s": 42.996,
+    "e": 43.336,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "isn\u2019t",
+    "s": 43.336,
+    "e": 43.756,
+    "timing": "transcribed"
+   },
+   {
+    "text": "proof",
+    "s": 43.756,
+    "e": 43.976,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 43.976,
+    "e": 44.156,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 44.156,
+    "e": 44.296,
+    "timing": "transcribed"
+   },
+   {
+    "text": "consequential",
+    "s": 44.296,
+    "e": 44.756,
+    "timing": "transcribed"
+   },
+   {
+    "text": "decision.",
+    "s": 44.756,
+    "e": 45.296,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "text",
+  "start": 1378,
+  "frames": 249,
+  "shots": [
+   {
+    "start": 1378,
+    "frames": 61,
+    "queries": [
+     "paper cast cards"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-cast-cards/7316359.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 120.5,
+    "query": "paper cast cards",
+    "credit": {
+     "author": "Angela Roma",
+     "url": "https://www.pexels.com/video/a-person-inserting-a-blank-paper-on-an-envelope-7316359/"
+    },
+    "fit": 5,
+    "why": "Hands handle a paper envelope",
+    "judged": "vision"
+   },
+   {
+    "start": 1439,
+    "frames": 40,
+    "queries": [
+     "hand placing card"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/hand-placing-card/8348429.mp4",
+    "in": 6.15,
+    "speed": 1.0,
+    "luma": 121.6,
+    "query": "hand placing card",
+    "credit": {
+     "author": "ROMAN ODINTSOV",
+     "url": "https://www.pexels.com/video/people-playing-tarot-8348429/"
+    },
+    "fit": 2,
+    "why": "Hands arrange cards on a table",
+    "judged": "vision"
+   },
+   {
+    "start": 1479,
+    "frames": 47,
+    "queries": [
+     "film director monitor"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/film-director-monitor/8089234.mp4",
+    "in": 25.65,
+    "speed": 1.0,
+    "luma": 68.3,
+    "query": "film director monitor",
+    "credit": {
+     "author": "Ron Lach",
+     "url": "https://www.pexels.com/video/a-director-and-crew-arranging-props-a-the-set-8089234/"
+    },
+    "fit": 8,
+    "why": "Director works with actor on couch",
+    "judged": "vision"
+   },
+   {
+    "start": 1526,
+    "frames": 36,
+    "queries": [
+     "paper cast card"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-cast-card/7316359.mp4",
+    "in": 2.65,
+    "speed": 1.0,
+    "luma": 124.9,
+    "query": "paper cast card",
+    "credit": {
+     "author": "Angela Roma",
+     "url": "https://www.pexels.com/video/a-person-inserting-a-blank-paper-on-an-envelope-7316359/"
+    },
+    "fit": 4,
+    "why": "Hands hold a blank card",
+    "judged": "vision"
+   },
+   {
+    "start": 1562,
+    "frames": 65,
+    "queries": [
+     "paper decision diagram"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-decision-diagram/7687714.mp4",
+    "in": 3.65,
+    "speed": 1.0,
+    "luma": 140.8,
+    "query": "paper decision diagram",
+    "credit": {
+     "author": "Kindel Media",
+     "url": "https://www.pexels.com/video/people-planning-a-marketing-strategy-7687714/"
+    },
+    "fit": 7,
+    "why": "Hand points to colorful connected decision diagram",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "But",
+    "s": 46.035,
+    "e": 46.151,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cyclops",
+    "s": 46.151,
+    "e": 46.771,
+    "timing": "transcribed"
+   },
+   {
+    "text": "isn\u2019t",
+    "s": 46.771,
+    "e": 47.111,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 47.111,
+    "e": 47.251,
+    "timing": "transcribed"
+   },
+   {
+    "text": "only",
+    "s": 47.251,
+    "e": 47.511,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 47.511,
+    "e": 47.771,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 47.771,
+    "e": 47.971,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 47.971,
+    "e": 48.071,
+    "timing": "transcribed"
+   },
+   {
+    "text": "potential",
+    "s": 48.071,
+    "e": 48.391,
+    "timing": "transcribed"
+   },
+   {
+    "text": "job.",
+    "s": 48.391,
+    "e": 48.851,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Co-director",
+    "s": 49.393,
+    "e": 49.831,
+    "timing": "estimated"
+   },
+   {
+    "text": "Joe",
+    "s": 49.831,
+    "e": 50.191,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Russo",
+    "s": 50.191,
+    "e": 50.571,
+    "timing": "transcribed"
+   },
+   {
+    "text": "called",
+    "s": 50.571,
+    "e": 50.951,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Patrick",
+    "s": 50.951,
+    "e": 51.331,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Stewart\u2019s",
+    "s": 51.331,
+    "e": 51.851,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Xavier",
+    "s": 51.851,
+    "e": 52.151,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cthe",
+    "s": 52.151,
+    "e": 52.471,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "conscience",
+    "s": 52.471,
+    "e": 52.871,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "in",
+    "s": 52.871,
+    "e": 53.171,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "the",
+    "s": 53.171,
+    "e": 53.271,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "movie.\u201d",
+    "s": 53.271,
+    "e": 53.531,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "text",
+  "start": 1627,
+  "frames": 229,
+  "shots": [
+   {
+    "start": 1627,
+    "frames": 45,
+    "queries": [
+     "film editing workstation"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/film-editing-workstation/14003577.mp4",
+    "in": 2.9,
+    "speed": 1.0,
+    "luma": 87.5,
+    "query": "film editing workstation",
+    "credit": {
+     "author": "Gilmer Diaz Estela",
+     "url": "https://www.pexels.com/video/video-editing-software-on-computer-screen-14003577/"
+    },
+    "fit": 6,
+    "why": "Video editing timeline displayed on monitor",
+    "judged": "vision"
+   },
+   {
+    "start": 1672,
+    "frames": 46,
+    "queries": [
+     "video editor timeline"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/video-editor-timeline/10171526.mp4",
+    "in": 9.9,
+    "speed": 1.0,
+    "luma": 89.4,
+    "query": "video editor timeline",
+    "credit": {
+     "author": "Max3d.ro",
+     "url": "https://www.pexels.com/video/video-editing-software-on-computer-screen-10171526/"
+    },
+    "fit": 2,
+    "why": "Audio and video tracks in editing software",
+    "judged": "vision"
+   },
+   {
+    "start": 1718,
+    "frames": 60,
+    "queries": [
+     "magazine pages"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/magazine-pages/8279348.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 102.0,
+    "query": "magazine pages",
+    "credit": {
+     "author": "RDNE Stock project",
+     "url": "https://www.pexels.com/video/a-woman-browsing-a-fashion-magazine-8279348/"
+    },
+    "fit": 4,
+    "why": "Hands flip through magazine pages",
+    "judged": "vision"
+   },
+   {
+    "start": 1778,
+    "frames": 32,
+    "queries": [
+     "paper cast card"
+    ],
+    "punch": 17,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-cast-card/7317427.mp4",
+    "in": 1.15,
+    "speed": 1.0,
+    "luma": 121.2,
+    "query": "paper cast card",
+    "credit": {
+     "author": "Angela Roma",
+     "url": "https://www.pexels.com/video/person-holding-a-blank-piece-of-paper-7317427/"
+    },
+    "fit": 4,
+    "why": "Hands holding a blank card",
+    "judged": "vision"
+   },
+   {
+    "start": 1810,
+    "frames": 46,
+    "queries": [
+     "paper decision diagram"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-decision-diagram/7687707.mp4",
+    "in": 5.4,
+    "speed": 1.0,
+    "luma": 146.9,
+    "query": "paper decision diagram",
+    "credit": {
+     "author": "Kindel Media",
+     "url": "https://www.pexels.com/video/people-planning-a-marketing-strategy-7687707/"
+    },
+    "fit": 7,
+    "why": "Hand indicates a colorful chart",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Here\u2019s",
+    "s": 54.317,
+    "e": 54.51,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 54.51,
+    "e": 54.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "catch:",
+    "s": 54.63,
+    "e": 54.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Marsden",
+    "s": 55.401,
+    "e": 55.83,
+    "timing": "estimated"
+   },
+   {
+    "text": "hadn\u2019t",
+    "s": 55.83,
+    "e": 56.09,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "seen",
+    "s": 56.09,
+    "e": 56.35,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "the",
+    "s": 56.35,
+    "e": 56.51,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "finished",
+    "s": 56.51,
+    "e": 56.77,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "film",
+    "s": 56.77,
+    "e": 57.03,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "when",
+    "s": 57.03,
+    "e": 57.25,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he",
+    "s": 57.25,
+    "e": 57.37,
+    "timing": "transcribed"
+   },
+   {
+    "text": "discussed",
+    "s": 57.37,
+    "e": 57.71,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cyclops\u2019s",
+    "s": 57.71,
+    "e": 58.25,
+    "timing": "transcribed"
+   },
+   {
+    "text": "return.",
+    "s": 58.39,
+    "e": 58.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "His",
+    "s": 59.35,
+    "e": 59.47,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hope",
+    "s": 59.47,
+    "e": 59.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 59.69,
+    "e": 59.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 59.87,
+    "e": 59.99,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "clue,",
+    "s": 59.99,
+    "e": 60.27,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "not",
+    "s": 60.45,
+    "e": 60.67,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "a",
+    "s": 60.67,
+    "e": 60.77,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "verdict.",
+    "s": 60.77,
+    "e": 61.01,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "end",
+  "start": 1856,
+  "frames": 424,
+  "shots": [
+   {
+    "start": 1856,
+    "frames": 69,
+    "queries": [
+     "paper decision diagram"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-decision-diagram/7651689.mp4",
+    "in": 4.4,
+    "speed": 1.0,
+    "luma": 159.2,
+    "query": "paper decision diagram",
+    "credit": {
+     "author": "Kindel Media",
+     "url": "https://www.pexels.com/video/female-writing-on-a-post-it-note-7651689/"
+    },
+    "fit": 5,
+    "why": "Person marks charts on a clipboard",
+    "judged": "vision"
+   },
+   {
+    "start": 1925,
+    "frames": 39,
+    "queries": [
+     "paper cast card"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-cast-card/13084156.mp4",
+    "in": 9.4,
+    "speed": 1.0,
+    "luma": 172.7,
+    "query": "paper cast card",
+    "credit": {
+     "author": "Towfiqu barbhuiya",
+     "url": "https://www.pexels.com/video/writing-thank-you-on-card-13084156/"
+    },
+    "fit": 2,
+    "why": "Hands fold paper on a table",
+    "judged": "vision"
+   },
+   {
+    "start": 1964,
+    "frames": 57,
+    "queries": [
+     "hand placing card"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/hand-placing-card/6940943.mp4",
+    "in": 2.9,
+    "speed": 1.0,
+    "luma": 132.1,
+    "query": "hand placing card",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/a-person-getting-a-piece-of-card-on-a-table-6940943/"
+    },
+    "fit": 6,
+    "why": "Hand places a card on table",
+    "judged": "vision"
+   },
+   {
+    "start": 2021,
+    "frames": 41,
+    "queries": [
+     "paper cast card"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-cast-card/7316359.mp4",
+    "in": 3.9,
+    "speed": 1.0,
+    "luma": 141.7,
+    "query": "paper cast card",
+    "credit": {
+     "author": "Angela Roma",
+     "url": "https://www.pexels.com/video/a-person-inserting-a-blank-paper-on-an-envelope-7316359/"
+    },
+    "fit": 4,
+    "why": "Hands hold a blank card",
+    "judged": "vision"
+   },
+   {
+    "start": 2062,
+    "frames": 43,
+    "queries": [
+     "hands arranging cards"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/hands-arranging-cards/8035628.mp4",
+    "in": 22.65,
+    "speed": 1.0,
+    "luma": 145.5,
+    "query": "hands arranging cards",
+    "credit": {
+     "author": "Ron Lach",
+     "url": "https://www.pexels.com/video/a-person-holding-papers-8035628/"
+    },
+    "fit": 8,
+    "why": "Several hands rearrange cards on a planning grid",
+    "judged": "vision"
+   },
+   {
+    "start": 2105,
+    "frames": 78,
+    "queries": [
+     "paper decision diagrams"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/paper-decision-diagrams/7687714.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 150.0,
+    "query": "paper decision diagrams",
+    "credit": {
+     "author": "Kindel Media",
+     "url": "https://www.pexels.com/video/people-planning-a-marketing-strategy-7687714/"
+    },
+    "fit": 7,
+    "why": "Finger indicates a section of overlapping diagram",
+    "judged": "vision"
+   },
+   {
+    "start": 2183,
+    "frames": 97,
+    "queries": [
+     "empty cinema seats"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/cinema-marquee/5895076.mp4",
+    "speed": 1.0,
+    "query": "cinema marquee",
+    "credit": {
+     "author": "Adam Fackelman",
+     "url": "https://www.pexels.com/video/theater-in-downtown-chicago-5895076/"
+    },
+    "luma": 88.2,
+    "fit": 5,
+    "why": "Chicago theater marquee and entrance",
+    "judged": "vision",
+    "in": 1.45,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "So",
+    "s": 61.981,
+    "e": 62.157,
+    "timing": "transcribed"
+   },
+   {
+    "text": "here\u2019s",
+    "s": 62.157,
+    "e": 62.517,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 62.517,
+    "e": 62.657,
+    "timing": "transcribed"
+   },
+   {
+    "text": "spoiler-light",
+    "s": 62.657,
+    "e": 62.957,
+    "timing": "transcribed"
+   },
+   {
+    "text": "test:",
+    "s": 63.277,
+    "e": 63.677,
+    "timing": "transcribed"
+   },
+   {
+    "text": "does",
+    "s": 64.17699999999999,
+    "e": 64.257,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cyclops",
+    "s": 64.257,
+    "e": 64.837,
+    "timing": "transcribed"
+   },
+   {
+    "text": "make",
+    "s": 64.837,
+    "e": 65.017,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 65.017,
+    "e": 65.177,
+    "timing": "transcribed"
+   },
+   {
+    "text": "call",
+    "s": 65.177,
+    "e": 65.357,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 65.357,
+    "e": 65.557,
+    "timing": "transcribed"
+   },
+   {
+    "text": "changes",
+    "s": 65.557,
+    "e": 65.897,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "what",
+    "s": 65.897,
+    "e": 66.177,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "happens,",
+    "s": 66.177,
+    "e": 66.517,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "and",
+    "s": 67.122,
+    "e": 67.257,
+    "timing": "estimated"
+   },
+   {
+    "text": "does",
+    "s": 67.257,
+    "e": 67.477,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Xavier\u2019s",
+    "s": 67.477,
+    "e": 68.077,
+    "timing": "transcribed"
+   },
+   {
+    "text": "argument",
+    "s": 68.077,
+    "e": 68.437,
+    "timing": "transcribed"
+   },
+   {
+    "text": "change",
+    "s": 68.437,
+    "e": 68.837,
+    "timing": "transcribed"
+   },
+   {
+    "text": "someone\u2019s",
+    "s": 68.837,
+    "e": 69.357,
+    "timing": "transcribed"
+   },
+   {
+    "text": "choice?",
+    "s": 69.357,
+    "e": 69.557,
+    "timing": "transcribed"
+   },
+   {
+    "text": "If",
+    "s": 70.271,
+    "e": 70.357,
+    "timing": "estimated"
+   },
+   {
+    "text": "only",
+    "s": 70.357,
+    "e": 70.577,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 70.577,
+    "e": 70.897,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gets",
+    "s": 70.897,
+    "e": 71.117,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 71.117,
+    "e": 71.317,
+    "timing": "transcribed"
+   },
+   {
+    "text": "movie-changing",
+    "s": 71.537,
+    "e": 71.857,
+    "timing": "transcribed"
+   },
+   {
+    "text": "choice,",
+    "s": 71.857,
+    "e": 72.297,
+    "timing": "transcribed"
+   },
+   {
+    "text": "whose",
+    "s": 72.863,
+    "e": 72.997,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "should",
+    "s": 72.997,
+    "e": 73.217,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "it",
+    "s": 73.217,
+    "e": 73.317,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "be?",
+    "s": 73.317,
+    "e": 73.557,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ }
+]

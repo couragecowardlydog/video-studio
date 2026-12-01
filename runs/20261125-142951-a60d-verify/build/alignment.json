@@ -1,0 +1,668 @@
+{
+ "audio": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/build/studio_verify_directed_voice/vo_edit_46048f69ee4e.wav",
+ "onsets": [
+  0.0,
+  7.851,
+  15.399,
+  25.453,
+  32.504
+ ],
+ "lines": [
+  [
+   {
+    "text": "Euclid",
+    "s": 0.0,
+    "e": 0.48,
+    "timing": "transcribed"
+   },
+   {
+    "text": "just",
+    "s": 0.48,
+    "e": 0.84,
+    "timing": "transcribed"
+   },
+   {
+    "text": "beat",
+    "s": 0.84,
+    "e": 1.16,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 1.16,
+    "e": 1.38,
+    "timing": "transcribed"
+   },
+   {
+    "text": "own",
+    "s": 1.38,
+    "e": 1.76,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quasar",
+    "s": 1.76,
+    "e": 2.22,
+    "timing": "transcribed"
+   },
+   {
+    "text": "record",
+    "s": 2.22,
+    "e": 2.58,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 2.58,
+    "e": 2.84,
+    "timing": "transcribed"
+   },
+   {
+    "text": "forty",
+    "s": 2.84,
+    "e": 3.157,
+    "timing": "estimated"
+   },
+   {
+    "text": "million",
+    "s": 3.157,
+    "e": 3.6,
+    "timing": "estimated"
+   },
+   {
+    "text": "years.",
+    "s": 3.6,
+    "e": 4.14,
+    "timing": "transcribed"
+   },
+   {
+    "text": "How",
+    "s": 4.919,
+    "e": 5.025,
+    "timing": "estimated"
+   },
+   {
+    "text": "can",
+    "s": 5.025,
+    "e": 5.165,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 5.165,
+    "e": 5.345,
+    "timing": "transcribed"
+   },
+   {
+    "text": "telescope",
+    "s": 5.345,
+    "e": 5.705,
+    "timing": "transcribed"
+   },
+   {
+    "text": "look",
+    "s": 5.705,
+    "e": 5.965,
+    "timing": "transcribed"
+   },
+   {
+    "text": "further",
+    "s": 5.965,
+    "e": 6.305,
+    "timing": "transcribed"
+   },
+   {
+    "text": "into",
+    "s": 6.305,
+    "e": 6.585,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 6.585,
+    "e": 6.725,
+    "timing": "transcribed"
+   },
+   {
+    "text": "past?",
+    "s": 6.725,
+    "e": 7.005,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "With",
+    "s": 7.851,
+    "e": 7.989,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Webb's",
+    "s": 7.989,
+    "e": 8.369,
+    "timing": "transcribed"
+   },
+   {
+    "text": "help,",
+    "s": 8.369,
+    "e": 8.609,
+    "timing": "transcribed"
+   },
+   {
+    "text": "researchers",
+    "s": 8.886,
+    "e": 9.249,
+    "timing": "estimated"
+   },
+   {
+    "text": "confirmed",
+    "s": 9.249,
+    "e": 9.869,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 9.869,
+    "e": 10.149,
+    "timing": "transcribed"
+   },
+   {
+    "text": "distant",
+    "s": 10.149,
+    "e": 10.549,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quasar",
+    "s": 10.549,
+    "e": 11.049,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seen",
+    "s": 11.049,
+    "e": 11.569,
+    "timing": "transcribed"
+   },
+   {
+    "text": "six",
+    "s": 11.569,
+    "e": 11.905,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 11.905,
+    "e": 12.241,
+    "timing": "estimated"
+   },
+   {
+    "text": "and",
+    "s": 12.241,
+    "e": 12.577,
+    "timing": "estimated"
+   },
+   {
+    "text": "thirty",
+    "s": 12.577,
+    "e": 12.913,
+    "timing": "estimated"
+   },
+   {
+    "text": "million",
+    "s": 12.913,
+    "e": 13.249,
+    "timing": "estimated"
+   },
+   {
+    "text": "years",
+    "s": 13.249,
+    "e": 13.749,
+    "timing": "transcribed"
+   },
+   {
+    "text": "after",
+    "s": 13.749,
+    "e": 14.089,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 14.089,
+    "e": 14.229,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Big",
+    "s": 14.229,
+    "e": 14.389,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bang.",
+    "s": 14.389,
+    "e": 14.629,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "The",
+    "s": 15.399,
+    "e": 15.499,
+    "timing": "transcribed"
+   },
+   {
+    "text": "European",
+    "s": 15.499,
+    "e": 15.879,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Space",
+    "s": 15.879,
+    "e": 16.239,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Agency",
+    "s": 16.239,
+    "e": 16.679,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 16.679,
+    "e": 17.199,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that's",
+    "s": 17.199,
+    "e": 17.519,
+    "timing": "transcribed"
+   },
+   {
+    "text": "forty",
+    "s": 17.519,
+    "e": 17.802,
+    "timing": "estimated"
+   },
+   {
+    "text": "million",
+    "s": 17.802,
+    "e": 18.199,
+    "timing": "estimated"
+   },
+   {
+    "text": "years",
+    "s": 18.199,
+    "e": 18.639,
+    "timing": "transcribed"
+   },
+   {
+    "text": "earlier",
+    "s": 18.639,
+    "e": 19.079,
+    "timing": "transcribed"
+   },
+   {
+    "text": "than",
+    "s": 19.079,
+    "e": 19.439,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Euclid's",
+    "s": 19.439,
+    "e": 20.059,
+    "timing": "transcribed"
+   },
+   {
+    "text": "previous",
+    "s": 20.059,
+    "e": 20.359,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quasar",
+    "s": 20.359,
+    "e": 20.799,
+    "timing": "transcribed"
+   },
+   {
+    "text": "record.",
+    "s": 20.799,
+    "e": 21.239,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Imagine",
+    "s": 21.904,
+    "e": 22.184,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 22.184,
+    "e": 22.604,
+    "timing": "transcribed"
+   },
+   {
+    "text": "birthday",
+    "s": 22.604,
+    "e": 22.964,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 22.964,
+    "e": 23.264,
+    "timing": "transcribed"
+   },
+   {
+    "text": "each",
+    "s": 23.264,
+    "e": 23.524,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year",
+    "s": 23.524,
+    "e": 23.844,
+    "timing": "transcribed"
+   },
+   {
+    "text": "between",
+    "s": 23.844,
+    "e": 24.144,
+    "timing": "transcribed"
+   },
+   {
+    "text": "those",
+    "s": 24.144,
+    "e": 24.424,
+    "timing": "transcribed"
+   },
+   {
+    "text": "views.",
+    "s": 24.424,
+    "e": 24.764,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "And",
+    "s": 25.453,
+    "e": 25.516,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 25.516,
+    "e": 25.696,
+    "timing": "transcribed"
+   },
+   {
+    "text": "timestamp",
+    "s": 25.696,
+    "e": 26.276,
+    "timing": "estimated"
+   },
+   {
+    "text": "marks",
+    "s": 26.276,
+    "e": 26.556,
+    "timing": "transcribed"
+   },
+   {
+    "text": "when",
+    "s": 26.556,
+    "e": 26.796,
+    "timing": "transcribed"
+   },
+   {
+    "text": "we're",
+    "s": 26.796,
+    "e": 26.976,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seeing",
+    "s": 26.976,
+    "e": 27.156,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 27.156,
+    "e": 27.376,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quasar,",
+    "s": 27.376,
+    "e": 27.756,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 28.308,
+    "e": 28.496,
+    "timing": "estimated"
+   },
+   {
+    "text": "when",
+    "s": 28.496,
+    "e": 28.696,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 28.696,
+    "e": 28.856,
+    "timing": "transcribed"
+   },
+   {
+    "text": "formed.",
+    "s": 28.856,
+    "e": 29.096,
+    "timing": "transcribed"
+   },
+   {
+    "text": "It's",
+    "s": 29.903,
+    "e": 30.079,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 30.079,
+    "e": 30.159,
+    "timing": "transcribed"
+   },
+   {
+    "text": "glimpse",
+    "s": 30.159,
+    "e": 30.379,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 30.379,
+    "e": 30.659,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 30.659,
+    "e": 30.799,
+    "timing": "transcribed"
+   },
+   {
+    "text": "younger",
+    "s": 30.799,
+    "e": 31.099,
+    "timing": "transcribed"
+   },
+   {
+    "text": "universe.",
+    "s": 31.099,
+    "e": 31.599,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "If",
+    "s": 32.504,
+    "e": 32.604,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 32.604,
+    "e": 32.784,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 32.784,
+    "e": 32.944,
+    "timing": "transcribed"
+   },
+   {
+    "text": "look",
+    "s": 32.944,
+    "e": 33.144,
+    "timing": "transcribed"
+   },
+   {
+    "text": "even",
+    "s": 33.144,
+    "e": 33.484,
+    "timing": "transcribed"
+   },
+   {
+    "text": "further",
+    "s": 33.484,
+    "e": 33.784,
+    "timing": "transcribed"
+   },
+   {
+    "text": "back,",
+    "s": 33.784,
+    "e": 34.164,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 34.644,
+    "e": 34.804,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 34.804,
+    "e": 34.944,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 34.944,
+    "e": 35.124,
+    "timing": "transcribed"
+   },
+   {
+    "text": "want",
+    "s": 35.124,
+    "e": 35.304,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 35.304,
+    "e": 35.464,
+    "timing": "transcribed"
+   },
+   {
+    "text": "see?",
+    "s": 35.464,
+    "e": 35.704,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tell",
+    "s": 36.363,
+    "e": 36.524,
+    "timing": "estimated"
+   },
+   {
+    "text": "me",
+    "s": 36.524,
+    "e": 36.664,
+    "timing": "transcribed"
+   },
+   {
+    "text": "below",
+    "s": 36.664,
+    "e": 36.884,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 37.194,
+ "duration": 37.194,
+ "pauses": [
+  [
+   4.219,
+   4.919
+  ],
+  [
+   7.15,
+   7.85
+  ],
+  [
+   8.584,
+   8.886
+  ],
+  [
+   14.698,
+   15.398
+  ],
+  [
+   21.219,
+   21.919
+  ],
+  [
+   24.854,
+   25.454
+  ],
+  [
+   27.865,
+   28.308
+  ],
+  [
+   29.203,
+   29.903
+  ],
+  [
+   31.805,
+   32.505
+  ],
+  [
+   34.219,
+   34.648
+  ],
+  [
+   35.738,
+   36.363
+  ]
+ ],
+ "matched_words": 93,
+ "total_words": 99,
+ "removed": 1.46,
+ "added": 0
+}

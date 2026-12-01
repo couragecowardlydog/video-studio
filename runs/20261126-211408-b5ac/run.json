@@ -1,0 +1,1304 @@
+{
+  "run_id": "20261126-211408-b5ac",
+  "started": "2026-11-26T21:14:08",
+  "status": "rejected_script",
+  "region": "US",
+  "requested_topic": "Macy's Thanksgiving Day Parade postponed to Saturday by coastal storm",
+  "requested_archetype": "breaking_news",
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 253,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": false,
+      "value": 6.91,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": false,
+      "value": 1,
+      "threshold": 0,
+      "severity": "block",
+      "detail": "The supplied dossier supports the reversal, but the HOLD label and the writer\u2019s acknowledgment do not independently confirm the future-dated report or the current schedule."
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "Macy\u2019s 2026 Thanksgiving Day Parade was moved from Thursday to Saturday because forecast winds raised safety concerns for its large balloons, potentially affecting visitors with Saturday travel plans.",
+      "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+      "severity": "block",
+      "detail": "The script gives a concrete safety reason and compares forecast wind gusts with the city\u2019s balloon limit, along with practical travel implications."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    }
+  ],
+  "notes": [
+    "showrunner risk: The postponement and a related high-wind angle were already covered recently; the supplied headlines offer little new reporting.",
+    "showrunner risk: The headlines are dated November 26, 2026; verify the postponement and current schedule before publication.",
+    "showrunner risk: Frame the visitor impact as a possibility, not as a documented account, and label any archival parade footage."
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "Macy's Thanksgiving Day Parade postponed to Saturday by coastal storm",
+    "archetype": "breaking_news",
+    "angle": "For visitors who planned to leave New York after Thanksgiving, the Saturday reschedule could mean missing the parade even though it wasn\u2019t canceled.",
+    "audience_value": "Understand what the postponement means for a holiday itinerary and what to verify before changing plans.",
+    "emotion": "surprise",
+    "why_now": "The supplied Thanksgiving Day headlines report that severe weather moved the parade to Saturday as storms also disrupted holiday travel.",
+    "headline_ids": [
+      0,
+      3,
+      5,
+      6
+    ],
+    "suitability": 4,
+    "risks": [
+      "The postponement and a related high-wind angle were already covered recently; the supplied headlines offer little new reporting.",
+      "The headlines are dated November 26, 2026; verify the postponement and current schedule before publication.",
+      "Frame the visitor impact as a possibility, not as a documented account, and label any archival parade footage."
+    ],
+    "ticker": "",
+    "skip": true
+  },
+  "headlines": [
+    {
+      "id": 0,
+      "title": "Powerful storms disrupt holiday travel, as Macy's Thanksgiving Day Parade is postponed - NPR",
+      "source": "NPR",
+      "date": "Thu, 26 Nov 2026 09:43:27 GMT",
+      "topic": "Macy's Thanksgiving Day Parade postponed to Saturday by coastal storm"
+    },
+    {
+      "id": 3,
+      "title": "Macy\u2019s Thanksgiving Day Parade postponed by storm, rescheduled for Saturday - The Washington Post",
+      "source": "The Washington Post",
+      "date": "Thu, 26 Nov 2026 07:01:00 GMT",
+      "topic": "Macy's Thanksgiving Day Parade postponed to Saturday by coastal storm"
+    },
+    {
+      "id": 5,
+      "title": "Macy's Thanksgiving Day Parade 2026 to march through NYC Saturday. How and when to watch in person - CBS News",
+      "source": "CBS News",
+      "date": "Thu, 26 Nov 2026 14:03:19 GMT",
+      "topic": "Macy's Thanksgiving Day Parade postponed to Saturday by coastal storm"
+    },
+    {
+      "id": 6,
+      "title": "Macy\u2019s Thanksgiving Day Parade postponed to Saturday due to high winds - FOX 5 New York",
+      "source": "FOX 5 New York",
+      "date": "Thu, 26 Nov 2026 14:03:35 GMT",
+      "topic": "Macy's Thanksgiving Day Parade postponed to Saturday by coastal storm"
+    }
+  ],
+  "host": {
+    "name": "Maya Chen",
+    "role": "News & explainers",
+    "voice_persona": "warm",
+    "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+    "voice_id": "marin",
+    "channel": "Signal & Story",
+    "sign_on": {
+      "placement": "after_hook",
+      "line": "I'm Maya Chen, for Signal and Story."
+    }
+  },
+  "playbook": {
+    "archetype": "breaking_news",
+    "version": 1,
+    "slot": "champion"
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: Macy's Thanksgiving Day Parade postponed to Saturday by coastal storm\nAngle: For visitors who planned to leave New York after Thanksgiving, the Saturday reschedule could mean missing the parade even though it wasn\u2019t canceled.\nWhy it matters: Understand what the postponement means for a holiday itinerary and what to verify before changing plans.\nRecent coverage:\n- Powerful storms disrupt holiday travel, as Macy's Thanksgiving Day Parade is postponed - NPR (NPR)\n- Macy\u2019s Thanksgiving Day Parade postponed by storm, rescheduled for Saturday - The Washington Post (The Washington Post)\n- Macy's Thanksgiving Day Parade 2026 to march through NYC Saturday. How and when to watch in person - CBS News (CBS News)\n- Macy\u2019s Thanksgiving Day Parade postponed to Saturday due to high winds - FOX 5 New York (FOX 5 New York)\nThe finished video must answer these viewer questions; find sourced answers to the ones your desk covers:\n- what: What happened, in plain words?\n- where: Where is this, and what is the place or thing involved?\n- why: Why did it happen?\n- who: Who is affected, and how many? - with every number that shows its size\n- you: What does it mean for me - should I do anything?\n- next: What happens next, and what is still unknown?\n- when: When did it happen? (if the facts allow)\n",
+    "answer": "### Story desk\n## Research note: Macy\u2019s parade moved to Saturday\n\n- **What / when:** Macy\u2019s postponed its **100th Thanksgiving Day Parade** from **Thursday, November 26, 2026**, to **Saturday, November 28, at 8:30 a.m.** The announcement came Wednesday, November 25. It was postponed, not canceled. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n- **Where / what:** The parade is a large annual event through Manhattan, New York City. The city\u2019s pre-rescheduling notice described a route through the Upper West Side and Midtown, including Central Park West and Sixth Avenue; **check for an updated route and street-closure plan**, since that notice was issued for the original date. ([nyc.gov](https://www.nyc.gov/assets/cecm/downloads/pdf/thanksgiving-standard-street-closures-2026.pdf))\n- **Why:** A coastal storm was forecast to bring heavy rain, coastal flooding and damaging winds. The National Weather Service warned of northeast winds of **30\u201340 mph, with gusts up to 65 mph**, in the area. Macy\u2019s said safety was its priority and that it made the decision with city and agency partners. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n- **Who / how many:** The change affects parade participants, spectators and visitors whose plans depended on the Thanksgiving Day event. NPR reports the parade involves **more than 11,000 participants and volunteers**, **thousands** of marching-band musicians and **hundreds** of balloon handlers. **No verified count of travelers whose plans are affected was found.** ([wnyc.org](https://wnyc.org/npr/nx-s1-6054079))\n- **What it means for a visitor:** If you leave New York before Saturday\u2019s **8:30 a.m.** start, you will miss the rescheduled parade in person. Before changing a flight, hotel or other plans, check directly with the provider for its current change terms; also confirm the parade\u2019s latest route, access and transit information. The city points visitors to Macy\u2019s for parade updates. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n- **What happens next / unknown:** The parade is scheduled for Saturday, but Macy\u2019s said it was still working through the operational logistics and would share details as they were finalized. That leaves Saturday-specific route, street-closure and event arrangements to verify; don\u2019t assume the original Thursday plan carries over unchanged. ([nbcnewyork.com](https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/))\n\n### Context desk\n## Research note: Macy\u2019s parade moved to Saturday\n\n**Bottom line:** The parade was postponed, not canceled. But for a visitor leaving New York before Saturday morning, the new date can mean missing the in-person event. Whether to change travel plans depends on the visitor\u2019s own schedule and what their hotel and carriers allow.\n\n### What happened, where and when\n- On **Wednesday, November 25, 2026**, Macy\u2019s and New York City officials moved the **100th Macy\u2019s Thanksgiving Day Parade** from Thanksgiving, **Thursday, November 26**, to **Saturday, November 28**. The parade is scheduled for **8:30 a.m. to noon** in Manhattan. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n- The route is about **2.5 miles**, starting near **West 76th Street and Central Park West**, then heading south to **Herald Square**, where Macy\u2019s flagship store is located. The parade is a public holiday spectacle of balloons, floats, performers and marching bands\u2014not a ticketed show in one venue. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623))\n\n### Context: why this parade, and why this decision\n- **Macy\u2019s colleagues started the parade in 1924 \u2192 it grew into a nationally televised holiday tradition.** Macy\u2019s says more than **11,000 participants and volunteers** were planned for the 2026 event. ([macysinc.com](https://macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/))\n- **Giant balloons became part of the parade in 1927 \u2192 wind is a particular safety concern.** After a balloon knocked down part of a lamppost and seriously injured a spectator in 1997, New York announced rules barring large balloons when sustained winds exceed **23 mph** or gusts exceed **34 mph**. ([nyc.gov](https://www.nyc.gov/html/om/html/98b/pr535-98.html))\n- **The storm forecast called for strong winds, rain and coastal flooding \u2192 officials moved the whole event rather than risk running it in unsafe conditions.** NYC Emergency Management\u2019s November 24 forecast warned of **45\u201355 mph gusts** and possible coastal flooding; Macy\u2019s said it made the postponement decision after consulting with city and agency partners. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/pr_20261124-NYCEM-Issues-Weather-Alert-For-Gusty-Winds-On-Thanksgiving.page))\n- **The parade had previously stopped during World War II \u2192 this is reported as its first postponement.** Macy\u2019s says the event was canceled in **1942, 1943 and 1944**; NPR reports this is the first time in its 100-year history it has been held on a day other than Thanksgiving. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n### Who is affected\u2014and how many\n- **Visitors leaving Friday or early Saturday:** They may miss the parade in person if they cannot extend their stay. CBS reported visitors and performers scrambling to rearrange travel; one visitor interviewed said his flight was leaving Saturday morning. That illustrates the conflict, but does **not** establish how many travelers are affected. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/?utm_source=openai))\n- **Crowd-size estimates vary:** New York City\u2019s event listing says **more than 3.5 million** people watch in New York and **50 million** at home; NPR reported that in previous years **up to 2 million** spectators attended in person. Treat these as differing estimates, not a single agreed attendance count. ([nyc.gov](https://www.nyc.gov/bn/main/events?id=270017&permalinkName=macys-thanksgiving-day-parade-postponed&sequence=1&utm_source=openai))\n\n### What it means for a visitor\nIf seeing the parade in person is important, **check whether you can stay through Saturday morning before changing anything**. Then verify your hotel checkout and change terms, airline or other carrier details, and Saturday transportation. The date change does not, by itself, tell you whether any individual booking has changed or can be changed.\n\nFor spectators, CBS reported the planned viewing route and that updated transit and street-closure details were still expected after the postponement. Recheck official updates before heading out; do not assume Thursday\u2019s travel arrangements or street plan still apply on Saturday. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623))\n\n### What happens next / still unknown\nThe event listing gives the Saturday start time, but Macy\u2019s said it was still working through operational logistics. **The final participant lineup and updated street and transit arrangements were not fully confirmed in the reporting reviewed**; some bands or performers may be unable to stay. NBC said it would air a rerun of the **2025** parade on Thanksgiving Day. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n**Documentary framing:** *A storm forecast crossed a long-standing balloon-safety threshold \u2192 officials shifted a century-old parade by two days \u2192 visitors whose trips end before Saturday may have to choose between keeping their itinerary and trying to extend it. The event is rescheduled, but each traveler\u2019s options\u2014and some event logistics\u2014need individual confirmation.*\n\n### Numbers desk\n## Research note \u2014 Macy\u2019s parade moved to Saturday\n\n**Bottom line:** Macy\u2019s Thanksgiving Day Parade was **postponed, not canceled**. It is scheduled for **Saturday, November 28, 2026, at 8:30 a.m.** A visitor leaving New York Saturday morning could miss it; the parade\u2019s new date is two days after its original Thursday, November 26, schedule. ([nyc.gov](https://www.nyc.gov/bn/main/events?id=270017&permalinkName=macys-thanksgiving-day-parade-postponed&sequence=1))\n\n### What happened, where and why\n\nOn **Wednesday, November 25**, Macy\u2019s and city officials moved the parade because a coastal storm was forecast to bring strong winds and heavy rain to New York on Thanksgiving. Officials cited safety concerns for participants and spectators, including the risk to large balloons in strong winds among Manhattan\u2019s buildings. The parade travels about **2.5 miles** through Manhattan, from West 76th Street and Central Park West to Macy\u2019s Herald Square at West 34th Street. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623))\n\n**Weather figures:** CBS New York\u2019s November 25 forecast said morning gusts could reach **30\u201345 mph** and gusts later could reach **60\u201370 mph along the coast**; it also forecast coastal inundation of up to **3.5 feet** in watch areas. For scale, the parade\u2019s usual balloon limit is **34 mph for gusts**\u2014the morning forecast range straddled that limit. These were forecasts, not measurements of what ultimately occurred. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-weather-nyc-nj/?intcid=CNR-02-0623))\n\n### Numbers and scale\n\n| Figure | What it measures; source and date | Comparison / caveat |\n|---|---|---|\n| **2 days** | Shift from Thursday, Nov. 26, to Saturday, Nov. 28; Macy\u2019s date announcement reported by AP, Nov. 25, and NYC\u2019s event listing. | A visitor whose departure is Saturday may have to choose between the parade and their existing travel plan. |\n| **8:30 a.m.\u2013noon** | Scheduled parade hours on Saturday; CBS New York, Nov. 26. | A Saturday-morning flight or other departure may overlap the event. |\n| **About 2.5 miles** | Parade route; CBS New York, Nov. 26. | The route runs from the Upper West Side to Herald Square\u2014not one viewing point. |\n| **Over 11,000** | Participants and volunteers; NPR, in coverage published Nov. 25\u201326. | A large event workforce, not a count of visitors affected by the date change. |\n| **Up to 2 million** | Spectators at previous parades; NPR, Nov. 25\u201326. | This is a historical \u201cup to\u201d figure, not a Saturday attendance forecast. |\n| **More than 3.5 million** | Typical in-person audience; NYC\u2019s event listing, accessed Nov. 26. | This conflicts with NPR\u2019s \u201cup to 2 million\u201d figure. Treat both as estimates; the sources do not reconcile them or give a confirmed count for Saturday. |\n| **34 mph gusts** | Reported balloon-flight threshold; CBS New York\u2019s Nov. 25 weather report. | The forecast\u2019s **30\u201345 mph** morning gust range crossed that reported threshold. |\n\nSources for the figures: ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623))\n\n### Who is affected\u2014and what a visitor should do\n\nThe change affects visitors whose New York stay or departure ends before the new parade time, as well as performers and crews who must adapt to the Saturday schedule. CBS New York reported on **Nov. 26** that one visitor\u2019s flight was leaving Saturday morning; Macy\u2019s said it was contacting participants, but some groups\u2019 plans remained unsettled. That example shows the scheduling conflict, not how many travelers will miss the parade. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/?intcid=CNR-01-0623))\n\n**If you planned to leave after Thanksgiving:** check your flight or train departure time, ticket-change terms, hotel checkout and any onward connection before deciding whether to stay. Confirm Saturday\u2019s parade details, route access and transit/street changes before heading out: CBS reported that updated MTA service and road-closure information was still forthcoming on Nov. 26. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623))\n\n### What happens next / what remains unknown\n\nThe parade is scheduled for Saturday, but Macy\u2019s said operational details were still being worked out. AP reported on Nov. 26 that it was not yet clear how much of the full lineup would make the new date; some bands and performers had confirmed, while at least one band planned to leave. **No verified aggregate figure for visitor losses, rebooking costs or the number of people who will miss the parade was available in the coverage reviewed.** NBC planned to show a **2025 rerun** on Thanksgiving Day instead. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n### People desk\n## Research note \u2014 People affected\n\n- **What/where/when:** Macy\u2019s postponed its 100th Thanksgiving Day Parade in Manhattan from **Thursday, November 26, to Saturday, November 28, 2026, at 8:30 a.m. ET**. It was postponed\u2014not canceled. The announcement came Wednesday afternoon, less than a day before the planned start. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/?intcid=CNR-02-0623))\n\n- **Why:** A coastal storm forecast for Thursday brought heavy rain and potentially dangerous winds. Macy\u2019s said the decision followed consultation with city officials; Mayor Zohran Mamdani said, \u201csafety has to come first.\u201d ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n- **Who/how many:** The planned event was expected to draw **more than 3.5 million spectators** along a **2\u00bd-mile route** and involve about **11,000 participants and volunteers**, including **10 marching bands**. These are planned-event figures, not a count of people whose plans were actually disrupted. ([washingtonpost.com](https://www.washingtonpost.com/nation/2026/11/25/macys-thanksgiving-day-parade-postponed-by-storm-rescheduled-saturday/))\n\n- **Documented examples:** Florida visitor **Juan Fradera** told CBS he had spent thousands on the trip, but his flight home was scheduled for Saturday morning. He said he was returning to his hotel to \u201clook at my options\u201d; CBS did not report whether he changed his flight or what that cost. The **Sims family**, also visiting from Florida, came to see their daughter perform with the Great American Marching Band; father Dustin Sims said they now had to decide whether to stay another day. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/?intcid=CNR-02-0623))\n\n- **What it means for viewers:** If you planned to leave New York before or during Saturday morning\u2019s parade, the new date may put the in-person event out of reach unless you can change your plans. **Before rebooking**, check your departure time and airline\u2019s change terms, hotel availability, and current parade details. Don\u2019t assume extra travel costs will be reimbursed; the reports reviewed do not establish who, if anyone, will cover them.\n\n- **What\u2019s still unknown:** Macy\u2019s was still working through operational details, and reports said some bands and performers might have to adjust travel plans. The coverage does not give a total for visitors unable to attend, nor confirm individual travelers\u2019 refund or reimbursement outcomes. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n### Counter desk\n## Research note \u2014 the parade moved, but a visitor\u2019s itinerary may not\n\n**What / when:** On **Wednesday, November 25, 2026**, Macy\u2019s and New York City announced that the 100th Macy\u2019s Thanksgiving Day Parade would move from Thanksgiving morning to **Saturday, November 28, at 8:30 a.m.** It was postponed\u2014not canceled. Organizers cited severe weather and safety. ([abc7ny.com](https://abc7ny.com/story/will-macys-parade-balloons-fly-storm-wind-rain-puts-doubt/20078423/?cmp=emc-wabc-eyewitness-news-midday-update-11/26/2026))\n\n**Where:** The parade runs about **2.5 miles** through Manhattan, from Central Park West near West 76th Street down Sixth Avenue to Macy\u2019s Herald Square. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623))\n\n**Why\u2014and the counterpoint:** The forecast for Thanksgiving called for heavy rain and northeast winds of **26\u201332 mph**, with gusts up to **60 mph**. City rules restrict full-size balloons above specified wind thresholds; past balloon accidents explain why wind, not just rain, matters. A useful counterpoint: AP reported the National Weather Service expected rain to hold off until after the originally scheduled parade\u2014but wind remained a concern. That is counter-evidence to a \u201crain forced the move\u201d framing, not evidence that Thursday was safe. ([forecast.weather.gov](https://forecast.weather.gov/MapClick.php?FcstType=text&TextType=2&lat=40.7128&lg=english&lon=-74.006&unit=0))\n\n**Who\u2014and how many:** Visitors who leave New York before Saturday may miss the live parade even though it is still happening. The event involves **over 11,000 participants and volunteers**; previous parades have drawn **up to 2 million spectators**. The lineup may change: AP reported that Alabama\u2019s Million Dollar Band would head home, while UConn\u2019s band and performers from several Broadway shows planned to participate. ([prod.wnyc.org](https://prod.wnyc.org/npr/nx-s1-6054079))\n\n**Non-obvious consequence:** Macy\u2019s said it was still working through Saturday\u2019s operational logistics. CBS reported that updated transit service and street-closure details were still forthcoming on November 26. And for viewers at home, NBC planned to air the **2025** parade on Thanksgiving morning instead of the live 2026 event. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n**What to do / what\u2019s uncertain:** If you planned to depart before Saturday morning, check your flight or train, lodging checkout, and the latest official parade and MTA updates before changing plans. Saturday\u2019s forecast looked much calmer\u2014the NWS forecast **14\u201317 mph** winds\u2014but it was still a forecast, not a guarantee. **Uncertain as of November 26:** the final lineup and Saturday-specific transit and street-closure arrangements. I found no sourced expert disagreement over the decision itself; the clearest nuance is that the documented forecast concern was wind, even though rain timing alone might have sounded less alarming. ([forecast.weather.gov](https://forecast.weather.gov/MapClick.php?FcstType=text&TextType=2&lat=40.7128&lg=english&lon=-74.006&unit=0))",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "## Research note: Macy\u2019s parade moved to Saturday\n\n- **What / when:** Macy\u2019s postponed its **100th Thanksgiving Day Parade** from **Thursday, November 26, 2026**, to **Saturday, November 28, at 8:30 a.m.** The announcement came Wednesday, November 25. It was postponed, not canceled. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n- **Where / what:** The parade is a large annual event through Manhattan, New York City. The city\u2019s pre-rescheduling notice described a route through the Upper West Side and Midtown, including Central Park West and Sixth Avenue; **check for an updated route and street-closure plan**, since that notice was issued for the original date. ([nyc.gov](https://www.nyc.gov/assets/cecm/downloads/pdf/thanksgiving-standard-street-closures-2026.pdf))\n- **Why:** A coastal storm was forecast to bring heavy rain, coastal flooding and damaging winds. The National Weather Service warned of northeast winds of **30\u201340 mph, with gusts up to 65 mph**, in the area. Macy\u2019s said safety was its priority and that it made the decision with city and agency partners. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n- **Who / how many:** The change affects parade participants, spectators and visitors whose plans depended on the Thanksgiving Day event. NPR reports the parade involves **more than 11,000 participants and volunteers**, **thousands** of marching-band musicians and **hundreds** of balloon handlers. **No verified count of travelers whose plans are affected was found.** ([wnyc.org](https://wnyc.org/npr/nx-s1-6054079))\n- **What it means for a visitor:** If you leave New York before Saturday\u2019s **8:30 a.m.** start, you will miss the rescheduled parade in person. Before changing a flight, hotel or other plans, check directly with the provider for its current change terms; also confirm the parade\u2019s latest route, access and transit information. The city points visitors to Macy\u2019s for parade updates. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page))\n- **What happens next / unknown:** The parade is scheduled for Saturday, but Macy\u2019s said it was still working through the operational logistics and would share details as they were finalized. That leaves Saturday-specific route, street-closure and event arrangements to verify; don\u2019t assume the original Thursday plan carries over unchanged. ([nbcnewyork.com](https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/))",
+        "sources": [
+          {
+            "title": "Mayor Mamdani Issues Travel Advisory for Thanksgiving as Coastal Storm Approaches",
+            "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page"
+          },
+          {
+            "title": "# MACY\u2019S BALLOON INFLATION & THANKSGIVING DAY PARADE",
+            "url": "https://www.nyc.gov/assets/cecm/downloads/pdf/thanksgiving-standard-street-closures-2026.pdf"
+          },
+          {
+            "title": "Powerful storms disrupt holiday travel, as Macy's Thanksgiving Day Parade is postponed | WNYC",
+            "url": "https://wnyc.org/npr/nx-s1-6054079"
+          },
+          {
+            "title": "Macy\u2019s Thanksgiving Day Parade postponed until Saturday \u2013 NBC New York",
+            "url": "https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/"
+          }
+        ]
+      },
+      {
+        "desk": "context",
+        "answer": "## Research note: Macy\u2019s parade moved to Saturday\n\n**Bottom line:** The parade was postponed, not canceled. But for a visitor leaving New York before Saturday morning, the new date can mean missing the in-person event. Whether to change travel plans depends on the visitor\u2019s own schedule and what their hotel and carriers allow.\n\n### What happened, where and when\n- On **Wednesday, November 25, 2026**, Macy\u2019s and New York City officials moved the **100th Macy\u2019s Thanksgiving Day Parade** from Thanksgiving, **Thursday, November 26**, to **Saturday, November 28**. The parade is scheduled for **8:30 a.m. to noon** in Manhattan. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n- The route is about **2.5 miles**, starting near **West 76th Street and Central Park West**, then heading south to **Herald Square**, where Macy\u2019s flagship store is located. The parade is a public holiday spectacle of balloons, floats, performers and marching bands\u2014not a ticketed show in one venue. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623))\n\n### Context: why this parade, and why this decision\n- **Macy\u2019s colleagues started the parade in 1924 \u2192 it grew into a nationally televised holiday tradition.** Macy\u2019s says more than **11,000 participants and volunteers** were planned for the 2026 event. ([macysinc.com](https://macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/))\n- **Giant balloons became part of the parade in 1927 \u2192 wind is a particular safety concern.** After a balloon knocked down part of a lamppost and seriously injured a spectator in 1997, New York announced rules barring large balloons when sustained winds exceed **23 mph** or gusts exceed **34 mph**. ([nyc.gov](https://www.nyc.gov/html/om/html/98b/pr535-98.html))\n- **The storm forecast called for strong winds, rain and coastal flooding \u2192 officials moved the whole event rather than risk running it in unsafe conditions.** NYC Emergency Management\u2019s November 24 forecast warned of **45\u201355 mph gusts** and possible coastal flooding; Macy\u2019s said it made the postponement decision after consulting with city and agency partners. ([nyc.gov](https://www.nyc.gov/site/em/about/press-releases/pr_20261124-NYCEM-Issues-Weather-Alert-For-Gusty-Winds-On-Thanksgiving.page))\n- **The parade had previously stopped during World War II \u2192 this is reported as its first postponement.** Macy\u2019s says the event was canceled in **1942, 1943 and 1944**; NPR reports this is the first time in its 100-year history it has been held on a day other than Thanksgiving. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n### Who is affected\u2014and how many\n- **Visitors leaving Friday or early Saturday:** They may miss the parade in person if they cannot extend their stay. CBS reported visitors and performers scrambling to rearrange travel; one visitor interviewed said his flight was leaving Saturday morning. That illustrates the conflict, but does **not** establish how many travelers are affected. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/?utm_source=openai))\n- **Crowd-size estimates vary:** New York City\u2019s event listing says **more than 3.5 million** people watch in New York and **50 million** at home; NPR reported that in previous years **up to 2 million** spectators attended in person. Treat these as differing estimates, not a single agreed attendance count. ([nyc.gov](https://www.nyc.gov/bn/main/events?id=270017&permalinkName=macys-thanksgiving-day-parade-postponed&sequence=1&utm_source=openai))\n\n### What it means for a visitor\nIf seeing the parade in person is important, **check whether you can stay through Saturday morning before changing anything**. Then verify your hotel checkout and change terms, airline or other carrier details, and Saturday transportation. The date change does not, by itself, tell you whether any individual booking has changed or can be changed.\n\nFor spectators, CBS reported the planned viewing route and that updated transit and street-closure details were still expected after the postponement. Recheck official updates before heading out; do not assume Thursday\u2019s travel arrangements or street plan still apply on Saturday. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623))\n\n### What happens next / still unknown\nThe event listing gives the Saturday start time, but Macy\u2019s said it was still working through operational logistics. **The final participant lineup and updated street and transit arrangements were not fully confirmed in the reporting reviewed**; some bands or performers may be unable to stay. NBC said it would air a rerun of the **2025** parade on Thanksgiving Day. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n**Documentary framing:** *A storm forecast crossed a long-standing balloon-safety threshold \u2192 officials shifted a century-old parade by two days \u2192 visitors whose trips end before Saturday may have to choose between keeping their itinerary and trying to extend it. The event is rescheduled, but each traveler\u2019s options\u2014and some event logistics\u2014need individual confirmation.*",
+        "sources": [
+          {
+            "title": "Macy\u2019s Thanksgiving Day parade moved to Saturday because of weather | AP News",
+            "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba"
+          },
+          {
+            "title": "Macy's Thanksgiving Day Parade 2026 to march through NYC Saturday. How and when to watch in person - CBS New York",
+            "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623"
+          },
+          {
+            "title": "The 100th Macy\u2019s Thanksgiving Day Parade\u00ae Brings Holiday Magic to Life Through a Celebration of Culture and Creativity :: Macy's, Inc.",
+            "url": "https://macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/"
+          },
+          {
+            "title": "Press Release Archives #535-98 - Mayor Announces Safety Measures for the 1998 Macy's Annual Thanksgiving Day Parade",
+            "url": "https://www.nyc.gov/html/om/html/98b/pr535-98.html"
+          },
+          {
+            "title": "NYCEM Issues Weather Alert for Gusty WInds, Rain, and Coastal Flooding on Thanksgiving Day",
+            "url": "https://www.nyc.gov/site/em/about/press-releases/pr_20261124-NYCEM-Issues-Weather-Alert-For-Gusty-Winds-On-Thanksgiving.page"
+          },
+          {
+            "title": "Macy's Thanksgiving Day Parade postponement leaves participants, tourists scrambling to change plans - CBS New York",
+            "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/"
+          },
+          {
+            "title": "Macy's Thanksgiving Day Parade - Postponed - NYC Events - nyc.gov",
+            "url": "https://www.nyc.gov/bn/main/events?id=270017&permalinkName=macys-thanksgiving-day-parade-postponed&sequence=1"
+          }
+        ]
+      },
+      {
+        "desk": "numbers",
+        "answer": "## Research note \u2014 Macy\u2019s parade moved to Saturday\n\n**Bottom line:** Macy\u2019s Thanksgiving Day Parade was **postponed, not canceled**. It is scheduled for **Saturday, November 28, 2026, at 8:30 a.m.** A visitor leaving New York Saturday morning could miss it; the parade\u2019s new date is two days after its original Thursday, November 26, schedule. ([nyc.gov](https://www.nyc.gov/bn/main/events?id=270017&permalinkName=macys-thanksgiving-day-parade-postponed&sequence=1))\n\n### What happened, where and why\n\nOn **Wednesday, November 25**, Macy\u2019s and city officials moved the parade because a coastal storm was forecast to bring strong winds and heavy rain to New York on Thanksgiving. Officials cited safety concerns for participants and spectators, including the risk to large balloons in strong winds among Manhattan\u2019s buildings. The parade travels about **2.5 miles** through Manhattan, from West 76th Street and Central Park West to Macy\u2019s Herald Square at West 34th Street. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623))\n\n**Weather figures:** CBS New York\u2019s November 25 forecast said morning gusts could reach **30\u201345 mph** and gusts later could reach **60\u201370 mph along the coast**; it also forecast coastal inundation of up to **3.5 feet** in watch areas. For scale, the parade\u2019s usual balloon limit is **34 mph for gusts**\u2014the morning forecast range straddled that limit. These were forecasts, not measurements of what ultimately occurred. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-weather-nyc-nj/?intcid=CNR-02-0623))\n\n### Numbers and scale\n\n| Figure | What it measures; source and date | Comparison / caveat |\n|---|---|---|\n| **2 days** | Shift from Thursday, Nov. 26, to Saturday, Nov. 28; Macy\u2019s date announcement reported by AP, Nov. 25, and NYC\u2019s event listing. | A visitor whose departure is Saturday may have to choose between the parade and their existing travel plan. |\n| **8:30 a.m.\u2013noon** | Scheduled parade hours on Saturday; CBS New York, Nov. 26. | A Saturday-morning flight or other departure may overlap the event. |\n| **About 2.5 miles** | Parade route; CBS New York, Nov. 26. | The route runs from the Upper West Side to Herald Square\u2014not one viewing point. |\n| **Over 11,000** | Participants and volunteers; NPR, in coverage published Nov. 25\u201326. | A large event workforce, not a count of visitors affected by the date change. |\n| **Up to 2 million** | Spectators at previous parades; NPR, Nov. 25\u201326. | This is a historical \u201cup to\u201d figure, not a Saturday attendance forecast. |\n| **More than 3.5 million** | Typical in-person audience; NYC\u2019s event listing, accessed Nov. 26. | This conflicts with NPR\u2019s \u201cup to 2 million\u201d figure. Treat both as estimates; the sources do not reconcile them or give a confirmed count for Saturday. |\n| **34 mph gusts** | Reported balloon-flight threshold; CBS New York\u2019s Nov. 25 weather report. | The forecast\u2019s **30\u201345 mph** morning gust range crossed that reported threshold. |\n\nSources for the figures: ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623))\n\n### Who is affected\u2014and what a visitor should do\n\nThe change affects visitors whose New York stay or departure ends before the new parade time, as well as performers and crews who must adapt to the Saturday schedule. CBS New York reported on **Nov. 26** that one visitor\u2019s flight was leaving Saturday morning; Macy\u2019s said it was contacting participants, but some groups\u2019 plans remained unsettled. That example shows the scheduling conflict, not how many travelers will miss the parade. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/?intcid=CNR-01-0623))\n\n**If you planned to leave after Thanksgiving:** check your flight or train departure time, ticket-change terms, hotel checkout and any onward connection before deciding whether to stay. Confirm Saturday\u2019s parade details, route access and transit/street changes before heading out: CBS reported that updated MTA service and road-closure information was still forthcoming on Nov. 26. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623))\n\n### What happens next / what remains unknown\n\nThe parade is scheduled for Saturday, but Macy\u2019s said operational details were still being worked out. AP reported on Nov. 26 that it was not yet clear how much of the full lineup would make the new date; some bands and performers had confirmed, while at least one band planned to leave. **No verified aggregate figure for visitor losses, rebooking costs or the number of people who will miss the parade was available in the coverage reviewed.** NBC planned to show a **2025 rerun** on Thanksgiving Day instead. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))",
+        "sources": [
+          {
+            "title": "NYC Events - Upcoming Public Events - Free Events - nyc.gov",
+            "url": "https://www.nyc.gov/bn/main/events?id=270017&permalinkName=macys-thanksgiving-day-parade-postponed&sequence=1"
+          },
+          {
+            "title": "Macy's Thanksgiving Day Parade 2026 to march through NYC Saturday. How and when to watch in person - CBS New York",
+            "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623"
+          },
+          {
+            "title": "Heavy rain, winds will impact holiday travel, postpone Macy's Thanksgiving Day Parade - CBS New York",
+            "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-weather-nyc-nj/?intcid=CNR-02-0623"
+          },
+          {
+            "title": "Macy's Thanksgiving Day Parade postponement leaves participants, tourists scrambling to change plans - CBS New York",
+            "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/?intcid=CNR-01-0623"
+          },
+          {
+            "title": "Macy\u2019s Thanksgiving Day parade moved to Saturday because of weather | AP News",
+            "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba"
+          }
+        ]
+      },
+      {
+        "desk": "people",
+        "answer": "## Research note \u2014 People affected\n\n- **What/where/when:** Macy\u2019s postponed its 100th Thanksgiving Day Parade in Manhattan from **Thursday, November 26, to Saturday, November 28, 2026, at 8:30 a.m. ET**. It was postponed\u2014not canceled. The announcement came Wednesday afternoon, less than a day before the planned start. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/?intcid=CNR-02-0623))\n\n- **Why:** A coastal storm forecast for Thursday brought heavy rain and potentially dangerous winds. Macy\u2019s said the decision followed consultation with city officials; Mayor Zohran Mamdani said, \u201csafety has to come first.\u201d ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n- **Who/how many:** The planned event was expected to draw **more than 3.5 million spectators** along a **2\u00bd-mile route** and involve about **11,000 participants and volunteers**, including **10 marching bands**. These are planned-event figures, not a count of people whose plans were actually disrupted. ([washingtonpost.com](https://www.washingtonpost.com/nation/2026/11/25/macys-thanksgiving-day-parade-postponed-by-storm-rescheduled-saturday/))\n\n- **Documented examples:** Florida visitor **Juan Fradera** told CBS he had spent thousands on the trip, but his flight home was scheduled for Saturday morning. He said he was returning to his hotel to \u201clook at my options\u201d; CBS did not report whether he changed his flight or what that cost. The **Sims family**, also visiting from Florida, came to see their daughter perform with the Great American Marching Band; father Dustin Sims said they now had to decide whether to stay another day. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/?intcid=CNR-02-0623))\n\n- **What it means for viewers:** If you planned to leave New York before or during Saturday morning\u2019s parade, the new date may put the in-person event out of reach unless you can change your plans. **Before rebooking**, check your departure time and airline\u2019s change terms, hotel availability, and current parade details. Don\u2019t assume extra travel costs will be reimbursed; the reports reviewed do not establish who, if anyone, will cover them.\n\n- **What\u2019s still unknown:** Macy\u2019s was still working through operational details, and reports said some bands and performers might have to adjust travel plans. The coverage does not give a total for visitors unable to attend, nor confirm individual travelers\u2019 refund or reimbursement outcomes. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))",
+        "sources": [
+          {
+            "title": "Macy's Thanksgiving Day Parade postponement leaves participants, tourists scrambling to change plans - CBS New York",
+            "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/?intcid=CNR-02-0623"
+          },
+          {
+            "title": "Macy\u2019s Thanksgiving Day parade moved to Saturday because of weather | AP News",
+            "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba"
+          },
+          {
+            "title": "Macy\u2019s Thanksgiving Day Parade postponed by storm, rescheduled for Saturday - The Washington Post",
+            "url": "https://www.washingtonpost.com/nation/2026/11/25/macys-thanksgiving-day-parade-postponed-by-storm-rescheduled-saturday/"
+          }
+        ]
+      },
+      {
+        "desk": "counter",
+        "answer": "## Research note \u2014 the parade moved, but a visitor\u2019s itinerary may not\n\n**What / when:** On **Wednesday, November 25, 2026**, Macy\u2019s and New York City announced that the 100th Macy\u2019s Thanksgiving Day Parade would move from Thanksgiving morning to **Saturday, November 28, at 8:30 a.m.** It was postponed\u2014not canceled. Organizers cited severe weather and safety. ([abc7ny.com](https://abc7ny.com/story/will-macys-parade-balloons-fly-storm-wind-rain-puts-doubt/20078423/?cmp=emc-wabc-eyewitness-news-midday-update-11/26/2026))\n\n**Where:** The parade runs about **2.5 miles** through Manhattan, from Central Park West near West 76th Street down Sixth Avenue to Macy\u2019s Herald Square. ([cbsnews.com](https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623))\n\n**Why\u2014and the counterpoint:** The forecast for Thanksgiving called for heavy rain and northeast winds of **26\u201332 mph**, with gusts up to **60 mph**. City rules restrict full-size balloons above specified wind thresholds; past balloon accidents explain why wind, not just rain, matters. A useful counterpoint: AP reported the National Weather Service expected rain to hold off until after the originally scheduled parade\u2014but wind remained a concern. That is counter-evidence to a \u201crain forced the move\u201d framing, not evidence that Thursday was safe. ([forecast.weather.gov](https://forecast.weather.gov/MapClick.php?FcstType=text&TextType=2&lat=40.7128&lg=english&lon=-74.006&unit=0))\n\n**Who\u2014and how many:** Visitors who leave New York before Saturday may miss the live parade even though it is still happening. The event involves **over 11,000 participants and volunteers**; previous parades have drawn **up to 2 million spectators**. The lineup may change: AP reported that Alabama\u2019s Million Dollar Band would head home, while UConn\u2019s band and performers from several Broadway shows planned to participate. ([prod.wnyc.org](https://prod.wnyc.org/npr/nx-s1-6054079))\n\n**Non-obvious consequence:** Macy\u2019s said it was still working through Saturday\u2019s operational logistics. CBS reported that updated transit service and street-closure details were still forthcoming on November 26. And for viewers at home, NBC planned to air the **2025** parade on Thanksgiving morning instead of the live 2026 event. ([apnews.com](https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba))\n\n**What to do / what\u2019s uncertain:** If you planned to depart before Saturday morning, check your flight or train, lodging checkout, and the latest official parade and MTA updates before changing plans. Saturday\u2019s forecast looked much calmer\u2014the NWS forecast **14\u201317 mph** winds\u2014but it was still a forecast, not a guarantee. **Uncertain as of November 26:** the final lineup and Saturday-specific transit and street-closure arrangements. I found no sourced expert disagreement over the decision itself; the clearest nuance is that the documented forecast concern was wind, even though rain timing alone might have sounded less alarming. ([forecast.weather.gov](https://forecast.weather.gov/MapClick.php?FcstType=text&TextType=2&lat=40.7128&lg=english&lon=-74.006&unit=0))",
+        "sources": [
+          {
+            "title": "Macy's Thanksgiving Day Parade 2026 postponed to Saturday - ABC7 New York",
+            "url": "https://abc7ny.com/story/will-macys-parade-balloons-fly-storm-wind-rain-puts-doubt/20078423/?cmp=emc-wabc-eyewitness-news-midday-update-11%2F26%2F2026"
+          },
+          {
+            "title": "Macy's Thanksgiving Day Parade 2026 to march through NYC Saturday. How and when to watch in person - CBS New York",
+            "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623"
+          },
+          {
+            "title": "National Weather Service",
+            "url": "https://forecast.weather.gov/MapClick.php?FcstType=text&TextType=2&lat=40.7128&lg=english&lon=-74.006&unit=0"
+          },
+          {
+            "title": "Powerful storms disrupt holiday travel, as Macy's Thanksgiving Day Parade is postponed | WNYC",
+            "url": "https://prod.wnyc.org/npr/nx-s1-6054079"
+          },
+          {
+            "title": "Macy\u2019s Thanksgiving Day parade moved to Saturday because of weather | AP News",
+            "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Mayor Mamdani Issues Travel Advisory for Thanksgiving as Coastal Storm Approaches",
+        "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page"
+      },
+      {
+        "title": "# MACY\u2019S BALLOON INFLATION & THANKSGIVING DAY PARADE",
+        "url": "https://www.nyc.gov/assets/cecm/downloads/pdf/thanksgiving-standard-street-closures-2026.pdf"
+      },
+      {
+        "title": "Powerful storms disrupt holiday travel, as Macy's Thanksgiving Day Parade is postponed | WNYC",
+        "url": "https://wnyc.org/npr/nx-s1-6054079"
+      },
+      {
+        "title": "Macy\u2019s Thanksgiving Day Parade postponed until Saturday \u2013 NBC New York",
+        "url": "https://www.nbcnewyork.com/new-york-city/macys-thanksgiving-day-parade-postponed-until-saturday-due-to-weather/6576395/"
+      },
+      {
+        "title": "Macy\u2019s Thanksgiving Day parade moved to Saturday because of weather | AP News",
+        "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba"
+      },
+      {
+        "title": "Macy's Thanksgiving Day Parade 2026 to march through NYC Saturday. How and when to watch in person - CBS New York",
+        "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623"
+      },
+      {
+        "title": "The 100th Macy\u2019s Thanksgiving Day Parade\u00ae Brings Holiday Magic to Life Through a Celebration of Culture and Creativity :: Macy's, Inc.",
+        "url": "https://macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/"
+      },
+      {
+        "title": "Press Release Archives #535-98 - Mayor Announces Safety Measures for the 1998 Macy's Annual Thanksgiving Day Parade",
+        "url": "https://www.nyc.gov/html/om/html/98b/pr535-98.html"
+      },
+      {
+        "title": "NYCEM Issues Weather Alert for Gusty WInds, Rain, and Coastal Flooding on Thanksgiving Day",
+        "url": "https://www.nyc.gov/site/em/about/press-releases/pr_20261124-NYCEM-Issues-Weather-Alert-For-Gusty-Winds-On-Thanksgiving.page"
+      },
+      {
+        "title": "Macy's Thanksgiving Day Parade postponement leaves participants, tourists scrambling to change plans - CBS New York",
+        "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/"
+      },
+      {
+        "title": "Macy's Thanksgiving Day Parade - Postponed - NYC Events - nyc.gov",
+        "url": "https://www.nyc.gov/bn/main/events?id=270017&permalinkName=macys-thanksgiving-day-parade-postponed&sequence=1"
+      },
+      {
+        "title": "Heavy rain, winds will impact holiday travel, postpone Macy's Thanksgiving Day Parade - CBS New York",
+        "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-weather-nyc-nj/?intcid=CNR-02-0623"
+      },
+      {
+        "title": "Macy's Thanksgiving Day Parade postponement leaves participants, tourists scrambling to change plans - CBS New York",
+        "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/?intcid=CNR-01-0623"
+      },
+      {
+        "title": "Macy's Thanksgiving Day Parade postponement leaves participants, tourists scrambling to change plans - CBS New York",
+        "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/?intcid=CNR-02-0623"
+      },
+      {
+        "title": "Macy\u2019s Thanksgiving Day Parade postponed by storm, rescheduled for Saturday - The Washington Post",
+        "url": "https://www.washingtonpost.com/nation/2026/11/25/macys-thanksgiving-day-parade-postponed-by-storm-rescheduled-saturday/"
+      },
+      {
+        "title": "Macy's Thanksgiving Day Parade 2026 postponed to Saturday - ABC7 New York",
+        "url": "https://abc7ny.com/story/will-macys-parade-balloons-fly-storm-wind-rain-puts-doubt/20078423/?cmp=emc-wabc-eyewitness-news-midday-update-11%2F26%2F2026"
+      },
+      {
+        "title": "National Weather Service",
+        "url": "https://forecast.weather.gov/MapClick.php?FcstType=text&TextType=2&lat=40.7128&lg=english&lon=-74.006&unit=0"
+      },
+      {
+        "title": "Powerful storms disrupt holiday travel, as Macy's Thanksgiving Day Parade is postponed | WNYC",
+        "url": "https://prod.wnyc.org/npr/nx-s1-6054079"
+      }
+    ],
+    "searches": [
+      "Macy's Thanksgiving Day Parade postponed Saturday 2026 coastal storm NPR Washington Post CBS News FOX 5 New York",
+      "site:macys.com Thanksgiving Day Parade 2026 Saturday postponed storm",
+      "site:nyc.gov Macy's Thanksgiving Parade Saturday 2026 postponement storm",
+      "Macy's official statement parade rescheduled Saturday November 28 2026 8:30 am",
+      "site:macys.com/social/macys-thanksgiving-day-parade 2026 Saturday November 28 parade route",
+      "site:weather.gov New York City high wind warning November 26 2026 coastal storm gust 65 mph",
+      "site:nyc.gov Saturday November 28 2026 parade route schedule Macy's parade moved",
+      "site:macys.com/parade 2026 Saturday November 28 8:30 parade official Macy's",
+      "Macy's Thanksgiving parade 2026 Saturday operational logistics final details route November 26 official",
+      "Macy's Thanksgiving Day Parade postponed Saturday 2026 coastal storm NPR",
+      "Macy\u2019s Thanksgiving Day Parade postponed storm rescheduled for Saturday 2026 Washington Post",
+      "Macy's Thanksgiving Day Parade 2026 march through NYC Saturday CBS News",
+      "Macy's Thanksgiving Day Parade postponed Saturday high winds FOX 5 New York 2026",
+      "site:macys.com Thanksgiving Day Parade history 1924 100th parade 2026 route 2.5 miles participants",
+      "Macy's Thanksgiving Day Parade official parade facts 2026 100th 2025 attendance",
+      "NYC parade balloon wind rules 1997 Cat in the Hat balloon 23 mph 1998 policy official",
+      "National Weather Service New York Thanksgiving November 26 2026 high winds nor'easter Saturday forecast",
+      "site:macys.com parade Saturday November 28 2026 Macy's Parade route details postponement",
+      "Saturday Nov 28 2026 NYC MTA parade service updates route closures Macy's parade latest",
+      "Nov 28 2026 Macy's Thanksgiving parade participants changes Saturday travel itinerary latest CBS Friday departure",
+      "site:npr.org Powerful storms disrupt holiday travel Macy's Thanksgiving Day Parade postponed Saturday 2026",
+      "site:washingtonpost.com Macy\u2019s Thanksgiving Day Parade postponed by storm rescheduled for Saturday 2026",
+      "site:cbsnews.com Macy's Thanksgiving Day Parade 2026 Saturday how when watch in person",
+      "site:fox5ny.com Macy\u2019s Thanksgiving Day Parade postponed Saturday high winds 2026",
+      "NPR \"Powerful storms disrupt holiday travel\" \"Parade\" postponed Saturday 2026",
+      "site:macys.com Thanksgiving Day Parade Saturday November 28 2026 8:30",
+      "New York City Macy's parade 2026 balloon wind threshold 23 mph 35 mph official",
+      "Thanksgiving 2026 parade attendance spectators 3.5 million 2026 Macy parade",
+      "Macy's Thanksgiving Day Parade postponed Saturday 2026 storm visitors quote affected travelers named expert official",
+      "\"Macy's Thanksgiving Day Parade\" \"Saturday\" 2026 postponed storm",
+      "site:cbsnews.com Macy's Thanksgiving Day Parade 2026 Saturday high winds postponed",
+      "site: npr.org Powerful storms disrupt holiday travel Macy's Thanksgiving Day Parade postponed",
+      "Macy's parade Saturday 2026 band can't participate travel plans cost parade postponed quote student group",
+      "Macy's Thanksgiving parade 2026 postponed Saturday family visitor booked flight hotel reaction named tourist",
+      "Macy's parade postponed Saturday 2026 Mayor Mamdani quote safety high winds forecast 2026 participants",
+      "Macy's Thanksgiving Day Parade postponed Saturday 2026 NPR Washington Post visitors planned leave New York case",
+      "Macy's Thanksgiving Day Parade postponed Saturday 2026 coastal storm NPR",
+      "Macy\u2019s Thanksgiving Day Parade postponed by storm rescheduled Saturday 2026 Washington Post",
+      "Macy's Thanksgiving Day Parade 2026 Saturday high winds CBS FOX 5",
+      "2026 Macy's Thanksgiving Day Parade postponed Saturday official Macy's statement",
+      "site:weather.gov NYC Thanksgiving 2026 storm forecast wind gust Saturday parade",
+      "Macy's parade balloon wind rules 23 mph 34 mph NWS official wind speeds 2026 expert disagreement",
+      "2026 parade postponed Saturday visitor itinerary New York hotel flights transit parade route audience details",
+      "Macy's Thanksgiving parade postponement Saturday performers balloon inflation Friday not public 2026 official"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "Macy\u2019s moved its 100th Thanksgiving Day Parade from Thursday, November 26, 2026, to Saturday, November 28, at 8:30 a.m. ET.",
+          "figure": "100th; 8:30 a.m. ET",
+          "comparison": "Two days after the original date.",
+          "kind": "timeline",
+          "source": "New York City Emergency Management",
+          "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page",
+          "date": "November 25, 2026",
+          "confidence": "confirmed",
+          "id": "F1"
+        },
+        {
+          "claim": "The postponement was announced on Wednesday, November 25, 2026.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "New York City Emergency Management",
+          "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page",
+          "date": "November 25, 2026",
+          "confidence": "confirmed",
+          "id": "F2"
+        },
+        {
+          "claim": "Macy\u2019s employees started the Thanksgiving parade in 1924.",
+          "figure": "1924",
+          "comparison": "",
+          "kind": "context",
+          "source": "Macy\u2019s",
+          "url": "https://macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/",
+          "date": "2026",
+          "confidence": "confirmed",
+          "id": "F3"
+        },
+        {
+          "claim": "The reported parade route runs about 2.5 miles through Manhattan, from Central Park West near West 76th Street to Herald Square.",
+          "figure": "about 2.5 miles",
+          "comparison": "",
+          "kind": "context",
+          "source": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623",
+          "date": "November 26, 2026",
+          "confidence": "reported",
+          "id": "F4"
+        },
+        {
+          "claim": "The rescheduled parade was reported to run from 8:30 a.m. to noon.",
+          "figure": "8:30 a.m.\u2013noon",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623",
+          "date": "November 26, 2026",
+          "confidence": "reported",
+          "id": "F5"
+        },
+        {
+          "claim": "Macy\u2019s cited safety concerns from a forecast coastal storm in deciding to postpone the parade.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "New York City Emergency Management",
+          "url": "https://www.nyc.gov/site/em/about/press-releases/20261125_pr-Mayor-Mamdani-Issues-Travel-Advisory-For-Thanksgiving.page",
+          "date": "November 25, 2026",
+          "confidence": "confirmed",
+          "id": "F6"
+        },
+        {
+          "claim": "New York City\u2019s November 24 alert forecast Thanksgiving wind gusts of 45\u201355 mph.",
+          "figure": "45\u201355 mph",
+          "comparison": "Above the 34 mph gust threshold in the city\u2019s published large-balloon rules; these were forecast gusts, not observed winds along the route.",
+          "kind": "number",
+          "source": "New York City Emergency Management",
+          "url": "https://www.nyc.gov/site/em/about/press-releases/pr_20261124-NYCEM-Issues-Weather-Alert-For-Gusty-Winds-On-Thanksgiving.page",
+          "date": "November 24, 2026",
+          "confidence": "estimate",
+          "id": "F7"
+        },
+        {
+          "claim": "The city\u2019s published rules bar large parade balloons when sustained winds exceed 23 mph or gusts exceed 34 mph.",
+          "figure": "23 mph sustained; 34 mph gusts",
+          "comparison": "",
+          "kind": "context",
+          "source": "New York City mayoral press release archive",
+          "url": "https://www.nyc.gov/html/om/html/98b/pr535-98.html",
+          "date": "1998",
+          "confidence": "confirmed",
+          "id": "F8"
+        },
+        {
+          "claim": "AP reported that forecasters expected rain to hold off until after the original parade window.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "AP News",
+          "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba",
+          "date": "November 25\u201326, 2026",
+          "confidence": "reported",
+          "id": "F9"
+        },
+        {
+          "claim": "Macy\u2019s planned for more than 11,000 participants and volunteers at the 2026 parade.",
+          "figure": "more than 11,000",
+          "comparison": "",
+          "kind": "number",
+          "source": "Macy\u2019s",
+          "url": "https://macysinc.com/newsroom/news/news-details/2026/The-100th-Macys-Thanksgiving-Day-Parade-Brings-Holiday-Magic-to-Life-Through-a-Celebration-of-Culture-and-Creativity/",
+          "date": "2026",
+          "confidence": "estimate",
+          "id": "F10"
+        },
+        {
+          "claim": "The planned parade lineup included 10 marching bands.",
+          "figure": "10 marching bands",
+          "comparison": "",
+          "kind": "number",
+          "source": "The Washington Post",
+          "url": "https://www.washingtonpost.com/nation/2026/11/25/macys-thanksgiving-day-parade-postponed-by-storm-rescheduled-saturday/",
+          "date": "November 25, 2026",
+          "confidence": "reported",
+          "id": "F11"
+        },
+        {
+          "claim": "The city\u2019s event listing puts the typical in-person audience at more than 3.5 million.",
+          "figure": "more than 3.5 million",
+          "comparison": "Not a count of Saturday attendees or visitors whose plans changed.",
+          "kind": "number",
+          "source": "New York City event listing",
+          "url": "https://www.nyc.gov/bn/main/events?id=270017&permalinkName=macys-thanksgiving-day-parade-postponed&sequence=1",
+          "date": "November 26, 2026 (access date in notes)",
+          "confidence": "estimate",
+          "id": "F12"
+        },
+        {
+          "claim": "NPR put attendance at previous parades at up to 2 million spectators.",
+          "figure": "up to 2 million",
+          "comparison": "The notes do not reconcile this historical figure with the city\u2019s typical-audience estimate.",
+          "kind": "number",
+          "source": "NPR via WNYC",
+          "url": "https://wnyc.org/npr/nx-s1-6054079",
+          "date": "November 25\u201326, 2026",
+          "confidence": "estimate",
+          "id": "F13"
+        },
+        {
+          "claim": "Florida visitor Juan Fradera told CBS New York that his flight home was scheduled for Saturday morning.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-postponement-participants-tourists/",
+          "date": "November 26, 2026",
+          "confidence": "reported",
+          "id": "F14"
+        },
+        {
+          "claim": "Visitors who leave New York before the rescheduled Saturday start would miss the parade in person.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "New York City event listing",
+          "url": "https://www.nyc.gov/bn/main/events?id=270017&permalinkName=macys-thanksgiving-day-parade-postponed&sequence=1",
+          "date": "November 26, 2026 (access date in notes)",
+          "confidence": "confirmed",
+          "id": "F15"
+        },
+        {
+          "claim": "Updated Saturday transit and street-closure details were still pending in the November 26 coverage.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "CBS New York",
+          "url": "https://www.cbsnews.com/newyork/news/macys-thanksgiving-day-parade-2026-how-to-watch/?intcid=CNR-01-0623",
+          "date": "November 26, 2026",
+          "confidence": "reported",
+          "id": "F16"
+        },
+        {
+          "claim": "The full Saturday lineup was still uncertain in the November 26 coverage.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "AP News",
+          "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba",
+          "date": "November 26, 2026",
+          "confidence": "reported",
+          "id": "F17"
+        },
+        {
+          "claim": "NBC planned to air a rerun of the 2025 parade on Thanksgiving morning.",
+          "figure": "2025",
+          "comparison": "A previous parade, not the live 2026 event.",
+          "kind": "consequence",
+          "source": "AP News",
+          "url": "https://apnews.com/article/macys-thanksgiving-parade-postponed-weather-cdc870899c8dc2d32a0ac3d86119b3ba",
+          "date": "November 26, 2026",
+          "confidence": "reported",
+          "id": "F18"
+        },
+        {
+          "claim": "NPR reported that this was the first time the parade had been moved to a day other than Thanksgiving.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "NPR via WNYC",
+          "url": "https://wnyc.org/npr/nx-s1-6054079",
+          "date": "November 25\u201326, 2026",
+          "confidence": "reported",
+          "id": "F19"
+        }
+      ],
+      "answers": [
+        {
+          "id": "what",
+          "answer": "Macy\u2019s postponed its Thanksgiving Day Parade to Saturday rather than canceling it.",
+          "fact_ids": [
+            "F1"
+          ]
+        },
+        {
+          "id": "where",
+          "answer": "The reported route for the holiday parade runs about 2.5 miles through Manhattan, from Central Park West near West 76th Street to Herald Square.",
+          "fact_ids": [
+            "F4"
+          ]
+        },
+        {
+          "id": "why",
+          "answer": "Macy\u2019s cited safety concerns from a forecast coastal storm, and the city\u2019s forecast gusts were above its published limit for large balloons.",
+          "fact_ids": [
+            "F6",
+            "F7",
+            "F8"
+          ]
+        },
+        {
+          "id": "who",
+          "answer": "The move affects spectators and an event with more than 11,000 planned participants and volunteers; the city puts typical crowds at more than 3.5 million, while NPR puts past crowds at up to 2 million, and neither figure counts visitors whose plans changed.",
+          "fact_ids": [
+            "F10",
+            "F12",
+            "F13",
+            "F15"
+          ]
+        },
+        {
+          "id": "you",
+          "answer": "If you\u2019re leaving New York before Saturday\u2019s 8:30 a.m. start, you\u2019ll miss the parade in person, so compare your departure time with the parade schedule before changing plans.",
+          "fact_ids": [
+            "F1",
+            "F15"
+          ]
+        },
+        {
+          "id": "next",
+          "answer": "The parade is scheduled for Saturday morning, but the final lineup, transit changes and street closures still need checking.",
+          "fact_ids": [
+            "F1",
+            "F16",
+            "F17"
+          ]
+        },
+        {
+          "id": "when",
+          "answer": "The move was announced Wednesday, November 25, 2026, shifting the parade from Thanksgiving Day, November 26, to Saturday, November 28, at 8:30 a.m. ET.",
+          "fact_ids": [
+            "F1",
+            "F2"
+          ]
+        }
+      ],
+      "connections": [
+        "F7 + F8 + F9 -> F6: Even if rain held off through the original parade window, forecast gusts above the city\u2019s large-balloon limit explain why rain timing alone did not settle the safety question.",
+        "F1 -> F14 + F15: Moving the parade by two days can put it in the same morning window as a visitor\u2019s flight home.",
+        "F1 -> F16: A new start time does not establish which streets will be closed or how transit will run on Saturday."
+      ],
+      "surprise": "The Thanksgiving morning broadcast was set to show the 2025 parade, not the live 2026 event.",
+      "human_stake": "Florida visitor Juan Fradera had a Saturday-morning flight home, so seeing the rescheduled parade in person could mean changing his flight; the notes do not establish what he ultimately did.",
+      "viewer_relevance": "If your New York trip ends Friday or early Saturday, verify the parade\u2019s current start time, your carrier\u2019s change terms, hotel availability and Saturday transit before paying to extend your stay.",
+      "open_questions": [
+        "The brief is marked skip. Before any publication, do Macy\u2019s and New York City independently confirm the supplied November 2026 announcement and the current Saturday schedule?",
+        "What are the final Saturday route, viewing access, street closures and transit changes?",
+        "Which performers and marching bands will appear in the final lineup?",
+        "How many visitors will miss the parade or pay to change their plans?",
+        "Did the visitor with a Saturday-morning flight ultimately rebook, and at what cost?"
+      ],
+      "visual_world": [
+        "Central Park West near West 76th Street",
+        "Herald Square street corners",
+        "Giant tethered parade balloons in clearly labeled archival footage",
+        "Marching-band drums and instruments in clearly labeled archival footage",
+        "Temporary metal crowd barriers along a Manhattan curb",
+        "Wind-blown rain on a city avenue",
+        "Suitcases rolling across a hotel lobby",
+        "An airport departures board showing morning flights"
+      ]
+    }
+  },
+  "treatment": {
+    "logline": "HOLD \u2014 The supplied dossier says a coastal storm pushed Macy\u2019s Thanksgiving Day Parade to Saturday, which could put the 100th parade out of reach for New York visitors already booked to leave.",
+    "central_question": "If you came to New York for the parade, can you still see it without changing your trip?",
+    "surprise": "NBC planned to show a rerun of the 2025 parade on Thanksgiving morning, not the live 2026 event.",
+    "viewer_stakes": "A Friday departure could mean missing the parade in person, and a Saturday-morning flight could still conflict; check what it would cost to stay before changing a booking.",
+    "subscribe_promise": "Signal & Story separates the schedule change from what\u2019s still unsettled and shows you what to verify before spending money.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "Lead with the reversal: Macy\u2019s Thanksgiving Day Parade moved to Saturday instead of Thanksgiving.",
+        "fact_ids": [
+          "F1"
+        ],
+        "answers": [
+          "what"
+        ],
+        "seconds": 4.0,
+        "visual": "A giant parade balloon in footage labeled ARCHIVAL; the calendar flips from Thursday to Saturday."
+      },
+      {
+        "purpose": "setup",
+        "point": "After Maya\u2019s sign-on (\u201cI'm Maya Chen, for Signal and Story.\u201d), pin down Wednesday\u2019s announcement and the two-day shift to Saturday, November 28, at 8:30 a.m. ET.",
+        "fact_ids": [
+          "F1",
+          "F2"
+        ],
+        "answers": [
+          "when"
+        ],
+        "seconds": 10.0,
+        "visual": "Maya on camera, then a date strip: Wed Nov 25 announcement \u2192 Thu Nov 26 original date \u2192 Sat Nov 28, 8:30 a.m. ET."
+      },
+      {
+        "purpose": "setup",
+        "point": "Orient viewers along the reported 2.5-mile Manhattan route from Central Park West near West 76th Street to Herald Square.",
+        "fact_ids": [
+          "F4"
+        ],
+        "answers": [
+          "where"
+        ],
+        "seconds": 7.0,
+        "visual": "A vertical Manhattan map traces the route between labeled endpoints, with a REPORTED ROUTE tag."
+      },
+      {
+        "purpose": "stakes",
+        "point": "Make the impact concrete: a parade with more than 11,000 planned participants and volunteers now shares a morning with Florida visitor Juan Fradera\u2019s scheduled flight home, and whether he rebooked is unknown.",
+        "fact_ids": [
+          "F1",
+          "F10",
+          "F12",
+          "F13",
+          "F14",
+          "F15"
+        ],
+        "answers": [
+          "who"
+        ],
+        "seconds": 12.0,
+        "visual": "A Saturday calendar places the parade beside a generic morning-flight icon; the scale card distinguishes 11,000+ planned participants and volunteers from NYC\u2019s typical crowd estimate of 3.5M+ and NPR\u2019s past estimate of up to 2M, neither a count of affected visitors."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Attribute the safety rationale to Macy\u2019s via NYC Emergency Management: the forecast coastal storm brought projected gusts of 45\u201355 mph, above the city\u2019s 34 mph gust limit for large balloons.",
+        "fact_ids": [
+          "F6",
+          "F7",
+          "F8"
+        ],
+        "answers": [
+          "why"
+        ],
+        "seconds": 12.0,
+        "visual": "Labeled archival balloon footage gives way to a stat card: 45\u201355 mph FORECAST GUSTS vs. 34 mph LARGE-BALLOON GUST LIMIT."
+      },
+      {
+        "purpose": "turn",
+        "point": "Renew attention with the TV twist: NBC planned to fill the Thanksgiving morning slot with the 2025 parade, not the live 2026 event.",
+        "fact_ids": [
+          "F18"
+        ],
+        "answers": [],
+        "seconds": 8.0,
+        "visual": "A TV frame shows parade footage labeled ARCHIVAL \u2014 2025, beside a separate Saturday tile for the rescheduled live event."
+      },
+      {
+        "purpose": "payoff",
+        "point": "Resolve the itinerary question directly: if you leave New York before Saturday\u2019s 8:30 a.m. ET start, you\u2019ll miss it in person; a Saturday-morning departure can still conflict.",
+        "fact_ids": [
+          "F1",
+          "F14",
+          "F15"
+        ],
+        "answers": [
+          "you"
+        ],
+        "seconds": 9.0,
+        "visual": "A suitcase rolls through a hotel lobby as a departure card lines up against the parade start time."
+      },
+      {
+        "purpose": "takeaway",
+        "point": "Before paying to stay, confirm the current parade time, Saturday transit and street closures, carrier change terms and hotel availability, and don\u2019t assume the original lineup will carry over.",
+        "fact_ids": [
+          "F1",
+          "F16",
+          "F17"
+        ],
+        "answers": [
+          "next"
+        ],
+        "seconds": 11.0,
+        "visual": "A phone checklist groups schedule, transit and closures, and flight and hotel costs; a separate tag flags the Saturday lineup as not yet confirmed in the dossier."
+      },
+      {
+        "purpose": "question",
+        "point": "Ask what change fee would make viewers keep their original departure rather than stay for the parade.",
+        "fact_ids": [],
+        "answers": [],
+        "seconds": 4.0,
+        "visual": "A generic rebooking screen shows a blank fee field next to the Saturday parade date."
+      }
+    ],
+    "runtime_reason": "The 77-second cut leaves room for the schedule change, the visitor conflict, the weather explanation and the booking checklist; keep it on hold because the brief is marked skip and Macy\u2019s and New York City must independently confirm the supplied November 2026 announcement and current schedule before publication.",
+    "runtime_s": 77,
+    "notes": []
+  },
+  "target_duration_s": 77,
+  "cold_viewer": {
+    "understood": true,
+    "retell": "Macy\u2019s 2026 Thanksgiving Day Parade was moved from Thursday to Saturday because forecast winds raised safety concerns for its large balloons, potentially affecting visitors with Saturday travel plans.",
+    "opening_promise": "The opening clearly says the parade moved from Thursday to Saturday, but it doesn\u2019t explain why until later.",
+    "ending_payoff": "The ending gives practical checks for travelers and says the Saturday lineup and updated transit and closure details were still unsettled; it doesn\u2019t fully resolve whether affected travelers can make it.",
+    "confusion": "",
+    "learned": "Forecast gusts of 45\u201355 miles an hour were above the city\u2019s 34-mile-an-hour limit for large balloons.",
+    "number": "More than 11,000 planned participants and volunteers.",
+    "answers": [
+      {
+        "id": "what",
+        "heard": "Macy\u2019s 2026 Thanksgiving Day Parade was moved from Thursday to Saturday."
+      },
+      {
+        "id": "where",
+        "heard": "The parade is in Manhattan, on a reported route of about two and a half miles from Central Park West near West 76th Street to Herald Square."
+      },
+      {
+        "id": "why",
+        "heard": "Macy\u2019s cited safety concerns because a coastal storm was forecast to bring gusts of 45\u201355 miles an hour, above the city\u2019s limit for large balloons."
+      },
+      {
+        "id": "who",
+        "heard": "Visitors with Saturday travel plans could be affected. One Florida visitor was due to fly home Saturday morning, but the script doesn\u2019t say how many visitors are affected."
+      },
+      {
+        "id": "you",
+        "heard": "If leaving New York before 8:30 Saturday morning, you\u2019ll miss the parade in person. Check the current start time, transit, street closures, flight-change terms, and hotel availability before paying to stay."
+      },
+      {
+        "id": "next",
+        "heard": "The parade is scheduled to start Saturday, November 28, at 8:30 a.m. Eastern. The Saturday lineup and updated transit and closure details were still unsettled; whether the Florida visitor rebooked is unknown."
+      },
+      {
+        "id": "when",
+        "heard": "The change was announced Wednesday. The new start is November 28 at 8:30 a.m. Eastern; the script also says the parade moved from Thursday to Saturday."
+      }
+    ],
+    "presenter": "Maya Chen, for Signal and Story.",
+    "worth_following": true,
+    "why": "The script gives a concrete safety reason and compares forecast wind gusts with the city\u2019s balloon limit, along with practical travel implications.",
+    "unanswered": [],
+    "unspoken_figures": {}
+  },
+  "script": {
+    "title": "HOLD: Will your trip miss the parade?",
+    "description": "HOLD \u2014 Do not publish until Macy\u2019s and New York City independently confirm the reported postponement and current schedule. Label archival parade footage ARCHIVAL; use ARCHIVAL \u2014 2025 only for verified footage from that parade. Sources: NYC Emergency Management, Macy\u2019s, CBS New York, NPR via WNYC and AP News. #Thanksgiving #NYC #Parade #TravelNews",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "Macy\u2019s hundredth Thanksgiving Day Parade moved from Thursday to Saturday. I'm Maya Chen, for Signal and Story.",
+        "text": "Thanksgiving parade moved to Saturday",
+        "kicker": "Schedule reversal",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "New York City Emergency Management",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "parade balloon archival",
+          "calendar pages turning"
+        ],
+        "emphasis": [
+          "from Thursday to Saturday"
+        ],
+        "fact_ids": [
+          "F1"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Flying out Saturday morning? You could miss it: the change was announced Wednesday, and the new start is November twenty-eighth at eight thirty in the morning, Eastern time.",
+        "text": "Saturday, Nov 28 \u00b7 8:30 a.m. ET",
+        "kicker": "New start time",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "New York City Emergency Management",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "calendar close up",
+          "airport departure board"
+        ],
+        "emphasis": [
+          "You could miss it"
+        ],
+        "fact_ids": [
+          "F1",
+          "F2"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "The reported route runs about two and a half miles through Manhattan, from Central Park West near West Seventy-sixth Street to Herald Square.",
+        "text": "Central Park West \u2192 Herald Square",
+        "kicker": "Reported route",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "CBS New York",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "Manhattan aerial view",
+          "New York city street map"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F4"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "One Florida visitor was due to fly home Saturday morning. We don\u2019t know whether he rebooked.",
+        "text": "A flight on parade morning",
+        "kicker": "Travel conflict",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "CBS New York",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "airport departure board",
+          "suitcase hotel lobby"
+        ],
+        "emphasis": [
+          "Saturday morning"
+        ],
+        "fact_ids": [
+          "F14"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "Macy\u2019s planned for more than eleven thousand participants and volunteers. The city estimates a typical crowd above three and a half million; another estimate puts past crowds at up to two million, but neither counts affected visitors.",
+        "text": "",
+        "kicker": "Audience scale",
+        "value": "11,000+",
+        "value_cue": "more than eleven thousand",
+        "label": "Planned participants and volunteers; crowd estimates do not count affected visitors",
+        "source": "Macy\u2019s; NYC event listing; NPR via WNYC",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "parade crowd archival",
+          "city crowd aerial"
+        ],
+        "emphasis": [
+          "neither counts affected visitors"
+        ],
+        "fact_ids": [
+          "F10",
+          "F12",
+          "F13"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "New York City Emergency Management says Macy\u2019s cited safety concerns from a forecast coastal storm. Rain was expected to hold off, but gusts were forecast at forty-five to fifty-five miles an hour, above the city\u2019s thirty-four mile-an-hour gust limit for large balloons.",
+        "text": "",
+        "kicker": "Why the move",
+        "value": "45\u201355 mph",
+        "value_cue": "forty-five to fifty-five miles an hour",
+        "label": "Forecast gusts; balloon gust limit: 34 mph",
+        "source": "NYC Emergency Management; NYC mayoral archive; AP News",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "windy city street",
+          "parade balloon archival"
+        ],
+        "emphasis": [
+          "gusts were forecast"
+        ],
+        "fact_ids": [
+          "F6",
+          "F7",
+          "F8",
+          "F9"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "But there\u2019s a TV twist: NBC planned to show the twenty twenty-five parade on Thanksgiving morning, not the live twenty twenty-six event.",
+        "text": "Thanksgiving TV: 2025 rerun",
+        "kicker": "Not live",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "AP News",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "television screen living room",
+          "parade footage archival"
+        ],
+        "emphasis": [
+          "not the live twenty twenty-six event"
+        ],
+        "fact_ids": [
+          "F18"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "If you\u2019re leaving New York before eight thirty Saturday morning, you\u2019ll miss the parade in person. A Saturday morning flight could still conflict.",
+        "text": "Leaving before the start? You\u2019ll miss it.",
+        "kicker": "Your itinerary",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "NYC event listing; CBS New York",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "suitcase hotel lobby",
+          "airport departure board"
+        ],
+        "emphasis": [
+          "miss the parade in person"
+        ],
+        "fact_ids": [
+          "F1",
+          "F14",
+          "F15"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "Before paying to stay, check the current start time, transit, street closures, flight-change terms and hotel availability. The Saturday lineup and updated transit and closure details were still unsettled. How high would the change fee have to be for you to keep your original flight?",
+        "text": "How high would the change fee have to be for you to keep your original flight?",
+        "kicker": "Before you rebook",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "CBS New York; AP News",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "How high would the change fee have to be for you to keep your original flight?",
+        "cta_cue": "How high would the change fee have to be for you to keep your original flight?",
+        "turn": false,
+        "queries": [
+          "phone travel booking",
+          "hotel room suitcase",
+          "city street barriers"
+        ],
+        "emphasis": [
+          "Before paying to stay"
+        ],
+        "fact_ids": [
+          "F1",
+          "F16",
+          "F17"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 6,
+      "clarity": 7,
+      "emotional_arc": 7,
+      "value": 7,
+      "novelty": 6,
+      "factuality": 8,
+      "pacing": 6,
+      "cta": 8
+    },
+    "issues": [
+      {
+        "id": "n1",
+        "beat": 0,
+        "criterion": "factuality",
+        "severity": "blocker",
+        "problem": "The supplied dossier supports the reversal, but the HOLD label and the writer\u2019s acknowledgment do not independently confirm the future-dated report or the current schedule.",
+        "fix": "Keep the cut unpublished until Macy\u2019s and New York City independently confirm the move and current schedule. If confirmed as written, open: \u201cMacy\u2019s Thanksgiving Day Parade moved to Saturday. Flying out that morning? You could miss it.\u201d Then give Maya\u2019s sign-on."
+      },
+      {
+        "id": "n2",
+        "beat": 4,
+        "criterion": "pacing",
+        "severity": "major",
+        "problem": "The NBC reveal now leads straight to the payoff, but the bottleneck moved earlier: the route interrupts the flight setup, and three scale figures delay the storm explanation without telling viewers how many trips were affected.",
+        "fix": "Compress the spoken route to \u201cThe reported Manhattan route runs about two and a half miles, from Central Park West to Herald Square,\u201d with West 76th Street marked on a REPORTED ROUTE map. After the visitor, say: \u201cMacy\u2019s planned for more than 11,000 participants and volunteers. There\u2019s no count of visitors whose plans changed.\u201d Keep the two historical crowd estimates on the sourced scale card, labeled as context, then go straight to the wind explanation."
+      },
+      {
+        "id": "n3",
+        "beat": 5,
+        "criterion": "clarity",
+        "severity": "minor",
+        "problem": "Shortening the rain line to \u201chold off\u201d drops the time window that makes the contrast useful: the rain was expected later, but the wind already posed a safety problem for the original parade slot.",
+        "fix": "Say: \u201cRain was expected to hold off until after the original parade window, but forecast gusts of 45 to 55 miles an hour were already above the city\u2019s 34-mile-an-hour limit for large balloons.\u201d"
+      }
+    ],
+    "rulings": [
+      {
+        "id": "n2",
+        "decision": "hold",
+        "reason": "The route is a required spoken answer, and the agreed treatment includes both crowd estimates, so retain that information. But the estimates belong on the scale card, not in a separate narration detour. Moving the material before the reveal improves the transition into the payoff without fixing the slowdown."
+      }
+    ],
+    "unsupported_claims": [],
+    "strongest_moment": "The NBC twist: Thanksgiving morning viewers would see the 2025 parade, not the live 2026 event. The revised order turns that surprise directly into the answer for anyone trying to catch the parade in person.",
+    "ship_condition": "Keep on HOLD until Macy\u2019s and New York City independently confirm the reported postponement and current Saturday schedule.",
+    "summary": "The visitor stakes arrive earlier, and the spoken and on-screen closing questions now ask the same thing. The route and crowd figures still slow the middle before the weather explanation. The claims are supported by the supplied dossier, but that is not independent publication verification.",
+    "weighted": 6.91,
+    "lint": [],
+    "verdict": "revise"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 6.34,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 5,
+        "emotional_arc": 6,
+        "value": 7,
+        "novelty": 6,
+        "factuality": 8,
+        "pacing": 5,
+        "cta": 7
+      },
+      "notes": 5
+    },
+    {
+      "attempt": 2,
+      "weighted": 6.87,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 7,
+        "emotional_arc": 7,
+        "value": 7,
+        "novelty": 6,
+        "factuality": 8,
+        "pacing": 6,
+        "cta": 7
+      },
+      "notes": 3
+    },
+    {
+      "attempt": 3,
+      "weighted": 6.91,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 7,
+        "emotional_arc": 7,
+        "value": 7,
+        "novelty": 6,
+        "factuality": 8,
+        "pacing": 6,
+        "cta": 8
+      },
+      "notes": 3
+    }
+  ],
+  "negotiation": {
+    "result": "stalemate",
+    "revisions": 2,
+    "arbitration": null,
+    "transcript": [
+      {
+        "round": 1,
+        "angle": "HOLD: A Saturday parade could collide with visitors\u2019 departure plans; verify the postponement and current schedule before publication.",
+        "gain": 0.53,
+        "fixed_hard_failures": false,
+        "responses": [
+          {
+            "id": "n1",
+            "decision": "accept",
+            "reason": "The cut remains unpublished pending independent confirmation. Maya\u2019s sign-on follows the first sentence; the flight consequence follows immediately after the schedule."
+          },
+          {
+            "id": "n2",
+            "decision": "accept",
+            "reason": "Moved the flight example ahead of the weather and TV turn. The visitor remains anonymous, and the differing audience estimates retain their scope limits."
+          },
+          {
+            "id": "n3",
+            "decision": "accept",
+            "reason": "Added the rain-versus-wind contrast, with AP and city sources on screen."
+          },
+          {
+            "id": "n4",
+            "decision": "accept",
+            "reason": "The production description requires an ARCHIVAL label on every archival parade shot and the year only when verified."
+          },
+          {
+            "id": "n5",
+            "decision": "accept",
+            "reason": "The overlay now specifies the Saturday start time."
+          }
+        ],
+        "rulings": []
+      },
+      {
+        "round": 2,
+        "angle": "A Saturday parade can still be missed by visitors whose Thanksgiving trips end before it starts; check the schedule and rebooking costs before paying to stay.",
+        "gain": 0.04,
+        "fixed_hard_failures": false,
+        "responses": [
+          {
+            "id": "n1",
+            "decision": "accept",
+            "reason": "The cut remains on hold pending independent confirmation from Macy\u2019s and New York City. The revised opening leads with the change and the flight conflict."
+          },
+          {
+            "id": "n2",
+            "decision": "push_back",
+            "reason": "The route and both crowd estimates are required answers for the viewer, so they cannot be relegated to a map or cut. I moved them before the TV reveal, which now leads directly to the itinerary payoff."
+          },
+          {
+            "id": "n6",
+            "decision": "accept",
+            "reason": "The spoken question and on-screen call to action now match."
+          }
+        ],
+        "rulings": [
+          {
+            "id": "n2",
+            "decision": "hold",
+            "reason": "The route is a required spoken answer, and the agreed treatment includes both crowd estimates, so retain that information. But the estimates belong on the scale card, not in a separate narration detour. Moving the material before the reveal improves the transition into the payoff without fixing the slowdown."
+          }
+        ]
+      }
+    ]
+  },
+  "reason": "script.critic_score=6.91; script.blockers=1",
+  "finished": "2026-11-26T21:20:03",
+  "cost_usd": 0.383784,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.00669,
+    "research": 0.1393,
+    "fact_desk": 0.050464,
+    "treatment": 0.026776,
+    "writing": 0.160194,
+    "script_qa": 0.00036
+  },
+  "ai_calls": 16,
+  "export_errors": [],
+  "errors": []
+}

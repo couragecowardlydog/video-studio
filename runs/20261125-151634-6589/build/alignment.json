@@ -1,0 +1,858 @@
+{
+ "audio": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261125-151634-6589/build/vo_edit_ba2171e924eb.wav",
+ "onsets": [
+  0.0,
+  8.484,
+  11.913,
+  17.637,
+  24.187,
+  31.256,
+  38.44
+ ],
+ "lines": [
+  [
+   {
+    "text": "CNET",
+    "s": 0.0,
+    "e": 0.42,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 0.42,
+    "e": 0.86,
+    "timing": "transcribed"
+   },
+   {
+    "text": "under",
+    "s": 0.86,
+    "e": 1.36,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifty",
+    "s": 1.36,
+    "e": 1.575,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollars.",
+    "s": 1.575,
+    "e": 1.92,
+    "timing": "estimated"
+   },
+   {
+    "text": "WIRED",
+    "s": 2.621,
+    "e": 2.92,
+    "timing": "estimated"
+   },
+   {
+    "text": "says",
+    "s": 3.287,
+    "e": 3.46,
+    "timing": "estimated"
+   },
+   {
+    "text": "headphones",
+    "s": 3.46,
+    "e": 3.96,
+    "timing": "transcribed"
+   },
+   {
+    "text": "up",
+    "s": 3.96,
+    "e": 4.26,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 4.26,
+    "e": 4.44,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifty",
+    "s": 4.44,
+    "e": 4.77,
+    "timing": "estimated"
+   },
+   {
+    "text": "seven",
+    "s": 4.77,
+    "e": 5.1,
+    "timing": "estimated"
+   },
+   {
+    "text": "percent",
+    "s": 5.1,
+    "e": 5.46,
+    "timing": "transcribed"
+   },
+   {
+    "text": "off.",
+    "s": 5.46,
+    "e": 5.74,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Which",
+    "s": 6.394,
+    "e": 6.55,
+    "timing": "estimated"
+   },
+   {
+    "text": "tells",
+    "s": 6.55,
+    "e": 6.77,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 6.77,
+    "e": 6.99,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 6.99,
+    "e": 7.19,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 7.19,
+    "e": 7.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 7.35,
+    "e": 7.47,
+    "timing": "transcribed"
+   },
+   {
+    "text": "afford?",
+    "s": 7.47,
+    "e": 7.77,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Black",
+    "s": 8.484,
+    "e": 8.664,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Friday:",
+    "s": 8.664,
+    "e": 8.964,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price",
+    "s": 9.362,
+    "e": 9.584,
+    "timing": "estimated"
+   },
+   {
+    "text": "cap",
+    "s": 9.584,
+    "e": 9.884,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 10.372,
+    "e": 10.444,
+    "timing": "estimated"
+   },
+   {
+    "text": "big",
+    "s": 10.444,
+    "e": 10.744,
+    "timing": "transcribed"
+   },
+   {
+    "text": "discount?",
+    "s": 10.744,
+    "e": 11.204,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Start",
+    "s": 11.913,
+    "e": 12.164,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 12.164,
+    "e": 12.304,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 12.304,
+    "e": 12.424,
+    "timing": "transcribed"
+   },
+   {
+    "text": "spending",
+    "s": 12.424,
+    "e": 12.764,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cap.",
+    "s": 12.764,
+    "e": 13.144,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Think",
+    "s": 13.694,
+    "e": 13.824,
+    "timing": "estimated"
+   },
+   {
+    "text": "of",
+    "s": 13.824,
+    "e": 13.944,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 13.944,
+    "e": 14.024,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 14.024,
+    "e": 14.144,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 14.144,
+    "e": 14.284,
+    "timing": "transcribed"
+   },
+   {
+    "text": "filter:",
+    "s": 14.284,
+    "e": 14.584,
+    "timing": "transcribed"
+   },
+   {
+    "text": "anything",
+    "s": 15.28,
+    "e": 15.484,
+    "timing": "estimated"
+   },
+   {
+    "text": "above",
+    "s": 15.484,
+    "e": 15.804,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 15.804,
+    "e": 16.204,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stays",
+    "s": 16.328,
+    "e": 16.624,
+    "timing": "estimated"
+   },
+   {
+    "text": "out.",
+    "s": 16.624,
+    "e": 17.004,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "CNET's",
+    "s": 17.637,
+    "e": 18.137,
+    "timing": "transcribed"
+   },
+   {
+    "text": "roundup",
+    "s": 18.137,
+    "e": 18.377,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 18.377,
+    "e": 18.597,
+    "timing": "transcribed"
+   },
+   {
+    "text": "organized",
+    "s": 18.597,
+    "e": 18.977,
+    "timing": "transcribed"
+   },
+   {
+    "text": "around",
+    "s": 18.977,
+    "e": 19.317,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deals",
+    "s": 19.317,
+    "e": 19.697,
+    "timing": "estimated"
+   },
+   {
+    "text": "under",
+    "s": 19.697,
+    "e": 19.977,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifty",
+    "s": 19.977,
+    "e": 20.108,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollars.",
+    "s": 20.108,
+    "e": 20.317,
+    "timing": "estimated"
+   },
+   {
+    "text": "That's",
+    "s": 21.237,
+    "e": 21.449,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 21.449,
+    "e": 21.549,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price",
+    "s": 21.549,
+    "e": 21.789,
+    "timing": "transcribed"
+   },
+   {
+    "text": "limit,",
+    "s": 21.789,
+    "e": 22.109,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 22.658,
+    "e": 22.869,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 22.869,
+    "e": 23.009,
+    "timing": "transcribed"
+   },
+   {
+    "text": "discount",
+    "s": 23.009,
+    "e": 23.269,
+    "timing": "transcribed"
+   },
+   {
+    "text": "claim.",
+    "s": 23.269,
+    "e": 23.587,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "But",
+    "s": 24.187,
+    "e": 24.312,
+    "timing": "transcribed"
+   },
+   {
+    "text": "WIRED's",
+    "s": 24.312,
+    "e": 24.832,
+    "timing": "transcribed"
+   },
+   {
+    "text": "headphone",
+    "s": 24.832,
+    "e": 25.172,
+    "timing": "transcribed"
+   },
+   {
+    "text": "roundup",
+    "s": 25.172,
+    "e": 25.632,
+    "timing": "transcribed"
+   },
+   {
+    "text": "advertises",
+    "s": 25.632,
+    "e": 26.292,
+    "timing": "transcribed"
+   },
+   {
+    "text": "up",
+    "s": 26.292,
+    "e": 26.472,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 26.472,
+    "e": 26.652,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifty",
+    "s": 26.652,
+    "e": 26.912,
+    "timing": "estimated"
+   },
+   {
+    "text": "seven",
+    "s": 26.912,
+    "e": 27.172,
+    "timing": "estimated"
+   },
+   {
+    "text": "percent",
+    "s": 27.172,
+    "e": 27.372,
+    "timing": "transcribed"
+   },
+   {
+    "text": "off.",
+    "s": 27.372,
+    "e": 27.712,
+    "timing": "transcribed"
+   },
+   {
+    "text": "That's",
+    "s": 27.712,
+    "e": 28.532,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 28.532,
+    "e": 28.632,
+    "timing": "transcribed"
+   },
+   {
+    "text": "maximum,",
+    "s": 28.632,
+    "e": 28.952,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 29.617,
+    "e": 29.912,
+    "timing": "estimated"
+   },
+   {
+    "text": "every",
+    "s": 29.912,
+    "e": 30.352,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deal.",
+    "s": 30.352,
+    "e": 30.612,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "A",
+    "s": 31.256,
+    "e": 31.33,
+    "timing": "transcribed"
+   },
+   {
+    "text": "percentage",
+    "s": 31.33,
+    "e": 31.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "describes",
+    "s": 31.63,
+    "e": 32.09,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 32.09,
+    "e": 32.31,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reduction,",
+    "s": 32.31,
+    "e": 32.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 33.11,
+    "e": 33.23,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 33.23,
+    "e": 33.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "final",
+    "s": 33.35,
+    "e": 33.57,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price.",
+    "s": 33.57,
+    "e": 33.83,
+    "timing": "transcribed"
+   },
+   {
+    "text": "And",
+    "s": 34.57,
+    "e": 34.67,
+    "timing": "transcribed"
+   },
+   {
+    "text": "these",
+    "s": 34.67,
+    "e": 34.81,
+    "timing": "transcribed"
+   },
+   {
+    "text": "are",
+    "s": 34.81,
+    "e": 34.95,
+    "timing": "transcribed"
+   },
+   {
+    "text": "separate",
+    "s": 34.95,
+    "e": 35.33,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lists,",
+    "s": 35.33,
+    "e": 35.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 36.264,
+    "e": 36.43,
+    "timing": "estimated"
+   },
+   {
+    "text": "necessarily",
+    "s": 36.43,
+    "e": 36.83,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 36.83,
+    "e": 37.11,
+    "timing": "transcribed"
+   },
+   {
+    "text": "same",
+    "s": 37.11,
+    "e": 37.33,
+    "timing": "transcribed"
+   },
+   {
+    "text": "products.",
+    "s": 37.33,
+    "e": 37.69,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "So",
+    "s": 38.44,
+    "e": 38.544,
+    "timing": "transcribed"
+   },
+   {
+    "text": "compare",
+    "s": 38.544,
+    "e": 38.824,
+    "timing": "transcribed"
+   },
+   {
+    "text": "final",
+    "s": 38.824,
+    "e": 39.184,
+    "timing": "transcribed"
+   },
+   {
+    "text": "prices",
+    "s": 39.184,
+    "e": 39.524,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 39.524,
+    "e": 39.864,
+    "timing": "transcribed"
+   },
+   {
+    "text": "things",
+    "s": 39.864,
+    "e": 40.044,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 40.044,
+    "e": 40.204,
+    "timing": "transcribed"
+   },
+   {
+    "text": "already",
+    "s": 40.204,
+    "e": 40.684,
+    "timing": "transcribed"
+   },
+   {
+    "text": "wanted.",
+    "s": 40.684,
+    "e": 41.084,
+    "timing": "transcribed"
+   },
+   {
+    "text": "What",
+    "s": 41.732,
+    "e": 41.834,
+    "timing": "estimated"
+   },
+   {
+    "text": "would",
+    "s": 41.834,
+    "e": 41.934,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 41.934,
+    "e": 42.054,
+    "timing": "transcribed"
+   },
+   {
+    "text": "buy",
+    "s": 42.054,
+    "e": 42.274,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 42.274,
+    "e": 42.514,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Black",
+    "s": 42.514,
+    "e": 42.854,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Friday,",
+    "s": 42.854,
+    "e": 43.174,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 43.774,
+    "e": 43.874,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what's",
+    "s": 43.874,
+    "e": 44.094,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 44.094,
+    "e": 44.194,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price",
+    "s": 44.194,
+    "e": 44.394,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cap?",
+    "s": 44.394,
+    "e": 44.654,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tell",
+    "s": 45.288,
+    "e": 45.444,
+    "timing": "estimated"
+   },
+   {
+    "text": "me",
+    "s": 45.444,
+    "e": 45.564,
+    "timing": "transcribed"
+   },
+   {
+    "text": "below",
+    "s": 45.564,
+    "e": 45.784,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 45.861,
+ "duration": 46.164,
+ "pauses": [
+  [
+   2.195,
+   2.621
+  ],
+  [
+   3.025,
+   3.287
+  ],
+  [
+   5.794,
+   6.394
+  ],
+  [
+   7.884,
+   8.484
+  ],
+  [
+   9.06,
+   9.362
+  ],
+  [
+   9.941,
+   10.372
+  ],
+  [
+   11.319,
+   11.913
+  ],
+  [
+   13.198,
+   13.694
+  ],
+  [
+   14.709,
+   15.28
+  ],
+  [
+   15.971,
+   16.328
+  ],
+  [
+   17.036,
+   17.636
+  ],
+  [
+   20.637,
+   21.237
+  ],
+  [
+   22.246,
+   22.658
+  ],
+  [
+   23.587,
+   24.187
+  ],
+  [
+   27.749,
+   28.349
+  ],
+  [
+   29.126,
+   29.617
+  ],
+  [
+   30.657,
+   31.257
+  ],
+  [
+   33.965,
+   34.565
+  ],
+  [
+   35.859,
+   36.264
+  ],
+  [
+   37.84,
+   38.44
+  ],
+  [
+   41.132,
+   41.732
+  ],
+  [
+   43.332,
+   43.759
+  ],
+  [
+   44.688,
+   45.288
+  ],
+  [
+   45.862,
+   46.164
+  ]
+ ],
+ "matched_words": 120,
+ "total_words": 121,
+ "removed": 1.84,
+ "added": 0
+}

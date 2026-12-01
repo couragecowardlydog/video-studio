@@ -1,0 +1,1179 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 249,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 28,
+    "queries": [
+     "cinema marquee night"
+    ],
+    "punch": 27,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/cinema-marquee-night/30717996.mp4",
+    "in": 13.8,
+    "speed": 1.0,
+    "luma": 110.5,
+    "query": "cinema marquee night",
+    "credit": {
+     "author": "Airam Dato-on",
+     "url": "https://www.pexels.com/video/iconic-chicago-theater-marquee-on-busy-street-30717996/"
+    },
+    "motion": "loop"
+   },
+   {
+    "start": 28,
+    "frames": 27,
+    "queries": [
+     "movie theater audience"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/movie-theater-audience/8263459.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 38.8,
+    "query": "movie theater audience",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/people-sitting-on-a-movie-theater-showing-silent-hand-sign-8263459/"
+    }
+   },
+   {
+    "start": 55,
+    "frames": 28,
+    "queries": [
+     "cinema marquee night"
+    ],
+    "punch": 18,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/cinema-marquee-night/18866693.mp4",
+    "in": 7.15,
+    "speed": 1.0,
+    "luma": 47.8,
+    "query": "cinema marquee night",
+    "credit": {
+     "author": "Rafael Fernanz",
+     "url": "https://www.pexels.com/video/the-chicago-theater-at-night-18866693/"
+    }
+   },
+   {
+    "start": 83,
+    "frames": 28,
+    "queries": [
+     "movie theater audience"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/movie-theater-audience/7986777.mp4",
+    "in": 7.65,
+    "speed": 1.0,
+    "luma": 36.6,
+    "query": "movie theater audience",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/people-watching-movie-on-movie-theater-7986777/"
+    }
+   },
+   {
+    "start": 111,
+    "frames": 27,
+    "queries": [
+     "cinema marquee night"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/cinema-marquee-night/33903073.mp4",
+    "in": 5.4,
+    "speed": 1.0,
+    "luma": 140.7,
+    "query": "cinema marquee night",
+    "credit": {
+     "author": "Airam Dato-on",
+     "url": "https://www.pexels.com/video/iconic-chicago-theatre-marquee-in-urban-setting-33903073/"
+    }
+   },
+   {
+    "start": 138,
+    "frames": 28,
+    "queries": [
+     "movie theater audience"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/movie-theater-audience/7986776.mp4",
+    "in": 14.15,
+    "speed": 1.0,
+    "luma": 25.0,
+    "query": "movie theater audience",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/seats-on-a-movie-theater-7986776/"
+    }
+   },
+   {
+    "start": 166,
+    "frames": 28,
+    "queries": [
+     "cinema marquee night"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/cinema-marquee-night/30717996.mp4",
+    "in": 16.4,
+    "speed": 1.0,
+    "luma": 115.7,
+    "query": "cinema marquee night",
+    "credit": {
+     "author": "Airam Dato-on",
+     "url": "https://www.pexels.com/video/iconic-chicago-theater-marquee-on-busy-street-30717996/"
+    }
+   },
+   {
+    "start": 194,
+    "frames": 27,
+    "queries": [
+     "movie theater audience"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/movie-theater-audience/8263459.mp4",
+    "in": 4.4,
+    "speed": 1.0,
+    "luma": 38.1,
+    "query": "movie theater audience",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/people-sitting-on-a-movie-theater-showing-silent-hand-sign-8263459/"
+    }
+   },
+   {
+    "start": 221,
+    "frames": 28,
+    "queries": [
+     "cinema marquee night"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/cinema-marquee-night/18866693.mp4",
+    "in": 5.4,
+    "speed": 1.0,
+    "luma": 44.4,
+    "query": "cinema marquee night",
+    "credit": {
+     "author": "Rafael Fernanz",
+     "url": "https://www.pexels.com/video/the-chicago-theater-at-night-18866693/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Record",
+    "s": 0.925,
+    "e": 1.23,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "Monday...",
+    "s": 1.23,
+    "e": 1.71,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "time",
+    "s": 2.114,
+    "e": 2.29,
+    "timing": "estimated"
+   },
+   {
+    "text": "to",
+    "s": 2.29,
+    "e": 2.47,
+    "timing": "transcribed"
+   },
+   {
+    "text": "end",
+    "s": 2.47,
+    "e": 2.63,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "the",
+    "s": 2.63,
+    "e": 2.79,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "series?",
+    "s": 2.79,
+    "e": 3.11,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Deadline",
+    "s": 3.561,
+    "e": 3.889,
+    "timing": "estimated"
+   },
+   {
+    "text": "reports",
+    "s": 3.889,
+    "e": 4.329,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 4.329,
+    "e": 4.569,
+    "timing": "transcribed"
+   },
+   {
+    "text": "record",
+    "s": 4.569,
+    "e": 4.789,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 4.789,
+    "e": 5.049,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Sunrise",
+    "s": 5.049,
+    "e": 5.349,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 5.349,
+    "e": 5.589,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 5.589,
+    "e": 5.709,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Reaping;",
+    "s": 5.709,
+    "e": 6.069,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 6.369,
+    "e": 6.429,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Slate",
+    "s": 6.429,
+    "e": 6.629,
+    "timing": "transcribed"
+   },
+   {
+    "text": "critic",
+    "s": 6.629,
+    "e": 6.909,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 6.909,
+    "e": 7.209,
+    "timing": "transcribed"
+   },
+   {
+    "text": "call",
+    "s": 7.469,
+    "e": 7.509,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 7.509,
+    "e": 7.689,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quits.",
+    "s": 7.689,
+    "e": 8.089,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "title",
+  "start": 249,
+  "frames": 110,
+  "shots": [
+   {
+    "start": 249,
+    "frames": 28,
+    "queries": [
+     "cinema entrance night"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/cinema-entrance-night/36108271.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 107.7,
+    "query": "cinema entrance night",
+    "credit": {
+     "author": "Airam Dato-on",
+     "url": "https://www.pexels.com/video/shopping-mall-walkthrough-with-cinema-view-36108271/"
+    }
+   },
+   {
+    "start": 277,
+    "frames": 27,
+    "queries": [
+     "movie tickets close up"
+    ],
+    "punch": 13,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/movie-tickets-close-up/7252272.mp4",
+    "in": 4.9,
+    "speed": 1.0,
+    "luma": 55.4,
+    "query": "movie tickets close up",
+    "credit": {
+     "author": "MART  PRODUCTION",
+     "url": "https://www.pexels.com/video/close-up-video-of-a-ticket-machine-7252272/"
+    }
+   },
+   {
+    "start": 304,
+    "frames": 27,
+    "queries": [
+     "cinema entrance night"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/cinema-entrance-night/35291928.mp4",
+    "in": 22.4,
+    "speed": 1.0,
+    "luma": 114.0,
+    "query": "cinema entrance night",
+    "credit": {
+     "author": "Malanca Stanislav",
+     "url": "https://www.pexels.com/video/modern-exterior-of-illuminated-building-at-night-35291928/"
+    }
+   },
+   {
+    "start": 331,
+    "frames": 28,
+    "queries": [
+     "movie tickets close up"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/movie-tickets-close-up/7984177.mp4",
+    "in": 16.65,
+    "speed": 1.0,
+    "luma": 33.3,
+    "query": "movie tickets close up",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/close-up-shots-of-seats-at-movie-theater-7984177/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "A",
+    "s": 8.404,
+    "e": 8.484,
+    "timing": "transcribed"
+   },
+   {
+    "text": "box-office",
+    "s": 8.744,
+    "e": 8.964,
+    "timing": "transcribed"
+   },
+   {
+    "text": "record",
+    "s": 8.964,
+    "e": 9.344,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 9.344,
+    "e": 9.564,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 9.564,
+    "e": 9.704,
+    "timing": "transcribed"
+   },
+   {
+    "text": "franchise",
+    "s": 9.704,
+    "e": 10.044,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "debate...",
+    "s": 10.044,
+    "e": 10.444,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "let",
+    "s": 10.86,
+    "e": 10.96,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 10.96,
+    "e": 11.12,
+    "timing": "transcribed"
+   },
+   {
+    "text": "games",
+    "s": 11.12,
+    "e": 11.32,
+    "timing": "transcribed"
+   },
+   {
+    "text": "begin.",
+    "s": 11.32,
+    "e": 11.66,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "headline",
+  "start": 359,
+  "frames": 157,
+  "shots": [
+   {
+    "start": 359,
+    "frames": 122,
+    "queries": [
+     "movie theater ticket counter"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/movie-theater-ticket-counter/8261603.mp4",
+    "in": 15.4,
+    "speed": 1.0,
+    "luma": 67.9,
+    "query": "movie theater ticket counter",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/a-man-handing-his-friends-movie-tickets-8261603/"
+    }
+   },
+   {
+    "start": 481,
+    "frames": 35,
+    "queries": [
+     "people entering cinema"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/people-entering-cinema/7984170.mp4",
+    "in": 13.65,
+    "speed": 1.0,
+    "luma": 35.0,
+    "query": "people entering cinema",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/people-watching-a-3d-movie-in-a-cinema-7984170/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 12.079,
+    "e": 12.146,
+    "timing": "transcribed"
+   },
+   {
+    "text": "box-office",
+    "s": 12.406,
+    "e": 12.686,
+    "timing": "transcribed"
+   },
+   {
+    "text": "momentum",
+    "s": 12.686,
+    "e": 13.106,
+    "timing": "transcribed"
+   },
+   {
+    "text": "may",
+    "s": 13.106,
+    "e": 13.366,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 13.366,
+    "e": 13.546,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stop",
+    "s": 13.546,
+    "e": 13.826,
+    "timing": "transcribed"
+   },
+   {
+    "text": "there:",
+    "s": 13.826,
+    "e": 14.126,
+    "timing": "transcribed"
+   },
+   {
+    "text": "The",
+    "s": 14.478,
+    "e": 14.558,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Hollywood",
+    "s": 14.558,
+    "e": 14.898,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Reporter",
+    "s": 14.898,
+    "e": 15.358,
+    "timing": "transcribed"
+   },
+   {
+    "text": "predicts",
+    "s": 15.358,
+    "e": 15.758,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it'll",
+    "s": 15.758,
+    "e": 16.118000000000002,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lead",
+    "s": 16.118000000000002,
+    "e": 16.338,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thanksgiving.",
+    "s": 16.338,
+    "e": 16.778,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "headline",
+  "start": 516,
+  "frames": 133,
+  "shots": [
+   {
+    "start": 516,
+    "frames": 63,
+    "queries": [
+     "movie audience smiling"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/movie-audience-smiling/7989394.mp4",
+    "in": 10.4,
+    "speed": 1.0,
+    "luma": 34.7,
+    "query": "movie audience smiling",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/a-woman-laughing-while-watching-a-movie-in-a-cinema-7989394/"
+    }
+   },
+   {
+    "start": 579,
+    "frames": 70,
+    "queries": [
+     "person writing review laptop"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/person-writing-review-laptop/8873333.mp4",
+    "in": 5.9,
+    "speed": 1.0,
+    "luma": 162.9,
+    "query": "person writing review laptop",
+    "credit": {
+     "author": "Mikhail Nilov",
+     "url": "https://www.pexels.com/video/a-person-using-a-laptop-and-writing-in-a-notebook-8873333/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 17.303,
+    "e": 17.404,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cornell",
+    "s": 17.404,
+    "e": 17.684,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Daily",
+    "s": 17.684,
+    "e": 18.024,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Sun's",
+    "s": 18.024,
+    "e": 18.444,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reviewer",
+    "s": 18.444,
+    "e": 18.684,
+    "timing": "transcribed"
+   },
+   {
+    "text": "calls",
+    "s": 18.684,
+    "e": 19.084,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 19.084,
+    "e": 19.284,
+    "timing": "transcribed"
+   },
+   {
+    "text": "their",
+    "s": 19.284,
+    "e": 19.404,
+    "timing": "transcribed"
+   },
+   {
+    "text": "new",
+    "s": 19.404,
+    "e": 19.704,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "favorite",
+    "s": 19.704,
+    "e": 20.124,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Hunger",
+    "s": 20.124,
+    "e": 20.384,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Games",
+    "s": 20.384,
+    "e": 20.704,
+    "timing": "transcribed"
+   },
+   {
+    "text": "movie.",
+    "s": 20.704,
+    "e": 21.064,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "headline",
+  "start": 649,
+  "frames": 151,
+  "shots": [
+   {
+    "start": 649,
+    "frames": 73,
+    "queries": [
+     "person watching movie thoughtfully"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/person-watching-movie-thoughtfully/7985889.mp4",
+    "in": 19.15,
+    "speed": 1.0,
+    "luma": 35.4,
+    "query": "person watching movie thoughtfully",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/person-watching-in-cinema-7985889/"
+    }
+   },
+   {
+    "start": 722,
+    "frames": 78,
+    "queries": [
+     "film reel close up"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/film-reel-close-up/4292567.mp4",
+    "in": 1.65,
+    "speed": 1.0,
+    "luma": 79.6,
+    "query": "film reel close up",
+    "credit": {
+     "author": "Charlie Mounsey",
+     "url": "https://www.pexels.com/video/a-close-up-shot-of-the-film-reel-winding-4292567/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "But",
+    "s": 21.741,
+    "e": 21.835,
+    "timing": "transcribed"
+   },
+   {
+    "text": "The",
+    "s": 21.835,
+    "e": 21.955,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Diamondback's",
+    "s": 21.955,
+    "e": 22.495,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reviewer",
+    "s": 22.495,
+    "e": 22.815,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 22.815,
+    "e": 23.195,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 23.195,
+    "e": 23.415,
+    "timing": "transcribed"
+   },
+   {
+    "text": "film",
+    "s": 23.415,
+    "e": 23.615,
+    "timing": "transcribed"
+   },
+   {
+    "text": "relies",
+    "s": 23.615,
+    "e": 23.955,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 23.955,
+    "e": 24.175,
+    "timing": "transcribed"
+   },
+   {
+    "text": "nostalgia",
+    "s": 24.175,
+    "e": 24.695,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "instead",
+    "s": 25.175,
+    "e": 25.495,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "of",
+    "s": 25.495,
+    "e": 25.675,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 25.675,
+    "e": 25.775,
+    "timing": "transcribed"
+   },
+   {
+    "text": "own",
+    "s": 25.775,
+    "e": 25.975,
+    "timing": "transcribed"
+   },
+   {
+    "text": "story.",
+    "s": 25.975,
+    "e": 26.375,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "headline",
+  "start": 800,
+  "frames": 246,
+  "shots": [
+   {
+    "start": 800,
+    "frames": 190,
+    "queries": [
+     "empty cinema seats"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/empty-cinema-seats/7989640.mp4",
+    "in": 0.9,
+    "speed": 1.0,
+    "luma": 30.3,
+    "query": "empty cinema seats",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/cinema-with-empty-seats-7989640/"
+    }
+   },
+   {
+    "start": 990,
+    "frames": 56,
+    "queries": [
+     "movie theater exit sign"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/movie-theater-exit-sign/7984189.mp4",
+    "in": 5.15,
+    "speed": 1.0,
+    "luma": 46.0,
+    "query": "movie theater exit sign",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/couple-standing-in-movie-theater-while-wearing-3d-glasses-7984189/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "A",
+    "s": 26.783,
+    "e": 26.869,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Slate",
+    "s": 26.869,
+    "e": 27.109,
+    "timing": "transcribed"
+   },
+   {
+    "text": "critic",
+    "s": 27.109,
+    "e": 27.429,
+    "timing": "transcribed"
+   },
+   {
+    "text": "wants",
+    "s": 27.429,
+    "e": 27.649,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 27.649,
+    "e": 27.849,
+    "timing": "transcribed"
+   },
+   {
+    "text": "franchise",
+    "s": 27.849,
+    "e": 28.169,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 28.169,
+    "e": 28.429,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stop.",
+    "s": 28.429,
+    "e": 28.709,
+    "timing": "transcribed"
+   },
+   {
+    "text": "That's",
+    "s": 29.152,
+    "e": 29.378,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 29.378,
+    "e": 29.518,
+    "timing": "transcribed"
+   },
+   {
+    "text": "split:",
+    "s": 29.518,
+    "e": 29.818,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 30.181,
+    "e": 30.298,
+    "timing": "estimated"
+   },
+   {
+    "text": "record",
+    "s": 30.298,
+    "e": 30.558,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Monday",
+    "s": 30.558,
+    "e": 30.878,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tells",
+    "s": 30.878,
+    "e": 31.118,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 31.118,
+    "e": 31.358,
+    "timing": "transcribed"
+   },
+   {
+    "text": "people",
+    "s": 31.358,
+    "e": 31.558,
+    "timing": "transcribed"
+   },
+   {
+    "text": "showed",
+    "s": 31.558,
+    "e": 31.878,
+    "timing": "transcribed"
+   },
+   {
+    "text": "up,",
+    "s": 31.878,
+    "e": 32.098,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 32.405,
+    "e": 32.625,
+    "timing": "transcribed"
+   },
+   {
+    "text": "whether",
+    "s": 32.625,
+    "e": 32.805,
+    "timing": "transcribed"
+   },
+   {
+    "text": "there's",
+    "s": 32.805,
+    "e": 33.085,
+    "timing": "transcribed"
+   },
+   {
+    "text": "another",
+    "s": 33.085,
+    "e": 33.325,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "story",
+    "s": 33.325,
+    "e": 33.705,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "worth",
+    "s": 33.705,
+    "e": 33.905,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "telling.",
+    "s": 33.905,
+    "e": 34.285,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "end",
+  "start": 1046,
+  "frames": 191,
+  "shots": [
+   {
+    "start": 1046,
+    "frames": 98,
+    "queries": [
+     "friends discussing movie"
+    ],
+    "punch": 66,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/friends-discussing-movie/7233474.mp4",
+    "in": 3.9,
+    "speed": 1.0,
+    "luma": 65.4,
+    "query": "friends discussing movie",
+    "credit": {
+     "author": "Pavel Danilyuk",
+     "url": "https://www.pexels.com/video/friends-eating-popcorn-while-watching-movie-in-cinema-7233474/"
+    }
+   },
+   {
+    "start": 1144,
+    "frames": 93,
+    "queries": [
+     "people talking outside cinema"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/cinema-marquee-night/30717996.mp4",
+    "speed": 1.0,
+    "query": "cinema marquee night",
+    "credit": {
+     "author": "Airam Dato-on",
+     "url": "https://www.pexels.com/video/iconic-chicago-theater-marquee-on-busy-street-30717996/"
+    },
+    "luma": 110.5,
+    "in": 10.7,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "What",
+    "s": 34.965,
+    "e": 35.11,
+    "timing": "transcribed"
+   },
+   {
+    "text": "story",
+    "s": 35.11,
+    "e": 35.47,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 35.47,
+    "e": 35.67,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bring",
+    "s": 35.67,
+    "e": 35.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 35.87,
+    "e": 36.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "back",
+    "s": 36.01,
+    "e": 36.17,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 36.17,
+    "e": 36.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Panem?",
+    "s": 36.35,
+    "e": 36.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "No",
+    "s": 37.09,
+    "e": 37.31,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "spoilers...",
+    "s": 37.31,
+    "e": 37.65,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Tell",
+    "s": 38.246,
+    "e": 38.412,
+    "timing": "estimated"
+   },
+   {
+    "text": "me",
+    "s": 38.412,
+    "e": 38.532,
+    "timing": "transcribed"
+   },
+   {
+    "text": "below",
+    "s": 38.532,
+    "e": 38.792,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]

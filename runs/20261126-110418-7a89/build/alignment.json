@@ -1,0 +1,1335 @@
+{
+ "audio": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261126-110418-7a89/build/vo_edit_e50f9c2d7dce.wav",
+ "onsets": [
+  0.0,
+  8.375,
+  17.018,
+  27.859,
+  35.12,
+  45.785,
+  54.067,
+  61.731
+ ],
+ "lines": [
+  [
+   {
+    "text": "Variety",
+    "s": 0.0,
+    "e": 0.42,
+    "timing": "transcribed"
+   },
+   {
+    "text": "counts",
+    "s": 0.42,
+    "e": 0.9,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seven",
+    "s": 0.9,
+    "e": 1.5,
+    "timing": "transcribed"
+   },
+   {
+    "text": "returning",
+    "s": 1.5,
+    "e": 2.02,
+    "timing": "transcribed"
+   },
+   {
+    "text": "X-Men-linked",
+    "s": 2.46,
+    "e": 2.72,
+    "timing": "transcribed"
+   },
+   {
+    "text": "actors",
+    "s": 2.72,
+    "e": 3.12,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 3.12,
+    "e": 3.34,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Avengers:",
+    "s": 3.34,
+    "e": 3.76,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Doomsday.",
+    "s": 3.76,
+    "e": 4.24,
+    "timing": "transcribed"
+   },
+   {
+    "text": "But",
+    "s": 4.915,
+    "e": 5.08,
+    "timing": "estimated"
+   },
+   {
+    "text": "how",
+    "s": 5.08,
+    "e": 5.36,
+    "timing": "transcribed"
+   },
+   {
+    "text": "many",
+    "s": 5.36,
+    "e": 5.68,
+    "timing": "transcribed"
+   },
+   {
+    "text": "actually",
+    "s": 5.68,
+    "e": 6.26,
+    "timing": "transcribed"
+   },
+   {
+    "text": "get",
+    "s": 6.26,
+    "e": 6.62,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 6.62,
+    "e": 6.78,
+    "timing": "transcribed"
+   },
+   {
+    "text": "job",
+    "s": 6.78,
+    "e": 7.06,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 7.06,
+    "e": 7.24,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 7.24,
+    "e": 7.36,
+    "timing": "transcribed"
+   },
+   {
+    "text": "story?",
+    "s": 7.36,
+    "e": 7.7,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "That\u2019s",
+    "s": 8.375,
+    "e": 8.811,
+    "timing": "transcribed"
+   },
+   {
+    "text": "six",
+    "s": 8.811,
+    "e": 9.131,
+    "timing": "transcribed"
+   },
+   {
+    "text": "actors",
+    "s": 9.131,
+    "e": 9.571,
+    "timing": "transcribed"
+   },
+   {
+    "text": "from",
+    "s": 9.571,
+    "e": 9.831,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 9.831,
+    "e": 9.971,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Fox",
+    "s": 9.971,
+    "e": 10.231,
+    "timing": "transcribed"
+   },
+   {
+    "text": "X-Men",
+    "s": 10.531,
+    "e": 10.711,
+    "timing": "transcribed"
+   },
+   {
+    "text": "films,",
+    "s": 10.711,
+    "e": 11.131,
+    "timing": "transcribed"
+   },
+   {
+    "text": "plus",
+    "s": 11.466,
+    "e": 11.711,
+    "timing": "estimated"
+   },
+   {
+    "text": "Channing",
+    "s": 11.711,
+    "e": 12.151,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tatum",
+    "s": 12.151,
+    "e": 12.451,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 12.451,
+    "e": 12.631,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Gambit.",
+    "s": 12.631,
+    "e": 12.991,
+    "timing": "transcribed"
+   },
+   {
+    "text": "A",
+    "s": 13.579,
+    "e": 13.691,
+    "timing": "estimated"
+   },
+   {
+    "text": "cast",
+    "s": 13.691,
+    "e": 13.911,
+    "timing": "transcribed"
+   },
+   {
+    "text": "list",
+    "s": 13.911,
+    "e": 14.251,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tells",
+    "s": 14.251,
+    "e": 14.431,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 14.431,
+    "e": 14.631,
+    "timing": "transcribed"
+   },
+   {
+    "text": "who\u2019s",
+    "s": 14.631,
+    "e": 14.871,
+    "timing": "transcribed"
+   },
+   {
+    "text": "back,",
+    "s": 14.871,
+    "e": 15.191,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 15.431,
+    "e": 15.631,
+    "timing": "transcribed"
+   },
+   {
+    "text": "whether",
+    "s": 15.631,
+    "e": 15.851,
+    "timing": "transcribed"
+   },
+   {
+    "text": "they",
+    "s": 15.851,
+    "e": 16.071,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matter.",
+    "s": 16.071,
+    "e": 16.351,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "James",
+    "s": 17.018,
+    "e": 17.346,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Marsden",
+    "s": 17.346,
+    "e": 17.826,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 17.826,
+    "e": 18.086,
+    "timing": "transcribed"
+   },
+   {
+    "text": "his",
+    "s": 18.086,
+    "e": 18.326,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cyclops",
+    "s": 18.326,
+    "e": 18.866,
+    "timing": "transcribed"
+   },
+   {
+    "text": "often",
+    "s": 18.866,
+    "e": 19.246,
+    "timing": "transcribed"
+   },
+   {
+    "text": "took",
+    "s": 19.246,
+    "e": 19.466,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 19.466,
+    "e": 19.626,
+    "timing": "transcribed"
+   },
+   {
+    "text": "back",
+    "s": 19.626,
+    "e": 19.866,
+    "timing": "estimated"
+   },
+   {
+    "text": "seat",
+    "s": 19.866,
+    "e": 20.106,
+    "timing": "estimated"
+   },
+   {
+    "text": "to",
+    "s": 20.106,
+    "e": 20.326,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Wolverine",
+    "s": 20.326,
+    "e": 20.626,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 20.626,
+    "e": 20.986,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 20.986,
+    "e": 21.086,
+    "timing": "transcribed"
+   },
+   {
+    "text": "earlier",
+    "s": 21.086,
+    "e": 21.386,
+    "timing": "transcribed"
+   },
+   {
+    "text": "films.",
+    "s": 21.386,
+    "e": 21.826,
+    "timing": "transcribed"
+   },
+   {
+    "text": "So",
+    "s": 22.415,
+    "e": 22.706,
+    "timing": "estimated"
+   },
+   {
+    "text": "if",
+    "s": 22.706,
+    "e": 22.906,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you\u2019re",
+    "s": 22.906,
+    "e": 23.066,
+    "timing": "transcribed"
+   },
+   {
+    "text": "buying",
+    "s": 23.066,
+    "e": 23.266,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 23.266,
+    "e": 23.406,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ticket",
+    "s": 23.406,
+    "e": 23.546,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 23.546,
+    "e": 23.766,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 23.766,
+    "e": 23.906,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reunion,",
+    "s": 23.906,
+    "e": 24.286,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 24.812,
+    "e": 24.906,
+    "timing": "estimated"
+   },
+   {
+    "text": "question",
+    "s": 24.906,
+    "e": 25.166,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is:",
+    "s": 25.166,
+    "e": 25.546,
+    "timing": "transcribed"
+   },
+   {
+    "text": "does",
+    "s": 25.941,
+    "e": 26.066,
+    "timing": "estimated"
+   },
+   {
+    "text": "Cyclops",
+    "s": 26.066,
+    "e": 26.626,
+    "timing": "transcribed"
+   },
+   {
+    "text": "get",
+    "s": 26.626,
+    "e": 26.806,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 26.806,
+    "e": 26.966,
+    "timing": "transcribed"
+   },
+   {
+    "text": "drive?",
+    "s": 26.966,
+    "e": 27.206,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Marsden",
+    "s": 27.859,
+    "e": 28.306,
+    "timing": "transcribed"
+   },
+   {
+    "text": "told",
+    "s": 28.306,
+    "e": 28.506,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Sharp",
+    "s": 28.506,
+    "e": 28.846,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Magazine",
+    "s": 28.846,
+    "e": 29.306,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he",
+    "s": 29.306,
+    "e": 29.546,
+    "timing": "transcribed"
+   },
+   {
+    "text": "wanted",
+    "s": 29.546,
+    "e": 29.846,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cyclops\u2019s",
+    "s": 29.846,
+    "e": 30.446,
+    "timing": "transcribed"
+   },
+   {
+    "text": "return",
+    "s": 30.586,
+    "e": 30.966,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 30.966,
+    "e": 31.226,
+    "timing": "transcribed"
+   },
+   {
+    "text": "have",
+    "s": 31.226,
+    "e": 31.366,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 31.366,
+    "e": 31.506,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cgenuine",
+    "s": 31.506,
+    "e": 31.866,
+    "timing": "transcribed"
+   },
+   {
+    "text": "purpose,\u201d",
+    "s": 31.866,
+    "e": 32.386,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 32.851,
+    "e": 33.066,
+    "timing": "estimated"
+   },
+   {
+    "text": "just",
+    "s": 33.066,
+    "e": 33.266,
+    "timing": "transcribed"
+   },
+   {
+    "text": "be",
+    "s": 33.266,
+    "e": 33.486,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 33.486,
+    "e": 33.606,
+    "timing": "transcribed"
+   },
+   {
+    "text": "nostalgia",
+    "s": 33.606,
+    "e": 34.026,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cameo.",
+    "s": 34.026,
+    "e": 34.486,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "And",
+    "s": 35.12,
+    "e": 35.246,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Variety",
+    "s": 35.246,
+    "e": 35.566,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reports",
+    "s": 35.566,
+    "e": 36.066,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 36.066,
+    "e": 36.346,
+    "timing": "transcribed"
+   },
+   {
+    "text": "final",
+    "s": 36.346,
+    "e": 36.686,
+    "timing": "transcribed"
+   },
+   {
+    "text": "trailer",
+    "s": 36.686,
+    "e": 37.046,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gives",
+    "s": 37.046,
+    "e": 37.306,
+    "timing": "transcribed"
+   },
+   {
+    "text": "him",
+    "s": 37.306,
+    "e": 37.506,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 37.506,
+    "e": 37.626,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rallying",
+    "s": 37.626,
+    "e": 37.966,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cry,",
+    "s": 37.966,
+    "e": 38.406,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cTo",
+    "s": 38.806,
+    "e": 38.906,
+    "timing": "transcribed"
+   },
+   {
+    "text": "me,",
+    "s": 38.906,
+    "e": 39.166,
+    "timing": "transcribed"
+   },
+   {
+    "text": "my",
+    "s": 39.366,
+    "e": 39.406,
+    "timing": "transcribed"
+   },
+   {
+    "text": "X-Men.\u201d",
+    "s": 39.646,
+    "e": 39.846,
+    "timing": "transcribed"
+   },
+   {
+    "text": "That",
+    "s": 40.526,
+    "e": 40.706,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sounds",
+    "s": 40.706,
+    "e": 41.046,
+    "timing": "transcribed"
+   },
+   {
+    "text": "like",
+    "s": 41.046,
+    "e": 41.286,
+    "timing": "transcribed"
+   },
+   {
+    "text": "leadership...",
+    "s": 41.286,
+    "e": 41.786,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 42.336,
+    "e": 42.406,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 42.406,
+    "e": 42.526,
+    "timing": "transcribed"
+   },
+   {
+    "text": "great",
+    "s": 42.526,
+    "e": 42.746,
+    "timing": "transcribed"
+   },
+   {
+    "text": "line",
+    "s": 42.746,
+    "e": 43.086,
+    "timing": "transcribed"
+   },
+   {
+    "text": "isn\u2019t",
+    "s": 43.086,
+    "e": 43.506,
+    "timing": "transcribed"
+   },
+   {
+    "text": "proof",
+    "s": 43.506,
+    "e": 43.726,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 43.726,
+    "e": 43.906,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 43.906,
+    "e": 44.046,
+    "timing": "transcribed"
+   },
+   {
+    "text": "consequential",
+    "s": 44.046,
+    "e": 44.506,
+    "timing": "transcribed"
+   },
+   {
+    "text": "decision.",
+    "s": 44.506,
+    "e": 45.046,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "But",
+    "s": 45.785,
+    "e": 45.901,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cyclops",
+    "s": 45.901,
+    "e": 46.521,
+    "timing": "transcribed"
+   },
+   {
+    "text": "isn\u2019t",
+    "s": 46.521,
+    "e": 46.861,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 46.861,
+    "e": 47.001,
+    "timing": "transcribed"
+   },
+   {
+    "text": "only",
+    "s": 47.001,
+    "e": 47.261,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 47.261,
+    "e": 47.521,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 47.521,
+    "e": 47.721,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 47.721,
+    "e": 47.821,
+    "timing": "transcribed"
+   },
+   {
+    "text": "potential",
+    "s": 47.821,
+    "e": 48.141,
+    "timing": "transcribed"
+   },
+   {
+    "text": "job.",
+    "s": 48.141,
+    "e": 48.601,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Co-director",
+    "s": 49.143,
+    "e": 49.581,
+    "timing": "estimated"
+   },
+   {
+    "text": "Joe",
+    "s": 49.581,
+    "e": 49.941,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Russo",
+    "s": 49.941,
+    "e": 50.321,
+    "timing": "transcribed"
+   },
+   {
+    "text": "called",
+    "s": 50.321,
+    "e": 50.701,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Patrick",
+    "s": 50.701,
+    "e": 51.081,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Stewart\u2019s",
+    "s": 51.081,
+    "e": 51.601,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Xavier",
+    "s": 51.601,
+    "e": 51.901,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cthe",
+    "s": 51.901,
+    "e": 52.221,
+    "timing": "transcribed"
+   },
+   {
+    "text": "conscience",
+    "s": 52.221,
+    "e": 52.621,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 52.621,
+    "e": 52.921,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 52.921,
+    "e": 53.021,
+    "timing": "transcribed"
+   },
+   {
+    "text": "movie.\u201d",
+    "s": 53.021,
+    "e": 53.281,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Here\u2019s",
+    "s": 54.067,
+    "e": 54.26,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 54.26,
+    "e": 54.38,
+    "timing": "transcribed"
+   },
+   {
+    "text": "catch:",
+    "s": 54.38,
+    "e": 54.68,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Marsden",
+    "s": 55.151,
+    "e": 55.58,
+    "timing": "estimated"
+   },
+   {
+    "text": "hadn\u2019t",
+    "s": 55.58,
+    "e": 55.84,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seen",
+    "s": 55.84,
+    "e": 56.1,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 56.1,
+    "e": 56.26,
+    "timing": "transcribed"
+   },
+   {
+    "text": "finished",
+    "s": 56.26,
+    "e": 56.52,
+    "timing": "transcribed"
+   },
+   {
+    "text": "film",
+    "s": 56.52,
+    "e": 56.78,
+    "timing": "transcribed"
+   },
+   {
+    "text": "when",
+    "s": 56.78,
+    "e": 57.0,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he",
+    "s": 57.0,
+    "e": 57.12,
+    "timing": "transcribed"
+   },
+   {
+    "text": "discussed",
+    "s": 57.12,
+    "e": 57.46,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cyclops\u2019s",
+    "s": 57.46,
+    "e": 58.0,
+    "timing": "transcribed"
+   },
+   {
+    "text": "return.",
+    "s": 58.14,
+    "e": 58.48,
+    "timing": "transcribed"
+   },
+   {
+    "text": "His",
+    "s": 59.1,
+    "e": 59.22,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hope",
+    "s": 59.22,
+    "e": 59.44,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 59.44,
+    "e": 59.62,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 59.62,
+    "e": 59.74,
+    "timing": "transcribed"
+   },
+   {
+    "text": "clue,",
+    "s": 59.74,
+    "e": 60.02,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 60.2,
+    "e": 60.42,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 60.42,
+    "e": 60.52,
+    "timing": "transcribed"
+   },
+   {
+    "text": "verdict.",
+    "s": 60.52,
+    "e": 60.76,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "So",
+    "s": 61.731,
+    "e": 61.907,
+    "timing": "transcribed"
+   },
+   {
+    "text": "here\u2019s",
+    "s": 61.907,
+    "e": 62.267,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 62.267,
+    "e": 62.407,
+    "timing": "transcribed"
+   },
+   {
+    "text": "spoiler-light",
+    "s": 62.407,
+    "e": 62.707,
+    "timing": "transcribed"
+   },
+   {
+    "text": "test:",
+    "s": 63.027,
+    "e": 63.427,
+    "timing": "transcribed"
+   },
+   {
+    "text": "does",
+    "s": 63.927,
+    "e": 64.007,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cyclops",
+    "s": 64.007,
+    "e": 64.587,
+    "timing": "transcribed"
+   },
+   {
+    "text": "make",
+    "s": 64.587,
+    "e": 64.767,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 64.767,
+    "e": 64.927,
+    "timing": "transcribed"
+   },
+   {
+    "text": "call",
+    "s": 64.927,
+    "e": 65.107,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 65.107,
+    "e": 65.307,
+    "timing": "transcribed"
+   },
+   {
+    "text": "changes",
+    "s": 65.307,
+    "e": 65.647,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 65.647,
+    "e": 65.927,
+    "timing": "transcribed"
+   },
+   {
+    "text": "happens,",
+    "s": 65.927,
+    "e": 66.267,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 66.872,
+    "e": 67.007,
+    "timing": "estimated"
+   },
+   {
+    "text": "does",
+    "s": 67.007,
+    "e": 67.227,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Xavier\u2019s",
+    "s": 67.227,
+    "e": 67.827,
+    "timing": "transcribed"
+   },
+   {
+    "text": "argument",
+    "s": 67.827,
+    "e": 68.187,
+    "timing": "transcribed"
+   },
+   {
+    "text": "change",
+    "s": 68.187,
+    "e": 68.587,
+    "timing": "transcribed"
+   },
+   {
+    "text": "someone\u2019s",
+    "s": 68.587,
+    "e": 69.107,
+    "timing": "transcribed"
+   },
+   {
+    "text": "choice?",
+    "s": 69.107,
+    "e": 69.307,
+    "timing": "transcribed"
+   },
+   {
+    "text": "If",
+    "s": 70.021,
+    "e": 70.107,
+    "timing": "estimated"
+   },
+   {
+    "text": "only",
+    "s": 70.107,
+    "e": 70.327,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 70.327,
+    "e": 70.647,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gets",
+    "s": 70.647,
+    "e": 70.867,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 70.867,
+    "e": 71.067,
+    "timing": "transcribed"
+   },
+   {
+    "text": "movie-changing",
+    "s": 71.287,
+    "e": 71.607,
+    "timing": "transcribed"
+   },
+   {
+    "text": "choice,",
+    "s": 71.607,
+    "e": 72.047,
+    "timing": "transcribed"
+   },
+   {
+    "text": "whose",
+    "s": 72.613,
+    "e": 72.747,
+    "timing": "estimated"
+   },
+   {
+    "text": "should",
+    "s": 72.747,
+    "e": 72.967,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 72.967,
+    "e": 73.067,
+    "timing": "transcribed"
+   },
+   {
+    "text": "be?",
+    "s": 73.067,
+    "e": 73.307,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 73.547,
+ "duration": 73.547,
+ "pauses": [
+  [
+   4.423,
+   4.915
+  ],
+  [
+   7.775,
+   8.375
+  ],
+  [
+   11.149,
+   11.466
+  ],
+  [
+   13.043,
+   13.579
+  ],
+  [
+   16.419,
+   17.019
+  ],
+  [
+   21.931,
+   22.415
+  ],
+  [
+   24.463,
+   24.812
+  ],
+  [
+   25.548,
+   25.941
+  ],
+  [
+   27.314,
+   27.859
+  ],
+  [
+   32.534,
+   32.851
+  ],
+  [
+   34.631,
+   35.121
+  ],
+  [
+   38.441,
+   38.789
+  ],
+  [
+   39.943,
+   40.509
+  ],
+  [
+   41.916,
+   42.336
+  ],
+  [
+   45.185,
+   45.785
+  ],
+  [
+   48.625,
+   49.143
+  ],
+  [
+   53.367,
+   54.067
+  ],
+  [
+   54.785,
+   55.151
+  ],
+  [
+   58.624,
+   59.093
+  ],
+  [
+   60.932,
+   61.732
+  ],
+  [
+   63.521,
+   63.909
+  ],
+  [
+   66.441,
+   66.872
+  ],
+  [
+   69.497,
+   70.021
+  ],
+  [
+   72.226,
+   72.613
+  ]
+ ],
+ "matched_words": 198,
+ "total_words": 200,
+ "removed": 0.26,
+ "added": 0.21
+}

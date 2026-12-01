@@ -1,0 +1,954 @@
+{
+  "run_id": "20261126-105317-2164",
+  "started": "2026-11-26T10:53:17",
+  "status": "rejected_script",
+  "region": "US",
+  "requested_topic": "jrue holiday",
+  "requested_archetype": "human_interest",
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 240,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.88,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": false,
+      "value": "The Holidays\u2019 fund supported Black-owned businesses, but the script says its reported later impact\u2014more than $3 million secured by founders\u2014cannot be attributed to the fund from the information given.",
+      "threshold": "plain retell + clear hook + resolved ending",
+      "severity": "block",
+      "detail": "The script never explains what counted toward the $3 million-plus total or whether Joanna Brooks\u2019s campaign was included; it also does not establish that the fund caused founders to secure later money. The ending does not resolve those questions."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    }
+  ],
+  "notes": [
+    "showrunner risk: Jrue Holiday was covered recently, and only one supplied headline supports the funding angle.",
+    "showrunner risk: Do not equate the $5.3 million commitment with money already disbursed or imply it caused the follow-on funding.",
+    "showrunner risk: Do not use generic stock footage in a way that identifies people or businesses as grant recipients.",
+    "script received one bounded quality repair before the final comprehension check"
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "jrue holiday",
+    "archetype": "human_interest",
+    "angle": "The more revealing number in Jrue and Lauren Holiday\u2019s giving story is what founders secured next: follow-on funding shows what happened after the initial support, without proving what caused it.",
+    "audience_value": "Understand the difference between what donors commit and what founders later raise, and why those figures measure different things.",
+    "emotion": "curiosity",
+    "why_now": "A Nov. 24 Yahoo Sports headline reports a $5.3 million commitment and more than $3 million in follow-on funding, while a Nov. 25 Andscape profile puts Holiday\u2019s family motivations back in the news.",
+    "headline_ids": [
+      0,
+      6,
+      9
+    ],
+    "suitability": 4,
+    "risks": [
+      "Jrue Holiday was covered recently, and only one supplied headline supports the funding angle.",
+      "Do not equate the $5.3 million commitment with money already disbursed or imply it caused the follow-on funding.",
+      "Do not use generic stock footage in a way that identifies people or businesses as grant recipients."
+    ],
+    "ticker": "",
+    "skip": true
+  },
+  "headlines": [
+    {
+      "id": 0,
+      "title": "Portland Trail Blazers\u2019 Jrue Holiday is playing for his kids - Andscape",
+      "source": "Andscape",
+      "date": "Wed, 25 Nov 2026 15:11:14 GMT",
+      "topic": "jrue holiday"
+    },
+    {
+      "id": 6,
+      "title": "Trail Blazers' Jrue Holiday: Drains four triples in victory - CBS Sports",
+      "source": "CBS Sports",
+      "date": "Tue, 24 Nov 2026 15:44:52 GMT",
+      "topic": "jrue holiday"
+    },
+    {
+      "id": 9,
+      "title": "Jrue And Lauren Holiday Committed $5.3M To Black-Led Initiatives And Businesses And Founders Have Since Received Over $3M In Follow-On Funding - Yahoo Sports",
+      "source": "Yahoo Sports",
+      "date": "Tue, 24 Nov 2026 16:09:05 GMT",
+      "topic": "jrue holiday"
+    }
+  ],
+  "host": {
+    "name": "Amara Okafor",
+    "role": "People & wonder",
+    "voice_persona": "storyteller",
+    "character": "an empathetic storyteller who listens before drawing a conclusion",
+    "voice_id": "ballad",
+    "channel": "Signal & Story"
+  },
+  "playbook": {
+    "archetype": "human_interest",
+    "version": 1,
+    "slot": "champion"
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: jrue holiday\nAngle: The more revealing number in Jrue and Lauren Holiday\u2019s giving story is what founders secured next: follow-on funding shows what happened after the initial support, without proving what caused it.\nWhy it matters: Understand the difference between what donors commit and what founders later raise, and why those figures measure different things.\nRecent coverage:\n- Portland Trail Blazers\u2019 Jrue Holiday is playing for his kids - Andscape (Andscape)\n- Trail Blazers' Jrue Holiday: Drains four triples in victory - CBS Sports (CBS Sports)\n- Jrue And Lauren Holiday Committed $5.3M To Black-Led Initiatives And Businesses And Founders Have Since Received Over $3M In Follow-On Funding - Yahoo Sports (Yahoo Sports)\n",
+    "answer": "### Story desk\n## Research note: Jrue and Lauren Holiday\u2019s fund \u2014 pledge versus follow-on funding\n\n**What happened.** In July 2020, Jrue and Lauren Holiday established the Jrue and Lauren Holiday Social Impact Fund (JLH Fund). Jrue pledged the remainder of his 2019\u201320 NBA salary\u2014reported as **$5.3 million**\u2014to support Black-owned businesses and Black-led organizations. At launch, the fund focused on Los Angeles, Indianapolis and New Orleans. ([jlhfund.com](https://www.jlhfund.com/))\n\n**Timeline and delivery.**\n- **November 2020:** The fund began distributing its first grants. Andscape reported $1 million distributed among 50 selected organizations and businesses. ([andscape.com](https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/))\n- **May\u2013June 2021:** The fund opened a second application round, adding Milwaukee to the original focus cities. The fund\u2019s June 30 announcement said it would distribute another $1 million in unrestricted grants to 25 Black-led nonprofits and 25 Black-owned businesses. ([andscape.com](https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/))\n- **By May 2025:** The Associated Press reported that the fund had distributed more than $5.3 million in grants and provided more than 400 hours of coaching and support to nearly 200 businesses across the U.S. ([wbur.org](https://www.wbur.org/news/2025/05/08/celtics-jrue-holiday-nba-social-justice-award))\n- **November 24, 2026:** Yahoo Sports, republishing AfroTech reporting, said founders had received **more than $3 million in follow-on funding**, citing the fund\u2019s Instagram. It gave Little Cocoa Bean Co.\u2019s $300,000 in follow-on funding as an example. The same article reported that GANGGANG Culture and BUTTER Fine Art Fair had generated $2 million in lifetime art sales benefiting Black artists and collectors\u2014**a separate outcome, not necessarily funding raised by founders**. ([sports.yahoo.com](https://sports.yahoo.com/articles/jrue-lauren-holiday-committed-5-160905179.html?utm_source=openai))\n\n**How to frame the numbers.** The $5.3 million describes Jrue\u2019s initial salary pledge to establish the fund; the later $3 million-plus figure is reported follow-on funding received by founders after support. They measure different things and should not be presented as equivalent totals. The follow-on figure suggests what happened afterward; **it does not establish that the Holiday grant caused those later funds to be raised**.\n\n**What remains unverified in the coverage reviewed.** The $3 million-plus figure is attributed to the fund\u2019s Instagram, but the article does not provide a public accounting, a time period, a breakdown by recipient, or a definition of \u201cfollow-on funding.\u201d It is therefore unclear whether that total covers only outside grants or investment, or includes other forms of capital. Don\u2019t describe it more specifically without obtaining the fund\u2019s underlying post or data.\n\n**Story focus.** Keep the story on the giving and what followed, rather than Jrue\u2019s current basketball coverage. The cited Andscape and CBS Sports items concern his playing career; they do not substantiate the fund\u2019s follow-on-funding claim.\n\n### Numbers desk\n## Research note \u2014 Jrue & Lauren Holiday\u2019s giving\n\n**Best framing:** The headline comparison is **$5.3 million committed** versus **more than $3 million in later follow-on funding**. They are different measures: one is the Holidays\u2019 initial contribution to launch the fund; the other is money founders raised afterward. The later total is **more than 56.6% of the original commitment in scale**\u2014roughly 57 cents per initial dollar\u2014but **that is not a return-on-investment figure and does not show the fund caused the later funding**.\n\n- **$5.3 million \u2014 original commitment.** AfroTech\u2019s November 24, 2026 report says Jrue committed the remainder of his 2019\u201320 NBA salary to establish the fund with Lauren. Andscape\u2019s June 15, 2021 account also describes the $5.3 million as his remaining salary. **Measures:** the launch contribution, not founders\u2019 subsequent fundraising. Scale: about 53 hypothetical $100,000 awards. ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding))\n- **More than $3 million \u2014 follow-on funding.** AfroTech, November 24, 2026, attributes this cumulative figure to a JLH Fund Instagram post. **Measures:** subsequent funding received by founders; the article does not specify the reporting period, funding types, exact total, or a full recipient-by-recipient breakdown. Treat it as a reported aggregate, not an audited total or proof of causation. ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding))\n- **$300,000 \u2014 one example.** The same AfroTech report says Little Cocoa Bean Co. received this amount in follow-on funding. That\u2019s about one-tenth of the $3 million aggregate\u2019s lower bound. **It does not establish how much came from any particular source.** ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding))\n- **Fund-wide context.** The JLH Fund website, accessed November 26, 2026 (page undated), reports **over $5.3 million in grant funding**, **156 founders**, **15 U.S. cities**, and **over 400 hours of coaching** since 2020. AP reported on May 7, 2025, that the fund had distributed over $5.3 million in grants and delivered over 400 hours of coaching and support to nearly 200 businesses. The founder count and \u201cnearly 200 businesses\u201d are different reported measures; don\u2019t merge them. ([jlhfund.com](https://www.jlhfund.com/playoff-fundraiser))\n- **A useful category distinction:** AfroTech also reports **$2 million in lifetime art sales** benefiting Black artists and collectors through GANGGANG Culture and BUTTER Fine Art Fair. That is **sales**, not follow-on capital raised by founders; keep it out of the $3 million funding total. ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding))\n\n**On-camera caution:** Say founders \u201clater received\u201d or \u201cwent on to receive\u201d follow-on funding\u2014not that Holiday\u2019s grant \u201cgenerated\u201d it. The published figure shows what happened after initial support, but the coverage reviewed does not establish what caused the later funding. ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding))\n\n### People desk\n## Research note \u2014 Jrue and Lauren Holiday\u2019s giving\n\n**Core distinction:** The November 24, 2026 coverage reports two different measures: the Holidays\u2019 **$5.3 million original commitment** to launch the fund, and founders\u2019 **more than $3 million in later \u201cfollow-on funding.\u201d** The report attributes the latter figure to the fund\u2019s Instagram; it does not provide a breakdown or define exactly what qualifies as follow-on funding. Treat it as a reported total\u2014not proof that the original pledge caused those later raises. ([sports.yahoo.com](https://sports.yahoo.com/articles/jrue-lauren-holiday-committed-5-160905179.html?utm_source=openai))\n\n**A documented founder example:** Milwaukee\u2019s Embody Yoga, led by Joanna Brooks, received JLH support and coaching, then raised **more than $79,000 through FundBlackFounders** from 390 backers. The Milwaukee Business Journal reported that the money would finance two new studio spaces. This shows a concrete sequence\u2014grant and coaching, then crowdfunding\u2014but not that the grant alone produced the raise. ([bizjournals.com](https://www.bizjournals.com/milwaukee/inno/stories/news/2022/02/15/jlh-social-impact-fund-crowdfunding.html?utm_source=openai))\n\n**Expert lens:** Paul Brest, a Stanford philanthropy scholar, writes that in complex efforts it is often better to identify \u201ca constellation of factors\u201d affecting an outcome than to isolate one actor\u2019s causal role. That fits this story: the fund, coaching, crowdfunding platform, backers and founder all appear in the sequence. ([ssir.org](https://ssir.org/books/reviews/entry/alnoor_ebrahims_measuring_social_change_outlines_how_to_measure_and_manage_performance))\n\n**Why it matters to viewers:** The follow-on number captures resources founders later secured; the initial pledge captures donor capital. Those are not interchangeable totals. In the Embody Yoga case, ordinary backers were part of the later financing, and the reported use was studio space\u2014not a measured health outcome. **Unknown from the cited coverage:** how the fund calculates the aggregate $3 million, which founders and funding types it includes, and how much later funding would have happened without JLH support. ([bizjournals.com](https://www.bizjournals.com/milwaukee/inno/stories/news/2022/02/15/jlh-social-impact-fund-crowdfunding.html?utm_source=openai))\n\n**Possible narration:** \u201cThe Holidays\u2019 pledge tells us what they put in. The follow-on figure tells us what founders later raised\u2014with other people and organizations involved. It\u2019s evidence of what happened next, not a measure of who caused it.\u201d\n\n### Counter desk\n## Research note \u2014 Jrue and Lauren Holiday\u2019s follow-on funding\n**For a U.S. audience | Reporting checked November 26, 2026**\n\n**Bottom line:** The reported **$3 million-plus in follow-on funding** is a useful *next-stage* number, not proof that the Holidays\u2019 grants caused founders to raise more. It describes what reportedly came after the fund\u2019s support; the public coverage does not show what would have happened without it.\n\n### What the numbers do\u2014and don\u2019t\u2014say\n- The original **$5.3 million** was described as Jrue Holiday\u2019s remaining 2019\u201320 NBA salary committed to launch the fund. The fund\u2019s own site now says it has awarded **more than $5.3 million in grants since 2020**\u2014a later cumulative figure that shouldn\u2019t be collapsed into the original pledge. ([static1.squarespace.com](https://static1.squarespace.com/static/5f0afca841d14a70ef2a3789/t/5fb4097177f1c513a7e679c6/1605634417238/_Jrue%2BHoliday%2BAward%2BPress%2BRelease.pdf?utm_source=openai))\n- The **$3 million-plus** follow-on figure is attributed to the fund\u2019s Instagram, not an independent audit in the coverage. The articles don\u2019t specify a roster of recipients, measurement period, calculation method, or what counts as \u201cfunding.\u201d ([sports.yahoo.com](https://sports.yahoo.com/articles/jrue-lauren-holiday-committed-5-160905179.html?utm_source=openai))\n- The fund\u2019s examples mix unlike outcomes: Little Cocoa Bean reportedly received $300,000 in follow-on funding; GANGGANG and BUTTER are credited with $2 million in lifetime art sales; other examples include partnerships, awards, and organizational growth. **Sales and partnerships aren\u2019t the same thing as outside funding.** The public materials don\u2019t clarify whether these examples are all included in the $3 million total. ([sports.yahoo.com](https://sports.yahoo.com/articles/jrue-lauren-holiday-committed-5-160905179.html?utm_source=openai))\n\n### Counterweight and uncertainty\n- A 2026 Candid\u2013ABFE analysis found that increased philanthropic support for Black-led nonprofits after 2020 was uneven and often short-lived: most of the temporary increase went to larger organizations, while small Black-led nonprofits saw little or no funding change. That\u2019s important context, **not a direct test of the Holiday fund**: the analysis concerns nonprofits broadly, not this fund\u2019s full mix of business and nonprofit recipients. ([candid.org](https://candid.org/press/new-report-details-lack-of-support-for-black-led-nonprofits/?utm_source=openai))\n- No independent evaluation located here establishes that the fund caused the follow-on money, or separates the effect of grants from founders\u2019 prior traction, other funders, sales, or later partnerships. **The causal contribution remains unknown.**\n\n### The less-obvious link\nThe story may be about more than money: the fund describes grantees gaining access to institutions, networks, and other supporters. That\u2019s a plausible route from an initial grant to later opportunity\u2014but the examples are suggestive, not proof of a repeatable mechanism. The fund\u2019s own framing says the work happened with a wider team. ([sports.yahoo.com](https://sports.yahoo.com/articles/jrue-lauren-holiday-committed-5-160905179.html?utm_source=openai))\n\n**Documentary framing:** *\u201cThe first number is what the Holidays put in. The next is what founders reportedly secured afterward. That shows what followed\u2014not what caused it.\u201d*",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "## Research note: Jrue and Lauren Holiday\u2019s fund \u2014 pledge versus follow-on funding\n\n**What happened.** In July 2020, Jrue and Lauren Holiday established the Jrue and Lauren Holiday Social Impact Fund (JLH Fund). Jrue pledged the remainder of his 2019\u201320 NBA salary\u2014reported as **$5.3 million**\u2014to support Black-owned businesses and Black-led organizations. At launch, the fund focused on Los Angeles, Indianapolis and New Orleans. ([jlhfund.com](https://www.jlhfund.com/))\n\n**Timeline and delivery.**\n- **November 2020:** The fund began distributing its first grants. Andscape reported $1 million distributed among 50 selected organizations and businesses. ([andscape.com](https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/))\n- **May\u2013June 2021:** The fund opened a second application round, adding Milwaukee to the original focus cities. The fund\u2019s June 30 announcement said it would distribute another $1 million in unrestricted grants to 25 Black-led nonprofits and 25 Black-owned businesses. ([andscape.com](https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/))\n- **By May 2025:** The Associated Press reported that the fund had distributed more than $5.3 million in grants and provided more than 400 hours of coaching and support to nearly 200 businesses across the U.S. ([wbur.org](https://www.wbur.org/news/2025/05/08/celtics-jrue-holiday-nba-social-justice-award))\n- **November 24, 2026:** Yahoo Sports, republishing AfroTech reporting, said founders had received **more than $3 million in follow-on funding**, citing the fund\u2019s Instagram. It gave Little Cocoa Bean Co.\u2019s $300,000 in follow-on funding as an example. The same article reported that GANGGANG Culture and BUTTER Fine Art Fair had generated $2 million in lifetime art sales benefiting Black artists and collectors\u2014**a separate outcome, not necessarily funding raised by founders**. ([sports.yahoo.com](https://sports.yahoo.com/articles/jrue-lauren-holiday-committed-5-160905179.html?utm_source=openai))\n\n**How to frame the numbers.** The $5.3 million describes Jrue\u2019s initial salary pledge to establish the fund; the later $3 million-plus figure is reported follow-on funding received by founders after support. They measure different things and should not be presented as equivalent totals. The follow-on figure suggests what happened afterward; **it does not establish that the Holiday grant caused those later funds to be raised**.\n\n**What remains unverified in the coverage reviewed.** The $3 million-plus figure is attributed to the fund\u2019s Instagram, but the article does not provide a public accounting, a time period, a breakdown by recipient, or a definition of \u201cfollow-on funding.\u201d It is therefore unclear whether that total covers only outside grants or investment, or includes other forms of capital. Don\u2019t describe it more specifically without obtaining the fund\u2019s underlying post or data.\n\n**Story focus.** Keep the story on the giving and what followed, rather than Jrue\u2019s current basketball coverage. The cited Andscape and CBS Sports items concern his playing career; they do not substantiate the fund\u2019s follow-on-funding claim.",
+        "sources": [
+          {
+            "title": "Jrue & Lauren Holiday",
+            "url": "https://www.jlhfund.com/"
+          },
+          {
+            "title": "How funds from Jrue and Lauren Holiday are impacting recipients - Andscape",
+            "url": "https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/"
+          },
+          {
+            "title": "Celtics' Jrue Holiday wins NBA's social justice award, a week after winning sportsmanship award | WBUR News",
+            "url": "https://www.wbur.org/news/2025/05/08/celtics-jrue-holiday-nba-social-justice-award"
+          },
+          {
+            "title": "Jrue And Lauren Holiday Committed $5.3M To Black-Led Initiatives And Businesses And Founders Have Since Received Over $3M In Follow-On Funding - Yahoo Sports",
+            "url": "https://sports.yahoo.com/articles/jrue-lauren-holiday-committed-5-160905179.html"
+          }
+        ]
+      },
+      {
+        "desk": "numbers",
+        "answer": "## Research note \u2014 Jrue & Lauren Holiday\u2019s giving\n\n**Best framing:** The headline comparison is **$5.3 million committed** versus **more than $3 million in later follow-on funding**. They are different measures: one is the Holidays\u2019 initial contribution to launch the fund; the other is money founders raised afterward. The later total is **more than 56.6% of the original commitment in scale**\u2014roughly 57 cents per initial dollar\u2014but **that is not a return-on-investment figure and does not show the fund caused the later funding**.\n\n- **$5.3 million \u2014 original commitment.** AfroTech\u2019s November 24, 2026 report says Jrue committed the remainder of his 2019\u201320 NBA salary to establish the fund with Lauren. Andscape\u2019s June 15, 2021 account also describes the $5.3 million as his remaining salary. **Measures:** the launch contribution, not founders\u2019 subsequent fundraising. Scale: about 53 hypothetical $100,000 awards. ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding))\n- **More than $3 million \u2014 follow-on funding.** AfroTech, November 24, 2026, attributes this cumulative figure to a JLH Fund Instagram post. **Measures:** subsequent funding received by founders; the article does not specify the reporting period, funding types, exact total, or a full recipient-by-recipient breakdown. Treat it as a reported aggregate, not an audited total or proof of causation. ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding))\n- **$300,000 \u2014 one example.** The same AfroTech report says Little Cocoa Bean Co. received this amount in follow-on funding. That\u2019s about one-tenth of the $3 million aggregate\u2019s lower bound. **It does not establish how much came from any particular source.** ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding))\n- **Fund-wide context.** The JLH Fund website, accessed November 26, 2026 (page undated), reports **over $5.3 million in grant funding**, **156 founders**, **15 U.S. cities**, and **over 400 hours of coaching** since 2020. AP reported on May 7, 2025, that the fund had distributed over $5.3 million in grants and delivered over 400 hours of coaching and support to nearly 200 businesses. The founder count and \u201cnearly 200 businesses\u201d are different reported measures; don\u2019t merge them. ([jlhfund.com](https://www.jlhfund.com/playoff-fundraiser))\n- **A useful category distinction:** AfroTech also reports **$2 million in lifetime art sales** benefiting Black artists and collectors through GANGGANG Culture and BUTTER Fine Art Fair. That is **sales**, not follow-on capital raised by founders; keep it out of the $3 million funding total. ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding))\n\n**On-camera caution:** Say founders \u201clater received\u201d or \u201cwent on to receive\u201d follow-on funding\u2014not that Holiday\u2019s grant \u201cgenerated\u201d it. The published figure shows what happened after initial support, but the coverage reviewed does not establish what caused the later funding. ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding))",
+        "sources": [
+          {
+            "title": "Jrue And Lauren Holiday Committed $5.3M To Black-Led Initiatives And Businesses And Founders Have Since Received Over $3M In Follow-On Funding - AfroTech | AfroTech",
+            "url": "https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding"
+          },
+          {
+            "title": "Be an Impact Player \u2014 Jrue & Lauren Holiday",
+            "url": "https://www.jlhfund.com/playoff-fundraiser"
+          }
+        ]
+      },
+      {
+        "desk": "people",
+        "answer": "## Research note \u2014 Jrue and Lauren Holiday\u2019s giving\n\n**Core distinction:** The November 24, 2026 coverage reports two different measures: the Holidays\u2019 **$5.3 million original commitment** to launch the fund, and founders\u2019 **more than $3 million in later \u201cfollow-on funding.\u201d** The report attributes the latter figure to the fund\u2019s Instagram; it does not provide a breakdown or define exactly what qualifies as follow-on funding. Treat it as a reported total\u2014not proof that the original pledge caused those later raises. ([sports.yahoo.com](https://sports.yahoo.com/articles/jrue-lauren-holiday-committed-5-160905179.html?utm_source=openai))\n\n**A documented founder example:** Milwaukee\u2019s Embody Yoga, led by Joanna Brooks, received JLH support and coaching, then raised **more than $79,000 through FundBlackFounders** from 390 backers. The Milwaukee Business Journal reported that the money would finance two new studio spaces. This shows a concrete sequence\u2014grant and coaching, then crowdfunding\u2014but not that the grant alone produced the raise. ([bizjournals.com](https://www.bizjournals.com/milwaukee/inno/stories/news/2022/02/15/jlh-social-impact-fund-crowdfunding.html?utm_source=openai))\n\n**Expert lens:** Paul Brest, a Stanford philanthropy scholar, writes that in complex efforts it is often better to identify \u201ca constellation of factors\u201d affecting an outcome than to isolate one actor\u2019s causal role. That fits this story: the fund, coaching, crowdfunding platform, backers and founder all appear in the sequence. ([ssir.org](https://ssir.org/books/reviews/entry/alnoor_ebrahims_measuring_social_change_outlines_how_to_measure_and_manage_performance))\n\n**Why it matters to viewers:** The follow-on number captures resources founders later secured; the initial pledge captures donor capital. Those are not interchangeable totals. In the Embody Yoga case, ordinary backers were part of the later financing, and the reported use was studio space\u2014not a measured health outcome. **Unknown from the cited coverage:** how the fund calculates the aggregate $3 million, which founders and funding types it includes, and how much later funding would have happened without JLH support. ([bizjournals.com](https://www.bizjournals.com/milwaukee/inno/stories/news/2022/02/15/jlh-social-impact-fund-crowdfunding.html?utm_source=openai))\n\n**Possible narration:** \u201cThe Holidays\u2019 pledge tells us what they put in. The follow-on figure tells us what founders later raised\u2014with other people and organizations involved. It\u2019s evidence of what happened next, not a measure of who caused it.\u201d",
+        "sources": [
+          {
+            "title": "Jrue And Lauren Holiday Committed $5.3M To Black-Led Initiatives And Businesses And Founders Have Since Received Over $3M In Follow-On Funding - Yahoo Sports",
+            "url": "https://sports.yahoo.com/articles/jrue-lauren-holiday-committed-5-160905179.html"
+          },
+          {
+            "title": "Jrue and Lauren Holiday team up with Black crowdfunding site to finance local businesses - Milwaukee Business Journal",
+            "url": "https://www.bizjournals.com/milwaukee/inno/stories/news/2022/02/15/jlh-social-impact-fund-crowdfunding.html"
+          },
+          {
+            "title": "Alnoor Ebrahim\u2019s 'Measuring Social Change' Outlines How to Measure and Manage Performance",
+            "url": "https://ssir.org/books/reviews/entry/alnoor_ebrahims_measuring_social_change_outlines_how_to_measure_and_manage_performance"
+          }
+        ]
+      },
+      {
+        "desk": "counter",
+        "answer": "## Research note \u2014 Jrue and Lauren Holiday\u2019s follow-on funding\n**For a U.S. audience | Reporting checked November 26, 2026**\n\n**Bottom line:** The reported **$3 million-plus in follow-on funding** is a useful *next-stage* number, not proof that the Holidays\u2019 grants caused founders to raise more. It describes what reportedly came after the fund\u2019s support; the public coverage does not show what would have happened without it.\n\n### What the numbers do\u2014and don\u2019t\u2014say\n- The original **$5.3 million** was described as Jrue Holiday\u2019s remaining 2019\u201320 NBA salary committed to launch the fund. The fund\u2019s own site now says it has awarded **more than $5.3 million in grants since 2020**\u2014a later cumulative figure that shouldn\u2019t be collapsed into the original pledge. ([static1.squarespace.com](https://static1.squarespace.com/static/5f0afca841d14a70ef2a3789/t/5fb4097177f1c513a7e679c6/1605634417238/_Jrue%2BHoliday%2BAward%2BPress%2BRelease.pdf?utm_source=openai))\n- The **$3 million-plus** follow-on figure is attributed to the fund\u2019s Instagram, not an independent audit in the coverage. The articles don\u2019t specify a roster of recipients, measurement period, calculation method, or what counts as \u201cfunding.\u201d ([sports.yahoo.com](https://sports.yahoo.com/articles/jrue-lauren-holiday-committed-5-160905179.html?utm_source=openai))\n- The fund\u2019s examples mix unlike outcomes: Little Cocoa Bean reportedly received $300,000 in follow-on funding; GANGGANG and BUTTER are credited with $2 million in lifetime art sales; other examples include partnerships, awards, and organizational growth. **Sales and partnerships aren\u2019t the same thing as outside funding.** The public materials don\u2019t clarify whether these examples are all included in the $3 million total. ([sports.yahoo.com](https://sports.yahoo.com/articles/jrue-lauren-holiday-committed-5-160905179.html?utm_source=openai))\n\n### Counterweight and uncertainty\n- A 2026 Candid\u2013ABFE analysis found that increased philanthropic support for Black-led nonprofits after 2020 was uneven and often short-lived: most of the temporary increase went to larger organizations, while small Black-led nonprofits saw little or no funding change. That\u2019s important context, **not a direct test of the Holiday fund**: the analysis concerns nonprofits broadly, not this fund\u2019s full mix of business and nonprofit recipients. ([candid.org](https://candid.org/press/new-report-details-lack-of-support-for-black-led-nonprofits/?utm_source=openai))\n- No independent evaluation located here establishes that the fund caused the follow-on money, or separates the effect of grants from founders\u2019 prior traction, other funders, sales, or later partnerships. **The causal contribution remains unknown.**\n\n### The less-obvious link\nThe story may be about more than money: the fund describes grantees gaining access to institutions, networks, and other supporters. That\u2019s a plausible route from an initial grant to later opportunity\u2014but the examples are suggestive, not proof of a repeatable mechanism. The fund\u2019s own framing says the work happened with a wider team. ([sports.yahoo.com](https://sports.yahoo.com/articles/jrue-lauren-holiday-committed-5-160905179.html?utm_source=openai))\n\n**Documentary framing:** *\u201cThe first number is what the Holidays put in. The next is what founders reportedly secured afterward. That shows what followed\u2014not what caused it.\u201d*",
+        "sources": [
+          {
+            "title": "# NBA All-Star Jrue Holiday Announces First Round of Social Justice Fund Grant Awardees",
+            "url": "https://static1.squarespace.com/static/5f0afca841d14a70ef2a3789/t/5fb4097177f1c513a7e679c6/1605634417238/_Jrue%2BHoliday%2BAward%2BPress%2BRelease.pdf"
+          },
+          {
+            "title": "Jrue And Lauren Holiday Committed $5.3M To Black-Led Initiatives And Businesses And Founders Have Since Received Over $3M In Follow-On Funding - Yahoo Sports",
+            "url": "https://sports.yahoo.com/articles/jrue-lauren-holiday-committed-5-160905179.html"
+          },
+          {
+            "title": "New report details lack of support for Black-led nonprofits following 2020 racial justice movement | Candid",
+            "url": "https://candid.org/press/new-report-details-lack-of-support-for-black-led-nonprofits/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Jrue & Lauren Holiday",
+        "url": "https://www.jlhfund.com/"
+      },
+      {
+        "title": "How funds from Jrue and Lauren Holiday are impacting recipients - Andscape",
+        "url": "https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/"
+      },
+      {
+        "title": "Celtics' Jrue Holiday wins NBA's social justice award, a week after winning sportsmanship award | WBUR News",
+        "url": "https://www.wbur.org/news/2025/05/08/celtics-jrue-holiday-nba-social-justice-award"
+      },
+      {
+        "title": "Jrue And Lauren Holiday Committed $5.3M To Black-Led Initiatives And Businesses And Founders Have Since Received Over $3M In Follow-On Funding - Yahoo Sports",
+        "url": "https://sports.yahoo.com/articles/jrue-lauren-holiday-committed-5-160905179.html"
+      },
+      {
+        "title": "Jrue And Lauren Holiday Committed $5.3M To Black-Led Initiatives And Businesses And Founders Have Since Received Over $3M In Follow-On Funding - AfroTech | AfroTech",
+        "url": "https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding"
+      },
+      {
+        "title": "Be an Impact Player \u2014 Jrue & Lauren Holiday",
+        "url": "https://www.jlhfund.com/playoff-fundraiser"
+      },
+      {
+        "title": "Jrue and Lauren Holiday team up with Black crowdfunding site to finance local businesses - Milwaukee Business Journal",
+        "url": "https://www.bizjournals.com/milwaukee/inno/stories/news/2022/02/15/jlh-social-impact-fund-crowdfunding.html"
+      },
+      {
+        "title": "Alnoor Ebrahim\u2019s 'Measuring Social Change' Outlines How to Measure and Manage Performance",
+        "url": "https://ssir.org/books/reviews/entry/alnoor_ebrahims_measuring_social_change_outlines_how_to_measure_and_manage_performance"
+      },
+      {
+        "title": "# NBA All-Star Jrue Holiday Announces First Round of Social Justice Fund Grant Awardees",
+        "url": "https://static1.squarespace.com/static/5f0afca841d14a70ef2a3789/t/5fb4097177f1c513a7e679c6/1605634417238/_Jrue%2BHoliday%2BAward%2BPress%2BRelease.pdf"
+      },
+      {
+        "title": "New report details lack of support for Black-led nonprofits following 2020 racial justice movement | Candid",
+        "url": "https://candid.org/press/new-report-details-lack-of-support-for-black-led-nonprofits/"
+      }
+    ],
+    "searches": [
+      "Jrue Lauren Holiday committed $5.3M follow-on funding $3M founders primary source",
+      "site:holidayfamilyfoundation.org $5.3 million follow-on funding Holiday initiative",
+      "Jrue Lauren Holiday Social Justice Fund $5.3 million founders follow-on funding report",
+      "Andscape Jrue Holiday playing for his kids article date",
+      "site:instagram.com/jlhsocialimpactfund \"follow-on\" \"$3 million\"",
+      "\"Almost none of it happened alone\" Holiday fund follow-on funding",
+      "JLH Social Impact Fund $3 million follow-on funding Instagram founders November 2026",
+      "Jrue Lauren Holiday Fund official 2020 $5.3 million first grants timeline 2021 50 organizations",
+      "\"founders have received more than $3 million\" Holiday fund",
+      "\"$300,000 in follow-on funding\" \"Holiday\" fund Little Cocoa Bean",
+      "site:jlhfund.com \"follow-on\" funding",
+      "Jrue Lauren Holiday fund follow-on funding \"GANGGANG\" $2 million",
+      "Jrue Lauren Holiday committed $5.3M Black-led initiatives founders over $3M follow-on funding source date",
+      "site:holidayshoopsfund.com follow-on funding $3 million founders Jrue Lauren Holiday",
+      "Jrue Holiday playing for his kids Andscape Portland Trail Blazers date",
+      "Jrue Holiday drains four triples in victory CBS Sports date",
+      "\"Little Cocoa Bean Co.\" \"$300,000\" \"follow-on\" JLH",
+      "\"Almost none of it happened alone\" JLH follow-on funding $3 million",
+      "\"founders have received more than $3 million\" \"JLH\"",
+      "\"follow-on funding\" \"Jrue\" \"Lauren Holiday\"",
+      "Jrue Lauren Holiday committed $5.3M follow-on funding founders over $3M",
+      "site:holidayimpactfund.com follow-on funding founders Jrue Lauren Holiday $3 million",
+      "Jrue Lauren Holiday Social Change Fund investment founders follow-on funding case quote",
+      "Jrue Holiday Impact Fund founder follow-on funding case study",
+      "\"over $3 million\" \"JLH\" follow-on funding founders",
+      "\"Little Cocoa Bean\" \"$300,000\" Jrue Holiday follow-on funding",
+      "\"Embody Yoga\" \"79,000\" Jrue Holiday fund",
+      "expert quote philanthropy grant funding follow-on capital doesn't prove causation small business grants funding measurement",
+      "philanthropy measurement attribution \"contribution\" named expert quote grant outcomes",
+      "site:cep.org impact measurement attribution expert quote philanthropy named",
+      "site:urban.org nonprofit funding impact measurement attribution grants quote expert",
+      "AP Black nonprofits funding increases 2020 2022 T'Pring Westbrook quote 2026",
+      "Jrue Lauren Holiday 5.3 million over 3 million follow-on funding founders",
+      "\"follow-on funding\" \"Jrue\" \"Lauren Holiday\"",
+      "Jrue and Lauren Holiday Social Justice Fund follow on funding 3 million report",
+      "site:holidaysocialjustice.com impact report follow-on funding",
+      "site:afrotech.com Jrue Lauren Holiday follow-on funding 3 million",
+      "JLH Fund \"follow-on\" $3 million Instagram founders",
+      "philanthropy follow-on funding attribution cannot prove causation grant recipients evaluation capital additionality research",
+      "Candid Black-led nonprofits follow-on funding 2020 funding shortfall report",
+      "site:afrotech.com \"Those founders have raised more than $3 million\"",
+      "\"Little Cocoa Bean\" \"$300,000\" follow-on Jrue Holiday",
+      "\"JLH\" \"$3 million\" \"follow-on\" Jrue founders November 2026",
+      "site:jlhfund.com \"follow-on funding\""
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "Jrue and Lauren Holiday established the Jrue and Lauren Holiday Social Impact Fund in July 2020.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Jrue and Lauren Holiday Social Impact Fund",
+          "url": "https://www.jlhfund.com/",
+          "date": "July 2020",
+          "confidence": "confirmed",
+          "id": "F1"
+        },
+        {
+          "claim": "Jrue Holiday pledged a reported $5.3 million, the remainder of his 2019\u201320 NBA salary, to launch the fund.",
+          "figure": "$5.3 million",
+          "comparison": "",
+          "kind": "number",
+          "source": "AfroTech",
+          "url": "https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding",
+          "date": "November 24, 2026",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "The fund was established to support Black-owned businesses and Black-led organizations.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Jrue and Lauren Holiday Social Impact Fund",
+          "url": "https://www.jlhfund.com/",
+          "date": "July 2020",
+          "confidence": "confirmed",
+          "id": "F3"
+        },
+        {
+          "claim": "The fund distributed $1 million in its first round of grants in November 2020, Andscape reported.",
+          "figure": "$1 million",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Andscape",
+          "url": "https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/",
+          "date": "June 15, 2021",
+          "confidence": "reported",
+          "id": "F4"
+        },
+        {
+          "claim": "By May 2025, the fund had distributed more than $5.3 million in grants, the Associated Press reported.",
+          "figure": "more than $5.3 million",
+          "comparison": "",
+          "kind": "number",
+          "source": "Associated Press via WBUR",
+          "url": "https://www.wbur.org/news/2025/05/08/celtics-jrue-holiday-nba-social-justice-award",
+          "date": "May 2025",
+          "confidence": "reported",
+          "id": "F5"
+        },
+        {
+          "claim": "Founders later received more than $3 million in follow-on funding, AfroTech reported, citing the fund\u2019s Instagram account.",
+          "figure": "more than $3 million",
+          "comparison": "",
+          "kind": "number",
+          "source": "AfroTech via Yahoo Sports",
+          "url": "https://sports.yahoo.com/articles/jrue-lauren-holiday-committed-5-160905179.html",
+          "date": "November 24, 2026",
+          "confidence": "reported",
+          "id": "F6"
+        },
+        {
+          "claim": "AfroTech\u2019s report did not define what counted as follow-on funding in the aggregate.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "AfroTech via Yahoo Sports",
+          "url": "https://sports.yahoo.com/articles/jrue-lauren-holiday-committed-5-160905179.html",
+          "date": "November 24, 2026",
+          "confidence": "reported",
+          "id": "F7"
+        },
+        {
+          "claim": "Little Cocoa Bean Co. received $300,000 in follow-on funding, AfroTech reported.",
+          "figure": "$300,000",
+          "comparison": "",
+          "kind": "human",
+          "source": "AfroTech",
+          "url": "https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding",
+          "date": "November 24, 2026",
+          "confidence": "reported",
+          "id": "F8"
+        },
+        {
+          "claim": "Joanna Brooks\u2019s Milwaukee business, Embody Yoga, raised more than $79,000 through crowdfunding after receiving support from the Holiday fund.",
+          "figure": "more than $79,000",
+          "comparison": "",
+          "kind": "human",
+          "source": "Milwaukee Business Journal",
+          "url": "https://www.bizjournals.com/milwaukee/inno/stories/news/2022/02/15/jlh-social-impact-fund-crowdfunding.html",
+          "date": "February 15, 2022",
+          "confidence": "reported",
+          "id": "F9"
+        },
+        {
+          "claim": "Embody Yoga\u2019s crowdfunding campaign drew 390 backers.",
+          "figure": "390 backers",
+          "comparison": "",
+          "kind": "number",
+          "source": "Milwaukee Business Journal",
+          "url": "https://www.bizjournals.com/milwaukee/inno/stories/news/2022/02/15/jlh-social-impact-fund-crowdfunding.html",
+          "date": "February 15, 2022",
+          "confidence": "reported",
+          "id": "F10"
+        },
+        {
+          "claim": "Embody Yoga planned to use the crowdfunded money to finance two new studio spaces.",
+          "figure": "two new studio spaces",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "Milwaukee Business Journal",
+          "url": "https://www.bizjournals.com/milwaukee/inno/stories/news/2022/02/15/jlh-social-impact-fund-crowdfunding.html",
+          "date": "February 15, 2022",
+          "confidence": "reported",
+          "id": "F11"
+        }
+      ],
+      "surprise": "The $5.3 million launch pledge and the more than $5.3 million in grants reported by May 2025 are nearly identical figures, but one measures a commitment and the other measures money distributed.",
+      "human_stake": "For Milwaukee yoga studio owner Joanna Brooks, 390 backers helped raise more than $79,000 that her business planned to use to finance two new studio spaces.",
+      "viewer_relevance": "The November 24 headline puts a donor pledge next to money founders later secured. Reading those figures separately tells you what was promised and what happened afterward, without mistaking the later funding for a return on the pledge.",
+      "open_questions": [
+        "Which founders and what reporting period does the more-than-$3-million total cover?",
+        "What kinds of funding count toward the total, and how did the fund calculate it?",
+        "Is Embody Yoga\u2019s crowdfunding included in the reported aggregate?",
+        "How much of the later funding would founders have secured without the fund\u2019s grants or coaching?"
+      ],
+      "visual_world": [
+        "Exterior of an unbranded Milwaukee commercial storefront, labeled as illustrative footage",
+        "Yoga mats being unrolled on an empty studio floor",
+        "Stacks of yoga blocks and folded blankets on studio shelves",
+        "Hands measuring an empty commercial room with a tape measure",
+        "Hands reviewing a blank commercial lease at a desk",
+        "Hands filling out an unbranded grant application",
+        "A laptop showing a generic crowdfunding contribution form",
+        "Hands sorting receipts beside a calculator and a studio budget"
+      ]
+    }
+  },
+  "treatment": {
+    "logline": "A Nov. 24 report puts more than $3 million in later funding next to Jrue Holiday\u2019s launch pledge, but a Milwaukee yoga studio owner\u2019s crowdfunding campaign shows what the larger tally can tell us about founders\u2019 next steps\u2014and what it can\u2019t.",
+    "central_question": "What does the more than $3 million founders reportedly secured after receiving support from the Holiday fund actually tell us?",
+    "surprise": "Jrue Holiday\u2019s reported $5.3 million launch pledge and the more than $5.3 million the fund reportedly distributed by May 2025 look almost identical, but one is a commitment and the other is money paid out.",
+    "viewer_stakes": "When you\u2019re deciding where to give or what impact claim to share, separating pledges, payouts, and later funding helps you see who did what without assigning credit the evidence can\u2019t support.",
+    "subscribe_promise": "Signal & Story traces each number back to its source and finds the people and decisions a headline can\u2019t fit.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "Holiday fund recipients reportedly secured more than $3 million afterward.",
+        "fact_ids": [
+          "F6"
+        ],
+        "seconds": 4.0,
+        "visual": "Vertical stat card: \u201cMore than $3M secured later,\u201d with \u201cHoliday fund recipients\u201d above and \u201cAfroTech, citing the fund\u201d below."
+      },
+      {
+        "purpose": "setup",
+        "point": "Jrue and Lauren Holiday started their fund in July 2020 to support Black-owned businesses and Black-led organizations.",
+        "fact_ids": [
+          "F1",
+          "F3"
+        ],
+        "seconds": 8.0,
+        "visual": "A crop of the fund\u2019s homepage with a July 2020 date card and its mission highlighted."
+      },
+      {
+        "purpose": "stakes",
+        "point": "For anyone weighing a donation, what was promised and what founders later secured answer different questions.",
+        "fact_ids": [
+          "F2",
+          "F6"
+        ],
+        "seconds": 7.0,
+        "visual": "Hands underline \u201ccommitted\u201d and \u201chave since received\u201d on a printout of the Yahoo Sports headline."
+      },
+      {
+        "purpose": "evidence",
+        "point": "The reported $5.3 million at launch was Jrue\u2019s pledge of the remainder of his 2019\u201320 NBA salary.",
+        "fact_ids": [
+          "F2"
+        ],
+        "seconds": 8.0,
+        "visual": "Stat card: \u201c$5.3M pledged at launch,\u201d with AfroTech attribution."
+      },
+      {
+        "purpose": "turn",
+        "point": "The AP reported a nearly identical figure by May 2025, but that one counted grants actually paid out: more than $5.3 million.",
+        "fact_ids": [
+          "F2",
+          "F5"
+        ],
+        "seconds": 10.0,
+        "visual": "Stack two stat cards without arrows: \u201cLaunch pledge: $5.3M\u201d and \u201cGrants paid out by May 2025: more than $5.3M,\u201d each with its own source."
+      },
+      {
+        "purpose": "rehook",
+        "point": "For a closer look at what came next, Milwaukee\u2019s Embody Yoga raised more than $79,000 through crowdfunding after receiving Holiday fund support.",
+        "fact_ids": [
+          "F9"
+        ],
+        "seconds": 10.0,
+        "visual": "Milwaukee Business Journal headline card followed by the Embody Yoga name and amount in type; no stand-in footage of the business."
+      },
+      {
+        "purpose": "escalation",
+        "point": "The money from 390 backers was meant to help Joanna Brooks finance two new studio spaces.",
+        "fact_ids": [
+          "F9",
+          "F10",
+          "F11"
+        ],
+        "seconds": 7.0,
+        "visual": "A stat card reading \u201c390 backers\u201d beside two simple floor-plan outlines labeled \u201cPlanned studio spaces,\u201d not shown as completed."
+      },
+      {
+        "purpose": "payoff",
+        "point": "The $3 million-plus tally reports funding founders secured later, but the report doesn\u2019t define what counted, establish whether Brooks\u2019s campaign was included, or show that the grants caused the later funding.",
+        "fact_ids": [
+          "F6",
+          "F7",
+          "F9"
+        ],
+        "seconds": 14.0,
+        "visual": "Keep the Embody Yoga card separate from the aggregate card and add \u201cWhat counted? Not defined in the report\u201d; do not animate one figure into the other."
+      },
+      {
+        "purpose": "takeaway",
+        "point": "When you read a giving headline, label each figure before you compare it: pledged, paid out, or secured later.",
+        "fact_ids": [
+          "F2",
+          "F5",
+          "F6"
+        ],
+        "seconds": 8.0,
+        "visual": "Three text labels appear side by side with their corresponding figures and no arrows between them."
+      },
+      {
+        "purpose": "question",
+        "point": "If you were deciding whether to donate, what would you want to know about the $3 million-plus total first?",
+        "fact_ids": [
+          "F6",
+          "F7"
+        ],
+        "seconds": 8.0,
+        "visual": "Return to the opening stat card and leave the question visible beneath the figure."
+      }
+    ],
+    "runtime_reason": "The 84-second cut gives viewers time to distinguish the three figures, see what later funding meant for one founder\u2019s plans, and understand what the aggregate leaves unanswered.",
+    "runtime_s": 84,
+    "notes": []
+  },
+  "target_duration_s": 84,
+  "cold_viewer": {
+    "understood": true,
+    "retell": "The Holidays\u2019 fund supported Black-owned businesses, but the script says its reported later impact\u2014more than $3 million secured by founders\u2014cannot be attributed to the fund from the information given.",
+    "opening_promise": "The opening introduces more than $3 million reportedly secured later by founders supported by the fund and signals that the script will explain why that figure needs context.",
+    "ending_payoff": "The ending clarifies that the total describes what founders reportedly secured, not what the fund caused, and asks what information a donor should seek next.",
+    "confusion": "The script never explains what counted toward the $3 million-plus total or whether Joanna Brooks\u2019s campaign was included; it also does not establish that the fund caused founders to secure later money. The ending does not resolve those questions.",
+    "learned": "Jrue Holiday reportedly pledged $5.3 million of his 2019\u201320 salary, and by May 2025 the AP reported more than $5.3 million in grants paid out. Brooks\u2019s business later raised over $79,000 from 390 backers for two studios, though the script does not link that campaign causally to the fund.",
+    "worth_following": true,
+    "why": "The script gives concrete, sourced figures and distinguishes money pledged, paid out, and secured later, while candidly identifying what the available reporting cannot establish."
+  },
+  "script": {
+    "title": "What the Holidays\u2019 $3 Million Figure Really Means",
+    "description": "A closer look at the Holidays\u2019 fund, one Milwaukee founder\u2019s next step and what the larger funding total can tell us. Sources: AfroTech via Yahoo Sports, Associated Press via WBUR, Milwaukee Business Journal and the Jrue and Lauren Holiday Social Impact Fund. #JrueHoliday #Giving #BlackBusiness #SignalAndStory",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "More than three million dollars later reached founders supported by Jrue and Lauren Holiday\u2019s fund, AfroTech reports. But later doesn\u2019t tell us why.",
+        "text": "OVER $3M RAISED LATER",
+        "kicker": "Holiday fund recipients",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "AfroTech, citing the fund",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "calculator on desk",
+          "hands reviewing paperwork"
+        ],
+        "emphasis": [
+          "later doesn\u2019t tell us why"
+        ],
+        "fact_ids": [
+          "F6"
+        ]
+      },
+      {
+        "kind": "title",
+        "vo": "The Holidays started their fund in July twenty twenty, to support Black-owned businesses and Black-led organizations.",
+        "text": "The Holidays\u2019 fund, and what followed",
+        "kicker": "A closer look",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Jrue and Lauren Holiday Social Impact Fund",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "small business owner paperwork",
+          "community organization meeting"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "If you\u2019re deciding where to give, it helps to separate what was promised from what founders secured later. Those figures answer different questions.",
+        "text": "Different figures, different questions",
+        "kicker": "Why it matters",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "hands reading documents",
+          "highlighting text on paper"
+        ],
+        "emphasis": [
+          "different questions"
+        ],
+        "fact_ids": [
+          "F2",
+          "F6"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "To launch the fund, Jrue pledged the rest of his twenty nineteen to twenty twenty basketball salary: a reported five point three million dollars.",
+        "text": "",
+        "kicker": "The commitment",
+        "value": "$5.3M",
+        "value_cue": "five point three million dollars",
+        "label": "Reported launch pledge",
+        "source": "AfroTech",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "basketball court empty",
+          "writing figures on paper"
+        ],
+        "emphasis": [
+          "pledged"
+        ],
+        "fact_ids": [
+          "F2"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "By May twenty twenty-five, the Associated Press reported a nearly identical figure: more than five point three million dollars. But this time, it counted grants paid out.",
+        "text": "",
+        "kicker": "The payout",
+        "value": ">$5.3M",
+        "value_cue": "more than five point three million dollars",
+        "label": "Grants distributed by May 2025",
+        "source": "Associated Press via WBUR",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "calculator and documents",
+          "hands reviewing financial report"
+        ],
+        "emphasis": [
+          "grants paid out"
+        ],
+        "fact_ids": [
+          "F2",
+          "F5"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "For Milwaukee yoga studio owner Joanna Brooks, the next step was a plan for two new studios. After receiving Holiday fund support, her business, Embody Yoga, raised more than seventy-nine thousand dollars from three hundred ninety backers to help finance them.",
+        "text": "",
+        "kicker": "One founder",
+        "value": ">$79K",
+        "value_cue": "more than seventy-nine thousand dollars",
+        "label": "Crowdfunded for two planned studio spaces",
+        "source": "Milwaukee Business Journal",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "floor plan on desk",
+          "empty commercial room"
+        ],
+        "emphasis": [
+          "two new studios",
+          "three hundred ninety backers"
+        ],
+        "fact_ids": [
+          "F9",
+          "F10",
+          "F11"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "But AfroTech\u2019s report doesn\u2019t say what counted in the larger total, or whether Brooks\u2019s campaign was included. It also doesn\u2019t establish that the fund caused founders to secure that later money.",
+        "text": "Embody Yoga: $79K+ | Founders: $3M+\nCampaign inclusion unknown",
+        "kicker": "Separate figures",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "AfroTech; Milwaukee Business Journal",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "reading newspaper close up",
+          "person reviewing documents"
+        ],
+        "emphasis": [
+          "doesn\u2019t establish"
+        ],
+        "fact_ids": [
+          "F6",
+          "F7",
+          "F9"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Before you compare a giving headline\u2019s numbers, label each one: pledged, paid out, or secured later.",
+        "text": "Pledged. Paid out. Secured later.",
+        "kicker": "The takeaway",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "writing notes at desk",
+          "calculator next to paperwork"
+        ],
+        "emphasis": [
+          "pledged, paid out, or secured later"
+        ],
+        "fact_ids": [
+          "F2",
+          "F5",
+          "F6"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "The total tells us what founders reportedly secured later, not what caused it. If you were deciding whether to donate, what would you ask first about that three million plus: who received it, what counted, or over what period?",
+        "text": "What would you want to know first?",
+        "kicker": "Your turn",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "Who received it, what counted, or when?",
+        "cta_cue": "who received it, what counted, or over what period",
+        "turn": false,
+        "queries": [
+          "hands holding pen",
+          "notebook on desk"
+        ],
+        "emphasis": [
+          "not what caused it"
+        ],
+        "fact_ids": [
+          "F6",
+          "F7"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "clarity": 8,
+      "emotional_arc": 7,
+      "value": 8,
+      "novelty": 8,
+      "factuality": 9,
+      "pacing": 7,
+      "cta": 8
+    },
+    "issues": [
+      {
+        "id": "n5",
+        "beat": 2,
+        "criterion": "pacing",
+        "severity": "major",
+        "problem": "The stakes beat explains that the numbers answer different questions before viewers have seen the numbers that make the distinction surprising. It slows the path to the turn.",
+        "fix": "Cut the standalone stakes beat. Open beat 3 with: \u201cIf you\u2019re weighing a donation, start with what was promised: Jrue reportedly pledged $5.3 million, the rest of his 2019\u201320 NBA salary, to launch the fund.\u201d"
+      },
+      {
+        "id": "n4",
+        "beat": 6,
+        "criterion": "clarity",
+        "severity": "minor",
+        "problem": "The inclusion caveat is now explicit, but the side-by-side line still looks like a breakdown of the aggregate, and neither figure says what kind of funding it represents.",
+        "fix": "Use two unconnected cards: \u201cEmbody Yoga: $79K+ crowdfunded\u201d and \u201cFounders: $3M+ in reported later funding.\u201d Under the Embody Yoga card, add \u201cNot clear whether this campaign was included in the $3M+.\u201d"
+      },
+      {
+        "id": "n2",
+        "beat": 5,
+        "criterion": "emotional_arc",
+        "severity": "minor",
+        "problem": "Putting the studio plans first gives Brooks a tangible goal, but stock footage of an empty commercial room under her name could be mistaken for one of the actual spaces.",
+        "fix": "Show the Milwaukee Business Journal headline, then two simple floor-plan outlines labeled \u201cTwo planned studio spaces \u00b7 illustration.\u201d Drop the stock room shot."
+      }
+    ],
+    "rulings": [],
+    "unsupported_claims": [],
+    "strongest_moment": "The second $5.3 million figure is the strongest turn: viewers hear nearly the same number twice, then learn that one is a launch pledge and the other is grants actually paid out.",
+    "ship_condition": "Fold the standalone donor-stakes beat into the launch-pledge beat so the script reaches the two-$5.3-million turn sooner.",
+    "summary": "The revision leads with the $3 million-plus figure, gives Brooks a concrete goal in one beat, and ends with a single question viewers can answer. The reporting keeps sequence separate from causation. The remaining drag is the abstract setup before the strongest reveal.",
+    "weighted": 7.88,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 7.16,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 8,
+        "novelty": 8,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 5
+      },
+      "notes": 4
+    },
+    {
+      "attempt": 2,
+      "weighted": 7.88,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 8,
+        "clarity": 8,
+        "emotional_arc": 7,
+        "value": 8,
+        "novelty": 8,
+        "factuality": 9,
+        "pacing": 7,
+        "cta": 8
+      },
+      "notes": 3,
+      "quality_repair": true
+    }
+  ],
+  "negotiation": {
+    "result": "consensus",
+    "revisions": 1,
+    "arbitration": null,
+    "transcript": [
+      {
+        "round": 1,
+        "gain": 0,
+        "angle": "The Holidays\u2019 fund is part of a story about what founders did next, but pledges, grants paid out and later funding measure different things\u2014and timing alone doesn\u2019t establish cause.",
+        "quality_repair": true,
+        "responses": [
+          {
+            "id": "n1",
+            "decision": "accept",
+            "reason": "The opening now leads with the figure and states the distinction between timing and cause."
+          },
+          {
+            "id": "n2",
+            "decision": "accept",
+            "reason": "Brooks\u2019s studio plans, crowdfunding total and backers now appear in one beat."
+          },
+          {
+            "id": "n3",
+            "decision": "accept",
+            "reason": "The takeaway is a text beat, followed by one ending and one specific question."
+          },
+          {
+            "id": "n4",
+            "decision": "accept",
+            "reason": "The limit beat presents the campaign and aggregate as separate figures and flags the unknown inclusion."
+          },
+          {
+            "id": "cold-viewer",
+            "decision": "accept",
+            "reason": "The first sentence identifies the fund and the later funding; the ending answers what that figure can and cannot show."
+          }
+        ],
+        "rulings": []
+      }
+    ]
+  },
+  "reason": "script.cold_viewer=The Holidays\u2019 fund supported Black-owned businesses, but the script says its reported later impact\u2014more than $3 million secured by founders\u2014cannot be attributed to the fund from the information given.",
+  "finished": "2026-11-26T10:57:26",
+  "cost_usd": 0.267951,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.00679,
+    "research": 0.126613,
+    "fact_desk": 0.026302,
+    "treatment": 0.020472,
+    "writing": 0.038763,
+    "script_repair": 0.048797,
+    "script_qa": 0.049011
+  },
+  "ai_calls": 14,
+  "export_errors": [],
+  "errors": []
+}

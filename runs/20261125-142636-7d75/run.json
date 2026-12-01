@@ -1,0 +1,371 @@
+{
+  "run_id": "20261125-142636-7d75",
+  "started": "2026-11-25T14:26:37",
+  "status": "rejected_script",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 95,
+      "threshold": [
+        28,
+        266
+      ],
+      "severity": "block",
+      "detail": "publishable range for the target platforms"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": false,
+      "value": 6.92,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    }
+  ],
+  "notes": [
+    "showrunner risk: The player count, score and death toll come from one headline; attribute them and avoid adding unsupported details.",
+    "showrunner risk: Distinguish the historical game from the film\u2019s portrayal.",
+    "showrunner risk: Use archival or stock footage without implying it depicts the actual players or game.",
+    "showrunner risk: Treat the deaths respectfully; avoid graphic imagery or turning the loss into a twist."
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "The Mosquito Bowl",
+    "archetype": "human_interest",
+    "angle": "A scoreless football game between Marines becomes a way to remember the people behind a wartime casualty count.",
+    "audience_value": "A glimpse of the real wartime game behind the film, and why its final score is not the whole story.",
+    "emotion": "empathy",
+    "why_now": "New reviews of Peter Berg\u2019s film are drawing attention to the historical game and the Marines who inspired it.",
+    "headline_ids": [
+      20,
+      24,
+      25,
+      29
+    ],
+    "suitability": 7,
+    "target_duration_s": 45,
+    "risks": [
+      "The player count, score and death toll come from one headline; attribute them and avoid adding unsupported details.",
+      "Distinguish the historical game from the film\u2019s portrayal.",
+      "Use archival or stock footage without implying it depicts the actual players or game.",
+      "Treat the deaths respectfully; avoid graphic imagery or turning the loss into a twist."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 20,
+      "title": "'The Mosquito Bowl' review: Peter Berg fumbles a remarkable true story - TheOnlyCritic",
+      "source": "TheOnlyCritic",
+      "date": "Wed, 25 Nov 2026 05:01:07 GMT",
+      "topic": "the mosquito bowl"
+    },
+    {
+      "id": 24,
+      "title": "Netflix\u2019s The Mosquito Bowl: 65 Marines played to a 0-0 tie, then Okinawa killed 15 of them - IMDb",
+      "source": "IMDb",
+      "date": "Wed, 25 Nov 2026 08:33:00 GMT",
+      "topic": "the mosquito bowl"
+    },
+    {
+      "id": 25,
+      "title": "The Mosquito Bowl: Football in the Western Pacific - The National WWII Museum | New Orleans",
+      "source": "The National WWII Museum | New Orleans",
+      "date": "Tue, 24 Nov 2026 12:00:00 GMT",
+      "topic": "the mosquito bowl"
+    },
+    {
+      "id": 29,
+      "title": "Meet the college football players who inspired Netflix's Mosquito Bowl movie - Yahoo",
+      "source": "Yahoo",
+      "date": "Tue, 24 Nov 2026 18:20:25 GMT",
+      "topic": "the mosquito bowl"
+    }
+  ],
+  "playbook": {
+    "archetype": "human_interest",
+    "version": 1,
+    "slot": "champion"
+  },
+  "target_duration_s": 45,
+  "script": {
+    "title": "The Mosquito Bowl Beyond the Final Score",
+    "description": "The game behind the film, from headlines by IMDb, Yahoo, The National WWII Museum and TheOnlyCritic. Footage is illustrative, not of the actual players or game. #MosquitoBowl #WWIIHistory #FootballHistory #Marines",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "Sixty five Marines played. The score was zero to zero, according to IMDb.",
+        "text": "65 Marines. 0\u20130.",
+        "kicker": "Source: IMDb headline",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "vintage football close up",
+          "empty football field"
+        ],
+        "emphasis": [
+          "Sixty five Marines played"
+        ]
+      },
+      {
+        "kind": "title",
+        "vo": "The National World War Two Museum calls it the Mosquito Bowl, football in the Western Pacific.",
+        "text": "The Marines\u2019 Mosquito Bowl",
+        "kicker": "The real game",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "american football vintage",
+          "pacific ocean aerial"
+        ],
+        "emphasis": []
+      },
+      {
+        "kind": "headline",
+        "vo": "Yahoo's coverage of the film points to the college football players who inspired it.",
+        "text": "College football players inspired the film",
+        "kicker": "Behind the film",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Yahoo",
+        "date": "Nov 24, 2026",
+        "highlight": "football players",
+        "highlight_cue": "football players",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "college football practice",
+          "football helmet close up"
+        ],
+        "emphasis": [
+          "college football players"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "The same IMDb report says fifteen of the players were later killed at Okinawa.",
+        "text": "15 players killed at Okinawa \u00b7 IMDb headline",
+        "kicker": "Illustrative footage",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "military memorial close up",
+          "quiet ocean shore"
+        ],
+        "emphasis": []
+      },
+      {
+        "kind": "text",
+        "vo": "Before they were part of a casualty count, they were players in a football game. The final score isn't the whole story.",
+        "text": "The players behind the numbers",
+        "kicker": "Remembering",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "vintage football close up",
+          "empty football field sunset"
+        ],
+        "emphasis": [
+          "players in a football game"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "What would you want to know about the Marines who played that game? Tell me below",
+        "text": "What would you want to know?",
+        "kicker": "A question",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "What do you think? Comment below.",
+        "cta_cue": "Tell me below",
+        "turn": false,
+        "queries": [
+          "quiet ocean sunset",
+          "football field close up"
+        ],
+        "emphasis": []
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "clarity": 8,
+      "emotional_arc": 7,
+      "value": 6,
+      "novelty": 6,
+      "factuality": 8,
+      "pacing": 6,
+      "cta": 6
+    },
+    "issues": [
+      {
+        "beat": 0,
+        "problem": "The player count is less arresting than the score, which the viewer doesn't hear until the second sentence.",
+        "fix": "VO: \u201cFinal score: zero\u2013zero. An IMDb headline says 65 Marines played.\u201d"
+      },
+      {
+        "beat": 1,
+        "problem": "\u201cThe museum calls it\u201d makes a simple introduction sound like a citation read aloud.",
+        "fix": "VO: \u201cThey called it the Mosquito Bowl: a football game in the Western Pacific.\u201d On-screen source: \u201cNational WWII Museum.\u201d"
+      },
+      {
+        "beat": 2,
+        "problem": "The line summarizes Yahoo's coverage instead of clearly separating the historical game from the film.",
+        "fix": "VO: \u201cThat was the real game. Yahoo highlights the college football players who inspired Peter Berg\u2019s film.\u201d"
+      },
+      {
+        "beat": 3,
+        "problem": "\u201cReport\u201d implies the underlying article was checked, when the supplied evidence is a headline. This is also the first in-video footage disclaimer, after two beats where stock football clips could be mistaken for archival footage of the game.",
+        "fix": "VO: \u201cThat same headline says 15 of the men who played were later killed at Okinawa.\u201d From the first stock shot, show: \u201cIllustrative footage\u2014not the actual game or players.\u201d"
+      },
+      {
+        "beat": 4,
+        "problem": "The opening sentence earns the emotional turn. The next sentence repeats the title's point and leaves less room for it to land.",
+        "fix": "VO: \u201cBefore they were part of a casualty count, they were players in a football game.\u201d Hold a quiet beat with no narration."
+      },
+      {
+        "beat": 5,
+        "problem": "The spoken question is thoughtful but broad, and the generic on-screen prompt makes the ending feel like a standard engagement ask.",
+        "fix": "VO and on-screen text: \u201cIf you could ask one of those Marines about the game, what would you ask?\u201d"
+      }
+    ],
+    "unsupported_claims": [],
+    "strongest_moment": "Beat 4: \u201cBefore they were part of a casualty count, they were players in a football game.\u201d It brings the focus back to the men without treating their deaths as a twist.",
+    "summary": "A clear, respectful draft with a strong emotional turn. The historical claims are traceable to the supplied headlines, but the three key numbers all come from one IMDb headline, not independent corroboration. Lead with the score, shorten the source-heavy setup, and give the remembrance line a moment before the closing question. The angle is stronger than the reporting: the script asks viewers to see the people behind the numbers but doesn't yet give them a verified detail about an individual player.",
+    "weighted": 6.92,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 5.64,
+      "lint": 0,
+      "unsupported": 1,
+      "scores": {
+        "hook": 4,
+        "clarity": 8,
+        "emotional_arc": 5,
+        "value": 6,
+        "novelty": 5,
+        "factuality": 7,
+        "pacing": 5,
+        "cta": 4
+      }
+    },
+    {
+      "attempt": 2,
+      "weighted": 6.92,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 7,
+        "clarity": 8,
+        "emotional_arc": 7,
+        "value": 6,
+        "novelty": 6,
+        "factuality": 8,
+        "pacing": 6,
+        "cta": 6
+      }
+    },
+    {
+      "attempt": 3,
+      "weighted": 6.52,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 8,
+        "emotional_arc": 7,
+        "value": 6,
+        "novelty": 5,
+        "factuality": 7,
+        "pacing": 6,
+        "cta": 6
+      }
+    }
+  ],
+  "reason": "script.critic_score=6.92",
+  "finished": "2026-11-25T14:29:05",
+  "cost_usd": 0.072083,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.00867,
+    "writing": 0.063413,
+    "script_qa": 0.0
+  },
+  "ai_calls": 8,
+  "export_errors": [],
+  "errors": []
+}

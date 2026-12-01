@@ -1,0 +1,594 @@
+{
+  "run_id": "20261125-135006-3095",
+  "started": "2026-11-25T13:50:06",
+  "status": "failed_render",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 115,
+      "threshold": [
+        70,
+        160
+      ],
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.11,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "render.ok",
+      "ok": false,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": "sound.py\", line 238, in plan\n    music = _get(story[\"music\"], min_seconds=40, max_seconds=400)\n  File \"/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/shorts/sound.py\", line 22, in _get\n    else freesound.fetch(spec[\"query\"], key, CACHE, count=1, log=log, **kw)[0])\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^\nIndexError: list index out of range\n"
+    }
+  ],
+  "notes": [
+    "video.mp4 was re-rendered by hand after this run and passed the media gates"
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "Hunger Games: Sunrise on the Reaping",
+    "archetype": "entertainment",
+    "angle": "A record Monday at the box office meets a debate over whether the Hunger Games franchise still has a story worth telling.",
+    "audience_value": "A spoiler-free snapshot of the film\u2019s commercial momentum and the contrasting reactions behind the franchise debate.",
+    "emotion": "curiosity",
+    "why_now": "The new film has posted a record Monday and is expected to lead the Thanksgiving box office, while reviews disagree sharply about its merits.",
+    "headline_ids": [
+      30,
+      32,
+      33,
+      34,
+      36
+    ],
+    "suitability": 7,
+    "risks": [
+      "Do not specify the record category or box-office figures beyond what the headline establishes.",
+      "Attribute critical opinions to their authors; do not present them as a consensus.",
+      "Label the Thanksgiving box-office outlook as a prediction, not a result.",
+      "Avoid spoilers and do not present generic stock footage as film footage."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 30,
+      "title": "Box Office: 'Hunger Games: Sunrise on Reaping' Has Record Monday - Deadline",
+      "source": "Deadline",
+      "date": "Tue, 24 Nov 2026 15:25:00 GMT",
+      "topic": "hunger games 2026"
+    },
+    {
+      "id": 32,
+      "title": "One of the Greatest Franchises of Our Time Has Had a Good Run. It\u2019s Time to Lay It to Rest. - Slate",
+      "source": "Slate",
+      "date": "Tue, 24 Nov 2026 19:36:00 GMT",
+      "topic": "hunger games 2026"
+    },
+    {
+      "id": 33,
+      "title": "\u2018Sunrise on the Reaping\u2019: My New Favorite Hunger Games Movie - The Cornell Daily Sun",
+      "source": "The Cornell Daily Sun",
+      "date": "Tue, 24 Nov 2026 17:06:20 GMT",
+      "topic": "hunger games 2026"
+    },
+    {
+      "id": 34,
+      "title": "\u2018Hunger Games: Sunrise on the Reaping\u2019 to Dominate Thanksgiving Box Office as \u2018Focker In-Law,\u2019 \u2018Hexed\u2019 Join Fray - The Hollywood Reporter",
+      "source": "The Hollywood Reporter",
+      "date": "Wed, 25 Nov 2026 01:13:19 GMT",
+      "topic": "hunger games 2026"
+    },
+    {
+      "id": 36,
+      "title": "\u2018The Hunger Games: Sunrise on the Reaping\u2019 relies on nostalgia instead of its own story - The Diamondback",
+      "source": "The Diamondback",
+      "date": "Wed, 25 Nov 2026 05:00:00 GMT",
+      "topic": "hunger games 2026"
+    }
+  ],
+  "playbook": {
+    "archetype": "entertainment",
+    "version": 1,
+    "slot": "champion"
+  },
+  "script": {
+    "title": "Hunger Games: Record Monday, Franchise Debate",
+    "description": "A spoiler-free box office snapshot and a clash of reviews, sourced to Deadline, The Hollywood Reporter, The Cornell Daily Sun, The Diamondback and Slate. Stock visuals are illustrative, not film footage. #HungerGames #SunriseOnTheReaping #BoxOffice #MovieDebate",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "Record Monday... time to end the series? Deadline reports the record for Sunrise on the Reaping; a Slate critic says call it quits.",
+        "text": "Record Monday. End the series?",
+        "kicker": "Spoiler-free",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "cinema marquee night",
+          "movie theater audience"
+        ],
+        "emphasis": [
+          "Record Monday",
+          "end the series"
+        ]
+      },
+      {
+        "kind": "title",
+        "vo": "A box-office record and a franchise debate... let the games begin.",
+        "text": "The odds are... debatable",
+        "kicker": "The big question",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "cinema entrance night",
+          "movie tickets close up"
+        ],
+        "emphasis": [
+          "franchise debate"
+        ]
+      },
+      {
+        "kind": "headline",
+        "vo": "The box-office momentum may not stop there: The Hollywood Reporter predicts it'll lead Thanksgiving.",
+        "text": "Forecast: Lead at Thanksgiving box office",
+        "kicker": "Box office",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "The Hollywood Reporter",
+        "date": "Nov 25, 2026",
+        "highlight": "Lead",
+        "highlight_cue": "lead",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "movie theater ticket counter",
+          "people entering cinema"
+        ],
+        "emphasis": []
+      },
+      {
+        "kind": "headline",
+        "vo": "The Cornell Daily Sun's reviewer calls it their new favorite Hunger Games movie.",
+        "text": "A new favorite Hunger Games movie",
+        "kicker": "One review",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "The Cornell Daily Sun",
+        "date": "Nov 24, 2026",
+        "highlight": "new favorite",
+        "highlight_cue": "new favorite",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "movie audience smiling",
+          "person writing review laptop"
+        ],
+        "emphasis": [
+          "new favorite"
+        ]
+      },
+      {
+        "kind": "headline",
+        "vo": "But The Diamondback's reviewer says the film relies on nostalgia instead of its own story.",
+        "text": "The Diamondback: Nostalgia instead of a story?",
+        "kicker": "Another take",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "The Diamondback",
+        "date": "Nov 25, 2026",
+        "highlight": "Nostalgia",
+        "highlight_cue": "nostalgia",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "person watching movie thoughtfully",
+          "film reel close up"
+        ],
+        "emphasis": [
+          "nostalgia instead"
+        ]
+      },
+      {
+        "kind": "headline",
+        "vo": "A Slate critic wants the franchise to stop. That's the split: a record Monday tells you people showed up, not whether there's another story worth telling.",
+        "text": "Slate: Time to retire the franchise",
+        "kicker": "The bigger debate",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Slate",
+        "date": "Nov 24, 2026",
+        "highlight": "retire",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "empty cinema seats",
+          "movie theater exit sign"
+        ],
+        "emphasis": [
+          "another story worth telling"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "What story would bring you back to Panem? No spoilers... Tell me below",
+        "text": "What story would bring you back?",
+        "kicker": "Your take",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "What do you think? Comment below.",
+        "cta_cue": "Tell me below",
+        "turn": false,
+        "queries": [
+          "friends discussing movie",
+          "people talking outside cinema"
+        ],
+        "emphasis": [
+          "No spoilers"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "clarity": 8,
+      "emotional_arc": 6,
+      "value": 7,
+      "novelty": 6,
+      "factuality": 9,
+      "pacing": 6,
+      "cta": 6
+    },
+    "issues": [
+      {
+        "beat": 0,
+        "problem": "The contrast is strong, but the first two seconds don't name the franchise. The on-screen question also reads like the video's verdict until the voiceover attributes it.",
+        "fix": "VO: \u201cA record Monday for Hunger Games\u2014and a Slate critic says it's time to stop.\u201d On-screen: \u201cRecord Monday. Slate critic: End it.\u201d Add a Deadline source label for the record."
+      },
+      {
+        "beat": 1,
+        "problem": "The title beat repeats the hook and delays the first new fact. The franchise pun doesn't earn a separate beat.",
+        "fix": "Cut this beat. Go straight from the hook to the Thanksgiving forecast."
+      },
+      {
+        "beat": 4,
+        "problem": "The voiceover accurately describes the nostalgia criticism, but the overlay makes it sound like the reviewer said the movie has no story at all.",
+        "fix": "On-screen: \u201cThe Diamondback: Too reliant on nostalgia.\u201d"
+      },
+      {
+        "beat": 5,
+        "problem": "Repeating Slate's verdict blunts the payoff. The distinction between ticket sales and creative merit is the new idea; get there first.",
+        "fix": "VO: \u201cA record Monday tells you people bought tickets. It doesn't tell you whether Panem has another story worth telling.\u201d On-screen: \u201cTicket sales \u2260 a reason for another movie.\u201d"
+      },
+      {
+        "beat": 6,
+        "problem": "The question assumes viewers want to return and asks them to pitch a story. That's more work than taking a side in the debate they just heard.",
+        "fix": "VO: \u201cShould Hunger Games keep going or end here? Give me one reason, no spoilers.\u201d On-screen: \u201cKeep going or end here?\u201d"
+      }
+    ],
+    "unsupported_claims": [],
+    "strongest_moment": "Beat 5's distinction between people showing up and the franchise having another story worth telling. It gives viewers a reason to care about the box-office and review headlines together.",
+    "summary": "The record-versus-retirement hook works, and the script keeps the record category unspecified, labels Thanksgiving as a forecast, and attributes the reviews. The middle plays more like a headline roundup than an escalating debate. Cut the redundant title beat, let the Cornell\u2013Diamondback contrast carry the turn, and close with a question both fans and skeptics can answer. If you use stock footage, put the illustrative label on-screen, not just in the description.",
+    "weighted": 7.11,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 6.81,
+      "lint": 0,
+      "unsupported": 1,
+      "scores": {
+        "hook": 6,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 7,
+        "novelty": 5,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 6
+      }
+    },
+    {
+      "attempt": 2,
+      "weighted": 6.85,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 7,
+        "novelty": 5,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 7
+      }
+    },
+    {
+      "attempt": 3,
+      "weighted": 7.11,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 7,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 7,
+        "novelty": 6,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 6
+      }
+    }
+  ],
+  "edit_plan": {
+    "beats": [
+      {
+        "index": 0,
+        "kind": "hook",
+        "shots": [
+          {
+            "query": "cinema marquee night",
+            "at": ""
+          },
+          {
+            "query": "movie theater audience",
+            "at": "Record Monday"
+          }
+        ],
+        "montage": true,
+        "captions": false,
+        "emphasis": [
+          "Record Monday",
+          "end the series"
+        ],
+        "pause_before": 0,
+        "ambience": "cinema crowd murmur"
+      },
+      {
+        "index": 1,
+        "kind": "title",
+        "shots": [
+          {
+            "query": "cinema entrance night",
+            "at": ""
+          },
+          {
+            "query": "movie tickets close up",
+            "at": "franchise debate"
+          }
+        ],
+        "montage": true,
+        "captions": false,
+        "emphasis": [
+          "franchise debate"
+        ],
+        "pause_before": 0,
+        "ambience": "ticket counter chatter"
+      },
+      {
+        "index": 2,
+        "kind": "headline",
+        "shots": [
+          {
+            "query": "movie theater ticket counter",
+            "at": ""
+          },
+          {
+            "query": "people entering cinema",
+            "at": "lead"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [],
+        "pause_before": 0,
+        "ambience": "lobby footsteps"
+      },
+      {
+        "index": 3,
+        "kind": "headline",
+        "shots": [
+          {
+            "query": "movie audience smiling",
+            "at": ""
+          },
+          {
+            "query": "person writing review laptop",
+            "at": "new favorite"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "new favorite"
+        ],
+        "pause_before": 0,
+        "ambience": "soft theater laughter"
+      },
+      {
+        "index": 4,
+        "kind": "headline",
+        "shots": [
+          {
+            "query": "person watching movie thoughtfully",
+            "at": ""
+          },
+          {
+            "query": "film reel close up",
+            "at": "nostalgia instead"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "nostalgia instead"
+        ],
+        "pause_before": 0.6,
+        "ambience": "distant projector hum"
+      },
+      {
+        "index": 5,
+        "kind": "headline",
+        "shots": [
+          {
+            "query": "empty cinema seats",
+            "at": ""
+          },
+          {
+            "query": "movie theater exit sign",
+            "at": "another story worth telling"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "another story worth telling"
+        ],
+        "pause_before": 0,
+        "ambience": "echoing auditorium"
+      },
+      {
+        "index": 6,
+        "kind": "end",
+        "shots": [
+          {
+            "query": "friends discussing movie",
+            "at": ""
+          },
+          {
+            "query": "people talking outside cinema",
+            "at": "Tell me below"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "No spoilers"
+        ],
+        "pause_before": 0.6,
+        "ambience": "street chatter outside theater"
+      }
+    ],
+    "thumbnail_prompt": "9:16 dramatic close-up of a glowing vintage cinema marquee at night with bold contrast lighting, scattered paper tickets blown across a wet sidewalk, deep saturated reds and golds, cinematic shallow depth of field, no people, text-free",
+    "style_note": "Punchy rhythm: fast cuts on hooks/titles, bold word-by-word captions (except hook/title/end), frequent quick punch-ins on emphasized phrases; use cinema/night ambience and quick subtitle zooms on key words."
+  },
+  "sound_plan": {
+    "voice_persona": "energetic",
+    "voice_instructions": "Upbeat, smiling, conversational creator voice; ~170 words per minute. Emotional contour: hook = curious and punchy; build through headlines; at the turn (the line marked with a turn) drop the music and deliver a brief, sharper inflection to underscore the contrast; finish warmly and inviting. Light playful emphasis on key phrases (e.g., \"Record Monday\", \"call it quits\", \"lead Thanksgiving\"). Neutral American accent. Read every word exactly, including numbers and the final invitation.",
+    "music_query": "bright upbeat pop groove, energetic piano and light percussion, 100-120 BPM, optimistic but slightly tense for drama; royalty-free",
+    "music_gain_db": -16.0,
+    "drop_at_turn": true,
+    "max_pause": 0.3,
+    "sfx": {
+      "whoosh": "quick swoosh",
+      "hit": "pop hit",
+      "riser": "subtle riser",
+      "drop": "soft bass drop"
+    },
+    "by_kind": {
+      "title": "hit",
+      "text": "whoosh",
+      "stat": "hit",
+      "headline": "whoosh",
+      "end": "whoosh"
+    },
+    "voice_id": "nova"
+  },
+  "story_path": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261125-135006-3095/story.json",
+  "name": "studio_hunger_games_record_monday_franc_3095",
+  "video": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261125-135006-3095/video.mp4",
+  "build_dir": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261125-135006-3095/build",
+  "render_log_tail": "r-at-night-18866693\n    'movie theater audience': 3 clip(s), best: people-sitting-on-a-movie-theater-showing-silent-hand-sign-8263459\n    'cinema entrance night': 3 clip(s), best: shopping-mall-walkthrough-with-cinema-view-36108271\n    'movie tickets close up': 3 clip(s), best: close-up-shots-of-seats-at-movie-theater-7984177\n    'movie theater ticket counter': 3 clip(s), best: a-man-handing-his-friends-movie-tickets-8261603\n    'people entering cinema': 3 clip(s), best: people-watching-a-3d-movie-in-a-cinema-7984170\n    'movie audience smiling': 3 clip(s), best: a-woman-laughing-while-watching-a-movie-in-a-cinema-7989394\n    'person writing review laptop': 3 clip(s), best: a-person-using-a-laptop-and-writing-in-a-notebook-8873333\n    'person watching movie thoughtfully': 3 clip(s), best: person-watching-in-cinema-7985889\n    'film reel close up': 3 clip(s), best: a-close-up-shot-of-the-film-reel-winding-4292567\n    'empty cinema seats': 3 clip(s), best: cinema-with-empty-seats-7989640\n    'movie theater exit sign': 3 clip(s), best: a-woman-sitting-in-movie-theater-7984178\n    'friends discussing movie': 3 clip(s), best: a-man-handing-his-friends-movie-tickets-8261603\n4/7 Rendering shots\n5/7 Graphics + captions + grain\n      0.0s / 41.2s\n      5.0s / 41.2s\n     10.0s / 41.2s\n     15.0s / 41.2s\n     20.0s / 41.2s\n     25.0s / 41.2s\n     30.0s / 41.2s\n     35.0s / 41.2s\n     40.0s / 41.2s\n6/7 Sound design + mix\n    freesound 'quick swoosh': 1 sound(s)\n    freesound 'pop hit': 1 sound(s)\n    freesound 'subtle riser': 1 sound(s)\n    freesound 'soft bass drop': 1 sound(s)\n    freesound 'bright upbeat pop groove, energetic piano and light percussion, 100-120 BPM, optimistic but slightly tense for drama; royalty-free': 0 sound(s)\n\n[2026-11-25 13:53:38.687] [ctranslate2] [thread 969107] [warning] Tip: experimental MPS backend is available and often 2x+ faster than CPU on Apple Silicon (varies by workload and hardware). Try device=\"mps\".\nTraceback (most recent call last):\n  File \"<frozen runpy>\", line 203, in _run_module_as_main\n  File \"<frozen runpy>\", line 88, in _run_code\n  File \"/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/shorts/__main__.py\", line 3, in <module>\n    main()\n    ~~~~^^\n  File \"/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/shorts/cli.py\", line 111, in main\n    music, ambience, sfx, silence_moments = sound.plan(story, timeline, events, vo)\n                                            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/shorts/sound.py\", line 238, in plan\n    music = _get(story[\"music\"], min_seconds=40, max_seconds=400)\n  File \"/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/shorts/sound.py\", line 22, in _get\n    else freesound.fetch(spec[\"query\"], key, CACHE, count=1, log=log, **kw)[0])\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^\nIndexError: list index out of range\n",
+  "reason": "renderer failed; see render_log_tail",
+  "finished": "2026-11-25T13:56:42",
+  "cost_usd": 0.089484,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.008374,
+    "writing": 0.066886,
+    "script_qa": 0.0,
+    "direction": 0.002635,
+    "sound": 0.001634,
+    "assemble": 0.0,
+    "render": 0.009955
+  },
+  "ai_calls": 11,
+  "export_errors": [],
+  "errors": [
+    {
+      "span": "stage.render",
+      "error": "plan(story, timeline, events, vo)\n                                            ~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/shorts/sound.py\", line 238, in plan\n    music = _get(story[\"music\"], min_seconds=40, max_seconds=400)\n  File \"/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/shorts/sound.py\", line 22, in _get\n    else freesound.fetch(spec[\"query\"], key, CACHE, count=1, log=log, **kw)[0])\n         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^\nIndexError: list index out of range\n"
+    }
+  ],
+  "thumbnail": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261125-135006-3095/thumbnail.png"
+}

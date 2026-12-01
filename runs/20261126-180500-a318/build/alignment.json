@@ -1,0 +1,871 @@
+{
+ "audio": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261126-180500-a318/build/vo_edit_3b61b8034ab4.wav",
+ "onsets": [
+  0.0,
+  4.528,
+  9.465,
+  14.801,
+  20.001,
+  26.751,
+  31.494,
+  37.516
+ ],
+ "lines": [
+  [
+   {
+    "text": "Fallen",
+    "s": 0.0,
+    "e": 0.3,
+    "timing": "transcribed"
+   },
+   {
+    "text": "netting",
+    "s": 0.3,
+    "e": 0.68,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shut",
+    "s": 0.68,
+    "e": 0.96,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 0.96,
+    "e": 1.16,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Commodore",
+    "s": 1.16,
+    "e": 1.48,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Barry",
+    "s": 1.48,
+    "e": 1.74,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bridge",
+    "s": 1.74,
+    "e": 2.14,
+    "timing": "transcribed"
+   },
+   {
+    "text": "both",
+    "s": 2.14,
+    "e": 2.42,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ways",
+    "s": 2.42,
+    "e": 2.82,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 2.82,
+    "e": 3.1,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thanksgiving",
+    "s": 3.1,
+    "e": 3.48,
+    "timing": "transcribed"
+   },
+   {
+    "text": "morning.",
+    "s": 3.48,
+    "e": 3.86,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "The",
+    "s": 4.528,
+    "e": 4.6,
+    "timing": "transcribed"
+   },
+   {
+    "text": "port",
+    "s": 4.6,
+    "e": 4.78,
+    "timing": "transcribed"
+   },
+   {
+    "text": "authority",
+    "s": 4.78,
+    "e": 5.12,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 5.12,
+    "e": 5.42,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 5.42,
+    "e": 5.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bridge",
+    "s": 5.64,
+    "e": 5.8,
+    "timing": "transcribed"
+   },
+   {
+    "text": "links",
+    "s": 5.8,
+    "e": 6.14,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chester,",
+    "s": 6.14,
+    "e": 6.62,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Pennsylvania,",
+    "s": 7.08,
+    "e": 7.12,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 7.672,
+    "e": 7.76,
+    "timing": "estimated"
+   },
+   {
+    "text": "Bridgeport,",
+    "s": 7.76,
+    "e": 8.28,
+    "timing": "transcribed"
+   },
+   {
+    "text": "New",
+    "s": 8.38,
+    "e": 8.5,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Jersey.",
+    "s": 8.5,
+    "e": 8.84,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Six",
+    "s": 9.465,
+    "e": 9.74,
+    "timing": "transcribed"
+   },
+   {
+    "text": "A",
+    "s": 9.74,
+    "e": 9.873,
+    "timing": "estimated"
+   },
+   {
+    "text": "B",
+    "s": 9.873,
+    "e": 10.007,
+    "timing": "estimated"
+   },
+   {
+    "text": "C",
+    "s": 10.007,
+    "e": 10.14,
+    "timing": "estimated"
+   },
+   {
+    "text": "reported",
+    "s": 10.14,
+    "e": 10.76,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 10.76,
+    "e": 11.12,
+    "timing": "transcribed"
+   },
+   {
+    "text": "drivers",
+    "s": 11.12,
+    "e": 11.42,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 11.42,
+    "e": 11.7,
+    "timing": "transcribed"
+   },
+   {
+    "text": "advised",
+    "s": 11.7,
+    "e": 12.08,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 12.08,
+    "e": 12.3,
+    "timing": "transcribed"
+   },
+   {
+    "text": "take",
+    "s": 12.3,
+    "e": 12.5,
+    "timing": "transcribed"
+   },
+   {
+    "text": "another",
+    "s": 12.5,
+    "e": 12.94,
+    "timing": "transcribed"
+   },
+   {
+    "text": "route",
+    "s": 12.94,
+    "e": 13.3,
+    "timing": "transcribed"
+   },
+   {
+    "text": "during",
+    "s": 13.3,
+    "e": 13.6,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 13.6,
+    "e": 13.8,
+    "timing": "transcribed"
+   },
+   {
+    "text": "closure.",
+    "s": 13.8,
+    "e": 14.1,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "But",
+    "s": 14.801,
+    "e": 14.924,
+    "timing": "transcribed"
+   },
+   {
+    "text": "according",
+    "s": 14.924,
+    "e": 15.224,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 15.224,
+    "e": 15.544,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Six",
+    "s": 15.544,
+    "e": 15.724,
+    "timing": "transcribed"
+   },
+   {
+    "text": "A",
+    "s": 15.724,
+    "e": 16.017,
+    "timing": "estimated"
+   },
+   {
+    "text": "B",
+    "s": 16.017,
+    "e": 16.311,
+    "timing": "estimated"
+   },
+   {
+    "text": "C,",
+    "s": 16.311,
+    "e": 16.604,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 16.604,
+    "e": 16.644,
+    "timing": "transcribed"
+   },
+   {
+    "text": "work",
+    "s": 16.644,
+    "e": 16.844,
+    "timing": "transcribed"
+   },
+   {
+    "text": "had",
+    "s": 16.844,
+    "e": 17.024,
+    "timing": "transcribed"
+   },
+   {
+    "text": "called",
+    "s": 17.024,
+    "e": 17.244,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 17.244,
+    "e": 17.484,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lane",
+    "s": 17.484,
+    "e": 17.724,
+    "timing": "transcribed"
+   },
+   {
+    "text": "closures,",
+    "s": 17.724,
+    "e": 18.184,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 18.504,
+    "e": 18.644,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 18.644,
+    "e": 18.784,
+    "timing": "transcribed"
+   },
+   {
+    "text": "full",
+    "s": 18.784,
+    "e": 18.964,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shutdown.",
+    "s": 18.964,
+    "e": 19.324,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "The",
+    "s": 20.001,
+    "e": 20.084,
+    "timing": "transcribed"
+   },
+   {
+    "text": "port",
+    "s": 20.084,
+    "e": 20.264,
+    "timing": "transcribed"
+   },
+   {
+    "text": "authority",
+    "s": 20.264,
+    "e": 20.624,
+    "timing": "transcribed"
+   },
+   {
+    "text": "told",
+    "s": 20.624,
+    "e": 20.944,
+    "timing": "transcribed"
+   },
+   {
+    "text": "CBS",
+    "s": 20.944,
+    "e": 21.464,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Philadelphia",
+    "s": 21.464,
+    "e": 21.964,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 22.501,
+    "e": 22.604,
+    "timing": "estimated"
+   },
+   {
+    "text": "high",
+    "s": 22.604,
+    "e": 22.884,
+    "timing": "transcribed"
+   },
+   {
+    "text": "winds",
+    "s": 22.884,
+    "e": 23.164,
+    "timing": "transcribed"
+   },
+   {
+    "text": "loosened",
+    "s": 23.164,
+    "e": 23.604,
+    "timing": "transcribed"
+   },
+   {
+    "text": "equipment",
+    "s": 23.604,
+    "e": 24.064,
+    "timing": "transcribed"
+   },
+   {
+    "text": "set",
+    "s": 24.379,
+    "e": 24.544,
+    "timing": "estimated"
+   },
+   {
+    "text": "up",
+    "s": 24.544,
+    "e": 24.704,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 24.704,
+    "e": 24.844,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 24.844,
+    "e": 24.944,
+    "timing": "transcribed"
+   },
+   {
+    "text": "upcoming",
+    "s": 24.944,
+    "e": 25.304,
+    "timing": "transcribed"
+   },
+   {
+    "text": "painting",
+    "s": 25.304,
+    "e": 25.604,
+    "timing": "transcribed"
+   },
+   {
+    "text": "project.",
+    "s": 25.604,
+    "e": 26.184,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "By",
+    "s": 26.751,
+    "e": 26.844,
+    "timing": "transcribed"
+   },
+   {
+    "text": "CBS",
+    "s": 26.844,
+    "e": 27.244,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Philadelphia's",
+    "s": 27.244,
+    "e": 27.944,
+    "timing": "transcribed"
+   },
+   {
+    "text": "morning",
+    "s": 27.944,
+    "e": 28.084,
+    "timing": "transcribed"
+   },
+   {
+    "text": "update,",
+    "s": 28.084,
+    "e": 28.544,
+    "timing": "transcribed"
+   },
+   {
+    "text": "emergency",
+    "s": 28.969,
+    "e": 29.244,
+    "timing": "estimated"
+   },
+   {
+    "text": "repairs",
+    "s": 29.244,
+    "e": 29.884,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 29.884,
+    "e": 30.104,
+    "timing": "transcribed"
+   },
+   {
+    "text": "already",
+    "s": 30.104,
+    "e": 30.444,
+    "timing": "transcribed"
+   },
+   {
+    "text": "underway.",
+    "s": 30.444,
+    "e": 30.864,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Later",
+    "s": 31.494,
+    "e": 31.704,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 31.704,
+    "e": 31.944,
+    "timing": "transcribed"
+   },
+   {
+    "text": "morning,",
+    "s": 31.944,
+    "e": 32.284,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Six",
+    "s": 32.504,
+    "e": 32.744,
+    "timing": "transcribed"
+   },
+   {
+    "text": "A",
+    "s": 32.744,
+    "e": 32.957,
+    "timing": "estimated"
+   },
+   {
+    "text": "B",
+    "s": 32.957,
+    "e": 33.171,
+    "timing": "estimated"
+   },
+   {
+    "text": "C",
+    "s": 33.171,
+    "e": 33.384,
+    "timing": "estimated"
+   },
+   {
+    "text": "still",
+    "s": 33.384,
+    "e": 33.604,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reported",
+    "s": 33.604,
+    "e": 33.964,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 33.964,
+    "e": 34.164,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bridge",
+    "s": 34.164,
+    "e": 34.344,
+    "timing": "transcribed"
+   },
+   {
+    "text": "closed,",
+    "s": 34.344,
+    "e": 34.784,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 35.229,
+    "e": 35.304,
+    "timing": "estimated"
+   },
+   {
+    "text": "no",
+    "s": 35.304,
+    "e": 35.584,
+    "timing": "transcribed"
+   },
+   {
+    "text": "estimate",
+    "s": 35.584,
+    "e": 35.924,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 35.924,
+    "e": 36.184,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reopening.",
+    "s": 36.184,
+    "e": 36.524,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Before",
+    "s": 37.516,
+    "e": 37.739,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 37.739,
+    "e": 37.919,
+    "timing": "transcribed"
+   },
+   {
+    "text": "next",
+    "s": 37.919,
+    "e": 38.199,
+    "timing": "transcribed"
+   },
+   {
+    "text": "crossing,",
+    "s": 38.199,
+    "e": 38.619,
+    "timing": "transcribed"
+   },
+   {
+    "text": "check",
+    "s": 38.999,
+    "e": 39.199,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 39.199,
+    "e": 39.399,
+    "timing": "transcribed"
+   },
+   {
+    "text": "port",
+    "s": 39.399,
+    "e": 39.559,
+    "timing": "transcribed"
+   },
+   {
+    "text": "authority's",
+    "s": 39.559,
+    "e": 40.119,
+    "timing": "transcribed"
+   },
+   {
+    "text": "live",
+    "s": 40.119,
+    "e": 40.339,
+    "timing": "transcribed"
+   },
+   {
+    "text": "travel",
+    "s": 40.339,
+    "e": 40.739,
+    "timing": "transcribed"
+   },
+   {
+    "text": "advisories.",
+    "s": 40.739,
+    "e": 41.279,
+    "timing": "transcribed"
+   },
+   {
+    "text": "If",
+    "s": 41.879,
+    "e": 41.999,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 41.999,
+    "e": 42.179,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 42.179,
+    "e": 42.319,
+    "timing": "transcribed"
+   },
+   {
+    "text": "headed",
+    "s": 42.319,
+    "e": 42.519,
+    "timing": "transcribed"
+   },
+   {
+    "text": "across",
+    "s": 42.519,
+    "e": 42.839,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 42.839,
+    "e": 43.059,
+    "timing": "transcribed"
+   },
+   {
+    "text": "morning,",
+    "s": 43.059,
+    "e": 43.399,
+    "timing": "transcribed"
+   },
+   {
+    "text": "which",
+    "s": 43.899,
+    "e": 44.039,
+    "timing": "transcribed"
+   },
+   {
+    "text": "crossing",
+    "s": 44.039,
+    "e": 44.399,
+    "timing": "transcribed"
+   },
+   {
+    "text": "did",
+    "s": 44.399,
+    "e": 44.599,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 44.599,
+    "e": 44.759,
+    "timing": "transcribed"
+   },
+   {
+    "text": "use",
+    "s": 44.759,
+    "e": 44.999,
+    "timing": "transcribed"
+   },
+   {
+    "text": "instead?",
+    "s": 44.999,
+    "e": 45.339,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 45.464,
+ "duration": 46.019,
+ "pauses": [
+  [
+   3.958,
+   4.528
+  ],
+  [
+   7.359,
+   7.672
+  ],
+  [
+   8.896,
+   9.465
+  ],
+  [
+   14.201,
+   14.801
+  ],
+  [
+   19.482,
+   20.001
+  ],
+  [
+   22.216,
+   22.501
+  ],
+  [
+   24.129,
+   24.379
+  ],
+  [
+   26.238,
+   26.75
+  ],
+  [
+   28.598,
+   28.969
+  ],
+  [
+   30.986,
+   31.493
+  ],
+  [
+   34.913,
+   35.229
+  ],
+  [
+   36.715,
+   37.515
+  ],
+  [
+   38.727,
+   39.018
+  ],
+  [
+   41.459,
+   41.897
+  ],
+  [
+   43.499,
+   43.912
+  ],
+  [
+   45.463,
+   46.019
+  ]
+ ],
+ "matched_words": 119,
+ "total_words": 128,
+ "removed": 0.12,
+ "added": 0.33
+}

@@ -1,0 +1,564 @@
+{
+  "run_id": "20261126-095517-8333",
+  "started": "2026-11-26T09:55:18",
+  "status": "rejected_script",
+  "region": "US",
+  "requested_topic": "How to tell if a Black Friday deal is actually a discount",
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": false,
+      "value": 1,
+      "threshold": 0,
+      "severity": "block",
+      "detail": "script is 150 words; target 96-129"
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 150,
+      "threshold": [
+        28,
+        266
+      ],
+      "severity": "block",
+      "detail": "publishable range for the target platforms"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.24,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "The script says some Black Friday deals may not be real discounts, so shoppers should check the exact item\u2019s recent price history and compare total costs before buying.",
+      "threshold": "plain retell + clear hook + resolved ending",
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    }
+  ],
+  "notes": [
+    "showrunner risk: The exact topic was recently covered, so skip this repeat.",
+    "showrunner risk: The headlines don't establish any specific product's price history or guarantee a lower price after the holidays."
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "How to tell if a Black Friday deal is actually a discount",
+    "archetype": "explainer",
+    "angle": "A sale tag can tell you how far the price fell from the number on the sticker, but not whether buying now beats waiting.",
+    "audience_value": "A simple rule for deciding whether to buy or wait: compare today's price with what the item has actually sold for, not just the crossed-out price.",
+    "emotion": "curiosity",
+    "why_now": "Black Friday deals are already live, and ABC7 reports that some items may be cheaper after the holidays.",
+    "headline_ids": [
+      0,
+      2,
+      8,
+      9
+    ],
+    "suitability": 7,
+    "target_duration_s": 45,
+    "risks": [
+      "The exact topic was recently covered, so skip this repeat.",
+      "The headlines don't establish any specific product's price history or guarantee a lower price after the holidays."
+    ],
+    "ticker": "",
+    "skip": true
+  },
+  "headlines": [
+    {
+      "id": 0,
+      "title": "The New York Times. . Shop smarter this Black Friday. Our Deals team tracks prices on thousands of Wirecutter picks all year round and has been monitoring early sales, vetting every ostensible discount for quality. - Facebook",
+      "source": "Facebook",
+      "date": "Wed, 25 Nov 2026 20:40:24 GMT",
+      "topic": "How to tell if a Black Friday deal is actually a discount"
+    },
+    {
+      "id": 2,
+      "title": "Searching for Black Friday deals? Here's how to tell if you're really getting a bargain - NBC Chicago",
+      "source": "NBC Chicago",
+      "date": "Tue, 24 Nov 2026 23:47:15 GMT",
+      "topic": "How to tell if a Black Friday deal is actually a discount"
+    },
+    {
+      "id": 8,
+      "title": "Black Friday deals can be tempting, but experts say some items are cheaper after the holidays - ABC7 New York",
+      "source": "ABC7 New York",
+      "date": "Thu, 26 Nov 2026 00:22:43 GMT",
+      "topic": "How to tell if a Black Friday deal is actually a discount"
+    },
+    {
+      "id": 9,
+      "title": "The 150 Best Black Friday Deals Live Right Now | Reviews by Wirecutter - The New York Times",
+      "source": "The New York Times",
+      "date": "Wed, 25 Nov 2026 21:26:07 GMT",
+      "topic": "How to tell if a Black Friday deal is actually a discount"
+    }
+  ],
+  "host": {
+    "name": "Maya Chen",
+    "role": "News & explainers",
+    "voice_persona": "warm",
+    "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+    "voice_id": "marin",
+    "channel": "Signal & Story"
+  },
+  "playbook": {
+    "archetype": "explainer",
+    "version": 1,
+    "slot": "champion"
+  },
+  "target_duration_s": 45,
+  "research": {
+    "query": "Research a short-form news explainer for US viewers.\nTopic: How to tell if a Black Friday deal is actually a discount\nAngle: A sale tag can tell you how far the price fell from the number on the sticker, but not whether buying now beats waiting.\nWhy it matters: A simple rule for deciding whether to buy or wait: compare today's price with what the item has actually sold for, not just the crossed-out price.\nRecent coverage:\n- The New York Times. . Shop smarter this Black Friday. Our Deals team tracks prices on thousands of Wirecutter picks all year round and has been monitoring early sales, vetting every ostensible discount for quality. - Facebook (Facebook)\n- Searching for Black Friday deals? Here's how to tell if you're really getting a bargain - NBC Chicago (NBC Chicago)\n- Black Friday deals can be tempting, but experts say some items are cheaper after the holidays - ABC7 New York (ABC7 New York)\n- The 150 Best Black Friday Deals Live Right Now | Reviews by Wirecutter - The New York Times (The New York Times)\nFind the primary reporting or authoritative sources. Establish what happened, who is affected, the key facts and numbers, necessary context, what remains uncertain, and why this matters. Do not infer missing facts. Return a concise, sourced explanation.",
+    "answer": "### Short-form explainer\n\n**A crossed-out price tells you the gap from the sticker\u2014not whether today is the best time to buy.** A November 2026 study of 351 products featured on Amazon\u2019s Black Friday and Cyber Monday deal pages in 2024 and 2025 found that 29.1% cost the same or more during the sale than their lowest price in the previous 30 days. Looking back 90 days, 57.3% were no cheaper than an earlier low. The study covered selected Amazon deals, not every retailer or product. ([groundworkcollaborative.org](https://groundworkcollaborative.org/work/amazon/?utm_source=openai))\n\nAmazon disputes the findings. It says the sample was too small and flawed, and says its own review found 98% of the products were at or below their prior 30-day price. That disagreement is a reminder: a deal badge\u2014or a study of a limited sample\u2014doesn\u2019t settle whether a specific item is a bargain. ([aboutamazon.com](https://www.aboutamazon.com/news/company-news/amazon-deal-event-pricing?utm_source=openai))\n\n**A practical rule:** check the exact model\u2019s price history and compare its current price at other sellers, including shipping and fees. The FTC says a former-price comparison should be based on a genuine price the item was offered at regularly\u2014not a fictitious inflated price. And history can show what an item cost before, but not whether it will get cheaper later. ([govinfo.gov](https://www.govinfo.gov/app/details/CFR-2026-title16-vol1/CFR-2026-title16-vol1-part233?utm_source=openai))\n\n**Why it matters:** Black Friday is November 27, 2026, but the sale tag alone can\u2019t answer the shopper\u2019s real question: *Does buying now beat waiting?* A price history can help judge today\u2019s offer; it cannot guarantee tomorrow\u2019s price.",
+    "sources": [
+      {
+        "title": "Deal or Decoy? Amazon\u2019s Deceptive Discounts - Groundwork Collaborative",
+        "url": "https://groundworkcollaborative.org/work/amazon/"
+      },
+      {
+        "title": "Amazon\u2019s deal-event pricing: correcting the record",
+        "url": "https://www.aboutamazon.com/news/company-news/amazon-deal-event-pricing"
+      },
+      {
+        "title": "16 CFR 233 - GUIDES AGAINST DECEPTIVE PRICING",
+        "url": "https://www.govinfo.gov/app/details/CFR-2026-title16-vol1/CFR-2026-title16-vol1-part233"
+      }
+    ],
+    "searches": [
+      "site:ftc.gov reference pricing former price sale claims price comparison guidance",
+      "site:consumerreports.org Black Friday prices historical price tracker deal discount wait after holidays",
+      "site:nytimes.com/wirecutter Black Friday deals price history how we vet discounts 2026",
+      "Black Friday discounts historical prices study 2025 2026 price history authoritative",
+      "Groundwork Collaborative report Black Friday Amazon deals 2026 350 products 30 day 90 day",
+      "site:ftc.gov Guides Against Deceptive Pricing former price comparison 16 CFR 233",
+      "site:adobe.com 2025 holiday shopping forecast Black Friday discounts historical price",
+      "site:wirecutter.com Black Friday deals how we track prices price history",
+      "site:groundworkcollaborative.org \"Deal or Decoy\" Amazon Black Friday 2026",
+      "site:aboutamazon.com Groundwork Collaborative Black Friday report November 2026 response",
+      "site:ecfr.gov 16 CFR Part 233 former price comparisons",
+      "site:ftc.gov consumer advice compare prices Black Friday deal price history",
+      "16 CFR 233.1 former price comparisons eCFR bona fide price",
+      "FTC Guides Against Deceptive Pricing 16 CFR 233.1 official"
+    ]
+  },
+  "cold_viewer": {
+    "understood": true,
+    "retell": "The script says some Black Friday deals may not be real discounts, so shoppers should check the exact item\u2019s recent price history and compare total costs before buying.",
+    "opening_promise": "The opening clearly tells viewers to check what the exact model cost last month because the sale tag alone cannot show whether it is a good deal.",
+    "ending_payoff": "The ending gives a practical choice: wait and set a price alert if you have seen it cheaper, or buy now if you need it and it matches its recent low; it closes by asking how much savings would make waiting worthwhile.",
+    "confusion": ""
+  },
+  "script": {
+    "title": "Is That Black Friday Deal Really a Discount?",
+    "description": "A sale tag shows a comparison, not a prediction. Sources: Groundwork Collaborative, Amazon and the FTC. #BlackFriday #Shopping #Deals #PriceHistory",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "Before you buy a sale item, check what that exact model cost last month. The tag alone can't tell you if it's a good deal.",
+        "text": "Is that sale actually a good deal?",
+        "kicker": "Before you buy",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "shopping sale price tag",
+          "person shopping online"
+        ],
+        "emphasis": [
+          "that exact model"
+        ]
+      },
+      {
+        "kind": "title",
+        "vo": "So is that Black Friday deal really a discount?",
+        "text": "Is that deal really a discount?",
+        "kicker": "Black Friday",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "black friday sale store",
+          "online shopping laptop"
+        ],
+        "emphasis": []
+      },
+      {
+        "kind": "text",
+        "vo": "If the crossed-out number is the seller's old price, the FTC says it should be a price the seller actually offered regularly.",
+        "text": "The old price should be real",
+        "kicker": "How it works",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "discount price tag close up",
+          "retail store sale sign"
+        ],
+        "emphasis": [
+          "offered regularly"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "Groundwork Collaborative studied selected Amazon holiday deals from twenty twenty four and twenty twenty five. About twenty nine percent cost at least as much as their previous thirty-day low.",
+        "text": "",
+        "kicker": "The evidence",
+        "value": "~29%",
+        "value_cue": "About twenty nine percent",
+        "label": "Selected Amazon deals no cheaper than their previous 30-day low",
+        "source": "Groundwork Collaborative",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "online shopping discount laptop",
+          "person comparing prices phone"
+        ],
+        "emphasis": [
+          "their previous thirty-day low"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Amazon disputes the study, saying the sample was too small and flawed.",
+        "text": "Amazon disputes the findings",
+        "kicker": "The response",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "warehouse packages conveyor",
+          "online shopping phone screen"
+        ],
+        "emphasis": []
+      },
+      {
+        "kind": "text",
+        "vo": "For your purchase, check the exact model's price history. Compare sellers' totals, including shipping and fees.",
+        "text": "Check history and final prices",
+        "kicker": "Your purchase",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "person comparing prices laptop",
+          "shopping checkout phone"
+        ],
+        "emphasis": [
+          "shipping and fees"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "Seen it cheaper and can wait? Set an alert. Need it now and it matches its recent low? Buying may make sense, even if it gets cheaper later. How much would you need to save to wait?",
+        "text": "Check the history. Buy or wait?",
+        "kicker": "Your decision",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "person thinking shopping phone",
+          "online shopping laptop home"
+        ],
+        "emphasis": [
+          "even if it gets cheaper later"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 6,
+      "clarity": 9,
+      "emotional_arc": 6,
+      "value": 8,
+      "novelty": 4,
+      "factuality": 9,
+      "pacing": 6,
+      "cta": 7
+    },
+    "issues": [
+      {
+        "id": "n1",
+        "beat": 3,
+        "criterion": "novelty",
+        "severity": "major",
+        "problem": "The disputed Amazon statistic adds evidence, but it doesn't show a shopper how a sale tag and a price chart can lead to different decisions. That's the missing reason to revisit a topic the channel just covered.",
+        "fix": "Once an exact-model price history is verified, replace the study and rebuttal with this fill-in VO: \u201cThe tag says [sale price], down from [crossed-out price]. But this exact model was [verified lower price] on [date]. So if you can wait, set an alert at that lower price.\u201d"
+      },
+      {
+        "id": "n2",
+        "beat": 0,
+        "criterion": "hook",
+        "severity": "major",
+        "problem": "The hook no longer overpromises, but 'Before you buy a sale item' is generic in the first two seconds. The spoken title then asks a question the hook has already raised.",
+        "fix": "Use hook VO: \u201cBlack Friday tip: check what that exact model cost last month.\u201d Keep the title card and give it a spoken line that advances the argument: \u201cThe crossed-out price isn't the same as the recent low.\u201d"
+      }
+    ],
+    "rulings": [
+      {
+        "id": "lint1",
+        "decision": "concede",
+        "reason": "Keep spoken audio on the title beat to satisfy the renderer; it doesn't have to repeat the on-screen question."
+      },
+      {
+        "id": "n2",
+        "decision": "hold",
+        "reason": "The revision fixes the promise, but naming Black Friday on the following beat doesn't help the first two seconds. The hook still needs to identify the occasion and give viewers a reason to stop."
+      },
+      {
+        "id": "n4",
+        "decision": "concede",
+        "reason": "The conditional now correctly limits the FTC guidance to comparisons with the seller's former price."
+      },
+      {
+        "id": "n5",
+        "decision": "concede",
+        "reason": "Moving shipping and fees into their own beat lets the ending focus on the buy-or-wait decision."
+      }
+    ],
+    "unsupported_claims": [],
+    "strongest_moment": "\u201cSeen it cheaper and can wait? Set an alert.\u201d It turns a price-history check into a concrete decision without promising the price will fall again.",
+    "ship_condition": "Honor the skip flag unless a fresh, verified price history for one exact model becomes the spine of the explainer.",
+    "summary": "The revision is clearer: the FTC claim is properly scoped, and the ending gives viewers a usable rule. But the opening still spends two beats on one idea, and the disputed study doesn't make this repeat feel fresh. Show one real price chart and let viewers make the call.",
+    "weighted": 7.24,
+    "lint": [
+      "script is 150 words; target 96-129"
+    ],
+    "verdict": "revise"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 6.43,
+      "lint": 1,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 7,
+        "emotional_arc": 6,
+        "value": 7,
+        "novelty": 4,
+        "factuality": 8,
+        "pacing": 5,
+        "cta": 6
+      },
+      "notes": 3
+    },
+    {
+      "attempt": 2,
+      "weighted": 7.07,
+      "lint": 1,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 8,
+        "novelty": 4,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 7
+      },
+      "notes": 3
+    },
+    {
+      "attempt": 3,
+      "weighted": 7.24,
+      "lint": 1,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 9,
+        "emotional_arc": 6,
+        "value": 8,
+        "novelty": 4,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 7
+      },
+      "notes": 2
+    }
+  ],
+  "negotiation": {
+    "result": "stalemate",
+    "revisions": 2,
+    "arbitration": null,
+    "transcript": [
+      {
+        "round": 1,
+        "angle": "A sale tag shows a comparison, not a prediction: use the exact model\u2019s price history to judge whether to buy or wait.",
+        "gain": 0.64,
+        "fixed_hard_failures": false,
+        "responses": [
+          {
+            "id": "lint1",
+            "decision": "accept",
+            "reason": "Shortened the narration to fit the target."
+          },
+          {
+            "id": "n1",
+            "decision": "accept",
+            "reason": "Removed the potentially misleading comparison and included Amazon\u2019s objection."
+          },
+          {
+            "id": "n2",
+            "decision": "accept",
+            "reason": "Cut the repeated spoken title. The hook leaves the topic name for the on-screen title, as required."
+          },
+          {
+            "id": "n3",
+            "decision": "accept",
+            "reason": "Added a conditional buy-or-wait rule, while keeping the uncertainty about future prices."
+          }
+        ],
+        "rulings": [
+          {
+            "id": "n2",
+            "decision": "hold",
+            "reason": "The silent title fixes the repeated setup, but it appears after the hook. The first spoken sentence still needs to tell a cold viewer this is about Black Friday."
+          }
+        ]
+      },
+      {
+        "round": 2,
+        "angle": "A sale tag compares prices; checking the exact model\u2019s history helps judge today\u2019s offer, but cannot predict whether waiting will pay off.",
+        "gain": 0.17,
+        "fixed_hard_failures": false,
+        "responses": [
+          {
+            "id": "lint1",
+            "decision": "accept",
+            "reason": "Added spoken title audio to satisfy the renderer."
+          },
+          {
+            "id": "n2",
+            "decision": "accept",
+            "reason": "Replaced the unsupported promise with a price-history check. The title must be spoken for the renderer, and Black Friday is named there rather than in the hook."
+          },
+          {
+            "id": "n4",
+            "decision": "accept",
+            "reason": "Specified that the FTC guidance concerns the seller\u2019s former price."
+          },
+          {
+            "id": "n5",
+            "decision": "accept",
+            "reason": "Split the practical checks from the buy-or-wait decision so the ending has room to breathe."
+          }
+        ],
+        "rulings": [
+          {
+            "id": "lint1",
+            "decision": "concede",
+            "reason": "Keep spoken audio on the title beat to satisfy the renderer; it doesn't have to repeat the on-screen question."
+          },
+          {
+            "id": "n2",
+            "decision": "hold",
+            "reason": "The revision fixes the promise, but naming Black Friday on the following beat doesn't help the first two seconds. The hook still needs to identify the occasion and give viewers a reason to stop."
+          },
+          {
+            "id": "n4",
+            "decision": "concede",
+            "reason": "The conditional now correctly limits the FTC guidance to comparisons with the seller's former price."
+          },
+          {
+            "id": "n5",
+            "decision": "concede",
+            "reason": "Moving shipping and fees into their own beat lets the ending focus on the buy-or-wait decision."
+          }
+        ]
+      }
+    ]
+  },
+  "reason": "script.lint=1",
+  "finished": "2026-11-26T09:57:40",
+  "cost_usd": 0.150387,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.006522,
+    "research": 0.043831,
+    "writing": 0.09992,
+    "script_qa": 0.000114
+  },
+  "ai_calls": 10,
+  "export_errors": [],
+  "errors": []
+}

@@ -1,0 +1,245 @@
+{
+ "result": "stalemate",
+ "revisions": 2,
+ "arbitration": null,
+ "transcript": [
+  {
+   "round": 1,
+   "angle": "A quasar seen 630 million years after the Big Bang takes Euclid 40 million years beyond its own previous record, with Webb helping confirm it.",
+   "gain": 0.09,
+   "fixed_hard_failures": true,
+   "responses": [
+    {
+     "id": "lint1",
+     "decision": "accept",
+     "reason": "Shortened the narration to fit the required range."
+    },
+    {
+     "id": "fact1",
+     "decision": "accept",
+     "reason": "Removed the Earth-orbits comparison."
+    },
+    {
+     "id": "fact2",
+     "decision": "accept",
+     "reason": "Removed the calendar comparison and retained the distinction between observation and formation."
+    },
+    {
+     "id": "fact3",
+     "decision": "accept",
+     "reason": "Removed the unsupported explanation of light travel."
+    },
+    {
+     "id": "n1",
+     "decision": "accept",
+     "reason": "The hook now opens on the early-universe image and the record gap, without adding an unsupported claim about light."
+    },
+    {
+     "id": "n2",
+     "decision": "accept",
+     "reason": "Cut the stat beat and put the record gap in the opening and title card. The later beat distinguishes the observation from the formation date."
+    },
+    {
+     "id": "n3",
+     "decision": "accept",
+     "reason": "Used the more specific question and retained the required closing phrase."
+    },
+    {
+     "id": "n4",
+     "decision": "accept",
+     "reason": "Labeled the visuals as illustrative on every beat; the unsupported light-travel beat was removed."
+    }
+   ],
+   "rulings": []
+  },
+  {
+   "round": 2,
+   "angle": "A glimpse of a quasar in the young universe reaches 40 million years earlier than Euclid's previous record, with Webb helping confirm it.",
+   "gain": 1.04,
+   "fixed_hard_failures": false,
+   "responses": [
+    {
+     "id": "n1",
+     "decision": "accept",
+     "reason": "The opener now establishes the snapshot without implying when the quasar formed."
+    },
+    {
+     "id": "n5",
+     "decision": "accept",
+     "reason": "The turn now names the snapshot and explains why seeing isn't the same as forming."
+    },
+    {
+     "id": "n2",
+     "decision": "accept",
+     "reason": "The record comparison now explicitly says earlier and identifies it as Euclid's own record."
+    }
+   ],
+   "rulings": []
+  }
+ ],
+ "script": {
+  "title": "Euclid and Webb\u2019s Window Into the Early Universe",
+  "description": "Euclid has broken its own distant-quasar record, with Webb helping confirm the finding. Sources: European Space Agency, Nature World News. Visuals are illustrative. #Euclid #Webb #Space #Astronomy",
+  "beats": [
+   {
+    "kind": "hook",
+    "vo": "How can a quasar appear six hundred thirty million years after the Big Bang... and still break a record by forty million years?",
+    "text": "A quasar from the early universe",
+    "kicker": "Illustrative visualization",
+    "value": "",
+    "value_cue": "",
+    "label": "",
+    "source": "",
+    "date": "",
+    "highlight": "",
+    "highlight_cue": "",
+    "cta": "",
+    "cta_cue": "",
+    "turn": false,
+    "queries": [
+     "deep space stars",
+     "galaxy animation"
+    ],
+    "emphasis": [
+     "forty million years"
+    ]
+   },
+   {
+    "kind": "title",
+    "vo": "The European Space Agency says Euclid beat its own previous quasar record by forty million years.",
+    "text": "40 million years beyond Euclid\u2019s record",
+    "kicker": "Illustrative visualization",
+    "value": "",
+    "value_cue": "",
+    "label": "",
+    "source": "",
+    "date": "",
+    "highlight": "",
+    "highlight_cue": "",
+    "cta": "",
+    "cta_cue": "",
+    "turn": false,
+    "queries": [
+     "space telescope animation",
+     "stars in space"
+    ],
+    "emphasis": [
+     "its own previous quasar record"
+    ]
+   },
+   {
+    "kind": "headline",
+    "vo": "Nature World News reports that Euclid and the James Webb Space Telescope confirmed the quasar.",
+    "text": "Euclid and Webb confirmed the quasar",
+    "kicker": "Illustrative visualization",
+    "value": "",
+    "value_cue": "",
+    "label": "",
+    "source": "Nature World News",
+    "date": "Nov 24, 2026",
+    "highlight": "confirmed the quasar",
+    "highlight_cue": "confirmed the quasar",
+    "cta": "",
+    "cta_cue": "",
+    "turn": false,
+    "queries": [
+     "space telescope animation",
+     "deep space galaxy"
+    ],
+    "emphasis": []
+   },
+   {
+    "kind": "text",
+    "vo": "That date tells us when we see the quasar, not necessarily when it formed. That's a distinction worth remembering.",
+    "text": "Seen then, not necessarily born then",
+    "kicker": "Illustrative visualization",
+    "value": "",
+    "value_cue": "",
+    "label": "",
+    "source": "",
+    "date": "",
+    "highlight": "",
+    "highlight_cue": "",
+    "cta": "",
+    "cta_cue": "",
+    "turn": true,
+    "queries": [
+     "universe animation",
+     "distant galaxy stars"
+    ],
+    "emphasis": [
+     "not necessarily when it formed"
+    ]
+   },
+   {
+    "kind": "end",
+    "vo": "If you could look back at one moment in the universe's history, what would you want to see? Tell me below",
+    "text": "What moment would you look back at?",
+    "kicker": "Illustrative visualization",
+    "value": "",
+    "value_cue": "",
+    "label": "",
+    "source": "",
+    "date": "",
+    "highlight": "",
+    "highlight_cue": "",
+    "cta": "What do you think? Comment below.",
+    "cta_cue": "Tell me below",
+    "turn": false,
+    "queries": [
+     "night sky stars",
+     "galaxy deep space"
+    ],
+    "emphasis": [
+     "one moment"
+    ]
+   }
+  ]
+ },
+ "review": {
+  "scores": {
+   "hook": 6,
+   "clarity": 6,
+   "emotional_arc": 4,
+   "value": 6,
+   "novelty": 5,
+   "factuality": 8,
+   "pacing": 6,
+   "cta": 7
+  },
+  "issues": [
+   {
+    "id": "n1",
+    "beat": 0,
+    "criterion": "hook",
+    "severity": "major",
+    "problem": "The 630-million-year snapshot is finally in the opener, but \u201cHow can a quasar appear\u2026\u201d makes viewers solve a puzzle before they know what the two numbers measure. \u201cAppear\u201d also risks sounding like \u201cform.\u201d",
+    "fix": "Replace the VO with: \u201cThe universe was just 630 million years old in this glimpse of a distant quasar.\u201d Put \u201c630 million years after the Big Bang\u201d on screen from the first frame."
+   },
+   {
+    "id": "n5",
+    "beat": 3,
+    "criterion": "emotional_arc",
+    "severity": "major",
+    "problem": "\u201cThat date\u201d follows a card dated Nov 24, 2026, so its referent is unclear. \u201cThat's a distinction worth remembering\u201d then turns the payoff into a lecture instead of showing why the distinction matters.",
+    "fix": "Replace the VO with: \u201cThe light took time to reach us. So this is a glimpse of the quasar when the universe was 630 million years old\u2014not a record of when it formed.\u201d"
+   },
+   {
+    "id": "n2",
+    "beat": 1,
+    "criterion": "pacing",
+    "severity": "minor",
+    "problem": "The analogies are gone, but the current cut says \u201cforty million years\u201d in consecutive beats without plainly saying \u201cearlier.\u201d The proposed opener leaves room for this beat to deliver that comparison once.",
+    "fix": "Replace the VO with: \u201cESA says that\u2019s 40 million years earlier in cosmic history than Euclid\u2019s previous quasar record.\u201d Use the on-screen text \u201c40 million years earlier \u00b7 Euclid\u2019s own record.\u201d"
+   }
+  ],
+  "rulings": [],
+  "unsupported_claims": [],
+  "strongest_moment": "\u201cSeen then, not necessarily born then\u201d is the sharpest line on screen: it makes the difference between a snapshot and a birth date memorable.",
+  "ship_condition": "Make the timing unmistakable: open on the 630-million-year snapshot, then state that it shows a point 40 million years earlier than Euclid\u2019s previous record.",
+  "summary": "The revision cuts both counting detours, labels every visualization, and ends with a question viewers can actually answer. But the opening still asks viewers to untangle two numbers, and removing the light-travel explanation cost the script its best payoff: why a distant quasar lets us see into the past.",
+  "weighted": 5.92,
+  "lint": [],
+  "verdict": "ok"
+ }
+}

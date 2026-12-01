@@ -1,0 +1,228 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 75,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 75,
+    "queries": [
+     "family packing car",
+     "airport crowd",
+     "storm clouds time-lapse"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/airport-crowd/29576548.mp4",
+    "in": 12.7,
+    "speed": 1.0,
+    "luma": 130.4,
+    "query": "airport crowd",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/crowd-of-travelers-lining-up-at-busy-airport-terminal-29576548/"
+    },
+    "motion": "loop"
+   }
+  ],
+  "tokens": []
+ },
+ {
+  "index": 1,
+  "kind": "title",
+  "start": 75,
+  "frames": 75,
+  "shots": [
+   {
+    "start": 75,
+    "frames": 75,
+    "queries": [
+     "usa map animation",
+     "holiday dinner table",
+     "news studio closeup"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/usa-map-animation/34343006.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 57.4,
+    "query": "usa map animation",
+    "credit": {
+     "author": "Nicola Narracci",
+     "url": "https://www.pexels.com/video/vibrant-neon-topographic-map-animation-34343006/"
+    }
+   }
+  ],
+  "tokens": []
+ },
+ {
+  "index": 2,
+  "kind": "headline",
+  "start": 150,
+  "frames": 60,
+  "shots": [
+   {
+    "start": 150,
+    "frames": 60,
+    "queries": [
+     "satellite storm map",
+     "rain on highway",
+     "windy city street"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/rain-on-highway/12604757.mp4",
+    "in": 2.4,
+    "speed": 1.0,
+    "luma": 131.9,
+    "query": "rain on highway",
+    "credit": {
+     "author": "Zero51  \u2764 \ud83c\uddf5\ud83c\uddf0",
+     "url": "https://www.pexels.com/video/view-from-a-car-driving-along-a-highway-during-rain-islamabad-pakistan-12604757/"
+    }
+   }
+  ],
+  "tokens": []
+ },
+ {
+  "index": 3,
+  "kind": "headline",
+  "start": 210,
+  "frames": 60,
+  "shots": [
+   {
+    "start": 210,
+    "frames": 60,
+    "queries": [
+     "coastal waves storm",
+     "city skyline rain",
+     "wind gust trees"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/city-skyline-rain/18075634.mp4",
+    "in": 26.15,
+    "speed": 1.0,
+    "luma": 165.0,
+    "query": "city skyline rain",
+    "credit": {
+     "author": "Luis Quintero",
+     "url": "https://www.pexels.com/video/a-city-skyline-is-seen-through-a-window-with-rain-18075634/"
+    }
+   }
+  ],
+  "tokens": []
+ },
+ {
+  "index": 4,
+  "kind": "headline",
+  "start": 270,
+  "frames": 60,
+  "shots": [
+   {
+    "start": 270,
+    "frames": 60,
+    "queries": [
+     "storm surge coast",
+     "flooded street at night",
+     "rain hitting window"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/flooded-street-at-night/39347109.mp4",
+    "in": 3.65,
+    "speed": 1.0,
+    "luma": 74.3,
+    "query": "flooded street at night",
+    "credit": {
+     "author": "Th2city Santana",
+     "url": "https://www.pexels.com/video/city-streets-flooded-during-heavy-night-rain-39347109/"
+    }
+   }
+  ],
+  "tokens": []
+ },
+ {
+  "index": 5,
+  "kind": "headline",
+  "start": 330,
+  "frames": 90,
+  "shots": [
+   {
+    "start": 330,
+    "frames": 90,
+    "queries": [
+     "Boston skyline rain",
+     "radar weather map",
+     "commuters umbrellas"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/boston-skyline-rain/31286546.mp4",
+    "in": 2.15,
+    "speed": 1.0,
+    "luma": 139.3,
+    "query": "Boston skyline rain",
+    "credit": {
+     "author": "Teju",
+     "url": "https://www.pexels.com/video/scenic-view-of-boston-skyline-across-river-31286546/"
+    }
+   }
+  ],
+  "tokens": []
+ },
+ {
+  "index": 6,
+  "kind": "headline",
+  "start": 420,
+  "frames": 90,
+  "shots": [
+   {
+    "start": 420,
+    "frames": 90,
+    "queries": [
+     "airport departures board delays",
+     "traffic jam rain",
+     "family at gas station umbrellas"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/airport-departures-board-delays/39290127.mp4",
+    "in": 1.65,
+    "speed": 1.0,
+    "luma": 139.6,
+    "query": "airport departures board delays",
+    "credit": {
+     "author": "Emrul Kausar Emon",
+     "url": "https://www.pexels.com/video/bangkok-airport-passengers-at-departure-board-39290127/"
+    }
+   }
+  ],
+  "tokens": []
+ },
+ {
+  "index": 7,
+  "kind": "end",
+  "start": 510,
+  "frames": 60,
+  "shots": [
+   {
+    "start": 510,
+    "frames": 60,
+    "queries": [
+     "driving in rain pov",
+     "airplane taxiing in rain",
+     "family at home planning"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/airport-crowd/29576548.mp4",
+    "speed": 1.0,
+    "query": "airport crowd",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/crowd-of-travelers-lining-up-at-busy-airport-terminal-29576548/"
+    },
+    "luma": 130.4,
+    "in": 10.7,
+    "motion": "loop"
+   }
+  ],
+  "tokens": []
+ }
+]

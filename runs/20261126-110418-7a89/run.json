@@ -1,0 +1,1438 @@
+{
+  "run_id": "20261126-110418-7a89",
+  "started": "2026-11-26T11:04:18",
+  "status": "failed_qa",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 200,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.34,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "The script weighs whether Cyclops and Xavier have meaningful roles in Avengers: Doomsday or are mainly there for nostalgia, using the available clues to pose a test rather than give a verdict.",
+      "threshold": "plain retell + clear hook + resolved ending",
+      "severity": "block",
+      "detail": "It offers concrete, attributed clues while clearly distinguishing them from proof, rather than pretending the script can confirm the characters\u2019 impact."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "track.duration",
+      "ok": true,
+      "value": 73.45,
+      "threshold": [
+        "youtube_shorts",
+        "instagram_reels",
+        "facebook_reels"
+      ],
+      "severity": "warn",
+      "detail": "79s: publishable on youtube_shorts, instagram_reels, facebook_reels"
+    },
+    {
+      "gate": "media.exists",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.has_video",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.has_audio",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": "no audio stream: video would ship silent"
+    },
+    {
+      "gate": "media.audio_level",
+      "ok": true,
+      "value": -17.5,
+      "threshold": -40,
+      "severity": "block",
+      "detail": "mean volume (dB)"
+    },
+    {
+      "gate": "media.silence",
+      "ok": true,
+      "value": 0.0,
+      "threshold": 0.35,
+      "severity": "block",
+      "detail": "fraction of runtime below -45 dB"
+    },
+    {
+      "gate": "media.duration",
+      "ok": true,
+      "value": 76.03,
+      "threshold": [
+        "youtube_shorts",
+        "instagram_reels",
+        "facebook_reels"
+      ],
+      "severity": "warn",
+      "detail": "76s: publishable on youtube_shorts, instagram_reels, facebook_reels"
+    },
+    {
+      "gate": "media.resolution",
+      "ok": true,
+      "value": "1080x1920",
+      "threshold": "1080x1920",
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.black_frames",
+      "ok": false,
+      "value": 0.052,
+      "threshold": 0.05,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.narration_alignment",
+      "ok": true,
+      "value": 0.99,
+      "threshold": 0.85,
+      "severity": "block",
+      "detail": "share of script words found in the narration audio"
+    },
+    {
+      "gate": "footage.relevance",
+      "ok": false,
+      "value": 2,
+      "threshold": 5,
+      "severity": "warn",
+      "detail": "'paper cast cards' fit 4: Hands sort papers across a desk; 'movie theater screen' fit 4: People standing beside bright theater screens; 'cinema marquee' fit 4: Old theater exterior with marquee; 'paper cast card' fit 4: Hands hold a blank card; 'hand placing card' fit 2: Hands arrange cards on a tab"
+    }
+  ],
+  "notes": [
+    "showrunner risk: Attribute the character descriptions to the actors and don\u2019t present them as confirmed plot outcomes.",
+    "showrunner risk: Don\u2019t treat the headline\u2019s 'final performance' wording as confirmation that Patrick Stewart is retiring or will never play Xavier again.",
+    "showrunner risk: Use original graphics or licensed visuals rather than assuming Marvel footage is cleared.",
+    "beat 2: cut cue 'Cyclops' not in vo order; shot dropped"
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "x men",
+    "archetype": "entertainment",
+    "angle": "Use Cyclops stepping out of Wolverine\u2019s shadow and Xavier serving as the film\u2019s conscience to ask a better question than who\u2019s back in Avengers: Doomsday: what does each returning X-Man get to do?",
+    "audience_value": "Give fans a spoiler-light way to tell the difference between a nostalgic cameo and a returning character with a real job in the story.",
+    "emotion": "curiosity",
+    "why_now": "James Marsden\u2019s new comments about Cyclops taking the lead and Patrick Stewart\u2019s interview about Xavier\u2019s role give fans something more concrete to discuss than the cast list.",
+    "headline_ids": [
+      59,
+      62,
+      64
+    ],
+    "suitability": 8,
+    "risks": [
+      "Attribute the character descriptions to the actors and don\u2019t present them as confirmed plot outcomes.",
+      "Don\u2019t treat the headline\u2019s 'final performance' wording as confirmation that Patrick Stewart is retiring or will never play Xavier again.",
+      "Use original graphics or licensed visuals rather than assuming Marvel footage is cleared."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 59,
+      "title": "\u2018To Me, My X-Men\u2019: James Marsden Says It Was \u2018Important\u2019 for Cyclops to Be a Leader in \u2018Avengers: Doomsday\u2019 After Taking a \u2018Back Seat to Wolverine\u2019 - Variety",
+      "source": "Variety",
+      "date": "Tue, 24 Nov 2026 20:31:00 GMT",
+      "topic": "x men"
+    },
+    {
+      "id": 62,
+      "title": "Inside Patrick Stewart\u2019s final performance: \u2018Xavier\u2019s the conscience in the movie\u2019 (exclusive) - Entertainment Weekly",
+      "source": "Entertainment Weekly",
+      "date": "Tue, 24 Nov 2026 18:00:00 GMT",
+      "topic": "x men"
+    },
+    {
+      "id": 64,
+      "title": "'X-Men's James Marsden On Cyclops Leading In 'Avengers: Doomsday' After Taking \"Back Seat To Wolverine\": \"It Was Important That My Return Felt Meaningful\" - Deadline",
+      "source": "Deadline",
+      "date": "Wed, 25 Nov 2026 00:22:00 GMT",
+      "topic": "x men"
+    }
+  ],
+  "host": {
+    "name": "Nina Reyes",
+    "role": "Culture & entertainment",
+    "voice_persona": "playful",
+    "character": "a witty culture correspondent with sharp taste and genuine warmth",
+    "voice_id": "coral",
+    "channel": "Signal & Story"
+  },
+  "playbook": {
+    "archetype": "entertainment",
+    "version": 1,
+    "slot": "champion"
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: x men\nAngle: Use Cyclops stepping out of Wolverine\u2019s shadow and Xavier serving as the film\u2019s conscience to ask a better question than who\u2019s back in Avengers: Doomsday: what does each returning X-Man get to do?\nWhy it matters: Give fans a spoiler-light way to tell the difference between a nostalgic cameo and a returning character with a real job in the story.\nRecent coverage:\n- \u2018To Me, My X-Men\u2019: James Marsden Says It Was \u2018Important\u2019 for Cyclops to Be a Leader in \u2018Avengers: Doomsday\u2019 After Taking a \u2018Back Seat to Wolverine\u2019 - Variety (Variety)\n- Inside Patrick Stewart\u2019s final performance: \u2018Xavier\u2019s the conscience in the movie\u2019 (exclusive) - Entertainment Weekly (Entertainment Weekly)\n- 'X-Men's James Marsden On Cyclops Leading In 'Avengers: Doomsday' After Taking \"Back Seat To Wolverine\": \"It Was Important That My Return Felt Meaningful\" - Deadline (Deadline)\n",
+    "answer": "### Story desk\n## Research note: X-Men in *Avengers: Doomsday*\n\n**Bottom line:** The useful question isn\u2019t simply which X-Men are returning; it\u2019s what the story asks them to do. The clearest early answer is **Cyclops as a leader** and **Xavier as a moral voice**\u2014but these are pre-release signals, not proof of how much either character affects the finished film.\n\n**What\u2019s happening / who\u2019s involved.** Marvel announced the *Avengers: Doomsday* ensemble on **March 26, 2025**, including James Marsden, Patrick Stewart, Ian McKellen, Kelsey Grammer, Alan Cumming and Rebecca Romijn. Disney\u2019s current page describes heroes from three universes facing an existential threat and lists the U.S. theatrical release as **December 18, 2026**. ([d23.com](https://d23.com/marvel-studios-announces-avengers-doomsday-cast/))\n\n**Timeline.**\n- **November 23, 2026:** Marvel released the final trailer. Its Cyclops moment\u2014\u201cTo me, my X-Men\u201d\u2014puts him in a visible rallying role. That\u2019s evidence of what the marketing shows, not a full account of his part in the film. ([au.variety.com](https://au.variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-42844/?utm_source=openai))\n- **November 24\u201325:** Marsden\u2019s comments were reported by *Variety* and *Deadline*. He said Cyclops had taken a back seat to Wolverine and other characters in earlier films, and that he wanted this return to have a \u201cgenuine purpose,\u201d not just be a nostalgic cameo. He also acknowledged the limits of time in a large ensemble film. ([cinepuuulse.com](https://cinepuuulse.com/story/to-me-my-x-men-james-marsden-says-it-was-important-for-cyclo-d3fe4d/?utm_source=openai))\n- **November 24:** Reporting on *Entertainment Weekly*\u2019s interview with co-director Joe Russo described Xavier as \u201cthe conscience in the movie.\u201d Russo pointed to an emotional scene with Magneto about forgiveness. Stewart died on **October 28, 2026**; *Doomsday* is reported as his final screen performance. ([thewrap.com](https://www.thewrap.com/creative-content/movies/patrick-stewart-professor-x-conscience-of-avengers-doomsday/?utm_source=openai))\n\n**Story test for the video:** Cyclops\u2019s *job* is leadership\u2014not merely a familiar entrance or catchphrase. Xavier\u2019s *job* is ethical perspective\u2014not simply a reunion with Magneto. Those are meaningful story functions to look for; the trailer and interviews don\u2019t establish screen time, consequences, or whether the other returning X-Men have comparable jobs.\n\n**Still unknown:** Marvel has not publicly laid out each X-Man\u2019s specific plot function. Marsden said he had not seen the finished film when discussing fan expectations, so his comments are an intention and preview, not a verdict on the final cut. ([gamesradar.com](https://www.gamesradar.com/entertainment/marvel-movies/cyclops-actor-james-marden-pushed-for-a-genuine-purpose-to-his-character-in-avengers-doomsday-i-didnt-want-to-appear-for-a-nostalgic-cameo/?utm_source=openai))\n\n### Numbers desk\n## Research note \u2014 *Avengers: Doomsday*\u2019s returning X-Men  \n*As of November 26, 2026; spoiler-light.*\n\n- **The numbers don\u2019t establish screen-time or story weight.** The recent Marsden coverage gives no minutes, scene count, or percentage of the film devoted to Cyclops. Marsden says he wanted the return to feel meaningful and Cyclops to lead; that\u2019s evidence of intent, not a measure of how much the finished film gives him to do. **Unknown:** Cyclops\u2019s actual screen-time and the size of his role in the completed story. ([theplaylist.net](https://theplaylist.net/avengers-doomsday-james-marsden-x-men-cyclops-20261124/?utm_source=openai))\n\n- **One useful count: seven named X-linked returnees.** Variety\u2019s **November 24, 2026** trailer report names six returning Fox *X-Men* actors\u2014Patrick Stewart, Ian McKellen, James Marsden, Kelsey Grammer, Rebecca Romijn, and Alan Cumming\u2014plus Channing Tatum as Gambit. That\u2019s a seven-person mutant-character group, not a solo Wolverine return. The report describes Cyclops rallying the X-Men in the trailer; a trailer moment still can\u2019t establish the character\u2019s full job in the film. ([au.variety.com](https://au.variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-42844/?utm_source=openai))\n\n- **Xavier\u2019s stated job is ethical, not numerical.** In coverage published **November 25, 2026**, Joe Russo\u2019s comment to *Entertainment Weekly* describes Xavier as \u201cthe conscience\u201d of the movie and points to an emotional scene with Magneto about forgiveness. The coverage gives **one** such scene as an example, but does not say whether that is Xavier\u2019s only scene or quantify his screen-time. ([networkisa.org](https://www.networkisa.org/the-wrap/view/patrick-stewarts-professor-x-is-the-conscience-of-avengers-doomsday-in-farewell-performance?utm_source=openai))\n\n- **Practical test for the video:** frame the question as \u201cWhat does each returnee do?\u201d\u2014Cyclops is presented as a leader; Xavier as a moral voice. Don\u2019t call either role substantial based on quotes or trailer footage alone. *Doomsday* is scheduled for U.S. theaters **December 18, 2026**, so as of this note the finished film\u2019s character-by-character contribution remains unverified. ([movies.disney.com](https://movies.disney.com/avengers-doomsday?utm_source=openai))\n\n**Bottom line:** The available coverage supports a contrast in *intended function*, not a numerical cameo-versus-major-role ranking. No relevant screen-time figures, role percentages, or character-specific financial numbers are supplied in these reports.\n\n### People desk\n## Research note \u2014 *Avengers: Doomsday*\u2019s returning X-Men\n\n**Story test:** Don\u2019t ask only *who\u2019s back?* Ask what each return contributes. The film is scheduled to open in U.S. theaters **December 18, 2026**; as of November 26, its actual story payoff remains unknown. ([au.variety.com](https://au.variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-42844/))\n\n- **Cyclops: leadership, not just recognition.** James Marsden says Cyclops \u201coften took a back seat to Wolverine\u201d in earlier films and that he wanted his return to have \u201ca genuine purpose.\u201d The trailer shows him rallying the X-Men, but that alone can\u2019t establish whether his choices shape the story. Marsden also says he hasn\u2019t seen the finished film. ([sharpmagazine.com](https://sharpmagazine.com/2026/11/23/james-marsden-interview-2026-avengers/?utm_source=openai))\n- **Xavier: a moral function, according to the filmmakers.** Co-director Joe Russo calls Xavier \u201cthe conscience in the movie\u201d and says he shares an emotional scene about forgiveness with Magneto. That\u2019s a specific job description; whether Xavier\u2019s perspective changes what anyone does is still unknown. ([ew.com](https://ew.com/patrick-stewart-avengers-doomsday-final-performance-tributes-exclusive-12262759))\n- **Documented human case:** This is Patrick Stewart\u2019s final performance. EW reports that Marvel chief Kevin Feige said Stewart\u2019s last day on the *Doomsday* set was also his last day on a film set; co-director Anthony Russo said Stewart was struggling with his health while working. ([ew.com](https://ew.com/patrick-stewart-avengers-doomsday-final-performance-tributes-exclusive-12262759))\n- **What changes for ordinary viewers:** The practical stake is **time and ticket money**, not health or safety. A precedent: *Variety* reported that the *Avengers: Endgame Encore* re-release\u2014with four new scenes tied to *Doomsday*\u2014opened in the U.S. with $26 million. That shows there is real audience spending around Marvel add-ons; it does **not** prove those scenes caused the turnout or predict whether *Doomsday*\u2019s X-Men roles will feel substantial. ([au.variety.com](https://au.variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-42844/))\n\n**Spoiler-light viewer checklist:** Does Cyclops make or lead a consequential choice? Does Xavier\u2019s moral argument affect another character\u2019s decision? Those are better indicators of a story role than a dramatic entrance or a familiar line. **Unknown until release:** how much either character appears, and whether the announced functions pay off.\n\n### Counter desk\n## Research note \u2014 *X-Men* in *Avengers: Doomsday*\n\n**Desk read:** The better test isn\u2019t *who\u2019s back?* It\u2019s whether a returning character changes what happens. The early signs are most interesting for Cyclops: he may get a command role, but a trailer moment and an actor\u2019s hopes aren\u2019t proof of meaningful screen time.\n\n- **Cyclops: leadership, with a catch.** James Marsden says he wanted Scott to have a \u201cgenuine purpose,\u201d not just a nostalgic cameo, and acknowledges that earlier films often put Cyclops behind Wolverine. He also says he hasn\u2019t seen the finished film\u2014so this is evidence of intent, not confirmation of the final cut. ([gamesradar.com](https://www.gamesradar.com/entertainment/marvel-movies/cyclops-actor-james-marden-pushed-for-a-genuine-purpose-to-his-character-in-avengers-doomsday-i-didnt-want-to-appear-for-a-nostalgic-cameo/)) A November 23 trailer gives Cyclops the \u201cTo me, my X-Men\u201d rallying line, but that proves only what the marketing shows. Den of Geek reads the moment as overdue recognition, while cautioning that the film\u2019s enormous ensemble means it won\u2019t be an X-Men movie centered on Cyclops. ([denofgeek.com](https://www.denofgeek.com/movies/avengers-doomsday-trailer-cyclops-overdue-fan-moment/))\n\n- **Xavier: conscience, according to the director.** Joe Russo describes Xavier as \u201cthe conscience in the movie\u201d and points to an emotional scene with Magneto about forgiveness. That suggests a moral function, not simply a familiar face\u2014but it\u2019s the director\u2019s framing, not an independent assessment of the finished performance. ([au.variety.com](https://au.variety.com/2026/film/global/patrick-stewart-avengers-doomsday-marvel-tribute-42909/))\n\n- **The non-obvious link:** Cyclops\u2019s role may connect X-Men leadership to the larger crossover\u2019s moral stakes. Marsden has separately hinted that Scott faces choices with potentially catastrophic consequences; paired with Xavier\u2019s reported conscience role, that raises a sharper question than who leads a battle: **does Scott make a consequential choice, and does Xavier challenge its cost?** That\u2019s a story-reading, not a confirmed plot summary. ([theplaylist.net](https://theplaylist.net/avengers-doomsday-kevin-feige-avengers-cyclops-catastrophic-20261113/))\n\n- **What remains unknown:** *Doomsday* has not opened yet; its US release is December 18, 2026. So actual screen time, whether Cyclops\u2019s command changes the outcome, and whether Xavier\u2019s scene shapes anyone else\u2019s decision are not yet verifiable. The coverage is mostly interviews and trailer interpretation\u2014not a basis for claiming critical consensus. ([au.variety.com](https://au.variety.com/2026/film/global/patrick-stewart-avengers-doomsday-marvel-tribute-42909/))\n\n**Useful documentary test:** A cameo recalls the character; a character with a \u201creal job\u201d makes a decision that changes the story\u2014or changes another character\u2019s decision. On current evidence, Cyclops and Xavier have *promised functions*. Whether the film delivers them is still unknown.",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "## Research note: X-Men in *Avengers: Doomsday*\n\n**Bottom line:** The useful question isn\u2019t simply which X-Men are returning; it\u2019s what the story asks them to do. The clearest early answer is **Cyclops as a leader** and **Xavier as a moral voice**\u2014but these are pre-release signals, not proof of how much either character affects the finished film.\n\n**What\u2019s happening / who\u2019s involved.** Marvel announced the *Avengers: Doomsday* ensemble on **March 26, 2025**, including James Marsden, Patrick Stewart, Ian McKellen, Kelsey Grammer, Alan Cumming and Rebecca Romijn. Disney\u2019s current page describes heroes from three universes facing an existential threat and lists the U.S. theatrical release as **December 18, 2026**. ([d23.com](https://d23.com/marvel-studios-announces-avengers-doomsday-cast/))\n\n**Timeline.**\n- **November 23, 2026:** Marvel released the final trailer. Its Cyclops moment\u2014\u201cTo me, my X-Men\u201d\u2014puts him in a visible rallying role. That\u2019s evidence of what the marketing shows, not a full account of his part in the film. ([au.variety.com](https://au.variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-42844/?utm_source=openai))\n- **November 24\u201325:** Marsden\u2019s comments were reported by *Variety* and *Deadline*. He said Cyclops had taken a back seat to Wolverine and other characters in earlier films, and that he wanted this return to have a \u201cgenuine purpose,\u201d not just be a nostalgic cameo. He also acknowledged the limits of time in a large ensemble film. ([cinepuuulse.com](https://cinepuuulse.com/story/to-me-my-x-men-james-marsden-says-it-was-important-for-cyclo-d3fe4d/?utm_source=openai))\n- **November 24:** Reporting on *Entertainment Weekly*\u2019s interview with co-director Joe Russo described Xavier as \u201cthe conscience in the movie.\u201d Russo pointed to an emotional scene with Magneto about forgiveness. Stewart died on **October 28, 2026**; *Doomsday* is reported as his final screen performance. ([thewrap.com](https://www.thewrap.com/creative-content/movies/patrick-stewart-professor-x-conscience-of-avengers-doomsday/?utm_source=openai))\n\n**Story test for the video:** Cyclops\u2019s *job* is leadership\u2014not merely a familiar entrance or catchphrase. Xavier\u2019s *job* is ethical perspective\u2014not simply a reunion with Magneto. Those are meaningful story functions to look for; the trailer and interviews don\u2019t establish screen time, consequences, or whether the other returning X-Men have comparable jobs.\n\n**Still unknown:** Marvel has not publicly laid out each X-Man\u2019s specific plot function. Marsden said he had not seen the finished film when discussing fan expectations, so his comments are an intention and preview, not a verdict on the final cut. ([gamesradar.com](https://www.gamesradar.com/entertainment/marvel-movies/cyclops-actor-james-marden-pushed-for-a-genuine-purpose-to-his-character-in-avengers-doomsday-i-didnt-want-to-appear-for-a-nostalgic-cameo/?utm_source=openai))",
+        "sources": [
+          {
+            "title": "Marvel Studios Announces Avengers: Doomsday Cast - D23",
+            "url": "https://d23.com/marvel-studios-announces-avengers-doomsday-cast/"
+          },
+          {
+            "title": "'Avengers: Doomsday' Final Trailer",
+            "url": "https://au.variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-42844/"
+          },
+          {
+            "title": "\u2018To Me, My X-Men\u2019: James Marsden Says It Was \u2018Important\u2019 for Cyclops\u2026 \u2014 Variety | Cinepuuulse",
+            "url": "https://cinepuuulse.com/story/to-me-my-x-men-james-marsden-says-it-was-important-for-cyclo-d3fe4d/"
+          },
+          {
+            "title": "Patrick Stewart's Professor X Is the 'Conscience' of 'Avengers: Doomsday'",
+            "url": "https://www.thewrap.com/creative-content/movies/patrick-stewart-professor-x-conscience-of-avengers-doomsday/"
+          },
+          {
+            "title": "James Marsden pushed for a \"genuine purpose\" to Cyclops in Avengers: Doomsday",
+            "url": "https://www.gamesradar.com/entertainment/marvel-movies/cyclops-actor-james-marden-pushed-for-a-genuine-purpose-to-his-character-in-avengers-doomsday-i-didnt-want-to-appear-for-a-nostalgic-cameo/"
+          }
+        ]
+      },
+      {
+        "desk": "numbers",
+        "answer": "## Research note \u2014 *Avengers: Doomsday*\u2019s returning X-Men  \n*As of November 26, 2026; spoiler-light.*\n\n- **The numbers don\u2019t establish screen-time or story weight.** The recent Marsden coverage gives no minutes, scene count, or percentage of the film devoted to Cyclops. Marsden says he wanted the return to feel meaningful and Cyclops to lead; that\u2019s evidence of intent, not a measure of how much the finished film gives him to do. **Unknown:** Cyclops\u2019s actual screen-time and the size of his role in the completed story. ([theplaylist.net](https://theplaylist.net/avengers-doomsday-james-marsden-x-men-cyclops-20261124/?utm_source=openai))\n\n- **One useful count: seven named X-linked returnees.** Variety\u2019s **November 24, 2026** trailer report names six returning Fox *X-Men* actors\u2014Patrick Stewart, Ian McKellen, James Marsden, Kelsey Grammer, Rebecca Romijn, and Alan Cumming\u2014plus Channing Tatum as Gambit. That\u2019s a seven-person mutant-character group, not a solo Wolverine return. The report describes Cyclops rallying the X-Men in the trailer; a trailer moment still can\u2019t establish the character\u2019s full job in the film. ([au.variety.com](https://au.variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-42844/?utm_source=openai))\n\n- **Xavier\u2019s stated job is ethical, not numerical.** In coverage published **November 25, 2026**, Joe Russo\u2019s comment to *Entertainment Weekly* describes Xavier as \u201cthe conscience\u201d of the movie and points to an emotional scene with Magneto about forgiveness. The coverage gives **one** such scene as an example, but does not say whether that is Xavier\u2019s only scene or quantify his screen-time. ([networkisa.org](https://www.networkisa.org/the-wrap/view/patrick-stewarts-professor-x-is-the-conscience-of-avengers-doomsday-in-farewell-performance?utm_source=openai))\n\n- **Practical test for the video:** frame the question as \u201cWhat does each returnee do?\u201d\u2014Cyclops is presented as a leader; Xavier as a moral voice. Don\u2019t call either role substantial based on quotes or trailer footage alone. *Doomsday* is scheduled for U.S. theaters **December 18, 2026**, so as of this note the finished film\u2019s character-by-character contribution remains unverified. ([movies.disney.com](https://movies.disney.com/avengers-doomsday?utm_source=openai))\n\n**Bottom line:** The available coverage supports a contrast in *intended function*, not a numerical cameo-versus-major-role ranking. No relevant screen-time figures, role percentages, or character-specific financial numbers are supplied in these reports.",
+        "sources": [
+          {
+            "title": "'Avengers: Doomsday': James Marsden Believes 'X-Men' Fans Will Be Pleased To See Cyclops Finally Acting Like A Leader",
+            "url": "https://theplaylist.net/avengers-doomsday-james-marsden-x-men-cyclops-20261124/"
+          },
+          {
+            "title": "'Avengers: Doomsday' Final Trailer",
+            "url": "https://au.variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-42844/"
+          },
+          {
+            "title": "Patrick Stewart\u2019s Professor X Is the \u2018Conscience\u2019 of \u2018Avengers: Doomsday\u2019 in Farewell Performance | The ISA",
+            "url": "https://www.networkisa.org/the-wrap/view/patrick-stewarts-professor-x-is-the-conscience-of-avengers-doomsday-in-farewell-performance"
+          },
+          {
+            "title": "Avengers: Doomsday | Disney Movies",
+            "url": "https://movies.disney.com/avengers-doomsday"
+          }
+        ]
+      },
+      {
+        "desk": "people",
+        "answer": "## Research note \u2014 *Avengers: Doomsday*\u2019s returning X-Men\n\n**Story test:** Don\u2019t ask only *who\u2019s back?* Ask what each return contributes. The film is scheduled to open in U.S. theaters **December 18, 2026**; as of November 26, its actual story payoff remains unknown. ([au.variety.com](https://au.variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-42844/))\n\n- **Cyclops: leadership, not just recognition.** James Marsden says Cyclops \u201coften took a back seat to Wolverine\u201d in earlier films and that he wanted his return to have \u201ca genuine purpose.\u201d The trailer shows him rallying the X-Men, but that alone can\u2019t establish whether his choices shape the story. Marsden also says he hasn\u2019t seen the finished film. ([sharpmagazine.com](https://sharpmagazine.com/2026/11/23/james-marsden-interview-2026-avengers/?utm_source=openai))\n- **Xavier: a moral function, according to the filmmakers.** Co-director Joe Russo calls Xavier \u201cthe conscience in the movie\u201d and says he shares an emotional scene about forgiveness with Magneto. That\u2019s a specific job description; whether Xavier\u2019s perspective changes what anyone does is still unknown. ([ew.com](https://ew.com/patrick-stewart-avengers-doomsday-final-performance-tributes-exclusive-12262759))\n- **Documented human case:** This is Patrick Stewart\u2019s final performance. EW reports that Marvel chief Kevin Feige said Stewart\u2019s last day on the *Doomsday* set was also his last day on a film set; co-director Anthony Russo said Stewart was struggling with his health while working. ([ew.com](https://ew.com/patrick-stewart-avengers-doomsday-final-performance-tributes-exclusive-12262759))\n- **What changes for ordinary viewers:** The practical stake is **time and ticket money**, not health or safety. A precedent: *Variety* reported that the *Avengers: Endgame Encore* re-release\u2014with four new scenes tied to *Doomsday*\u2014opened in the U.S. with $26 million. That shows there is real audience spending around Marvel add-ons; it does **not** prove those scenes caused the turnout or predict whether *Doomsday*\u2019s X-Men roles will feel substantial. ([au.variety.com](https://au.variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-42844/))\n\n**Spoiler-light viewer checklist:** Does Cyclops make or lead a consequential choice? Does Xavier\u2019s moral argument affect another character\u2019s decision? Those are better indicators of a story role than a dramatic entrance or a familiar line. **Unknown until release:** how much either character appears, and whether the announced functions pay off.",
+        "sources": [
+          {
+            "title": "'Avengers: Doomsday' Final Trailer",
+            "url": "https://au.variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-42844/"
+          },
+          {
+            "title": "James Marsden Makes His Return to Marvel - Sharp Magazine",
+            "url": "https://sharpmagazine.com/2026/11/23/james-marsden-interview-2026-avengers/"
+          },
+          {
+            "title": "Inside Patrick Stewart\u2019s final performance: \u2018Xavier\u2019s the conscience in the movie\u2019 (exclusive)",
+            "url": "https://ew.com/patrick-stewart-avengers-doomsday-final-performance-tributes-exclusive-12262759"
+          }
+        ]
+      },
+      {
+        "desk": "counter",
+        "answer": "## Research note \u2014 *X-Men* in *Avengers: Doomsday*\n\n**Desk read:** The better test isn\u2019t *who\u2019s back?* It\u2019s whether a returning character changes what happens. The early signs are most interesting for Cyclops: he may get a command role, but a trailer moment and an actor\u2019s hopes aren\u2019t proof of meaningful screen time.\n\n- **Cyclops: leadership, with a catch.** James Marsden says he wanted Scott to have a \u201cgenuine purpose,\u201d not just a nostalgic cameo, and acknowledges that earlier films often put Cyclops behind Wolverine. He also says he hasn\u2019t seen the finished film\u2014so this is evidence of intent, not confirmation of the final cut. ([gamesradar.com](https://www.gamesradar.com/entertainment/marvel-movies/cyclops-actor-james-marden-pushed-for-a-genuine-purpose-to-his-character-in-avengers-doomsday-i-didnt-want-to-appear-for-a-nostalgic-cameo/)) A November 23 trailer gives Cyclops the \u201cTo me, my X-Men\u201d rallying line, but that proves only what the marketing shows. Den of Geek reads the moment as overdue recognition, while cautioning that the film\u2019s enormous ensemble means it won\u2019t be an X-Men movie centered on Cyclops. ([denofgeek.com](https://www.denofgeek.com/movies/avengers-doomsday-trailer-cyclops-overdue-fan-moment/))\n\n- **Xavier: conscience, according to the director.** Joe Russo describes Xavier as \u201cthe conscience in the movie\u201d and points to an emotional scene with Magneto about forgiveness. That suggests a moral function, not simply a familiar face\u2014but it\u2019s the director\u2019s framing, not an independent assessment of the finished performance. ([au.variety.com](https://au.variety.com/2026/film/global/patrick-stewart-avengers-doomsday-marvel-tribute-42909/))\n\n- **The non-obvious link:** Cyclops\u2019s role may connect X-Men leadership to the larger crossover\u2019s moral stakes. Marsden has separately hinted that Scott faces choices with potentially catastrophic consequences; paired with Xavier\u2019s reported conscience role, that raises a sharper question than who leads a battle: **does Scott make a consequential choice, and does Xavier challenge its cost?** That\u2019s a story-reading, not a confirmed plot summary. ([theplaylist.net](https://theplaylist.net/avengers-doomsday-kevin-feige-avengers-cyclops-catastrophic-20261113/))\n\n- **What remains unknown:** *Doomsday* has not opened yet; its US release is December 18, 2026. So actual screen time, whether Cyclops\u2019s command changes the outcome, and whether Xavier\u2019s scene shapes anyone else\u2019s decision are not yet verifiable. The coverage is mostly interviews and trailer interpretation\u2014not a basis for claiming critical consensus. ([au.variety.com](https://au.variety.com/2026/film/global/patrick-stewart-avengers-doomsday-marvel-tribute-42909/))\n\n**Useful documentary test:** A cameo recalls the character; a character with a \u201creal job\u201d makes a decision that changes the story\u2014or changes another character\u2019s decision. On current evidence, Cyclops and Xavier have *promised functions*. Whether the film delivers them is still unknown.",
+        "sources": [
+          {
+            "title": "Cyclops actor James Marsden pushed for a \"genuine purpose\" to his character in Avengers: Doomsday: \"I didn\u2019t want to appear for a nostalgic cameo\" | GamesRadar+",
+            "url": "https://www.gamesradar.com/entertainment/marvel-movies/cyclops-actor-james-marden-pushed-for-a-genuine-purpose-to-his-character-in-avengers-doomsday-i-didnt-want-to-appear-for-a-nostalgic-cameo/"
+          },
+          {
+            "title": "Avengers: Doomsday Trailer Gives Cyclops His Long Overdue Fan Moment | Den of Geek",
+            "url": "https://www.denofgeek.com/movies/avengers-doomsday-trailer-cyclops-overdue-fan-moment/"
+          },
+          {
+            "title": "Patrick Stewart Was 'Struggling With His Health' on Last Day of Filming 'Avengers: Doomsday'",
+            "url": "https://au.variety.com/2026/film/global/patrick-stewart-avengers-doomsday-marvel-tribute-42909/"
+          },
+          {
+            "title": "\u2018Avengers: Doomsday\u2019: Kevin Feige Teases A Disorganized Avengers Team As James Marsden Hints At Cyclops\u2019 Catastrophic Choices",
+            "url": "https://theplaylist.net/avengers-doomsday-kevin-feige-avengers-cyclops-catastrophic-20261113/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Marvel Studios Announces Avengers: Doomsday Cast - D23",
+        "url": "https://d23.com/marvel-studios-announces-avengers-doomsday-cast/"
+      },
+      {
+        "title": "'Avengers: Doomsday' Final Trailer",
+        "url": "https://au.variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-42844/"
+      },
+      {
+        "title": "\u2018To Me, My X-Men\u2019: James Marsden Says It Was \u2018Important\u2019 for Cyclops\u2026 \u2014 Variety | Cinepuuulse",
+        "url": "https://cinepuuulse.com/story/to-me-my-x-men-james-marsden-says-it-was-important-for-cyclo-d3fe4d/"
+      },
+      {
+        "title": "Patrick Stewart's Professor X Is the 'Conscience' of 'Avengers: Doomsday'",
+        "url": "https://www.thewrap.com/creative-content/movies/patrick-stewart-professor-x-conscience-of-avengers-doomsday/"
+      },
+      {
+        "title": "James Marsden pushed for a \"genuine purpose\" to Cyclops in Avengers: Doomsday",
+        "url": "https://www.gamesradar.com/entertainment/marvel-movies/cyclops-actor-james-marden-pushed-for-a-genuine-purpose-to-his-character-in-avengers-doomsday-i-didnt-want-to-appear-for-a-nostalgic-cameo/"
+      },
+      {
+        "title": "'Avengers: Doomsday': James Marsden Believes 'X-Men' Fans Will Be Pleased To See Cyclops Finally Acting Like A Leader",
+        "url": "https://theplaylist.net/avengers-doomsday-james-marsden-x-men-cyclops-20261124/"
+      },
+      {
+        "title": "Patrick Stewart\u2019s Professor X Is the \u2018Conscience\u2019 of \u2018Avengers: Doomsday\u2019 in Farewell Performance | The ISA",
+        "url": "https://www.networkisa.org/the-wrap/view/patrick-stewarts-professor-x-is-the-conscience-of-avengers-doomsday-in-farewell-performance"
+      },
+      {
+        "title": "Avengers: Doomsday | Disney Movies",
+        "url": "https://movies.disney.com/avengers-doomsday"
+      },
+      {
+        "title": "James Marsden Makes His Return to Marvel - Sharp Magazine",
+        "url": "https://sharpmagazine.com/2026/11/23/james-marsden-interview-2026-avengers/"
+      },
+      {
+        "title": "Inside Patrick Stewart\u2019s final performance: \u2018Xavier\u2019s the conscience in the movie\u2019 (exclusive)",
+        "url": "https://ew.com/patrick-stewart-avengers-doomsday-final-performance-tributes-exclusive-12262759"
+      },
+      {
+        "title": "Avengers: Doomsday Trailer Gives Cyclops His Long Overdue Fan Moment | Den of Geek",
+        "url": "https://www.denofgeek.com/movies/avengers-doomsday-trailer-cyclops-overdue-fan-moment/"
+      },
+      {
+        "title": "Patrick Stewart Was 'Struggling With His Health' on Last Day of Filming 'Avengers: Doomsday'",
+        "url": "https://au.variety.com/2026/film/global/patrick-stewart-avengers-doomsday-marvel-tribute-42909/"
+      },
+      {
+        "title": "\u2018Avengers: Doomsday\u2019: Kevin Feige Teases A Disorganized Avengers Team As James Marsden Hints At Cyclops\u2019 Catastrophic Choices",
+        "url": "https://theplaylist.net/avengers-doomsday-kevin-feige-avengers-cyclops-catastrophic-20261113/"
+      }
+    ],
+    "searches": [
+      "site:variety.com James Marsden Cyclops leader Avengers Doomsday back seat Wolverine important return meaningful",
+      "site:ew.com Patrick Stewart Xavier conscience in the movie final performance Avengers Doomsday",
+      "site:deadline.com James Marsden Cyclops leading Avengers Doomsday back seat Wolverine meaningful",
+      "Avengers Doomsday official cast release date Marvel Studios X-Men Cyclops Xavier",
+      "Variety \"To Me, My X-Men\" Marsden \"Back Seat to Wolverine\"",
+      "Entertainment Weekly \"Xavier\u2019s the conscience in the movie\" Stewart",
+      "Deadline \"It Was Important That My Return Felt Meaningful\" Marsden Doomsday",
+      "site:marvel.com Avengers Doomsday X-Men Cyclops James Marsden official March 2025 cast",
+      "Patrick Stewart died October 28 2026 official family announcement Associated Press",
+      "James Marsden Cyclops Avengers Doomsday Variety November 24 2026 exact quote genuine purpose",
+      "site:ew.com/patrick-stewart-avengers-doomsday-final-performance-xavier-conscience-exclusive \"conscience\"",
+      "Marvel official Avengers Doomsday final trailer November 24 2026 Cyclops",
+      "\"Inside Patrick Stewart\u2019s final performance\" EW Xavier conscience movie November 24 2026",
+      "\"Patrick Stewart\u2019s final performance\" \"Xavier\u2019s the conscience\" EW",
+      "site:ew.com \"Inside Patrick Stewart's final performance\" Doomsday",
+      "site:variety.com James Marsden Cyclops leader Avengers Doomsday back seat Wolverine important meaningful",
+      "site:ew.com Patrick Stewart final performance Xavier conscience in the movie Doomsday",
+      "site:deadline.com James Marsden Cyclops Avengers Doomsday taking back seat Wolverine meaningful",
+      "Avengers Doomsday X-Men returning cast announcement release date 2026 Marvel official",
+      "Variety James Marsden \"It Was Important\" Cyclops leader \"Back Seat to Wolverine\"",
+      "Entertainment Weekly \"Xavier\u2019s the conscience in the movie\" Patrick Stewart final performance",
+      "Deadline \"It Was Important That My Return Felt Meaningful\" Marsden Doomsday",
+      "site:boxofficemojo.com X-Men 2000 box office worldwide budget X-Men Days of Future Past",
+      "site:ew.com \"Inside Patrick Stewart\u2019s final performance\" \"conscience\" Doomsday",
+      "site:variety.com \"James Marsden\" \"To Me, My X-Men\" Doomsday Nov 24 2026",
+      "site:deadline.com \"James Marsden\" \"meaningful\" \"Doomsday\" Cyclops November 2026",
+      "site:marvel.com Avengers Doomsday cast Patrick Stewart James Marsden Ian McKellen Alan Cumming Rebecca Romijn Kelsey Grammer",
+      "site:variety.com James Marsden important Cyclops leader Avengers Doomsday back seat Wolverine",
+      "site:ew.com Patrick Stewart \"Xavier\u2019s the conscience in the movie\"",
+      "site:deadline.com James Marsden Cyclops leading Avengers Doomsday meaningful back seat Wolverine",
+      "Avengers Doomsday X-Men Cyclops Xavier returning roles spoiler light November 2026",
+      "\"Inside Patrick Stewart\u2019s final performance\" Xavier conscience movie",
+      "site:ew.com \"Xavier\u2019s the conscience\" Doomsday",
+      "site:variety.com \"To Me, My X-Men\" Marsden Doomsday Cyclops leader",
+      "site:deadline.com \"taking a back seat to Wolverine\" Marsden Doomsday",
+      "Variety James Marsden says important Cyclops leader Doomsday Nov 2026 \"back seat\"",
+      "Deadline James Marsden meaningful return Cyclops Doomsday November 2026 Marsden",
+      "EW Patrick Stewart conscience movie Avengers Doomsday Joe Russo quote 2026",
+      "US movie ticket average price 2025 National Association of Theatre Owners moviegoing report ticket price",
+      "\"James Marsden Says It Was \u2018Important\u2019 for Cyclops\" \"genuine purpose\" Variety 2026",
+      "site:variety.com/2026/film/news/james-marsden-cyclops-leader-x-men-avengers-doomsday-1236957270",
+      "\"One of the things people have said for years\" Cyclops Marsden Doomsday Variety",
+      "site:variety.com James Marsden Cyclops leader Avengers Doomsday back seat Wolverine important",
+      "site:ew.com Patrick Stewart Xavier conscience in the movie Avengers Doomsday exclusive",
+      "site:deadline.com James Marsden Cyclops leading Avengers Doomsday meaningful return",
+      "Avengers Doomsday X-Men cast roles Cyclops Xavier Wolverine official Marvel uncertainty 2026",
+      "site:variety.com \"To Me, My X-Men\" \"back seat to Wolverine\" Marsden",
+      "site:ew.com \"Xavier\u2019s the conscience in the movie\" Stewart",
+      "site:deadline.com \"It Was Important That My Return Felt Meaningful\" Marsden Doomsday",
+      "Avengers Doomsday Patrick Stewart final performance Xavier conscience interview Cyclops role Marsden expert criticism X-Men",
+      "James Marsden Cyclops back seat Wolverine Avengers Doomsday Variety",
+      "Patrick Stewart final performance Xavier conscience movie Entertainment Weekly Joe Russo November 2026",
+      "Cyclops marginalized Wolverine X-Men films criticism film scholar Cyclops character role",
+      "Avengers Doomsday X-Men trailer Cyclops Xavier roles plot uncertainty interviews November 2026"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "Marvel announced the Avengers: Doomsday cast on March 26, 2025.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "D23",
+          "url": "https://d23.com/marvel-studios-announces-avengers-doomsday-cast/",
+          "date": "March 26, 2025",
+          "confidence": "confirmed",
+          "id": "F1"
+        },
+        {
+          "claim": "Variety's trailer report names seven returning actors playing X-Men-linked characters, including Channing Tatum as Gambit.",
+          "figure": "seven",
+          "comparison": "Six returning Fox X-Men actors, plus Tatum as Gambit.",
+          "kind": "number",
+          "source": "Variety",
+          "url": "https://au.variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-42844/",
+          "date": "November 24, 2026",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "James Marsden said Cyclops often took a back seat to Wolverine in earlier films.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Sharp Magazine",
+          "url": "https://sharpmagazine.com/2026/11/23/james-marsden-interview-2026-avengers/",
+          "date": "November 23, 2026",
+          "confidence": "confirmed",
+          "id": "F3"
+        },
+        {
+          "claim": "Marsden said he wanted Cyclops's return to have a \u201cgenuine purpose,\u201d not just be a nostalgic cameo.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "Sharp Magazine",
+          "url": "https://sharpmagazine.com/2026/11/23/james-marsden-interview-2026-avengers/",
+          "date": "November 23, 2026",
+          "confidence": "confirmed",
+          "id": "F4"
+        },
+        {
+          "claim": "The final trailer shows Cyclops rallying the X-Men with the line \u201cTo me, my X-Men.\u201d",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Variety",
+          "url": "https://au.variety.com/2026/film/news/avengers-doomsday-trailer-captain-america-son-cyclops-x-men-42844/",
+          "date": "November 24, 2026",
+          "confidence": "reported",
+          "id": "F5"
+        },
+        {
+          "claim": "Marsden said he had not seen the finished film when he discussed Cyclops's return.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "Sharp Magazine",
+          "url": "https://sharpmagazine.com/2026/11/23/james-marsden-interview-2026-avengers/",
+          "date": "November 23, 2026",
+          "confidence": "confirmed",
+          "id": "F6"
+        },
+        {
+          "claim": "Co-director Joe Russo called Patrick Stewart's Xavier \u201cthe conscience in the movie.\u201d",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Entertainment Weekly",
+          "url": "https://ew.com/patrick-stewart-avengers-doomsday-final-performance-tributes-exclusive-12262759",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F7"
+        },
+        {
+          "claim": "Joe Russo described a scene between Xavier and Magneto about forgiveness.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Entertainment Weekly",
+          "url": "https://ew.com/patrick-stewart-avengers-doomsday-final-performance-tributes-exclusive-12262759",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F8"
+        },
+        {
+          "claim": "Disney lists December 18, 2026, as the film's U.S. theatrical release date.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Disney Movies",
+          "url": "https://movies.disney.com/avengers-doomsday",
+          "date": "December 18, 2026",
+          "confidence": "confirmed",
+          "id": "F9"
+        }
+      ],
+      "surprise": "Marsden pushed for Cyclops to do more than make a nostalgic cameo, but said he hadn't yet seen the finished film.",
+      "human_stake": "For a fan deciding whether to spend the price of a ticket and an evening at the theater, the cast list says who returns, not whether those characters shape the story.",
+      "viewer_relevance": "Use a spoiler-light test: Does Cyclops lead a decision that matters, and does Xavier's moral argument change what someone does? A familiar face or a rallying line alone can't answer either question.",
+      "open_questions": [
+        "Does a decision Cyclops makes or leads change what happens in the finished film?",
+        "Does Xavier's moral perspective influence another character's choice?",
+        "How much screen time do Cyclops and Xavier get in the final cut?",
+        "What story jobs, if any, do the other returning X-Men have?"
+      ],
+      "visual_world": [
+        "A cinema marquee with interchangeable blank lettering",
+        "A hand selecting a seat on a generic ticket kiosk",
+        "A paper ticket sliding out of a printer",
+        "Rows of empty theater seats before a screening",
+        "A projector beam crossing a dark auditorium",
+        "A clapperboard closing on an unbranded film set",
+        "A hand arranging blank cast cards on a production board",
+        "A video editor scrubbing an unbranded timeline"
+      ]
+    }
+  },
+  "treatment": {
+    "logline": "With seven X-Men-linked returns reported for Avengers: Doomsday, James Marsden\u2019s push for Cyclops to step out of Wolverine\u2019s shadow and co-director Joe Russo\u2019s description of Xavier as the film\u2019s conscience give fans a better question than who\u2019s back: who gets to change the story?",
+    "central_question": "How can fans tell whether a returning X-Man has a real job in Avengers: Doomsday or just a big entrance?",
+    "surprise": "Marsden wanted Cyclops to have a \u201cgenuine purpose\u201d rather than a nostalgia cameo, but he hadn\u2019t seen the finished film when he discussed the return.",
+    "viewer_stakes": "If the returning X-Men are why you\u2019d spend the price of a ticket and an evening at the theater, the cast list tells you who shows up, not whether they shape the story.",
+    "subscribe_promise": "Signal & Story checks the interviews against the trailer and gives fans a spoiler-light test for what the comeback actually delivers.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "Variety counts seven X-Men-linked returns in Avengers: Doomsday\u2014but who gets a job?",
+        "fact_ids": [
+          "F2"
+        ],
+        "seconds": 4.0,
+        "visual": "Original marquee graphic: AVENGERS: DOOMSDAY above seven paper cast cards, grouped as six Fox X-Men actors plus Tatum\u2019s Gambit."
+      },
+      {
+        "purpose": "setup",
+        "point": "Marsden says Cyclops often took a back seat to Wolverine in the earlier films.",
+        "fact_ids": [
+          "F3"
+        ],
+        "seconds": 6.0,
+        "visual": "On a handmade casting board, a WOLVERINE card partly covers a CYCLOPS card; a hand slides Cyclops into view."
+      },
+      {
+        "purpose": "stakes",
+        "point": "For fans buying a ticket for the reunion, seeing a favorite again isn\u2019t the same as seeing them matter.",
+        "fact_ids": [],
+        "seconds": 8.0,
+        "visual": "A thumb selects a seat on a generic ticket kiosk, then pauses over the purchase button."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Marsden told Sharp Magazine he wanted Cyclops back for a \u201cgenuine purpose,\u201d not a nostalgia cameo.",
+        "fact_ids": [
+          "F4"
+        ],
+        "seconds": 7.0,
+        "visual": "Original Sharp Magazine quote card with \u201cgenuine purpose\u201d highlighted beside the paper Cyclops card."
+      },
+      {
+        "purpose": "escalation",
+        "point": "Variety reports that the final trailer gives Cyclops the rallying cry \u201cTo me, my X-Men\u201d\u2014a leadership cue, not proof he makes a consequential call.",
+        "fact_ids": [
+          "F5"
+        ],
+        "seconds": 10.0,
+        "visual": "Original typography brings in the rallying line as blank cast cards snap into formation behind Cyclops; no trailer footage."
+      },
+      {
+        "purpose": "rehook",
+        "point": "Xavier offers the flip side: Russo calls him \u201cthe conscience in the movie.\u201d",
+        "fact_ids": [
+          "F7"
+        ],
+        "seconds": 5.0,
+        "visual": "Cut from the formation to a single XAVIER card poised over a fork in a paper decision diagram, with Russo\u2019s quote credited to Entertainment Weekly."
+      },
+      {
+        "purpose": "turn",
+        "point": "The catch with the Cyclops clues: Marsden hadn\u2019t seen the finished film when he discussed the return.",
+        "fact_ids": [
+          "F6"
+        ],
+        "seconds": 7.0,
+        "visual": "An editor scrubs a generic timeline; a paper label marked ACTOR INTERVIEW sits beside a blank card marked FINISHED FILM."
+      },
+      {
+        "purpose": "payoff",
+        "point": "The spoiler-light test: does a call Cyclops makes change what happens, and does Xavier\u2019s argument change what someone chooses?",
+        "fact_ids": [
+          "F4",
+          "F5",
+          "F6",
+          "F7"
+        ],
+        "seconds": 8.0,
+        "visual": "Two original decision diagrams animate side by side: Cyclops\u2019s call redirects the team\u2019s path; Xavier\u2019s argument moves another card toward a different choice."
+      },
+      {
+        "purpose": "question",
+        "point": "If only one gets a choice that changes the movie, whose should it be: Cyclops or Xavier?",
+        "fact_ids": [],
+        "seconds": 7.0,
+        "visual": "The two name cards slide into adjacent theater seats, each with an empty checkbox."
+      }
+    ],
+    "runtime_reason": "At 62 seconds, the edit moves from the seven-return count to two distinct story jobs, with room to separate the interview and trailer clues from what only the finished film can prove.",
+    "runtime_s": 62,
+    "notes": []
+  },
+  "target_duration_s": 62,
+  "cold_viewer": {
+    "understood": true,
+    "retell": "The script weighs whether Cyclops and Xavier have meaningful roles in Avengers: Doomsday or are mainly there for nostalgia, using the available clues to pose a test rather than give a verdict.",
+    "opening_promise": "The opening introduces seven returning X-Men-linked actors and asks whether they actually have jobs in the story; the focus then narrows to Cyclops and Xavier.",
+    "ending_payoff": "The ending gives a specific test\u2014whether Cyclops makes a consequential call and Xavier changes someone\u2019s choice\u2014and asks viewers which character should get a movie-changing choice.",
+    "confusion": "",
+    "learned": "Marsden said Cyclops often took a back seat to Wolverine in earlier films, and he had not seen the finished film when discussing the return; Joe Russo called Xavier \u201cthe conscience in the movie.\u201d",
+    "worth_following": true,
+    "why": "It offers concrete, attributed clues while clearly distinguishing them from proof, rather than pretending the script can confirm the characters\u2019 impact."
+  },
+  "script": {
+    "title": "The X-Men Return: Who Gets to Matter?",
+    "description": "A spoiler-light test for the X-Men\u2019s return in Avengers: Doomsday. Sources: Variety, Sharp Magazine and Entertainment Weekly. #XMen #AvengersDoomsday #Cyclops #ProfessorX",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "Variety counts seven returning X-Men-linked actors in Avengers: Doomsday. But how many actually get a job in the story?",
+        "text": "Seven returns. Who gets to matter?",
+        "kicker": "X-Men reunion",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Variety",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "cinema marquee night",
+          "paper cards on table"
+        ],
+        "emphasis": [
+          "a job in the story"
+        ],
+        "fact_ids": [
+          "F2"
+        ]
+      },
+      {
+        "kind": "title",
+        "vo": "That\u2019s six actors from the Fox X-Men films, plus Channing Tatum as Gambit. A cast list tells you who\u2019s back, not whether they matter.",
+        "text": "More than a victory lap?",
+        "kicker": "The comeback",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Variety",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "hands arranging paper cards",
+          "empty cinema seats"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F2"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "James Marsden says his Cyclops often took a back seat to Wolverine in the earlier films. So if you\u2019re buying a ticket for this reunion, the question is: does Cyclops get to drive?",
+        "text": "Cyclops takes the wheel?",
+        "kicker": "The stakes",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Sharp Magazine",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "cinema ticket purchase",
+          "hands arranging cards"
+        ],
+        "emphasis": [
+          "does Cyclops get to drive?"
+        ],
+        "fact_ids": [
+          "F3"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Marsden told Sharp Magazine he wanted Cyclops\u2019s return to have a \u201cgenuine purpose,\u201d not just be a nostalgia cameo.",
+        "text": "A \u201cgenuine purpose\u201d",
+        "kicker": "Marsden\u2019s pitch",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Sharp Magazine",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "magazine pages close up",
+          "paper card on desk"
+        ],
+        "emphasis": [
+          "genuine purpose"
+        ],
+        "fact_ids": [
+          "F4"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "And Variety reports the final trailer gives him the rallying cry, \u201cTo me, my X-Men.\u201d That sounds like leadership... but a great line isn\u2019t proof of a consequential decision.",
+        "text": "A rallying cry isn\u2019t a decision",
+        "kicker": "Trailer clue",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Variety",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "paper cards in formation",
+          "cinema projector beam"
+        ],
+        "emphasis": [
+          "a great line"
+        ],
+        "fact_ids": [
+          "F5"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "But Cyclops isn\u2019t the only one with a potential job. Co-director Joe Russo called Patrick Stewart\u2019s Xavier \u201cthe conscience in the movie.\u201d",
+        "text": "Xavier: the conscience",
+        "kicker": "The other job",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Entertainment Weekly",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "paper decision diagram",
+          "hand placing card on table"
+        ],
+        "emphasis": [
+          "the conscience in the movie"
+        ],
+        "fact_ids": [
+          "F7"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Here\u2019s the catch: Marsden hadn\u2019t seen the finished film when he discussed Cyclops\u2019s return. His hope is a clue, not a verdict.",
+        "text": "A clue, not a verdict",
+        "kicker": "The catch",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Sharp Magazine",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "video editor timeline",
+          "film editing workstation"
+        ],
+        "emphasis": [
+          "a clue, not a verdict"
+        ],
+        "fact_ids": [
+          "F6"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "So here\u2019s the spoiler-light test: does Cyclops make a call that changes what happens, and does Xavier\u2019s argument change someone\u2019s choice? If only one gets a movie-changing choice, whose should it be?",
+        "text": "Cyclops or Xavier?",
+        "kicker": "Pick your side",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "two empty cinema seats",
+          "paper decision diagram"
+        ],
+        "emphasis": [
+          "changes what happens"
+        ],
+        "fact_ids": []
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 6,
+      "clarity": 8,
+      "emotional_arc": 7,
+      "value": 8,
+      "novelty": 8,
+      "factuality": 9,
+      "pacing": 6,
+      "cta": 7
+    },
+    "issues": [
+      {
+        "id": "n1",
+        "beat": 1,
+        "criterion": "hook",
+        "severity": "major",
+        "problem": "The opening spends its first breath on attribution and cast taxonomy. The number is useful, but the tension arrives after the viewer has already heard a cast-list update.",
+        "fix": "Replace beat 1 VO with: \u201cSeven X-Men-linked actors are back for Avengers: Doomsday, Variety reports. Who gets to change the story?\u201d Open on an original graphic reading \u201c7 X-MEN RETURNS\u201d beneath the film title."
+      },
+      {
+        "id": "n2",
+        "beat": 2,
+        "criterion": "pacing",
+        "severity": "major",
+        "problem": "The six-plus-one breakdown is useful context, but giving it a full spoken beat repeats the hook\u2019s point and delays the more compelling Cyclops\u2013Wolverine contrast.",
+        "fix": "Cut beat 2\u2019s VO. Put \u201c6 Fox X-Men actors + Channing Tatum as Gambit\u201d on the opening cast-card graphic, then cut straight to Marsden\u2019s back-seat quote."
+      },
+      {
+        "id": "n3",
+        "beat": 8,
+        "criterion": "cta",
+        "severity": "minor",
+        "problem": "The payoff distinguishes two kinds of influence, but the final question flattens them into the same \u2018movie-changing choice.\u2019 The on-screen prompt also invites a name rather than a reason.",
+        "fix": "Replace the final question and on-screen prompt with: \u201cWhich would make the reunion feel earned: Cyclops making the call, or Xavier changing someone\u2019s mind?\u201d"
+      }
+    ],
+    "rulings": [],
+    "unsupported_claims": [],
+    "strongest_moment": "\u201cA rallying cry isn\u2019t a decision.\u201d It gives fans the thrill of the trailer line, then draws a sharp distinction between looking like a leader and doing something that changes the story.",
+    "ship_condition": "Recut the opening into one beat: lead with the seven-return count and the story question, put the cast breakdown on screen, and go straight to Cyclops stepping out of Wolverine\u2019s shadow.",
+    "summary": "This gives fans something better than a cast recap: two spoiler-light ways to tell whether a returning character matters. The sourcing is careful, and Marsden not having seen the finished film keeps the trailer hype in check. The main drag is the two-beat opening; get to Cyclops sooner.",
+    "weighted": 7.34,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 7.34,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 8,
+        "emotional_arc": 7,
+        "value": 8,
+        "novelty": 8,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 7
+      },
+      "notes": 3
+    }
+  ],
+  "negotiation": {
+    "result": "consensus",
+    "revisions": 0,
+    "arbitration": null,
+    "transcript": []
+  },
+  "sound_plan": {
+    "voice_persona": "playful",
+    "direction": {
+      "character": "Nina Reyes, a witty, warm culture correspondent talking to one curious X-Men fan.",
+      "affect": "Engaged and lightly amused, with genuine curiosity rather than hype.",
+      "tone": "Conversational and spoiler-light; distinguish the actors' hopes and descriptions from confirmed outcomes.",
+      "pacing": "Around 165 words per minute, brisk on the setup and more measured around the caveat and final questions.",
+      "emotional_arc": "Start with playful cast-list skepticism, build intrigue around each character's possible role, then temper expectations before inviting debate.",
+      "emphasis": "Use selective, thought-driven stress; give the quoted rallying cry energy without performing it as a superhero impression.",
+      "breath_and_pauses": "Breathe between the cast-list facts and the question; let the caveat land after a brief music cut. Leave space between the final questions."
+    },
+    "delivery": {
+      "0": {
+        "emotion": "playful skepticism",
+        "pace": "brisk",
+        "stress": [
+          "seven",
+          "job"
+        ],
+        "note": "Tilt into the question like you're sharing a better way to look at the news."
+      },
+      "1": {
+        "emotion": "knowing clarity",
+        "pace": "conversational",
+        "stress": [
+          "six",
+          "matter"
+        ],
+        "note": "Make the distinction feel crisp, not corrective."
+      },
+      "2": {
+        "emotion": "mischievous curiosity",
+        "pace": "conversational",
+        "stress": [
+          "back seat",
+          "drive"
+        ],
+        "note": "Smile slightly on the driving metaphor."
+      },
+      "3": {
+        "emotion": "earnest interest",
+        "pace": "measured",
+        "stress": [
+          "genuine purpose",
+          "nostalgia cameo"
+        ],
+        "note": "Let the contrast carry Marsden's stated hope."
+      },
+      "4": {
+        "emotion": "fan excitement checked by skepticism",
+        "pace": "conversational",
+        "stress": [
+          "To me, my X-Men",
+          "proof"
+        ],
+        "note": "Enjoy the rallying cry, then gently puncture the hype."
+      },
+      "5": {
+        "emotion": "thoughtful intrigue",
+        "pace": "measured",
+        "stress": [
+          "potential job",
+          "conscience"
+        ],
+        "note": "Warm the voice on Xavier's description without treating it as a plot guarantee."
+      },
+      "6": {
+        "emotion": "quiet caution",
+        "pace": "measured",
+        "stress": [
+          "finished film",
+          "clue"
+        ],
+        "note": "Lower the energy and let the distinction land."
+      },
+      "7": {
+        "emotion": "inviting curiosity",
+        "pace": "conversational",
+        "stress": [
+          "changes",
+          "whose"
+        ],
+        "note": "Give each question room, then invite the viewer in on the last one."
+      }
+    },
+    "music_query": "playful cinematic groove",
+    "music_gain_db": -19.0,
+    "drop_at_turn": true,
+    "max_pause": 0.6,
+    "sfx": {
+      "whoosh": "soft swoosh",
+      "hit": "subtle pop",
+      "riser": "gentle swell",
+      "drop": "soft bass"
+    },
+    "by_kind": {
+      "title": "hit"
+    },
+    "voice_id": "coral",
+    "voice_instructions": "Character: Nina Reyes, a witty, warm culture correspondent talking to one curious X-Men fan.\nAffect: Engaged and lightly amused, with genuine curiosity rather than hype.\nTone: Conversational and spoiler-light; distinguish the actors' hopes and descriptions from confirmed outcomes.\nPacing: Around 165 words per minute, brisk on the setup and more measured around the caveat and final questions.\nEmotional arc: Start with playful cast-list skepticism, build intrigue around each character's possible role, then temper expectations before inviting debate.\nEmphasis: Use selective, thought-driven stress; give the quoted rallying cry energy without performing it as a superhero impression.\nBreath and pauses: Breathe between the cast-list facts and the question; let the caveat land after a brief music cut. Leave space between the final questions.",
+    "host": {
+      "name": "Nina Reyes",
+      "role": "Culture & entertainment",
+      "voice_persona": "playful",
+      "character": "a witty culture correspondent with sharp taste and genuine warmth",
+      "voice_id": "coral",
+      "channel": "Signal & Story"
+    }
+  },
+  "voice_track": {
+    "seconds": 73.447,
+    "beat_seconds": [
+      8.38,
+      8.64,
+      10.84,
+      7.26,
+      10.66,
+      8.18,
+      7.66,
+      11.82
+    ]
+  },
+  "edit_plan": {
+    "beats": [
+      {
+        "index": 0,
+        "kind": "hook",
+        "shots": [
+          {
+            "query": "cinema marquee",
+            "at": ""
+          },
+          {
+            "query": "paper cast cards",
+            "at": "seven"
+          },
+          {
+            "query": "movie theater screen",
+            "at": "Avengers:"
+          },
+          {
+            "query": "hands arranging cards",
+            "at": "But"
+          },
+          {
+            "query": "paper cast cards",
+            "at": "a job"
+          }
+        ],
+        "montage": true,
+        "captions": false,
+        "emphasis": [
+          "seven",
+          "a job in the story"
+        ],
+        "pause_before": 0,
+        "ambience": "cinema lobby crowd"
+      },
+      {
+        "index": 1,
+        "kind": "title",
+        "shots": [
+          {
+            "query": "paper cast cards",
+            "at": ""
+          },
+          {
+            "query": "movie theater screen",
+            "at": "X-Men"
+          },
+          {
+            "query": "playing cards",
+            "at": "Channing"
+          },
+          {
+            "query": "hands arranging cards",
+            "at": "A cast list"
+          },
+          {
+            "query": "empty cinema seats",
+            "at": "not"
+          }
+        ],
+        "montage": true,
+        "captions": false,
+        "emphasis": [
+          "six actors"
+        ],
+        "pause_before": 0,
+        "ambience": "cinema lobby crowd"
+      },
+      {
+        "index": 2,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "paper cast cards",
+            "at": ""
+          },
+          {
+            "query": "hands arranging cards",
+            "at": "Cyclops"
+          },
+          {
+            "query": "paper cast cards",
+            "at": "Wolverine"
+          },
+          {
+            "query": "movie theater screen",
+            "at": "earlier films"
+          },
+          {
+            "query": "cinema ticket kiosk",
+            "at": "buying"
+          },
+          {
+            "query": "empty cinema seats",
+            "at": "reunion"
+          },
+          {
+            "query": "hands arranging cards",
+            "at": "Cyclops"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "back seat",
+          "does Cyclops get to drive?"
+        ],
+        "pause_before": 0,
+        "ambience": "cinema lobby crowd"
+      },
+      {
+        "index": 3,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "magazine pages",
+            "at": ""
+          },
+          {
+            "query": "paper cast card",
+            "at": "Cyclops\u2019s"
+          },
+          {
+            "query": "magazine pages",
+            "at": "genuine purpose"
+          },
+          {
+            "query": "paper cast card",
+            "at": "not"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "genuine purpose",
+          "nostalgia cameo"
+        ],
+        "pause_before": 0,
+        "ambience": "paper rustling"
+      },
+      {
+        "index": 4,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "magazine pages",
+            "at": ""
+          },
+          {
+            "query": "cinema projector",
+            "at": "trailer"
+          },
+          {
+            "query": "paper cast cards",
+            "at": "rallying cry"
+          },
+          {
+            "query": "hands arranging cards",
+            "at": "my X-Men"
+          },
+          {
+            "query": "paper cast cards",
+            "at": "leadership"
+          },
+          {
+            "query": "paper decision diagram",
+            "at": "but"
+          },
+          {
+            "query": "hand placing card",
+            "at": "consequential"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "To me, my X-Men",
+          "a great line"
+        ],
+        "pause_before": 0,
+        "ambience": "paper rustling"
+      },
+      {
+        "index": 5,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "paper cast cards",
+            "at": ""
+          },
+          {
+            "query": "hand placing card",
+            "at": "potential job"
+          },
+          {
+            "query": "film director monitor",
+            "at": "Co-director"
+          },
+          {
+            "query": "paper cast card",
+            "at": "Patrick"
+          },
+          {
+            "query": "paper decision diagram",
+            "at": "the conscience"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "the conscience in the movie"
+        ],
+        "pause_before": 0,
+        "ambience": "film set chatter"
+      },
+      {
+        "index": 6,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "film editing workstation",
+            "at": ""
+          },
+          {
+            "query": "video editor timeline",
+            "at": "hadn\u2019t seen"
+          },
+          {
+            "query": "magazine pages",
+            "at": "discussed"
+          },
+          {
+            "query": "paper cast card",
+            "at": "His hope"
+          },
+          {
+            "query": "paper decision diagram",
+            "at": "not"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "hadn\u2019t seen the finished film",
+          "a clue, not a verdict"
+        ],
+        "pause_before": 0.7,
+        "ambience": "editing room hum"
+      },
+      {
+        "index": 7,
+        "kind": "end",
+        "shots": [
+          {
+            "query": "paper decision diagram",
+            "at": ""
+          },
+          {
+            "query": "paper cast card",
+            "at": "Cyclops"
+          },
+          {
+            "query": "hand placing card",
+            "at": "changes"
+          },
+          {
+            "query": "paper cast card",
+            "at": "Xavier\u2019s"
+          },
+          {
+            "query": "hands arranging cards",
+            "at": "someone\u2019s choice"
+          },
+          {
+            "query": "paper decision diagrams",
+            "at": "If only one"
+          },
+          {
+            "query": "empty cinema seats",
+            "at": "whose"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "changes what happens",
+          "whose should it be?"
+        ],
+        "pause_before": 0.8,
+        "ambience": "cinema room tone"
+      }
+    ],
+    "thumbnail_prompt": "Vertical 9:16, two contrasting original superhero silhouettes facing each other across a vivid split composition: one wearing a glowing red visor, the other seated in a futuristic chair, with bright paper decision paths branching between them. High contrast, bold red and electric blue, no text, no real people, no logos.",
+    "style_note": "Use original labeled paper cast cards and animated decision diagrams to identify characters; add credited quote and trailer-line typography. No trailer footage. Bold word-by-word captions on text beats, with quick emphasis punch-ins."
+  },
+  "story_path": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261126-110418-7a89/story.json",
+  "name": "the_x_men_return_who_gets_to_mat",
+  "video": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261126-110418-7a89/rejected.mp4",
+  "build_dir": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261126-110418-7a89/build",
+  "render_log_tail": "on-drawing-a-light-bulb-on-a-paper-7660019 (fit 7)\n    download failed 8035631: The read operation timed out\n    'hand placing card': 17 candidates -> a-person-holding-papers-8035628 (fit 5)\n    'paper cast cards': 17 candidates -> writing-thank-you-on-card-13084156 (fit 5)\n    'hand placing card': 17 candidates -> people-playing-tarot-8348429 (fit 2)\n    'film director monitor': 25 candidates -> a-director-looking-at-an-actress-on-the-monitor-8089522 (fit 8)\n    'paper cast card': 16 candidates -> young-woman-opening-a-heart-shaped-card-6763331 (fit 4)\n    'paper decision diagram': 12 candidates -> people-planning-a-marketing-strategy-7687714 (fit 7)\n    'film editing workstation': 17 candidates -> video-editing-software-on-computer-screen-14003577 (fit 6)\n    'video editor timeline': 11 candidates -> professional-video-editing-process-timeline-34845722 (fit 2)\n    'magazine pages': 19 candidates -> a-woman-looking-at-a-fashion-magazine-8279537 (fit 4)\n    'paper cast card': 16 candidates -> crop-person-writing-on-a-card-6653411 (fit 4)\n    'paper decision diagram': 12 candidates -> people-planning-a-marketing-strategy-7687714 (fit 7)\n    'paper decision diagram': 12 candidates -> people-planning-a-marketing-strategy-7687714 (fit 7)\n    'paper cast card': 16 candidates -> writing-thank-you-on-card-13084156 (fit 2)\n    'hand placing card': 17 candidates -> a-person-getting-a-piece-of-card-on-a-table-6940943 (fit 6)\n    'paper cast card': 16 candidates -> crop-person-writing-on-a-card-6653411 (fit 4)\n    'hands arranging cards': 14 candidates -> a-person-holding-papers-8035628 (fit 8)\n    'paper decision diagrams': 11 candidates -> people-planning-a-marketing-strategy-7687707 (fit 7)\n4/7 Rendering shots\n5/7 Graphics + captions + grain\n      0.0s / 76.0s\n      5.0s / 76.0s\n     10.0s / 76.0s\n     15.0s / 76.0s\n     20.0s / 76.0s\n     25.0s / 76.0s\n     30.0s / 76.0s\n     35.0s / 76.0s\n     40.0s / 76.0s\n     45.0s / 76.0s\n     50.0s / 76.0s\n     55.0s / 76.0s\n     60.0s / 76.0s\n     65.0s / 76.0s\n     70.0s / 76.0s\n     75.0s / 76.0s\n6/7 Sound design + mix\n    freesound 'soft swoosh': 1 sound(s)\n    freesound 'subtle pop': 1 sound(s)\n    freesound 'soft bass': 1 sound(s)\n    ! sfx 'drop' skipped: Sound is silent or too quiet to normalise safely: /Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/freesound/soft-bass/137722.mp3\n    freesound 'playful cinematic groove': 0 sound(s)\n    freesound 'playful cinematic': 1 sound(s)\n    freesound 'cinema lobby crowd': 1 sound(s)\n    freesound 'paper rustling': 1 sound(s)\n    freesound 'film set chatter': 0 sound(s)\n    freesound 'film set': 1 sound(s)\n    freesound 'editing room hum': 1 sound(s)\n    freesound 'cinema room tone': 1 sound(s)\n    narration + music + 8 ambience + 1 sfx\n    music bed: -19.0 LU vs processed VO, source 0.00\u201376.00s\n7/7 Contact sheet + credits\n\nDone: /Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/runs/20261126-110418-7a89/video.mp4 (76.03s)\n\n",
+  "footage": {
+    "shots": 53,
+    "judged": 53,
+    "mean_fit": 5.4,
+    "min_fit": 2,
+    "misses": [
+      {
+        "query": "paper cast cards",
+        "fit": 4,
+        "why": "Hands sort papers across a desk"
+      },
+      {
+        "query": "movie theater screen",
+        "fit": 4,
+        "why": "People standing beside bright theater screens"
+      },
+      {
+        "query": "cinema marquee",
+        "fit": 4,
+        "why": "Old theater exterior with marquee"
+      },
+      {
+        "query": "paper cast card",
+        "fit": 4,
+        "why": "Hands hold a blank card"
+      },
+      {
+        "query": "hand placing card",
+        "fit": 2,
+        "why": "Hands arrange cards on a table"
+      },
+      {
+        "query": "video editor timeline",
+        "fit": 2,
+        "why": "Audio and video tracks in editing software"
+      },
+      {
+        "query": "magazine pages",
+        "fit": 4,
+        "why": "Hands flip through magazine pages"
+      }
+    ]
+  },
+  "media": {
+    "exists": true,
+    "duration_s": 76.033008,
+    "width": 1080,
+    "height": 1920,
+    "has_video": true,
+    "has_audio": true,
+    "audio_mean_db": -17.5,
+    "audio_max_db": -1.5,
+    "silent_ratio": 0.0,
+    "black_ratio": 0.05173191359205466,
+    "size_mb": 69.640551
+  },
+  "reason": "media.black_frames=0.052",
+  "finished": "2026-11-26T11:30:49",
+  "cost_usd": 0.317417,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.01689,
+    "research": 0.159134,
+    "fact_desk": 0.023752,
+    "treatment": 0.018912,
+    "writing": 0.033486,
+    "script_qa": 0.000172,
+    "sound": 0.005919,
+    "voice_track": 0.030985,
+    "direction": 0.010566,
+    "assemble": 0.0,
+    "render": 0.017601,
+    "media_qa": 0.0
+  },
+  "ai_calls": 58,
+  "export_errors": [],
+  "errors": []
+}

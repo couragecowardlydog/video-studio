@@ -1,0 +1,1039 @@
+{
+  "run_id": "20261126-104726-83c7",
+  "started": "2026-11-26T10:47:27",
+  "status": "failed_voice",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 223,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.12,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "Jrue Holiday kept playing because his children wanted him to, while he and his wife started a fund for Black-owned businesses and Black-led organizations whose pledge and reported outcomes are distinct.",
+      "threshold": "plain retell + clear hook + resolved ending",
+      "severity": "block",
+      "detail": "It offers specific reported figures and carefully distinguishes the fund\u2019s pledge from recipients\u2019 later fundraising rather than treating them as the same result."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "track.ok",
+      "ok": false,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": " ! Narration: VO line 1 has unmatched words ('Jrue Holiday'); regenerate/correct the narration or verify its transcript before rendering.; recording a pickup for line 1\n    ! Narration: VO line 1 has unmatched words ('Jrue Holiday'); regenerate/correct the narration or verify its transcript before rendering.; recording a pickup for line 1\n    ! Too many alignment failures (>5), skipping narration\n"
+    }
+  ],
+  "notes": [
+    "showrunner risk: Attribute the funding figures to Yahoo Sports. Do not describe committed funds as already disbursed or claim the Holidays directly caused or supplied the follow-on funding.",
+    "showrunner risk: Do not infer that Holiday\u2019s reasons for playing basketball are also the couple\u2019s reasons for funding founders.",
+    "showrunner risk: Keep the children\u2019s lives private and do not present stock subjects as actual family members or funding recipients."
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "jrue holiday",
+    "archetype": "human_interest",
+    "angle": "Jrue Holiday says he plays for his kids, but the story he shares with Lauren offers a different way to measure impact: what happens after they commit money, when founders go on to raise funding of their own.",
+    "audience_value": "Viewers get a more personal picture of Holiday and learn why the couple\u2019s $5.3 million commitment and the founders\u2019 more than $3 million in follow-on funding measure different things.",
+    "emotion": "empathy",
+    "why_now": "Andscape\u2019s Nov. 25 profile puts Holiday\u2019s family motivation in focus, a day after Yahoo Sports reported on the couple\u2019s commitment to Black-led initiatives and businesses and the follow-on funding founders received.",
+    "headline_ids": [
+      0,
+      9,
+      7
+    ],
+    "suitability": 8,
+    "risks": [
+      "Attribute the funding figures to Yahoo Sports. Do not describe committed funds as already disbursed or claim the Holidays directly caused or supplied the follow-on funding.",
+      "Do not infer that Holiday\u2019s reasons for playing basketball are also the couple\u2019s reasons for funding founders.",
+      "Keep the children\u2019s lives private and do not present stock subjects as actual family members or funding recipients."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 0,
+      "title": "Portland Trail Blazers\u2019 Jrue Holiday is playing for his kids - Andscape",
+      "source": "Andscape",
+      "date": "Wed, 25 Nov 2026 15:11:14 GMT",
+      "topic": "jrue holiday"
+    },
+    {
+      "id": 9,
+      "title": "Jrue And Lauren Holiday Committed $5.3M To Black-Led Initiatives And Businesses And Founders Have Since Received Over $3M In Follow-On Funding - Yahoo Sports",
+      "source": "Yahoo Sports",
+      "date": "Tue, 24 Nov 2026 16:09:05 GMT",
+      "topic": "jrue holiday"
+    },
+    {
+      "id": 7,
+      "title": "Trail Blazers' Jrue Holiday: Drains four triples in victory - CBS Sports",
+      "source": "CBS Sports",
+      "date": "Tue, 24 Nov 2026 15:44:52 GMT",
+      "topic": "jrue holiday"
+    }
+  ],
+  "host": {
+    "name": "Amara Okafor",
+    "role": "People & wonder",
+    "voice_persona": "storyteller",
+    "character": "an empathetic storyteller who listens before drawing a conclusion",
+    "voice_id": "ballad",
+    "channel": "Signal & Story"
+  },
+  "playbook": {
+    "archetype": "human_interest",
+    "version": 1,
+    "slot": "champion"
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: jrue holiday\nAngle: Jrue Holiday says he plays for his kids, but the story he shares with Lauren offers a different way to measure impact: what happens after they commit money, when founders go on to raise funding of their own.\nWhy it matters: Viewers get a more personal picture of Holiday and learn why the couple\u2019s $5.3 million commitment and the founders\u2019 more than $3 million in follow-on funding measure different things.\nRecent coverage:\n- Portland Trail Blazers\u2019 Jrue Holiday is playing for his kids - Andscape (Andscape)\n- Jrue And Lauren Holiday Committed $5.3M To Black-Led Initiatives And Businesses And Founders Have Since Received Over $3M In Follow-On Funding - Yahoo Sports (Yahoo Sports)\n- Trail Blazers' Jrue Holiday: Drains four triples in victory - CBS Sports (CBS Sports)\n",
+    "answer": "### Story desk\n## Research note \u2014 Jrue Holiday / JLH Social Impact Fund\n\n**The personal hook:** In an Andscape interview published **November 25, 2026**, Jrue Holiday said he keeps playing partly because his children want him to. His daughter J.T. had recently begun playing basketball; his younger son, Hendrix, has long loved sports. Holiday said he had been willing to stop playing to spend more time with family. ([andscape.com](https://andscape.com/features/jrue-holiday-portland-trail-blazers-children-bench-lillard-morant/))\n\n**What the couple did, and when:** In **July 2020**, while Jrue was with the **New Orleans Pelicans**, Jrue and Lauren Holiday created the JLH Social Impact Fund after he pledged the remainder of his **2019\u201320 NBA salary\u2014reported as $5.3 million**. The fund was intended to support Black-owned businesses and Black-led organizations. Its first grants went to **50 recipients in November 2020**, primarily in New Orleans, Los Angeles and Indianapolis; Milwaukee was added after Jrue joined the Bucks. ([andscape.com](https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/))\n\n**The human-scale example:** Andscape\u2019s June 2021 reporting follows **Sylvester Ani Jr.**, founder of the Los Angeles nonprofit The Love We Don\u2019t See. Lauren called to tell him the organization had been selected for a **$15,000 grant**. Ani said the support helped fund a scholarship and a guaranteed-income pilot. This is a reported example of what an early grant enabled\u2014not evidence that Ani or his organization is included in the later $3 million follow-on total. ([andscape.com](https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/))\n\n**What the two dollar figures measure:** The fund\u2019s current website says it has provided **more than $5.3 million in grant funding since 2020**. Separately, a Yahoo Sports story published **November 24, 2026**, citing the fund\u2019s Instagram, says grantees have received **more than $3 million in follow-on funding**. The first figure describes the Holidays\u2019 commitment and the fund\u2019s grants; the second describes later funding received by founders. They are different measures\u2014not a claim that the Holiday fund received its money back or that every later dollar was caused by its grants. The published coverage does not specify the follow-on total\u2019s full recipient list, time window, calculation method or independent verification. ([jlhfund.com](https://www.jlhfund.com/?_kx=M00dc5rPIBAncj7FHR86bJRdt3Q1Jk1K0qxm56OGcFVRgDF2qvuv8aiuBXWAATXD.WuBLmn))\n\n**Documentary framing:** The story can move from *why Jrue keeps playing*\u2014his family\u2014to *what support can set in motion* for founders after an initial grant. Keep the attribution precise: the follow-on figure is reported by the fund, via its social media, and shows a later funding outcome; on the information available, it does not establish sole causation.\n\n### Numbers desk\n## Research note \u2014 Jrue Holiday  \n**Checked November 26, 2026.** The strongest framing is two kinds of impact: Holiday\u2019s choice to keep playing for his children, and what the couple\u2019s grant funding may have helped grantees build afterward.\n\n| Figure | What it measures; exact source and date | Scale / reporting note |\n|---|---|---|\n| **$5.3 million** | The remainder of Jrue Holiday\u2019s 2019\u201320 NBA salary, which he and Lauren pledged to start their fund. The Pelicans announced it as **\u201cup to\u201d $5.3 million** on **July 15, 2020**. ([nba.com](https://www.nba.com/pelicans/news/pelicans-guard-jrue-holiday-donate-53-million-game-checks-charities-across-country)) | The initial commitment\u2014not the later follow-on funding total. |\n| **More than $5.3 million** | Grants the JLH Fund says it has distributed since 2020; its current site also reports **400+ coaching hours**, **201 founders**, and **16 U.S. cities**. Fund website, checked **November 26, 2026**. ([jrue-lauren-impact-fund.squarespace.com](https://jrue-lauren-impact-fund.squarespace.com/become-a-partner)) | These are cumulative fund-reported measures. The site does not give a dated breakdown by grant round. |\n| **More than $3 million** | Follow-on funding received by founders, according to the JLH Fund\u2019s Instagram, as reported by AfroTech/Yahoo Sports on **November 24, 2026**. ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding)) | That is **more than 56.6%** of the original $5.3 million commitment in simple scale terms\u2014not an ROI figure. The report doesn\u2019t specify the follow-on period, number of recipients, funding instruments, or how much the fund caused those later raises. |\n| **$300,000** | Follow-on funding for Little Cocoa Bean Co., cited in the same **November 24, 2026** AfroTech/Yahoo report. ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding)) | A concrete example, but the article doesn\u2019t say when it was raised or from whom. |\n| **$2 million** | Lifetime art sales associated with GANGGANG Culture and BUTTER Fine Art Fair, cited in that same report. ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding)) | **Sales, not follow-on funding**\u2014keep this separate from the \u201cmore than $3 million\u201d figure. |\n| **18 points; 4-for-5 from three** | Holiday\u2019s line in Portland\u2019s **128\u2013111** win over Philadelphia on **November 23, 2026**; CBS Sports published the recap **November 24**. ([cbssports.com](https://www.cbssports.com/fantasy/basketball/news/trail-blazers-jrue-holiday-drains-four-triples-in-victory/)) | His four threes accounted for **12 of his 18 points**\u2014two-thirds of his scoring that game. A single-game snapshot, not a season or career record. |\n\n**Personal hook:** In Andscape on **November 25, 2026**, Holiday said he still plays because his children want him to. The story reports that his daughter, then 8, said yes when he asked whether she wanted him to keep playing; it also says she is now 10 and his son is 6. ([andscape.com](https://andscape.com/features/jrue-holiday-portland-trail-blazers-children-bench-lillard-morant/))\n\n**Caveat for the script:** The original pledge, grants distributed, and founders\u2019 later funding are different measures. Don\u2019t describe the $3 million as money the Holidays donated or as a proven return on their $5.3 million. The report does not establish a causal link between the fund and every later dollar raised.\n\n**Number to flag, not silently reconcile:** The Pelicans\u2019 2020 announcement gives the $5.3 million headline pledge, but its listed allocation caps add to **$5.5 million**: $1.5 million each for New Orleans and Los Angeles/Compton, $1 million for Indianapolis, another $1 million for businesses in other cities, and $500,000 for higher education. The release doesn\u2019t explain the $200,000 difference; treat those as announced caps, not a final distribution ledger. ([nba.com](https://www.nba.com/pelicans/news/pelicans-guard-jrue-holiday-donate-53-million-game-checks-charities-across-country))\n\n### People desk\n## Research note \u2014 Jrue Holiday: family, then the multiplier  \n*For a U.S. audience | Checked November 26, 2026*\n\n**Story spine.** In Andscape\u2019s November 25, 2026, profile, Holiday says his children helped persuade him to keep playing: \u201cI still play because they want me to.\u201d That gives the fund story a personal bridge\u2014but keep the distinction clear: the article is about his family, not a claim that his children drove the fund. ([andscape.com](https://andscape.com/features/jrue-holiday-portland-trail-blazers-children-bench-lillard-morant/))\n\n**Two different measures.** The Holidays\u2019 **$5.3 million** was Jrue\u2019s 2020 salary commitment to establish the JLH Social Impact Fund. A November 24, 2026, AfroTech report says grantees later secured **more than $3 million in follow-on funding**, citing the fund\u2019s Instagram. These figures describe different stages\u2014seed commitment and later funding raised by recipients\u2014not a single $8.3 million grant total. The report does not provide an independent audit or a full breakdown of the follow-on figure. ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding))\n\n**Who is affected\u2014concrete examples.** The fund\u2019s own site quotes Pucker Up Lemonade Company founder Karneisha Christian-Stewart saying the grant helped the business \u201cemploy 4 part-time employees\u201d and build out a food truck. That points to a direct money impact for workers, though their names, wages and hours are not reported. The fund also quotes Compton Vegan founder Lemel Durrah saying its grant helped him secure a food truck serving Compton and nearby areas he describes as food deserts; customer numbers and measured health effects are unknown. These are recipient accounts, not independent evaluations. ([jlhfund.com](https://www.jlhfund.com/))\n\n**Viewer takeaway.** The clearest documented household-level change is the creation or retention of part-time work; there is also a reported expansion of local food service. The sources do **not** establish changes to customers\u2019 food costs, diets or health, or quantify the follow-on funding\u2019s impact on jobs. That gap is useful in the film: show what the dollars enabled, but don\u2019t present funding raised as proof of downstream outcomes. ([jlhfund.com](https://www.jlhfund.com/))\n\n### Counter desk\n## Research note \u2014 Jrue Holiday: the money after the money\n\n**Counter-desk takeaway:** The $3 million follow-on figure is a promising signal of founder momentum\u2014but it is not, by itself, proof that the fund caused $3 million in new funding or that the gains lasted. The fund\u2019s own current page says it has distributed **more than $5.3 million in unrestricted grants**, supported **156 founders across 15 cities**, and provided **400+ hours of coaching**. The recent Yahoo story attributes the additional \u201cover $3 million\u201d figure to the fund\u2019s Instagram; the material reviewed does not explain how follow-on funding is defined, verified, timed, or attributed. ([jlhfund.com](https://www.jlhfund.com/playoff-fundraiser))\n\n**What the headline comparison misses:** These numbers measure different things. The $5.3 million is grant money the fund says it distributed; the $3 million is additional funding founders reportedly secured. Don\u2019t describe that as a return, a multiplier caused by the Holidays, or $8.3 million of independently verified impact. One older report counted nearly 200 businesses, while the fund\u2019s current page counts 156 founders\u2014different dates and units, with no reconciliation in the sources reviewed. ([jlhfund.com](https://www.jlhfund.com/playoff-fundraiser))\n\n**Counter-evidence / wider context:** Candid and ABFE research reported by AP found that funding gains for many Black-led nonprofits after 2020 were temporary or absent; smaller groups saw no significant change, and small organizations often relied on first-time rather than continuing funders. That does **not** show the JLH Fund\u2019s grants failed. It does caution against treating later fundraising as evidence of durable financial security. ([wtop.com](https://wtop.com/national/2026/04/black-led-nonprofits-didnt-see-the-lasting-funding-boosts-promised-after-2020s-racial-reckoning/))\n\n**Expert disagreement:** I found no reported expert dispute specifically about the JLH Fund\u2019s $3 million figure. The meaningful tension is between the fund\u2019s reported success measure and broader evidence that short-term funding can fail to build lasting donor relationships. Be explicit that this is context, not a verdict on the Holidays\u2019 program.\n\n**Non-obvious link:** The story may be less \u201ca check unlocks more checks\u201d than \u201ca grant gets founders into a support network.\u201d The fund describes pairing capital with coaching; its Boston Creator Accelerator adds institutional partners, workspace, legal services and multi-year coaching. Jrue and Lauren have also told Congress that the Boston program drew more than 2,000 applications for 10 spots. That suggests access to networks and infrastructure may be part of the impact\u2014and also shows how much demand a small program cannot meet. ([jlhfund.com](https://www.jlhfund.com/playoff-fundraiser))\n\n**Personal framing:** Andscape\u2019s recent profile says Holiday\u2019s children help explain why he continues playing; the fund story offers a different measure of legacy: whether founders can use support to build capacity beyond the original grant. Keep those as two perspectives, not a claim that one proves the other. ([andscape.com](https://andscape.com/features/jrue-holiday-portland-trail-blazers-children-bench-lillard-morant/?utm_source=openai))\n\n**Still unknown:** The reviewed sources do not establish how many grantees raised follow-on funding, how much was grants versus loans or investment, whether figures are independently verified, or how much was specifically attributable to JLH support. Those are the best questions to put to the fund and to grantees.",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "## Research note \u2014 Jrue Holiday / JLH Social Impact Fund\n\n**The personal hook:** In an Andscape interview published **November 25, 2026**, Jrue Holiday said he keeps playing partly because his children want him to. His daughter J.T. had recently begun playing basketball; his younger son, Hendrix, has long loved sports. Holiday said he had been willing to stop playing to spend more time with family. ([andscape.com](https://andscape.com/features/jrue-holiday-portland-trail-blazers-children-bench-lillard-morant/))\n\n**What the couple did, and when:** In **July 2020**, while Jrue was with the **New Orleans Pelicans**, Jrue and Lauren Holiday created the JLH Social Impact Fund after he pledged the remainder of his **2019\u201320 NBA salary\u2014reported as $5.3 million**. The fund was intended to support Black-owned businesses and Black-led organizations. Its first grants went to **50 recipients in November 2020**, primarily in New Orleans, Los Angeles and Indianapolis; Milwaukee was added after Jrue joined the Bucks. ([andscape.com](https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/))\n\n**The human-scale example:** Andscape\u2019s June 2021 reporting follows **Sylvester Ani Jr.**, founder of the Los Angeles nonprofit The Love We Don\u2019t See. Lauren called to tell him the organization had been selected for a **$15,000 grant**. Ani said the support helped fund a scholarship and a guaranteed-income pilot. This is a reported example of what an early grant enabled\u2014not evidence that Ani or his organization is included in the later $3 million follow-on total. ([andscape.com](https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/))\n\n**What the two dollar figures measure:** The fund\u2019s current website says it has provided **more than $5.3 million in grant funding since 2020**. Separately, a Yahoo Sports story published **November 24, 2026**, citing the fund\u2019s Instagram, says grantees have received **more than $3 million in follow-on funding**. The first figure describes the Holidays\u2019 commitment and the fund\u2019s grants; the second describes later funding received by founders. They are different measures\u2014not a claim that the Holiday fund received its money back or that every later dollar was caused by its grants. The published coverage does not specify the follow-on total\u2019s full recipient list, time window, calculation method or independent verification. ([jlhfund.com](https://www.jlhfund.com/?_kx=M00dc5rPIBAncj7FHR86bJRdt3Q1Jk1K0qxm56OGcFVRgDF2qvuv8aiuBXWAATXD.WuBLmn))\n\n**Documentary framing:** The story can move from *why Jrue keeps playing*\u2014his family\u2014to *what support can set in motion* for founders after an initial grant. Keep the attribution precise: the follow-on figure is reported by the fund, via its social media, and shows a later funding outcome; on the information available, it does not establish sole causation.",
+        "sources": [
+          {
+            "title": "Portland Trail Blazers' Jrue Holiday is playing for his kids - Andscape",
+            "url": "https://andscape.com/features/jrue-holiday-portland-trail-blazers-children-bench-lillard-morant/"
+          },
+          {
+            "title": "How funds from Jrue and Lauren Holiday are impacting recipients - Andscape",
+            "url": "https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/"
+          },
+          {
+            "title": "Jrue & Lauren Holiday",
+            "url": "https://www.jlhfund.com/?_kx=M00dc5rPIBAncj7FHR86bJRdt3Q1Jk1K0qxm56OGcFVRgDF2qvuv8aiuBXWAATXD.WuBLmn"
+          }
+        ]
+      },
+      {
+        "desk": "numbers",
+        "answer": "## Research note \u2014 Jrue Holiday  \n**Checked November 26, 2026.** The strongest framing is two kinds of impact: Holiday\u2019s choice to keep playing for his children, and what the couple\u2019s grant funding may have helped grantees build afterward.\n\n| Figure | What it measures; exact source and date | Scale / reporting note |\n|---|---|---|\n| **$5.3 million** | The remainder of Jrue Holiday\u2019s 2019\u201320 NBA salary, which he and Lauren pledged to start their fund. The Pelicans announced it as **\u201cup to\u201d $5.3 million** on **July 15, 2020**. ([nba.com](https://www.nba.com/pelicans/news/pelicans-guard-jrue-holiday-donate-53-million-game-checks-charities-across-country)) | The initial commitment\u2014not the later follow-on funding total. |\n| **More than $5.3 million** | Grants the JLH Fund says it has distributed since 2020; its current site also reports **400+ coaching hours**, **201 founders**, and **16 U.S. cities**. Fund website, checked **November 26, 2026**. ([jrue-lauren-impact-fund.squarespace.com](https://jrue-lauren-impact-fund.squarespace.com/become-a-partner)) | These are cumulative fund-reported measures. The site does not give a dated breakdown by grant round. |\n| **More than $3 million** | Follow-on funding received by founders, according to the JLH Fund\u2019s Instagram, as reported by AfroTech/Yahoo Sports on **November 24, 2026**. ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding)) | That is **more than 56.6%** of the original $5.3 million commitment in simple scale terms\u2014not an ROI figure. The report doesn\u2019t specify the follow-on period, number of recipients, funding instruments, or how much the fund caused those later raises. |\n| **$300,000** | Follow-on funding for Little Cocoa Bean Co., cited in the same **November 24, 2026** AfroTech/Yahoo report. ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding)) | A concrete example, but the article doesn\u2019t say when it was raised or from whom. |\n| **$2 million** | Lifetime art sales associated with GANGGANG Culture and BUTTER Fine Art Fair, cited in that same report. ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding)) | **Sales, not follow-on funding**\u2014keep this separate from the \u201cmore than $3 million\u201d figure. |\n| **18 points; 4-for-5 from three** | Holiday\u2019s line in Portland\u2019s **128\u2013111** win over Philadelphia on **November 23, 2026**; CBS Sports published the recap **November 24**. ([cbssports.com](https://www.cbssports.com/fantasy/basketball/news/trail-blazers-jrue-holiday-drains-four-triples-in-victory/)) | His four threes accounted for **12 of his 18 points**\u2014two-thirds of his scoring that game. A single-game snapshot, not a season or career record. |\n\n**Personal hook:** In Andscape on **November 25, 2026**, Holiday said he still plays because his children want him to. The story reports that his daughter, then 8, said yes when he asked whether she wanted him to keep playing; it also says she is now 10 and his son is 6. ([andscape.com](https://andscape.com/features/jrue-holiday-portland-trail-blazers-children-bench-lillard-morant/))\n\n**Caveat for the script:** The original pledge, grants distributed, and founders\u2019 later funding are different measures. Don\u2019t describe the $3 million as money the Holidays donated or as a proven return on their $5.3 million. The report does not establish a causal link between the fund and every later dollar raised.\n\n**Number to flag, not silently reconcile:** The Pelicans\u2019 2020 announcement gives the $5.3 million headline pledge, but its listed allocation caps add to **$5.5 million**: $1.5 million each for New Orleans and Los Angeles/Compton, $1 million for Indianapolis, another $1 million for businesses in other cities, and $500,000 for higher education. The release doesn\u2019t explain the $200,000 difference; treat those as announced caps, not a final distribution ledger. ([nba.com](https://www.nba.com/pelicans/news/pelicans-guard-jrue-holiday-donate-53-million-game-checks-charities-across-country))",
+        "sources": [
+          {
+            "title": "New Orleans Pelicans guard Jrue Holiday to dedicate up to $5.3 million in game checks to start social justice fund | New Orleans Pelicans",
+            "url": "https://www.nba.com/pelicans/news/pelicans-guard-jrue-holiday-donate-53-million-game-checks-charities-across-country"
+          },
+          {
+            "title": "Become a Partner \u2014 Jrue & Lauren Holiday",
+            "url": "https://jrue-lauren-impact-fund.squarespace.com/become-a-partner"
+          },
+          {
+            "title": "Jrue And Lauren Holiday Committed $5.3M To Black-Led Initiatives And Businesses And Founders Have Since Received Over $3M In Follow-On Funding - AfroTech | AfroTech",
+            "url": "https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding"
+          },
+          {
+            "title": "Trail Blazers' Jrue Holiday: Drains four triples in victory - CBS Sports",
+            "url": "https://www.cbssports.com/fantasy/basketball/news/trail-blazers-jrue-holiday-drains-four-triples-in-victory/"
+          },
+          {
+            "title": "Portland Trail Blazers' Jrue Holiday is playing for his kids - Andscape",
+            "url": "https://andscape.com/features/jrue-holiday-portland-trail-blazers-children-bench-lillard-morant/"
+          }
+        ]
+      },
+      {
+        "desk": "people",
+        "answer": "## Research note \u2014 Jrue Holiday: family, then the multiplier  \n*For a U.S. audience | Checked November 26, 2026*\n\n**Story spine.** In Andscape\u2019s November 25, 2026, profile, Holiday says his children helped persuade him to keep playing: \u201cI still play because they want me to.\u201d That gives the fund story a personal bridge\u2014but keep the distinction clear: the article is about his family, not a claim that his children drove the fund. ([andscape.com](https://andscape.com/features/jrue-holiday-portland-trail-blazers-children-bench-lillard-morant/))\n\n**Two different measures.** The Holidays\u2019 **$5.3 million** was Jrue\u2019s 2020 salary commitment to establish the JLH Social Impact Fund. A November 24, 2026, AfroTech report says grantees later secured **more than $3 million in follow-on funding**, citing the fund\u2019s Instagram. These figures describe different stages\u2014seed commitment and later funding raised by recipients\u2014not a single $8.3 million grant total. The report does not provide an independent audit or a full breakdown of the follow-on figure. ([afrotech.com](https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding))\n\n**Who is affected\u2014concrete examples.** The fund\u2019s own site quotes Pucker Up Lemonade Company founder Karneisha Christian-Stewart saying the grant helped the business \u201cemploy 4 part-time employees\u201d and build out a food truck. That points to a direct money impact for workers, though their names, wages and hours are not reported. The fund also quotes Compton Vegan founder Lemel Durrah saying its grant helped him secure a food truck serving Compton and nearby areas he describes as food deserts; customer numbers and measured health effects are unknown. These are recipient accounts, not independent evaluations. ([jlhfund.com](https://www.jlhfund.com/))\n\n**Viewer takeaway.** The clearest documented household-level change is the creation or retention of part-time work; there is also a reported expansion of local food service. The sources do **not** establish changes to customers\u2019 food costs, diets or health, or quantify the follow-on funding\u2019s impact on jobs. That gap is useful in the film: show what the dollars enabled, but don\u2019t present funding raised as proof of downstream outcomes. ([jlhfund.com](https://www.jlhfund.com/))",
+        "sources": [
+          {
+            "title": "Portland Trail Blazers' Jrue Holiday is playing for his kids - Andscape",
+            "url": "https://andscape.com/features/jrue-holiday-portland-trail-blazers-children-bench-lillard-morant/"
+          },
+          {
+            "title": "Jrue And Lauren Holiday Committed $5.3M To Black-Led Initiatives And Businesses And Founders Have Since Received Over $3M In Follow-On Funding - AfroTech | AfroTech",
+            "url": "https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding"
+          },
+          {
+            "title": "Jrue & Lauren Holiday",
+            "url": "https://www.jlhfund.com/"
+          }
+        ]
+      },
+      {
+        "desk": "counter",
+        "answer": "## Research note \u2014 Jrue Holiday: the money after the money\n\n**Counter-desk takeaway:** The $3 million follow-on figure is a promising signal of founder momentum\u2014but it is not, by itself, proof that the fund caused $3 million in new funding or that the gains lasted. The fund\u2019s own current page says it has distributed **more than $5.3 million in unrestricted grants**, supported **156 founders across 15 cities**, and provided **400+ hours of coaching**. The recent Yahoo story attributes the additional \u201cover $3 million\u201d figure to the fund\u2019s Instagram; the material reviewed does not explain how follow-on funding is defined, verified, timed, or attributed. ([jlhfund.com](https://www.jlhfund.com/playoff-fundraiser))\n\n**What the headline comparison misses:** These numbers measure different things. The $5.3 million is grant money the fund says it distributed; the $3 million is additional funding founders reportedly secured. Don\u2019t describe that as a return, a multiplier caused by the Holidays, or $8.3 million of independently verified impact. One older report counted nearly 200 businesses, while the fund\u2019s current page counts 156 founders\u2014different dates and units, with no reconciliation in the sources reviewed. ([jlhfund.com](https://www.jlhfund.com/playoff-fundraiser))\n\n**Counter-evidence / wider context:** Candid and ABFE research reported by AP found that funding gains for many Black-led nonprofits after 2020 were temporary or absent; smaller groups saw no significant change, and small organizations often relied on first-time rather than continuing funders. That does **not** show the JLH Fund\u2019s grants failed. It does caution against treating later fundraising as evidence of durable financial security. ([wtop.com](https://wtop.com/national/2026/04/black-led-nonprofits-didnt-see-the-lasting-funding-boosts-promised-after-2020s-racial-reckoning/))\n\n**Expert disagreement:** I found no reported expert dispute specifically about the JLH Fund\u2019s $3 million figure. The meaningful tension is between the fund\u2019s reported success measure and broader evidence that short-term funding can fail to build lasting donor relationships. Be explicit that this is context, not a verdict on the Holidays\u2019 program.\n\n**Non-obvious link:** The story may be less \u201ca check unlocks more checks\u201d than \u201ca grant gets founders into a support network.\u201d The fund describes pairing capital with coaching; its Boston Creator Accelerator adds institutional partners, workspace, legal services and multi-year coaching. Jrue and Lauren have also told Congress that the Boston program drew more than 2,000 applications for 10 spots. That suggests access to networks and infrastructure may be part of the impact\u2014and also shows how much demand a small program cannot meet. ([jlhfund.com](https://www.jlhfund.com/playoff-fundraiser))\n\n**Personal framing:** Andscape\u2019s recent profile says Holiday\u2019s children help explain why he continues playing; the fund story offers a different measure of legacy: whether founders can use support to build capacity beyond the original grant. Keep those as two perspectives, not a claim that one proves the other. ([andscape.com](https://andscape.com/features/jrue-holiday-portland-trail-blazers-children-bench-lillard-morant/?utm_source=openai))\n\n**Still unknown:** The reviewed sources do not establish how many grantees raised follow-on funding, how much was grants versus loans or investment, whether figures are independently verified, or how much was specifically attributable to JLH support. Those are the best questions to put to the fund and to grantees.",
+        "sources": [
+          {
+            "title": "Be an Impact Player \u2014 Jrue & Lauren Holiday",
+            "url": "https://www.jlhfund.com/playoff-fundraiser"
+          },
+          {
+            "title": "Black-led nonprofits didn\u2019t see the lasting funding boosts promised after 2020\u2019s racial reckoning - WTOP News",
+            "url": "https://wtop.com/national/2026/04/black-led-nonprofits-didnt-see-the-lasting-funding-boosts-promised-after-2020s-racial-reckoning/"
+          },
+          {
+            "title": "Portland Trail Blazers' Jrue Holiday is playing for his kids - Andscape",
+            "url": "https://andscape.com/features/jrue-holiday-portland-trail-blazers-children-bench-lillard-morant/"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "title": "Portland Trail Blazers' Jrue Holiday is playing for his kids - Andscape",
+        "url": "https://andscape.com/features/jrue-holiday-portland-trail-blazers-children-bench-lillard-morant/"
+      },
+      {
+        "title": "How funds from Jrue and Lauren Holiday are impacting recipients - Andscape",
+        "url": "https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/"
+      },
+      {
+        "title": "Jrue & Lauren Holiday",
+        "url": "https://www.jlhfund.com/?_kx=M00dc5rPIBAncj7FHR86bJRdt3Q1Jk1K0qxm56OGcFVRgDF2qvuv8aiuBXWAATXD.WuBLmn"
+      },
+      {
+        "title": "New Orleans Pelicans guard Jrue Holiday to dedicate up to $5.3 million in game checks to start social justice fund | New Orleans Pelicans",
+        "url": "https://www.nba.com/pelicans/news/pelicans-guard-jrue-holiday-donate-53-million-game-checks-charities-across-country"
+      },
+      {
+        "title": "Become a Partner \u2014 Jrue & Lauren Holiday",
+        "url": "https://jrue-lauren-impact-fund.squarespace.com/become-a-partner"
+      },
+      {
+        "title": "Jrue And Lauren Holiday Committed $5.3M To Black-Led Initiatives And Businesses And Founders Have Since Received Over $3M In Follow-On Funding - AfroTech | AfroTech",
+        "url": "https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding"
+      },
+      {
+        "title": "Trail Blazers' Jrue Holiday: Drains four triples in victory - CBS Sports",
+        "url": "https://www.cbssports.com/fantasy/basketball/news/trail-blazers-jrue-holiday-drains-four-triples-in-victory/"
+      },
+      {
+        "title": "Jrue & Lauren Holiday",
+        "url": "https://www.jlhfund.com/"
+      },
+      {
+        "title": "Be an Impact Player \u2014 Jrue & Lauren Holiday",
+        "url": "https://www.jlhfund.com/playoff-fundraiser"
+      },
+      {
+        "title": "Black-led nonprofits didn\u2019t see the lasting funding boosts promised after 2020\u2019s racial reckoning - WTOP News",
+        "url": "https://wtop.com/national/2026/04/black-led-nonprofits-didnt-see-the-lasting-funding-boosts-promised-after-2020s-racial-reckoning/"
+      }
+    ],
+    "searches": [
+      "site:andscape.com Jrue Holiday playing for his kids Lauren 5.3 million follow-on funding 3 million",
+      "Jrue Lauren Holiday $5.3 million follow-on funding over $3 million founders original report",
+      "Jrue Holiday playing for his kids Andscape Lauren Holiday 2025",
+      "\"Founders Have Since Received Over $3M\" Holiday",
+      "\"over $3 million in follow-on funding\" Jrue Lauren Holiday",
+      "site:holidaysocialimpact.com follow-on funding founders $3 million Jrue Lauren Holiday",
+      "JLH Social Impact Fund impact report 5.3 million follow-on funding",
+      "Yahoo Sports Jrue Lauren Holiday founders \"follow-on funding\" 2026",
+      "\"follow-on funding\" \"Jrue\" \"Lauren\" Holiday fund",
+      "\"3M\" \"follow-on funding\" \"JLH\" Holiday founders",
+      "\"over $3M\" \"follow-on\" Jrue Holiday founders",
+      "site:andscape.com \"Jrue Holiday is playing for his kids\"",
+      "\"Jrue And Lauren Holiday Committed $5.3M\" follow-on funding",
+      "site:cbssports.com Trail Blazers Jrue Holiday Drains four triples in victory",
+      "Jrue Lauren Holiday Social Impact Fund $5.3 million 2020 official grants number grantees follow-on 3 million",
+      "site:jlhfund.org follow-on funding 3 million grantees Jrue Lauren Holiday",
+      "\"A grantee became a multiplier\" Holiday fund $3 million",
+      "Jrue Holiday $5.3 million Social Impact Fund 2020 salary remainder 2019-2020 source",
+      "JLH Social Impact Fund 2026 \"follow-on\" funding $3 million Instagram",
+      "site:jlhfund.org \"400\" hours \"businesses\" grants",
+      "Jrue Lauren Holiday Fund 134 grants 2024 400 hours support nearly 200 businesses source",
+      "site:nba.com Jrue Holiday foundation $5.3 million grants 2024 impact fund",
+      "\"Jrue And Lauren Holiday Committed $5.3M\" \"Over $3M\" follow-on funding founders",
+      "Andscape Jrue Holiday playing for his kids Lauren story founders funding",
+      "Jrue Lauren Holiday Social Justice Impact Fund follow-on funding founders case study",
+      "Jrue Holiday Foundation business grant founder follow on funding official",
+      "site:andscape.com \"Portland Trail Blazers\u2019 Jrue Holiday is playing for his kids\"",
+      "site:afrotech.com \"Jrue And Lauren Holiday Committed $5.3M\"",
+      "\"over $3M in follow-on funding\" \"Holiday\"",
+      "site:andscape.com \"Jrue Holiday is playing for his kids\"",
+      "\"Jrue And Lauren Holiday Committed $5.3M\" \"over $3M\" follow-on funding",
+      "Jrue Lauren Holiday foundation follow-on funding founders $3 million impact evaluation counter evidence",
+      "Jrue Holiday Foundation impact report 5.3 million 3 million follow-on funding",
+      "AP Black-led nonprofits lasting funding boosts promised after 2020 racial reckoning report 2025 details",
+      "JLH Social Impact Fund 3 million follow-on funding Instagram founders definition raised funding",
+      "Jrue Lauren Holiday Fund evaluation impact follow on capital grantees data methodology",
+      "philanthropy expert follow-on funding metric grants attribution evaluation startups nonprofit capital raised"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "Jrue Holiday told Andscape he still plays basketball because his children want him to.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "Andscape",
+          "url": "https://andscape.com/features/jrue-holiday-portland-trail-blazers-children-bench-lillard-morant/",
+          "date": "November 25, 2026",
+          "confidence": "reported",
+          "id": "F1"
+        },
+        {
+          "claim": "Holiday told Andscape he had been willing to stop playing to spend more time with his family.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "Andscape",
+          "url": "https://andscape.com/features/jrue-holiday-portland-trail-blazers-children-bench-lillard-morant/",
+          "date": "November 25, 2026",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "Jrue and Lauren Holiday started the JLH Social Impact Fund in July 2020.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Andscape",
+          "url": "https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/",
+          "date": "June 2021",
+          "confidence": "reported",
+          "id": "F3"
+        },
+        {
+          "claim": "Yahoo Sports reported that the Holidays' initial commitment came from the remainder of Jrue's 2019\u201320 NBA salary; the Pelicans had announced the pledge as up to $5.3 million.",
+          "figure": "up to $5.3 million",
+          "comparison": "An initial pledge, not a record of grants paid out.",
+          "kind": "number",
+          "source": "Yahoo Sports / AfroTech; New Orleans Pelicans",
+          "url": "https://www.nba.com/pelicans/news/pelicans-guard-jrue-holiday-donate-53-million-game-checks-charities-across-country",
+          "date": "July 15, 2020 (announcement); November 24, 2026 (Yahoo Sports report)",
+          "confidence": "confirmed",
+          "id": "F4"
+        },
+        {
+          "claim": "The Holidays created the fund to support Black-owned businesses and Black-led organizations.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Andscape",
+          "url": "https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/",
+          "date": "June 2021",
+          "confidence": "reported",
+          "id": "F5"
+        },
+        {
+          "claim": "The fund's first round of grants went to 50 recipients in November 2020.",
+          "figure": "50 recipients",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Andscape",
+          "url": "https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/",
+          "date": "June 2021",
+          "confidence": "reported",
+          "id": "F6"
+        },
+        {
+          "claim": "The Los Angeles nonprofit The Love We Don't See was selected for a $15,000 grant.",
+          "figure": "$15,000",
+          "comparison": "",
+          "kind": "number",
+          "source": "Andscape",
+          "url": "https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/",
+          "date": "June 2021",
+          "confidence": "reported",
+          "id": "F7"
+        },
+        {
+          "claim": "Founder Sylvester Ani Jr. told Andscape the grant helped his nonprofit fund a scholarship and a guaranteed-income pilot.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "Andscape",
+          "url": "https://andscape.com/features/how-funds-from-jrue-and-lauren-holiday-are-impacting-recipients/",
+          "date": "June 2021",
+          "confidence": "reported",
+          "id": "F8"
+        },
+        {
+          "claim": "The JLH Social Impact Fund says it has distributed more than $5.3 million in grants since 2020.",
+          "figure": "more than $5.3 million",
+          "comparison": "The fund's cumulative grant tally, separate from the original pledge.",
+          "kind": "number",
+          "source": "JLH Social Impact Fund",
+          "url": "https://jrue-lauren-impact-fund.squarespace.com/become-a-partner",
+          "date": "Checked November 26, 2026",
+          "confidence": "confirmed",
+          "id": "F9"
+        },
+        {
+          "claim": "Yahoo Sports reported, citing the fund's Instagram, that founders who received grants later secured more than $3 million in follow-on funding.",
+          "figure": "more than $3 million",
+          "comparison": "Later funding secured by recipients, not an amount the Holidays gave.",
+          "kind": "number",
+          "source": "Yahoo Sports / AfroTech, citing the JLH Social Impact Fund",
+          "url": "https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding",
+          "date": "November 24, 2026",
+          "confidence": "reported",
+          "id": "F10"
+        },
+        {
+          "claim": "Yahoo Sports cited Little Cocoa Bean Co. as a recipient that secured $300,000 in follow-on funding.",
+          "figure": "$300,000",
+          "comparison": "",
+          "kind": "number",
+          "source": "Yahoo Sports / AfroTech",
+          "url": "https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding",
+          "date": "November 24, 2026",
+          "confidence": "reported",
+          "id": "F11"
+        },
+        {
+          "claim": "The November 24 report does not establish how much of the follow-on funding, if any, was attributable to the Holidays' fund.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "Yahoo Sports / AfroTech",
+          "url": "https://afrotech.com/jhl-social-impact-fund-recipients-go-on-to-raise-3m-in-follow-on-funding",
+          "date": "November 24, 2026",
+          "confidence": "reported",
+          "id": "F12"
+        },
+        {
+          "claim": "Pucker Up Lemonade Company founder Karneisha Christian-Stewart told the fund that its grant helped her business employ four part-time workers.",
+          "figure": "4 part-time employees",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "JLH Social Impact Fund, recipient testimonial",
+          "url": "https://www.jlhfund.com/",
+          "date": "Undated",
+          "confidence": "confirmed",
+          "id": "F13"
+        }
+      ],
+      "surprise": "Holiday told Andscape he was willing to stop playing to spend more time with his family, but his children wanting him to keep playing is a reason he stayed.",
+      "human_stake": "Karneisha Christian-Stewart says the grant helped her lemonade business employ four people part-time. The account does not say what they earned or how long the jobs lasted.",
+      "viewer_relevance": "Holiday's November 25 profile explains why he still plays. The funding story gives viewers a way to read two similar-looking headlines: one number is what the Holidays pledged, and the other is what founders later secured.",
+      "open_questions": [
+        "How many recipients are included in the follow-on total, and what period does it cover?",
+        "How much of the total was grants, loans or investment, and has the tally been independently verified?",
+        "What role, if any, did the fund's grants or coaching play in specific recipients' later fundraising?",
+        "What did founders use the later funding for, and did it lead to lasting changes in jobs or services?"
+      ],
+      "visual_world": [
+        "An unbranded basketball bouncing on an empty indoor court",
+        "An arena bench and empty seats before a game",
+        "Unbranded basketball shoes beside a locker",
+        "A generic grant application with no identifying details",
+        "A blank budget worksheet and calculator on a small-business counter",
+        "A food truck service window opening",
+        "Unmarked lemonade cups being set out on a counter",
+        "A generic scholarship application beside a stack of notebooks"
+      ]
+    }
+  },
+  "treatment": {
+    "logline": "Andscape\u2019s Nov. 25 profile reveals why Jrue Holiday is still on the court, while Yahoo Sports\u2019 report a day earlier offers a different way to look at his and Lauren\u2019s work off it: separate what the couple pledged from what founders later raised.",
+    "central_question": "Jrue Holiday\u2019s kids are his reason for staying on the court; off it, what can we learn by looking past the Holidays\u2019 pledge at what founders did next?",
+    "surprise": "Holiday told Andscape he was willing to stop playing to spend more time with his family, but his children wanted him to keep playing.",
+    "viewer_stakes": "When a giving headline catches your eye, knowing who committed the money and who later raised it helps you judge what the numbers actually tell you.",
+    "subscribe_promise": "Signal & Story follows the money past the headline, checks who reported each number, and gives founders credit for what they did next.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "Jrue Holiday says he still plays because his kids want him to.",
+        "fact_ids": [
+          "F1"
+        ],
+        "seconds": 4.0,
+        "visual": "An unbranded basketball bounces on an empty court; Jrue Holiday\u2019s name appears on screen."
+      },
+      {
+        "purpose": "setup",
+        "point": "In Andscape\u2019s Nov. 25 profile, Holiday said he had been willing to stop playing so he could spend more time with his family.",
+        "fact_ids": [
+          "F2"
+        ],
+        "seconds": 7.0,
+        "visual": "An empty arena bench, then the Andscape headline card; no family imagery."
+      },
+      {
+        "purpose": "stakes",
+        "point": "The story of his and Lauren\u2019s fund poses a separate question: what can a pledge tell you about what happens after the announcement?",
+        "fact_ids": [
+          "F4",
+          "F10"
+        ],
+        "seconds": 6.0,
+        "visual": "A blank budget worksheet with two columns labeled \u201cPledged\u201d and \u201cRaised later.\u201d"
+      },
+      {
+        "purpose": "evidence",
+        "point": "In July 2020, Jrue and Lauren launched the JLH Social Impact Fund to support Black-owned businesses and Black-led organizations.",
+        "fact_ids": [
+          "F3",
+          "F5"
+        ],
+        "seconds": 8.0,
+        "visual": "A generic grant application beneath a date card: \u201cJuly 2020.\u201d"
+      },
+      {
+        "purpose": "escalation",
+        "point": "Yahoo Sports traced the initial pledge to the rest of Jrue\u2019s 2019\u201320 NBA salary, which the Pelicans announced as up to $5.3 million\u2014not a tally of grants paid.",
+        "fact_ids": [
+          "F4"
+        ],
+        "seconds": 12.0,
+        "visual": "Stat card: \u201cUp to $5.3M pledged,\u201d with Yahoo Sports and the Pelicans announcement credited."
+      },
+      {
+        "purpose": "rehook",
+        "point": "One founder gives the story a more personal measure: Karneisha Christian-Stewart told the fund its grant helped her lemonade business employ four people part-time.",
+        "fact_ids": [
+          "F13"
+        ],
+        "seconds": 10.0,
+        "visual": "Unmarked lemonade cups on a counter, labeled \u201cIllustrative\u201d; on-screen attribution to Christian-Stewart\u2019s testimonial to the fund."
+      },
+      {
+        "purpose": "turn",
+        "point": "Yahoo Sports, citing the fund, reported that founders who received grants later secured more than $3 million in follow-on funding.",
+        "fact_ids": [
+          "F10"
+        ],
+        "seconds": 8.0,
+        "visual": "The second column fills in: \u201cMore than $3M raised later by recipients,\u201d with the source credited below."
+      },
+      {
+        "purpose": "payoff",
+        "point": "The first number is what the Holidays pledged; the second is what founders later secured, and the reporting doesn\u2019t establish how much the fund contributed to that later fundraising.",
+        "fact_ids": [
+          "F4",
+          "F10",
+          "F12"
+        ],
+        "seconds": 11.0,
+        "visual": "Both stat cards side by side, separated by a divider rather than linked by an arrow."
+      },
+      {
+        "purpose": "question",
+        "point": "When founders raise more money, what would you want to know first about how they used it?",
+        "fact_ids": [
+          "F10"
+        ],
+        "seconds": 7.0,
+        "visual": "Return to the blank budget worksheet with the question on screen."
+      }
+    ],
+    "runtime_reason": "At 73 seconds, there\u2019s room for Holiday\u2019s family story and one founder\u2019s account before the two funding figures appear together, with enough time to explain why they can\u2019t be read as cause and effect.",
+    "runtime_s": 73,
+    "notes": []
+  },
+  "target_duration_s": 73,
+  "cold_viewer": {
+    "understood": true,
+    "retell": "Jrue Holiday kept playing because his children wanted him to, while he and his wife started a fund for Black-owned businesses and Black-led organizations whose pledge and reported outcomes are distinct.",
+    "opening_promise": "The opening clearly says Jrue Holiday is still playing basketball because his kids want him to, and the next line explains he had considered stopping to spend more time with family.",
+    "ending_payoff": "The ending returns to the children\u2019s role and clarifies that the fund\u2019s pledge is different from money founders later raised, though it shifts the takeaway toward giving founders credit.",
+    "confusion": "",
+    "learned": "The fund\u2019s initial commitment was announced as up to $5.3 million, and recipients later secured more than $3 million in follow-on funding; the script says those figures measure different things and doesn\u2019t establish how much the fund contributed to later fundraising.",
+    "worth_following": true,
+    "why": "It offers specific reported figures and carefully distinguishes the fund\u2019s pledge from recipients\u2019 later fundraising rather than treating them as the same result."
+  },
+  "script": {
+    "title": "Why Jrue Holiday Still Plays\u2014and What Happened Next",
+    "description": "Jrue Holiday\u2019s family story, and a closer look at what the Holidays pledged versus what founders later raised. Sources: Andscape, Yahoo Sports, the New Orleans Pelicans and the JLH Social Impact Fund. #JrueHoliday #Basketball #Giving #SmallBusiness",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "Jrue Holiday still plays basketball because his kids want him to.",
+        "text": "Jrue Holiday plays for his kids",
+        "kicker": "On the court",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "basketball bouncing empty court",
+          "empty basketball arena"
+        ],
+        "emphasis": [
+          "his kids want him to"
+        ],
+        "fact_ids": [
+          "F1"
+        ]
+      },
+      {
+        "kind": "title",
+        "vo": "He told Andscape he\u2019d been willing to stop playing to spend more time with his family. But his children wanted him to keep going.",
+        "text": "He was willing to stop",
+        "kicker": "A family choice",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "empty arena bench",
+          "basketball shoes locker room"
+        ],
+        "emphasis": [
+          "keep going"
+        ],
+        "fact_ids": [
+          "F1",
+          "F2"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Away from the court, there\u2019s another story he shares with his wife, Lauren. It raises a different question: what happens after a giving pledge?",
+        "text": "What happens after a pledge?",
+        "kicker": "",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "small business budget worksheet",
+          "calculator on desk"
+        ],
+        "emphasis": [
+          "after a giving pledge"
+        ],
+        "fact_ids": []
+      },
+      {
+        "kind": "text",
+        "vo": "In July twenty twenty, the Holidays started a fund to support Black-owned businesses and Black-led organizations.",
+        "text": "The JLH Social Impact Fund",
+        "kicker": "",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "grant application paperwork",
+          "small business owner writing"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F3",
+          "F5"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "Yahoo Sports reported that the initial commitment came from the rest of Jrue\u2019s season salary. The Pelicans announced it as up to five point three million dollars\u2014a pledge, not a tally of grants paid.",
+        "text": "",
+        "kicker": "",
+        "value": "Up to $5.3M",
+        "value_cue": "up to five point three million dollars",
+        "label": "Initial pledge, not grants paid",
+        "source": "Yahoo Sports; New Orleans Pelicans",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "basketball court close up",
+          "budget worksheet calculator"
+        ],
+        "emphasis": [
+          "a pledge"
+        ],
+        "fact_ids": [
+          "F4"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "But a pledge isn\u2019t the whole story. Lemonade founder Karneisha Christian-Stewart told the fund its grant helped her business employ four people part-time.",
+        "text": "One founder\u2019s account",
+        "kicker": "",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "JLH Social Impact Fund, recipient testimonial",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "lemonade cups on counter",
+          "small business counter"
+        ],
+        "emphasis": [
+          "four people part-time"
+        ],
+        "fact_ids": [
+          "F13"
+        ]
+      },
+      {
+        "kind": "stat",
+        "vo": "And there\u2019s another number. Yahoo Sports, citing the fund, reported that grant recipients later secured more than three million dollars in follow-on funding.",
+        "text": "",
+        "kicker": "",
+        "value": "More than $3M",
+        "value_cue": "more than three million dollars",
+        "label": "Later funding secured by grant recipients",
+        "source": "Yahoo Sports, citing JLH Social Impact Fund",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "business funding paperwork",
+          "calculator on small business desk"
+        ],
+        "emphasis": [
+          "another number"
+        ],
+        "fact_ids": [
+          "F10"
+        ]
+      },
+      {
+        "kind": "text",
+        "vo": "Those figures measure different things: the Holidays\u2019 pledge, and money founders raised later. The reporting doesn\u2019t establish how much the fund contributed to that later fundraising.",
+        "text": "Pledged \u2260 raised later",
+        "kicker": "",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "two columns budget worksheet",
+          "financial documents desk"
+        ],
+        "emphasis": [
+          "different things"
+        ],
+        "fact_ids": [
+          "F4",
+          "F10",
+          "F12"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "Holiday\u2019s kids gave him a reason to keep playing. And the funding story is a reminder to look past the pledge and give founders credit for what they raised. What would you want to know about how they used that later funding?",
+        "text": "What happened after the funding?",
+        "kicker": "Look closer",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "basketball empty court",
+          "small business budget worksheet"
+        ],
+        "emphasis": [
+          "look past the pledge"
+        ],
+        "fact_ids": [
+          "F1",
+          "F4",
+          "F10",
+          "F12"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 6,
+      "clarity": 8,
+      "emotional_arc": 6,
+      "value": 8,
+      "novelty": 7,
+      "factuality": 9,
+      "pacing": 6,
+      "cta": 6
+    },
+    "issues": [
+      {
+        "id": "n1",
+        "beat": 0,
+        "criterion": "hook",
+        "severity": "major",
+        "problem": "The opener names Holiday but saves the surprising part for the next beat: he was willing to stop for his family, and his kids wanted him to keep playing.",
+        "fix": "Open with: \u201cJrue Holiday was willing to stop playing. His kids wanted him to keep going.\u201d Use beat 1 to add only: \u201cHe told Andscape he was ready to trade basketball for more time with his family.\u201d"
+      },
+      {
+        "id": "n2",
+        "beat": 2,
+        "criterion": "pacing",
+        "severity": "major",
+        "problem": "The abstract pledge question and the standalone launch history make viewers wait for a concrete reason to follow the off-court story.",
+        "fix": "Merge beats 2 and 3: \u201cOff the court, Jrue and Lauren launched a fund for Black-owned businesses and Black-led organizations in 2020. The first number tells you what they promised\u2014not what reached founders.\u201d Then go straight to the salary pledge."
+      },
+      {
+        "id": "n3",
+        "beat": 8,
+        "criterion": "cta",
+        "severity": "minor",
+        "problem": "The recap repeats both threads without bringing them together, and the question is broader than the concrete example viewers just heard.",
+        "fix": "Replace the recap and question with: \u201cWe heard what one founder says a grant helped her do. What would you check first about the money founders raised later: what it paid for, or whether it created jobs that lasted?\u201d"
+      },
+      {
+        "id": "n4",
+        "beat": 5,
+        "criterion": "clarity",
+        "severity": "minor",
+        "problem": "\u201cLemonade founder\u201d is imprecise, and the stock footage could be mistaken for footage of the featured business.",
+        "fix": "Use: \u201cKarneisha Christian-Stewart, who started Pucker Up Lemonade Company, told the fund its grant helped her employ four people part-time.\u201d Label the stock footage \u201cIllustrative.\u201d"
+      }
+    ],
+    "rulings": [],
+    "unsupported_claims": [],
+    "strongest_moment": "Christian-Stewart\u2019s account of employing four people part-time gives the story a human scale the million-dollar figures can\u2019t. It\u2019s clearly attributed, and the script doesn\u2019t mistake her account of the grant for evidence about the later fundraising.",
+    "ship_condition": "Put the family reversal in the opening beat: Holiday was willing to stop playing, but his kids wanted him to keep going.",
+    "summary": "The reporting delivers a useful distinction: the Holidays\u2019 initial pledge and the money founders later secured measure different things, and neither proves the fund caused the later fundraising. The script is careful and warm, but it buries its best opening tension and takes too long to get from the family story to the evidence.",
+    "weighted": 7.12,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 7.12,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 8,
+        "novelty": 7,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 6
+      },
+      "notes": 4
+    }
+  ],
+  "negotiation": {
+    "result": "consensus",
+    "revisions": 0,
+    "arbitration": null,
+    "transcript": []
+  },
+  "sound_plan": {
+    "voice_persona": "storyteller",
+    "direction": {
+      "character": "Amara speaks to one curious viewer as an empathetic storyteller who listens before drawing a conclusion.",
+      "affect": "Warm and attentive, with genuine curiosity rather than sentimentality.",
+      "tone": "Intimate and sincere; precise and grounded around the funding figures.",
+      "pacing": "About 140 words per minute, conversational at the opening and more measured through the financial distinctions.",
+      "emotional_arc": "Begin with family warmth, shift gently to curiosity about giving, then land on a thoughtful question without overstating the connection.",
+      "emphasis": "Use selective, natural stress to distinguish a pledge from later funding; never punch the numbers like a headline.",
+      "breath_and_pauses": "Breathe between ideas, leave a short pause before each funding figure, and give the final question room to land."
+    },
+    "delivery": {
+      "0": {
+        "emotion": "quiet warmth",
+        "pace": "conversational",
+        "stress": [
+          "kids"
+        ],
+        "note": "Share the thought as a personal detail, not a reveal."
+      },
+      "1": {
+        "emotion": "gentle empathy",
+        "pace": "measured",
+        "stress": [
+          "family",
+          "keep going"
+        ],
+        "note": "Let the contrast arrive naturally after the pause."
+      },
+      "2": {
+        "emotion": "thoughtful curiosity",
+        "pace": "conversational",
+        "stress": [
+          "another story",
+          "after"
+        ],
+        "note": "Make a clean transition rather than implying a shared motive."
+      },
+      "3": {
+        "emotion": "steady purpose",
+        "pace": "measured",
+        "stress": [
+          "fund",
+          "support"
+        ],
+        "note": "Keep the setup simple and grounded."
+      },
+      "4": {
+        "emotion": "careful clarity",
+        "pace": "measured",
+        "stress": [
+          "up to",
+          "pledge"
+        ],
+        "note": "Slow slightly for the qualification; keep the attribution clear."
+      },
+      "5": {
+        "emotion": "human interest",
+        "pace": "conversational",
+        "stress": [
+          "four people",
+          "part-time"
+        ],
+        "note": "Give the reported example a modest warmth."
+      },
+      "6": {
+        "emotion": "measured intrigue",
+        "pace": "measured",
+        "stress": [
+          "later",
+          "more than three million dollars"
+        ],
+        "note": "Hold briefly before the figure without treating it as a dramatic triumph."
+      },
+      "7": {
+        "emotion": "reflective precision",
+        "pace": "measured",
+        "stress": [
+          "different things",
+          "doesn\u2019t establish"
+        ],
+        "note": "Separate the two measures clearly and avoid implying causation."
+      },
+      "8": {
+        "emotion": "open curiosity",
+        "pace": "conversational",
+        "stress": [
+          "founders",
+          "later funding"
+        ],
+        "note": "Give founders their due, then ask the question with genuine interest."
+      }
+    },
+    "music_query": "reflective piano ambient",
+    "music_gain_db": -19.0,
+    "drop_at_turn": false,
+    "max_pause": 0.7,
+    "sfx": {
+      "whoosh": "soft whoosh",
+      "hit": "soft piano",
+      "riser": "gentle swell",
+      "drop": "low tone"
+    },
+    "by_kind": {},
+    "voice_id": "ballad",
+    "voice_instructions": "Character: Amara speaks to one curious viewer as an empathetic storyteller who listens before drawing a conclusion.\nAffect: Warm and attentive, with genuine curiosity rather than sentimentality.\nTone: Intimate and sincere; precise and grounded around the funding figures.\nPacing: About 140 words per minute, conversational at the opening and more measured through the financial distinctions.\nEmotional arc: Begin with family warmth, shift gently to curiosity about giving, then land on a thoughtful question without overstating the connection.\nEmphasis: Use selective, natural stress to distinguish a pledge from later funding; never punch the numbers like a headline.\nBreath and pauses: Breathe between ideas, leave a short pause before each funding figure, and give the final question room to land.",
+    "host": {
+      "name": "Amara Okafor",
+      "role": "People & wonder",
+      "voice_persona": "storyteller",
+      "character": "an empathetic storyteller who listens before drawing a conclusion",
+      "voice_id": "ballad",
+      "channel": "Signal & Story"
+    }
+  },
+  "reason": "the voice track could not be recorded/aligned; see notes",
+  "finished": "2026-11-26T10:52:13",
+  "cost_usd": 0.263935,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.017484,
+    "research": 0.117891,
+    "fact_desk": 0.029592,
+    "treatment": 0.019096,
+    "writing": 0.03577,
+    "script_qa": 0.00018,
+    "sound": 0.006058,
+    "voice_track": 0.037864
+  },
+  "ai_calls": 14,
+  "export_errors": [],
+  "errors": [
+    {
+      "span": "stage.voice_track",
+      "error": "allad, 1 directed lines)\n    ! Narration: VO line 1 has unmatched words ('Jrue Holiday'); regenerate/correct the narration or verify its transcript before rendering.; recording a pickup for line 1\n    ! Narration: VO line 1 has unmatched words ('Jrue Holiday'); regenerate/correct the narration or verify its transcript before rendering.; recording a pickup for line 1\n    ! Narration: VO line 1 has unmatched words ('Jrue Holiday'); regenerate/correct the narration or verify its transcript before rendering.; recording a pickup for line 1\n    ! Too many alignment failures (>5), skipping narration\n"
+    }
+  ]
+}

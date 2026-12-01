@@ -1,0 +1,992 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 105,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 105,
+    "queries": [
+     "server room alarm",
+     "dark office night",
+     "red warning screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/red-warning-screen/5523892.mp4",
+    "in": 4.633,
+    "speed": 1.0,
+    "luma": 34.1,
+    "query": "red warning screen",
+    "credit": {
+     "author": "Mohammed   Abdul Khaliq",
+     "url": "https://www.pexels.com/video/flashing-red-light-5523892/"
+    },
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "They",
+    "s": 0.25,
+    "e": 0.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hit",
+    "s": 0.45,
+    "e": 0.75,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 0.75,
+    "e": 1.0899999999999999,
+    "timing": "transcribed"
+   },
+   {
+    "text": "panic",
+    "s": 1.0899999999999999,
+    "e": 1.39,
+    "timing": "transcribed"
+   },
+   {
+    "text": "button...",
+    "s": 1.39,
+    "e": 1.77,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 2.217,
+    "e": 2.318,
+    "timing": "estimated"
+   },
+   {
+    "text": "not",
+    "s": 2.318,
+    "e": 2.578,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 2.578,
+    "e": 2.738,
+    "timing": "transcribed"
+   },
+   {
+    "text": "public.",
+    "s": 2.738,
+    "e": 3.058,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "title",
+  "start": 105,
+  "frames": 124,
+  "shots": [
+   {
+    "start": 105,
+    "frames": 124,
+    "queries": [
+     "corporate headquarters exterior",
+     "cloud diagram animation",
+     "typing hands closeup"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/typing-hands-closeup/34124550.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 76.0,
+    "query": "typing hands closeup",
+    "credit": {
+     "author": "MELQUIZEDEQUE ALMEIDA",
+     "url": "https://www.pexels.com/video/hands-typing-fast-on-a-laptop-keyboard-34124550/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Inside",
+    "s": 3.607,
+    "e": 4.1370000000000005,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Big",
+    "s": 4.1370000000000005,
+    "e": 4.657,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tech\u2019s",
+    "s": 4.657,
+    "e": 5.137,
+    "timing": "transcribed"
+   },
+   {
+    "text": "emergency",
+    "s": 5.137,
+    "e": 5.477,
+    "timing": "transcribed"
+   },
+   {
+    "text": "mode.",
+    "s": 5.477,
+    "e": 5.957,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Here\u2019s",
+    "s": 6.408,
+    "e": 6.615,
+    "timing": "estimated"
+   },
+   {
+    "text": "what",
+    "s": 6.615,
+    "e": 6.735,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 6.735,
+    "e": 6.895,
+    "timing": "transcribed"
+   },
+   {
+    "text": "means.",
+    "s": 6.895,
+    "e": 7.255,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "headline",
+  "start": 229,
+  "frames": 226,
+  "shots": [
+   {
+    "start": 229,
+    "frames": 124,
+    "queries": [
+     "newsroom monitors",
+     "server outage global map",
+     "email error screen"
+    ],
+    "punch": 63,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/email-error-screen/28709421.mp4",
+    "in": 8.9,
+    "speed": 1.0,
+    "luma": 105.6,
+    "query": "email error screen",
+    "credit": {
+     "author": "Kuiyibo Campos",
+     "url": "https://www.pexels.com/video/digital-data-display-on-screen-28709421/"
+    }
+   },
+   {
+    "start": 353,
+    "frames": 102,
+    "queries": [
+     "newsroom monitors",
+     "server outage global map",
+     "email error screen"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/newsroom-monitors/8721655.mp4",
+    "in": 1.65,
+    "speed": 1.0,
+    "luma": 85.2,
+    "query": "newsroom monitors",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/laptop-and-a-monitor-on-the-floor-8721655/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Reuters",
+    "s": 7.727,
+    "e": 8.022,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reports",
+    "s": 8.022,
+    "e": 8.482,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Microsoft",
+    "s": 8.482,
+    "e": 9.302,
+    "timing": "transcribed"
+   },
+   {
+    "text": "declared",
+    "s": 9.302,
+    "e": 9.762,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cCode",
+    "s": 9.762,
+    "e": 10.162,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "Red\u201d",
+    "s": 10.162,
+    "e": 10.402,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "after",
+    "s": 10.863,
+    "e": 11.082,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 11.082,
+    "e": 11.242,
+    "timing": "transcribed"
+   },
+   {
+    "text": "historic",
+    "s": 11.242,
+    "e": 11.622,
+    "timing": "transcribed"
+   },
+   {
+    "text": "outage...",
+    "s": 11.622,
+    "e": 12.122,
+    "timing": "transcribed"
+   },
+   {
+    "text": "internal",
+    "s": 12.634,
+    "e": 13.001,
+    "timing": "estimated"
+   },
+   {
+    "text": "memos",
+    "s": 13.001,
+    "e": 13.341,
+    "timing": "transcribed"
+   },
+   {
+    "text": "show",
+    "s": 13.341,
+    "e": 13.621,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 13.621,
+    "e": 13.801,
+    "timing": "transcribed"
+   },
+   {
+    "text": "company-wide",
+    "s": 14.081,
+    "e": 14.361,
+    "timing": "transcribed"
+   },
+   {
+    "text": "scramble.",
+    "s": 14.361,
+    "e": 14.781,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "stat",
+  "start": 455,
+  "frames": 139,
+  "shots": [
+   {
+    "start": 455,
+    "frames": 76,
+    "queries": [
+     "clock time lapse",
+     "office workers waiting",
+     "cloud servers"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/clock-time-lapse/7346137.mp4",
+    "in": 5.4,
+    "speed": 1.0,
+    "luma": 116.5,
+    "query": "clock time lapse",
+    "credit": {
+     "author": "KoolShooters",
+     "url": "https://www.pexels.com/video/an-alarm-clock-working-in-time-lapse-7346137/"
+    }
+   },
+   {
+    "start": 531,
+    "frames": 63,
+    "queries": [
+     "clock time lapse",
+     "office workers waiting",
+     "cloud servers"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/office-workers-waiting/6535748.mp4",
+    "in": 13.4,
+    "speed": 1.0,
+    "luma": 90.4,
+    "query": "office workers waiting",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/business-women-waiting-outside-the-office-building-6535748/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Finimize",
+    "s": 15.28,
+    "e": 15.681,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 15.681,
+    "e": 15.941,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 15.941,
+    "e": 16.141,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Microsoft",
+    "s": 16.141,
+    "e": 16.601,
+    "timing": "transcribed"
+   },
+   {
+    "text": "three",
+    "s": 16.601,
+    "e": 16.808,
+    "timing": "estimated"
+   },
+   {
+    "text": "sixty",
+    "s": 16.808,
+    "e": 17.014,
+    "timing": "estimated"
+   },
+   {
+    "text": "five",
+    "s": 17.014,
+    "e": 17.221,
+    "timing": "estimated"
+   },
+   {
+    "text": "outage",
+    "s": 17.221,
+    "e": 17.881,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lasted",
+    "s": 18.215,
+    "e": 18.441,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty",
+    "s": 18.441,
+    "e": 18.789,
+    "timing": "estimated"
+   },
+   {
+    "text": "four",
+    "s": 18.789,
+    "e": 19.021,
+    "timing": "estimated"
+   },
+   {
+    "text": "hours.",
+    "s": 19.021,
+    "e": 19.341,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "headline",
+  "start": 594,
+  "frames": 146,
+  "shots": [
+   {
+    "start": 594,
+    "frames": 80,
+    "queries": [
+     "team standup meeting",
+     "engineers at computers",
+     "project management board"
+    ],
+    "punch": 79,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/project-management-board/38901962.mp4",
+    "in": 3.4,
+    "speed": 1.0,
+    "luma": 99.7,
+    "query": "project management board",
+    "credit": {
+     "author": "Jakub Zerdzicki",
+     "url": "https://www.pexels.com/video/agile-project-management-on-digital-tablet-38901962/"
+    }
+   },
+   {
+    "start": 674,
+    "frames": 66,
+    "queries": [
+     "team standup meeting",
+     "engineers at computers",
+     "project management board"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/team-standup-meeting/9464870.mp4",
+    "in": 4.4,
+    "speed": 1.0,
+    "luma": 121.7,
+    "query": "team standup meeting",
+    "credit": {
+     "author": "Monstera Production",
+     "url": "https://www.pexels.com/video/team-hands-together-9464870/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 19.893,
+    "e": 19.971,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Next",
+    "s": 19.971,
+    "e": 20.211,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Web",
+    "s": 20.211,
+    "e": 20.411,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 20.411,
+    "e": 20.731,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cCode",
+    "s": 21.025,
+    "e": 21.191,
+    "timing": "estimated"
+   },
+   {
+    "text": "Red\u201d",
+    "s": 21.191,
+    "e": 21.531,
+    "timing": "transcribed"
+   },
+   {
+    "text": "means",
+    "s": 21.531,
+    "e": 21.951,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 21.951,
+    "e": 22.171,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 22.171,
+    "e": 22.311,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 22.311,
+    "e": 22.471,
+    "timing": "transcribed"
+   },
+   {
+    "text": "highest",
+    "s": 22.471,
+    "e": 22.771,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "priority",
+    "s": 22.771,
+    "e": 23.171,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "work",
+    "s": 23.171,
+    "e": 23.511,
+    "timing": "transcribed"
+   },
+   {
+    "text": "across",
+    "s": 23.511,
+    "e": 23.791,
+    "timing": "transcribed"
+   },
+   {
+    "text": "teams.",
+    "s": 23.791,
+    "e": 24.211,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "headline",
+  "start": 740,
+  "frames": 180,
+  "shots": [
+   {
+    "start": 740,
+    "frames": 99,
+    "queries": [
+     "crypto price chart red",
+     "server racks close",
+     "developers discussing"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/developers-discussing/6913856.mp4",
+    "in": 20.65,
+    "speed": 1.0,
+    "luma": 68.8,
+    "query": "developers discussing",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/colleagues-working-and-discussing-ideas-6913856/"
+    }
+   },
+   {
+    "start": 839,
+    "frames": 81,
+    "queries": [
+     "crypto price chart red",
+     "server racks close",
+     "developers discussing"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/server-racks-close/8348498.mp4",
+    "in": 1.9,
+    "speed": 1.0,
+    "luma": 86.8,
+    "query": "server racks close",
+    "credit": {
+     "author": "ROMAN ODINTSOV",
+     "url": "https://www.pexels.com/video/extreme-close-up-of-a-thurible-8348498/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "But",
+    "s": 24.764,
+    "e": 24.833,
+    "timing": "transcribed"
+   },
+   {
+    "text": "TradingView",
+    "s": 24.833,
+    "e": 25.373,
+    "timing": "transcribed"
+   },
+   {
+    "text": "argues",
+    "s": 25.373,
+    "e": 25.733,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 26.155,
+    "e": 26.213,
+    "timing": "estimated"
+   },
+   {
+    "text": "alarm",
+    "s": 26.213,
+    "e": 26.513,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reaches",
+    "s": 26.513,
+    "e": 26.813,
+    "timing": "transcribed"
+   },
+   {
+    "text": "beyond",
+    "s": 26.813,
+    "e": 27.233,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Redmond...",
+    "s": 27.233,
+    "e": 27.593,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 28.157,
+    "e": 28.217,
+    "timing": "transcribed"
+   },
+   {
+    "text": "exposes",
+    "s": 28.217,
+    "e": 28.637,
+    "timing": "transcribed"
+   },
+   {
+    "text": "crypto\u2019s",
+    "s": 28.637,
+    "e": 29.297,
+    "timing": "transcribed"
+   },
+   {
+    "text": "own",
+    "s": 29.297,
+    "e": 29.597,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cloud",
+    "s": 29.597,
+    "e": 29.877,
+    "timing": "transcribed"
+   },
+   {
+    "text": "problem.",
+    "s": 29.877,
+    "e": 30.317,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "stat",
+  "start": 920,
+  "frames": 139,
+  "shots": [
+   {
+    "start": 920,
+    "frames": 76,
+    "queries": [
+     "stock market red chart",
+     "traders concerned",
+     "city skyline dusk"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/city-skyline-dusk/36145162.mp4",
+    "in": 20.65,
+    "speed": 1.0,
+    "luma": 86.8,
+    "query": "city skyline dusk",
+    "credit": {
+     "author": "Aero Drone",
+     "url": "https://www.pexels.com/video/aerial-view-of-city-skyline-at-dusk-36145162/"
+    }
+   },
+   {
+    "start": 996,
+    "frames": 63,
+    "queries": [
+     "stock market red chart",
+     "traders concerned",
+     "city skyline dusk"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/stock-market-red-chart/37978560.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 43.2,
+    "query": "stock market red chart",
+    "credit": {
+     "author": "Rafael Minguet Delgado",
+     "url": "https://www.pexels.com/video/dynamic-stock-market-chart-analysis-setup-37978560/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Coinpaper",
+    "s": 30.783,
+    "e": 31.176,
+    "timing": "transcribed"
+   },
+   {
+    "text": "notes",
+    "s": 31.176,
+    "e": 31.476,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 31.476,
+    "e": 31.676,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stock",
+    "s": 31.676,
+    "e": 31.956,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fell",
+    "s": 31.956,
+    "e": 32.156,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seven",
+    "s": 32.156,
+    "e": 32.536,
+    "timing": "transcribed"
+   },
+   {
+    "text": "percent",
+    "s": 32.536,
+    "e": 32.836,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 32.836,
+    "e": 32.996,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 32.996,
+    "e": 33.096,
+    "timing": "transcribed"
+   },
+   {
+    "text": "month",
+    "s": 33.096,
+    "e": 33.316,
+    "timing": "transcribed"
+   },
+   {
+    "text": "after",
+    "s": 33.718,
+    "e": 33.916,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 33.916,
+    "e": 34.056,
+    "timing": "transcribed"
+   },
+   {
+    "text": "disruption.",
+    "s": 34.056,
+    "e": 34.396,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "end",
+  "start": 1059,
+  "frames": 262,
+  "shots": [
+   {
+    "start": 1059,
+    "frames": 144,
+    "queries": [
+     "clouds over city timelapse",
+     "data center corridor",
+     "person on laptop at night"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/clouds-over-city-timelapse/13178933.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 126.5,
+    "query": "clouds over city timelapse",
+    "credit": {
+     "author": "P\u0131nar T\u00fcrkmen",
+     "url": "https://www.pexels.com/video/clouds-at-sunset-over-istanbul-13178933/"
+    }
+   },
+   {
+    "start": 1203,
+    "frames": 118,
+    "queries": [
+     "clouds over city timelapse",
+     "data center corridor",
+     "person on laptop at night"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/red-warning-screen/5523892.mp4",
+    "speed": 1.0,
+    "query": "red warning screen",
+    "credit": {
+     "author": "Mohammed   Abdul Khaliq",
+     "url": "https://www.pexels.com/video/flashing-red-light-5523892/"
+    },
+    "luma": 34.1,
+    "in": 0.7,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Is",
+    "s": 35.386,
+    "e": 35.559,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 35.559,
+    "e": 35.839,
+    "timing": "transcribed"
+   },
+   {
+    "text": "day-long",
+    "s": 36.159,
+    "e": 36.459,
+    "timing": "transcribed"
+   },
+   {
+    "text": "outage",
+    "s": 36.459,
+    "e": 36.859,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 36.859,
+    "e": 37.119,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price",
+    "s": 37.119,
+    "e": 37.399,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 37.399,
+    "e": 37.599,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cloud",
+    "s": 37.599,
+    "e": 37.879,
+    "timing": "transcribed"
+   },
+   {
+    "text": "convenience\u2014or",
+    "s": 38.299,
+    "e": 39.019,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 39.019,
+    "e": 39.159,
+    "timing": "transcribed"
+   },
+   {
+    "text": "warning",
+    "s": 39.159,
+    "e": 39.379,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shot",
+    "s": 39.379,
+    "e": 39.679,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 39.679,
+    "e": 39.859,
+    "timing": "transcribed"
+   },
+   {
+    "text": "everyone",
+    "s": 39.859,
+    "e": 40.219,
+    "timing": "transcribed"
+   },
+   {
+    "text": "online?",
+    "s": 40.219,
+    "e": 40.619,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tell",
+    "s": 41.205,
+    "e": 41.352,
+    "timing": "estimated"
+   },
+   {
+    "text": "me",
+    "s": 41.352,
+    "e": 41.472,
+    "timing": "transcribed"
+   },
+   {
+    "text": "below.",
+    "s": 41.472,
+    "e": 41.752,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]

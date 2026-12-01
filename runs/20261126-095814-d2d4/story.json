@@ -1,0 +1,1509 @@
+{
+  "title": "Is That Black Friday Deal Really Worth It?",
+  "description": "A real discount isn't always the best time to buy. Sources: Groundwork Collaborative and ABC7 New York. #BlackFriday #Shopping #PriceHistory #ConsumerTips\n\nPresented by Maya Chen for Signal & Story.\n\nSources:\nDeal or Decoy? Amazon\u2019s Deceptive Discounts - Groundwork Collaborative: https://groundworkcollaborative.org/work/amazon/\nCode of Federal Regulations: https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol1/xhtml/CFR-2024-title16-vol1-part233.html\nWhen Is Black Friday? Plus, What Shoppers Should Know - NerdWallet: https://www.nerdwallet.com/finance/learn/when-is-black-friday?msockid=3868c1f4d13365d536f7d78cd039640f",
+  "loop": true,
+  "flexible_cues": true,
+  "host": {
+    "name": "Maya Chen",
+    "role": "News & explainers",
+    "voice_persona": "warm",
+    "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+    "voice_id": "marin",
+    "channel": "Signal & Story"
+  },
+  "research": {
+    "query": "Research a short-form news explainer for US viewers.\nTopic: How to tell if a Black Friday deal is actually a discount\nAngle: A Black Friday price can be a real discount and still be a bad time to buy: price history tells you whether it dropped, not whether waiting could save you more.\nWhy it matters: Viewers learn to separate two shopping decisions: whether the price is genuinely lower and whether it's low enough to buy now.\nRecent coverage:\n- The New York Times. . Shop smarter this Black Friday. Our Deals team tracks prices on thousands of Wirecutter picks all year round and has been monitoring early sales, vetting every ostensible discount for quality. - Facebook (Facebook)\n- Searching for Black Friday deals? Here's how to tell if you're really getting a bargain - NBC Chicago (NBC Chicago)\n- Black Friday deals can be tempting, but experts say some items are cheaper after the holidays - ABC7 New York (ABC7 New York)\n- The 150 Best Black Friday Deals Live Right Now | Reviews by Wirecutter - The New York Times (The New York Times)\nFind the primary reporting or authoritative sources. Establish what happened, who is affected, the key facts and numbers, necessary context, what remains uncertain, and why this matters. Do not infer missing facts. Return a concise, sourced explanation.",
+    "answer": "## Short-form explainer: Is that Black Friday deal actually a deal?\n\n**The key distinction:** A price can be lower than it used to be and still not be the lowest price you could get\u2014or a good enough price to buy now. Price history helps answer **\u201cDid it drop?\u201d** It cannot, by itself, answer **\u201cShould I buy today or wait?\u201d**\n\nA recent study offers a cautionary example. Groundwork Collaborative, an advocacy group, tracked **351 products Amazon promoted for Black Friday and Cyber Monday in 2024 and 2025**, using price data from Keepa. It found **29.1%** were no cheaper than a price available in the previous 30 days; **9.4%** actually cost more than their recent low. Looking back 90 days, **57.3%** were no cheaper than the previous low. That\u2019s a sample of Amazon-promoted deals\u2014not every Amazon listing, every retailer, or this year\u2019s offers. ([groundworkcollaborative.org](https://groundworkcollaborative.org/work/amazon/))\n\nThe basic check: Look up the **exact product and model** in a price-history tracker, then compare the sale price with its recent prices\u2014not just the crossed-out \u201cregular\u201d price. The FTC\u2019s pricing guide says an advertised former price should be genuine, not an inflated price set to make a markdown look bigger; it does **not** establish a universal 30-day test. ([govinfo.gov](https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol1/xhtml/CFR-2024-title16-vol1-part233.html))\n\nThen make the second decision separately: **Is this low enough for you to buy now?** A chart shows past prices, not future ones. If you can wait, compare other sellers and keep watching; if you need the item now, the deal is within budget, and it\u2019s near the product\u2019s historical low, that may be enough. Price trackers also have limits: Groundwork\u2019s analysis relied on third-party data and reflects selected Amazon sale pages from 2024\u201325, so it can\u2019t establish what will happen to a particular item this season. ([groundworkcollaborative.org](https://groundworkcollaborative.org/work/amazon/))\n\n**Bottom line:** Don\u2019t let a big \u201cpercent off\u201d settle both questions. Verify that the price is genuinely low\u2014and decide separately whether waiting is worth it. For 2026, Black Friday is **November 27**. ([nerdwallet.com](https://www.nerdwallet.com/finance/learn/when-is-black-friday?msockid=3868c1f4d13365d536f7d78cd039640f&utm_source=openai))",
+    "sources": [
+      {
+        "title": "Deal or Decoy? Amazon\u2019s Deceptive Discounts - Groundwork Collaborative",
+        "url": "https://groundworkcollaborative.org/work/amazon/"
+      },
+      {
+        "title": "Code of Federal Regulations",
+        "url": "https://www.govinfo.gov/content/pkg/CFR-2024-title16-vol1/xhtml/CFR-2024-title16-vol1-part233.html"
+      },
+      {
+        "title": "When Is Black Friday? Plus, What Shoppers Should Know - NerdWallet",
+        "url": "https://www.nerdwallet.com/finance/learn/when-is-black-friday?msockid=3868c1f4d13365d536f7d78cd039640f"
+      }
+    ],
+    "searches": [
+      "FTC Black Friday reference pricing former price deceptive discounts guidance",
+      "Black Friday 2026 price history deals post holiday prices authoritative consumer advice",
+      "Consumer Reports Black Friday deals price history prices after holidays data",
+      "Wirecutter Black Friday how we track prices price history deal methodology",
+      "site:groundworkcollaborative.org Black Friday Amazon deals 2024 2025 report one in three",
+      "FTC Guides Against Deceptive Pricing former price 16 CFR 233.1 former price bona fide",
+      "site:consumerreports.org Black Friday price history post holiday prices buy now wait",
+      "site:wirecutter.com \"price history\" Black Friday deal price drops after holidays"
+    ]
+  },
+  "generated": {
+    "run_id": "20261126-095814-d2d4",
+    "playbook_version": 1,
+    "playbook_slot": "champion",
+    "topic": "How to tell if a Black Friday deal is actually a discount",
+    "archetype": "explainer",
+    "angle": "A Black Friday price can be a real discount and still be a bad time to buy: price history tells you whether it dropped, not whether waiting could save you more.",
+    "at": "2026-11-26T10:01:20"
+  },
+  "narration": {
+    "voice": "marin",
+    "instructions": "Character: Maya Chen, a curious, clear-eyed correspondent talking directly to one viewer.\nAffect: Engaged and practical, with genuine curiosity rather than sales-season hype.\nTone: Warm, clear and lightly skeptical; reassuring without promising savings.\nPacing: Conversational and economical, around 150 words per minute; give the statistic room, then slow slightly at the turn.\nEmotional arc: Start with an inviting question, build confidence through a practical check, pivot to uncertainty, and end with a useful personal choice.\nEmphasis: Stress the distinction between a real discount and the right time to buy; avoid punching every fact.\nBreath and pauses: Take a small breath before the statistic, hold briefly after the turn, and let the final question land naturally.",
+    "max_pause": 0.6
+  },
+  "music": {
+    "query": "minimal electronic documentary",
+    "gain_db": -17.0,
+    "start": 0,
+    "end_at": null,
+    "loop": false,
+    "fade_out": 2.2,
+    "drop_at_turn": true
+  },
+  "sound": {
+    "roles": {
+      "whoosh": [
+        {
+          "query": "soft whoosh",
+          "gain_db": -12
+        }
+      ],
+      "hit": [
+        {
+          "query": "muted impact",
+          "gain_db": -14
+        }
+      ],
+      "riser": [
+        {
+          "query": "subtle swell",
+          "gain_db": -12
+        }
+      ],
+      "drop": [
+        {
+          "query": "soft bass drop",
+          "gain_db": -10
+        }
+      ]
+    },
+    "by_kind": {
+      "title": "whoosh"
+    },
+    "ambience_gain_db": -24
+  },
+  "beats": [
+    {
+      "kind": "hook",
+      "vo": "That sale tag may show a real discount, but is it worth buying now?",
+      "text": "A real discount. But buy now?",
+      "kicker": "Shopping smarter",
+      "queries": [
+        "sale tag closeup",
+        "shopper holding phone",
+        "sale price tag",
+        "person shopping laptop"
+      ],
+      "emphasis": [
+        "worth buying now"
+      ],
+      "shots": [
+        {
+          "query": "sale tag closeup"
+        },
+        {
+          "query": "shopper holding phone",
+          "at": "but"
+        }
+      ],
+      "captions": false,
+      "ambience": {
+        "query": "store ambience"
+      },
+      "delivery": {
+        "emotion": "Curious skepticism",
+        "pace": "conversational",
+        "stress": [
+          "real",
+          "now"
+        ],
+        "note": "Ask as if you have just spotted the catch."
+      }
+    },
+    {
+      "kind": "title",
+      "vo": "For Black Friday, check the price, not the percent off.",
+      "text": "Is this Black Friday deal real?",
+      "kicker": "The price check",
+      "queries": [
+        "sale sign store",
+        "price tag closeup",
+        "black friday sale sign",
+        "shopping on phone"
+      ],
+      "emphasis": [
+        "the price"
+      ],
+      "shots": [
+        {
+          "query": "sale sign store"
+        },
+        {
+          "query": "price tag closeup",
+          "at": "check the price"
+        }
+      ],
+      "captions": false,
+      "ambience": {
+        "query": "store ambience"
+      },
+      "delivery": {
+        "emotion": "Confident clarity",
+        "pace": "brisk",
+        "stress": [
+          "price",
+          "percent"
+        ],
+        "note": "Make the contrast crisp, not slogan-like."
+      }
+    },
+    {
+      "kind": "text",
+      "vo": "Look up the exact model in a price history tracker. Compare today's price with recent prices, not the crossed-out price.",
+      "text": "Check the exact model's history",
+      "kicker": "First decision",
+      "queries": [
+        "laptop online shopping",
+        "shopper checking phone",
+        "price tag closeup",
+        "laptop shopping research"
+      ],
+      "emphasis": [
+        "not the crossed-out price"
+      ],
+      "shots": [
+        {
+          "query": "laptop online shopping"
+        },
+        {
+          "query": "shopper checking phone",
+          "at": "Compare today's price"
+        },
+        {
+          "query": "price tag closeup",
+          "at": "not the crossed-out price"
+        }
+      ],
+      "captions": true,
+      "ambience": {
+        "query": "quiet room tone"
+      },
+      "delivery": {
+        "emotion": "Helpful focus",
+        "pace": "conversational",
+        "stress": [
+          "exact",
+          "recent"
+        ],
+        "note": "Guide the viewer through the check like a friend."
+      }
+    },
+    {
+      "kind": "stat",
+      "vo": "Advocacy group Groundwork Collaborative found nearly three in ten selected Amazon holiday deals matched or exceeded a price in the previous month.",
+      "kicker": "Selected Amazon deals",
+      "value": "29.1%",
+      "value_cue": "nearly three in ten",
+      "label": "No cheaper than a price in the previous 30 days",
+      "source": "Groundwork Collaborative \u00b7 2024\u201325 sample",
+      "queries": [
+        "laptop online shopping",
+        "sale tags closeup",
+        "shopper checking phone",
+        "online shopping laptop"
+      ],
+      "emphasis": [
+        "nearly three in ten",
+        "matched or exceeded"
+      ],
+      "shots": [
+        {
+          "query": "laptop online shopping"
+        },
+        {
+          "query": "sale tags closeup",
+          "at": "nearly three in ten"
+        },
+        {
+          "query": "shopper checking phone",
+          "at": "previous month"
+        }
+      ],
+      "captions": true,
+      "ambience": {
+        "query": "quiet room tone"
+      },
+      "delivery": {
+        "emotion": "Measured concern",
+        "pace": "measured",
+        "stress": [
+          "ten",
+          "exceeded"
+        ],
+        "note": "Give the finding space without overstating it."
+      }
+    },
+    {
+      "kind": "text",
+      "vo": "But a real drop doesn't tell you what comes next.",
+      "text": "A real drop isn't a forecast",
+      "kicker": "The catch",
+      "turn": true,
+      "queries": [
+        "sale tag closeup",
+        "shopper checking phone",
+        "person checking phone",
+        "shopping website laptop"
+      ],
+      "emphasis": [
+        "what comes next"
+      ],
+      "shots": [
+        {
+          "query": "sale tag closeup"
+        },
+        {
+          "query": "shopper checking phone",
+          "at": "what comes next"
+        }
+      ],
+      "captions": true,
+      "pause_before": 0.6,
+      "ambience": {
+        "query": "store ambience"
+      },
+      "delivery": {
+        "emotion": "Quiet realization",
+        "pace": "slow",
+        "stress": [
+          "next"
+        ],
+        "note": "Let the thought change direction on But."
+      }
+    },
+    {
+      "kind": "text",
+      "vo": "ABC Seven New York reports some items are cheaper after the holidays. But a chart can't promise that for yours.",
+      "text": "Waiting could save more",
+      "kicker": "Second decision",
+      "queries": [
+        "shopping bags store",
+        "sale sign store",
+        "laptop online shopping",
+        "holiday shopping bags"
+      ],
+      "emphasis": [
+        "can't promise"
+      ],
+      "shots": [
+        {
+          "query": "shopping bags store"
+        },
+        {
+          "query": "sale sign store",
+          "at": "cheaper after the holidays"
+        },
+        {
+          "query": "laptop online shopping",
+          "at": "But a chart"
+        }
+      ],
+      "captions": true,
+      "ambience": {
+        "query": "store ambience"
+      },
+      "delivery": {
+        "emotion": "Careful skepticism",
+        "pace": "measured",
+        "stress": [
+          "some",
+          "promise"
+        ],
+        "note": "Keep the caveat gentle but unmistakable."
+      }
+    },
+    {
+      "kind": "end",
+      "vo": "If you need it soon, a price near its past low and within budget may be enough; otherwise, keep watching. What are you tracking, and at what price would you buy?",
+      "text": "Check the drop. Then decide.",
+      "kicker": "Your call",
+      "queries": [
+        "shopper using laptop",
+        "phone online shopping",
+        "price tag closeup",
+        "thoughtful shopper laptop"
+      ],
+      "emphasis": [
+        "within budget",
+        "keep watching"
+      ],
+      "pause_before": 0.6,
+      "shots": [
+        {
+          "query": "shopper using laptop"
+        },
+        {
+          "query": "phone online shopping",
+          "at": "otherwise, keep watching"
+        },
+        {
+          "query": "price tag closeup",
+          "at": "at what price"
+        }
+      ],
+      "captions": false,
+      "ambience": {
+        "query": "quiet room tone"
+      },
+      "delivery": {
+        "emotion": "Practical reassurance",
+        "pace": "conversational",
+        "stress": [
+          "budget",
+          "watching"
+        ],
+        "note": "Offer a choice, then invite a genuine response."
+      }
+    }
+  ],
+  "layers": {
+    "narrative": {
+      "acts": {
+        "hook": {
+          "name": "hook",
+          "start_beat_index": 0,
+          "end_beat_index": 0,
+          "duration_target_s": 2.5,
+          "emotional_intensity": 0.9,
+          "pacing_bpm": 60,
+          "cuts_per_second": 1.0,
+          "tone": "shocking",
+          "context": "Beats 0-0"
+        },
+        "setup": {
+          "name": "setup",
+          "start_beat_index": 1,
+          "end_beat_index": 1,
+          "duration_target_s": 3.5,
+          "emotional_intensity": 0.5,
+          "pacing_bpm": 80,
+          "cuts_per_second": 1.2,
+          "tone": "curious",
+          "context": "Beats 1-1"
+        },
+        "conflict": {
+          "name": "conflict",
+          "start_beat_index": 2,
+          "end_beat_index": 4,
+          "duration_target_s": 8.0,
+          "emotional_intensity": 0.8,
+          "pacing_bpm": 120,
+          "cuts_per_second": 1.8,
+          "tone": "urgent",
+          "context": "Beats 2-4"
+        },
+        "peak": {
+          "name": "peak",
+          "start_beat_index": 5,
+          "end_beat_index": 5,
+          "duration_target_s": 2.0,
+          "emotional_intensity": 1.0,
+          "pacing_bpm": 140,
+          "cuts_per_second": 1.0,
+          "tone": "intense",
+          "context": "Beats 5-5"
+        },
+        "cta": {
+          "name": "cta",
+          "start_beat_index": 6,
+          "end_beat_index": 6,
+          "duration_target_s": 2.0,
+          "emotional_intensity": 0.3,
+          "pacing_bpm": 60,
+          "cuts_per_second": 0.5,
+          "tone": "direct",
+          "context": "Beats 6-6"
+        }
+      },
+      "beat_to_act": {
+        "0": "hook",
+        "1": "setup",
+        "2": "conflict",
+        "3": "conflict",
+        "4": "conflict",
+        "5": "peak",
+        "6": "cta"
+      },
+      "total_duration_target_s": 18.0,
+      "emotional_arc": {
+        "hook": 0.9,
+        "setup": 0.5,
+        "conflict": 0.8,
+        "peak": 1.0
+      },
+      "silence_moments": [
+        {
+          "at_second": 2.0,
+          "duration": 0.5,
+          "reason": "hook_landing"
+        },
+        {
+          "at_second": 15.5,
+          "duration": 1.0,
+          "reason": "peak_emphasis"
+        }
+      ]
+    },
+    "visual": {
+      "compositions": [
+        {
+          "beat_index": 0,
+          "shot_type": "establishing",
+          "motion": "push_in_2s",
+          "color_grade": {
+            "saturation": 10,
+            "brightness": 0,
+            "contrast": 1.15
+          },
+          "primary_query": "sale tag closeup",
+          "secondary_visuals": [],
+          "composition_hierarchy": {
+            "primary": "sale tag closeup",
+            "secondary": "shopper holding phone",
+            "tertiary": "sale price tag"
+          }
+        },
+        {
+          "beat_index": 1,
+          "shot_type": "establishing",
+          "motion": "push_in_2s",
+          "color_grade": {
+            "saturation": 0,
+            "brightness": 0,
+            "contrast": 1.0
+          },
+          "primary_query": "sale sign store",
+          "secondary_visuals": [],
+          "composition_hierarchy": {
+            "primary": "sale sign store",
+            "secondary": "price tag closeup",
+            "tertiary": "black friday sale sign"
+          }
+        },
+        {
+          "beat_index": 2,
+          "shot_type": "cutaway",
+          "motion": "static",
+          "color_grade": {
+            "saturation": -10,
+            "brightness": 0,
+            "contrast": 1.1
+          },
+          "primary_query": "laptop online shopping",
+          "secondary_visuals": [],
+          "composition_hierarchy": {
+            "primary": "laptop online shopping",
+            "secondary": "shopper checking phone",
+            "tertiary": "price tag closeup"
+          }
+        },
+        {
+          "beat_index": 3,
+          "shot_type": "motion_graphic",
+          "motion": "animated_reveal",
+          "color_grade": {
+            "saturation": -10,
+            "brightness": 0,
+            "contrast": 1.1
+          },
+          "primary_query": "laptop online shopping",
+          "secondary_visuals": [
+            {
+              "layer_type": "lower_third",
+              "content": "Groundwork Collaborative \u00b7 2024\u201325 sample",
+              "tertiary": "",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            },
+            {
+              "layer_type": "data_card",
+              "primary": "29.1%",
+              "secondary": "No cheaper than a price in the previous 30 days",
+              "animation": "count_up",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            }
+          ],
+          "composition_hierarchy": {
+            "primary": "laptop online shopping",
+            "secondary": "sale tags closeup",
+            "tertiary": "shopper checking phone"
+          }
+        },
+        {
+          "beat_index": 4,
+          "shot_type": "cutaway",
+          "motion": "static",
+          "color_grade": {
+            "saturation": -10,
+            "brightness": 0,
+            "contrast": 1.1
+          },
+          "primary_query": "sale tag closeup",
+          "secondary_visuals": [],
+          "composition_hierarchy": {
+            "primary": "sale tag closeup",
+            "secondary": "shopper checking phone",
+            "tertiary": "person checking phone"
+          }
+        },
+        {
+          "beat_index": 5,
+          "shot_type": "cutaway",
+          "motion": "static",
+          "color_grade": {
+            "saturation": 15,
+            "brightness": 5,
+            "contrast": 1.2
+          },
+          "primary_query": "shopping bags store",
+          "secondary_visuals": [],
+          "composition_hierarchy": {
+            "primary": "shopping bags store",
+            "secondary": "sale sign store",
+            "tertiary": "laptop online shopping"
+          }
+        },
+        {
+          "beat_index": 6,
+          "shot_type": "insert",
+          "motion": "zoom_in_1s",
+          "color_grade": {
+            "saturation": 0,
+            "brightness": 0,
+            "contrast": 1.0
+          },
+          "primary_query": "shopper using laptop",
+          "secondary_visuals": [],
+          "composition_hierarchy": {
+            "primary": "shopper using laptop",
+            "secondary": "phone online shopping",
+            "tertiary": "price tag closeup"
+          }
+        }
+      ],
+      "shot_distribution": {
+        "establishing": 2,
+        "cutaway": 3,
+        "motion_graphic": 1,
+        "insert": 1
+      },
+      "rhythm": {
+        "events": [
+          {
+            "at_beat": 0,
+            "at_second": 0.0,
+            "shot_type": "establishing",
+            "duration": 2.5,
+            "motion": "push_in_2s",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.9
+          },
+          {
+            "at_beat": 1,
+            "at_second": 2.5,
+            "shot_type": "establishing",
+            "duration": 2.5,
+            "motion": "push_in_2s",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.5
+          },
+          {
+            "at_beat": 2,
+            "at_second": 5.0,
+            "shot_type": "cutaway",
+            "duration": 1.5,
+            "motion": "static",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.8
+          },
+          {
+            "at_beat": 3,
+            "at_second": 6.5,
+            "shot_type": "motion_graphic",
+            "duration": 1.5,
+            "motion": "animated_reveal",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.8
+          },
+          {
+            "at_beat": 4,
+            "at_second": 8.0,
+            "shot_type": "cutaway",
+            "duration": 1.5,
+            "motion": "static",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.8
+          },
+          {
+            "at_beat": 5,
+            "at_second": 9.5,
+            "shot_type": "cutaway",
+            "duration": 1.5,
+            "motion": "static",
+            "sub_cuts": 1,
+            "emotional_intensity": 1.0
+          },
+          {
+            "at_beat": 6,
+            "at_second": 11.0,
+            "shot_type": "insert",
+            "duration": 1.5,
+            "motion": "zoom_in_1s",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.3
+          }
+        ],
+        "total_duration": 12.5
+      }
+    },
+    "audio": {
+      "music_stems": {
+        "hook": {
+          "bpm": 60,
+          "instruments": [
+            "strings",
+            "pad"
+          ],
+          "intensity": 0.3,
+          "gain_db": -20,
+          "description": "Sparse, curious"
+        },
+        "setup": {
+          "bpm": 80,
+          "instruments": [
+            "strings",
+            "piano",
+            "pad"
+          ],
+          "intensity": 0.5,
+          "gain_db": -15,
+          "description": "Building tension"
+        },
+        "conflict": {
+          "bpm": 120,
+          "instruments": [
+            "drums",
+            "bass",
+            "strings",
+            "synth"
+          ],
+          "intensity": 0.9,
+          "gain_db": -8,
+          "description": "Intense, driving"
+        },
+        "peak": {
+          "bpm": 140,
+          "instruments": [
+            "drums",
+            "bass",
+            "strings",
+            "brass",
+            "synth"
+          ],
+          "intensity": 1.0,
+          "gain_db": -3,
+          "swell_at_end": true,
+          "description": "Climactic, full"
+        },
+        "cta": {
+          "bpm": 60,
+          "instruments": [
+            "pad"
+          ],
+          "intensity": 0.2,
+          "gain_db": -24,
+          "description": "Minimal, direct"
+        }
+      },
+      "sfx_strategy": {
+        "cues": [
+          {
+            "beat_index": 1,
+            "at_second": 2.4,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          },
+          {
+            "beat_index": 2,
+            "at_second": 4.9,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          },
+          {
+            "beat_index": 3,
+            "at_second": 7.4,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          },
+          {
+            "beat_index": 3,
+            "at_second": 8.0,
+            "type": "impact",
+            "duration_ms": 200,
+            "gain_db": -14,
+            "purpose": "emphasize_stat"
+          },
+          {
+            "beat_index": 3,
+            "at_second": 7.5,
+            "type": "riser",
+            "duration_ms": 1500,
+            "gain_db": -11,
+            "purpose": "tension_build"
+          },
+          {
+            "beat_index": 4,
+            "at_second": 9.9,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          },
+          {
+            "beat_index": 5,
+            "at_second": 12.4,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          },
+          {
+            "beat_index": 6,
+            "at_second": 15.0,
+            "type": "drop",
+            "duration_ms": 300,
+            "gain_db": -9,
+            "purpose": "peak_release"
+          },
+          {
+            "beat_index": 6,
+            "at_second": 14.9,
+            "type": "whoosh",
+            "duration_ms": 300,
+            "gain_db": -11,
+            "purpose": "transition"
+          }
+        ],
+        "total_cues": 9,
+        "philosophy": "punctuate_key_moments"
+      },
+      "silence_moments": [
+        {
+          "at_second": 2.0,
+          "duration": 0.5,
+          "reason": "hook_landing"
+        },
+        {
+          "at_second": 15.5,
+          "duration": 1.0,
+          "reason": "peak_emphasis"
+        }
+      ],
+      "dynamics": {
+        "gain_automation": [
+          {
+            "at_second": 0,
+            "gain_db": -40,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 0.5,
+            "gain_db": -20,
+            "hold_duration_s": 1.5
+          },
+          {
+            "at_second": 2.0,
+            "gain_db": -35,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 3.0,
+            "gain_db": -15,
+            "hold_duration_s": 2.5
+          },
+          {
+            "at_second": 5.5,
+            "gain_db": -30,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 6.5,
+            "gain_db": -8,
+            "hold_duration_s": 7.0
+          },
+          {
+            "at_second": 13.5,
+            "gain_db": -23,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 14.5,
+            "gain_db": -3,
+            "hold_duration_s": 1.0
+          },
+          {
+            "at_second": 15.5,
+            "gain_db": -18,
+            "fade_duration_s": 0.5
+          }
+        ],
+        "eq_automation": [],
+        "reverb_automation": []
+      },
+      "mixing_notes": "\n        Audio mixing strategy:\n        \n        1. VO is master: everything else serves dialogue\n        2. Music swells UNDER key phrases, ducks AFTER\n        3. SFX punctuates but never competes (always -6dB below VO)\n        4. Sidechain ducking: VO triggers 1.7:1 compression on music (80ms attack, 350ms release)\n        5. No dead air: ambience fills silence (subtle hum, -24dB)\n        6. Music stem transitions: crossfade over 500ms (no cuts)\n        7. Final loudness target: -14 LUFS stereo\n        "
+    },
+    "text": {
+      "captions": [
+        {
+          "beat_index": 0,
+          "at_second": 0.5,
+          "text": "A real discount. But buy now?",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 2.1,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 1,
+          "at_second": 2.6,
+          "text": "Is this Black Friday deal real?",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 1.5,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 2,
+          "at_second": 4.1,
+          "text": "Check the exact model's history",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 3.0,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 4,
+          "at_second": 9.6,
+          "text": "A real drop isn't a forecast",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 1.5,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 5,
+          "at_second": 11.1,
+          "text": "Waiting could save more",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 3.0,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 6,
+          "at_second": 14.1,
+          "text": "Check the drop. Then decide.",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 4.6499999999999995,
+          "exit_animation": "fade_out_200ms"
+        }
+      ],
+      "data_cards": [
+        {
+          "beat_index": 3,
+          "at_second": 8.0,
+          "primary": "29.1%",
+          "secondary": "No cheaper than a price in the previous 30 days",
+          "tertiary": "Groundwork Collaborative \u00b7 2024\u201325 sample",
+          "animation": "bar_chart_grow_2s",
+          "color": "green",
+          "font_size_primary_pt": 56,
+          "font_size_secondary_pt": 24,
+          "font_size_tertiary_pt": 14,
+          "duration": 3.0,
+          "entrance_animation": "scale_in_300ms",
+          "exit_animation": "fade_out_200ms",
+          "has_counter": true
+        }
+      ],
+      "lower_thirds": [
+        {
+          "beat_index": 3,
+          "at_second": 7.5,
+          "text": "Groundwork Collaborative \u00b7 2024\u201325 sample",
+          "subtext": "",
+          "animation": "slide_in_left_300ms",
+          "exit_animation": "slide_out_left_300ms",
+          "duration": 4.0,
+          "font_size_primary_pt": 20,
+          "font_size_secondary_pt": 14,
+          "color": "white",
+          "background_color": "rgba(0,0,0,0.6)"
+        }
+      ],
+      "timing_strategy": {
+        "general": "Text appears AFTER VO says it (0.5s offset), not synchronous",
+        "captions": "Display only on key beats (hook, title, headline, end)",
+        "data_cards": "Counter animation matches VO duration; show value as it's mentioned",
+        "lower_thirds": "Change when source changes; stay 3-5s per card",
+        "exit": "All text fades out cleanly; no abrupt disappearance",
+        "readability": "Legible at 1080p 30fps; sufficient contrast for all backgrounds"
+      },
+      "hierarchy": {
+        "level_1_primary": {
+          "content": "Main stat or key message",
+          "font_size_pt": 48,
+          "color": "white",
+          "position": "center",
+          "emphasis": "highest"
+        },
+        "level_2_secondary": {
+          "content": "Context, label, or explanation",
+          "font_size_pt": 24,
+          "color": "white_80",
+          "position": "sub_center",
+          "emphasis": "medium"
+        },
+        "level_3_tertiary": {
+          "content": "Source, date, attribution",
+          "font_size_pt": 14,
+          "color": "gray",
+          "position": "bottom_right",
+          "emphasis": "low"
+        }
+      }
+    },
+    "pacing": {
+      "shot_durations": [
+        {
+          "beat_index": 0,
+          "act": "hook",
+          "duration": 2.5,
+          "reasoning": "hook_pacing"
+        },
+        {
+          "beat_index": 1,
+          "act": "setup",
+          "duration": 2.5,
+          "reasoning": "setup_pacing"
+        },
+        {
+          "beat_index": 2,
+          "act": "conflict",
+          "duration": 1.5,
+          "reasoning": "conflict_pacing"
+        },
+        {
+          "beat_index": 3,
+          "act": "conflict",
+          "duration": 2.0,
+          "reasoning": "conflict_pacing"
+        },
+        {
+          "beat_index": 4,
+          "act": "conflict",
+          "duration": 1.5,
+          "reasoning": "conflict_pacing"
+        },
+        {
+          "beat_index": 5,
+          "act": "peak",
+          "duration": 2.5,
+          "reasoning": "peak_pacing"
+        },
+        {
+          "beat_index": 6,
+          "act": "cta",
+          "duration": 2.0,
+          "reasoning": "cta_pacing"
+        }
+      ],
+      "cut_pacing": [
+        {
+          "beat_index": 0,
+          "at_second": 0.0,
+          "act": "hook",
+          "tempo": "slow",
+          "avg_hold_duration": 2.5,
+          "motion_strategy": {
+            "strategy": "slow_push_in"
+          }
+        },
+        {
+          "beat_index": 1,
+          "at_second": 2.5,
+          "act": "setup",
+          "tempo": "medium",
+          "avg_hold_duration": 2.5,
+          "motion_strategy": {
+            "strategy": "static_or_slow_pan"
+          }
+        },
+        {
+          "beat_index": 2,
+          "at_second": 5.0,
+          "act": "conflict",
+          "tempo": "fast",
+          "avg_hold_duration": 1.0,
+          "motion_strategy": {
+            "strategy": "cuts_and_zooms"
+          }
+        },
+        {
+          "beat_index": 3,
+          "at_second": 7.5,
+          "act": "conflict",
+          "tempo": "fast",
+          "avg_hold_duration": 1.0,
+          "motion_strategy": {
+            "strategy": "cuts_and_zooms"
+          }
+        },
+        {
+          "beat_index": 4,
+          "at_second": 10.0,
+          "act": "conflict",
+          "tempo": "fast",
+          "avg_hold_duration": 1.0,
+          "motion_strategy": {
+            "strategy": "cuts_and_zooms"
+          }
+        },
+        {
+          "beat_index": 5,
+          "at_second": 12.5,
+          "act": "peak",
+          "tempo": "slow",
+          "avg_hold_duration": 2.5,
+          "motion_strategy": {
+            "strategy": "hold"
+          }
+        },
+        {
+          "beat_index": 6,
+          "at_second": 15.0,
+          "act": "cta",
+          "tempo": "slow",
+          "avg_hold_duration": 2.0,
+          "motion_strategy": {
+            "strategy": "static"
+          }
+        }
+      ],
+      "emphasis_moments": [
+        {
+          "beat_index": 0,
+          "type": "slow_push_in",
+          "intensity": 0.6,
+          "duration_s": 2.5,
+          "timing": "over_whole_shot"
+        },
+        {
+          "beat_index": 3,
+          "type": "zoom_in",
+          "intensity": 0.7,
+          "duration_s": 1.0,
+          "timing": "coincides_with_graphic_reveal"
+        },
+        {
+          "beat_index": 5,
+          "type": "hold",
+          "intensity": 1.0,
+          "duration_s": 1.5,
+          "timing": "at_climax"
+        }
+      ],
+      "temporal_curve": {
+        "energy_curve": [
+          {
+            "at_second": 0.0,
+            "beat_index": 0,
+            "act": "hook",
+            "energy_level": 0.9,
+            "shot_duration": 2.5
+          },
+          {
+            "at_second": 2.5,
+            "beat_index": 1,
+            "act": "setup",
+            "energy_level": 0.5,
+            "shot_duration": 2.5
+          },
+          {
+            "at_second": 5.0,
+            "beat_index": 2,
+            "act": "conflict",
+            "energy_level": 0.8,
+            "shot_duration": 1.5
+          },
+          {
+            "at_second": 6.5,
+            "beat_index": 3,
+            "act": "conflict",
+            "energy_level": 0.8,
+            "shot_duration": 2.0
+          },
+          {
+            "at_second": 8.5,
+            "beat_index": 4,
+            "act": "conflict",
+            "energy_level": 0.8,
+            "shot_duration": 1.5
+          },
+          {
+            "at_second": 10.0,
+            "beat_index": 5,
+            "act": "peak",
+            "energy_level": 1.0,
+            "shot_duration": 2.5
+          },
+          {
+            "at_second": 12.5,
+            "beat_index": 6,
+            "act": "cta",
+            "energy_level": 0.3,
+            "shot_duration": 2.0
+          }
+        ]
+      },
+      "total_video_duration_s": 14.5
+    }
+  },
+  "unified_timeline": [
+    {
+      "type": "shot",
+      "at_second": 0.0,
+      "beat_index": 0,
+      "act": "hook",
+      "shot_type": "establishing",
+      "motion": "push_in_2s",
+      "color_grade": {
+        "saturation": 10,
+        "brightness": 0,
+        "contrast": 1.15
+      },
+      "duration": 2.5
+    },
+    {
+      "type": "caption",
+      "at_second": 0.5,
+      "beat_index": 0,
+      "text": "A real discount. But buy now?",
+      "animation": "fade_in_200ms",
+      "duration": 2.1
+    },
+    {
+      "type": "emphasis",
+      "at_second": 0.5,
+      "beat_index": 0,
+      "effect": "slow_push_in",
+      "intensity": 0.6,
+      "duration": 2.5
+    },
+    {
+      "type": "silence",
+      "at_second": 2.0,
+      "duration": 0.5,
+      "reason": "hook_landing"
+    },
+    {
+      "type": "sfx",
+      "at_second": 2.4,
+      "beat_index": 1,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "shot",
+      "at_second": 2.5,
+      "beat_index": 1,
+      "act": "setup",
+      "shot_type": "establishing",
+      "motion": "push_in_2s",
+      "color_grade": {
+        "saturation": 0,
+        "brightness": 0,
+        "contrast": 1.0
+      },
+      "duration": 2.5
+    },
+    {
+      "type": "sfx",
+      "at_second": 4.9,
+      "beat_index": 2,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "shot",
+      "at_second": 5.0,
+      "beat_index": 2,
+      "act": "conflict",
+      "shot_type": "cutaway",
+      "motion": "static",
+      "color_grade": {
+        "saturation": -10,
+        "brightness": 0,
+        "contrast": 1.1
+      },
+      "duration": 1.5
+    },
+    {
+      "type": "caption",
+      "at_second": 5.1,
+      "beat_index": 1,
+      "text": "Is this Black Friday deal real?",
+      "animation": "fade_in_200ms",
+      "duration": 1.5
+    },
+    {
+      "type": "shot",
+      "at_second": 6.5,
+      "beat_index": 3,
+      "act": "conflict",
+      "shot_type": "motion_graphic",
+      "motion": "animated_reveal",
+      "color_grade": {
+        "saturation": -10,
+        "brightness": 0,
+        "contrast": 1.1
+      },
+      "duration": 2.0
+    },
+    {
+      "type": "emphasis",
+      "at_second": 7.0,
+      "beat_index": 3,
+      "effect": "zoom_in",
+      "intensity": 0.7,
+      "duration": 1.0
+    },
+    {
+      "type": "sfx",
+      "at_second": 7.4,
+      "beat_index": 3,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "sfx",
+      "at_second": 7.5,
+      "beat_index": 3,
+      "sfx_type": "riser",
+      "duration_ms": 1500,
+      "purpose": "tension_build"
+    },
+    {
+      "type": "sfx",
+      "at_second": 8.0,
+      "beat_index": 3,
+      "sfx_type": "impact",
+      "duration_ms": 200,
+      "purpose": "emphasize_stat"
+    },
+    {
+      "type": "shot",
+      "at_second": 8.5,
+      "beat_index": 4,
+      "act": "conflict",
+      "shot_type": "cutaway",
+      "motion": "static",
+      "color_grade": {
+        "saturation": -10,
+        "brightness": 0,
+        "contrast": 1.1
+      },
+      "duration": 1.5
+    },
+    {
+      "type": "caption",
+      "at_second": 9.1,
+      "beat_index": 2,
+      "text": "Check the exact model's history",
+      "animation": "fade_in_200ms",
+      "duration": 3.0
+    },
+    {
+      "type": "sfx",
+      "at_second": 9.9,
+      "beat_index": 4,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "shot",
+      "at_second": 10.0,
+      "beat_index": 5,
+      "act": "peak",
+      "shot_type": "cutaway",
+      "motion": "static",
+      "color_grade": {
+        "saturation": 15,
+        "brightness": 5,
+        "contrast": 1.2
+      },
+      "duration": 2.5
+    },
+    {
+      "type": "emphasis",
+      "at_second": 10.5,
+      "beat_index": 5,
+      "effect": "hold",
+      "intensity": 1.0,
+      "duration": 1.5
+    },
+    {
+      "type": "sfx",
+      "at_second": 12.4,
+      "beat_index": 5,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "shot",
+      "at_second": 12.5,
+      "beat_index": 6,
+      "act": "cta",
+      "shot_type": "insert",
+      "motion": "zoom_in_1s",
+      "color_grade": {
+        "saturation": 0,
+        "brightness": 0,
+        "contrast": 1.0
+      },
+      "duration": 2.0
+    },
+    {
+      "type": "lower_third",
+      "at_second": 14.0,
+      "beat_index": 3,
+      "text": "Groundwork Collaborative \u00b7 2024\u201325 sample",
+      "subtext": "",
+      "duration": 4.0
+    },
+    {
+      "type": "data_card",
+      "at_second": 14.5,
+      "beat_index": 3,
+      "primary": "29.1%",
+      "secondary": "No cheaper than a price in the previous 30 days",
+      "animation": "bar_chart_grow_2s",
+      "color": "green",
+      "duration": 3.0
+    },
+    {
+      "type": "sfx",
+      "at_second": 14.9,
+      "beat_index": 6,
+      "sfx_type": "whoosh",
+      "duration_ms": 300,
+      "purpose": "transition"
+    },
+    {
+      "type": "sfx",
+      "at_second": 15.0,
+      "beat_index": 6,
+      "sfx_type": "drop",
+      "duration_ms": 300,
+      "purpose": "peak_release"
+    },
+    {
+      "type": "silence",
+      "at_second": 15.5,
+      "duration": 1.0,
+      "reason": "peak_emphasis"
+    },
+    {
+      "type": "caption",
+      "at_second": 18.1,
+      "beat_index": 4,
+      "text": "A real drop isn't a forecast",
+      "animation": "fade_in_200ms",
+      "duration": 1.5
+    },
+    {
+      "type": "caption",
+      "at_second": 21.1,
+      "beat_index": 5,
+      "text": "Waiting could save more",
+      "animation": "fade_in_200ms",
+      "duration": 3.0
+    },
+    {
+      "type": "caption",
+      "at_second": 26.6,
+      "beat_index": 6,
+      "text": "Check the drop. Then decide.",
+      "animation": "fade_in_200ms",
+      "duration": 4.6499999999999995
+    }
+  ],
+  "creative_brief": {
+    "brief": "CREATIVE BRIEF\n============================================================\n\nNARRATIVE ARC:\n  HOOK: Intensity 0.9, Tone: shocking\n  SETUP: Intensity 0.5, Tone: curious\n  CONFLICT: Intensity 0.8, Tone: urgent\n  PEAK: Intensity 1.0, Tone: intense\n  CTA: Intensity 0.3, Tone: direct\n\nVISUAL STRATEGY:\n  - Use shot types strategically (establishing, cutaway, insert, montage)\n  - Hook: slow push-in; Conflict: fast cuts; Peak: hold\n  - Color grade matches emotion: red=crisis, green=recovery, blue=neutral\n\nAUDIO DESIGN:\n  - Music changes per act (not flat bed)\n  - Silence is powerful: use 2-3x for emphasis\n  - SFX punctuates key moments (stats, transitions)\n\nTEXT & GRAPHICS:\n  - Captions appear 0.5s AFTER VO (not synchronous)\n  - Data cards have animated counters, matched to context\n  - Lower thirds persist 3-5s per section\n\nPACING:\n  - Total duration: 14.5s\n  - Hook/Peak: 1-2 cuts (slow); Conflict: 2-4 cuts (fast)\n  - Emphasis moments: zoom on stats, hold on peak\n"
+  }
+}

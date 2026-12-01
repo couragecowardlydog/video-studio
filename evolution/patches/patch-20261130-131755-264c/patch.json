@@ -1,0 +1,67 @@
+{
+ "id": "patch-20261130-131755-264c",
+ "proposal": "evolution/decisions/expanding_seat_grid.md",
+ "proposal_key": "graphic:expanding_seat_grid",
+ "status": "applied",
+ "attempts": [
+  {
+   "turn": 2,
+   "summary": "Add an offline HyperFrames seat-grid template that opens at 20 of 100 seats, reveals five new rows without moving the original tiles, and holds at 30 of 150 seats with the same 20% badge and a persistent illustration disclaimer. Add a registry test; HyperFrames lint and rendering remain to be run after applying the patch.",
+   "problems": []
+  }
+ ],
+ "summary": "Add an offline HyperFrames seat-grid template that opens at 20 of 100 seats, reveals five new rows without moving the original tiles, and holds at 30 of 150 seats with the same 20% badge and a persistent illustration disclaimer. Add a registry test; HyperFrames lint and rendering remain to be run after applying the patch.",
+ "root_cause": "The existing compare template can show the two counts, but it cannot show the bloc growing in place while its share stays fixed. The web registry discovers templates by folder, so no registry change is needed.",
+ "risk": "low",
+ "validation": {
+  "ok": true,
+  "problems": [],
+  "red": [
+   {
+    "pattern": "test_evolved_expanding_seat_grid.py",
+    "ok": false,
+    "code": 1,
+    "tail": "F\n======================================================================\nFAIL: test_registered_example_validates_without_web_lane (test_evolved_expanding_seat_grid.ExpandingSeatGridTest.test_registered_example_validates_without_web_lane)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/studio-patch-8_j1mc0j/tests/test_evolved_expanding_seat_grid.py\", line 11, in test_registered_example_validates_without_web_lane\n    self.assertIn(\"expanding_seat_grid\", generated.TEMPLATES)\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'expanding_seat_grid' not found in {'compare': <class 'shorts.graphics.generated.compare.Compare'>, 'counter': <class 'shorts.graphics.generated.counter.Counter'>, 'map': <class 'shorts.graphics.generated.map.Map'>, 'timeline': <class 'shorts.graphics.generated.timeline.Timeline'>, 'approval_steps': <class 'shorts.graphics.generated.web.Web_approval_steps'>, 'route_map': <class 'shorts.graphics.generated.web.Web_route_map'>}\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)\n"
+   }
+  ],
+  "green": [
+   {
+    "pattern": "test_evolved_expanding_seat_grid.py",
+    "ok": true,
+    "code": 0,
+    "tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+   }
+  ],
+  "suite": {
+   "pattern": "test*.py",
+   "ok": true,
+   "code": 0,
+   "tail": "t594d5mndt47hzfq8f0s80000gp/T/tmpt0r_knia.json' mode='r' encoding='utf-8'>\n  story = json.load(open(path, encoding=\"utf-8\"))\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n....../private/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/studio-patch-8_j1mc0j/shorts/story.py:33: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/tmpdxbomw02.json' mode='r' encoding='utf-8'>\n  story = json.load(open(path, encoding=\"utf-8\"))\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n.../private/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/studio-patch-8_j1mc0j/shorts/story.py:33: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/tmpy7becktr.json' mode='r' encoding='utf-8'>\n  story = json.load(open(path, encoding=\"utf-8\"))\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/private/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/studio-patch-8_j1mc0j/shorts/story.py:33: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/tmpoqlnvfso.json' mode='r' encoding='utf-8'>\n  story = json.load(open(path, encoding=\"utf-8\"))\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n../private/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/studio-patch-8_j1mc0j/shorts/story.py:33: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/tmpha3c_wmx.json' mode='r' encoding='utf-8'>\n  story = json.load(open(path, encoding=\"utf-8\"))\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n./private/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/studio-patch-8_j1mc0j/shorts/story.py:33: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/tmpewiywfjs.json' mode='r' encoding='utf-8'>\n  story = json.load(open(path, encoding=\"utf-8\"))\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n.../private/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/studio-patch-8_j1mc0j/shorts/story.py:33: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/tmp5kabkoar.json' mode='r' encoding='utf-8'>\n  story = json.load(open(path, encoding=\"utf-8\"))\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/private/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/studio-patch-8_j1mc0j/tests/test_studio.py:561: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/tmpnyx4nn_0/runs/20261130-131857-aca6/report.md' mode='r' encoding='UTF-8'>\n  report = open(os.path.join(memory.run_dir(m[\"run_id\"]), \"report.md\")).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n.\n----------------------------------------------------------------------\nRan 136 tests in 2.226s\n\nOK\n"
+  }
+ },
+ "cost_usd": 0.064234,
+ "changed_lines": 143,
+ "files": {
+  "tests/test_evolved_expanding_seat_grid.py": {
+   "base_sha": null,
+   "kind": "test",
+   "after": "import unittest\nfrom unittest.mock import patch\n\nfrom shorts.graphics import generated\nfrom shorts.graphics.generated import web\n\n\nclass ExpandingSeatGridTest(unittest.TestCase):\n    def test_registered_example_validates_without_web_lane(self):\n        generated.reload()\n        self.assertIn(\"expanding_seat_grid\", generated.TEMPLATES)\n        template = generated.TEMPLATES[\"expanding_seat_grid\"]\n        with patch.object(web.web_render, \"available\", return_value=False):\n            self.assertEqual(template.problems(template.example), [])\n"
+  },
+  "shorts/graphics/web/templates/expanding_seat_grid/template.json": {
+   "base_sha": null,
+   "kind": "fix",
+   "after": "{\n  \"purpose\": \"Reveal new rows of an illustrative seat grid while a highlighted bloc grows and its percentage share stays fixed.\",\n  \"use_when\": \"Use two illustrative snapshots in increasing order. Put the highlighted seat count in value and the full seat count in total. Both totals must be multiples of ten, at most 150, and the same whole number of columns must be highlighted in both snapshots. Include a note identifying the figures as illustrative.\",\n  \"item_fields\": [\"label\", \"value\", \"total\"],\n  \"min_items\": 2,\n  \"max_items\": 2,\n  \"numeric\": true,\n  \"fallback\": \"compare\",\n  \"example\": {\n    \"title\": \"More seats, same share\",\n    \"note\": \"Illustration \u2014 not actual Lok Sabha seats\",\n    \"items\": [\n      {\"label\": \"Before\", \"value\": 20, \"total\": 100, \"display\": \"20 of 100 seats\"},\n      {\"label\": \"After\", \"value\": 30, \"total\": 150, \"display\": \"30 of 150 seats\"}\n    ]\n  }\n}\n"
+  },
+  "shorts/graphics/web/templates/expanding_seat_grid/prepare.py": {
+   "base_sha": null,
+   "kind": "fix",
+   "after": "def prepare(tpl):\n    before, after = tpl.items\n    totals = [item.get(\"total\") for item in (before, after)]\n    if any(total not in range(10, 151, 10) for total in totals) or totals[0] >= totals[1]:\n        raise ValueError(\"seat grid needs increasing multiples of ten, up to 150 seats\")\n\n    columns = [item[\"value\"] / (total / 10) for item, total in zip((before, after), totals)]\n    if columns[0] not in range(1, 11) or columns[0] != columns[1]:\n        raise ValueError(\"seat grid needs the same whole number of highlighted columns in both states\")\n\n    # Preserve the four-second choreography, scaling it down only for shorter beats.\n    scale = min(1.0, tpl.duration / 4)\n    return {\n        \"data\": {\n            \"note\": tpl.spec.get(\"note\") or \"Illustration \u2014 not actual Lok Sabha seats\",\n            \"items\": [{**before, \"at\": 0}, {**after, \"at\": scale}],\n        },\n        \"assets\": {},\n        \"settled\": 2.5 * scale,\n    }\n"
+  },
+  "shorts/graphics/web/templates/expanding_seat_grid/index.html": {
+   "base_sha": null,
+   "kind": "fix",
+   "after": "<!doctype html>\n<html lang=\"en\" data-composition-variables='[{\"id\":\"data\",\"type\":\"string\",\"label\":\"Beat data (JSON)\",\"default\":\"{}\"}]'>\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=__W__, height=__H__\" />\n<script src=\"assets/gsap.min.js\"></script>\n<style>\n  html, body { margin: 0; width: __W__px; height: __H__px; overflow: hidden; background: transparent; }\n  #root { position: relative; width: 100%; height: 100%; color: #f5f8fc; font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif; }\n  #board { position: absolute; top: 296px; left: 60px; right: 60px; box-sizing: border-box;\n           padding: 38px; border-radius: 32px; background: #111d2d; }\n  #note { margin: 0; color: #d3ddea; font-size: 32px; font-weight: 600; line-height: 1.2; }\n  #title { margin: 18px 0 24px; font-size: 56px; line-height: 1.05; }\n  #stats { display: flex; align-items: center; justify-content: space-between; gap: 20px; margin-bottom: 28px; }\n  #counts { display: grid; font-size: 48px; font-weight: 750; font-variant-numeric: tabular-nums; }\n  #counts > span { grid-area: 1 / 1; }\n  #share { flex: none; padding: 12px 22px; border-radius: 999px; background: #64efd0; color: #10271f;\n           font-size: 34px; font-weight: 800; }\n  #grid { display: grid; grid-template-rows: repeat(15, 44px); gap: 12px; }\n  .row { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr)); gap: 12px; }\n  .seat { border-radius: 8px; background: #40536d; }\n  .seat.hot { background: #64efd0; }\n  .incoming, #count-after, #takeaway { opacity: 0; }\n  #takeaway { margin: 30px 0 0; min-height: 52px; color: #64efd0; font-size: 44px; font-weight: 750; }\n</style>\n</head>\n<body>\n<div id=\"root\" data-composition-id=\"main\" data-start=\"0\" data-duration=\"__DURATION__\" data-width=\"__W__\" data-height=\"__H__\">\n  <div id=\"layer\" class=\"clip\" data-start=\"0\" data-duration=\"__DURATION__\" data-track-index=\"0\">\n    <div id=\"board\" hidden>\n      <p id=\"note\"></p>\n      <h1 id=\"title\"></h1>\n      <div id=\"stats\">\n        <div id=\"counts\"><span id=\"count-before\"></span><span id=\"count-after\"></span></div>\n        <div id=\"share\"></div>\n      </div>\n      <div id=\"grid\" aria-hidden=\"true\"></div>\n      <p id=\"takeaway\"></p>\n    </div>\n  </div>\n</div>\n<script>\n  const D = __DURATION__;\n  const d = JSON.parse(window.__hyperframes.getVariables().data || \"{}\");\n  const tl = gsap.timeline({ paused: true });\n  const [before, after] = d.items || [];\n  const el = (id) => document.getElementById(id);\n\n  if (before && after) {\n    const share = (before.value / before.total) * 100;\n    const highlightedColumns = before.value / (before.total / 10);\n    const count = (item) => `${item.value} of ${item.total} seats`;\n    el(\"title\").textContent = d.title || \"\";\n    el(\"note\").textContent = d.note || \"\";\n    el(\"count-before\").textContent = count(before);\n    el(\"count-after\").textContent = count(after);\n    el(\"share\").textContent = `${share}% share`;\n    el(\"takeaway\").textContent = `${after.value - before.value} more seats. Same ${share}% share.`;\n\n    const incoming = [];\n    for (let r = 0; r < after.total / 10; r++) {\n      const row = document.createElement(\"div\");\n      row.className = \"row\";\n      if (r >= before.total / 10) {\n        row.classList.add(\"incoming\");\n        incoming.push(row);\n      }\n      for (let c = 0; c < 10; c++) {\n        const seat = document.createElement(\"span\");\n        seat.className = c < highlightedColumns ? \"seat hot\" : \"seat\";\n        row.appendChild(seat);\n      }\n      el(\"grid\").appendChild(row);\n    }\n    el(\"board\").hidden = false;\n\n    if (incoming.length) {\n      const revealStart = after.at;\n      const revealSpan = 1.5 * Math.min(1, (d.duration || D) / 4);\n      const perRow = revealSpan / incoming.length;\n      tl.to(incoming, { opacity: 1, duration: perRow, stagger: perRow, ease: \"power1.out\" }, revealStart);\n      tl.set(\"#count-before\", { opacity: 0 }, revealStart + revealSpan);\n      tl.set(\"#count-after, #takeaway\", { opacity: 1 }, revealStart + revealSpan);\n    }\n  }\n\n  tl.set({}, {}, D);\n  window.__timelines = window.__timelines || {};\n  window.__timelines[\"main\"] = tl;\n</script>\n</body>\n</html>\n"
+  }
+ },
+ "status_at": "2026-11-30T13:19:00"
+}

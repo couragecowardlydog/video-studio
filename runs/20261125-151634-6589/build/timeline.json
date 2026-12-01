@@ -1,0 +1,1079 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 259,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 83,
+    "queries": [
+     "bright headphones and price tags on colorful background"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bright-headphones-and-price-tags-on-colorful-backg/5644250.mp4",
+    "in": 8.633,
+    "speed": 1.0,
+    "luma": 161.0,
+    "query": "bright headphones and price tags on colorful background",
+    "credit": {
+     "author": "kaboompics",
+     "url": "https://www.pexels.com/video/video-of-paper-bags-with-sale-tag-5644250/"
+    },
+    "motion": "loop"
+   },
+   {
+    "start": 83,
+    "frames": 113,
+    "queries": [
+     "headphones on bright table close up"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/headphones-on-bright-table-close-up/39477149.mp4",
+    "in": 8.4,
+    "speed": 1.0,
+    "luma": 148.7,
+    "query": "headphones on bright table close up",
+    "credit": {
+     "author": "azra melek",
+     "url": "https://www.pexels.com/video/photographing-lemon-slices-on-bright-table-39477149/"
+    }
+   },
+   {
+    "start": 196,
+    "frames": 63,
+    "queries": [
+     "person checking prices on phone"
+    ],
+    "punch": 20,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/person-checking-prices-on-phone/8088987.mp4",
+    "in": 22.9,
+    "speed": 1.0,
+    "luma": 119.1,
+    "query": "person checking prices on phone",
+    "credit": {
+     "author": "Yaroslav Shuraev",
+     "url": "https://www.pexels.com/video/elderly-woman-checking-pulse-oximeter-while-on-a-person-s-finger-8088987/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "CNET",
+    "s": 0.25,
+    "e": 0.6699999999999999,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 0.6699999999999999,
+    "e": 1.1099999999999999,
+    "timing": "transcribed"
+   },
+   {
+    "text": "under",
+    "s": 1.1099999999999999,
+    "e": 1.61,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifty",
+    "s": 1.61,
+    "e": 1.825,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollars.",
+    "s": 1.825,
+    "e": 2.17,
+    "timing": "estimated"
+   },
+   {
+    "text": "WIRED",
+    "s": 2.871,
+    "e": 3.17,
+    "timing": "estimated"
+   },
+   {
+    "text": "says",
+    "s": 3.537,
+    "e": 3.71,
+    "timing": "estimated"
+   },
+   {
+    "text": "headphones",
+    "s": 3.71,
+    "e": 4.21,
+    "timing": "transcribed"
+   },
+   {
+    "text": "up",
+    "s": 4.21,
+    "e": 4.51,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 4.51,
+    "e": 4.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifty",
+    "s": 4.69,
+    "e": 5.02,
+    "timing": "estimated"
+   },
+   {
+    "text": "seven",
+    "s": 5.02,
+    "e": 5.35,
+    "timing": "estimated"
+   },
+   {
+    "text": "percent",
+    "s": 5.35,
+    "e": 5.71,
+    "timing": "transcribed"
+   },
+   {
+    "text": "off.",
+    "s": 5.71,
+    "e": 5.99,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Which",
+    "s": 6.644,
+    "e": 6.8,
+    "timing": "estimated"
+   },
+   {
+    "text": "tells",
+    "s": 6.8,
+    "e": 7.02,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 7.02,
+    "e": 7.24,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 7.24,
+    "e": 7.44,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "you",
+    "s": 7.44,
+    "e": 7.6,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "can",
+    "s": 7.6,
+    "e": 7.72,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "afford?",
+    "s": 7.72,
+    "e": 8.02,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "title",
+  "start": 259,
+  "frames": 103,
+  "shots": [
+   {
+    "start": 259,
+    "frames": 26,
+    "queries": [
+     "bright shopping sale signs in store"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bright-shopping-sale-signs-in-store/5924971.mp4",
+    "in": 2.4,
+    "speed": 1.0,
+    "luma": 138.0,
+    "query": "bright shopping sale signs in store",
+    "credit": {
+     "author": "Sora Shimazaki",
+     "url": "https://www.pexels.com/video/shopping-bag-with-sale-sign-5924971/"
+    }
+   },
+   {
+    "start": 285,
+    "frames": 77,
+    "queries": [
+     "hand holding price tag close up"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/hand-holding-price-tag-close-up/7563824.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 80.2,
+    "query": "hand holding price tag close up",
+    "credit": {
+     "author": "RDNE Stock project",
+     "url": "https://www.pexels.com/video/hand-holding-percent-tag-7563824/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Black",
+    "s": 8.734,
+    "e": 8.914,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Friday:",
+    "s": 8.914,
+    "e": 9.214,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price",
+    "s": 9.612,
+    "e": 9.834,
+    "timing": "estimated"
+   },
+   {
+    "text": "cap",
+    "s": 9.834,
+    "e": 10.134,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 10.622,
+    "e": 10.694,
+    "timing": "estimated"
+   },
+   {
+    "text": "big",
+    "s": 10.694,
+    "e": 10.994,
+    "timing": "transcribed"
+   },
+   {
+    "text": "discount?",
+    "s": 10.994,
+    "e": 11.454,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "text",
+  "start": 362,
+  "frames": 172,
+  "shots": [
+   {
+    "start": 362,
+    "frames": 71,
+    "queries": [
+     "person writing budget in notebook at bright desk"
+    ],
+    "punch": 17,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/person-writing-budget-in-notebook-at-bright-desk/6781988.mp4",
+    "in": 6.4,
+    "speed": 1.0,
+    "luma": 203.5,
+    "query": "person writing budget in notebook at bright desk",
+    "credit": {
+     "author": "Artem Podrez",
+     "url": "https://www.pexels.com/video/a-person-writing-on-notebook-6781988/"
+    }
+   },
+   {
+    "start": 433,
+    "frames": 101,
+    "queries": [
+     "calculator and shopping list on white table"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/calculator-and-shopping-list-on-white-table/6794403.mp4",
+    "in": 6.4,
+    "speed": 1.0,
+    "luma": 193.7,
+    "query": "calculator and shopping list on white table",
+    "credit": {
+     "author": "Hanna Pad",
+     "url": "https://www.pexels.com/video/a-man-sitting-at-a-table-with-a-calculator-6794403/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Start",
+    "s": 12.163,
+    "e": 12.414,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 12.414,
+    "e": 12.554,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 12.554,
+    "e": 12.674,
+    "timing": "transcribed"
+   },
+   {
+    "text": "spending",
+    "s": 12.674,
+    "e": 13.014,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "cap.",
+    "s": 13.014,
+    "e": 13.394,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Think",
+    "s": 13.944,
+    "e": 14.074,
+    "timing": "estimated"
+   },
+   {
+    "text": "of",
+    "s": 14.074,
+    "e": 14.194,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 14.194,
+    "e": 14.274,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 14.274,
+    "e": 14.394,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 14.394,
+    "e": 14.534,
+    "timing": "transcribed"
+   },
+   {
+    "text": "filter:",
+    "s": 14.534,
+    "e": 14.834,
+    "timing": "transcribed"
+   },
+   {
+    "text": "anything",
+    "s": 15.53,
+    "e": 15.734,
+    "timing": "estimated"
+   },
+   {
+    "text": "above",
+    "s": 15.734,
+    "e": 16.054000000000002,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 16.054000000000002,
+    "e": 16.454,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stays",
+    "s": 16.578,
+    "e": 16.874,
+    "timing": "estimated"
+   },
+   {
+    "text": "out.",
+    "s": 16.874,
+    "e": 17.254,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "stat",
+  "start": 534,
+  "frames": 196,
+  "shots": [
+   {
+    "start": 534,
+    "frames": 61,
+    "queries": [
+     "person browsing shopping website on laptop in bright room"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/person-browsing-shopping-website-on-laptop-in-brig/5586006.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 114.9,
+    "query": "person browsing shopping website on laptop in bright room",
+    "credit": {
+     "author": "Polina Tankilevitch",
+     "url": "https://www.pexels.com/video/person-browsing-on-laptop-5586006/"
+    }
+   },
+   {
+    "start": 595,
+    "frames": 135,
+    "queries": [
+     "hand checking price tag close up"
+    ],
+    "punch": 58,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/hand-checking-price-tag-close-up/5924999.mp4",
+    "in": 5.4,
+    "speed": 1.0,
+    "luma": 127.7,
+    "query": "hand checking price tag close up",
+    "credit": {
+     "author": "Sora Shimazaki",
+     "url": "https://www.pexels.com/video/person-holding-a-tag-5924999/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "CNET's",
+    "s": 17.887,
+    "e": 18.387,
+    "timing": "transcribed"
+   },
+   {
+    "text": "roundup",
+    "s": 18.387,
+    "e": 18.627,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 18.627,
+    "e": 18.847,
+    "timing": "transcribed"
+   },
+   {
+    "text": "organized",
+    "s": 18.847,
+    "e": 19.227,
+    "timing": "transcribed"
+   },
+   {
+    "text": "around",
+    "s": 19.227,
+    "e": 19.567,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deals",
+    "s": 19.567,
+    "e": 19.947,
+    "timing": "estimated"
+   },
+   {
+    "text": "under",
+    "s": 19.947,
+    "e": 20.227,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifty",
+    "s": 20.227,
+    "e": 20.358,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollars.",
+    "s": 20.358,
+    "e": 20.567,
+    "timing": "estimated"
+   },
+   {
+    "text": "That's",
+    "s": 21.487,
+    "e": 21.699,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 21.699,
+    "e": 21.799,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price",
+    "s": 21.799,
+    "e": 22.039,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "limit,",
+    "s": 22.039,
+    "e": 22.359,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "not",
+    "s": 22.908,
+    "e": 23.119,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 23.119,
+    "e": 23.259,
+    "timing": "transcribed"
+   },
+   {
+    "text": "discount",
+    "s": 23.259,
+    "e": 23.519,
+    "timing": "transcribed"
+   },
+   {
+    "text": "claim.",
+    "s": 23.519,
+    "e": 23.837,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "stat",
+  "start": 730,
+  "frames": 212,
+  "shots": [
+   {
+    "start": 730,
+    "frames": 63,
+    "queries": [
+     "headphones on bright table close up"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/headphones-on-bright-table-close-up/10568255.mp4",
+    "in": 20.15,
+    "speed": 1.0,
+    "luma": 150.7,
+    "query": "headphones on bright table close up",
+    "credit": {
+     "author": "Ron Lach",
+     "url": "https://www.pexels.com/video/close-up-on-hand-taking-cup-and-cleaning-stain-10568255/"
+    }
+   },
+   {
+    "start": 793,
+    "frames": 149,
+    "queries": [
+     "discount price tags in brightly lit store"
+    ],
+    "punch": 69,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/discount-price-tags-in-brightly-lit-store/5644247.mp4",
+    "in": 5.9,
+    "speed": 1.0,
+    "luma": 168.3,
+    "query": "discount price tags in brightly lit store",
+    "credit": {
+     "author": "kaboompics",
+     "url": "https://www.pexels.com/video/a-red-card-for-price-discount-5644247/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "But",
+    "s": 24.437,
+    "e": 24.562,
+    "timing": "transcribed"
+   },
+   {
+    "text": "WIRED's",
+    "s": 24.562,
+    "e": 25.082,
+    "timing": "transcribed"
+   },
+   {
+    "text": "headphone",
+    "s": 25.082,
+    "e": 25.422,
+    "timing": "transcribed"
+   },
+   {
+    "text": "roundup",
+    "s": 25.422,
+    "e": 25.882,
+    "timing": "transcribed"
+   },
+   {
+    "text": "advertises",
+    "s": 25.882,
+    "e": 26.542,
+    "timing": "transcribed"
+   },
+   {
+    "text": "up",
+    "s": 26.542,
+    "e": 26.722,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 26.722,
+    "e": 26.902,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifty",
+    "s": 26.902,
+    "e": 27.162,
+    "timing": "estimated"
+   },
+   {
+    "text": "seven",
+    "s": 27.162,
+    "e": 27.422,
+    "timing": "estimated"
+   },
+   {
+    "text": "percent",
+    "s": 27.422,
+    "e": 27.622,
+    "timing": "transcribed"
+   },
+   {
+    "text": "off.",
+    "s": 27.622,
+    "e": 27.962,
+    "timing": "transcribed"
+   },
+   {
+    "text": "That's",
+    "s": 27.962,
+    "e": 28.782,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 28.782,
+    "e": 28.882,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "maximum,",
+    "s": 28.882,
+    "e": 29.202,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "not",
+    "s": 29.867,
+    "e": 30.162,
+    "timing": "estimated"
+   },
+   {
+    "text": "every",
+    "s": 30.162,
+    "e": 30.602,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deal.",
+    "s": 30.602,
+    "e": 30.862,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "text",
+  "start": 942,
+  "frames": 216,
+  "shots": [
+   {
+    "start": 942,
+    "frames": 111,
+    "queries": [
+     "calculator and price tags on white table"
+    ],
+    "punch": 58,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/calculator-and-price-tags-on-white-table/6782251.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 188.7,
+    "query": "calculator and price tags on white table",
+    "credit": {
+     "author": "Artem Podrez",
+     "url": "https://www.pexels.com/video/person-putting-paper-on-table-6782251/"
+    }
+   },
+   {
+    "start": 1053,
+    "frames": 105,
+    "queries": [
+     "person comparing shopping lists on paper"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/person-comparing-shopping-lists-on-paper/3832194.mp4",
+    "in": 4.65,
+    "speed": 1.0,
+    "luma": 114.0,
+    "query": "person comparing shopping lists on paper",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/writing-to-do-list-on-a-notebook-for-reminders-3832194/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "A",
+    "s": 31.506,
+    "e": 31.58,
+    "timing": "transcribed"
+   },
+   {
+    "text": "percentage",
+    "s": 31.58,
+    "e": 31.88,
+    "timing": "transcribed"
+   },
+   {
+    "text": "describes",
+    "s": 31.88,
+    "e": 32.34,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 32.34,
+    "e": 32.56,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reduction,",
+    "s": 32.56,
+    "e": 32.98,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 33.36,
+    "e": 33.48,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "the",
+    "s": 33.48,
+    "e": 33.6,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "final",
+    "s": 33.6,
+    "e": 33.82,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "price.",
+    "s": 33.82,
+    "e": 34.08,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "And",
+    "s": 34.82,
+    "e": 34.92,
+    "timing": "transcribed"
+   },
+   {
+    "text": "these",
+    "s": 34.92,
+    "e": 35.06,
+    "timing": "transcribed"
+   },
+   {
+    "text": "are",
+    "s": 35.06,
+    "e": 35.2,
+    "timing": "transcribed"
+   },
+   {
+    "text": "separate",
+    "s": 35.2,
+    "e": 35.58,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lists,",
+    "s": 35.58,
+    "e": 35.98,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 36.514,
+    "e": 36.68,
+    "timing": "estimated"
+   },
+   {
+    "text": "necessarily",
+    "s": 36.68,
+    "e": 37.08,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 37.08,
+    "e": 37.36,
+    "timing": "transcribed"
+   },
+   {
+    "text": "same",
+    "s": 37.36,
+    "e": 37.58,
+    "timing": "transcribed"
+   },
+   {
+    "text": "products.",
+    "s": 37.58,
+    "e": 37.94,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "end",
+  "start": 1158,
+  "frames": 291,
+  "shots": [
+   {
+    "start": 1158,
+    "frames": 98,
+    "queries": [
+     "person comparing prices on phone in bright room"
+    ],
+    "punch": 44,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/person-comparing-prices-on-phone-in-bright-room/6376036.mp4",
+    "in": 26.15,
+    "speed": 1.0,
+    "luma": 156.7,
+    "query": "person comparing prices on phone in bright room",
+    "credit": {
+     "author": "KATRIN  BOLOVTSOVA",
+     "url": "https://www.pexels.com/video/person-holding-a-mobile-phone-with-white-screen-6376036/"
+    }
+   },
+   {
+    "start": 1256,
+    "frames": 193,
+    "queries": [
+     "hand writing shopping list in notebook"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/bright-headphones-and-price-tags-on-colorful-backg/5644250.mp4",
+    "speed": 1.0,
+    "query": "bright headphones and price tags on colorful background",
+    "credit": {
+     "author": "kaboompics",
+     "url": "https://www.pexels.com/video/video-of-paper-bags-with-sale-tag-5644250/"
+    },
+    "luma": 161.0,
+    "in": 2.2,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "So",
+    "s": 38.69,
+    "e": 38.794,
+    "timing": "transcribed"
+   },
+   {
+    "text": "compare",
+    "s": 38.794,
+    "e": 39.074,
+    "timing": "transcribed"
+   },
+   {
+    "text": "final",
+    "s": 39.074,
+    "e": 39.434,
+    "timing": "transcribed"
+   },
+   {
+    "text": "prices",
+    "s": 39.434,
+    "e": 39.774,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 39.774,
+    "e": 40.114,
+    "timing": "transcribed"
+   },
+   {
+    "text": "things",
+    "s": 40.114,
+    "e": 40.294,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "you",
+    "s": 40.294,
+    "e": 40.454,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "already",
+    "s": 40.454,
+    "e": 40.934,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "wanted.",
+    "s": 40.934,
+    "e": 41.334,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "What",
+    "s": 41.982,
+    "e": 42.084,
+    "timing": "estimated"
+   },
+   {
+    "text": "would",
+    "s": 42.084,
+    "e": 42.184,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 42.184,
+    "e": 42.304,
+    "timing": "transcribed"
+   },
+   {
+    "text": "buy",
+    "s": 42.304,
+    "e": 42.524,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 42.524,
+    "e": 42.764,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Black",
+    "s": 42.764,
+    "e": 43.104,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Friday,",
+    "s": 43.104,
+    "e": 43.424,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 44.024,
+    "e": 44.124,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what's",
+    "s": 44.124,
+    "e": 44.344,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 44.344,
+    "e": 44.444,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price",
+    "s": 44.444,
+    "e": 44.644,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cap?",
+    "s": 44.644,
+    "e": 44.904,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tell",
+    "s": 45.538,
+    "e": 45.694,
+    "timing": "estimated"
+   },
+   {
+    "text": "me",
+    "s": 45.694,
+    "e": 45.814,
+    "timing": "transcribed"
+   },
+   {
+    "text": "below",
+    "s": 45.814,
+    "e": 46.034,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]

@@ -1,0 +1,357 @@
+{
+  "run_id": "20261125-135728-67ac",
+  "started": "2026-11-25T13:57:29",
+  "status": "rejected_script",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 93,
+      "threshold": [
+        70,
+        160
+      ],
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": false,
+      "value": 6.64,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    }
+  ],
+  "notes": [],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "brief": {
+    "topic": "Cameron Brink\u2019s Stanford wedding",
+    "archetype": "human_interest",
+    "angle": "Frame the wedding as a return to where Cameron Brink and Ben Felter\u2019s story began, with four bridal looks marking the occasion.",
+    "audience_value": "A quick, uplifting story about the place connecting the couple\u2019s college romance and wedding.",
+    "emotion": "joy",
+    "why_now": "New reports say Brink and Felter married at Stanford, with Vogue highlighting four bridal looks.",
+    "headline_ids": [
+      20,
+      21,
+      22,
+      26
+    ],
+    "suitability": 6,
+    "risks": [
+      "Do not invent details about the ceremony or relationship beyond the headlines.",
+      "Use generic footage as illustration, not as purported wedding footage; clear rights for any actual photos."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 20,
+      "title": "Inside WNBA Star Cameron Brink and Ben Felter\u2019s Stanford Wedding\u2014and Her Four Bridal Looks - Vogue",
+      "source": "Vogue",
+      "date": "Tue, 24 Nov 2026 19:00:00 GMT",
+      "topic": "cameron brink"
+    },
+    {
+      "id": 21,
+      "title": "Sparks forward Cameron Brink, Ben Felter wed at Stanford - ESPN",
+      "source": "ESPN",
+      "date": "Wed, 25 Nov 2026 01:13:00 GMT",
+      "topic": "cameron brink"
+    },
+    {
+      "id": 22,
+      "title": "WNBA Star Cameron Brink Marries College Sweetheart Ben Felter in California Spot Where Their Love Story Began - People.com",
+      "source": "People.com",
+      "date": "Tue, 24 Nov 2026 22:15:30 GMT",
+      "topic": "cameron brink"
+    },
+    {
+      "id": 26,
+      "title": "Cameron Brink marries Ben Felter in ceremony at Stanford\u2019s Memorial Church - ESPN La Crosse 105.5",
+      "source": "ESPN La Crosse 105.5",
+      "date": "Wed, 25 Nov 2026 02:05:21 GMT",
+      "topic": "cameron brink"
+    }
+  ],
+  "playbook": {
+    "archetype": "human_interest",
+    "version": 1,
+    "slot": "champion"
+  },
+  "script": {
+    "title": "Cameron Brink\u2019s Wedding Return to Stanford",
+    "description": "Cameron Brink and Ben Felter married where their story began. Sources: ESPN, People.com, ESPN La Crosse 105.5 and Vogue. Footage is illustrative; venue and fashion details appear on text cards. #CameronBrink #Stanford #Wedding #WNBA",
+    "beats": [
+      {
+        "kind": "hook",
+        "vo": "Four bridal looks. One return to Stanford.",
+        "text": "Cameron Brink\u2019s Stanford wedding",
+        "kicker": "Coming back",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "university campus walkway",
+          "sunlight through trees"
+        ],
+        "emphasis": [
+          "One return to Stanford"
+        ]
+      },
+      {
+        "kind": "title",
+        "vo": "WNBA star Cameron Brink and Ben Felter married at Stanford, ESPN reports.",
+        "text": "A wedding back at Stanford",
+        "kicker": "Cameron Brink",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "university campus exterior",
+          "wedding rings close up"
+        ],
+        "emphasis": []
+      },
+      {
+        "kind": "text",
+        "vo": "People calls Felter her college sweetheart and says they married in the California spot where their love story began.",
+        "text": "Where their story began",
+        "kicker": "College sweethearts",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "couple walking on campus",
+          "university courtyard"
+        ],
+        "emphasis": [
+          "where their love story began"
+        ]
+      },
+      {
+        "kind": "headline",
+        "vo": "That return had a specific setting: ESPN La Crosse reports their ceremony was at Stanford\u2019s Memorial Church.",
+        "text": "The ceremony: Stanford\u2019s Memorial Church",
+        "kicker": "The setting",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "ESPN La Crosse 105.5",
+        "date": "Nov 25, 2026",
+        "highlight": "Memorial Church",
+        "highlight_cue": "Memorial Church",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "neutral background texture",
+          "plain beige background"
+        ],
+        "emphasis": []
+      },
+      {
+        "kind": "headline",
+        "vo": "Vogue highlighted all four of Brink\u2019s bridal looks in its report on the Stanford wedding.",
+        "text": "Four bridal looks | Vogue",
+        "kicker": "The occasion",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Vogue",
+        "date": "Nov 24, 2026",
+        "highlight": "bridal looks",
+        "highlight_cue": "bridal looks",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "neutral background texture",
+          "plain cream background"
+        ],
+        "emphasis": [
+          "four of Brink\u2019s bridal looks"
+        ]
+      },
+      {
+        "kind": "end",
+        "vo": "A familiar place can hold more than one milestone. What place would you go back to for a big milestone? Tell me below",
+        "text": "What place would you go back to for a big milestone?",
+        "kicker": "Your story",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "What do you think? Comment below.",
+        "cta_cue": "Tell me below",
+        "turn": false,
+        "queries": [
+          "sunlit path outdoors",
+          "couple walking outdoors"
+        ],
+        "emphasis": []
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 6,
+      "clarity": 8,
+      "emotional_arc": 6,
+      "value": 6,
+      "novelty": 5,
+      "factuality": 9,
+      "pacing": 6,
+      "cta": 6
+    },
+    "issues": [
+      {
+        "beat": 0,
+        "problem": "The four-look count catches the ear, but \u201cone return\u201d is abstract and makes fashion sound like the main story.",
+        "fix": "VO: \u201cCameron Brink got married where her college romance began.\u201d On-screen: \u201cBack to Stanford.\u201d"
+      },
+      {
+        "beat": 1,
+        "problem": "The title beat repeats the wedding location without telling viewers why it matters.",
+        "fix": "Replace beats 1 and 2 with one line: \u201cESPN reports that Brink and Ben Felter wed at Stanford. People calls Felter her college sweetheart.\u201d"
+      },
+      {
+        "beat": 3,
+        "problem": "\u201cThat return had a specific setting\u201d delays the concrete detail, and the church name is a reveal of location, not an emotional turn.",
+        "fix": "VO: \u201cThe ceremony was at Stanford\u2019s Memorial Church, ESPN La Crosse reports.\u201d Keep the church name on a text card rather than using a stand-in church shot."
+      },
+      {
+        "beat": 4,
+        "problem": "The fashion beat repeats the hook\u2019s count without adding detail. The headlines support the count, but not descriptions of the looks.",
+        "fix": "Use a brief card reading \u201cFour bridal looks, highlighted by Vogue\u201d over the end of the venue beat instead of a separate VO beat."
+      },
+      {
+        "beat": 5,
+        "problem": "\u201cMilestone\u201d repeats, and the generic CTA field competes with the more personal spoken question.",
+        "fix": "VO and on-screen CTA: \u201cWhat place from your past would you choose for a day you\u2019ll always remember?\u201d"
+      }
+    ],
+    "unsupported_claims": [],
+    "strongest_moment": "Beat 2 gives the wedding its emotional meaning: Stanford isn\u2019t just the venue; it\u2019s where the couple\u2019s story began.",
+    "summary": "Clear and well sourced, but the draft plays more like a headline roundup than a joyful homecoming. Lead with what Stanford means to the couple, let Memorial Church make the return concrete, and keep the four bridal looks as a supporting detail. Label any generic campus or couple footage as illustrative on-screen, not just in the description.",
+    "weighted": 6.64,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 6.56,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 6,
+        "novelty": 5,
+        "factuality": 9,
+        "pacing": 5,
+        "cta": 6
+      }
+    },
+    {
+      "attempt": 2,
+      "weighted": 6.64,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 6,
+        "novelty": 5,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 6
+      }
+    },
+    {
+      "attempt": 3,
+      "weighted": 6.24,
+      "lint": 1,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 8,
+        "emotional_arc": 5,
+        "value": 6,
+        "novelty": 5,
+        "factuality": 8,
+        "pacing": 5,
+        "cta": 7
+      }
+    }
+  ],
+  "reason": "script.critic_score=6.64",
+  "finished": "2026-11-25T14:00:00",
+  "cost_usd": 0.066722,
+  "cost_by_stage": {
+    "scout": 0.0,
+    "showrunner": 0.008301,
+    "writing": 0.058421,
+    "script_qa": 0.0
+  },
+  "ai_calls": 8,
+  "export_errors": [],
+  "errors": []
+}

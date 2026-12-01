@@ -1,0 +1,840 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 240,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 152,
+    "queries": [
+     "starry sky"
+    ],
+    "punch": 92,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/starry-sky/29534540.mp4",
+    "in": 4.333,
+    "speed": 1.0,
+    "luma": 47.8,
+    "query": "starry sky",
+    "credit": {
+     "author": "Alexey Chudin",
+     "url": "https://www.pexels.com/video/starry-night-sky-over-tranquil-bridge-29534540/"
+    },
+    "motion": "loop"
+   },
+   {
+    "start": 152,
+    "frames": 88,
+    "queries": [
+     "space telescope"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/space-telescope/37723924.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 48.2,
+    "query": "space telescope",
+    "credit": {
+     "author": "Earth Photart",
+     "url": "https://www.pexels.com/video/crescent-moon-viewed-through-telescope-37723924/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Euclid",
+    "s": 0.25,
+    "e": 0.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "just",
+    "s": 0.73,
+    "e": 1.0899999999999999,
+    "timing": "transcribed"
+   },
+   {
+    "text": "beat",
+    "s": 1.0899999999999999,
+    "e": 1.41,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 1.41,
+    "e": 1.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "own",
+    "s": 1.63,
+    "e": 2.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quasar",
+    "s": 2.01,
+    "e": 2.47,
+    "timing": "transcribed"
+   },
+   {
+    "text": "record",
+    "s": 2.47,
+    "e": 2.83,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 2.83,
+    "e": 3.09,
+    "timing": "transcribed"
+   },
+   {
+    "text": "forty",
+    "s": 3.09,
+    "e": 3.407,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "million",
+    "s": 3.407,
+    "e": 3.85,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "years.",
+    "s": 3.85,
+    "e": 4.39,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "How",
+    "s": 5.169,
+    "e": 5.275,
+    "timing": "estimated"
+   },
+   {
+    "text": "can",
+    "s": 5.275,
+    "e": 5.415,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 5.415,
+    "e": 5.595,
+    "timing": "transcribed"
+   },
+   {
+    "text": "telescope",
+    "s": 5.595,
+    "e": 5.955,
+    "timing": "transcribed"
+   },
+   {
+    "text": "look",
+    "s": 5.955,
+    "e": 6.215,
+    "timing": "transcribed"
+   },
+   {
+    "text": "further",
+    "s": 6.215,
+    "e": 6.555,
+    "timing": "transcribed"
+   },
+   {
+    "text": "into",
+    "s": 6.555,
+    "e": 6.835,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 6.835,
+    "e": 6.975,
+    "timing": "transcribed"
+   },
+   {
+    "text": "past?",
+    "s": 6.975,
+    "e": 7.255,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "title",
+  "start": 240,
+  "frames": 226,
+  "shots": [
+   {
+    "start": 240,
+    "frames": 124,
+    "queries": [
+     "distant galaxy"
+    ],
+    "punch": 114,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/distant-galaxy/39576734.mp4",
+    "in": 2.4,
+    "speed": 1.0,
+    "luma": 55.7,
+    "query": "distant galaxy",
+    "credit": {
+     "author": "Nicola Narracci",
+     "url": "https://www.pexels.com/video/vibrant-cosmic-galaxy-animation-39576734/"
+    }
+   },
+   {
+    "start": 364,
+    "frames": 102,
+    "queries": [
+     "space telescope"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/space-telescope/9121273.mp4",
+    "in": 4.65,
+    "speed": 1.0,
+    "luma": 50.9,
+    "query": "space telescope",
+    "credit": {
+     "author": "Pavel Danilyuk",
+     "url": "https://www.pexels.com/video/a-person-using-a-telescope-9121273/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "With",
+    "s": 8.100999999999999,
+    "e": 8.239,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Webb's",
+    "s": 8.239,
+    "e": 8.619,
+    "timing": "transcribed"
+   },
+   {
+    "text": "help,",
+    "s": 8.619,
+    "e": 8.859,
+    "timing": "transcribed"
+   },
+   {
+    "text": "researchers",
+    "s": 9.136,
+    "e": 9.499,
+    "timing": "estimated"
+   },
+   {
+    "text": "confirmed",
+    "s": 9.499,
+    "e": 10.119,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 10.119,
+    "e": 10.399,
+    "timing": "transcribed"
+   },
+   {
+    "text": "distant",
+    "s": 10.399,
+    "e": 10.799,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quasar",
+    "s": 10.799,
+    "e": 11.299,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seen",
+    "s": 11.299,
+    "e": 11.819,
+    "timing": "transcribed"
+   },
+   {
+    "text": "six",
+    "s": 11.819,
+    "e": 12.155,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "hundred",
+    "s": 12.155,
+    "e": 12.491,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "and",
+    "s": 12.491,
+    "e": 12.827,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "thirty",
+    "s": 12.827,
+    "e": 13.163,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "million",
+    "s": 13.163,
+    "e": 13.499,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "years",
+    "s": 13.499,
+    "e": 13.999,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "after",
+    "s": 13.999,
+    "e": 14.339,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 14.339,
+    "e": 14.479,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Big",
+    "s": 14.479,
+    "e": 14.639,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bang.",
+    "s": 14.639,
+    "e": 14.879,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "stat",
+  "start": 466,
+  "frames": 302,
+  "shots": [
+   {
+    "start": 466,
+    "frames": 196,
+    "queries": [
+     "deep space stars"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/deep-space-stars/39608091.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 54.9,
+    "query": "deep space stars",
+    "credit": {
+     "author": "Nicola Narracci",
+     "url": "https://www.pexels.com/video/stunning-cosmic-explosion-in-deep-space-39608091/"
+    }
+   },
+   {
+    "start": 662,
+    "frames": 106,
+    "queries": [
+     "birthday candles"
+    ],
+    "punch": 10,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/birthday-candles/19353720.mp4",
+    "in": 0.9,
+    "speed": 1.0,
+    "luma": 51.4,
+    "query": "birthday candles",
+    "credit": {
+     "author": "Max Bonda",
+     "url": "https://www.pexels.com/video/birthday-candle-on-a-cake-19353720/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 15.649,
+    "e": 15.749,
+    "timing": "transcribed"
+   },
+   {
+    "text": "European",
+    "s": 15.749,
+    "e": 16.128999999999998,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Space",
+    "s": 16.128999999999998,
+    "e": 16.489,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Agency",
+    "s": 16.489,
+    "e": 16.929,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 16.929,
+    "e": 17.449,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that's",
+    "s": 17.449,
+    "e": 17.769,
+    "timing": "transcribed"
+   },
+   {
+    "text": "forty",
+    "s": 17.769,
+    "e": 18.052,
+    "timing": "estimated"
+   },
+   {
+    "text": "million",
+    "s": 18.052,
+    "e": 18.449,
+    "timing": "estimated"
+   },
+   {
+    "text": "years",
+    "s": 18.449,
+    "e": 18.889,
+    "timing": "transcribed"
+   },
+   {
+    "text": "earlier",
+    "s": 18.889,
+    "e": 19.329,
+    "timing": "transcribed"
+   },
+   {
+    "text": "than",
+    "s": 19.329,
+    "e": 19.689,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Euclid's",
+    "s": 19.689,
+    "e": 20.309,
+    "timing": "transcribed"
+   },
+   {
+    "text": "previous",
+    "s": 20.309,
+    "e": 20.609,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quasar",
+    "s": 20.609,
+    "e": 21.049,
+    "timing": "transcribed"
+   },
+   {
+    "text": "record.",
+    "s": 21.049,
+    "e": 21.489,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Imagine",
+    "s": 22.154,
+    "e": 22.434,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 22.434,
+    "e": 22.854,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "birthday",
+    "s": 22.854,
+    "e": 23.214,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "for",
+    "s": 23.214,
+    "e": 23.514,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "each",
+    "s": 23.514,
+    "e": 23.774,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "year",
+    "s": 23.774,
+    "e": 24.094,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "between",
+    "s": 24.094,
+    "e": 24.394,
+    "timing": "transcribed"
+   },
+   {
+    "text": "those",
+    "s": 24.394,
+    "e": 24.674,
+    "timing": "transcribed"
+   },
+   {
+    "text": "views.",
+    "s": 24.674,
+    "e": 25.014,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "text",
+  "start": 768,
+  "frames": 212,
+  "shots": [
+   {
+    "start": 768,
+    "frames": 86,
+    "queries": [
+     "deep space"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/deep-space/39430188.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 43.7,
+    "query": "deep space",
+    "credit": {
+     "author": "Nicola Narracci",
+     "url": "https://www.pexels.com/video/stunning-alien-planet-with-moon-in-deep-space-39430188/"
+    }
+   },
+   {
+    "start": 854,
+    "frames": 126,
+    "queries": [
+     "galaxy stars"
+    ],
+    "punch": 2,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/galaxy-stars/39267198.mp4",
+    "in": 1.65,
+    "speed": 1.0,
+    "luma": 26.1,
+    "query": "galaxy stars",
+    "credit": {
+     "author": "Nicola Narracci",
+     "url": "https://www.pexels.com/video/stunning-purple-galaxy-with-twinkling-stars-39267198/"
+    }
+   }
+  ],
+  "tokens": [
+   {
+    "text": "And",
+    "s": 25.703,
+    "e": 25.766,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 25.766,
+    "e": 25.946,
+    "timing": "transcribed"
+   },
+   {
+    "text": "timestamp",
+    "s": 25.946,
+    "e": 26.526,
+    "timing": "estimated"
+   },
+   {
+    "text": "marks",
+    "s": 26.526,
+    "e": 26.806,
+    "timing": "transcribed"
+   },
+   {
+    "text": "when",
+    "s": 26.806,
+    "e": 27.046,
+    "timing": "transcribed"
+   },
+   {
+    "text": "we're",
+    "s": 27.046,
+    "e": 27.226,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seeing",
+    "s": 27.226,
+    "e": 27.406,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 27.406,
+    "e": 27.626,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quasar,",
+    "s": 27.626,
+    "e": 28.006,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 28.558,
+    "e": 28.746,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "when",
+    "s": 28.746,
+    "e": 28.946,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "it",
+    "s": 28.946,
+    "e": 29.106,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "formed.",
+    "s": 29.106,
+    "e": 29.346,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "It's",
+    "s": 30.153,
+    "e": 30.329,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 30.329,
+    "e": 30.409,
+    "timing": "transcribed"
+   },
+   {
+    "text": "glimpse",
+    "s": 30.409,
+    "e": 30.629,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 30.629,
+    "e": 30.909,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 30.909,
+    "e": 31.049,
+    "timing": "transcribed"
+   },
+   {
+    "text": "younger",
+    "s": 31.049,
+    "e": 31.349,
+    "timing": "transcribed"
+   },
+   {
+    "text": "universe.",
+    "s": 31.349,
+    "e": 31.849,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "end",
+  "start": 980,
+  "frames": 209,
+  "shots": [
+   {
+    "start": 980,
+    "frames": 115,
+    "queries": [
+     "starry night sky"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/starry-night-sky/30182682.mp4",
+    "in": 3.65,
+    "speed": 1.0,
+    "luma": 53.6,
+    "query": "starry night sky",
+    "credit": {
+     "author": "photographer zq",
+     "url": "https://www.pexels.com/video/starry-night-sky-over-urban-buildings-30182682/"
+    }
+   },
+   {
+    "start": 1095,
+    "frames": 94,
+    "queries": [
+     "galaxy stars"
+    ],
+    "punch": null,
+    "clip": "/Users/vivekanandan.sakthivelu/Workspace/2. Personal/Video-editing/media/pexels/starry-sky/29534540.mp4",
+    "speed": 1.0,
+    "query": "starry sky",
+    "credit": {
+     "author": "Alexey Chudin",
+     "url": "https://www.pexels.com/video/starry-night-sky-over-tranquil-bridge-29534540/"
+    },
+    "luma": 47.8,
+    "in": 1.2,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "If",
+    "s": 32.754,
+    "e": 32.854,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 32.854,
+    "e": 33.034,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 33.034,
+    "e": 33.194,
+    "timing": "transcribed"
+   },
+   {
+    "text": "look",
+    "s": 33.194,
+    "e": 33.394,
+    "timing": "transcribed"
+   },
+   {
+    "text": "even",
+    "s": 33.394,
+    "e": 33.734,
+    "timing": "transcribed"
+   },
+   {
+    "text": "further",
+    "s": 33.734,
+    "e": 34.034,
+    "timing": "transcribed"
+   },
+   {
+    "text": "back,",
+    "s": 34.034,
+    "e": 34.414,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 34.894,
+    "e": 35.054,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 35.054,
+    "e": 35.194,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 35.194,
+    "e": 35.374,
+    "timing": "transcribed"
+   },
+   {
+    "text": "want",
+    "s": 35.374,
+    "e": 35.554,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 35.554,
+    "e": 35.714,
+    "timing": "transcribed"
+   },
+   {
+    "text": "see?",
+    "s": 35.714,
+    "e": 35.954,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tell",
+    "s": 36.613,
+    "e": 36.774,
+    "timing": "estimated"
+   },
+   {
+    "text": "me",
+    "s": 36.774,
+    "e": 36.914,
+    "timing": "transcribed"
+   },
+   {
+    "text": "below",
+    "s": 36.914,
+    "e": 37.134,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]
