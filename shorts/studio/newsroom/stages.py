@@ -15,7 +15,7 @@ import re
 
 from ... import ai, runs, telemetry
 from ...core import ROOT
-from .. import craft, evolve, graphics_builder, hosts, length, memory, negotiation, playbook, plugins, qa
+from .. import craft, editions, evolve, graphics_builder, hosts, length, memory, negotiation, playbook, plugins, qa
 from .. import publish as publish_mod
 from .. import questions as viewer_questions
 from ..team import assembler, director as director_mod, fact_desk, sound as sound_mod
@@ -215,6 +215,9 @@ class Newsroom:
                     raise RunAborted("error", f"unknown archetype {self.archetype}")
                 brief["archetype"] = self.archetype
             s.set(topic=brief["topic"], archetype=brief["archetype"], suitability=brief["suitability"])
+        edition = self.cfg.get("edition")
+        if edition:
+            brief["edition"] = {k: edition[k] for k in ("name", "format", "runtime_s")}
         self.m["brief"] = brief
         if craft.current():
             craft.current().story(brief["archetype"], brief["topic"])
@@ -315,6 +318,8 @@ class Newsroom:
         if not treatment["beats"]:      # the editor held the story (e.g. it was already told): nothing to write
             raise RunAborted("no_story", f"the story editor found no story to tell: {treatment.get('logline', '')}"[:400])
         seconds = length.target(self.pb, treatment["runtime_s"])
+        if self.cfg.get("edition"):
+            seconds = editions.fit(seconds, self.cfg["edition"])
         self.m["target_duration_s"] = seconds
         self.board.put("treatment", treatment, f"{len(treatment['beats'])} beats, ~{seconds}s: {treatment['logline']}",
                        made_from=("dossier",))

@@ -56,7 +56,8 @@ def due(posted_at, taken, now):
 
 
 def published():
-    """Every posted run we can read back: [{run_id, page, post_id, posted_at, duration_s}] oldest first."""
+    """Every posted run we can read back: [{run_id, page, post_id, posted_at, duration_s, edition}] oldest first
+    (edition: the daily edition's slug, editions.py, or None for a regular reel)."""
     durations = {r["run_id"]: r.get("duration_s") for r in memory.runs()}
     out = []
     for row in memory.folders():
@@ -68,7 +69,8 @@ def published():
         duration = (m.get("media") or {}).get("duration_s") or durations.get(row["run_id"])
         if pub.get("post_id") and posted and duration:
             out.append({"run_id": row["run_id"], "page": m.get("page"), "post_id": str(pub["post_id"]),
-                        "posted_at": posted, "duration_s": float(duration)})
+                        "posted_at": posted, "duration_s": float(duration),
+                        "edition": (m.get("edition") or {}).get("slug")})
     return sorted(out, key=lambda p: p["posted_at"])
 
 

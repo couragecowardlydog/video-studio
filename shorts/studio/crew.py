@@ -19,7 +19,7 @@ import random
 
 from .. import ai, telemetry
 from ..core import ROOT
-from . import craft, eval_set, lean, lessons, memory, pages, plugins, qa
+from . import craft, editions, eval_set, lean, lessons, memory, pages, plugins, qa
 from .newsroom.board import Board
 from .newsroom.stages import Newsroom, RunAborted
 from .team import retrospective
@@ -27,11 +27,13 @@ from .team import retrospective
 __all__ = ["RunAborted", "publish_run", "resume", "run"]
 
 
-def run(topic=None, archetype=None, render=True, region=None, seed=None, log=print, mode=None, page=None):
+def run(topic=None, archetype=None, render=True, region=None, seed=None, log=print, mode=None, page=None,
+        edition=None):
     """mode: "scripted", "autonomous" or "lean" (default: the `orchestration` config).
-    page: a page slug (pages.py); the run works under that page's channel, host, beat, region and credentials."""
-    with pages.activate(page):
-        return _run(topic, archetype, render, region, seed, log, mode)
+    page: a page slug (pages.py); the run works under that page's channel, host, beat, region and credentials.
+    edition: {"slug", "date"} of a daily edition (editions.py); its beat, searches and runtime lie over the page's."""
+    with pages.activate(page), editions.activate(edition):
+        return _run(topic or editions.topic(edition), archetype, render, region, seed, log, mode)
 
 
 def _run(topic, archetype, render, region, seed, log, mode):
@@ -45,6 +47,9 @@ def _run(topic, archetype, render, region, seed, log, mode):
          "region": region, "requested_topic": topic, "requested_archetype": archetype, "gates": [], "notes": [],
          "runtime": plugins.get("runtime").name, "exporters_skipped": skipped, "orchestration": mode,
          "render": render, "seed": seed, "page": pages.current()}
+    edition = plugins.config().get("edition")
+    if edition:
+        m["edition"] = {"slug": edition["slug"], "date": edition["date"]}
     log(f"Studio run {run_id} [{mode}]  (trace: {os.path.relpath(run_dir, ROOT)}/trace.jsonl)")
     with _profile(mode):
         ctx = craft.begin(random.Random(seed))
@@ -132,7 +137,7 @@ def resume(run_id, approve=False, reject=None, acknowledge=False, log=print):
         raise ValueError(f"{run_id} is not a lean run that can be resumed")
     if m["status"] in ("delivered", "planned"):
         raise ValueError(f"{run_id} is already {m['status']}")
-    with pages.activate(m.get("page")):
+    with pages.activate(m.get("page")), editions.activate(m.get("edition")):
         return _resume(m, run_id, approve, reject, acknowledge, log)
 
 

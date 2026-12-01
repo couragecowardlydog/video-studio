@@ -7,9 +7,18 @@
 # posts at most one reel if one is due: REELS_PER_DAY spread evenly over the day, only QA-passed ("delivered")
 # runs are posted, within the daily AI budget and Facebook's 30-reels-per-24h API cap.
 #
+# Daily US editions (shorts/studio/editions.py), made before any regular reel when due, New York time (DST-aware):
+#   07:00 Morning Briefing (75-90 s)   07:30 Weather Briefing (45-60 s)   20:00 Evening Briefing (75-90 s)
+# Each run starts ~40 min ahead (a reel takes ~30 min to make), at most once a day per edition, skipped if it
+# cannot start within 90 min of its time. Regular reels then keep 4 of the 30 slots per 24 h (3 editions + 1 for
+# day-to-day timing drift) and budget for them. Editions run only on publishing passes (a dry run never uses one up).
+# The extra cron lines are backup triggers at the editions' start times (10:20-11:50 UTC covers both EDT and EST;
+# 23:20 / 00:20 UTC the evening one); whichever pass runs then makes the edition.
+#
 # Settings (repo Settings -> Secrets and variables -> Actions):
 #   secrets   OPENAI_API_KEY TAVILY_API_KEY PEXELS_API_KEY FREESOUND_API_KEY META_PAGE_ID META_PAGE_TOKEN
-#   variables REELS_PER_DAY (default 6, max 30)  DAILY_BUDGET_USD (default 10)
+#   variables REELS_PER_DAY (default 6, max 30; 26 with editions on)  DAILY_BUDGET_USD (default 10)
+#             US_EDITIONS=false turns the daily editions off (default on)
 #             STUDIO_PAGE (optional page slug)
 #             AUTOPOST_PAUSED=true stops scheduled reels (analytics still sync; a manual run still makes one)
 #
@@ -20,6 +29,8 @@ name: Autopost reels
 on:
   schedule:
     - cron: "13,43 * * * *"
+    - cron: "20,50 10,11 * * *"   # morning briefing + weather (06:20 / 06:50 New York, EDT or EST)
+    - cron: "20 0,23 * * *"       # evening briefing (19:20 New York, EDT or EST)
   workflow_dispatch:
     inputs:
       publish:
@@ -29,6 +40,11 @@ on:
       per_day:
         description: "Override REELS_PER_DAY for this pass"
         required: false
+      edition:
+        description: "Make this daily edition now, whatever the time (auto: editions run at their own times)"
+        type: choice
+        options: [auto, us-morning, us-weather, us-evening]
+        default: auto
       chain:
         description: "Keep going: start the next pass ~30 minutes after this one began"
         type: boolean
@@ -139,6 +155,8 @@ jobs:
           PAUSED: ${{ vars.AUTOPOST_PAUSED || 'false' }}
           PAGE: ${{ vars.STUDIO_PAGE }}
           PUBLISH: ${{ github.event_name != 'workflow_dispatch' || inputs.publish }}
+          EDITIONS: ${{ vars.US_EDITIONS || 'true' }}
+          EDITION: ${{ inputs.edition || 'auto' }}
         run: |
           if [ "$PAUSED" = "true" ] && [ "$GITHUB_EVENT_NAME" = "schedule" ]; then
             python -m shorts.studio insights sync
@@ -147,6 +165,8 @@ jobs:
           args=(--per-day "$PER_DAY")
           if [ -n "$PAGE" ]; then args+=(--page "$PAGE"); fi
           if [ "$PUBLISH" != "true" ]; then args+=(--no-publish); fi
+          if [ "$EDITIONS" != "false" ] && [ "$PUBLISH" = "true" ]; then args+=(--editions); fi
+          if [ "$EDITION" != "auto" ]; then args+=(--edition "$EDITION"); fi
           python -m shorts.studio autopost "${args[@]}"
 
       - name: Save studio state

@@ -378,6 +378,21 @@ class CrewRunTest(StudioTestBase):
         self.assertEqual(sorted(os.listdir(run_dir)), ["board.json", "build", "report.md", "run.json", "story.json",
                                                        "thumbnail.png", "trace.jsonl", "video.mp4"])
 
+    def test_a_daily_edition_run_is_recorded_and_kept_to_its_runtime_window(self):
+        from shorts.studio import team
+        seen = []
+        real = team.story_editor.StoryEditor.instructions
+        with mock.patch.object(team.story_editor.StoryEditor, "instructions",
+                               lambda me, **kw: seen.append(real(me, **kw)) or seen[-1]):
+            m = self.run_crew(edition={"slug": "us-morning", "date": "2026-12-01"})
+        self.assertEqual(m["status"], "delivered", m.get("reason"))
+        self.assertEqual(m["edition"], {"slug": "us-morning", "date": "2026-12-01"})
+        self.assertEqual(memory.manifest(m["run_id"])["edition"]["slug"], "us-morning")
+        self.assertEqual(m["brief"]["edition"]["runtime_s"], [75, 90])
+        self.assertEqual(m["target_duration_s"], 75)                 # the 67 s treatment, lifted to the slot
+        self.assertIn("daily Morning Briefing", seen[-1])
+        self.assertIsNone(plugins.config().get("edition"))
+
     def test_silent_video_is_never_delivered(self):
         FakeProbe.report = MediaReport(**{**vars(GOOD_MEDIA), "has_audio": False, "audio_mean_db": -120,
                                           "silent_ratio": 1.0})

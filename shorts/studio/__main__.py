@@ -155,8 +155,12 @@ def _cmd_metrics(a):
 
 
 def _cmd_autopost(a):
-    from . import autopost
-    out = autopost.tick(per_day=a.per_day, page=a.page or None, publish=not a.no_publish)
+    from . import autopost, editions
+    if a.edition and a.edition not in editions.slugs():
+        print(f"no edition '{a.edition}'; editions: {', '.join(editions.slugs())}")
+        return 2
+    out = autopost.tick(per_day=a.per_day, page=a.page or None, publish=not a.no_publish, editions=a.editions,
+                        edition=a.edition or None)
     print(json.dumps(out, default=str))
     return 0 if out["action"] == "idle" or out.get("status") == "delivered" else 1
 
@@ -461,6 +465,11 @@ def main(argv=None):
     ap.add_argument("--per-day", type=int, default=6, help="reels per day, spread evenly (Facebook caps 30/24 h)")
     ap.add_argument("--page", help="the page to post for (default: the default credentials)")
     ap.add_argument("--no-publish", action="store_true", help="make the reel but post nothing")
+    ap.add_argument("--editions", action="store_true",
+                    help="also make the daily US editions at their times (morning briefing, weather, evening "
+                         "briefing; editions.py), keeping room for them under Facebook's cap")
+    ap.add_argument("--edition", help="make this edition now, whatever the time (a manual run): us-morning, "
+                                      "us-weather or us-evening")
     ap.set_defaults(fn=_cmd_autopost)
     ck = sub.add_parser("check", help="test every integration's key with one free call (and ffmpeg, fonts) "
                                       "before a run spends anything")

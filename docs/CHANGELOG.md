@@ -1,5 +1,15 @@
 # Changelog
 
+## Daily US editions
+
+- `editions.py` + `autopost --editions` (on in the workflow; `US_EDITIONS=false` turns it off): Morning Briefing
+  07:00, Weather Briefing 07:30 and Evening Briefing 20:00 America/New_York, each with its own beat, news searches,
+  playbooks and runtime window (75-90 s, 45-60 s). Started ~40 min ahead, done once posted (two tries a day), before
+  regular reels; regular reels keep 4 of Facebook's 30 slots per 24 h (3 + 1 for timing drift) and budget for the
+  editions still to come. `--edition <slug>` / the
+  workflow's `edition` input makes one now. Edition runs record `edition` in run.json and are resumed only as that
+  edition.
+
 ## Audience feedback loop + unattended posting
 
 - Real Facebook analytics flow back: `insights.py` (snapshots at 24 h / 72 h / 7 d, rate-limited live reads),

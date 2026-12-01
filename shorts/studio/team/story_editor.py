@@ -6,6 +6,7 @@ earn it. Runtime is the sum of what those beats need - there is no target length
 """
 import json
 
+from .. import plugins
 from .. import questions as viewer_questions
 from . import Member, N, S, arr, enum, obj
 
@@ -48,6 +49,16 @@ Comprehension - the viewer has zero context, hears it once and cannot rewind:
   outlet, and prefer the primary source ("the port authority says") over the outlet relaying it."""
 
 
+def _edition():
+    """A daily edition's slot (editions.py): its format and runtime window, which the treatment must keep."""
+    e = plugins.config().get("edition")
+    if not e:
+        return ""
+    lo, hi = e["runtime_s"]
+    return (f"\n- This is the channel's daily {e['name']} (brief.edition): {e['format']}. The runtime is this "
+            f"slot's format - plan beats summing to {lo}-{hi} s, choosing what to keep rather than padding.")
+
+
 class StoryEditor(Member):
     key = "story_editor"
     title = "Story editor"
@@ -80,7 +91,7 @@ Build the treatment from the fact dossier ONLY:
 - Length: the runtime is the sum of the beats. Let the material decide - e.g. 53 s, 67 s, 81 s - with
   no round-number target. Typical {playbook['archetype']} stories run {s['duration_s'][0]}-{s['duration_s'][1]} s,
   but include every beat the story needs to land and cut every beat that does not add something new.
-- runtime_reason: one sentence on why the story needs this length.
+- runtime_reason: one sentence on why the story needs this length.{_edition()}
 The viewer's questions - a {playbook['archetype']} viewer arrives wondering:
 {viewer_questions.brief(viewer_questions.for_playbook(playbook))}
 - Every question the dossier answers (dossier.answers) must be answered by a beat: list its id in

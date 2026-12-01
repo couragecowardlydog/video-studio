@@ -29,7 +29,7 @@ class PaceTest(unittest.TestCase):
         self.assertIn("30", reason)
 
 
-class AutopostTest(LearningBase):
+class AutopostBase(LearningBase):
     def setUp(self):
         super().setUp()
         self.configure()
@@ -46,6 +46,26 @@ class AutopostTest(LearningBase):
                 mock.patch("shorts.ai.registry._config", return_value={"daily_budget_usd": budget}):
             return autopost.tick(now=now, per_day=kw.pop("per_day", 6), log=lambda *_: None, **kw)
 
+    def unfinished(self, run_id, status, orchestration="lean", resumes=0, page=None):
+        import json
+        import os
+        from shorts.studio import memory
+        os.makedirs(memory.run_dir(run_id), exist_ok=True)
+        with open(os.path.join(memory.run_dir(run_id), "run.json"), "w") as f:
+            json.dump({"run_id": run_id, "page": page, "status": status, "orchestration": orchestration,
+                       "resumes": resumes}, f)
+
+    def tick_resuming(self, now):
+        resumed = []
+
+        def resume(run_id, **kw):
+            resumed.append((run_id, kw.get("acknowledge")))
+            return {"run_id": run_id, "status": "delivered", "cost_usd": 0.2}
+        with mock.patch("shorts.studio.crew.resume", resume):
+            return self.tick(now), resumed
+
+
+class AutopostTest(AutopostBase):
     def test_a_due_tick_makes_and_posts_one_reel_for_the_page(self):
         out = self.tick(DAY + datetime.timedelta(hours=1), page="sports")
         self.assertEqual(out["action"], "ran")
@@ -75,24 +95,6 @@ class AutopostTest(LearningBase):
             out = self.tick(DAY + datetime.timedelta(hours=2))
         s.assert_called_once()
         self.assertEqual(out["insights"]["snapshots"], 1)
-
-    def unfinished(self, run_id, status, orchestration="lean", resumes=0, page=None):
-        import json
-        import os
-        from shorts.studio import memory
-        os.makedirs(memory.run_dir(run_id), exist_ok=True)
-        with open(os.path.join(memory.run_dir(run_id), "run.json"), "w") as f:
-            json.dump({"run_id": run_id, "page": page, "status": status, "orchestration": orchestration,
-                       "resumes": resumes}, f)
-
-    def tick_resuming(self, now):
-        resumed = []
-
-        def resume(run_id, **kw):
-            resumed.append((run_id, kw.get("acknowledge")))
-            return {"run_id": run_id, "status": "delivered", "cost_usd": 0.2}
-        with mock.patch("shorts.studio.crew.resume", resume):
-            return self.tick(now), resumed
 
     def test_a_paid_for_run_that_broke_is_resumed_instead_of_starting_over(self):
         self.unfinished("20261201-010000-aaaa", "error")
@@ -150,3 +152,117 @@ class FontFallbackTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class EditionsTest(AutopostBase):
+    """The daily US editions: morning briefing 07:00, weather 07:30, evening briefing 20:00 New York time."""
+
+    @staticmethod
+    def ny(hour, minute=0, day=DAY.date()):
+        """A New York wall-clock time as the job sees it (naive, the machine's local time)."""
+        from zoneinfo import ZoneInfo
+        at = datetime.datetime.combine(day, datetime.time(hour, minute), ZoneInfo("America/New_York"))
+        return at.astimezone().replace(tzinfo=None)
+
+    def edition_run(self, run_id, slug, status, date="2026-12-01", posted=None, resumes=0):
+        import json
+        import os
+        from shorts.studio import memory
+        if posted:
+            self.published(run_id, run_id, posted=posted)
+        os.makedirs(memory.run_dir(run_id), exist_ok=True)
+        path = os.path.join(memory.run_dir(run_id), "run.json")
+        m = {"run_id": run_id, "page": None, "orchestration": "lean"}
+        if os.path.exists(path):
+            with open(path) as f:
+                m = json.load(f)
+        m.update(status=status, edition={"slug": slug, "date": date}, resumes=resumes)
+        with open(path, "w") as f:
+            json.dump(m, f)
+
+    def editions_tick(self, now, **kw):
+        return self.tick(now, editions=True, **kw)
+
+    def test_each_edition_starts_ahead_of_its_new_york_time(self):
+        out = self.editions_tick(self.ny(6, 25))
+        self.assertEqual(out["edition"], {"slug": "us-morning", "date": "2026-12-01"})
+        self.assertEqual(self.ran, [{"edition": {"slug": "us-morning", "date": "2026-12-01"}}])
+        self.edition_run("m1", "us-morning", "delivered", posted=self.ny(6, 55))
+        self.assertEqual(self.editions_tick(self.ny(6, 55))["edition"]["slug"], "us-weather")
+        self.assertEqual(self.editions_tick(self.ny(19, 25))["edition"]["slug"], "us-evening")
+
+    def test_new_york_time_follows_daylight_saving(self):
+        july = datetime.date(2026, 7, 1)
+        self.assertEqual(self.editions_tick(self.ny(6, 25, july))["edition"], {"slug": "us-morning",
+                                                                                "date": "2026-07-01"})
+
+    def test_an_edition_is_not_started_early_or_stale(self):
+        self.editions_tick(self.ny(6, 10))
+        self.editions_tick(self.ny(22, 0))
+        self.assertTrue(all("edition" not in kw for kw in self.ran))
+        out = self.editions_tick(self.ny(8, 40))       # the morning briefing is stale by now; weather is not
+        self.assertEqual(out["edition"]["slug"], "us-weather")
+
+    def test_an_edition_is_made_once_a_day_and_given_up_after_two_failed_runs(self):
+        self.edition_run("m1", "us-morning", "delivered", posted=self.ny(6, 55))
+        self.assertNotEqual((self.editions_tick(self.ny(6, 45)).get("edition") or {}).get("slug"), "us-morning")
+        self.edition_run("w1", "us-weather", "failed_qa")
+        self.edition_run("w2", "us-weather", "failed_qa")
+        self.assertNotIn("edition", self.editions_tick(self.ny(7, 45)))
+        self.edition_run("e1", "us-evening", "delivered", date="2026-11-30", posted=self.ny(19, 55, DAY.date() -
+                                                                                        datetime.timedelta(days=1)))
+        self.assertEqual(self.editions_tick(self.ny(19, 30))["edition"]["slug"], "us-evening")
+
+    def test_an_edition_made_but_not_posted_is_tried_again(self):
+        self.edition_run("m1", "us-morning", "delivered")          # QA passed, the upload did not happen
+        self.assertEqual(self.editions_tick(self.ny(6, 50))["edition"]["slug"], "us-morning")
+
+    def test_regular_reels_keep_room_for_the_editions_under_facebooks_cap(self):
+        from shorts.studio import autopost
+        now = DAY + datetime.timedelta(hours=12)
+        ok, reason = autopost.due(now, 30, today=10, last24=29, reserved=4, regular24=26)
+        self.assertFalse(ok)
+        self.assertIn("kept for the daily editions", reason)
+        self.assertTrue(autopost.due(now, 30, today=10, last24=28, reserved=4, regular24=25)[0])
+        self.assertFalse(autopost.due(now, 30, today=10, last24=30, reserved=4, regular24=25)[0])
+
+    def test_with_editions_on_regular_reels_stop_at_26_in_24_hours(self):
+        now = self.ny(12)
+        for i in range(26):
+            self.published(f"r{i}", str(i), posted=now - datetime.timedelta(hours=23, minutes=-i))
+        out = self.editions_tick(now, per_day=30)
+        self.assertEqual(out["action"], "idle")
+        self.assertIn("26 regular reels", out["reason"])
+        self.assertEqual(self.tick(now, per_day=30)["action"], "ran")     # editions off: the full 30 again
+
+    def test_budget_is_held_back_for_editions_still_to_come(self):
+        out = self.editions_tick(self.ny(12), spent=8.5, budget=10.0)
+        self.assertEqual(out["action"], "idle")
+        self.assertIn("edition", out["reason"])
+        self.assertEqual(self.editions_tick(self.ny(19, 25), spent=8.5, budget=10.0)["edition"]["slug"], "us-evening")
+
+    def test_an_editions_broken_run_is_resumed_only_for_that_edition(self):
+        self.edition_run("20261201-111500-aaaa", "us-morning", "error")
+        out, resumed = self.tick_resuming(self.ny(6, 40))
+        self.assertEqual(resumed, [])                   # without editions on, it is never a regular reel
+        self.assertEqual(out["action"], "ran")
+        with mock.patch("shorts.studio.crew.resume", lambda rid, **kw: {"run_id": rid, "status": "delivered"}):
+            out = self.editions_tick(self.ny(6, 40))
+        self.assertEqual((out["action"], out["run_id"]), ("resumed", "20261201-111500-aaaa"))
+
+    def test_a_manual_run_makes_the_named_edition_now(self):
+        out = self.tick(self.ny(14), edition="us-weather")
+        self.assertEqual(out["edition"], {"slug": "us-weather", "date": "2026-12-01"})
+
+    def test_an_edition_run_works_to_its_own_beat_runtime_and_subject(self):
+        from shorts.studio import editions, plugins
+        rec = {"slug": "us-weather", "date": "2026-12-01"}
+        with editions.activate(rec):
+            cfg = plugins.config()
+            self.assertIn("regional", cfg["page"]["beat"])
+            self.assertEqual(cfg["edition"]["runtime_s"], [45, 60])
+            self.assertEqual(editions.fit(81, cfg["edition"]), 60)
+            self.assertEqual(cfg["region"], "US")
+        self.assertIsNone(plugins.config().get("edition"))
+        self.assertEqual(editions.topic(rec), "United States weather forecast today")
+        self.assertIsNone(editions.topic({"slug": "us-morning", "date": "2026-12-01"}))
