@@ -2042,5 +2042,36 @@ class PagesTest(StudioTestBase):
 
 
 
+class StrictSchemaTest(unittest.TestCase):
+    """OpenAI strict structured output rejects an object unless every property is required (optional = nullable)."""
+
+    def test_every_crew_members_output_schema_is_strict(self):
+        import importlib
+        import inspect
+        import pkgutil
+        from shorts.studio import team
+        from shorts.studio.team import Member
+        bad = []
+
+        def walk(s, path):
+            if isinstance(s, dict):
+                if "properties" in s:
+                    loose = set(s["properties"]) ^ set(s.get("required", []))
+                    if loose or s.get("additionalProperties") is not False:
+                        bad.append((path, sorted(loose)))
+                for k, v in s.items():
+                    walk(v, f"{path}.{k}")
+            elif isinstance(s, list):
+                for v in s:
+                    walk(v, path)
+        for m in pkgutil.iter_modules(team.__path__):
+            mod = importlib.import_module(f"shorts.studio.team.{m.name}")
+            for name, cls in inspect.getmembers(mod, inspect.isclass):
+                if issubclass(cls, Member) and cls.__module__ == mod.__name__ and "notebook" not in \
+                        inspect.signature(cls).parameters:
+                    walk(cls().schema(), name)
+        self.assertEqual(bad, [])
+
+
 if __name__ == "__main__":
     unittest.main()

@@ -9,8 +9,9 @@ BEAT = obj(kind=enum(["hook", "title", "text", "stat", "headline", "end"]),
            kicker=S, value=S,
            value_cue=S, label=S, source=S, date=S, highlight=S, highlight_cue=S, cta=S, cta_cue=S, turn=B,
            queries=arr(S), emphasis=arr(S), fact_ids=arr(S))
-# Keep old scripted writers valid; the assembly pass assigns a deterministic fallback section.
-BEAT["required"].remove("section")
+# Keep old scripted writers valid: strict schemas need every key, so section may be null and the assembly pass
+# assigns a deterministic fallback section.
+BEAT["properties"]["section"] = {"type": ["string", "null"], "enum": [*BEAT["properties"]["section"]["enum"], None]}
 # narration comes first in the schema: the model writes the whole take before cutting it into beats.
 SCRIPT = obj(title=S, description=S, narration=S, beats=arr(BEAT))
 
