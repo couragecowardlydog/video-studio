@@ -1,0 +1,2597 @@
+{
+ "audio": "/home/runner/work/video-studio/video-studio/state/runs/20261202-015458-bcea/build/vo_edit_b02a93f02bb6.wav",
+ "onsets": [
+  0.0,
+  5.864,
+  15.674,
+  22.317,
+  27.649,
+  36.852,
+  41.45,
+  48.782,
+  59.345,
+  70.7,
+  75.367,
+  83.725,
+  94.512,
+  102.159,
+  107.205,
+  113.726,
+  123.966,
+  126.896
+ ],
+ "lines": [
+  [
+   {
+    "text": "Under",
+    "s": 0.0,
+    "e": 0.22,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 0.22,
+    "e": 0.36,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bill",
+    "s": 0.36,
+    "e": 0.54,
+    "timing": "transcribed"
+   },
+   {
+    "text": "before",
+    "s": 0.54,
+    "e": 0.84,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Congress,",
+    "s": 0.84,
+    "e": 1.2,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 1.62,
+    "e": 1.7,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 1.7,
+    "e": 1.86,
+    "timing": "transcribed"
+   },
+   {
+    "text": "win",
+    "s": 1.86,
+    "e": 2.02,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 2.02,
+    "e": 2.16,
+    "timing": "transcribed"
+   },
+   {
+    "text": "environmental",
+    "s": 2.16,
+    "e": 2.6,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lawsuit",
+    "s": 2.6,
+    "e": 3.14,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 3.14,
+    "e": 3.48,
+    "timing": "transcribed"
+   },
+   {
+    "text": "still",
+    "s": 3.48,
+    "e": 3.82,
+    "timing": "transcribed"
+   },
+   {
+    "text": "see",
+    "s": 3.82,
+    "e": 4.12,
+    "timing": "transcribed"
+   },
+   {
+    "text": "construction",
+    "s": 4.12,
+    "e": 4.52,
+    "timing": "transcribed"
+   },
+   {
+    "text": "continue.",
+    "s": 4.52,
+    "e": 5.06,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "I'm",
+    "s": 5.864,
+    "e": 6.1,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Maya",
+    "s": 6.1,
+    "e": 6.32,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chen,",
+    "s": 6.32,
+    "e": 6.62,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 6.62,
+    "e": 7.1,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Signal",
+    "s": 7.1,
+    "e": 7.36,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 7.36,
+    "e": 7.56,
+    "timing": "estimated"
+   },
+   {
+    "text": "Story.",
+    "s": 7.56,
+    "e": 7.86,
+    "timing": "transcribed"
+   },
+   {
+    "text": "The",
+    "s": 8.668,
+    "e": 8.742,
+    "timing": "estimated"
+   },
+   {
+    "text": "bill",
+    "s": 8.742,
+    "e": 8.942,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 8.942,
+    "e": 9.142,
+    "timing": "transcribed"
+   },
+   {
+    "text": "called",
+    "s": 9.142,
+    "e": 9.402,
+    "timing": "transcribed"
+   },
+   {
+    "text": "BAAJA,",
+    "s": 9.402,
+    "e": 10.422,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 10.97,
+    "e": 11.042,
+    "timing": "estimated"
+   },
+   {
+    "text": "it's",
+    "s": 11.042,
+    "e": 11.222,
+    "timing": "transcribed"
+   },
+   {
+    "text": "meant",
+    "s": 11.222,
+    "e": 11.342,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 11.342,
+    "e": 11.482,
+    "timing": "transcribed"
+   },
+   {
+    "text": "speed",
+    "s": 11.482,
+    "e": 11.742,
+    "timing": "transcribed"
+   },
+   {
+    "text": "up",
+    "s": 11.742,
+    "e": 11.942,
+    "timing": "transcribed"
+   },
+   {
+    "text": "federal",
+    "s": 11.942,
+    "e": 12.262,
+    "timing": "transcribed"
+   },
+   {
+    "text": "approvals",
+    "s": 12.262,
+    "e": 12.762,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 12.762,
+    "e": 13.202,
+    "timing": "transcribed"
+   },
+   {
+    "text": "energy",
+    "s": 13.202,
+    "e": 13.542,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 13.542,
+    "e": 13.802,
+    "timing": "transcribed"
+   },
+   {
+    "text": "infrastructure",
+    "s": 13.802,
+    "e": 14.242,
+    "timing": "transcribed"
+   },
+   {
+    "text": "projects.",
+    "s": 14.242,
+    "e": 14.922,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Yesterday,",
+    "s": 15.674,
+    "e": 16.122,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 16.262,
+    "e": 16.342,
+    "timing": "transcribed"
+   },
+   {
+    "text": "House",
+    "s": 16.342,
+    "e": 16.542,
+    "timing": "transcribed"
+   },
+   {
+    "text": "voted",
+    "s": 16.542,
+    "e": 16.902,
+    "timing": "transcribed"
+   },
+   {
+    "text": "two",
+    "s": 16.902,
+    "e": 17.026,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 17.026,
+    "e": 17.313,
+    "timing": "estimated"
+   },
+   {
+    "text": "thirteen",
+    "s": 17.313,
+    "e": 17.642,
+    "timing": "estimated"
+   },
+   {
+    "text": "to",
+    "s": 17.642,
+    "e": 18.122,
+    "timing": "transcribed"
+   },
+   {
+    "text": "two",
+    "s": 18.122,
+    "e": 18.27,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 18.27,
+    "e": 18.615,
+    "timing": "estimated"
+   },
+   {
+    "text": "ten",
+    "s": 18.615,
+    "e": 18.762,
+    "timing": "estimated"
+   },
+   {
+    "text": "to",
+    "s": 19.358,
+    "e": 19.442,
+    "timing": "estimated"
+   },
+   {
+    "text": "move",
+    "s": 19.442,
+    "e": 19.582,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 19.582,
+    "e": 19.762,
+    "timing": "transcribed"
+   },
+   {
+    "text": "toward",
+    "s": 19.762,
+    "e": 19.962,
+    "timing": "transcribed"
+   },
+   {
+    "text": "debate,",
+    "s": 19.962,
+    "e": 20.342,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 20.984,
+    "e": 21.162,
+    "timing": "estimated"
+   },
+   {
+    "text": "to",
+    "s": 21.162,
+    "e": 21.322,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pass",
+    "s": 21.322,
+    "e": 21.522,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it.",
+    "s": 21.522,
+    "e": 21.682,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "So",
+    "s": 22.317,
+    "e": 22.462,
+    "timing": "transcribed"
+   },
+   {
+    "text": "why",
+    "s": 22.462,
+    "e": 22.602,
+    "timing": "transcribed"
+   },
+   {
+    "text": "do",
+    "s": 22.602,
+    "e": 22.742,
+    "timing": "transcribed"
+   },
+   {
+    "text": "housing",
+    "s": 22.742,
+    "e": 23.082,
+    "timing": "transcribed"
+   },
+   {
+    "text": "advocates",
+    "s": 23.082,
+    "e": 23.462,
+    "timing": "transcribed"
+   },
+   {
+    "text": "want",
+    "s": 23.462,
+    "e": 23.762,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it,",
+    "s": 23.762,
+    "e": 23.942,
+    "timing": "transcribed"
+   },
+   {
+    "text": "while",
+    "s": 24.292,
+    "e": 24.402,
+    "timing": "estimated"
+   },
+   {
+    "text": "progressives",
+    "s": 24.402,
+    "e": 24.782,
+    "timing": "transcribed"
+   },
+   {
+    "text": "worry",
+    "s": 24.782,
+    "e": 25.122,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 25.122,
+    "e": 25.422,
+    "timing": "transcribed"
+   },
+   {
+    "text": "new",
+    "s": 25.422,
+    "e": 25.622,
+    "timing": "transcribed"
+   },
+   {
+    "text": "immigration",
+    "s": 25.622,
+    "e": 26.082,
+    "timing": "transcribed"
+   },
+   {
+    "text": "detention",
+    "s": 26.082,
+    "e": 26.422,
+    "timing": "transcribed"
+   },
+   {
+    "text": "centers?",
+    "s": 26.422,
+    "e": 26.862,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Start",
+    "s": 27.649,
+    "e": 27.862,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 27.862,
+    "e": 28.002,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 28.002,
+    "e": 28.102,
+    "timing": "transcribed"
+   },
+   {
+    "text": "push",
+    "s": 28.102,
+    "e": 28.222,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 28.222,
+    "e": 28.442,
+    "timing": "transcribed"
+   },
+   {
+    "text": "speed.",
+    "s": 28.442,
+    "e": 28.722,
+    "timing": "transcribed"
+   },
+   {
+    "text": "The",
+    "s": 29.487,
+    "e": 29.562,
+    "timing": "estimated"
+   },
+   {
+    "text": "Congressional",
+    "s": 29.562,
+    "e": 29.862,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Research",
+    "s": 29.862,
+    "e": 30.322,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Service",
+    "s": 30.322,
+    "e": 30.762,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 30.762,
+    "e": 30.922,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 30.922,
+    "e": 31.102,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bill",
+    "s": 31.102,
+    "e": 31.302,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 31.302,
+    "e": 31.522,
+    "timing": "transcribed"
+   },
+   {
+    "text": "generally",
+    "s": 31.522,
+    "e": 31.862,
+    "timing": "transcribed"
+   },
+   {
+    "text": "give",
+    "s": 31.862,
+    "e": 32.142,
+    "timing": "transcribed"
+   },
+   {
+    "text": "agencies",
+    "s": 32.142,
+    "e": 32.602,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 32.602,
+    "e": 33.022,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year",
+    "s": 33.022,
+    "e": 33.322,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 33.322,
+    "e": 33.582,
+    "timing": "transcribed"
+   },
+   {
+    "text": "decide",
+    "s": 33.582,
+    "e": 33.902,
+    "timing": "transcribed"
+   },
+   {
+    "text": "certain",
+    "s": 33.902,
+    "e": 34.282,
+    "timing": "transcribed"
+   },
+   {
+    "text": "permit",
+    "s": 34.282,
+    "e": 34.462,
+    "timing": "estimated"
+   },
+   {
+    "text": "applications",
+    "s": 34.462,
+    "e": 35.122,
+    "timing": "transcribed"
+   },
+   {
+    "text": "once",
+    "s": 35.122,
+    "e": 35.462,
+    "timing": "transcribed"
+   },
+   {
+    "text": "they're",
+    "s": 35.462,
+    "e": 35.702,
+    "timing": "transcribed"
+   },
+   {
+    "text": "complete.",
+    "s": 35.702,
+    "e": 36.042,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "BPC",
+    "s": 36.852,
+    "e": 37.202,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Action",
+    "s": 37.202,
+    "e": 37.562,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 37.562,
+    "e": 37.862,
+    "timing": "transcribed"
+   },
+   {
+    "text": "urging",
+    "s": 37.862,
+    "e": 38.162,
+    "timing": "transcribed"
+   },
+   {
+    "text": "passage",
+    "s": 38.162,
+    "e": 38.602,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 38.602,
+    "e": 38.882,
+    "timing": "transcribed"
+   },
+   {
+    "text": "behalf",
+    "s": 38.882,
+    "e": 39.222,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 39.222,
+    "e": 39.462,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 39.462,
+    "e": 39.562,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pro-housing",
+    "s": 39.802,
+    "e": 40.202,
+    "timing": "transcribed"
+   },
+   {
+    "text": "coalition.",
+    "s": 40.202,
+    "e": 40.622,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "That",
+    "s": 41.45,
+    "e": 41.582,
+    "timing": "transcribed"
+   },
+   {
+    "text": "coalition",
+    "s": 41.582,
+    "e": 41.962,
+    "timing": "transcribed"
+   },
+   {
+    "text": "estimates",
+    "s": 41.962,
+    "e": 42.582,
+    "timing": "transcribed"
+   },
+   {
+    "text": "faster",
+    "s": 42.582,
+    "e": 42.982,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reviews",
+    "s": 42.982,
+    "e": 43.382,
+    "timing": "transcribed"
+   },
+   {
+    "text": "under",
+    "s": 43.382,
+    "e": 43.682,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 43.682,
+    "e": 43.822,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Clean",
+    "s": 43.822,
+    "e": 44.022,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Water",
+    "s": 44.022,
+    "e": 44.242,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Act",
+    "s": 44.242,
+    "e": 44.622,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 45.079,
+    "e": 45.182,
+    "timing": "estimated"
+   },
+   {
+    "text": "save",
+    "s": 45.182,
+    "e": 45.402,
+    "timing": "transcribed"
+   },
+   {
+    "text": "roughly",
+    "s": 45.402,
+    "e": 45.722,
+    "timing": "transcribed"
+   },
+   {
+    "text": "four",
+    "s": 45.722,
+    "e": 46.014,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 46.014,
+    "e": 46.306,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-five",
+    "s": 46.306,
+    "e": 46.598,
+    "timing": "estimated"
+   },
+   {
+    "text": "thousand",
+    "s": 46.598,
+    "e": 46.89,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollars",
+    "s": 46.89,
+    "e": 47.182,
+    "timing": "estimated"
+   },
+   {
+    "text": "per",
+    "s": 47.182,
+    "e": 47.662,
+    "timing": "transcribed"
+   },
+   {
+    "text": "project.",
+    "s": 47.662,
+    "e": 48.082,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "It",
+    "s": 48.782,
+    "e": 48.882,
+    "timing": "transcribed"
+   },
+   {
+    "text": "separately",
+    "s": 48.882,
+    "e": 49.222,
+    "timing": "transcribed"
+   },
+   {
+    "text": "estimates",
+    "s": 49.222,
+    "e": 49.682,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 49.682,
+    "e": 49.902,
+    "timing": "transcribed"
+   },
+   {
+    "text": "least",
+    "s": 49.902,
+    "e": 50.082,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ten",
+    "s": 50.082,
+    "e": 50.206,
+    "timing": "estimated"
+   },
+   {
+    "text": "billion",
+    "s": 50.206,
+    "e": 50.494,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollars",
+    "s": 50.494,
+    "e": 50.782,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 50.782,
+    "e": 51.242,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year",
+    "s": 51.242,
+    "e": 51.462,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 51.462,
+    "e": 51.682,
+    "timing": "transcribed"
+   },
+   {
+    "text": "existing",
+    "s": 51.682,
+    "e": 52.122,
+    "timing": "transcribed"
+   },
+   {
+    "text": "federal",
+    "s": 52.122,
+    "e": 52.442,
+    "timing": "transcribed"
+   },
+   {
+    "text": "housing",
+    "s": 52.442,
+    "e": 52.862,
+    "timing": "transcribed"
+   },
+   {
+    "text": "funding",
+    "s": 52.862,
+    "e": 53.222,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 53.222,
+    "e": 53.462,
+    "timing": "transcribed"
+   },
+   {
+    "text": "be",
+    "s": 53.462,
+    "e": 53.802,
+    "timing": "transcribed"
+   },
+   {
+    "text": "delivered",
+    "s": 53.802,
+    "e": 53.962,
+    "timing": "transcribed"
+   },
+   {
+    "text": "faster.",
+    "s": 53.962,
+    "e": 54.382,
+    "timing": "transcribed"
+   },
+   {
+    "text": "That's",
+    "s": 55.16,
+    "e": 55.4,
+    "timing": "transcribed"
+   },
+   {
+    "text": "funding",
+    "s": 55.4,
+    "e": 55.66,
+    "timing": "transcribed"
+   },
+   {
+    "text": "moving",
+    "s": 55.66,
+    "e": 56.02,
+    "timing": "transcribed"
+   },
+   {
+    "text": "faster,",
+    "s": 56.02,
+    "e": 56.48,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 57.02,
+    "e": 57.2,
+    "timing": "transcribed"
+   },
+   {
+    "text": "another",
+    "s": 57.2,
+    "e": 57.5,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ten",
+    "s": 57.5,
+    "e": 57.638,
+    "timing": "estimated"
+   },
+   {
+    "text": "billion",
+    "s": 57.638,
+    "e": 57.96,
+    "timing": "estimated"
+   },
+   {
+    "text": "in",
+    "s": 57.96,
+    "e": 58.22,
+    "timing": "transcribed"
+   },
+   {
+    "text": "savings.",
+    "s": 58.22,
+    "e": 58.52,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "But",
+    "s": 59.345,
+    "e": 59.42,
+    "timing": "transcribed"
+   },
+   {
+    "text": "environmental",
+    "s": 59.42,
+    "e": 59.9,
+    "timing": "transcribed"
+   },
+   {
+    "text": "review",
+    "s": 59.9,
+    "e": 60.34,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matters",
+    "s": 60.34,
+    "e": 60.68,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 60.68,
+    "e": 60.96,
+    "timing": "transcribed"
+   },
+   {
+    "text": "detention",
+    "s": 60.96,
+    "e": 61.28,
+    "timing": "transcribed"
+   },
+   {
+    "text": "centers,",
+    "s": 61.28,
+    "e": 61.66,
+    "timing": "transcribed"
+   },
+   {
+    "text": "too.",
+    "s": 61.66,
+    "e": 62.02,
+    "timing": "transcribed"
+   },
+   {
+    "text": "In",
+    "s": 62.754,
+    "e": 62.86,
+    "timing": "estimated"
+   },
+   {
+    "text": "Surprise,",
+    "s": 62.86,
+    "e": 63.2,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Arizona,",
+    "s": 63.36,
+    "e": 63.68,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 64.24,
+    "e": 64.32,
+    "timing": "transcribed"
+   },
+   {
+    "text": "state's",
+    "s": 64.32,
+    "e": 64.68,
+    "timing": "transcribed"
+   },
+   {
+    "text": "attorney",
+    "s": 64.68,
+    "e": 64.88,
+    "timing": "transcribed"
+   },
+   {
+    "text": "general",
+    "s": 64.88,
+    "e": 65.28,
+    "timing": "transcribed"
+   },
+   {
+    "text": "used",
+    "s": 65.28,
+    "e": 65.58,
+    "timing": "transcribed"
+   },
+   {
+    "text": "federal",
+    "s": 65.58,
+    "e": 65.9,
+    "timing": "transcribed"
+   },
+   {
+    "text": "environmental",
+    "s": 65.9,
+    "e": 66.38,
+    "timing": "transcribed"
+   },
+   {
+    "text": "law",
+    "s": 66.38,
+    "e": 66.82,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 66.82,
+    "e": 67.08,
+    "timing": "transcribed"
+   },
+   {
+    "text": "force",
+    "s": 67.08,
+    "e": 67.3,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 67.3,
+    "e": 67.48,
+    "timing": "transcribed"
+   },
+   {
+    "text": "assessment",
+    "s": 67.48,
+    "e": 67.8,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 67.8,
+    "e": 68.04,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 68.04,
+    "e": 68.2,
+    "timing": "transcribed"
+   },
+   {
+    "text": "planned",
+    "s": 68.2,
+    "e": 68.48,
+    "timing": "transcribed"
+   },
+   {
+    "text": "immigration",
+    "s": 68.48,
+    "e": 68.96,
+    "timing": "transcribed"
+   },
+   {
+    "text": "detention",
+    "s": 68.96,
+    "e": 69.38,
+    "timing": "transcribed"
+   },
+   {
+    "text": "facility.",
+    "s": 69.38,
+    "e": 69.94,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "That",
+    "s": 70.7,
+    "e": 70.832,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shows",
+    "s": 70.832,
+    "e": 71.052,
+    "timing": "transcribed"
+   },
+   {
+    "text": "why",
+    "s": 71.052,
+    "e": 71.372,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 71.372,
+    "e": 71.512,
+    "timing": "transcribed"
+   },
+   {
+    "text": "review",
+    "s": 71.512,
+    "e": 71.792,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matters,",
+    "s": 71.792,
+    "e": 72.212,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 72.734,
+    "e": 72.912,
+    "timing": "estimated"
+   },
+   {
+    "text": "what",
+    "s": 72.912,
+    "e": 73.132,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 73.132,
+    "e": 73.352,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bill",
+    "s": 73.352,
+    "e": 73.512,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 73.512,
+    "e": 73.692,
+    "timing": "transcribed"
+   },
+   {
+    "text": "do",
+    "s": 73.692,
+    "e": 73.852,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 73.852,
+    "e": 73.972,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 73.972,
+    "e": 74.112,
+    "timing": "transcribed"
+   },
+   {
+    "text": "facility.",
+    "s": 74.112,
+    "e": 74.512,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Under",
+    "s": 75.367,
+    "e": 75.595,
+    "timing": "transcribed"
+   },
+   {
+    "text": "BAAJA,",
+    "s": 75.595,
+    "e": 76.355,
+    "timing": "transcribed"
+   },
+   {
+    "text": "if",
+    "s": 76.595,
+    "e": 76.735,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 76.735,
+    "e": 76.895,
+    "timing": "transcribed"
+   },
+   {
+    "text": "challenged",
+    "s": 76.895,
+    "e": 77.215,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 77.215,
+    "e": 77.415,
+    "timing": "transcribed"
+   },
+   {
+    "text": "covered",
+    "s": 77.415,
+    "e": 77.675,
+    "timing": "transcribed"
+   },
+   {
+    "text": "project",
+    "s": 77.675,
+    "e": 78.075,
+    "timing": "transcribed"
+   },
+   {
+    "text": "under",
+    "s": 78.075,
+    "e": 78.395,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 78.395,
+    "e": 78.595,
+    "timing": "transcribed"
+   },
+   {
+    "text": "law,",
+    "s": 78.595,
+    "e": 78.875,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you'd",
+    "s": 79.404,
+    "e": 79.575,
+    "timing": "estimated"
+   },
+   {
+    "text": "generally",
+    "s": 79.575,
+    "e": 79.855,
+    "timing": "transcribed"
+   },
+   {
+    "text": "have",
+    "s": 79.855,
+    "e": 80.175,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 80.175,
+    "e": 80.327,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 80.327,
+    "e": 80.682,
+    "timing": "estimated"
+   },
+   {
+    "text": "fifty",
+    "s": 80.682,
+    "e": 80.935,
+    "timing": "estimated"
+   },
+   {
+    "text": "days,",
+    "s": 80.935,
+    "e": 81.415,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 81.815,
+    "e": 81.995,
+    "timing": "transcribed"
+   },
+   {
+    "text": "five",
+    "s": 81.995,
+    "e": 82.295,
+    "timing": "transcribed"
+   },
+   {
+    "text": "months,",
+    "s": 82.295,
+    "e": 82.535,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 82.695,
+    "e": 82.735,
+    "timing": "transcribed"
+   },
+   {
+    "text": "file.",
+    "s": 82.735,
+    "e": 82.975,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "One",
+    "s": 83.725,
+    "e": 83.895,
+    "timing": "transcribed"
+   },
+   {
+    "text": "study",
+    "s": 83.895,
+    "e": 84.155,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cited",
+    "s": 84.155,
+    "e": 84.455,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 84.455,
+    "e": 84.695,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Citizens'",
+    "s": 84.695,
+    "e": 85.255,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Climate",
+    "s": 85.255,
+    "e": 85.395,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Lobby",
+    "s": 85.395,
+    "e": 85.735,
+    "timing": "transcribed"
+   },
+   {
+    "text": "found",
+    "s": 86.09,
+    "e": 86.215,
+    "timing": "estimated"
+   },
+   {
+    "text": "nearly",
+    "s": 86.215,
+    "e": 86.495,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ninety",
+    "s": 86.495,
+    "e": 86.855,
+    "timing": "transcribed"
+   },
+   {
+    "text": "percent",
+    "s": 86.855,
+    "e": 87.235,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 87.235,
+    "e": 87.415,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty-seven",
+    "s": 87.415,
+    "e": 87.995,
+    "timing": "transcribed"
+   },
+   {
+    "text": "clean",
+    "s": 87.995,
+    "e": 88.275,
+    "timing": "transcribed"
+   },
+   {
+    "text": "energy",
+    "s": 88.275,
+    "e": 88.675,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lawsuits",
+    "s": 88.675,
+    "e": 89.055,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 89.055,
+    "e": 89.335,
+    "timing": "transcribed"
+   },
+   {
+    "text": "filed",
+    "s": 89.335,
+    "e": 89.615,
+    "timing": "transcribed"
+   },
+   {
+    "text": "within",
+    "s": 89.615,
+    "e": 89.895,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 89.895,
+    "e": 90.135,
+    "timing": "transcribed"
+   },
+   {
+    "text": "five",
+    "s": 90.135,
+    "e": 90.375,
+    "timing": "transcribed"
+   },
+   {
+    "text": "months.",
+    "s": 90.375,
+    "e": 90.675,
+    "timing": "transcribed"
+   },
+   {
+    "text": "But",
+    "s": 91.452,
+    "e": 91.515,
+    "timing": "estimated"
+   },
+   {
+    "text": "that",
+    "s": 91.515,
+    "e": 91.675,
+    "timing": "transcribed"
+   },
+   {
+    "text": "doesn't",
+    "s": 91.675,
+    "e": 91.935,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tell",
+    "s": 91.935,
+    "e": 92.135,
+    "timing": "transcribed"
+   },
+   {
+    "text": "us",
+    "s": 92.135,
+    "e": 92.335,
+    "timing": "transcribed"
+   },
+   {
+    "text": "how",
+    "s": 92.335,
+    "e": 92.495,
+    "timing": "transcribed"
+   },
+   {
+    "text": "detention",
+    "s": 92.495,
+    "e": 92.815,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cases",
+    "s": 92.815,
+    "e": 93.255,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 93.255,
+    "e": 93.475,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fare.",
+    "s": 93.475,
+    "e": 93.755,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "And",
+    "s": 94.512,
+    "e": 94.615,
+    "timing": "transcribed"
+   },
+   {
+    "text": "here's",
+    "s": 94.615,
+    "e": 94.915,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 94.915,
+    "e": 95.015,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 95.015,
+    "e": 95.155,
+    "timing": "transcribed"
+   },
+   {
+    "text": "happen",
+    "s": 95.155,
+    "e": 95.475,
+    "timing": "transcribed"
+   },
+   {
+    "text": "even",
+    "s": 95.475,
+    "e": 95.835,
+    "timing": "transcribed"
+   },
+   {
+    "text": "if",
+    "s": 95.835,
+    "e": 96.015,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 96.015,
+    "e": 96.155,
+    "timing": "transcribed"
+   },
+   {
+    "text": "win.",
+    "s": 96.155,
+    "e": 96.375,
+    "timing": "transcribed"
+   },
+   {
+    "text": "The",
+    "s": 96.969,
+    "e": 97.075,
+    "timing": "estimated"
+   },
+   {
+    "text": "court",
+    "s": 97.075,
+    "e": 97.215,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 97.215,
+    "e": 97.435,
+    "timing": "transcribed"
+   },
+   {
+    "text": "send",
+    "s": 97.435,
+    "e": 97.595,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 97.595,
+    "e": 97.735,
+    "timing": "transcribed"
+   },
+   {
+    "text": "approval",
+    "s": 97.735,
+    "e": 98.035,
+    "timing": "transcribed"
+   },
+   {
+    "text": "back",
+    "s": 98.035,
+    "e": 98.335,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 98.335,
+    "e": 98.535,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 98.535,
+    "e": 98.635,
+    "timing": "transcribed"
+   },
+   {
+    "text": "agency",
+    "s": 98.635,
+    "e": 98.975,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 98.975,
+    "e": 99.315,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fix",
+    "s": 99.315,
+    "e": 99.515,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 99.515,
+    "e": 99.695,
+    "timing": "transcribed"
+   },
+   {
+    "text": "violation,",
+    "s": 99.695,
+    "e": 100.155,
+    "timing": "transcribed"
+   },
+   {
+    "text": "without",
+    "s": 100.615,
+    "e": 100.855,
+    "timing": "transcribed"
+   },
+   {
+    "text": "canceling",
+    "s": 100.855,
+    "e": 101.335,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it.",
+    "s": 101.335,
+    "e": 101.635,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Work",
+    "s": 102.159,
+    "e": 102.296,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 102.296,
+    "e": 102.496,
+    "timing": "transcribed"
+   },
+   {
+    "text": "continue",
+    "s": 102.496,
+    "e": 102.916,
+    "timing": "transcribed"
+   },
+   {
+    "text": "while",
+    "s": 102.916,
+    "e": 103.116,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 103.116,
+    "e": 103.256,
+    "timing": "transcribed"
+   },
+   {
+    "text": "agency",
+    "s": 103.256,
+    "e": 103.576,
+    "timing": "transcribed"
+   },
+   {
+    "text": "makes",
+    "s": 103.576,
+    "e": 103.836,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 103.836,
+    "e": 104.036,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fix,",
+    "s": 104.036,
+    "e": 104.276,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 104.871,
+    "e": 104.956,
+    "timing": "estimated"
+   },
+   {
+    "text": "up",
+    "s": 104.956,
+    "e": 105.056,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 105.056,
+    "e": 105.236,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 105.236,
+    "e": 105.345,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 105.345,
+    "e": 105.599,
+    "timing": "estimated"
+   },
+   {
+    "text": "eighty",
+    "s": 105.599,
+    "e": 105.816,
+    "timing": "estimated"
+   },
+   {
+    "text": "days",
+    "s": 105.816,
+    "e": 106.116,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 106.116,
+    "e": 106.316,
+    "timing": "transcribed"
+   },
+   {
+    "text": "do",
+    "s": 106.316,
+    "e": 106.456,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it.",
+    "s": 106.456,
+    "e": 106.558,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "That's",
+    "s": 107.205,
+    "e": 107.396,
+    "timing": "transcribed"
+   },
+   {
+    "text": "why",
+    "s": 107.396,
+    "e": 107.536,
+    "timing": "transcribed"
+   },
+   {
+    "text": "progressives",
+    "s": 107.536,
+    "e": 107.916,
+    "timing": "transcribed"
+   },
+   {
+    "text": "warn",
+    "s": 107.916,
+    "e": 108.296,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 108.296,
+    "e": 108.516,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lawsuits",
+    "s": 108.516,
+    "e": 108.876,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 108.876,
+    "e": 109.196,
+    "timing": "transcribed"
+   },
+   {
+    "text": "be",
+    "s": 109.196,
+    "e": 109.356,
+    "timing": "transcribed"
+   },
+   {
+    "text": "less",
+    "s": 109.356,
+    "e": 109.536,
+    "timing": "transcribed"
+   },
+   {
+    "text": "effective",
+    "s": 109.536,
+    "e": 109.996,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 109.996,
+    "e": 110.296,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stopping",
+    "s": 110.296,
+    "e": 110.656,
+    "timing": "transcribed"
+   },
+   {
+    "text": "future",
+    "s": 110.656,
+    "e": 111.076,
+    "timing": "transcribed"
+   },
+   {
+    "text": "detention",
+    "s": 111.076,
+    "e": 111.456,
+    "timing": "transcribed"
+   },
+   {
+    "text": "centers",
+    "s": 111.456,
+    "e": 111.856,
+    "timing": "transcribed"
+   },
+   {
+    "text": "covered",
+    "s": 111.856,
+    "e": 112.216,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 112.216,
+    "e": 112.436,
+    "timing": "transcribed"
+   },
+   {
+    "text": "these",
+    "s": 112.436,
+    "e": 112.616,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rules.",
+    "s": 112.616,
+    "e": 112.896,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "The",
+    "s": 113.726,
+    "e": 113.816,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Senate",
+    "s": 113.816,
+    "e": 113.956,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 113.956,
+    "e": 114.196,
+    "timing": "transcribed"
+   },
+   {
+    "text": "already",
+    "s": 114.196,
+    "e": 114.476,
+    "timing": "transcribed"
+   },
+   {
+    "text": "passed",
+    "s": 114.476,
+    "e": 114.776,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 114.776,
+    "e": 114.976,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bill,",
+    "s": 114.976,
+    "e": 115.136,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 115.7,
+    "e": 115.776,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 115.776,
+    "e": 115.876,
+    "timing": "transcribed"
+   },
+   {
+    "text": "House",
+    "s": 115.876,
+    "e": 116.056,
+    "timing": "transcribed"
+   },
+   {
+    "text": "still",
+    "s": 116.056,
+    "e": 116.356,
+    "timing": "transcribed"
+   },
+   {
+    "text": "needs",
+    "s": 116.356,
+    "e": 116.556,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 116.556,
+    "e": 116.756,
+    "timing": "transcribed"
+   },
+   {
+    "text": "vote",
+    "s": 116.756,
+    "e": 116.856,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 116.856,
+    "e": 117.056,
+    "timing": "transcribed"
+   },
+   {
+    "text": "passage.",
+    "s": 117.056,
+    "e": 117.396,
+    "timing": "transcribed"
+   },
+   {
+    "text": "If",
+    "s": 118.143,
+    "e": 118.236,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 118.236,
+    "e": 118.336,
+    "timing": "transcribed"
+   },
+   {
+    "text": "House",
+    "s": 118.336,
+    "e": 118.536,
+    "timing": "transcribed"
+   },
+   {
+    "text": "changes",
+    "s": 118.536,
+    "e": 118.916,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it,",
+    "s": 118.916,
+    "e": 119.156,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 119.583,
+    "e": 119.676,
+    "timing": "estimated"
+   },
+   {
+    "text": "Senate",
+    "s": 119.676,
+    "e": 119.856,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 119.856,
+    "e": 120.036,
+    "timing": "transcribed"
+   },
+   {
+    "text": "need",
+    "s": 120.036,
+    "e": 120.216,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 120.216,
+    "e": 120.356,
+    "timing": "transcribed"
+   },
+   {
+    "text": "approve",
+    "s": 120.356,
+    "e": 120.696,
+    "timing": "transcribed"
+   },
+   {
+    "text": "those",
+    "s": 120.696,
+    "e": 120.916,
+    "timing": "transcribed"
+   },
+   {
+    "text": "changes",
+    "s": 120.916,
+    "e": 121.316,
+    "timing": "transcribed"
+   },
+   {
+    "text": "before",
+    "s": 121.316,
+    "e": 121.716,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 121.716,
+    "e": 121.896,
+    "timing": "transcribed"
+   },
+   {
+    "text": "session",
+    "s": 121.896,
+    "e": 122.116,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ends",
+    "s": 122.116,
+    "e": 122.516,
+    "timing": "transcribed"
+   },
+   {
+    "text": "January",
+    "s": 122.516,
+    "e": 122.816,
+    "timing": "transcribed"
+   },
+   {
+    "text": "third.",
+    "s": 122.816,
+    "e": 123.216,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "No",
+    "s": 123.966,
+    "e": 124.156,
+    "timing": "transcribed"
+   },
+   {
+    "text": "final",
+    "s": 124.156,
+    "e": 124.496,
+    "timing": "transcribed"
+   },
+   {
+    "text": "House",
+    "s": 124.496,
+    "e": 124.756,
+    "timing": "transcribed"
+   },
+   {
+    "text": "vote",
+    "s": 124.756,
+    "e": 124.976,
+    "timing": "transcribed"
+   },
+   {
+    "text": "date",
+    "s": 124.976,
+    "e": 125.156,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 125.156,
+    "e": 125.316,
+    "timing": "transcribed"
+   },
+   {
+    "text": "been",
+    "s": 125.316,
+    "e": 125.476,
+    "timing": "transcribed"
+   },
+   {
+    "text": "established.",
+    "s": 125.476,
+    "e": 125.996,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "The",
+    "s": 126.896,
+    "e": 126.976,
+    "timing": "transcribed"
+   },
+   {
+    "text": "trade-off",
+    "s": 127.176,
+    "e": 127.336,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 127.336,
+    "e": 127.536,
+    "timing": "transcribed"
+   },
+   {
+    "text": "faster",
+    "s": 127.536,
+    "e": 127.876,
+    "timing": "transcribed"
+   },
+   {
+    "text": "approvals",
+    "s": 127.876,
+    "e": 128.396,
+    "timing": "transcribed"
+   },
+   {
+    "text": "versus",
+    "s": 128.396,
+    "e": 128.956,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 128.956,
+    "e": 129.196,
+    "timing": "transcribed"
+   },
+   {
+    "text": "court",
+    "s": 129.196,
+    "e": 129.356,
+    "timing": "transcribed"
+   },
+   {
+    "text": "win",
+    "s": 129.356,
+    "e": 129.596,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 129.596,
+    "e": 129.776,
+    "timing": "transcribed"
+   },
+   {
+    "text": "may",
+    "s": 129.776,
+    "e": 129.956,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 129.956,
+    "e": 130.156,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stop",
+    "s": 130.156,
+    "e": 130.396,
+    "timing": "transcribed"
+   },
+   {
+    "text": "work.",
+    "s": 130.396,
+    "e": 130.696,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Should",
+    "s": 131.383,
+    "e": 131.516,
+    "timing": "estimated"
+   },
+   {
+    "text": "work",
+    "s": 131.516,
+    "e": 131.756,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pause",
+    "s": 131.756,
+    "e": 132.076,
+    "timing": "transcribed"
+   },
+   {
+    "text": "while",
+    "s": 132.076,
+    "e": 132.336,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 132.336,
+    "e": 132.456,
+    "timing": "transcribed"
+   },
+   {
+    "text": "agency",
+    "s": 132.456,
+    "e": 132.796,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fixes",
+    "s": 132.796,
+    "e": 133.156,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 133.156,
+    "e": 133.356,
+    "timing": "transcribed"
+   },
+   {
+    "text": "unlawful",
+    "s": 133.356,
+    "e": 133.736,
+    "timing": "transcribed"
+   },
+   {
+    "text": "environmental",
+    "s": 133.736,
+    "e": 134.236,
+    "timing": "transcribed"
+   },
+   {
+    "text": "review?",
+    "s": 134.236,
+    "e": 134.736,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 134.844,
+ "duration": 135.096,
+ "pauses": [
+  [
+   5.189,
+   5.864
+  ],
+  [
+   7.968,
+   8.668
+  ],
+  [
+   10.59,
+   10.97
+  ],
+  [
+   15.013,
+   15.674
+  ],
+  [
+   19.024,
+   19.358
+  ],
+  [
+   20.463,
+   20.984
+  ],
+  [
+   21.682,
+   22.318
+  ],
+  [
+   23.896,
+   24.292
+  ],
+  [
+   27.038,
+   27.649
+  ],
+  [
+   28.787,
+   29.487
+  ],
+  [
+   36.152,
+   36.852
+  ],
+  [
+   40.816,
+   41.45
+  ],
+  [
+   44.638,
+   45.079
+  ],
+  [
+   48.159,
+   48.782
+  ],
+  [
+   54.456,
+   55.156
+  ],
+  [
+   56.569,
+   57.016
+  ],
+  [
+   58.744,
+   59.344
+  ],
+  [
+   62.083,
+   62.754
+  ],
+  [
+   63.9,
+   64.227
+  ],
+  [
+   70.0,
+   70.7
+  ],
+  [
+   72.306,
+   72.734
+  ],
+  [
+   74.667,
+   75.367
+  ],
+  [
+   78.94,
+   79.404
+  ],
+  [
+   81.512,
+   81.809
+  ],
+  [
+   83.082,
+   83.725
+  ],
+  [
+   85.822,
+   86.09
+  ],
+  [
+   90.779,
+   91.452
+  ],
+  [
+   93.812,
+   94.512
+  ],
+  [
+   96.479,
+   96.969
+  ],
+  [
+   100.287,
+   100.625
+  ],
+  [
+   101.46,
+   102.16
+  ],
+  [
+   104.421,
+   104.871
+  ],
+  [
+   106.558,
+   107.205
+  ],
+  [
+   113.073,
+   113.727
+  ],
+  [
+   115.206,
+   115.7
+  ],
+  [
+   117.594,
+   118.143
+  ],
+  [
+   119.14,
+   119.583
+  ],
+  [
+   123.394,
+   123.966
+  ],
+  [
+   126.1,
+   126.896
+  ],
+  [
+   130.765,
+   131.383
+  ],
+  [
+   134.844,
+   135.096
+  ]
+ ],
+ "matched_words": 387,
+ "total_words": 394,
+ "removed": 0.9,
+ "added": 0
+}

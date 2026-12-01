@@ -1,0 +1,3260 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 180,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 69,
+    "queries": [
+     "construction cranes building"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/construction-cranes-building/20568183.mp4",
+    "in": 12.717,
+    "speed": 1.0,
+    "luma": 147.8,
+    "query": "construction cranes building",
+    "credit": {
+     "author": "David Pickup |  Advertising & Marketing  \ud83c\uddec\ud83c\udde7",
+     "url": "https://www.pexels.com/video/construction-site-20568183/"
+    },
+    "fit": 9,
+    "why": "Active construction site with several cranes",
+    "judged": "vision",
+    "motion": "loop"
+   },
+   {
+    "start": 69,
+    "frames": 59,
+    "queries": [
+     "courthouse exterior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/courthouse-exterior/18699645.mp4",
+    "in": 6.4,
+    "speed": 1.0,
+    "luma": 145.9,
+    "query": "courthouse exterior",
+    "credit": {
+     "author": "Ahmed \u061c",
+     "url": "https://www.pexels.com/video/a-woman-standing-in-front-of-a-large-building-18699645/"
+    },
+    "fit": 9,
+    "why": "Courthouse entrance with columns and steps",
+    "judged": "vision"
+   },
+   {
+    "start": 128,
+    "frames": 52,
+    "queries": [
+     "construction workers building"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/construction-workers-building/32244795.mp4",
+    "in": 4.65,
+    "speed": 1.0,
+    "luma": 116.8,
+    "query": "construction workers building",
+    "credit": {
+     "author": "Usman AbdulrasheedGambo",
+     "url": "https://www.pexels.com/video/construction-workers-inspecting-building-site-scaffolding-32244795/"
+    },
+    "fit": 8,
+    "why": "Workers inside a steel construction frame",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Under",
+    "s": 0.25,
+    "e": 0.47,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 0.47,
+    "e": 0.61,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bill",
+    "s": 0.61,
+    "e": 0.79,
+    "timing": "transcribed"
+   },
+   {
+    "text": "before",
+    "s": 0.79,
+    "e": 1.0899999999999999,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Congress,",
+    "s": 1.0899999999999999,
+    "e": 1.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 1.87,
+    "e": 1.95,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 1.95,
+    "e": 2.1100000000000003,
+    "timing": "transcribed"
+   },
+   {
+    "text": "win",
+    "s": 2.1100000000000003,
+    "e": 2.27,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 2.27,
+    "e": 2.41,
+    "timing": "transcribed"
+   },
+   {
+    "text": "environmental",
+    "s": 2.41,
+    "e": 2.85,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lawsuit",
+    "s": 2.85,
+    "e": 3.39,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 3.39,
+    "e": 3.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "still",
+    "s": 3.73,
+    "e": 4.07,
+    "timing": "transcribed"
+   },
+   {
+    "text": "see",
+    "s": 4.07,
+    "e": 4.37,
+    "timing": "transcribed"
+   },
+   {
+    "text": "construction",
+    "s": 4.37,
+    "e": 4.77,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "continue.",
+    "s": 4.77,
+    "e": 5.31,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "title",
+  "start": 180,
+  "frames": 295,
+  "shots": [
+   {
+    "start": 180,
+    "frames": 85,
+    "queries": [
+     "capitol building exterior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/capitol-building-exterior/4961476.mp4",
+    "in": 11.4,
+    "speed": 1.0,
+    "luma": 123.0,
+    "query": "capitol building exterior",
+    "credit": {
+     "author": "Carlos Ewing",
+     "url": "https://www.pexels.com/video/footage-of-a-capitol-building-4961476/"
+    },
+    "fit": 9,
+    "why": "United States Capitol exterior in daylight",
+    "judged": "vision"
+   },
+   {
+    "start": 265,
+    "frames": 84,
+    "queries": [
+     "legislation documents desk"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/legislation-documents-desk/6101309.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 91.6,
+    "query": "legislation documents desk",
+    "credit": {
+     "author": "KATRIN  BOLOVTSOVA",
+     "url": "https://www.pexels.com/video/a-person-writing-on-a-paper-6101309/"
+    },
+    "fit": 6,
+    "why": "People review papers around a table",
+    "judged": "vision"
+   },
+   {
+    "start": 349,
+    "frames": 52,
+    "queries": [
+     "permit application paperwork"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/permit-application-paperwork/7981902.mp4",
+    "in": 1.15,
+    "speed": 1.0,
+    "luma": 134.3,
+    "query": "permit application paperwork",
+    "credit": {
+     "author": "Kindel Media",
+     "url": "https://www.pexels.com/video/signing-of-contract-7981902/"
+    },
+    "fit": 8,
+    "why": "Hands reviewing and signing paperwork",
+    "judged": "vision"
+   },
+   {
+    "start": 401,
+    "frames": 74,
+    "queries": [
+     "wind turbines construction"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/wind-turbines-construction/19203086.mp4",
+    "in": 10.4,
+    "speed": 1.0,
+    "luma": 171.9,
+    "query": "wind turbines construction",
+    "credit": {
+     "author": "Ahmet Kurt",
+     "url": "https://www.pexels.com/video/glow-of-green-future-19203086/"
+    },
+    "fit": 7,
+    "why": "Wind turbines in open landscape",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "I'm",
+    "s": 6.114,
+    "e": 6.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Maya",
+    "s": 6.35,
+    "e": 6.57,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chen,",
+    "s": 6.57,
+    "e": 6.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 6.87,
+    "e": 7.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Signal",
+    "s": 7.35,
+    "e": 7.61,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 7.61,
+    "e": 7.81,
+    "timing": "estimated"
+   },
+   {
+    "text": "Story.",
+    "s": 7.81,
+    "e": 8.11,
+    "timing": "transcribed"
+   },
+   {
+    "text": "The",
+    "s": 8.918,
+    "e": 8.992,
+    "timing": "estimated"
+   },
+   {
+    "text": "bill",
+    "s": 8.992,
+    "e": 9.192,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 9.192,
+    "e": 9.392,
+    "timing": "transcribed"
+   },
+   {
+    "text": "called",
+    "s": 9.392,
+    "e": 9.652,
+    "timing": "transcribed"
+   },
+   {
+    "text": "BAAJA,",
+    "s": 9.652,
+    "e": 10.672,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 11.22,
+    "e": 11.292,
+    "timing": "estimated"
+   },
+   {
+    "text": "it's",
+    "s": 11.292,
+    "e": 11.472,
+    "timing": "transcribed"
+   },
+   {
+    "text": "meant",
+    "s": 11.472,
+    "e": 11.592,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 11.592,
+    "e": 11.732,
+    "timing": "transcribed"
+   },
+   {
+    "text": "speed",
+    "s": 11.732,
+    "e": 11.992,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "up",
+    "s": 11.992,
+    "e": 12.192,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "federal",
+    "s": 12.192,
+    "e": 12.512,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "approvals",
+    "s": 12.512,
+    "e": 13.012,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "for",
+    "s": 13.012,
+    "e": 13.452,
+    "timing": "transcribed"
+   },
+   {
+    "text": "energy",
+    "s": 13.452,
+    "e": 13.792,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 13.792,
+    "e": 14.052,
+    "timing": "transcribed"
+   },
+   {
+    "text": "infrastructure",
+    "s": 14.052,
+    "e": 14.492,
+    "timing": "transcribed"
+   },
+   {
+    "text": "projects.",
+    "s": 14.492,
+    "e": 15.172,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "stat",
+  "start": 475,
+  "frames": 199,
+  "shots": [
+   {
+    "start": 475,
+    "frames": 37,
+    "queries": [
+     "capitol building exterior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/capitol-building-exterior/29188235.mp4",
+    "in": 0.9,
+    "speed": 1.0,
+    "luma": 131.3,
+    "query": "capitol building exterior",
+    "credit": {
+     "author": "In Old News LLC",
+     "url": "https://www.pexels.com/video/iconic-view-of-the-united-states-capitol-29188235/"
+    },
+    "fit": 10,
+    "why": "U.S. Capitol clearly visible",
+    "judged": "vision"
+   },
+   {
+    "start": 512,
+    "frames": 122,
+    "queries": [
+     "legislative chamber voting"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/legislative-chamber-voting/7103535.mp4",
+    "in": 2.9,
+    "speed": 1.0,
+    "luma": 112.6,
+    "query": "legislative chamber voting",
+    "credit": {
+     "author": "Edmond Dant\u00e8s",
+     "url": "https://www.pexels.com/video/people-casting-their-vote-7103535/"
+    },
+    "fit": 4,
+    "why": "People voting at polling tables",
+    "judged": "vision"
+   },
+   {
+    "start": 634,
+    "frames": 40,
+    "queries": [
+     "legislative chamber interior"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/legislative-chamber-interior/36199316.mp4",
+    "in": 10.15,
+    "speed": 1.0,
+    "luma": 67.9,
+    "query": "legislative chamber interior",
+    "credit": {
+     "author": "Florian Del\u00e9e",
+     "url": "https://www.pexels.com/video/elegant-historic-lecture-hall-interior-view-36199316/"
+    },
+    "fit": 9,
+    "why": "Curved seating inside an ornate legislative chamber",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Yesterday,",
+    "s": 15.924,
+    "e": 16.372,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 16.512,
+    "e": 16.592,
+    "timing": "transcribed"
+   },
+   {
+    "text": "House",
+    "s": 16.592,
+    "e": 16.792,
+    "timing": "transcribed"
+   },
+   {
+    "text": "voted",
+    "s": 16.792,
+    "e": 17.152,
+    "timing": "transcribed"
+   },
+   {
+    "text": "two",
+    "s": 17.152,
+    "e": 17.276,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 17.276,
+    "e": 17.563,
+    "timing": "estimated"
+   },
+   {
+    "text": "thirteen",
+    "s": 17.563,
+    "e": 17.892,
+    "timing": "estimated"
+   },
+   {
+    "text": "to",
+    "s": 17.892,
+    "e": 18.372,
+    "timing": "transcribed"
+   },
+   {
+    "text": "two",
+    "s": 18.372,
+    "e": 18.52,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 18.52,
+    "e": 18.865,
+    "timing": "estimated"
+   },
+   {
+    "text": "ten",
+    "s": 18.865,
+    "e": 19.012,
+    "timing": "estimated"
+   },
+   {
+    "text": "to",
+    "s": 19.608,
+    "e": 19.692,
+    "timing": "estimated"
+   },
+   {
+    "text": "move",
+    "s": 19.692,
+    "e": 19.832,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 19.832,
+    "e": 20.012,
+    "timing": "transcribed"
+   },
+   {
+    "text": "toward",
+    "s": 20.012,
+    "e": 20.212,
+    "timing": "transcribed"
+   },
+   {
+    "text": "debate,",
+    "s": 20.212,
+    "e": 20.592,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 21.234,
+    "e": 21.412,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "to",
+    "s": 21.412,
+    "e": 21.572,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "pass",
+    "s": 21.572,
+    "e": 21.772,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "it.",
+    "s": 21.772,
+    "e": 21.932,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "graphic",
+  "start": 674,
+  "frames": 160,
+  "shots": [
+   {
+    "start": 674,
+    "frames": 160,
+    "queries": null,
+    "punch": null,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "So",
+    "s": 22.567,
+    "e": 22.712,
+    "timing": "transcribed"
+   },
+   {
+    "text": "why",
+    "s": 22.712,
+    "e": 22.852,
+    "timing": "transcribed"
+   },
+   {
+    "text": "do",
+    "s": 22.852,
+    "e": 22.992,
+    "timing": "transcribed"
+   },
+   {
+    "text": "housing",
+    "s": 22.992,
+    "e": 23.332,
+    "timing": "transcribed"
+   },
+   {
+    "text": "advocates",
+    "s": 23.332,
+    "e": 23.712,
+    "timing": "transcribed"
+   },
+   {
+    "text": "want",
+    "s": 23.712,
+    "e": 24.012,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it,",
+    "s": 24.012,
+    "e": 24.192,
+    "timing": "transcribed"
+   },
+   {
+    "text": "while",
+    "s": 24.542,
+    "e": 24.652,
+    "timing": "estimated"
+   },
+   {
+    "text": "progressives",
+    "s": 24.652,
+    "e": 25.032,
+    "timing": "transcribed"
+   },
+   {
+    "text": "worry",
+    "s": 25.032,
+    "e": 25.372,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 25.372,
+    "e": 25.672,
+    "timing": "transcribed"
+   },
+   {
+    "text": "new",
+    "s": 25.672,
+    "e": 25.872,
+    "timing": "transcribed"
+   },
+   {
+    "text": "immigration",
+    "s": 25.872,
+    "e": 26.332,
+    "timing": "transcribed"
+   },
+   {
+    "text": "detention",
+    "s": 26.332,
+    "e": 26.672,
+    "timing": "transcribed"
+   },
+   {
+    "text": "centers?",
+    "s": 26.672,
+    "e": 27.112,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "graphic",
+  "start": 834,
+  "frames": 276,
+  "shots": [
+   {
+    "start": 834,
+    "frames": 276,
+    "queries": null,
+    "punch": 226,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Start",
+    "s": 27.899,
+    "e": 28.112,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 28.112,
+    "e": 28.252,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 28.252,
+    "e": 28.352,
+    "timing": "transcribed"
+   },
+   {
+    "text": "push",
+    "s": 28.352,
+    "e": 28.472,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 28.472,
+    "e": 28.692,
+    "timing": "transcribed"
+   },
+   {
+    "text": "speed.",
+    "s": 28.692,
+    "e": 28.972,
+    "timing": "transcribed"
+   },
+   {
+    "text": "The",
+    "s": 29.737,
+    "e": 29.812,
+    "timing": "estimated"
+   },
+   {
+    "text": "Congressional",
+    "s": 29.812,
+    "e": 30.112,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Research",
+    "s": 30.112,
+    "e": 30.572,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Service",
+    "s": 30.572,
+    "e": 31.012,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 31.012,
+    "e": 31.172,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 31.172,
+    "e": 31.352,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bill",
+    "s": 31.352,
+    "e": 31.552,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 31.552,
+    "e": 31.772,
+    "timing": "transcribed"
+   },
+   {
+    "text": "generally",
+    "s": 31.772,
+    "e": 32.111999999999995,
+    "timing": "transcribed"
+   },
+   {
+    "text": "give",
+    "s": 32.111999999999995,
+    "e": 32.392,
+    "timing": "transcribed"
+   },
+   {
+    "text": "agencies",
+    "s": 32.392,
+    "e": 32.852,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 32.852,
+    "e": 33.272,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year",
+    "s": 33.272,
+    "e": 33.572,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 33.572,
+    "e": 33.832,
+    "timing": "transcribed"
+   },
+   {
+    "text": "decide",
+    "s": 33.832,
+    "e": 34.152,
+    "timing": "transcribed"
+   },
+   {
+    "text": "certain",
+    "s": 34.152,
+    "e": 34.532,
+    "timing": "transcribed"
+   },
+   {
+    "text": "permit",
+    "s": 34.532,
+    "e": 34.712,
+    "timing": "estimated"
+   },
+   {
+    "text": "applications",
+    "s": 34.712,
+    "e": 35.372,
+    "timing": "transcribed"
+   },
+   {
+    "text": "once",
+    "s": 35.372,
+    "e": 35.712,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "they're",
+    "s": 35.712,
+    "e": 35.952,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "complete.",
+    "s": 35.952,
+    "e": 36.292,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "headline",
+  "start": 1110,
+  "frames": 138,
+  "shots": [
+   {
+    "start": 1110,
+    "frames": 89,
+    "queries": [
+     "housing construction site"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/housing-construction-site/31025083.mp4",
+    "in": 4.4,
+    "speed": 1.0,
+    "luma": 135.1,
+    "query": "housing construction site",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/residential-construction-workers-building-roof-31025083/"
+    },
+    "fit": 9,
+    "why": "Rows of homes under construction",
+    "judged": "vision"
+   },
+   {
+    "start": 1199,
+    "frames": 49,
+    "queries": [
+     "apartment building construction"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/apartment-building-construction/19630919.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 126.1,
+    "query": "apartment building construction",
+    "credit": {
+     "author": "binary Ego",
+     "url": "https://www.pexels.com/video/an-aerial-view-of-a-construction-site-with-a-lot-of-buildings-19630919/"
+    },
+    "fit": 9,
+    "why": "Large apartment building under construction",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "BPC",
+    "s": 37.102,
+    "e": 37.452,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Action",
+    "s": 37.452,
+    "e": 37.812,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 37.812,
+    "e": 38.112,
+    "timing": "transcribed"
+   },
+   {
+    "text": "urging",
+    "s": 38.112,
+    "e": 38.412,
+    "timing": "transcribed"
+   },
+   {
+    "text": "passage",
+    "s": 38.412,
+    "e": 38.852,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 38.852,
+    "e": 39.132,
+    "timing": "transcribed"
+   },
+   {
+    "text": "behalf",
+    "s": 39.132,
+    "e": 39.472,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 39.472,
+    "e": 39.712,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 39.712,
+    "e": 39.812,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pro-housing",
+    "s": 40.052,
+    "e": 40.452,
+    "timing": "transcribed"
+   },
+   {
+    "text": "coalition.",
+    "s": 40.452,
+    "e": 40.872,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "graphic",
+  "start": 1248,
+  "frames": 220,
+  "shots": [
+   {
+    "start": 1248,
+    "frames": 220,
+    "queries": null,
+    "punch": 174,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "That",
+    "s": 41.7,
+    "e": 41.832,
+    "timing": "transcribed"
+   },
+   {
+    "text": "coalition",
+    "s": 41.832,
+    "e": 42.212,
+    "timing": "transcribed"
+   },
+   {
+    "text": "estimates",
+    "s": 42.212,
+    "e": 42.832,
+    "timing": "transcribed"
+   },
+   {
+    "text": "faster",
+    "s": 42.832,
+    "e": 43.232,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reviews",
+    "s": 43.232,
+    "e": 43.632,
+    "timing": "transcribed"
+   },
+   {
+    "text": "under",
+    "s": 43.632,
+    "e": 43.932,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 43.932,
+    "e": 44.072,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Clean",
+    "s": 44.072,
+    "e": 44.272,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Water",
+    "s": 44.272,
+    "e": 44.492,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Act",
+    "s": 44.492,
+    "e": 44.872,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 45.329,
+    "e": 45.432,
+    "timing": "estimated"
+   },
+   {
+    "text": "save",
+    "s": 45.432,
+    "e": 45.652,
+    "timing": "transcribed"
+   },
+   {
+    "text": "roughly",
+    "s": 45.652,
+    "e": 45.972,
+    "timing": "transcribed"
+   },
+   {
+    "text": "four",
+    "s": 45.972,
+    "e": 46.264,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 46.264,
+    "e": 46.556,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-five",
+    "s": 46.556,
+    "e": 46.848,
+    "timing": "estimated"
+   },
+   {
+    "text": "thousand",
+    "s": 46.848,
+    "e": 47.14,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollars",
+    "s": 47.14,
+    "e": 47.432,
+    "timing": "estimated"
+   },
+   {
+    "text": "per",
+    "s": 47.432,
+    "e": 47.912,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "project.",
+    "s": 47.912,
+    "e": 48.332,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "stat",
+  "start": 1468,
+  "frames": 317,
+  "shots": [
+   {
+    "start": 1468,
+    "frames": 87,
+    "queries": [
+     "housing construction site"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/housing-construction-site/27831586.mp4",
+    "in": 11.15,
+    "speed": 1.0,
+    "luma": 131.6,
+    "query": "housing construction site",
+    "credit": {
+     "author": "David Pickup |  Advertising & Marketing  \ud83c\uddec\ud83c\udde7",
+     "url": "https://www.pexels.com/video/the-new-homes-are-being-built-on-a-site-27831586/"
+    },
+    "fit": 9,
+    "why": "New houses surrounded by active construction",
+    "judged": "vision"
+   },
+   {
+    "start": 1555,
+    "frames": 64,
+    "queries": [
+     "apartment building construction"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/apartment-building-construction/12719034.mp4",
+    "in": 8.4,
+    "speed": 1.0,
+    "luma": 121.2,
+    "query": "apartment building construction",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/drone-shot-of-houses-in-a-city-chattanooga-tennessee-usa-12719034/"
+    },
+    "fit": 8,
+    "why": "Aerial view of a completed housing development",
+    "judged": "vision"
+   },
+   {
+    "start": 1619,
+    "frames": 96,
+    "queries": [
+     "construction workers building"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/construction-workers-building/31025079.mp4",
+    "in": 5.4,
+    "speed": 1.0,
+    "luma": 135.7,
+    "query": "construction workers building",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/aerial-view-of-workers-building-a-wooden-house-frame-31025079/"
+    },
+    "fit": 8,
+    "why": "Workers framing a new house",
+    "judged": "vision"
+   },
+   {
+    "start": 1715,
+    "frames": 70,
+    "queries": [
+     "housing construction site"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/housing-construction-site/31025072.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 136.6,
+    "query": "housing construction site",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/skilled-workers-constructing-a-wooden-frame-house-31025072/"
+    },
+    "fit": 9,
+    "why": "Rows of houses under construction",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "It",
+    "s": 49.032,
+    "e": 49.132,
+    "timing": "transcribed"
+   },
+   {
+    "text": "separately",
+    "s": 49.132,
+    "e": 49.472,
+    "timing": "transcribed"
+   },
+   {
+    "text": "estimates",
+    "s": 49.472,
+    "e": 49.932,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 49.932,
+    "e": 50.152,
+    "timing": "transcribed"
+   },
+   {
+    "text": "least",
+    "s": 50.152,
+    "e": 50.332,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ten",
+    "s": 50.332,
+    "e": 50.456,
+    "timing": "estimated"
+   },
+   {
+    "text": "billion",
+    "s": 50.456,
+    "e": 50.744,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollars",
+    "s": 50.744,
+    "e": 51.032,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 51.032,
+    "e": 51.492,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year",
+    "s": 51.492,
+    "e": 51.712,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 51.712,
+    "e": 51.932,
+    "timing": "transcribed"
+   },
+   {
+    "text": "existing",
+    "s": 51.932,
+    "e": 52.372,
+    "timing": "transcribed"
+   },
+   {
+    "text": "federal",
+    "s": 52.372,
+    "e": 52.692,
+    "timing": "transcribed"
+   },
+   {
+    "text": "housing",
+    "s": 52.692,
+    "e": 53.112,
+    "timing": "transcribed"
+   },
+   {
+    "text": "funding",
+    "s": 53.112,
+    "e": 53.472,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 53.472,
+    "e": 53.712,
+    "timing": "transcribed"
+   },
+   {
+    "text": "be",
+    "s": 53.712,
+    "e": 54.052,
+    "timing": "transcribed"
+   },
+   {
+    "text": "delivered",
+    "s": 54.052,
+    "e": 54.212,
+    "timing": "transcribed"
+   },
+   {
+    "text": "faster.",
+    "s": 54.212,
+    "e": 54.632,
+    "timing": "transcribed"
+   },
+   {
+    "text": "That's",
+    "s": 55.41,
+    "e": 55.65,
+    "timing": "transcribed"
+   },
+   {
+    "text": "funding",
+    "s": 55.65,
+    "e": 55.91,
+    "timing": "transcribed"
+   },
+   {
+    "text": "moving",
+    "s": 55.91,
+    "e": 56.27,
+    "timing": "transcribed"
+   },
+   {
+    "text": "faster,",
+    "s": 56.27,
+    "e": 56.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 57.27,
+    "e": 57.45,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "another",
+    "s": 57.45,
+    "e": 57.75,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "ten",
+    "s": 57.75,
+    "e": 57.888,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "billion",
+    "s": 57.888,
+    "e": 58.21,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "in",
+    "s": 58.21,
+    "e": 58.47,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "savings.",
+    "s": 58.47,
+    "e": 58.77,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 8,
+  "kind": "graphic",
+  "start": 1785,
+  "frames": 341,
+  "shots": [
+   {
+    "start": 1785,
+    "frames": 341,
+    "queries": null,
+    "punch": 234,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "But",
+    "s": 59.595,
+    "e": 59.67,
+    "timing": "transcribed"
+   },
+   {
+    "text": "environmental",
+    "s": 59.67,
+    "e": 60.15,
+    "timing": "transcribed"
+   },
+   {
+    "text": "review",
+    "s": 60.15,
+    "e": 60.59,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matters",
+    "s": 60.59,
+    "e": 60.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 60.93,
+    "e": 61.21,
+    "timing": "transcribed"
+   },
+   {
+    "text": "detention",
+    "s": 61.21,
+    "e": 61.53,
+    "timing": "transcribed"
+   },
+   {
+    "text": "centers,",
+    "s": 61.53,
+    "e": 61.91,
+    "timing": "transcribed"
+   },
+   {
+    "text": "too.",
+    "s": 61.91,
+    "e": 62.27,
+    "timing": "transcribed"
+   },
+   {
+    "text": "In",
+    "s": 63.004,
+    "e": 63.11,
+    "timing": "estimated"
+   },
+   {
+    "text": "Surprise,",
+    "s": 63.11,
+    "e": 63.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Arizona,",
+    "s": 63.61,
+    "e": 63.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 64.49,
+    "e": 64.57,
+    "timing": "transcribed"
+   },
+   {
+    "text": "state's",
+    "s": 64.57,
+    "e": 64.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "attorney",
+    "s": 64.93,
+    "e": 65.13,
+    "timing": "transcribed"
+   },
+   {
+    "text": "general",
+    "s": 65.13,
+    "e": 65.53,
+    "timing": "transcribed"
+   },
+   {
+    "text": "used",
+    "s": 65.53,
+    "e": 65.83,
+    "timing": "transcribed"
+   },
+   {
+    "text": "federal",
+    "s": 65.83,
+    "e": 66.15,
+    "timing": "transcribed"
+   },
+   {
+    "text": "environmental",
+    "s": 66.15,
+    "e": 66.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "law",
+    "s": 66.63,
+    "e": 67.07,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 67.07,
+    "e": 67.33,
+    "timing": "transcribed"
+   },
+   {
+    "text": "force",
+    "s": 67.33,
+    "e": 67.55,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "an",
+    "s": 67.55,
+    "e": 67.73,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "assessment",
+    "s": 67.73,
+    "e": 68.05,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "of",
+    "s": 68.05,
+    "e": 68.29,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 68.29,
+    "e": 68.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "planned",
+    "s": 68.45,
+    "e": 68.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "immigration",
+    "s": 68.73,
+    "e": 69.21,
+    "timing": "transcribed"
+   },
+   {
+    "text": "detention",
+    "s": 69.21,
+    "e": 69.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "facility.",
+    "s": 69.63,
+    "e": 70.19,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 9,
+  "kind": "text",
+  "start": 2126,
+  "frames": 140,
+  "shots": [
+   {
+    "start": 2126,
+    "frames": 61,
+    "queries": [
+     "environmental assessment documents"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/environmental-assessment-documents/7651893.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 135.5,
+    "query": "environmental assessment documents",
+    "credit": {
+     "author": "Kindel Media",
+     "url": "https://www.pexels.com/video/hands-of-a-man-writing-7651893/"
+    },
+    "fit": 7,
+    "why": "Person reviewing and marking paperwork",
+    "judged": "vision"
+   },
+   {
+    "start": 2187,
+    "frames": 79,
+    "queries": [
+     "security fence perimeter"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/security-fence-perimeter/6581409.mp4",
+    "in": 11.9,
+    "speed": 1.0,
+    "luma": 85.2,
+    "query": "security fence perimeter",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/person-walking-on-street-6581409/"
+    },
+    "fit": 8,
+    "why": "Person walking beside tall razor-wire fence",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "That",
+    "s": 70.95,
+    "e": 71.082,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shows",
+    "s": 71.082,
+    "e": 71.302,
+    "timing": "transcribed"
+   },
+   {
+    "text": "why",
+    "s": 71.302,
+    "e": 71.622,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 71.622,
+    "e": 71.762,
+    "timing": "transcribed"
+   },
+   {
+    "text": "review",
+    "s": 71.762,
+    "e": 72.042,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matters,",
+    "s": 72.042,
+    "e": 72.462,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 72.984,
+    "e": 73.162,
+    "timing": "estimated"
+   },
+   {
+    "text": "what",
+    "s": 73.162,
+    "e": 73.382,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 73.382,
+    "e": 73.602,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bill",
+    "s": 73.602,
+    "e": 73.762,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 73.762,
+    "e": 73.942,
+    "timing": "transcribed"
+   },
+   {
+    "text": "do",
+    "s": 73.942,
+    "e": 74.102,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 74.102,
+    "e": 74.222,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 74.222,
+    "e": 74.362,
+    "timing": "transcribed"
+   },
+   {
+    "text": "facility.",
+    "s": 74.362,
+    "e": 74.762,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 10,
+  "kind": "graphic",
+  "start": 2266,
+  "frames": 250,
+  "shots": [
+   {
+    "start": 2266,
+    "frames": 250,
+    "queries": null,
+    "punch": 195,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Under",
+    "s": 75.617,
+    "e": 75.845,
+    "timing": "transcribed"
+   },
+   {
+    "text": "BAAJA,",
+    "s": 75.845,
+    "e": 76.605,
+    "timing": "transcribed"
+   },
+   {
+    "text": "if",
+    "s": 76.845,
+    "e": 76.985,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 76.985,
+    "e": 77.145,
+    "timing": "transcribed"
+   },
+   {
+    "text": "challenged",
+    "s": 77.145,
+    "e": 77.465,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 77.465,
+    "e": 77.665,
+    "timing": "transcribed"
+   },
+   {
+    "text": "covered",
+    "s": 77.665,
+    "e": 77.925,
+    "timing": "transcribed"
+   },
+   {
+    "text": "project",
+    "s": 77.925,
+    "e": 78.325,
+    "timing": "transcribed"
+   },
+   {
+    "text": "under",
+    "s": 78.325,
+    "e": 78.645,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 78.645,
+    "e": 78.845,
+    "timing": "transcribed"
+   },
+   {
+    "text": "law,",
+    "s": 78.845,
+    "e": 79.125,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you'd",
+    "s": 79.654,
+    "e": 79.825,
+    "timing": "estimated"
+   },
+   {
+    "text": "generally",
+    "s": 79.825,
+    "e": 80.105,
+    "timing": "transcribed"
+   },
+   {
+    "text": "have",
+    "s": 80.105,
+    "e": 80.425,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 80.425,
+    "e": 80.577,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 80.577,
+    "e": 80.932,
+    "timing": "estimated"
+   },
+   {
+    "text": "fifty",
+    "s": 80.932,
+    "e": 81.185,
+    "timing": "estimated"
+   },
+   {
+    "text": "days,",
+    "s": 81.185,
+    "e": 81.665,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 82.065,
+    "e": 82.245,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "five",
+    "s": 82.245,
+    "e": 82.545,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "months,",
+    "s": 82.545,
+    "e": 82.785,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "to",
+    "s": 82.945,
+    "e": 82.985,
+    "timing": "transcribed"
+   },
+   {
+    "text": "file.",
+    "s": 82.985,
+    "e": 83.225,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 11,
+  "kind": "stat",
+  "start": 2516,
+  "frames": 324,
+  "shots": [
+   {
+    "start": 2516,
+    "frames": 128,
+    "queries": [
+     "research documents desk"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/research-documents-desk/3831743.mp4",
+    "in": 2.15,
+    "speed": 1.0,
+    "luma": 119.1,
+    "query": "research documents desk",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/using-a-magnifying-glass-to-visually-enlarge-objects-3831743/"
+    },
+    "fit": 6,
+    "why": "Magnifying glass over research papers",
+    "judged": "vision"
+   },
+   {
+    "start": 2644,
+    "frames": 41,
+    "queries": [
+     "wind turbines landscape"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/wind-turbines-landscape/19197249.mp4",
+    "in": 6.4,
+    "speed": 1.0,
+    "luma": 126.0,
+    "query": "wind turbines landscape",
+    "credit": {
+     "author": "Ahmet Kurt",
+     "url": "https://www.pexels.com/video/wind-turbines-are-seen-on-a-hillside-19197249/"
+    },
+    "fit": 7,
+    "why": "Wind turbines on open terrain",
+    "judged": "vision"
+   },
+   {
+    "start": 2685,
+    "frames": 63,
+    "queries": [
+     "legal documents desk"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/legal-documents-desk/8814718.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 144.9,
+    "query": "legal documents desk",
+    "credit": {
+     "author": "Kampus Production",
+     "url": "https://www.pexels.com/video/woman-signing-the-contract-8814718/"
+    },
+    "fit": 6,
+    "why": "Hands completing paperwork at a desk",
+    "judged": "vision"
+   },
+   {
+    "start": 2748,
+    "frames": 92,
+    "queries": [
+     "security fence perimeter"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/security-fence-perimeter/32067544.mp4",
+    "in": 3.15,
+    "speed": 1.0,
+    "luma": 133.5,
+    "query": "security fence perimeter",
+    "credit": {
+     "author": "Dominik Z\u00edtka",
+     "url": "https://www.pexels.com/video/barbed-wire-fence-with-trees-in-background-32067544/"
+    },
+    "fit": 7,
+    "why": "Razor wire tops a security fence",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "One",
+    "s": 83.975,
+    "e": 84.145,
+    "timing": "transcribed"
+   },
+   {
+    "text": "study",
+    "s": 84.145,
+    "e": 84.405,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cited",
+    "s": 84.405,
+    "e": 84.705,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 84.705,
+    "e": 84.945,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Citizens'",
+    "s": 84.945,
+    "e": 85.505,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Climate",
+    "s": 85.505,
+    "e": 85.645,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Lobby",
+    "s": 85.645,
+    "e": 85.985,
+    "timing": "transcribed"
+   },
+   {
+    "text": "found",
+    "s": 86.34,
+    "e": 86.465,
+    "timing": "estimated"
+   },
+   {
+    "text": "nearly",
+    "s": 86.465,
+    "e": 86.745,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ninety",
+    "s": 86.745,
+    "e": 87.105,
+    "timing": "transcribed"
+   },
+   {
+    "text": "percent",
+    "s": 87.105,
+    "e": 87.485,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 87.485,
+    "e": 87.665,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty-seven",
+    "s": 87.665,
+    "e": 88.245,
+    "timing": "transcribed"
+   },
+   {
+    "text": "clean",
+    "s": 88.245,
+    "e": 88.525,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "energy",
+    "s": 88.525,
+    "e": 88.925,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "lawsuits",
+    "s": 88.925,
+    "e": 89.305,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "were",
+    "s": 89.305,
+    "e": 89.585,
+    "timing": "transcribed"
+   },
+   {
+    "text": "filed",
+    "s": 89.585,
+    "e": 89.865,
+    "timing": "transcribed"
+   },
+   {
+    "text": "within",
+    "s": 89.865,
+    "e": 90.145,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 90.145,
+    "e": 90.385,
+    "timing": "transcribed"
+   },
+   {
+    "text": "five",
+    "s": 90.385,
+    "e": 90.625,
+    "timing": "transcribed"
+   },
+   {
+    "text": "months.",
+    "s": 90.625,
+    "e": 90.925,
+    "timing": "transcribed"
+   },
+   {
+    "text": "But",
+    "s": 91.702,
+    "e": 91.765,
+    "timing": "estimated"
+   },
+   {
+    "text": "that",
+    "s": 91.765,
+    "e": 91.925,
+    "timing": "transcribed"
+   },
+   {
+    "text": "doesn't",
+    "s": 91.925,
+    "e": 92.185,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tell",
+    "s": 92.185,
+    "e": 92.385,
+    "timing": "transcribed"
+   },
+   {
+    "text": "us",
+    "s": 92.385,
+    "e": 92.585,
+    "timing": "transcribed"
+   },
+   {
+    "text": "how",
+    "s": 92.585,
+    "e": 92.745,
+    "timing": "transcribed"
+   },
+   {
+    "text": "detention",
+    "s": 92.745,
+    "e": 93.065,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cases",
+    "s": 93.065,
+    "e": 93.505,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 93.505,
+    "e": 93.725,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fare.",
+    "s": 93.725,
+    "e": 94.005,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 12,
+  "kind": "graphic",
+  "start": 2840,
+  "frames": 229,
+  "shots": [
+   {
+    "start": 2840,
+    "frames": 229,
+    "queries": null,
+    "punch": 185,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "And",
+    "s": 94.762,
+    "e": 94.865,
+    "timing": "transcribed"
+   },
+   {
+    "text": "here's",
+    "s": 94.865,
+    "e": 95.165,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 95.165,
+    "e": 95.265,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 95.265,
+    "e": 95.405,
+    "timing": "transcribed"
+   },
+   {
+    "text": "happen",
+    "s": 95.405,
+    "e": 95.725,
+    "timing": "transcribed"
+   },
+   {
+    "text": "even",
+    "s": 95.725,
+    "e": 96.085,
+    "timing": "transcribed"
+   },
+   {
+    "text": "if",
+    "s": 96.085,
+    "e": 96.265,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 96.265,
+    "e": 96.405,
+    "timing": "transcribed"
+   },
+   {
+    "text": "win.",
+    "s": 96.405,
+    "e": 96.625,
+    "timing": "transcribed"
+   },
+   {
+    "text": "The",
+    "s": 97.219,
+    "e": 97.325,
+    "timing": "estimated"
+   },
+   {
+    "text": "court",
+    "s": 97.325,
+    "e": 97.465,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 97.465,
+    "e": 97.685,
+    "timing": "transcribed"
+   },
+   {
+    "text": "send",
+    "s": 97.685,
+    "e": 97.845,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 97.845,
+    "e": 97.985,
+    "timing": "transcribed"
+   },
+   {
+    "text": "approval",
+    "s": 97.985,
+    "e": 98.285,
+    "timing": "transcribed"
+   },
+   {
+    "text": "back",
+    "s": 98.285,
+    "e": 98.585,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 98.585,
+    "e": 98.785,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 98.785,
+    "e": 98.885,
+    "timing": "transcribed"
+   },
+   {
+    "text": "agency",
+    "s": 98.885,
+    "e": 99.225,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 99.225,
+    "e": 99.565,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fix",
+    "s": 99.565,
+    "e": 99.765,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 99.765,
+    "e": 99.945,
+    "timing": "transcribed"
+   },
+   {
+    "text": "violation,",
+    "s": 99.945,
+    "e": 100.405,
+    "timing": "transcribed"
+   },
+   {
+    "text": "without",
+    "s": 100.865,
+    "e": 101.105,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "canceling",
+    "s": 101.105,
+    "e": 101.585,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "it.",
+    "s": 101.585,
+    "e": 101.885,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 13,
+  "kind": "graphic",
+  "start": 3069,
+  "frames": 152,
+  "shots": [
+   {
+    "start": 3069,
+    "frames": 152,
+    "queries": null,
+    "punch": 2,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Work",
+    "s": 102.409,
+    "e": 102.546,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "could",
+    "s": 102.546,
+    "e": 102.746,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "continue",
+    "s": 102.746,
+    "e": 103.166,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "while",
+    "s": 103.166,
+    "e": 103.366,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 103.366,
+    "e": 103.506,
+    "timing": "transcribed"
+   },
+   {
+    "text": "agency",
+    "s": 103.506,
+    "e": 103.826,
+    "timing": "transcribed"
+   },
+   {
+    "text": "makes",
+    "s": 103.826,
+    "e": 104.086,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 104.086,
+    "e": 104.286,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fix,",
+    "s": 104.286,
+    "e": 104.526,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 105.121,
+    "e": 105.206,
+    "timing": "estimated"
+   },
+   {
+    "text": "up",
+    "s": 105.206,
+    "e": 105.306,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 105.306,
+    "e": 105.486,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 105.486,
+    "e": 105.595,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 105.595,
+    "e": 105.849,
+    "timing": "estimated"
+   },
+   {
+    "text": "eighty",
+    "s": 105.849,
+    "e": 106.066,
+    "timing": "estimated"
+   },
+   {
+    "text": "days",
+    "s": 106.066,
+    "e": 106.366,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 106.366,
+    "e": 106.566,
+    "timing": "transcribed"
+   },
+   {
+    "text": "do",
+    "s": 106.566,
+    "e": 106.706,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it.",
+    "s": 106.706,
+    "e": 106.808,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 14,
+  "kind": "text",
+  "start": 3221,
+  "frames": 195,
+  "shots": [
+   {
+    "start": 3221,
+    "frames": 64,
+    "queries": [
+     "courthouse exterior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/courthouse-exterior/29188239.mp4",
+    "in": 8.9,
+    "speed": 1.0,
+    "luma": 130.0,
+    "query": "courthouse exterior",
+    "credit": {
+     "author": "In Old News LLC",
+     "url": "https://www.pexels.com/video/supreme-court-building-in-washington-dc-29188239/"
+    },
+    "fit": 8,
+    "why": "Classical courthouse exterior with columns",
+    "judged": "vision"
+   },
+   {
+    "start": 3285,
+    "frames": 39,
+    "queries": [
+     "legal documents desk"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/legal-documents-desk/8061370.mp4",
+    "in": 5.65,
+    "speed": 1.0,
+    "luma": 90.5,
+    "query": "legal documents desk",
+    "credit": {
+     "author": "Pavel Danilyuk",
+     "url": "https://www.pexels.com/video/man-signing-the-paper-8061370/"
+    },
+    "fit": 7,
+    "why": "Person signs papers at desk",
+    "judged": "vision"
+   },
+   {
+    "start": 3324,
+    "frames": 92,
+    "queries": [
+     "security fence perimeter"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/security-fence-perimeter/3921221.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 116.8,
+    "query": "security fence perimeter",
+    "credit": {
+     "author": "WeStarMoney  Rec",
+     "url": "https://www.pexels.com/video/a-vacant-lot-between-buildings-3921221/"
+    },
+    "fit": 8,
+    "why": "Fenced industrial site under construction",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "That's",
+    "s": 107.455,
+    "e": 107.646,
+    "timing": "transcribed"
+   },
+   {
+    "text": "why",
+    "s": 107.646,
+    "e": 107.786,
+    "timing": "transcribed"
+   },
+   {
+    "text": "progressives",
+    "s": 107.786,
+    "e": 108.166,
+    "timing": "transcribed"
+   },
+   {
+    "text": "warn",
+    "s": 108.166,
+    "e": 108.546,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 108.546,
+    "e": 108.766,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lawsuits",
+    "s": 108.766,
+    "e": 109.126,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 109.126,
+    "e": 109.446,
+    "timing": "transcribed"
+   },
+   {
+    "text": "be",
+    "s": 109.446,
+    "e": 109.606,
+    "timing": "transcribed"
+   },
+   {
+    "text": "less",
+    "s": 109.606,
+    "e": 109.786,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "effective",
+    "s": 109.786,
+    "e": 110.246,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "at",
+    "s": 110.246,
+    "e": 110.546,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "stopping",
+    "s": 110.546,
+    "e": 110.906,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "future",
+    "s": 110.906,
+    "e": 111.326,
+    "timing": "transcribed"
+   },
+   {
+    "text": "detention",
+    "s": 111.326,
+    "e": 111.706,
+    "timing": "transcribed"
+   },
+   {
+    "text": "centers",
+    "s": 111.706,
+    "e": 112.106,
+    "timing": "transcribed"
+   },
+   {
+    "text": "covered",
+    "s": 112.106,
+    "e": 112.466,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 112.466,
+    "e": 112.686,
+    "timing": "transcribed"
+   },
+   {
+    "text": "these",
+    "s": 112.686,
+    "e": 112.866,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rules.",
+    "s": 112.866,
+    "e": 113.146,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 15,
+  "kind": "graphic",
+  "start": 3416,
+  "frames": 307,
+  "shots": [
+   {
+    "start": 3416,
+    "frames": 307,
+    "queries": null,
+    "punch": 64,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 113.976,
+    "e": 114.066,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Senate",
+    "s": 114.066,
+    "e": 114.206,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 114.206,
+    "e": 114.446,
+    "timing": "transcribed"
+   },
+   {
+    "text": "already",
+    "s": 114.446,
+    "e": 114.726,
+    "timing": "transcribed"
+   },
+   {
+    "text": "passed",
+    "s": 114.726,
+    "e": 115.026,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 115.026,
+    "e": 115.226,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bill,",
+    "s": 115.226,
+    "e": 115.386,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 115.95,
+    "e": 116.026,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 116.026,
+    "e": 116.126,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "House",
+    "s": 116.126,
+    "e": 116.306,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "still",
+    "s": 116.306,
+    "e": 116.606,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "needs",
+    "s": 116.606,
+    "e": 116.806,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "to",
+    "s": 116.806,
+    "e": 117.006,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "vote",
+    "s": 117.006,
+    "e": 117.106,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "on",
+    "s": 117.106,
+    "e": 117.306,
+    "timing": "transcribed"
+   },
+   {
+    "text": "passage.",
+    "s": 117.306,
+    "e": 117.646,
+    "timing": "transcribed"
+   },
+   {
+    "text": "If",
+    "s": 118.393,
+    "e": 118.486,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 118.486,
+    "e": 118.586,
+    "timing": "transcribed"
+   },
+   {
+    "text": "House",
+    "s": 118.586,
+    "e": 118.786,
+    "timing": "transcribed"
+   },
+   {
+    "text": "changes",
+    "s": 118.786,
+    "e": 119.166,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it,",
+    "s": 119.166,
+    "e": 119.406,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 119.833,
+    "e": 119.926,
+    "timing": "estimated"
+   },
+   {
+    "text": "Senate",
+    "s": 119.926,
+    "e": 120.106,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 120.106,
+    "e": 120.286,
+    "timing": "transcribed"
+   },
+   {
+    "text": "need",
+    "s": 120.286,
+    "e": 120.466,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 120.466,
+    "e": 120.606,
+    "timing": "transcribed"
+   },
+   {
+    "text": "approve",
+    "s": 120.606,
+    "e": 120.946,
+    "timing": "transcribed"
+   },
+   {
+    "text": "those",
+    "s": 120.946,
+    "e": 121.166,
+    "timing": "transcribed"
+   },
+   {
+    "text": "changes",
+    "s": 121.166,
+    "e": 121.566,
+    "timing": "transcribed"
+   },
+   {
+    "text": "before",
+    "s": 121.566,
+    "e": 121.966,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 121.966,
+    "e": 122.146,
+    "timing": "transcribed"
+   },
+   {
+    "text": "session",
+    "s": 122.146,
+    "e": 122.366,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ends",
+    "s": 122.366,
+    "e": 122.766,
+    "timing": "transcribed"
+   },
+   {
+    "text": "January",
+    "s": 122.766,
+    "e": 123.066,
+    "timing": "transcribed"
+   },
+   {
+    "text": "third.",
+    "s": 123.066,
+    "e": 123.466,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 16,
+  "kind": "headline",
+  "start": 3723,
+  "frames": 88,
+  "shots": [
+   {
+    "start": 3723,
+    "frames": 88,
+    "queries": [
+     "capitol building exterior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/capitol-building-exterior/29549360.mp4",
+    "in": 10.15,
+    "speed": 1.0,
+    "luma": 149.6,
+    "query": "capitol building exterior",
+    "credit": {
+     "author": "Nika Navi",
+     "url": "https://www.pexels.com/video/stunning-view-of-the-us-capitol-building-29549360/"
+    },
+    "fit": 9,
+    "why": "Close view of U.S. Capitol",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "No",
+    "s": 124.216,
+    "e": 124.406,
+    "timing": "transcribed"
+   },
+   {
+    "text": "final",
+    "s": 124.406,
+    "e": 124.746,
+    "timing": "transcribed"
+   },
+   {
+    "text": "House",
+    "s": 124.746,
+    "e": 125.006,
+    "timing": "transcribed"
+   },
+   {
+    "text": "vote",
+    "s": 125.006,
+    "e": 125.226,
+    "timing": "transcribed"
+   },
+   {
+    "text": "date",
+    "s": 125.226,
+    "e": 125.406,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 125.406,
+    "e": 125.566,
+    "timing": "transcribed"
+   },
+   {
+    "text": "been",
+    "s": 125.566,
+    "e": 125.726,
+    "timing": "transcribed"
+   },
+   {
+    "text": "established.",
+    "s": 125.726,
+    "e": 126.246,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 17,
+  "kind": "end",
+  "start": 3811,
+  "frames": 308,
+  "shots": [
+   {
+    "start": 3811,
+    "frames": 69,
+    "queries": [
+     "apartment construction site"
+    ],
+    "punch": 64,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/apartment-construction-site/14059234.mp4",
+    "in": 15.9,
+    "speed": 1.0,
+    "luma": 112.4,
+    "query": "apartment construction site",
+    "credit": {
+     "author": "utopia 36",
+     "url": "https://www.pexels.com/video/drone-video-of-a-building-under-construction-14059234/"
+    },
+    "fit": 9,
+    "why": "Unfinished concrete apartment towers",
+    "judged": "vision"
+   },
+   {
+    "start": 3880,
+    "frames": 66,
+    "queries": [
+     "courthouse exterior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/courthouse-exterior/7065897.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 146.9,
+    "query": "courthouse exterior",
+    "credit": {
+     "author": "Laura Tancredi",
+     "url": "https://www.pexels.com/video/video-of-a-building-7065897/"
+    },
+    "fit": 8,
+    "why": "Close view of imposing courthouse-like facade",
+    "judged": "vision"
+   },
+   {
+    "start": 3946,
+    "frames": 173,
+    "queries": [
+     "construction workers building"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/construction-cranes-building/20568183.mp4",
+    "speed": 1.0,
+    "query": "construction cranes building",
+    "credit": {
+     "author": "David Pickup |  Advertising & Marketing  \ud83c\uddec\ud83c\udde7",
+     "url": "https://www.pexels.com/video/construction-site-20568183/"
+    },
+    "luma": 147.8,
+    "fit": 9,
+    "why": "Active construction site with several cranes",
+    "judged": "vision",
+    "in": 6.95,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 127.146,
+    "e": 127.226,
+    "timing": "transcribed"
+   },
+   {
+    "text": "trade-off",
+    "s": 127.426,
+    "e": 127.586,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 127.586,
+    "e": 127.786,
+    "timing": "transcribed"
+   },
+   {
+    "text": "faster",
+    "s": 127.786,
+    "e": 128.126,
+    "timing": "transcribed"
+   },
+   {
+    "text": "approvals",
+    "s": 128.126,
+    "e": 128.646,
+    "timing": "transcribed"
+   },
+   {
+    "text": "versus",
+    "s": 128.646,
+    "e": 129.206,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 129.206,
+    "e": 129.446,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "court",
+    "s": 129.446,
+    "e": 129.606,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "win",
+    "s": 129.606,
+    "e": 129.846,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "that",
+    "s": 129.846,
+    "e": 130.026,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "may",
+    "s": 130.026,
+    "e": 130.206,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "not",
+    "s": 130.206,
+    "e": 130.406,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "stop",
+    "s": 130.406,
+    "e": 130.646,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "work.",
+    "s": 130.646,
+    "e": 130.946,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Should",
+    "s": 131.633,
+    "e": 131.766,
+    "timing": "estimated"
+   },
+   {
+    "text": "work",
+    "s": 131.766,
+    "e": 132.006,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pause",
+    "s": 132.006,
+    "e": 132.326,
+    "timing": "transcribed"
+   },
+   {
+    "text": "while",
+    "s": 132.326,
+    "e": 132.586,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 132.586,
+    "e": 132.706,
+    "timing": "transcribed"
+   },
+   {
+    "text": "agency",
+    "s": 132.706,
+    "e": 133.046,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fixes",
+    "s": 133.046,
+    "e": 133.406,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 133.406,
+    "e": 133.606,
+    "timing": "transcribed"
+   },
+   {
+    "text": "unlawful",
+    "s": 133.606,
+    "e": 133.986,
+    "timing": "transcribed"
+   },
+   {
+    "text": "environmental",
+    "s": 133.986,
+    "e": 134.486,
+    "timing": "transcribed"
+   },
+   {
+    "text": "review?",
+    "s": 134.486,
+    "e": 134.986,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]
