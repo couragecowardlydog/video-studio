@@ -3,6 +3,8 @@
 from typing import Dict, List, Any
 from dataclasses import dataclass
 
+from ..timeline import beat_seconds
+
 
 @dataclass
 class ShotComposition:
@@ -89,6 +91,7 @@ class VisualLayer:
                 "shot_type": shot_type,
                 "motion": self._choose_motion(shot_type),
                 "color_grade": self._choose_color_grade(act_name),
+                "duration_s": beat_seconds(beat),
                 "primary_query": beat.get("queries", [""])[0] if beat.get("queries") else "",
                 "secondary_visuals": self._secondary_visuals(beat),
                 "composition_hierarchy": {
@@ -122,17 +125,24 @@ class VisualLayer:
         if beat_kind == "hook":
             return "establishing"
         elif beat_kind in ("title", "text"):
-            return "establishing" if act_name == "setup" else "cutaway"
+            if act_name == "context":
+                return "establishing"
+            if act_name in ("rehook", "turn"):
+                return "insert"
+            if act_name == "payoff":
+                return "establishing"
+            return "cutaway"
         elif beat_kind == "stat":
             # Stats get motion graphics or inserts
-            return "motion_graphic" if act_name in ("conflict", "peak") else "insert"
+            return "motion_graphic" if act_name in ("evidence", "turn", "payoff") else "insert"
         elif beat_kind == "headline":
-            return "montage" if act_name == "conflict" else "cutaway"
+            return "montage" if act_name == "evidence" else "cutaway"
+        elif beat_kind in ("chart", "graphic"):
+            return "motion_graphic"
         elif beat_kind == "end":
-            return "insert"  # Focus on message
+            return "establishing"
         else:
-            # Default based on act energy
-            if act_name in ("conflict", "peak"):
+            if act_name in ("evidence", "turn"):
                 return "montage" if beat_idx % 2 == 0 else "insert"
             else:
                 return "cutaway"
@@ -153,18 +163,19 @@ class VisualLayer:
         Choose color grading based on emotional tone.
         
         Strategy:
-        - Hook/Peak: high contrast, slight saturation boost
-        - Conflict: neutral or slight desaturation (grit)
-        - Resolution: warm, saturated (hopeful)
-        - Setup: neutral
+        - Hook/turn: high contrast
+        - Evidence: neutral or slight desaturation
+        - Payoff: warm, slightly saturated
+        - Context: neutral
         """
         grades = {
             "hook": {"saturation": 10, "brightness": 0, "contrast": 1.15},
-            "setup": {"saturation": 0, "brightness": 0, "contrast": 1.0},
-            "conflict": {"saturation": -10, "brightness": 0, "contrast": 1.1},
-            "peak": {"saturation": 15, "brightness": 5, "contrast": 1.2},
-            "resolution": {"saturation": 10, "brightness": 5, "contrast": 1.05},
-            "cta": {"saturation": 0, "brightness": 0, "contrast": 1.0}
+            "context": {"saturation": 0, "brightness": 0, "contrast": 1.0},
+            "evidence": {"saturation": -10, "brightness": 0, "contrast": 1.1},
+            "rehook": {"saturation": 5, "brightness": 0, "contrast": 1.1},
+            "turn": {"saturation": 15, "brightness": 2, "contrast": 1.2},
+            "payoff": {"saturation": 10, "brightness": 5, "contrast": 1.05},
+            "ending": {"saturation": 0, "brightness": 0, "contrast": 1.0}
         }
         return grades.get(act_name, {"saturation": 0, "brightness": 0, "contrast": 1.0})
     
@@ -220,15 +231,12 @@ class VisualLayer:
         for idx, comp in enumerate(compositions):
             act = beat_to_act.get(idx, "conflict")
             
-            # Determine shot duration based on shot type and act
+            duration = comp.get("duration_s", 1.5)
             if comp["shot_type"] == "montage":
-                duration = 2.5  # Quick cuts
                 sub_cuts = 6
             elif comp["shot_type"] == "establishing":
-                duration = 2.5
                 sub_cuts = 1
             else:
-                duration = 1.5
                 sub_cuts = 1
             
             rhythm.append({
@@ -240,11 +248,12 @@ class VisualLayer:
                 "sub_cuts": sub_cuts,
                 "emotional_intensity": {
                     "hook": 0.9,
-                    "setup": 0.5,
-                    "conflict": 0.8,
-                    "peak": 1.0,
-                    "resolution": 0.6,
-                    "cta": 0.3
+                    "context": 0.5,
+                    "evidence": 0.8,
+                    "rehook": 0.75,
+                    "turn": 1.0,
+                    "payoff": 0.6,
+                    "ending": 0.3
                 }.get(act, 0.5)
             })
             

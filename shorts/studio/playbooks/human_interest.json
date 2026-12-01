@@ -33,14 +33,51 @@
     ],
     "avoid": [
       "pity framing",
-      "sentimental clich\u00e9s",
+      "sentimental clichés",
       "identifying minors"
     ],
     "duration_s": [
       45,
       120
     ],
-    "wpm": 140
+    "wpm": 140,
+    "questions": [
+      {
+        "id": "who",
+        "ask": "Who is this person or group?",
+        "required": true
+      },
+      {
+        "id": "where",
+        "ask": "Where are they, and what is their world like?",
+        "required": true
+      },
+      {
+        "id": "what",
+        "ask": "What did they do or face?",
+        "required": true
+      },
+      {
+        "id": "why",
+        "ask": "Why did they do it, or why did it happen to them?",
+        "required": true
+      },
+      {
+        "id": "obstacle",
+        "ask": "What stood in their way?",
+        "required": false
+      },
+      {
+        "id": "change",
+        "ask": "What changed - for them and for others?",
+        "required": true
+      },
+      {
+        "id": "you",
+        "ask": "Why does it matter beyond them?",
+        "required": true
+      }
+    ]
   },
   "edit": {
     "rhythm": "gentle",

@@ -13,13 +13,13 @@ import json
 import os
 import random
 
-from . import length, plugins
+from . import length, plugins, questions
 
-KINDS = ["hook", "title", "text", "stat", "chart", "headline", "end"]
+KINDS = ["hook", "title", "text", "stat", "chart", "graphic", "headline", "end"]
 SFX_ROLES = ["whoosh", "hit", "riser", "drop"]
 MUTABLE = {
     "story.framework", "story.structure", "story.hook_patterns", "story.tone", "story.values", "story.rules",
-    "story.avoid", "story.duration_s", "story.wpm",
+    "story.avoid", "story.duration_s", "story.wpm", "story.questions",
     "edit.rhythm", "edit.avg_shot_s", "edit.max_shots_per_beat", "edit.preferred_kinds", "edit.montage_beats",
     "edit.captions", "edit.graphics",
     "sound.voice_persona", "sound.voice_direction", "sound.music_query", "sound.music_gain_db",
@@ -72,7 +72,12 @@ def load(archetype, version=None):
         path = os.path.join(_seeds_dir(), f"{archetype}.json")
     if not os.path.exists(path):
         raise PlaybookError(f"Unknown archetype '{archetype}'; available: {archetypes()}")
-    return length.migrate(plugins.read_json(path))
+    pb = length.migrate(plugins.read_json(path))
+    if "questions" not in pb["story"]:
+        seed = os.path.join(_seeds_dir(), f"{archetype}.json")
+        seeded = plugins.read_json(seed)["story"].get("questions") if os.path.exists(seed) else None
+        pb["story"]["questions"] = seeded or questions.DEFAULT
+    return pb
 
 
 def catalog():
@@ -121,7 +126,9 @@ def validate(pb):
              f"story.{key} must be a list of <=12 short strings")
     d = s["duration_s"]
     need(isinstance(d, list) and len(d) == 2 and all(isinstance(x, (int, float)) for x in d) and 10 <= d[0] < d[1] <= 600,
-         "story.duration_s must be [lo, hi] seconds in 10..600 (platform caps apply at run time)")
+         "story.duration_s must be [lo, hi] seconds in 10..600 (a typical-range hint, never enforced on runs)")
+    problem = questions.validate(s.get("questions", questions.DEFAULT))
+    need(not problem, problem)
     need(isinstance(s["wpm"], (int, float)) and 110 <= s["wpm"] <= 200, "story.wpm must be 110..200")
     need(0.8 <= float(e["avg_shot_s"]) <= 5.0, "edit.avg_shot_s must be 0.8..5.0")
     need(isinstance(e["max_shots_per_beat"], int) and 1 <= e["max_shots_per_beat"] <= 4, "edit.max_shots_per_beat must be 1..4")

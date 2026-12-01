@@ -1,0 +1,6 @@
+{
+  "agent": "critic",
+  "version": 1,
+  "purpose": "scores the script against the rubric and flags unsupported claims",
+  "craft": []
+}

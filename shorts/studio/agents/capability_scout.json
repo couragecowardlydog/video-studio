@@ -1,0 +1,6 @@
+{
+  "agent": "capability_scout",
+  "version": 1,
+  "purpose": "finds the cheapest way to get a missing capability",
+  "craft": []
+}

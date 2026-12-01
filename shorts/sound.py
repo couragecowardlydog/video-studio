@@ -31,23 +31,40 @@ MUSIC_TAIL = 8.0
 def _music(spec, needed):
     """A bed long enough for the whole video; otherwise the longest usable track, looped."""
     if "id" in spec:
-        return _get(spec)
+        try:
+            return _get(spec)
+        except SystemExit as e:
+            log(f"    ! music bed skipped (narration only): {e}")
+            return None
     try:
-        return _get(spec, min_seconds=max(40, round(needed)), max_seconds=max(400, round(needed) + 120))
+        music = _get(spec, min_seconds=max(40, round(needed)), max_seconds=max(400, round(needed) + 120))
+        if music.get("duration", needed) - float(music.get("start", 0)) < needed:
+            log(f"    music: '{music.get('name')}' is shorter than the {needed:.0f}s edit; looping it")
+            music["loop"] = True
+        return music
     except SystemExit:
         log(f"    music: nothing >= {needed:.0f}s for '{spec['query']}'; looping a shorter track")
+    try:
         return {**_get(spec, min_seconds=40, max_seconds=400), "loop": True}
+    except SystemExit as e:
+        log(f"    ! music bed skipped (narration only): {e}")
+        return None
 
 
 def _search(query, key, **kw):
     """First hit for `query`, broadening to its leading keywords when the full phrase finds nothing."""
     words = re.findall(r"[A-Za-z0-9]+", query)
     tries = list(dict.fromkeys([query] + [" ".join(words[:n]) for n in (4, 3, 2, 1) if len(words) > n]))
+    down = None
     for q in tries:
-        items = freesound.fetch(q, key, CACHE, count=1, log=log, **kw)
+        try:
+            items = freesound.fetch(q, key, CACHE, count=1, log=log, **kw)
+        except SystemExit as e:      # unreachable and not cached; a broader query may be cached
+            down = e
+            continue
         if items:
             return items[0]
-    raise SystemExit(f"Freesound: no CC0 sound found for '{query}' (also tried {tries[1:]})")
+    raise SystemExit(str(down) if down else f"Freesound: no CC0 sound found for '{query}' (also tried {tries[1:]})")
 
 
 def _lufs(path):
@@ -123,7 +140,7 @@ def _get_layer_music_stem(act_name, music_stems_config):
     return stem_config
 
 
-def _get_layer_sfx_cues(audio_layer):
+def _get_layer_sfx_cues(audio_layer, timeline=None):
     """Extract SFX cues from audio layer.
     
     Returns:
@@ -134,18 +151,22 @@ def _get_layer_sfx_cues(audio_layer):
     
     result = []
     for cue in cues:
+        beat_index = cue.get("beat_index")
+        at_second = cue.get("at_second", 0.0)
+        if timeline is not None and isinstance(beat_index, int) and 0 <= beat_index < len(timeline):
+            at_second = timeline[beat_index]["start"] / FPS + float(cue.get("offset_s", 0.0))
         result.append({
-            "at_second": cue.get("at_second", 0.0),
+            "at_second": max(0.0, at_second),
             "type": cue.get("type", "whoosh"),
             "purpose": cue.get("purpose", "transition"),
             "gain_db": cue.get("gain_db", -12),
-            "beat_index": cue.get("beat_index"),
+            "beat_index": beat_index,
         })
     
     return result
 
 
-def _get_layer_silence_moments(audio_layer):
+def _get_layer_silence_moments(audio_layer, timeline=None):
     """Extract silence moments from audio layer.
     
     Returns:
@@ -155,8 +176,12 @@ def _get_layer_silence_moments(audio_layer):
     
     result = []
     for silence in silence_moments:
+        beat_index = silence.get("beat_index")
+        at_second = silence.get("at_second", 0.0)
+        if timeline is not None and isinstance(beat_index, int) and 0 <= beat_index < len(timeline):
+            at_second = timeline[beat_index]["start"] / FPS + float(silence.get("offset_s", 0.0))
         result.append({
-            "at_second": silence.get("at_second", 0.0),
+            "at_second": max(0.0, at_second),
             "duration": silence.get("duration", 0.5),
             "reason": silence.get("reason", "emphasis"),
         })
@@ -203,40 +228,43 @@ def plan(story, timeline, graphic_events, vo):
     beats = story["beats"]
     roles = Roles(sound["roles"])
     sfx = []
-    turn = None
+    turn = next((tl for b, tl in zip(beats, timeline)
+                 if b.get("turn") or b.get("section") == "turn"), None)
     
     # Check for layer-based audio metadata
     layers = story.get("layers", {})
     audio_layer = layers.get("audio", {})
-    layer_sfx_cues = _get_layer_sfx_cues(audio_layer) if audio_layer else []
-    layer_silence_moments = _get_layer_silence_moments(audio_layer) if audio_layer else []
+    layer_sfx_cues = _get_layer_sfx_cues(audio_layer, timeline) if audio_layer else []
+    layer_silence_moments = _get_layer_silence_moments(audio_layer, timeline) if audio_layer else []
     
     # Build SFX from layers if available, otherwise use legacy approach
     if layer_sfx_cues:
-        # Use layer-based SFX cues
-        for cue in layer_sfx_cues:
-            at_second = cue["at_second"]
-            sfx_type = cue["type"]
-            purpose = cue["purpose"]
-            gain_db = cue["gain_db"]
-            
-            # Map SFX type to role for Roles lookup
-            # whoosh -> transition, riser -> riser, impact -> hit, drop -> drop
-            role_map = {
-                "whoosh": "transition",
-                "riser": "riser",
-                "impact": "hit",
-                "drop": "drop",
-            }
-            role = role_map.get(sfx_type, sfx_type)
-            
+        cued_beats = {cue["beat_index"] for cue in layer_sfx_cues if cue["beat_index"] is not None}
+        scheduled = set()
+
+        def queue(role, at_second, gain_db=None):
+            role = {"whoosh": "transition", "impact": "hit", "drop": "drop", "riser": "riser"}.get(role, role)
+            key = (role, round(at_second, 2))
+            if key in scheduled:
+                return
+            scheduled.add(key)
             if snd := roles.take(role):
-                # Store with layer gain_db info
-                snd["_layer_gain_db"] = gain_db
+                if gain_db is not None:
+                    snd["_layer_gain_db"] = gain_db
                 sfx.append((snd, at_second))
+
+        for cue in layer_sfx_cues:
+            queue(cue["type"], cue["at_second"], cue["gain_db"])
+        for i, (beat, tl) in enumerate(zip(beats, timeline)):
+            if i in cued_beats:
+                continue
+            role = beat.get("sfx") or sound["by_kind"].get(beat["kind"])
+            if role and role != "none":
+                queue(role, tl["start"] / FPS)
+        for at_second, role in graphic_events:
+            queue(role, at_second)
     else:
         # Legacy approach
-        turn = next((tl for b, tl in zip(beats, timeline) if b.get("turn")), None)
         for b, tl in zip(beats, timeline):
             t = tl["start"] / FPS
             role = b["sfx"] if "sfx" in b else sound["by_kind"].get(b["kind"])
@@ -247,14 +275,14 @@ def plan(story, timeline, graphic_events, vo):
         for t, role in graphic_events:
             if snd := roles.take(role):
                 sfx.append((snd, t))
-    if turn:
+    if turn and not layer_sfx_cues:
         cut = turn["start"] / FPS
         if snd := roles.take("riser"):
             sfx.append((snd, cut))
         if snd := roles.take("drop"):
             sfx.append((snd, cut))
 
-    # Layer-based music stems per act
+    # Layer-based music stems per section
     music_stems_by_act = {}
     if audio_layer and "music_stems" in audio_layer:
         # Collect music stems from layer
@@ -263,6 +291,7 @@ def plan(story, timeline, graphic_events, vo):
     
     music = None
     needed = (vo["speech_end"] + VO_DELAY if vo else timeline[-1]["start"] / FPS) + MUSIC_TAIL
+    needed = max(needed, (timeline[-1]["start"] + timeline[-1]["frames"]) / FPS)
     if music_stems_by_act:
         # Use layer-based music stems
         # For each narrative act, we have a music configuration
@@ -270,10 +299,10 @@ def plan(story, timeline, graphic_events, vo):
         # More sophisticated: select/generate different tracks per act
         if story.get("music"):
             music = _music(story["music"], needed)
-            # Attach music stems info for per-act mixing
-            music["_music_stems"] = music_stems_by_act
-    elif story.get("music"):
-        music = _music(story["music"], needed)
+            if music:
+                # Attach music stems info for per-act mixing
+                music["_music_stems"] = music_stems_by_act
+    elif story.get("music") and (music := _music(story["music"], needed)):
         last_word = vo["speech_end"] + VO_DELAY if vo else timeline[-1]["start"] / FPS
         end_at = music.get("end_at")
         if end_at == "auto":
@@ -282,8 +311,8 @@ def plan(story, timeline, graphic_events, vo):
             music["start"] = max(0.0, round(end_at - last_word - 0.4, 2))
             log(f"    music: last loud passage at {end_at:.1f}s -> starts at {music['start']:.1f}s "
                 "(energy estimate, not musical phrase detection)")
-        if turn and music.get("drop_at_turn"):
-            music["drop"] = (turn["start"] / FPS, turn["start"] / FPS + 0.9)
+    if turn and music and music.get("drop_at_turn"):
+        music["drop"] = (turn["start"] / FPS, turn["start"] / FPS + 0.9)
 
     ambience = []
     for b, tl in zip(beats, timeline):
@@ -305,23 +334,28 @@ def plan(story, timeline, graphic_events, vo):
     return music, ambience, sfx, silence_moments
 
 
+def _music_volume_expression(music, silence_moments, total):
+    """Create a bounded music-bed duck for a turn and planned silent rests."""
+    expression = "1"
+    if music and music.get("drop"):
+        start, end = music["drop"]
+        expression = f"({expression})*max(0.06,min(1,max(({start:.3f}-t)/0.12,(t-{end:.3f})/0.7)))"
+    for silence in silence_moments:
+        start = max(0.0, float(silence.get("at_second", 0)))
+        end = min(total, start + max(0.0, float(silence.get("duration", 0))))
+        if end <= start:
+            continue
+        expression = (f"({expression})*max(0.05,min(1,max(({start:.3f}-t)/0.08,"
+                      f"(t-{end:.3f})/0.08)))")
+    return expression
+
+
 def mix(video, vo_path, total, out, music=None, ambience=(), sfx=(), silence_moments=(), loop=False):
     """Everything mixed and loudness-normalised for Shorts (-14 LUFS, about -1.5 dBTP)."""
     T = total / FPS
     st = "aresample=48000,aformat=sample_fmts=fltp:channel_layouts=stereo"
     inputs = ["-i", video, "-i", vo_path]
     vo_lufs = lufs(vo_path, VOICE_FILTER)
-    
-    # Build silence muting filter if silence moments provided
-    silence_filter = ""
-    if silence_moments:
-        # Build atrim filter for each silence moment
-        silences = sorted(silence_moments, key=lambda x: x["at_second"])
-        # FFmpeg silence filter: silencedetect for muting specific time ranges
-        # For now, we'll use a simple approach with volume filters
-        # More sophisticated: use FFmpeg's silenceremove or custom atrim chains
-        # This is complex; simplified approach for now
-        pass
     
     graph = [f"[1:a]{st},{VOICE_FILTER},"
              f"adelay={int(VO_DELAY * 1000)}:all=1,apad,atrim=0:{T:.3f}"]
@@ -340,11 +374,7 @@ def mix(video, vo_path, total, out, music=None, ambience=(), sfx=(), silence_mom
         g = vo_lufs + music.get("gain_db", -13) - music_lufs
         log(f"    music bed: {music.get('gain_db', -13):+.1f} LU vs processed VO, "
             f"source {start:.2f}–{start + T:.2f}s")
-        vol = "1"
-        if music.get("drop"):
-            a, b = music["drop"]
-            # Music falls away on the turn and comes back under the next line.
-            vol = f"({vol})*max(0.06,min(1,max(({a:.3f}-t)/0.12,(t-{b:.3f})/0.7)))"
+        vol = _music_volume_expression(music, silence_moments, T)
         music_fade = float(music.get("fade_out", tail_fade))
         graph.append(f"[{idx}:a]{st},atrim=0:{T:.3f},asetpts=PTS-STARTPTS,{MUSIC_FILTER},volume={g:.2f}dB,"
                      f"afade=t=in:d=0.4,afade=t=out:st={max(0, T - music_fade):.3f}:d={music_fade},"
@@ -366,7 +396,7 @@ def mix(video, vo_path, total, out, music=None, ambience=(), sfx=(), silence_mom
     for k, (snd, t) in enumerate(sfx):
         inputs += ["-i", snd["path"]]
         at = max(0.0, t - snd["peak"])
-        g = vo_lufs + snd.get("gain_db", -8) - snd["lufs"]
+        g = vo_lufs + snd.get("_layer_gain_db", snd.get("gain_db", -8)) - snd["lufs"]
         graph.append(f"[{idx}:a]{st},volume={g:.2f}dB,adelay={int(at * 1000)}:all=1[s{k}]")
         mixin.append(f"[s{k}]")
         idx += 1

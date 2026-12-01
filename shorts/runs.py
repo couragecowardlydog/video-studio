@@ -2,6 +2,8 @@
 
     runs/<run_id>/
         run.json  report.md  trace.jsonl     studio manifest, report and spans (studio runs only)
+        board.json                           the newsroom board: every versioned artifact the team made
+        decisions.md                         the executive producer's decision log (autonomous runs)
         story.json                           the story that was rendered
         video.mp4                            the deliverable (rejected.mp4 if a QA gate failed)
         preview.mp4  contact.jpg  credits.txt  thumbnail.png

@@ -1,6 +1,7 @@
 """Showrunner: reads the trend landscape, picks ONE story worth telling, and frames it."""
 import json
 
+from .. import plugins
 from . import B, I, Member, S, arr, enum, obj
 
 EMOTIONS = ["curiosity", "urgency", "concern", "awe", "joy", "pride", "empathy", "surprise"]
@@ -13,11 +14,11 @@ class Showrunner(Member):
 
     def schema(self, archetypes=(), **_):
         return obj(topic=S, archetype=enum(archetypes), angle=S, audience_value=S, emotion=enum(EMOTIONS),
-                   why_now=S, headline_ids=arr(I), suitability=I, target_duration_s=I, risks=arr(S), ticker=S,
+                   why_now=S, headline_ids=arr(I), suitability=I, risks=arr(S), ticker=S,
                    skip=B)
 
     def instructions(self, catalog=None, **_):
-        return f"""You are the showrunner of a short-form documentary channel (YouTube Shorts / Reels / TikTok).
+        return f"""You are the showrunner (commissioning editor) of a short-form documentary channel (YouTube Shorts / Reels / TikTok).
 You know what makes people stop scrolling, watch to the end, and share: a clear stake, a curiosity gap,
 genuine value, and an emotional arc that fits the subject. You refuse rage-bait and exploitation.
 
@@ -33,13 +34,18 @@ Choose exactly ONE topic from the candidates and frame it:
 - headline_ids: the ids of the headlines the writer may use as its ONLY facts (3-8).
 - suitability 0-10: can this be told truthfully and visually with stock footage using only these
   headlines? Under 5 if facts are thin, unverifiable, about private individuals, or graphic.
-- target_duration_s: the narration length THIS story needs, inside the archetype's duration_s window.
-  Let the material decide: a single sharp fact lands in 25-40s; a layered explainer or a human story
-  with a real arc may need 60-120s. Never pad: every extra second must keep people watching.
 - risks: factual, ethical or legal risks the writer must respect.
 - ticker: a US stock ticker only if a public company's share price is central to the story, else "".
 - skip: true if no candidate deserves a video today.
-Avoid topics already covered recently (given)."""
+Avoid topics already covered recently (given).{self._beat()}"""
+
+    @staticmethod
+    def _beat():
+        page = plugins.config().get("page") or {}
+        if not page.get("beat"):
+            return ""
+        return (f"\nThis channel ({page['name']}) covers one beat: {page['beat']}. Choose only a candidate that belongs "
+                "to that beat, framed for its audience; if none does, set skip true.")
 
     def run(self, tracer, candidates, catalog, recent_topics):
         prompt = json.dumps({"candidates": candidates, "recently_covered": recent_topics}, indent=1)

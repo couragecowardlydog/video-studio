@@ -1,5 +1,6 @@
 """Renders through the existing `python -m shorts` pipeline in a subprocess (isolates sys.exit)."""
 import os
+import shutil
 import subprocess
 import sys
 
@@ -10,6 +11,13 @@ from ..ports import Renderer, RenderResult
 
 class ShortsPipelineRenderer(Renderer):
     name = "shorts_pipeline"
+
+    def preflight(self):
+        problems = [f"{k} missing (.env): no stock footage" for k in ("PEXELS_API_KEY",) if not os.environ.get(k)]
+        problems += [f"{tool} is not installed" for tool in ("ffmpeg", "ffprobe") if not shutil.which(tool)]
+        warnings = [] if os.environ.get("FREESOUND_API_KEY") else [
+            "FREESOUND_API_KEY missing (.env): the video will have no music bed or sound effects"]
+        return {"problems": problems, "warnings": warnings}
 
     def render(self, story_path, run_dir):
         files = runs.paths(run_dir)

@@ -28,6 +28,8 @@ class Usage:
     audio_seconds: float = 0.0
     audio_input_tokens: int = 0     # billed at the model's audio rates, not included in input/output_tokens
     audio_output_tokens: int = 0
+    credits: float = 0.0            # vendor API credits (e.g. Tavily), billed at prices["<provider>:credits"]
+    requests: int = 0               # model requests behind this ledger row (an agent run makes several)
 
 
 @dataclass
@@ -41,6 +43,8 @@ class TextResult:
 class Source:
     url: str
     title: str = ""
+    snippet: str = ""               # the passage the search engine matched (agent-facing search only)
+    published: str = ""
 
 
 @dataclass
@@ -48,6 +52,20 @@ class SearchResult:
     answer: str
     sources: list
     queries: list
+    usage: Usage = field(default_factory=Usage)
+
+
+@dataclass
+class Page:
+    url: str
+    content: str
+    title: str = ""
+
+
+@dataclass
+class ExtractResult:
+    pages: list                     # Page per URL that could be read
+    failed: list                    # URLs that could not be read
     usage: Usage = field(default_factory=Usage)
 
 
@@ -99,8 +117,13 @@ class Provider:
         raise Unsupported(f"{self.name}: speech")
 
     def search(self, model, query, *, allowed_domains=None, blocked_domains=None, country=None,
-               context_size="low"):
+               context_size="low", **options):
+        """`options`: engine-specific knobs (topic, time_range, max_results); adapters ignore unknown ones."""
         raise Unsupported(f"{self.name}: web search")
+
+    def extract(self, model, urls, *, query=None):
+        """Read full pages (clean text) for the given URLs."""
+        raise Unsupported(f"{self.name}: page extraction")
 
     def image(self, model, prompt, *, size="1024x1536", quality="medium", format="png"):
         raise Unsupported(f"{self.name}: image generation")

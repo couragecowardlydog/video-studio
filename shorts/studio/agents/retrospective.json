@@ -1,0 +1,6 @@
+{
+  "agent": "retrospective",
+  "version": 1,
+  "purpose": "turns a finished run into lessons and blame",
+  "craft": []
+}

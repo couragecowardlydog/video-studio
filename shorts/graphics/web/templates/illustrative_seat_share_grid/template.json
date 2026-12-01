@@ -1,0 +1,18 @@
+{
+  "purpose": "Reveal a hypothetical bloc, the rest of its fixed chamber, and the computed seat share on three narration cues. Keep the Lok Sabha illustration disclaimer visible throughout.",
+  "use_when": "Use for hypothetical seat shares, not actual Lok Sabha counts. Supply two items in order: bloc seats and total seats, with whole-number values satisfying 1 <= bloc <= total <= 100. Use cue on each item and share_cue on the total item for the spoken markers. Optional at and share_at values give fallback seconds into the beat when markers are unavailable. Give each item a label and a display string for the compare fallback.",
+  "item_fields": ["label", "value", "display"],
+  "min_items": 2,
+  "max_items": 2,
+  "numeric": true,
+  "fallback": "compare",
+  "example": {
+    "title": "A hypothetical seat share",
+    "note": "Hypothetical illustration — not actual Lok Sabha seats",
+    "highlight": 0,
+    "items": [
+      {"label": "Hypothetical bloc", "value": 20, "display": "20 seats", "cue": "twenty seats", "at": 0.5},
+      {"label": "Hypothetical chamber", "value": 100, "display": "100 seats", "cue": "out of one hundred", "at": 1.5, "share_cue": "twenty percent", "share_at": 2.5}
+    ]
+  }
+}

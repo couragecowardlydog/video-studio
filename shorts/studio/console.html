@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Studio</title>
+<style>
+  :root { --bg:#f5f6f8; --panel:#fff; --line:#e3e6ec; --soft:#f0f2f6; --text:#1c2333; --muted:#6b7385; --accent:#3b6cf6; --accent-soft:#e8eefe;
+          --ok:#15803d; --ok-soft:#e3f6ea; --warn:#b45309; --warn-soft:#fdf1dc; --bad:#c0262d; --bad-soft:#fde8e8; --shadow:0 1px 2px rgba(20,30,60,.06),0 4px 14px rgba(20,30,60,.05); }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; display:grid; grid-template-columns:248px minmax(0,1fr); min-height:100vh; }
+  aside { background:var(--panel); border-right:1px solid var(--line); padding:18px 12px; position:sticky; top:0; height:100vh; overflow:auto; display:flex; flex-direction:column; }
+  .brand { font-weight:700; font-size:16px; margin:0 8px 16px; display:flex; gap:8px; align-items:center; }
+  .brand i { width:26px; height:26px; border-radius:8px; background:var(--accent); display:inline-block; }
+  nav { flex:1; }
+  nav .label { font-size:11px; text-transform:uppercase; letter-spacing:.6px; color:var(--muted); margin:16px 10px 6px; }
+  nav button { display:flex; width:100%; align-items:center; gap:9px; text-align:left; background:none; border:0; color:var(--text); padding:8px 10px; border-radius:8px; cursor:pointer; font:inherit; }
+  nav button:hover { background:var(--soft); } nav button.on { background:var(--accent-soft); color:var(--accent); font-weight:600; }
+  nav button span.grow { flex:1; min-width:0; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .dot { width:8px; height:8px; border-radius:50%; background:#c4c9d4; flex:none; } .dot.ok { background:#22a559; } .dot.run { background:var(--accent); animation:pulse 1.2s infinite; } .dot.warn { background:#e8a23a; }
+  @keyframes pulse { 50% { opacity:.35; } }
+  .badge { background:var(--bad); color:#fff; border-radius:99px; font-size:11px; padding:0 7px; font-weight:600; }
+  .side-foot { border-top:1px solid var(--line); padding:12px 8px 0; font-size:12px; color:var(--muted); }
+  main { padding:26px 32px 110px; max-width:1180px; width:100%; }
+  h2 { margin:0; font-size:22px; } h3 { margin:0 0 10px; font-size:15px; }
+  .sub { color:var(--muted); } .small { font-size:12px; }
+  .row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; } .between { justify-content:space-between; } .grow { flex:1; }
+  .head { display:flex; justify-content:space-between; align-items:flex-start; gap:16px; margin-bottom:16px; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(270px,1fr)); gap:14px; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(210px,1fr)); gap:14px; margin-bottom:22px; }
+  .card, .panel { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:16px; box-shadow:var(--shadow); }
+  .card.click { cursor:pointer; } .card.click:hover { border-color:var(--accent); }
+  .tile .n { font-size:26px; font-weight:700; line-height:1.1; } .tile .l { color:var(--muted); font-size:12px; }
+  .bar { height:7px; background:var(--soft); border-radius:99px; overflow:hidden; margin-top:8px; } .bar i { display:block; height:100%; background:var(--accent); } .bar i.hot { background:#e8a23a; } .bar i.over { background:var(--bad); }
+  .btn { background:var(--accent); color:#fff; border:0; border-radius:8px; padding:7px 14px; font:inherit; font-weight:600; cursor:pointer; }
+  .btn:hover { filter:brightness(.95); } .btn.ghost { background:var(--soft); color:var(--text); } .btn.danger { background:var(--bad-soft); color:var(--bad); } .btn.sm { padding:4px 10px; font-size:12.5px; } .btn:disabled { opacity:.5; cursor:default; }
+  .pill { display:inline-block; padding:1px 9px; border-radius:99px; font-size:12px; background:var(--soft); color:var(--muted); white-space:nowrap; }
+  .pill.ok { background:var(--ok-soft); color:var(--ok); } .pill.warn { background:var(--warn-soft); color:var(--warn); } .pill.bad { background:var(--bad-soft); color:var(--bad); } .pill.blue { background:var(--accent-soft); color:var(--accent); }
+  .item { display:flex; gap:14px; align-items:center; padding:13px 16px; border-top:1px solid var(--line); }
+  .item:first-child { border-top:0; } .item .ic { width:34px; height:34px; border-radius:9px; display:grid; place-items:center; font-size:16px; flex:none; }
+  .ic.approve,.ic.cost { background:var(--warn-soft); } .ic.post { background:var(--accent-soft); } .ic.stopped { background:var(--bad-soft); } .ic.connect,.ic.draft { background:var(--soft); }
+  .tabs { display:flex; gap:2px; border-bottom:1px solid var(--line); margin:14px 0 18px; }
+  .tabs button { background:none; border:0; border-bottom:2px solid transparent; color:var(--muted); padding:8px 14px; cursor:pointer; font:inherit; font-weight:500; }
+  .tabs button.on { color:var(--accent); border-color:var(--accent); }
+  table { width:100%; border-collapse:collapse; } .panel { overflow-x:auto; } th { text-align:left; color:var(--muted); font-weight:500; font-size:12px; padding:8px 12px; }
+  td { padding:11px 12px; border-top:1px solid var(--line); } tbody tr { cursor:pointer; } tbody tr:hover { background:#f8f9fc; }
+  label { display:block; font-size:12px; color:var(--muted); margin:14px 0 4px; font-weight:500; }
+  input[type=text], input[type=number], input[type=time], input[type=password], select, textarea { width:100%; background:#fff; border:1px solid #cfd4de; color:var(--text); border-radius:8px; padding:8px 10px; font:inherit; }
+  input:focus, select:focus, textarea:focus { outline:2px solid var(--accent-soft); border-color:var(--accent); }
+  textarea { min-height:72px; resize:vertical; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:14px; } .checks label { display:inline-flex; gap:6px; align-items:center; margin:6px 16px 0 0; color:var(--text); font-size:13px; }
+  .chip { display:inline-flex; gap:6px; align-items:center; background:var(--accent-soft); color:var(--accent); border-radius:99px; padding:2px 6px 2px 11px; font-weight:600; margin:0 6px 6px 0; }
+  .chip button { background:none; border:0; color:inherit; cursor:pointer; font-size:15px; line-height:1; padding:0 4px; }
+  .hint { color:var(--muted); font-size:12px; margin-top:5px; }
+  .switch { position:relative; width:38px; height:22px; flex:none; } .switch input { opacity:0; width:0; height:0; }
+  .switch span { position:absolute; inset:0; background:#cfd4de; border-radius:99px; cursor:pointer; transition:.15s; } .switch span:before { content:""; position:absolute; width:16px; height:16px; left:3px; top:3px; background:#fff; border-radius:50%; transition:.15s; }
+  .switch input:checked + span { background:var(--ok); } .switch input:checked + span:before { transform:translateX(16px); }
+  #drawer { position:fixed; top:0; right:0; bottom:0; width:min(520px,100vw); background:var(--panel); border-left:1px solid var(--line); box-shadow:-8px 0 30px rgba(20,30,60,.12); padding:22px; overflow:auto; transform:translateX(105%); transition:transform .18s; z-index:20; }
+  #drawer.open { transform:none; }
+  video { width:100%; max-width:230px; border-radius:10px; background:#111; aspect-ratio:9/16; }
+  pre { background:var(--soft); border-radius:8px; padding:12px; overflow:auto; white-space:pre-wrap; max-height:340px; font:12px/1.5 ui-monospace,Menlo,monospace; margin:6px 0; }
+  #jobs { position:fixed; left:248px; right:0; bottom:0; background:var(--panel); border-top:1px solid var(--line); padding:8px 32px; max-height:36vh; overflow:auto; z-index:10; }
+  #jobs summary { cursor:pointer; color:var(--muted); font-weight:500; }
+  #toast { position:fixed; top:16px; right:16px; background:var(--bad-soft); color:var(--bad); padding:10px 16px; border-radius:10px; display:none; max-width:380px; z-index:40; box-shadow:var(--shadow); font-weight:500; }
+  #toast.ok { background:var(--ok-soft); color:var(--ok); }
+  .empty { text-align:center; padding:48px 0; color:var(--muted); }
+  .radio { display:flex; gap:10px; align-items:center; padding:9px 12px; border:1px solid var(--line); border-radius:9px; margin-bottom:8px; cursor:pointer; } .radio:has(input:checked) { border-color:var(--accent); background:var(--accent-soft); }
+  @media (max-width:820px) { body { grid-template-columns:minmax(0,1fr); } aside { position:static; height:auto; } #jobs { left:0; } .two { grid-template-columns:1fr; } main { padding:18px 16px 110px; } }
+</style>
+</head>
+<body>
+<aside><div class="brand"><i></i>Studio</div><nav id="nav"></nav><div class="side-foot" id="foot"></div></aside>
+<main id="main"></main>
+<div id="drawer"></div>
+<div id="jobs"></div>
+<div id="toast"></div>
+<script>
+const $ = (s) => document.querySelector(s);
+const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const money = (v) => (v == null ? "–" : "$" + Number(v).toFixed(2));
+const S = { data: null, view: "today", tab: "runs", runs: [], times: null, fb: null };
+const STATUS = { delivered: "ok", planned: "ok", awaiting_approval: "warn", andon_cost: "warn", running: "blue" };
+const statusPill = (s) => `<span class="pill ${STATUS[s] || (s === "-" ? "" : "bad")}">${esc(String(s).replace(/_/g, " "))}</span>`;
+const when = (id) => { const m = /^(\d{4})(\d\d)(\d\d)-(\d\d)(\d\d)/.exec(id || ""); return m ? new Date(+m[1], m[2] - 1, +m[3], +m[4], +m[5]).toLocaleString([], { month: "short", day: "numeric", hour: "2-digit", minute: "2-digit" }) : ""; };
+
+async function api(path, method = "GET", body) {
+  const r = await fetch("/api" + path, { method, headers: body !== undefined ? { "Content-Type": "application/json" } : {}, body: body !== undefined ? JSON.stringify(body) : undefined });
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok) throw new Error(data.error || r.statusText);
+  return data;
+}
+function toast(msg, ok) { const t = $("#toast"); t.textContent = msg; t.className = ok ? "ok" : ""; t.style.display = "block"; clearTimeout(toast.t); toast.t = setTimeout(() => (t.style.display = "none"), 4500); }
+const guard = (fn) => async (...a) => { try { return await fn(...a); } catch (e) { toast(e.message); } };
+const page = (slug = S.view) => S.data.pages.find((p) => p.slug === slug);
+const attention = (slug) => S.data.inbox.filter((i) => i.page === slug);
+
+async function refresh() { S.data = await api("/state"); nav(); foot(); jobs(); }
+function go(view, tab = "runs") { S.view = view; S.tab = tab; closeDrawer(); render(); nav(); }
+
+/* ---------- chrome ---------- */
+function nav() {
+  const d = S.data, n = d.inbox.length;
+  const dotOf = (p) => (p.running ? "run" : p.paused ? "" : attention(p.slug).length ? "warn" : p.facebook_page.connected ? "ok" : "");
+  $("#nav").innerHTML = `<button data-v="today" class="${S.view === "today" ? "on" : ""}"><span class="grow">Today</span>${n ? `<span class="badge">${n}</span>` : ""}</button>
+    <div class="label">Pages</div>` +
+    d.pages.map((p) => `<button data-v="${esc(p.slug)}" class="${S.view === p.slug ? "on" : ""}"><span class="dot ${dotOf(p)}"></span><span class="grow">${esc(p.name)}</span></button>`).join("") +
+    (d.legacy.runs ? `<button data-v="_none" class="${S.view === "_none" ? "on" : ""}"><span class="dot"></span><span class="grow">Earlier runs</span></button>` : "") +
+    `<button data-v="_new" class="${S.view === "_new" ? "on" : ""}"><span class="grow">＋ Add a page</span></button>
+    <div class="label">Studio</div><button data-v="studio" class="${S.view === "studio" ? "on" : ""}"><span class="grow">Settings &amp; spend</span></button>`;
+  document.querySelectorAll("#nav button").forEach((b) => (b.onclick = () => go(b.dataset.v)));
+}
+function foot() {
+  const s = S.data.settings, pct = Math.min(100, (s.spent_today / s.daily_budget_usd) * 100 || 0);
+  $("#foot").innerHTML = `<div class="row between"><span>Today's AI spend</span><b style="color:var(--text)">${money(s.spent_today)} / ${money(s.daily_budget_usd)}</b></div>
+    <div class="bar"><i class="${pct >= 100 ? "over" : pct > 75 ? "hot" : ""}" style="width:${pct}%"></i></div>
+    <div class="row between" style="margin-top:10px"><span>Autopilot</span><label class="switch" style="margin:0"><input type="checkbox" id="ap" ${S.data.autopilot.on ? "checked" : ""}><span></span></label></div>
+    <div class="hint">${S.data.autopilot.on ? "Starting scheduled runs while this window is open." : "Off: nothing starts by itself."}</div>`;
+  $("#ap").onchange = guard(async (e) => { await api("/autopilot", "POST", { on: e.target.checked }); await refresh(); render(); });
+}
+function render() {
+  const v = S.view, m = $("#main");
+  if (v === "today") return today(m);
+  if (v === "studio") return studio(m);
+  if (v === "_new") return pageForm(m, null);
+  if (v === "_none") { m.innerHTML = `<div class="head"><div><h2>Earlier runs</h2><div class="sub">Made before pages existed, or from the command line without --page.</div></div></div><div id="runs" class="panel"></div>`; return fillRuns("_none"); }
+  if (!page()) return go("today");
+  pageView(m, page());
+}
+
+/* ---------- Today ---------- */
+const KIND = { approve: ["📝", "Review script"], cost: ["💸", "Check cost"], post: ["📤", "Post"], stopped: ["⚠️", "Retry"], connect: ["🔌", "Connect"], draft: ["📥", "Open"] };
+function today(m) {
+  const d = S.data, s = d.settings, pct = Math.min(100, (s.spent_today / s.daily_budget_usd) * 100 || 0);
+  const next = d.pages.filter((p) => p.next_slot).map((p) => `${p.next_slot} · ${p.name}`)[0];
+  const live = d.pages.filter((p) => p.running).length;
+  if (!d.pages.length) { m.innerHTML = `<div class="empty"><h2>Welcome</h2><p>Add your first page: a channel with its own host, beat and Facebook Page.</p><button class="btn" id="first">Add a page</button></div>`; $("#first").onclick = () => go("_new"); return; }
+  m.innerHTML = `<div class="head"><div><h2>Today</h2><div class="sub">${new Date().toLocaleDateString([], { weekday: "long", month: "long", day: "numeric" })}</div></div>
+      <button class="btn" id="runall">▶ Run all active pages</button></div>
+    <div class="tiles">
+      <div class="card tile"><div class="n">${d.inbox.length}</div><div class="l">need${d.inbox.length === 1 ? "s" : ""} you</div></div>
+      <div class="card tile"><div class="n">${live}</div><div class="l">run${live === 1 ? "" : "s"} in progress</div></div>
+      <div class="card tile"><div class="n">${money(s.spent_today)}</div><div class="l">of ${money(s.daily_budget_usd)} AI budget today</div><div class="bar"><i class="${pct >= 100 ? "over" : pct > 75 ? "hot" : ""}" style="width:${pct}%"></i></div></div>
+      <div class="card tile"><div class="n" style="font-size:18px;padding-top:6px">${esc(d.autopilot.on ? (next || "No slots left today") : "Autopilot off")}</div><div class="l">${d.autopilot.on ? "next scheduled run" : "turn it on in the sidebar"}</div></div>
+    </div>
+    <h3>Needs you</h3>
+    <div class="panel" style="padding:0">${d.inbox.length ? d.inbox.map(inboxItem).join("") : `<div class="empty" style="padding:28px">✅ All clear. Nothing is waiting on you.</div>`}</div>
+    <h3 style="margin-top:26px">Your pages</h3>
+    <div class="grid">${d.pages.map(pageCard).join("")}</div>
+    ${d.autopilot.log.length ? `<h3 style="margin-top:26px">Autopilot activity</h3><div class="panel small">${d.autopilot.log.slice().reverse().map((e) => `<div>${esc(e.at.replace("T", " "))} · <b>${esc(pageName(e.page))}</b> ${esc({ started: "started a run" + (e.topic ? " on “" + e.topic + "”" : ""), missed: "missed the " + e.slot + " slot (console was off)", budget: "skipped the " + e.slot + " slot: daily budget reached" }[e.action] || e.action)}</div>`).join("")}</div>` : ""}`;
+  $("#runall").onclick = guard(async () => { if (!confirm("Start a run for every active page now? Each spends real money on models, voice and stock media.")) return; const r = await api("/runs/all", "POST", {}); toast(`Started ${r.started.length}, skipped ${r.skipped.length}`, true); await refresh(); render(); });
+  m.querySelectorAll("[data-open]").forEach((b) => (b.onclick = () => openRun(b.dataset.open)));
+  m.querySelectorAll("[data-go]").forEach((b) => (b.onclick = () => go(b.dataset.go, b.dataset.tab || "runs")));
+  m.querySelectorAll("[data-dismiss]").forEach((b) => (b.onclick = guard(async () => { await api(`/runs/${b.dataset.dismiss}/dismiss`, "POST", {}); await refresh(); render(); })));
+  m.querySelectorAll("[data-retry]").forEach((b) => (b.onclick = guard(async () => { await api(`/runs/${b.dataset.retry}/retry`, "POST", {}); toast("retrying", true); await refresh(); render(); })));
+  m.querySelectorAll("[data-runpage]").forEach((b) => (b.onclick = (e) => { e.stopPropagation(); runForm(b.dataset.runpage); }));
+}
+const pageName = (slug) => page(slug)?.name || slug;
+function inboxItem(i) {
+  const [icon, label] = KIND[i.kind];
+  return `<div class="item"><div class="ic ${i.kind}">${icon}</div><div class="grow"><div><b>${esc(i.title)}</b> ${i.page && i.kind !== "connect" ? `<span class="pill">${esc(pageName(i.page))}</span>` : ""}</div><div class="sub small">${esc(i.detail)}${i.at ? " · " + esc(when(i.run_id)) : ""}</div></div>
+    ${i.kind === "connect" ? `<button class="btn sm" data-go="${esc(i.page)}" data-tab="settings">Connect</button>` : `<button class="btn sm" data-open="${esc(i.run_id)}">${label === "Retry" ? "Details" : label}</button>`}
+    ${["stopped", "draft", "post"].includes(i.kind) ? `<button class="btn sm ghost" data-dismiss="${esc(i.run_id)}">Dismiss</button>` : ""}</div>`;
+}
+function pageCard(p) {
+  const st = p.stats;
+  return `<div class="card click" data-go="${esc(p.slug)}"><div class="row between"><b style="font-size:15px">${esc(p.name)}</b>${p.running ? '<span class="pill blue">running</span>' : p.paused ? '<span class="pill">paused</span>' : p.facebook_page.connected ? '<span class="pill ok">connected</span>' : '<span class="pill warn">not connected</span>'}</div>
+    <div class="sub small" style="margin:2px 0 10px">${esc(p.beat || "any trending story")}${p.host.name ? " · host " + esc(p.host.name) : ""}</div>
+    <div class="row small sub" style="gap:18px"><span><b style="color:var(--text)">${st.delivered}</b> video${st.delivered === 1 ? "" : "s"}</span><span><b style="color:var(--text)">${money(st.cost_usd)}</b> spent</span><span><b style="color:var(--text)">${money(st.usd_per_video)}</b> / video</span></div>
+    <div class="row between" style="margin-top:12px"><span class="small sub">${p.next_slot ? "next " + esc(p.next_slot) : "no schedule"}${p.queue.length ? " · " + p.queue.length + " queued" : ""}</span><button class="btn sm" data-runpage="${esc(p.slug)}" ${p.running || p.paused ? "disabled" : ""}>▶ Run</button></div></div>`;
+}
+
+/* ---------- Page ---------- */
+function pageView(m, p) {
+  m.innerHTML = `<div class="head"><div><h2>${esc(p.name)}</h2>
+      <div class="sub">${esc(p.beat || "Covers any trending story")} · ${esc(p.region || S.data.default_region)} · host ${esc(p.host.name || "chosen per story")}</div>
+      <div class="row" style="margin-top:8px">${p.facebook_page.connected ? `<span class="pill ok">Facebook: ${esc(p.facebook_page.name || p.facebook_page.id)}</span>` : `<span class="pill warn">Facebook not connected</span>`}
+        <span class="pill">${p.publish.enabled ? "posts as " + esc(p.publish.mode.toLowerCase()) : "posting off"}</span>${p.paused ? '<span class="pill">paused</span>' : ""}${p.next_slot ? `<span class="pill blue">next ${esc(p.next_slot)}</span>` : ""}${p.queue.length ? `<span class="pill">${p.queue.length} queued</span>` : ""}</div></div>
+      <button class="btn" id="runbtn" ${p.running || p.paused ? "disabled" : ""}>${p.running ? "Running…" : "▶ Run now"}</button></div>
+    <div id="runform"></div>
+    <div class="tabs">${[["runs", "Videos"], ["plan", "Schedule & queue"], ["settings", "Settings"]].map(([k, l]) => `<button data-t="${k}" class="${S.tab === k ? "on" : ""}">${l}</button>`).join("")}</div><div id="body"></div>`;
+  $("#runbtn").onclick = () => runForm(p.slug);
+  m.querySelectorAll(".tabs button").forEach((b) => (b.onclick = () => go(p.slug, b.dataset.t)));
+  if (S.tab === "settings") pageForm($("#body"), p);
+  else if (S.tab === "plan") plan($("#body"), p);
+  else { $("#body").innerHTML = `<div id="runs" class="panel" style="padding:4px 4px"></div>`; fillRuns(p.slug); }
+}
+function runForm(slug) {
+  if (S.view !== slug) go(slug);
+  const p = page(slug), d = S.data;
+  $("#runform").innerHTML = `<div class="panel" style="margin-bottom:16px"><div class="two"><div><label>Topic (optional)</label><input type="text" id="rtopic" maxlength="200" placeholder="${esc(p.queue[0] ? "Next in queue: " + p.queue[0] : p.queries[0] || "Let the scout choose from this page's beat")}"></div>
+    <div><label>Process</label><select id="rmode">${d.modes.map((m) => `<option value="${m}" ${m === d.settings.orchestration ? "selected" : ""}>${{ lean: "lean: you approve the script first", scripted: "scripted: fixed order, no approval", autonomous: "autonomous: producer agent" }[m]}</option>`).join("")}</select></div></div>
+    <div class="checks"><label><input type="checkbox" id="rplan"> Plan only: write the script, skip voice and render (cheaper)</label></div>
+    <div class="hint">A full run spends real money on models, voice and stock media. An empty topic uses the first queued topic, if any.</div>
+    <div class="row" style="margin-top:12px"><button class="btn" id="rgo">Start run</button><button class="btn ghost" id="rcancel">Cancel</button></div></div>`;
+  $("#rcancel").onclick = () => ($("#runform").innerHTML = "");
+  $("#rgo").onclick = guard(async () => {
+    let topic = $("#rtopic").value.trim();
+    if (!topic && p.queue.length) { topic = p.queue[0]; await api("/pages/" + slug, "PUT", { queue: p.queue.slice(1) }); }
+    await api("/runs", "POST", { page: slug, topic, mode: $("#rmode").value, render: !$("#rplan").checked });
+    toast("Run started", true); await refresh(); render();
+  });
+}
+const fillRuns = guard(async (slug) => {
+  const runs = await api("/runs?page=" + encodeURIComponent(slug));
+  if (S.view !== slug || !$("#runs")) return;
+  S.runs = runs; runsTable();
+});
+function runsTable() {
+  const el = $("#runs");
+  if (!S.runs.length) { el.innerHTML = `<div class="empty">No videos yet. Press “Run now”, or schedule this page.</div>`; return; }
+  el.innerHTML = `<table><thead><tr><th>Story</th><th>Status</th><th>Facebook</th><th>Cost</th><th>When</th></tr></thead><tbody>` +
+    S.runs.map((r) => `<tr data-id="${esc(r.run_id)}"><td>${esc(r.title || (r.reason || "No story yet").slice(0, 70))}</td><td>${statusPill(r.status)}</td><td>${r.posted ? `<span class="pill ${r.posted === "published" ? "ok" : ""}">${esc(r.posted)}</span>` : "–"}</td><td>${money(r.cost_usd)}</td><td class="sub small">${esc(when(r.run_id))}</td></tr>`).join("") + `</tbody></table>`;
+  el.querySelectorAll("tbody tr").forEach((tr) => (tr.onclick = () => openRun(tr.dataset.id)));
+}
+
+/* ---------- Schedule & queue ---------- */
+function plan(el, p) {
+  S.times = S.times && S.times.slug === p.slug ? S.times : { slug: p.slug, list: [...p.schedule.times] };
+  const chips = () => S.times.list.map((t, i) => `<span class="chip">${esc(t)}<button type="button" data-rm="${i}" aria-label="Remove ${esc(t)}">×</button></span>`).join("") || '<span class="sub small">No times yet</span>';
+  el.innerHTML = `<form class="panel" id="plan"><div class="row between"><div><h3 style="margin:0">Autopilot for this page</h3><div class="sub small">At each time it makes one video using the next queued topic (or lets the scout choose). Needs the sidebar Autopilot switch on and this window open.</div></div>
+      <label class="switch" style="margin:0"><input type="checkbox" name="enabled" ${p.schedule.enabled ? "checked" : ""}><span></span></label></div>
+    <label>Make a video at</label><div id="chips">${chips()}</div><div class="row" style="margin-top:4px"><input type="time" id="newtime" style="width:140px"><button type="button" class="btn sm ghost" id="addtime">Add time</button></div>
+    <label>Topic queue: what you want covered next (one per line, used first-in first-out)</label><textarea name="queue" placeholder="Derby preview&#10;Transfer window rumours">${esc(p.queue.join("\n"))}</textarea>
+    <div class="two"><div><label>Cost cap per video (USD, optional)</label><input type="number" step="any" min="0" name="cap" value="${p.run_budget_usd ?? ""}" placeholder="no cap"></div>
+      <div><label>Pause this page</label><div class="row" style="padding-top:6px"><label class="switch" style="margin:0"><input type="checkbox" name="paused" ${p.paused ? "checked" : ""}><span></span></label><span class="sub small">A paused page never runs, even on a schedule</span></div></div></div>
+    <div class="row" style="margin-top:16px"><button class="btn" type="submit">Save</button></div></form>`;
+  const redraw = () => ($("#chips").innerHTML = chips(), $("#chips").querySelectorAll("[data-rm]").forEach((b) => (b.onclick = () => { S.times.list.splice(+b.dataset.rm, 1); redraw(); })));
+  redraw();
+  $("#addtime").onclick = () => { const t = $("#newtime").value; if (t && !S.times.list.includes(t)) { S.times.list.push(t); S.times.list.sort(); redraw(); } };
+  $("#plan").onsubmit = guard(async (e) => {
+    e.preventDefault(); const f = new FormData(e.target);
+    const body = { paused: f.has("paused"), schedule: { enabled: f.has("enabled"), times: S.times.list }, run_budget_usd: f.get("cap") || null };
+    if (f.get("queue") !== p.queue.join("\n")) body.queue = (f.get("queue") || "").split("\n").map((s) => s.trim()).filter(Boolean);   // untouched: autopilot may have used a topic meanwhile
+    await api("/pages/" + p.slug, "PUT", body);
+    S.times = null; toast("Saved", true); await refresh(); go(p.slug, "plan");
+  });
+}
+
+/* ---------- Page settings + Facebook ---------- */
+function pageForm(m, p) {
+  const d = S.data, isNew = !p;
+  p = p || { name: "", region: "", beat: "", queries: [], include_trends: true, archetypes: [], hashtag: "", host: {}, publish: { enabled: true, mode: "DRAFT", places: {} }, facebook_page: {} };
+  const h = p.host || {};
+  if (isNew) m.innerHTML = `<div class="head"><div><h2>Add a page</h2><div class="sub">A channel: its own host, beat, region and Facebook Page, on the same pipeline.</div></div></div><div id="body"></div>`;
+  const box = isNew ? $("#body") : m;
+  box.innerHTML = `${isNew ? "" : `<div class="panel" id="fbcard" style="margin-bottom:16px"></div>`}<form class="panel" id="pf">
+    ${isNew ? `<label>Short id (lowercase letters, digits, dashes; used in file and variable names)</label><input type="text" name="slug" required pattern="[a-z0-9][a-z0-9\\-]{0,39}" placeholder="sports">` : ""}
+    <div class="two"><div><label>Channel name (the host says it)</label><input type="text" name="name" required maxlength="60" value="${esc(p.name)}"></div>
+    <div><label>Region (two letters)</label><input type="text" name="region" maxlength="2" value="${esc(p.region)}" placeholder="${esc(d.default_region)}"></div></div>
+    <label>Beat: what this channel covers</label><textarea name="beat" maxlength="500" placeholder="Premier League and Champions League football">${esc(p.beat)}</textarea>
+    <label>News searches that feed the scout (one per line)</label><textarea name="queries" placeholder="Premier League&#10;Champions League">${esc((p.queries || []).join("\n"))}</textarea>
+    <div class="checks"><label><input type="checkbox" name="include_trends" ${p.include_trends ? "checked" : ""}> Also scout the regional trending list</label></div>
+    <label>Story types it may use (none ticked = all)</label><div class="checks">${d.archetypes.map((a) => `<label><input type="checkbox" name="arch" value="${esc(a)}" ${p.archetypes.includes(a) ? "checked" : ""}> ${esc(a.replace(/_/g, " "))}</label>`).join("")}</div>
+    <label>Host: one presenter for every video (empty name = the studio's default hosts)</label>
+    <div class="two"><input type="text" name="host_name" placeholder="Name" value="${esc(h.name)}"><select name="host_voice">${d.personas.map((v) => `<option ${v === (h.voice_persona || "warm") ? "selected" : ""}>${v}</option>`).join("")}</select></div>
+    <div class="two" style="margin-top:10px"><input type="text" name="host_role" placeholder="Role, e.g. Football" value="${esc(h.role)}"><input type="text" name="host_character" placeholder="Character, e.g. a sharp, warm pundit" value="${esc(h.character)}"></div>
+    <div class="two"><div><label>Channel hashtag</label><input type="text" name="hashtag" value="${esc(p.hashtag)}"></div>
+    <div><label>When a video is finished</label><select name="mode"><option value="DRAFT" ${p.publish.mode === "DRAFT" ? "selected" : ""}>Save as a Facebook draft for me to review</option><option value="PUBLISHED" ${p.publish.mode === "PUBLISHED" ? "selected" : ""}>Publish straight away</option></select></div></div>
+    <div class="checks"><label><input type="checkbox" name="enabled" ${p.publish.enabled ? "checked" : ""}> Send finished videos to this page's Facebook Page</label></div>
+    <label>Place ids (one per line: <code>Place name=facebook place id</code>)</label><textarea name="places">${esc(Object.entries(p.publish.places || {}).map(([k, v]) => k + "=" + v).join("\n"))}</textarea>
+    <div class="row" style="margin-top:16px"><button class="btn" type="submit">${isNew ? "Create page" : "Save changes"}</button>${isNew ? "" : '<button class="btn danger" type="button" id="del">Delete page</button>'}</div></form>`;
+  if (!isNew) fbCard(p);
+  $("#pf").onsubmit = guard(async (e) => {
+    e.preventDefault();
+    const f = new FormData(e.target), lines = (k) => (f.get(k) || "").split("\n").map((s) => s.trim()).filter(Boolean);
+    const body = { name: f.get("name"), region: f.get("region"), beat: f.get("beat"), queries: lines("queries"), include_trends: f.has("include_trends"), archetypes: f.getAll("arch"), hashtag: f.get("hashtag"),
+      host: f.get("host_name").trim() ? { name: f.get("host_name"), role: f.get("host_role"), voice_persona: f.get("host_voice"), character: f.get("host_character") } : {},
+      publish: { ...(isNew ? {} : p.publish), enabled: f.has("enabled"), mode: f.get("mode"),
+        places: Object.fromEntries(lines("places").filter((l) => l.includes("=")).map((l) => [l.slice(0, l.indexOf("=")).trim(), l.slice(l.indexOf("=") + 1).trim()])) } };
+    const saved = isNew ? await api("/pages", "POST", { slug: f.get("slug"), ...body }) : await api("/pages/" + p.slug, "PUT", body);
+    toast(isNew ? "Page created. Now connect its Facebook Page." : "Saved", true); await refresh(); go(saved.slug, "settings");
+  });
+  if (!isNew) $("#del").onclick = guard(async () => {
+    if (!confirm(`Delete page “${p.name}”? Its videos stay on disk.`)) return;
+    await api("/pages/" + p.slug, "DELETE"); toast("Deleted", true); await refresh(); go("today");
+  });
+}
+function fbCard(p) {
+  const el = $("#fbcard"), fb = p.facebook_page;
+  if (fb.connected) {
+    el.innerHTML = `<div class="row between"><div><h3 style="margin:0">Facebook</h3><div>Connected to <b>${esc(fb.name || fb.id)}</b> <span class="sub small">(id ${esc(fb.id)})</span></div></div><button class="btn danger sm" id="fbdis">Disconnect</button></div>`;
+    $("#fbdis").onclick = guard(async () => { if (!confirm("Disconnect this Facebook Page? Videos will no longer be posted.")) return; await api(`/pages/${p.slug}/disconnect`, "POST", {}); await refresh(); render(); });
+    return;
+  }
+  el.innerHTML = `<h3>Connect a Facebook Page</h3><div class="sub small" style="margin-bottom:10px">Videos from “${esc(p.name)}” will be posted to the Page you choose. Credentials are kept in your local .env, never in the page file.</div>
+    <div id="fblist"></div><div class="row"><button class="btn" id="fbfind">Find my Facebook Pages</button><button class="btn ghost" id="fbmore" type="button">Use another token…</button></div>
+    <div id="fbextra" style="display:none"><label>A Facebook user token (lists the Pages you manage)</label><input type="password" id="fbuser" autocomplete="off" placeholder="EAAB…"><div class="hint">Or paste one Page's id and Page token:</div>
+    <div class="two"><input type="text" id="fbid" placeholder="Page id"><input type="password" id="fbpt" autocomplete="off" placeholder="Page token"></div><button class="btn sm" id="fbmanual" style="margin-top:10px">Connect with these</button></div>`;
+  const connect = guard(async (body) => { await api(`/pages/${p.slug}/connect`, "POST", body); toast("Connected", true); await refresh(); render(); });
+  $("#fbmore").onclick = () => ($("#fbextra").style.display = "block");
+  $("#fbfind").onclick = guard(async () => {
+    const token = $("#fbuser").value.trim(), list = await api("/facebook/accounts", "POST", token ? { token } : {});
+    $("#fblist").innerHTML = list.length ? list.map((a) => `<label class="radio"><input type="radio" name="fbp" value="${esc(a.id)}"><span><b>${esc(a.name)}</b> <span class="sub small">${esc(a.category)}</span></span></label>`).join("") + `<button class="btn" id="fbgo" style="margin-bottom:10px">Connect selected</button>` : `<div class="sub" style="margin-bottom:10px">That token manages no Pages.</div>`;
+    if (list.length) $("#fbgo").onclick = () => { const v = document.querySelector("input[name=fbp]:checked"); if (!v) return toast("Choose a Page"); connect({ facebook_page_id: v.value, ...(token ? { token } : {}) }); };
+  });
+  $("#fbmanual").onclick = (e) => { e.preventDefault(); connect({ facebook_page_id: $("#fbid").value.trim(), page_token: $("#fbpt").value.trim() }); };
+}
+
+/* ---------- Studio ---------- */
+function studio(m) {
+  const s = S.data.settings, ps = S.data.pages;
+  m.innerHTML = `<div class="head"><div><h2>Settings &amp; spend</h2><div class="sub">How the whole studio behaves. Applies to every page.</div></div></div>
+    <div class="two" style="align-items:start"><form class="panel" id="sf"><h3>Process</h3>
+      <label>How videos are made</label><select name="orchestration">${S.data.modes.map((x) => `<option value="${x}" ${x === s.orchestration ? "selected" : ""}>${{ lean: "Lean: one pass per step, stops on defects (recommended)", scripted: "Scripted: fixed order, more rework allowed", autonomous: "Autonomous: a producer agent decides" }[x]}</option>`).join("")}</select>
+      <div class="checks"><label><input type="checkbox" name="approve" ${s.approve_script ? "checked" : ""}> Wait for my approval of each script before spending on voice and render (lean)</label></div>
+      <label>Daily AI budget (USD). Runs stop when it is reached.</label><input type="number" step="any" min="0.05" name="budget" value="${s.daily_budget_usd}">
+      <div class="hint">Spent today: ${money(s.spent_today)}</div><div class="row" style="margin-top:16px"><button class="btn" type="submit">Save</button></div></form>
+    <div class="panel"><h3>Spend by page</h3>${ps.length ? `<table><thead><tr><th>Page</th><th>Videos</th><th>Spent</th><th>Per video</th></tr></thead><tbody>${ps.map((p) => `<tr style="cursor:default"><td>${esc(p.name)}</td><td>${p.stats.delivered}</td><td>${money(p.stats.cost_usd)}</td><td>${money(p.stats.usd_per_video)}</td></tr>`).join("")}</tbody></table>` : '<div class="sub">No pages yet.</div>'}
+      ${S.data.legacy.runs ? `<div class="hint">Earlier runs without a page: ${S.data.legacy.runs} runs, ${money(S.data.legacy.cost_usd)}.</div>` : ""}</div></div>`;
+  $("#sf").onsubmit = guard(async (e) => {
+    e.preventDefault(); const f = new FormData(e.target);
+    await api("/settings", "PUT", { orchestration: f.get("orchestration"), approve_script: f.has("approve"), daily_budget_usd: f.get("budget") });
+    toast("Saved", true); await refresh(); render();
+  });
+}
+
+/* ---------- Run drawer (review, approve, post) ---------- */
+function closeDrawer() { $("#drawer").classList.remove("open"); }
+const openRun = guard(async (id) => {
+  const d = await api("/runs/" + encodeURIComponent(id)), f = (n) => `/files/${encodeURIComponent(d.run_id)}/${n}`;
+  const video = d.files.includes("video.mp4") ? "video.mp4" : d.files.includes("rejected.mp4") ? "rejected.mp4" : null, post = d.publish || {};
+  const act = (a, label, cls = "") => `<button class="btn ${cls}" data-a="${a}">${label}</button>`;
+  const buttons = [
+    d.status === "awaiting_approval" ? act("approve", "Approve script") : "",
+    d.status === "andon_cost" ? act("continue", "Cost is fine, continue") : "",
+    d.status === "delivered" && !["published", "draft"].includes(post.status) ? act("draft", "Save as Facebook draft") + act("publish", "Publish now") : "",
+    d.status === "delivered" ? act("preview-post", "Preview post text", "ghost") : "",
+    !["delivered", "planned", "running", "awaiting_approval", "andon_cost"].includes(d.status) && d.orchestration === "lean" ? act("retry", "Retry from where it stopped") : "",
+  ].join("");
+  $("#drawer").innerHTML = `<div class="row between"><h3 style="margin:0">${esc(d.topic || d.run_id)}</h3><button class="btn ghost sm" id="dclose">Close</button></div>
+    <div class="sub small">${esc(d.angle || "")}</div>
+    <div class="row" style="margin:10px 0">${statusPill(d.status)}${d.page ? `<span class="pill">${esc(pageName(d.page))}</span>` : ""}<span class="pill">${esc(d.archetype || "")}</span><span class="pill">${money(d.cost_usd)}</span>${post.status ? `<span class="pill ${post.status === "published" ? "ok" : ""}">${esc(post.status)}</span>` : ""}</div>
+    ${d.reason ? `<div class="pill warn" style="white-space:normal;margin-bottom:8px">${esc(d.reason)}</div>` : ""}
+    ${video ? `<video controls preload="metadata" src="${f(video)}" ${d.files.includes("thumbnail.png") ? `poster="${f("thumbnail.png")}"` : ""}></video>` : ""}
+    ${post.url ? `<p><a style="color:var(--accent)" target="_blank" rel="noopener" href="${esc(post.url)}">Open on Facebook</a></p>` : post.detail ? `<p class="hint">${esc(post.detail)}</p>` : ""}
+    <div class="row" style="margin:14px 0">${buttons}</div>
+    ${d.status === "awaiting_approval" ? `<h3>Script to approve</h3><pre>${esc(d.script || "No script file found for this run.")}</pre><label>Not right? Say what to change, then send it back for one rewrite</label><textarea id="note" placeholder="Open with the 40% figure; drop the second quote"></textarea><button class="btn ghost" id="reject" style="margin-top:8px">Send back with note</button>` : d.script ? `<details><summary class="sub">Script</summary><pre>${esc(d.script)}</pre></details>` : ""}
+    <details><summary class="sub">Run report</summary><pre>${esc(d.report || "no report")}</pre></details>`;
+  $("#drawer").classList.add("open");
+  $("#dclose").onclick = closeDrawer;
+  const done = async (msg) => { toast(msg, true); closeDrawer(); await refresh(); render(); };
+  $("#drawer").querySelectorAll("[data-a]").forEach((b) => (b.onclick = guard(async () => {
+    if (b.dataset.a === "publish" && !confirm("Publish this video to Facebook now?")) return;
+    await api(`/runs/${encodeURIComponent(id)}/${b.dataset.a}`, "POST", {}); await done("Started. Progress is in Jobs below.");
+  })));
+  const rej = $("#reject");
+  if (rej) rej.onclick = guard(async () => { await api(`/runs/${encodeURIComponent(id)}/reject`, "POST", { note: $("#note").value }); await done("Sent back for a rewrite."); });
+});
+
+/* ---------- Jobs ---------- */
+function jobs() {
+  const js = S.data.jobs, el = $("#jobs"), running = js.filter((j) => j.status === "running").length;
+  el.style.display = js.length ? "block" : "none";
+  const open = el.querySelector("details")?.open ?? running > 0;
+  el.innerHTML = `<details ${open ? "open" : ""}><summary>Jobs${running ? ` · ${running} running` : ""}</summary>` +
+    js.map((j) => `<div style="margin:8px 0"><span class="pill ${j.status === "running" ? "blue" : j.status === "done" || j.status === "finished" ? "ok" : "bad"}">${esc(j.status)}</span> ${esc(j.label)} <span class="sub small">${esc(j.started)}</span>
+      <details><summary class="sub small">log</summary><pre>${esc(j.log || "(no output yet)")}</pre></details></div>`).join("") + `</details>`;
+}
+
+let busy = false;
+setInterval(async () => {
+  if (busy || !S.data) return;
+  busy = true;
+  try {
+    const was = JSON.stringify([S.data.inbox.map((i) => i.run_id + i.kind), S.data.jobs.map((j) => j.id + j.status), S.data.pages.map((p) => p.running)]);
+    await refresh();
+    const now = JSON.stringify([S.data.inbox.map((i) => i.run_id + i.kind), S.data.jobs.map((j) => j.id + j.status), S.data.pages.map((p) => p.running)]);
+    if (was !== now && (S.view === "today" || (S.tab === "runs" && page()))) render();
+  } catch {} finally { busy = false; }
+}, 4000);
+
+refresh().then(render).catch((e) => toast(e.message));
+</script>
+</body>
+</html>

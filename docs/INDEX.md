@@ -13,7 +13,10 @@
 3. Next: **[FEATURES.md](FEATURES.md)** - See all capabilities
 
 ### For Developers
+0. **[PAGES.md](PAGES.md)** - Pages: many channels (host, beat, region, Facebook Page) on one pipeline, CLI + console
 0. **[STUDIO.md](STUDIO.md)** - Agentic studio crew, ports/adapters, quality gates, unit economics, evolution
+0. **[DESIGN.md](DESIGN.md)** - Reel design system: safe areas, type scale, captions, contrast, audit
+0. **[LEAN.md](LEAN.md)** - The lean production line: standard work, approval, resume, the lab, cost accounting
 1. **[INTEGRATION_COMPLETE.md](INTEGRATION_COMPLETE.md)** - What's implemented
 2. **[LAYERS.md](LAYERS.md)** - Multi-layer framework specification
 3. **[FRAMEWORK.md](FRAMEWORK.md)** - Design decisions and architecture

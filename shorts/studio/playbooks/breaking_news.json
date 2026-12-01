@@ -15,9 +15,9 @@
   "story": {
     "framework": "Inverted pyramid with a human stake: what happened -> who it hits -> why now -> what next.",
     "structure": [
-      "hook: the consequence in one concrete image, no topic name yet",
-      "title: the event, named plainly",
-      "2-4 beats of verified facts, each attributed",
+      "hook: the consequence in one concrete image, with its scale",
+      "context: what the subject is and why it matters, in one or two lines",
+      "2-4 beats telling what happened in causal order, each adding one verified fact",
       "turn: the overlooked detail that reframes it",
       "end: what to watch next + question"
     ],
@@ -29,9 +29,9 @@
     "tone": "urgent but composed; precise; zero speculation",
     "values": "viewer leaves knowing exactly what changed and whether it affects them",
     "rules": [
-      "Attribute every claim to its outlet",
+      "Name the key source once in the voice; on-screen labels carry the rest",
       "Say what is NOT known yet",
-      "Dates and numbers only from headlines"
+      "Dates and numbers only from the dossier or headlines"
     ],
     "avoid": [
       "speculation framed as fact",
@@ -42,7 +42,45 @@
       30,
       75
     ],
-    "wpm": 160
+    "wpm": 160,
+    "questions": [
+      {
+        "id": "what",
+        "ask": "What happened, in plain words?",
+        "required": true
+      },
+      {
+        "id": "where",
+        "ask": "Where is this, and what is the place or thing involved?",
+        "required": true
+      },
+      {
+        "id": "why",
+        "ask": "Why did it happen?",
+        "required": true
+      },
+      {
+        "id": "who",
+        "ask": "Who is affected, and how many?",
+        "required": true,
+        "figures": true
+      },
+      {
+        "id": "you",
+        "ask": "What does it mean for me - should I do anything?",
+        "required": true
+      },
+      {
+        "id": "next",
+        "ask": "What happens next, and what is still unknown?",
+        "required": true
+      },
+      {
+        "id": "when",
+        "ask": "When did it happen?",
+        "required": false
+      }
+    ]
   },
   "edit": {
     "rhythm": "brisk",

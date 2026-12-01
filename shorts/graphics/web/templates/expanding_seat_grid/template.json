@@ -1,0 +1,17 @@
+{
+  "purpose": "Reveal new rows of an illustrative seat grid while a highlighted bloc grows and its percentage share stays fixed.",
+  "use_when": "Use two illustrative snapshots in increasing order. Put the highlighted seat count in value and the full seat count in total. Both totals must be multiples of ten, at most 150, and the same whole number of columns must be highlighted in both snapshots. Include a note identifying the figures as illustrative.",
+  "item_fields": ["label", "value", "total"],
+  "min_items": 2,
+  "max_items": 2,
+  "numeric": true,
+  "fallback": "compare",
+  "example": {
+    "title": "More seats, same share",
+    "note": "Illustration — not actual Lok Sabha seats",
+    "items": [
+      {"label": "Before", "value": 20, "total": 100, "display": "20 of 100 seats"},
+      {"label": "After", "value": 30, "total": 150, "display": "30 of 150 seats"}
+    ]
+  }
+}

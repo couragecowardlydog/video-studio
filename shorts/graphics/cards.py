@@ -1,9 +1,11 @@
 """Card layouts for footage beats: hook, title, text (chapter kicker), stat, headline, end."""
 from PIL import Image, ImageDraw, ImageFilter
 
-from ..core import ACCENT, FPS, HIGHLIGHT, MARGIN_X, TEXT_W, W, WHITE, ease_out, font, norm_word
+from ..core import ACCENT, FPS, HIGHLIGHT, MARGIN_X, RED, TEXT_W, W, WHITE, ease_out, norm_word, role
+from ..design import BG, HEADER_Y, PAPER, PAPER_INK, SECTION_STYLES, section_for
 from ..timeline import find_phrase
-from .text import El, accent_bar, fade, gradient, kicker_el, lines_els, parse_stat, source_el, text_img, wrap
+from .text import (KICKER_H, El, fade, fit_stat, gradient, kicker_el, lines_els, parse_stat, qualifier_el,
+                   source_el, split_qualifier, text_img, wrap)
 
 _SCRIMS = {}
 
@@ -20,11 +22,19 @@ class BeatGraphics:
         self.beat, self.frames, self.els, self.counter, self.events = beat, frames, [], None, []
         self.tokens = [{**t, "s": t["s"] - t0, "e": t["e"] - t0} for t in tokens]
         self.headline = None
+        self.section = section_for(beat=beat, index=beat.get("index", 0), total=max(1, beat.get("index", 0) + 1))
+        self.component = SECTION_STYLES[self.section]["component"]
+        self.section_card = None
+        self.audit_text = None
         kind = beat["kind"]
         self.dim = scrim({"text": "top", "headline": "captions"}.get(kind, "center"))
         if captions_on and kind == "stat":
             self.dim = scrim("center")
-        getattr(self, f"layout_{kind}")(beat)
+        if kind == "text" and self.component in ("rehook", "turn", "recap"):
+            layout = "payoff" if self.component == "recap" else self.component
+            getattr(self, f"layout_{layout}")(beat)
+        else:
+            getattr(self, f"layout_{kind}")(beat)
 
     def word_time(self, phrase, default):
         hit = find_phrase(self.tokens, phrase)
@@ -36,11 +46,10 @@ class BeatGraphics:
         return default
 
     def layout_hook(self, b):
-        fnt = font("bold", 86)
+        fnt, lh = role("hook")
         words = b["text"].split()
         lines = wrap(b["text"], fnt, TEXT_W)
-        lh = 104
-        y0 = 860 - len(lines) * lh // 2
+        y0 = 720 - len(lines) * lh // 2
         step = min(0.11, 1.1 / max(1, len(words)))
         spoken = [t["s"] for t in self.tokens] if len(self.tokens) == len(words) else None
         idx = 0
@@ -52,48 +61,87 @@ class BeatGraphics:
                 self.els.append(El(img, x - pad, y0 + li * lh - pad, t_in, slide=14, fade=0.18))
                 x += fnt.getlength(word + " ")
                 idx += 1
+        if b.get("source"):
+            self.els.append(source_el(b["source"], MARGIN_X, y0 + len(lines) * lh + 24, 0.9))
 
     def layout_title(self, b):
-        self.els += [accent_bar(MARGIN_X, 720, 96, 8, 0.15), kicker_el(b.get("kicker", ""), MARGIN_X, 760, 0.25)]
-        fnt = font("bold", 108)
-        self.els += lines_els(wrap(b["text"], fnt, TEXT_W), fnt, WHITE, MARGIN_X, 820, 118, 0.4)
+        fnt, lh = role("title")
+        self.els.append(kicker_el(b.get("kicker", ""), MARGIN_X, 700, 0.25))
+        self.els += lines_els(wrap(b["text"], fnt, TEXT_W), fnt, WHITE, MARGIN_X, 700 + KICKER_H + 36, lh, 0.4)
 
     def layout_text(self, b):
         """Chapter marker only: the captions carry the words."""
-        top = 250
-        self.els += [accent_bar(MARGIN_X, top, 8, 92 if b.get("source") else 44, 0.15),
-                     kicker_el(b.get("kicker", ""), MARGIN_X + 28, top + 2, 0.2)]
+        self.els.append(kicker_el(b.get("kicker", ""), MARGIN_X, HEADER_Y, 0.2))
         if b.get("source"):
-            self.els.append(source_el(b["source"], MARGIN_X + 28, top + 52, 0.4))
+            self.els.append(source_el(b["source"], MARGIN_X, HEADER_Y + KICKER_H + 16, 0.4))
+
+    def layout_rehook(self, b):
+        self._section_card(b, "A NEW QUESTION", ACCENT)
+
+    def layout_turn(self, b):
+        self._section_card(b, "THE TURN", RED)
+
+    def layout_payoff(self, b):
+        self._section_card(b, "THE TAKEAWAY", HIGHLIGHT)
+
+    def _section_card(self, b, label, accent):
+        text = (b.get("text") or b.get("vo", "")).strip()
+        text = text.split("\n", 1)[0].split(". ", 1)[0].strip()
+        if len(text.split()) > 10:
+            text = " ".join(text.split()[:10]).rstrip(",;:") + "..."
+        self.audit_text = text
+        head, head_lh = role("label")
+        lines = wrap(text, head, TEXT_W - 112)[:3]
+        top, left, width, height = 490, MARGIN_X, TEXT_W, 565
+        panel = Image.new("RGBA", (width, height), (0, 0, 0, 0))
+        d = ImageDraw.Draw(panel)
+        d.rounded_rectangle((0, 0, width - 1, height - 1), 28, fill=BG + (242,), outline=accent + (255,), width=4)
+        d.rounded_rectangle((36, 34, width - 36, 42), 4, fill=accent + (255,))
+        tag_f, _ = role("kicker")
+        d.text((40, 82), label, font=tag_f, fill=accent + (255,))
+        for i, line in enumerate(lines):
+            d.text((40, 190 + i * head_lh), line, font=head, fill=WHITE + (255,))
+        if b.get("source"):
+            source_f, _ = role("meta")
+            d.text((40, height - 80), b["source"], font=source_f, fill=(208, 214, 222, 255))
+        self.section_card = (panel, left, top)
+        self.els.append(El(panel, left, top, 0.12, slide=18, fade=0.25))
+        self.dim = scrim("captions")
 
     def layout_stat(self, b):
-        top = 600
+        top = 450
         t0, duration = 0.25, 0.9
         if self.tokens and b.get("value_cue"):
             self.word_time(b["value_cue"], None)
             i, n = find_phrase(self.tokens, b["value_cue"])
             t0 = max(0.0, self.tokens[i]["s"] - 0.08)
             duration = max(0.05, self.tokens[i + n - 1]["e"] - t0)
-        self.els += [accent_bar(MARGIN_X, top, 96, 8, 0.1), kicker_el(b.get("kicker", ""), MARGIN_X, top + 34, 0.15)]
-        self.counter = {"stat": parse_stat(b["value"]), "raw": b["value"], "font": font("condensed_black", 230),
-                        "x": MARGIN_X, "y": top + 80, "t0": t0, "dur": duration}
+        self.els.append(kicker_el(b.get("kicker", ""), MARGIN_X, top, 0.15))
+        qual, figure = split_qualifier(b["value"])
+        y = top + KICKER_H + 30
+        if qual:
+            self.els.append(qualifier_el(qual, MARGIN_X, y, 0.2))
+            y += 64
+        fnt, size = fit_stat(figure)
+        self.counter = {"stat": parse_stat(figure), "raw": figure, "font": fnt, "x": MARGIN_X, "y": y,
+                        "t0": t0, "dur": duration}
         self.events.append((t0 + duration, "hit"))
-        lab = font("medium", 54)
+        lab, lab_lh = role("stat_label")
         lines = wrap(b.get("label", ""), lab, TEXT_W)
-        self.els += lines_els(lines, lab, WHITE, MARGIN_X, top + 360, 66, 0.55)
+        label_y = y + int(size * 1.15) + 20
+        self.els += lines_els(lines, lab, WHITE, MARGIN_X, label_y, lab_lh, 0.55)
         if b.get("source"):
-            self.els.append(source_el(b["source"], MARGIN_X, top + 380 + len(lines) * 66, 0.9))
+            self.els.append(source_el(b["source"], MARGIN_X, label_y + len(lines) * lab_lh + 2, 0.9))
 
     def layout_headline(self, b):
         """A news headline card over blurred footage; the key phrase is highlighted as it is spoken."""
-        pad_x, card_w = 48, W - 2 * 60
-        src_f, date_f, head_f = font("bold", 40), font("regular", 32), font("serif", 66)
+        pad_x, card_w = 48, W - 2 * MARGIN_X
+        (src_f, _), (date_f, _), (head_f, lh) = role("strip_title"), role("meta"), role("headline")
         lines = wrap(b["text"], head_f, card_w - 2 * pad_x)
-        lh = 86
         card_h = 150 + len(lines) * lh + 50
         card = Image.new("RGBA", (card_w, card_h), (0, 0, 0, 0))
         d = ImageDraw.Draw(card)
-        d.rounded_rectangle((0, 0, card_w - 1, card_h - 1), 22, fill=(250, 250, 247, 255))
+        d.rounded_rectangle((0, 0, card_w - 1, card_h - 1), 22, fill=PAPER + (255,))
         d.text((pad_x, 46), b["source"].upper(), font=src_f, fill=(20, 20, 20, 255))
         if b.get("date"):
             sw = src_f.getlength(b["source"].upper())
@@ -112,7 +160,7 @@ class BeatGraphics:
         text_layer = Image.new("RGBA", card.size, (0, 0, 0, 0))
         td = ImageDraw.Draw(text_layer)
         for li, line in enumerate(lines):
-            td.text((pad_x, 140 + li * lh), line, font=head_f, fill=(17, 17, 17, 255))
+            td.text((pad_x, 140 + li * lh), line, font=head_f, fill=PAPER_INK + (255,))
         shadow = Image.new("RGBA", (card_w + 80, card_h + 80), (0, 0, 0, 0))
         ImageDraw.Draw(shadow).rounded_rectangle((40, 50, card_w + 40, card_h + 50), 22, fill=(0, 0, 0, 150))
         shadow = shadow.filter(ImageFilter.GaussianBlur(18))
@@ -128,20 +176,23 @@ class BeatGraphics:
                     break
         t_hl = self.word_time(b.get("highlight_cue") or hl or "", 1.0) if hl else None
         top = 560
-        self.headline = {"card": card, "text": text_layer, "shadow": shadow, "x": 60, "y": top,
+        self.headline = {"card": card, "text": text_layer, "shadow": shadow, "x": MARGIN_X, "y": top,
                          "span": span, "t_hl": t_hl, "t_in": 0.15}
         if b.get("kicker"):
-            self.els += [accent_bar(MARGIN_X, top - 100, 96, 8, 0.1), kicker_el(b["kicker"], MARGIN_X, top - 70, 0.15)]
+            self.els.append(kicker_el(b["kicker"], MARGIN_X, top - KICKER_H - 28, 0.15))
 
     def layout_end(self, b):
-        fnt = font("bold", 92)
+        if b.get("brand"):
+            self.els.append(kicker_el(b["brand"], MARGIN_X, HEADER_Y, 0.1))
+        fnt, lh = role("end")
         lines = wrap(b["text"], fnt, TEXT_W)
-        y0 = 800 - len(lines) * 108 // 2
-        self.els += lines_els(lines, fnt, WHITE, MARGIN_X, y0, 108, 0.3, stagger=0.25, center=True)
+        y0 = 760 - len(lines) * lh // 2
+        self.els += lines_els(lines, fnt, WHITE, MARGIN_X, y0, lh, 0.3, stagger=0.25, center=True)
         if b.get("cta"):
-            img, pad = text_img(b["cta"], font("medium", 46), ACCENT)
+            cta_f, _ = role("cta")
+            img, pad = text_img(b["cta"], cta_f, ACCENT, shadow_strength=1.2)
             t = self.word_time(b["cta_cue"], 1.2) if b.get("cta_cue") else 1.2
-            self.els.append(El(img, (W - img.width) // 2, y0 + len(lines) * 108 + 50 - pad, t))
+            self.els.append(El(img, (W - img.width) // 2, y0 + len(lines) * lh + 50 - pad, t))
 
     # --- per frame ---
     def _out(self, f):
@@ -166,10 +217,10 @@ class BeatGraphics:
     def counter_img(self, t):
         c = self.counter
         if c["stat"] is None:
-            return text_img(c["raw"], c["font"], WHITE)
+            return text_img(c["raw"], c["font"], ACCENT)
         pre, target, suf, dec, commas = c["stat"]
         v = target * ease_out((t - c["t0"]) / c["dur"])
-        return text_img(f"{pre}{v:,.{dec}f}{suf}" if commas else f"{pre}{v:.{dec}f}{suf}", c["font"], WHITE)
+        return text_img(f"{pre}{v:,.{dec}f}{suf}" if commas else f"{pre}{v:.{dec}f}{suf}", c["font"], ACCENT)
 
     def _headline_img(self, hl):
         h = self.headline
@@ -248,15 +299,14 @@ class DataCardsGraphics:
         # Create card image
         from PIL import Image, ImageDraw
         
-        primary_font = font("bold", 72)
-        secondary_font = font("regular", 24)
+        primary_font, secondary_font = role("hook")[0], role("meta")[0]
         
         # Measure text
         primary_width = primary_font.getlength(value_text)
         secondary_width = secondary_font.getlength(self.secondary) if self.secondary else 0
         
         card_width = max(primary_width, secondary_width) + 60
-        card_height = 160 if self.secondary else 100
+        card_height = 220 if self.secondary else 150
         
         # Create card image
         img = Image.new("RGBA", (card_width, card_height), (0, 0, 0, 0))
@@ -268,12 +318,12 @@ class DataCardsGraphics:
         
         # Draw primary value
         x = (card_width - primary_width) / 2
-        d.text((x, 20), value_text, font=primary_font, fill=self.color_rgb + (255,))
+        d.text((x, 22), value_text, font=primary_font, fill=self.color_rgb + (255,))
         
         # Draw secondary label
         if self.secondary:
             x = (card_width - secondary_width) / 2
-            d.text((x, 110), self.secondary, font=secondary_font, fill=(200, 200, 200, 255))
+            d.text((x, 150), self.secondary, font=secondary_font, fill=(200, 200, 200, 255))
         
         return img
     

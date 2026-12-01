@@ -1,0 +1,11 @@
+{
+  "name": "shorts-web-graphics",
+  "private": true,
+  "description": "JS visual lane: HyperFrames scenes rendered to deterministic MP4 clips (see docs/STUDIO.md).",
+  "license": "UNLICENSED",
+  "engines": {"node": ">=22"},
+  "dependencies": {
+    "hyperframes": "0.9.104",
+    "gsap": "3.13.0"
+  }
+}

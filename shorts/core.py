@@ -8,19 +8,10 @@ import sys
 
 from PIL import ImageFont
 
+from .design import (ACCENT, BG, CAPTION_Y, FPS, GREEN, GREY, H, HIGHLIGHT, MARGIN_X, MIN_TEXT,  # noqa: F401
+                     RED, TEXT_W, TYPE, W, WHITE)
+
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-W, H, FPS = 1080, 1920, 30
-MARGIN_X = 72                 # left edge of text
-TEXT_W = 860                  # keeps clear of the Shorts action buttons on the right
-LOWER_BOTTOM = 1420           # Shorts UI starts below ~1500
-CAPTION_Y = 1300              # centre line of word-by-word captions
-ACCENT = (0, 176, 240)        # DW-like cyan blue
-HIGHLIGHT = (255, 214, 10)    # caption emphasis
-WHITE = (255, 255, 255)
-GREY = (190, 196, 204)
-RED = (235, 64, 52)
-GREEN = (46, 204, 113)
-BG = (11, 15, 20)
 
 HELV = "/System/Library/Fonts/HelveticaNeue.ttc"
 FACE = {"regular": 0, "bold": 1, "condensed_black": 9, "medium": 10, "light": 7}
@@ -54,9 +45,45 @@ def key(*parts):
 
 
 def font(face, size):
-    if face == "serif":
-        return ImageFont.truetype(SERIF, size)
+    path = font_file(face)
+    if path != HELV:
+        return ImageFont.truetype(path, size)
     return ImageFont.truetype(HELV, size, index=FACE[face])
+
+
+# Where the macOS faces are missing (a Linux CI runner), the closest open fonts (apt: fonts-liberation, fonts-dejavu).
+FONT_DIRS = ["/usr/share/fonts", "/usr/local/share/fonts"]
+FALLBACK = {"regular": ["LiberationSans-Regular.ttf", "DejaVuSans.ttf"],
+            "light": ["LiberationSans-Regular.ttf", "DejaVuSans.ttf"],
+            "medium": ["LiberationSans-Regular.ttf", "DejaVuSans.ttf"],
+            "bold": ["LiberationSans-Bold.ttf", "DejaVuSans-Bold.ttf"],
+            "condensed_black": ["LiberationSansNarrow-Bold.ttf", "DejaVuSansCondensed-Bold.ttf",
+                                "LiberationSans-Bold.ttf", "DejaVuSans-Bold.ttf"],
+            "serif": ["LiberationSerif-Bold.ttf", "DejaVuSerif-Bold.ttf"]}
+_FOUND = {}
+
+
+def font_file(face):
+    """The font file for a face: the macOS original when present, else the first installed fallback."""
+    mac = SERIF if face == "serif" else HELV
+    if os.path.exists(mac):
+        return mac
+    if not _FOUND:
+        for d in FONT_DIRS:
+            for root, _, files in os.walk(d):
+                for f in files:
+                    _FOUND.setdefault(f, os.path.join(root, f))
+    for name in FALLBACK[face]:
+        if name in _FOUND:
+            return _FOUND[name]
+    raise OSError(f"no font for '{face}': install fonts-liberation (or fonts-dejavu)")
+
+
+def role(name):
+    """(font, line height) for a design-system type role."""
+    face, size, line_height = TYPE[name]
+    assert size >= MIN_TEXT, f"type role {name} is below the {MIN_TEXT}px legibility floor"
+    return font(face, size), line_height
 
 
 def clamp01(x):

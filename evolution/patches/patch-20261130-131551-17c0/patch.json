@@ -1,0 +1,67 @@
+{
+ "id": "patch-20261130-131551-17c0",
+ "proposal": "evolution/decisions/approval_steps.md",
+ "proposal_key": "graphic:approval_steps",
+ "status": "applied",
+ "attempts": [
+  {
+   "turn": 3,
+   "summary": "Adds the portrait `approval_steps` template for Article 368 amendments that require state ratification. It reveals three unchecked rows in narration order, defaults to cues at 0, 3, and 5 seconds, and keeps the title and source visible through the final hold. Includes an offline registration and validation test. Beat 10 was not rendered here.",
+   "problems": []
+  }
+ ],
+ "summary": "Adds the portrait `approval_steps` template for Article 368 amendments that require state ratification. It reveals three unchecked rows in narration order, defaults to cues at 0, 3, and 5 seconds, and keeps the title and source visible through the final hold. Includes an offline registration and validation test. Beat 10 was not rendered here.",
+ "root_cause": "The registry has no pending-approval checklist, and the generic web template timing replaces explicit item timestamps. The new template supplies its own cue preparation without changing timing for existing templates.",
+ "risk": "low",
+ "validation": {
+  "ok": true,
+  "problems": [],
+  "red": [
+   {
+    "pattern": "test_evolved_approval_steps.py",
+    "ok": false,
+    "code": 1,
+    "tail": "F\n======================================================================\nFAIL: test_registered_example_validates_without_web_lane (test_evolved_approval_steps.ApprovalStepsTest.test_registered_example_validates_without_web_lane)\n----------------------------------------------------------------------\nTraceback (most recent call last):\n  File \"/private/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/studio-patch-_ydte34b/tests/test_evolved_approval_steps.py\", line 11, in test_registered_example_validates_without_web_lane\n    self.assertIn(\"approval_steps\", generated.TEMPLATES)\n    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: 'approval_steps' not found in {'compare': <class 'shorts.graphics.generated.compare.Compare'>, 'counter': <class 'shorts.graphics.generated.counter.Counter'>, 'map': <class 'shorts.graphics.generated.map.Map'>, 'timeline': <class 'shorts.graphics.generated.timeline.Timeline'>, 'route_map': <class 'shorts.graphics.generated.web.Web_route_map'>}\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nFAILED (failures=1)\n"
+   }
+  ],
+  "green": [
+   {
+    "pattern": "test_evolved_approval_steps.py",
+    "ok": true,
+    "code": 0,
+    "tail": ".\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK\n"
+   }
+  ],
+  "suite": {
+   "pattern": "test*.py",
+   "ok": true,
+   "code": 0,
+   "tail": "t594d5mndt47hzfq8f0s80000gp/T/tmpixaqmd4l.json' mode='r' encoding='utf-8'>\n  story = json.load(open(path, encoding=\"utf-8\"))\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n....../private/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/studio-patch-_ydte34b/shorts/story.py:33: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/tmpimr4qqvc.json' mode='r' encoding='utf-8'>\n  story = json.load(open(path, encoding=\"utf-8\"))\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n.../private/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/studio-patch-_ydte34b/shorts/story.py:33: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/tmpj1ufnlby.json' mode='r' encoding='utf-8'>\n  story = json.load(open(path, encoding=\"utf-8\"))\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/private/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/studio-patch-_ydte34b/shorts/story.py:33: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/tmp737ouv00.json' mode='r' encoding='utf-8'>\n  story = json.load(open(path, encoding=\"utf-8\"))\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n../private/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/studio-patch-_ydte34b/shorts/story.py:33: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/tmp4m7kep9b.json' mode='r' encoding='utf-8'>\n  story = json.load(open(path, encoding=\"utf-8\"))\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n./private/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/studio-patch-_ydte34b/shorts/story.py:33: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/tmp0u6g98oa.json' mode='r' encoding='utf-8'>\n  story = json.load(open(path, encoding=\"utf-8\"))\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n.../private/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/studio-patch-_ydte34b/shorts/story.py:33: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/tmpp38yrzw7.json' mode='r' encoding='utf-8'>\n  story = json.load(open(path, encoding=\"utf-8\"))\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/private/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/studio-patch-_ydte34b/tests/test_studio.py:561: ResourceWarning: unclosed file <_io.TextIOWrapper name='/var/folders/nl/nlrt594d5mndt47hzfq8f0s80000gp/T/tmppbjja0r6/runs/20261130-131655-7d8b/report.md' mode='r' encoding='UTF-8'>\n  report = open(os.path.join(memory.run_dir(m[\"run_id\"]), \"report.md\")).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n.\n----------------------------------------------------------------------\nRan 135 tests in 2.092s\n\nOK\n"
+  }
+ },
+ "cost_usd": 0.107198,
+ "changed_lines": 149,
+ "files": {
+  "tests/test_evolved_approval_steps.py": {
+   "base_sha": null,
+   "kind": "test",
+   "after": "import unittest\nfrom unittest.mock import patch\n\nfrom shorts.graphics import generated\nfrom shorts.graphics.generated import web\n\n\nclass ApprovalStepsTest(unittest.TestCase):\n    def test_registered_example_validates_without_web_lane(self):\n        generated.reload()\n        self.assertIn(\"approval_steps\", generated.TEMPLATES)\n        template = generated.TEMPLATES[\"approval_steps\"]\n        with patch.object(web.web_render, \"available\", return_value=False):\n            self.assertEqual(template.problems(template.example), [])\n"
+  },
+  "shorts/graphics/web/templates/approval_steps/template.json": {
+   "base_sha": null,
+   "kind": "fix",
+   "after": "{\n  \"purpose\": \"a three-row checklist of pending approvals, revealed in spoken order with every box staying unchecked; use detail for the voting threshold, note for the source, and at for fallback cue seconds\",\n  \"use_when\": \"the narration covers the remaining approvals for a Constitution of India Article 368 amendment that requires state ratification; do not use this three-step graphic for other amendments. Put the rows in spoken order and use when for the step labels in the timeline fallback\",\n  \"item_fields\": [\"when\", \"label\"],\n  \"min_items\": 3,\n  \"max_items\": 3,\n  \"numeric\": false,\n  \"fallback\": \"timeline\",\n  \"example\": {\n    \"title\": \"Remaining approvals\",\n    \"note\": \"Source: Constitution of India, Article 368\",\n    \"highlight\": -1,\n    \"items\": [\n      {\n        \"when\": \"Step 1\",\n        \"label\": \"Both Houses of Parliament\",\n        \"detail\": \"In each House: a majority of the total membership and at least two-thirds of members present and voting\",\n        \"at\": 0\n      },\n      {\n        \"when\": \"Step 2\",\n        \"label\": \"Ratification by at least half of state legislatures\",\n        \"at\": 3\n      },\n      {\n        \"when\": \"Step 3\",\n        \"label\": \"President\u2019s assent\",\n        \"at\": 5\n      }\n    ]\n  }\n}\n"
+  },
+  "shorts/graphics/web/templates/approval_steps/prepare.py": {
+   "base_sha": null,
+   "kind": "fix",
+   "after": "\"\"\"Preserve explicit cue seconds when no narration phrase matches.\"\"\"\nimport math\n\n\nSAMPLE_CUES = (0, 3, 5)\n\n\ndef prepare(tpl):\n    items = []\n    for item, default in zip(tpl.items, SAMPLE_CUES):\n        at = item.get(\"at\", default)\n        if not isinstance(at, (int, float)) or not math.isfinite(at):\n            at = default\n        items.append({**item, \"at\": tpl.cue(item, at)})\n    return {\"data\": {\"items\": items}, \"assets\": {}}\n"
+  },
+  "shorts/graphics/web/templates/approval_steps/index.html": {
+   "base_sha": null,
+   "kind": "fix",
+   "after": "<!doctype html>\n<!-- Flat checklist adaptation of the ui-3d-reveal registry block (Apache-2.0). -->\n<html lang=\"en\" data-composition-variables='[{\"id\":\"data\",\"type\":\"string\",\"label\":\"Beat data (JSON)\",\"default\":\"{}\"}]'>\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=__W__, height=__H__\" />\n<script src=\"assets/gsap.min.js\"></script>\n<style>\n  * { box-sizing: border-box; }\n  html, body { margin: 0; width: __W__px; height: __H__px; overflow: hidden; background: transparent; }\n  body { color: #fff; font-family: \"Helvetica Neue\", Helvetica, Arial, sans-serif; }\n  #root { position: relative; width: 100%; height: 100%; }\n  #stage { position: absolute; inset: 390px 128px auto 84px; }\n  #title { margin: 0 0 32px; font-size: 62px; line-height: 1.1; text-shadow: 0 3px 14px #000; }\n  #rows { display: grid; gap: 18px; list-style: none; margin: 0; padding: 0; }\n  .row { display: grid; grid-template-columns: 42px minmax(0, 1fr); gap: 24px;\n         padding: 24px 28px; border: 2px solid #546476; border-radius: 20px;\n         background: rgba(12, 20, 31, .94); opacity: 0; visibility: hidden; }\n  .row.highlight { border-color: #70d8ff; }\n  .box { width: 42px; height: 42px; margin-top: 4px; border: 4px solid #e2edf7; border-radius: 8px; }\n  .label { margin: 0; font-size: 44px; font-weight: 700; line-height: 1.13; overflow-wrap: anywhere; }\n  .detail { margin: 10px 0 0; color: #d9e4ee; font-size: 34px; line-height: 1.22; overflow-wrap: anywhere; }\n  #note { margin: 24px 0 0; color: #fff; font-size: 30px; line-height: 1.25; text-shadow: 0 2px 10px #000, 0 2px 4px #000; }\n</style>\n</head>\n<body>\n<div id=\"root\" data-composition-id=\"main\" data-start=\"0\" data-duration=\"__DURATION__\" data-width=\"__W__\" data-height=\"__H__\">\n  <div id=\"layer\" class=\"clip\" data-start=\"0\" data-duration=\"__DURATION__\" data-track-index=\"0\">\n    <div id=\"stage\">\n      <h1 id=\"title\"></h1>\n      <ol id=\"rows\"></ol>\n      <p id=\"note\"></p>\n    </div>\n  </div>\n</div>\n<script>\n  const D = __DURATION__;\n  const data = JSON.parse(window.__hyperframes.getVariables().data || \"{}\");\n  const tl = gsap.timeline({ paused: true });\n  document.getElementById(\"title\").textContent = data.title || \"\";\n  document.getElementById(\"note\").textContent = data.note || \"\";\n\n  const rows = document.getElementById(\"rows\");\n  const items = data.items || [];\n  const duration = Number.isFinite(data.duration) && data.duration > 0 ? Math.min(D, data.duration) : D;\n  const enter = Math.min(0.32, duration / 3);\n  const hold = Math.min(0.55, duration / 4);\n  const latest = Math.max(0, duration - enter - hold);\n  let previous = 0;\n  const cues = items.map((item, i) => {\n    const at = Number.isFinite(item.at) ? item.at : [0, 3, 5][i];\n    previous = Math.max(previous, at);\n    return previous;\n  });\n  const last = cues[cues.length - 1] || 0;\n  // Short beats still show every row and leave a final hold.\n  const scale = last > latest ? latest / last : 1;\n\n  items.forEach((item, i) => {\n    const row = document.createElement(\"li\");\n    row.className = \"row\" + (i === data.highlight ? \" highlight\" : \"\");\n    const box = document.createElement(\"span\");\n    box.className = \"box\";\n    box.setAttribute(\"role\", \"checkbox\");\n    box.setAttribute(\"aria-checked\", \"false\");\n    box.setAttribute(\"aria-label\", item.label);\n    const copy = document.createElement(\"div\");\n    const label = document.createElement(\"p\");\n    label.className = \"label\";\n    label.textContent = item.label;\n    copy.appendChild(label);\n    if (item.detail) {\n      const detail = document.createElement(\"p\");\n      detail.className = \"detail\";\n      detail.textContent = item.detail;\n      copy.appendChild(detail);\n    }\n    row.append(box, copy);\n    rows.appendChild(row);\n    tl.fromTo(row, { autoAlpha: 0, y: 16 },\n      { autoAlpha: 1, y: 0, duration: enter, ease: \"power2.out\", immediateRender: false }, cues[i] * scale);\n  });\n  tl.set({}, {}, D);\n  window.__timelines = window.__timelines || {};\n  window.__timelines[\"main\"] = tl;\n</script>\n</body>\n</html>\n"
+  }
+ },
+ "status_at": "2026-11-30T13:16:58"
+}

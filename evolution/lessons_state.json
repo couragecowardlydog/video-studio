@@ -1,0 +1,17 @@
+{
+ "L-9ce9e0a880": {
+  "status": "retired",
+  "reason": "contradicts the host_sign_on house rule (story first, then sign-on); learned from an EP instruction that read as host-first",
+  "at": "2026-11-30T12:44:17"
+ },
+ "L-65910ca839": {
+  "status": "retired",
+  "reason": "contradicts the host_sign_on house rule (story first, then sign-on); learned from an EP instruction that read as host-first",
+  "at": "2026-11-30T12:44:17"
+ },
+ "L-784d43025e": {
+  "status": "retired",
+  "reason": "contradicts the host_sign_on house rule (story first, then sign-on); learned from an EP instruction that read as host-first",
+  "at": "2026-11-30T12:44:17"
+ }
+}

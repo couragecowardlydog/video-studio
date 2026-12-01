@@ -5,9 +5,10 @@ import math
 from PIL import Image, ImageDraw, ImageFilter
 
 from ..core import ACCENT, FPS, GREEN, GREY, MARGIN_X, RED, W, WHITE, clamp01, ease_in_out, ease_out, font
+from ..design import HEADER_Y
 from ..providers.market import resolve
 from ..timeline import find_phrase
-from .text import El, accent_bar, fade, kicker_el, text_img
+from .text import El, fade, kicker_el, text_img
 
 CX0, CX1, CY0, CY1 = MARGIN_X, W - MARGIN_X - 40, 640, 1140
 CALLOUT_Y = 330
@@ -51,8 +52,7 @@ class ChartGraphics:
         self.base = self._base()
 
         t_in = -1 if cont_in else 0.1
-        self.els = [accent_bar(MARGIN_X, 200, 96, 8, t_in),
-                    kicker_el(beat.get("kicker") or cfg.get("title", ""), MARGIN_X, 232, t_in)]
+        self.els = [kicker_el(beat.get("kicker") or cfg.get("title", ""), MARGIN_X, HEADER_Y, t_in)]
         self.marks = []
         for m in beat.get("marks", []):
             self.marks.append(self._mark(m))
@@ -100,7 +100,7 @@ class ChartGraphics:
     def _base(self):
         img = Image.new("RGBA", (W, 1920), (0, 0, 0, 0))
         d = ImageDraw.Draw(img)
-        lab = font("regular", 28)
+        lab = font("regular", 30)
         v = 0
         while v <= self.ymax + 1e-9:
             y = CY1 - (CY1 - CY0) * v / self.ymax
@@ -119,7 +119,7 @@ class ChartGraphics:
                 last_month = (d_.year, d_.month)
         note = self.cfg.get("note")
         if note:
-            d.text((CX0, CY1 + 70), note, font=font("regular", 26), fill=(150, 156, 164, 255))
+            d.text((CX0, CY1 + 70), note, font=font("regular", 30), fill=(150, 156, 164, 255))
         return img
 
     def _mark(self, m):

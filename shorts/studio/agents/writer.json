@@ -1,0 +1,6 @@
+{
+  "agent": "writer",
+  "version": 1,
+  "purpose": "writes the narration in the host's voice",
+  "craft": []
+}

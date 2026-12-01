@@ -1,0 +1,139 @@
+# Unattended reels: every 30 minutes one pass of `python -m shorts.studio autopost`.
+# Each pass reads posted reels' analytics back (and lets the analyst learn from matured ones), then makes and
+# posts at most one reel if one is due: REELS_PER_DAY spread evenly over the day, only QA-passed ("delivered")
+# runs are posted, within the daily AI budget and Facebook's 30-reels-per-24h API cap.
+#
+# Settings (repo Settings -> Secrets and variables -> Actions):
+#   secrets   OPENAI_API_KEY TAVILY_API_KEY PEXELS_API_KEY FREESOUND_API_KEY META_PAGE_ID META_PAGE_TOKEN
+#   variables REELS_PER_DAY (default 6, max 30)  DAILY_BUDGET_USD (default 10)  STUDIO_PAGE (optional page slug)
+#             AUTOPOST_PAUSED=true stops new reels (analytics still sync)
+#
+# The studio's memory (run records, analytics, lessons, agent craft) lives on the `studio-state` branch
+# (small JSON/text only; videos are not kept there) and is committed back after every pass.
+name: Autopost reels
+
+on:
+  schedule:
+    - cron: "7,37 * * * *"
+  workflow_dispatch:
+    inputs:
+      publish:
+        description: "Post the reel to Facebook (off = make it, post nothing)"
+        type: boolean
+        default: true
+      per_day:
+        description: "Override REELS_PER_DAY for this pass"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: autopost
+  cancel-in-progress: false
+
+env:
+  TZ: Asia/Kolkata
+  PYTHONUNBUFFERED: "1"
+
+jobs:
+  tick:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check out studio state
+        uses: actions/checkout@v4
+        with:
+          ref: studio-state
+          path: state
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+          cache: pip
+          cache-dependency-path: requirements.txt
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: shorts/graphics/web/package-lock.json
+
+      - name: System packages (ffmpeg, open fonts)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg fonts-liberation fonts-dejavu-core >/dev/null
+
+      - name: Python packages
+        run: pip install -q -r requirements.txt
+
+      - name: Web graphics lane (optional; the pipeline falls back without it)
+        continue-on-error: true
+        working-directory: shorts/graphics/web
+        run: npm ci --no-audit --no-fund
+
+      - name: Speech-alignment model cache
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/huggingface
+          key: whisper-${{ runner.os }}-v1
+
+      - name: Point the studio at the state branch
+        env:
+          BUDGET: ${{ vars.DAILY_BUDGET_USD || '10' }}
+        run: |
+          mkdir -p state/runs state/evolution state/build
+          echo '{"runs_dir": "state/runs", "memory": "state/runs/memory.jsonl", "evolution_dir": "state/evolution", "options": {"jsonl": {"path": "state/runs/metrics.jsonl"}}}' > studio.json
+          python -c 'import json, os; c = json.load(open("ai.json")); c.update(daily_budget_usd=float(os.environ["BUDGET"]), ledger="state/build/ai_usage.jsonl"); json.dump(c, open("ai.ci.json", "w"), indent=1)'
+
+      - name: Autopost
+        env:
+          AI_CONFIG: ai.ci.json
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
+          FREESOUND_CLIENT_ID: ${{ secrets.FREESOUND_CLIENT_ID }}
+          SHUTTERSTOCK_API_KEY: ${{ secrets.SHUTTERSTOCK_API_KEY }}
+          SHUTTERSTOCK_CLIENT_ID: ${{ secrets.SHUTTERSTOCK_CLIENT_ID }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          PER_DAY: ${{ inputs.per_day || vars.REELS_PER_DAY || '6' }}
+          PAUSED: ${{ vars.AUTOPOST_PAUSED || 'false' }}
+          PAGE: ${{ vars.STUDIO_PAGE }}
+          PUBLISH: ${{ github.event_name != 'workflow_dispatch' || inputs.publish }}
+        run: |
+          if [ "$PAUSED" = "true" ]; then
+            python -m shorts.studio insights sync
+            exit 0
+          fi
+          args=(--per-day "$PER_DAY")
+          if [ -n "$PAGE" ]; then args+=(--page "$PAGE"); fi
+          if [ "$PUBLISH" != "true" ]; then args+=(--no-publish); fi
+          python -m shorts.studio autopost "${args[@]}"
+
+      - name: Save studio state
+        if: always()
+        working-directory: state
+        run: |
+          git config user.name "studio-autopost"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -qm "state: autopost ${{ github.run_id }}"
+          for i in 1 2 3; do
+            if git push -q origin HEAD:studio-state; then exit 0; fi
+            git pull -q --rebase origin studio-state
+          done
+          exit 1
+
+      - name: Keep the reel for 7 days
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: reel-${{ github.run_id }}
+          path: state/runs/*/video.mp4
+          if-no-files-found: ignore
+          retention-days: 7

@@ -40,7 +40,45 @@
       30,
       90
     ],
-    "wpm": 175
+    "wpm": 175,
+    "questions": [
+      {
+        "id": "what",
+        "ask": "What happened - the result or the moment?",
+        "required": true
+      },
+      {
+        "id": "who",
+        "ask": "Who did it, and who were they up against?",
+        "required": true
+      },
+      {
+        "id": "stakes",
+        "ask": "What was at stake - standings, a record, a career?",
+        "required": true
+      },
+      {
+        "id": "why",
+        "ask": "How did it happen - the key turning point?",
+        "required": true
+      },
+      {
+        "id": "scale",
+        "ask": "Which number shows how big this is?",
+        "required": true,
+        "figures": true
+      },
+      {
+        "id": "next",
+        "ask": "What happens next for them?",
+        "required": true
+      },
+      {
+        "id": "where",
+        "ask": "Where and when did it happen?",
+        "required": false
+      }
+    ]
   },
   "edit": {
     "rhythm": "fast",

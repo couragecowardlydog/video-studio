@@ -1,0 +1,6 @@
+{
+  "agent": "fact_desk",
+  "version": 1,
+  "purpose": "builds the numbered, sourced dossier and chases gaps",
+  "craft": []
+}

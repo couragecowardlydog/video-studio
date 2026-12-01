@@ -177,7 +177,7 @@ cd /Users/vivekanandan.sakthivelu/Workspace/2.\ Personal/Video-editing
 ```
 
 ### Configuration
-- `.env`: OPENAI_API_KEY, PEXELS_API_KEY, FREESOUND_API_KEY, FREESOUND_CLIENT_ID
+- `.env`: OPENAI_API_KEY, TAVILY_API_KEY (researcher search), PEXELS_API_KEY, FREESOUND_API_KEY, FREESOUND_CLIENT_ID
 - `ai.json`: roles → provider + model, daily budget, search cap
 - `stories/sandisk.json`: template for music + sound + data series
 

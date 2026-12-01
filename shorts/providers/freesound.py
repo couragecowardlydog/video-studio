@@ -6,6 +6,7 @@ Original files would need OAuth2, which this pipeline deliberately avoids.
 import json
 import os
 import re
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -38,18 +39,33 @@ def fetch(query, key, cache_root, count=3, min_seconds=0.0, max_seconds=600.0, l
     """Top `count` CC0 sounds for `query` (most downloaded first). Cached per query."""
     folder = os.path.join(cache_root, _slug(query))
     manifest = os.path.join(folder, "manifest.json")
+    cached, fits = [], []
     if os.path.exists(manifest):
-        items = json.load(open(manifest))
-        if len(items) >= count and all(os.path.exists(i["path"]) for i in items[:count]):
-            return items[:count]
+        cached = [i for i in json.load(open(manifest)) if os.path.exists(i["path"])]
+        # The cache is per query, so a hit must also satisfy this call's duration window.
+        fits = [i for i in cached if min_seconds <= i.get("duration", 0) <= max_seconds]
+        if len(fits) >= count:
+            return fits[:count]
     os.makedirs(folder, exist_ok=True)
+    try:
+        items = _search(query, key, folder, count, min_seconds, max_seconds)
+    except (urllib.error.URLError, OSError) as e:
+        # Freesound down or refusing us (403/429): fall back to what this query already cached.
+        if fits:
+            log(f"    freesound unreachable ({e}); using {len(fits[:count])} cached sound(s) for '{query}'")
+            return fits[:count]
+        raise SystemExit(f"Freesound unreachable ({e}) and nothing cached for '{query}'") from e
+    seen = {i["id"] for i in items}
+    json.dump(items + [i for i in cached if i["id"] not in seen], open(manifest, "w"), indent=1)
+    log(f"    freesound '{query}': {len(items)} sound(s)")
+    return items
+
+
+def _search(query, key, folder, count, min_seconds, max_seconds):
     params = {"query": query, "filter": f"{CC0} duration:[{min_seconds} TO {max_seconds}]",
               "fields": FIELDS, "page_size": max(count, 5), "sort": "downloads_desc"}
     results = json.loads(_get(f"{API}/search/?{urllib.parse.urlencode(params)}", key))["results"]
-    items = [_download(s, key, folder) for s in results[:count]]
-    json.dump(items, open(manifest, "w"), indent=1)
-    log(f"    freesound '{query}': {len(items)} sound(s)")
-    return items
+    return [_download(s, key, folder) for s in results[:count]]
 
 
 def by_id(sound_id, key, cache_root):
@@ -59,7 +75,10 @@ def by_id(sound_id, key, cache_root):
     if os.path.exists(meta):
         return json.load(open(meta))
     os.makedirs(folder, exist_ok=True)
-    s = json.loads(_get(f"{API}/sounds/{sound_id}/?fields={FIELDS}", key))
+    try:
+        s = json.loads(_get(f"{API}/sounds/{sound_id}/?fields={FIELDS}", key))
+    except (urllib.error.URLError, OSError) as e:
+        raise SystemExit(f"Freesound unreachable ({e}); pinned sound {sound_id} is not cached") from e
     if "publicdomain/zero" not in s["license"]:
         raise SystemExit(f"Freesound {sound_id} is not CC0 ({s['license']}); pick another sound.")
     item = _download(s, key, folder)

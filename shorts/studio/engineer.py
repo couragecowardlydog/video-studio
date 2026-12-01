@@ -44,6 +44,10 @@ DEFAULTS = {
     "max_turns": 4,
     "max_context_chars": 60000,
     "max_cost_usd": 0.50,
+    # Refuse to start (and spend) while the untouched suite is already red.
+    "require_green_baseline": True,
+    # File types fix edits may touch; the web-template builder widens this to html/json/js/css.
+    "extensions": [".py"],
 }
 NEW_TEST = re.compile(r"^tests/test_evolved_[a-z0-9_]+\.py$")
 SECRET_ENV = re.compile(r"KEY|TOKEN|SECRET|PASSWORD|CREDENTIAL", re.I)
@@ -53,8 +57,8 @@ class PatchError(ValueError):
     pass
 
 
-def settings():
-    return {**DEFAULTS, **plugins.config().get("code_evolution", {})}
+def settings(overrides=None):
+    return {**DEFAULTS, **plugins.config().get("code_evolution", {}), **(overrides or {})}
 
 
 def _root(cfg):
@@ -99,8 +103,8 @@ def check_path(rel, cfg, kind):
             raise PatchError(f"{norm}: tests must be new files named tests/test_evolved_<name>.py")
     elif not any(norm == p or (p.endswith("/") and norm.startswith(p)) for p in cfg["allowed_paths"]):
         raise PatchError(f"{norm}: outside allowed_paths {cfg['allowed_paths']}")
-    elif not norm.endswith(".py"):
-        raise PatchError(f"{norm}: only Python source may be edited")
+    elif kind != "test" and not norm.endswith(tuple(cfg.get("extensions") or [".py"])):
+        raise PatchError(f"{norm}: only {', '.join(cfg.get('extensions') or ['.py'])} files may be edited")
     root = _root(cfg)
     if not os.path.realpath(os.path.join(root, norm)).startswith(root + os.sep):
         raise PatchError(f"{norm}: escapes the repository")
@@ -125,6 +129,8 @@ def build_patch(edits, cfg):
         f = files[path]
         if f["kind"] != kind:
             raise PatchError(f"{path}: mixes fix and test edits")
+        if cfg.get("new_files_only") and f["before"] is not None:
+            raise PatchError(f"{path}: already exists; this build may only add new files")
         find, replace = e.get("find") or "", e.get("replace") or ""
         if f["before"] is None:
             if find:
@@ -152,9 +158,14 @@ def build_patch(edits, cfg):
         raise PatchError(f"{changed} changed lines (max {cfg['max_changed_lines']})")
     for path, f in files.items():
         try:
-            compile(f["after"], path, "exec")
+            if path.endswith(".py"):
+                compile(f["after"], path, "exec")
+            elif path.endswith(".json"):
+                json.loads(f["after"])
         except SyntaxError as e:
             raise PatchError(f"{path}: syntax error line {e.lineno}: {e.msg}") from None
+        except ValueError as e:
+            raise PatchError(f"{path}: invalid JSON: {e}") from None
     return {"files": files, "diff": "".join(diff), "changed_lines": changed}
 
 
@@ -171,18 +182,34 @@ def run_tests(cwd, cfg, pattern="test*.py"):
         return {"pattern": pattern, "ok": False, "code": None, "tail": f"timeout after {cfg['test_timeout_s']}s"}
 
 
-def validate(patch, cfg):
-    """Red/green in a sandbox copy. Returns {"ok", "red": [...], "green": [...], "suite": {...}}."""
+def _sandbox(cfg):
+    """A throwaway copy of the repo (what the engineer's patches are tested in)."""
     root = _root(cfg)
     sandbox = tempfile.mkdtemp(prefix="studio-patch-")
+    for item in cfg["sandbox_include"]:
+        src = os.path.join(root, item)
+        if os.path.isdir(src):
+            shutil.copytree(src, os.path.join(sandbox, item),
+                            ignore=shutil.ignore_patterns("__pycache__", "*.pyc", "node_modules"))
+        elif os.path.exists(src):
+            shutil.copy2(src, os.path.join(sandbox, item))
+    return sandbox
+
+
+def baseline(cfg):
+    """The full suite on an untouched sandbox copy. A patch cannot validate on a red baseline, so this is checked
+    before any model call is paid for (four Nov 30 builds failed that way)."""
+    sandbox = _sandbox(cfg)
     try:
-        for item in cfg["sandbox_include"]:
-            src = os.path.join(root, item)
-            if os.path.isdir(src):
-                shutil.copytree(src, os.path.join(sandbox, item),
-                                ignore=shutil.ignore_patterns("__pycache__", "*.pyc"))
-            elif os.path.exists(src):
-                shutil.copy2(src, os.path.join(sandbox, item))
+        return run_tests(sandbox, cfg)
+    finally:
+        shutil.rmtree(sandbox, ignore_errors=True)
+
+
+def validate(patch, cfg):
+    """Red/green in a sandbox copy. Returns {"ok", "red": [...], "green": [...], "suite": {...}}."""
+    sandbox = _sandbox(cfg)
+    try:
         tests = sorted(p for p, f in patch["files"].items() if f["kind"] == "test")
         for p in tests:
             _write(os.path.join(sandbox, p), patch["files"][p]["after"])
@@ -229,14 +256,15 @@ If a previous attempt is shown with its test output, fix what it reports."""
 
 def _index(cfg):
     root, out = _root(cfg), []
-    for base in cfg["allowed_paths"] + ["tests/"]:
+    for base in cfg["allowed_paths"] + list(cfg.get("read_paths") or []) + ["tests/"]:
         top = os.path.join(root, base)
         if os.path.isfile(top):
             out.append(base)
             continue
         for dirpath, dirs, names in os.walk(top):
-            dirs[:] = [d for d in dirs if d != "__pycache__"]
-            out += [os.path.relpath(os.path.join(dirpath, n), root).replace(os.sep, "/") for n in names if n.endswith(".py")]
+            dirs[:] = [d for d in dirs if d not in ("__pycache__", "node_modules")]
+            exts = tuple(set(cfg.get("extensions") or [".py"]) | {".py"})
+            out += [os.path.relpath(os.path.join(dirpath, n), root).replace(os.sep, "/") for n in names if n.endswith(exts)]
     return sorted(set(out))
 
 
@@ -261,18 +289,29 @@ def _proposal_key(text):
     return m.group(1) if m else ""
 
 
-def fix(proposal_path, log=print):
-    """Run the engineer on one proposal. Returns the patch record (status validated | failed | declined)."""
-    cfg = settings()
+def fix(proposal_path, log=print, overrides=None):
+    """Run the engineer on one proposal. Returns the patch record (status validated | failed | declined | blocked).
+
+    overrides: per-call boundaries on top of `code_evolution` (the in-run graphics builder narrows
+    allowed_paths to the template package and sets new_files_only)."""
+    cfg = settings(overrides)
     proposal = _read(proposal_path)
     index = _index(cfg)
-    files = _context(re.findall(r"[\w./-]+\.py", proposal), cfg, index)
+    files = _context(re.findall(r"[\w./-]+\.(?:py|html|json|js|css)\b", proposal), cfg, index)
     pid = f"patch-{datetime.datetime.now():%Y%m%d-%H%M%S}-{uuid.uuid4().hex[:4]}"
     out_dir = os.path.join(_patches_dir(), pid)
     exporters, _ = plugins.exporters()
     record = {"id": pid, "proposal": os.path.relpath(proposal_path, plugins.path(".")),
               "proposal_key": _proposal_key(proposal), "status": "failed", "attempts": []}
     history, patch = [], None
+    if cfg.get("require_green_baseline", True):
+        base = baseline(cfg)
+        if not base["ok"]:
+            record.update(status="blocked", cost_usd=0.0, reason="baseline test suite is red before any patch: "
+                                                                  + base["tail"][-400:])
+            save(record, None, out_dir)
+            log("  blocked: the test suite already fails; fix that first (no model call made)")
+            return record
     with telemetry.Tracer(out_dir, pid, exporters, metadata={"kind": "code_evolution"}) as tracer:
         for turn in range(cfg["max_turns"]):
             if tracer.cost_usd >= cfg["max_cost_usd"]:
@@ -291,9 +330,17 @@ def fix(proposal_path, log=print):
                 record.update(status="declined", reason=out.get("summary"))
                 break
             if not out.get("edits"):
-                more = _context(out.get("need_files") or [], cfg, index)
+                asked = [(p or "").strip().lstrip("./") for p in out.get("need_files") or []]
+                more = _context(asked, cfg, index)
                 files.update({k: v for k, v in more.items() if k not in files})
-                history.append({"turn": turn + 1, "read": sorted(more)})
+                step = {"turn": turn + 1, "read": sorted(more)}
+                refused = [p for p in asked if p not in index]
+                if refused:
+                    step["not_readable"] = refused[:8]
+                    step["note"] = "only files listed in repo_index can be read; write the patch with what you have"
+                if not more and not refused:
+                    step["note"] = "you already have every file you asked for; write the patch now"
+                history.append(step)
                 log(f"  turn {turn + 1}: reading {', '.join(sorted(more)) or '(nothing valid)'}")
                 continue
             with tracer.span("code.validate", turn=turn + 1) as span:
@@ -356,9 +403,9 @@ def patches():
         if os.path.isdir(d) else []
 
 
-def apply(pid, log=print):
+def apply(pid, log=print, overrides=None):
     """Apply a validated patch to the working tree; roll back if the suite fails afterwards."""
-    cfg, rec = settings(), load(pid)
+    cfg, rec = settings(overrides), load(pid)
     if rec["status"] != "validated":
         raise PatchError(f"{pid} is {rec['status']}; only validated patches can be applied")
     root, backups = _root(cfg), {}
@@ -385,6 +432,24 @@ def apply(pid, log=print):
     _write(os.path.join(_patches_dir(), pid, "patch.json"), json.dumps(rec, indent=1))
     _journal({"patch": pid, "status": rec["status"]})
     log(f"{pid}: {rec['status']}")
+    return rec
+
+
+def revert(pid, reason="", overrides=None):
+    """Undo an applied patch that only created files (a later gate - lint, smoke render - failed)."""
+    cfg, rec = settings(overrides), load(pid)
+    if rec["status"] != "applied":
+        raise PatchError(f"{pid} is {rec['status']}; only applied patches can be reverted")
+    if any(f["base_sha"] is not None for f in rec["files"].values()):
+        raise PatchError(f"{pid} edits existing files; revert it with version control")
+    root = _root(cfg)
+    for p in rec["files"]:
+        abs_path = os.path.join(root, check_path(p, cfg, rec["files"][p]["kind"]))
+        if os.path.exists(abs_path):
+            os.remove(abs_path)
+    rec.update(status="rolled_back", reason=reason)
+    _write(os.path.join(_patches_dir(), pid, "patch.json"), json.dumps(rec, indent=1))
+    _journal({"patch": pid, "status": "rolled_back", "reason": reason})
     return rec
 
 

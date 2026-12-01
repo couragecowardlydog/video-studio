@@ -1,0 +1,13 @@
+{
+  "purpose": "an animated OpenStreetMap route: the camera eases in, the route draws itself along real roads with a glowing head, pins drop with a bounce on the places the narrator names and the key stop pulses",
+  "use_when": "the story follows a researched path between real places (a parade, a march, a convoy, a flight path, a pursuit) and the movement itself matters; for a single location prefer map",
+  "item_fields": ["place"],
+  "min_items": 2,
+  "max_items": 8,
+  "fallback": "map",
+  "example": {"title": "The parade route", "route": "walk",
+              "items": [{"place": "Central Park West and West 77th Street, New York", "label": "Start", "cue": "77th street"},
+                        {"place": "Columbus Circle, New York"},
+                        {"place": "6th Avenue and West 34th Street, New York"},
+                        {"place": "West 34th Street and 7th Avenue, New York", "label": "Macy's", "cue": "herald square"}]}
+}

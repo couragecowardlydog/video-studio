@@ -1,0 +1,6 @@
+{
+  "agent": "publicist",
+  "version": 1,
+  "purpose": "writes the post: title, description, hashtags and place that carry a reel to the viewers it is for",
+  "craft": []
+}

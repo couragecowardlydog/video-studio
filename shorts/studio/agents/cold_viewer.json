@@ -1,0 +1,6 @@
+{
+  "agent": "cold_viewer",
+  "version": 1,
+  "purpose": "watches the script as a stranger and says what they understood",
+  "craft": []
+}

@@ -1,0 +1,11 @@
+{
+ "id": "patch-20261128-155049-be3c",
+ "proposal": "evolution/decisions/opposing_change_card.md",
+ "proposal_key": "graphic:opposing_change_card",
+ "status": "failed",
+ "attempts": [],
+ "summary": "I need to check the existing counter and compare templates before writing the card and its offline registration test.",
+ "root_cause": "The card is not registered yet. The web wrapper validates every spec against its Python fallback, so the fallback's field requirements determine whether the signed \u22121% example will pass validation.",
+ "risk": "medium",
+ "cost_usd": 0.064266
+}

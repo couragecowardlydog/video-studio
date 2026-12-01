@@ -37,6 +37,14 @@ def current_span_name():
     return s.name if s else os.environ.get(SPAN_ENV)
 
 
+def root_run_id():
+    """The run that owns the work: the outermost tracer's id. A patch built for a video belongs to that video."""
+    t = _tracer.get()
+    while t and t.parent:
+        t = t.parent
+    return t.run_id if t else os.environ.get(RUN_ENV)
+
+
 def child_env(span_name=None):
     """Environment for a subprocess so the AI calls it makes are attributed to this run/span."""
     env = dict(os.environ)
@@ -108,8 +116,9 @@ class Tracer:
         self.run_dir = run_dir
         os.makedirs(run_dir, exist_ok=True)
         self.path = os.path.join(run_dir, "trace.jsonl")
-        self.cost_usd, self.calls, self.spans = 0.0, 0, []
+        self.cost_usd, self.calls, self.requests, self.spans = 0.0, 0, 0, []
         self._token = None
+        self.parent = _tracer.get()     # a tracer opened inside another run's span rolls its cost up to it
 
     def span(self, name, **attrs):
         return Span(self, name, _span.get(), attrs)
@@ -117,6 +126,9 @@ class Tracer:
     def add_usage(self, row):
         self.cost_usd += row.get("est_cost_usd", 0.0)
         self.calls += 1
+        self.requests += row.get("requests", 1)
+        if self.parent:
+            self.parent.add_usage(row)
 
     def _write(self, record):
         record = {"run_id": self.run_id, "ts": time.strftime("%Y-%m-%dT%H:%M:%S"), **record}
@@ -142,6 +154,32 @@ class Tracer:
         self._export("on_run_end", self)
         _tracer.reset(self._token)
         return False
+
+
+def cost_by_stage(spans, total=None):
+    """Exclusive cost per stage. A span's own cost (children excluded) goes to its nearest `stage.*` ancestor
+    (or itself); work outside any stage - the orchestrator, calls with no span - is reported as `overhead`.
+    The parts always sum to the run total, which span-inclusive sums cannot guarantee."""
+    by_id = {s["span_id"]: s for s in spans}
+    children = {}
+    for s in spans:
+        children.setdefault(s["parent"], []).append(s)
+
+    def bucket(span):
+        while span:
+            if span["name"].startswith("stage."):
+                return span["name"][6:]
+            span = by_id.get(span["parent"])
+        return "overhead"
+
+    out = {}
+    for s in spans:
+        own = s["cost_usd"] - sum(c["cost_usd"] for c in children.get(s["span_id"], []))
+        out[bucket(s)] = out.get(bucket(s), 0.0) + own
+    if total is not None:
+        roots = sum(s["cost_usd"] for s in spans if s["parent"] not in by_id)
+        out["overhead"] = out.get("overhead", 0.0) + max(total - roots, 0.0)
+    return {k: round(v, 6) for k, v in out.items() if abs(v) > 1e-9 or k == "overhead"}
 
 
 def load_trace(run_dir):

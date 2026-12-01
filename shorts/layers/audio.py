@@ -2,6 +2,9 @@
 
 from typing import Dict, List, Any
 
+from ..design import SECTION_STYLES, section_for
+from ..timeline import beat_seconds
+
 
 class AudioLayer:
     """Builds dynamic audio design strategy."""
@@ -49,7 +52,7 @@ class AudioLayer:
                 "philosophy": "punctuate_key_moments"
             },
             "silence_moments": silence_moments,
-            "dynamics": self._build_dynamics(music_stems, len(beats)),
+            "dynamics": self._build_dynamics(music_stems, acts),
             "mixing_notes": self._mixing_strategy(beat_to_act)
         }
     
@@ -57,12 +60,7 @@ class AudioLayer:
         """
         Create music bed specification for an act.
         
-        Strategy:
-        - Hook: sparse, curious (single string instrument or synth pad)
-        - Setup: building (more layers added)
-        - Conflict: intense, driving (drums, bass prominent)
-        - Peak: climax (full mix + dramatic swell)
-        - Resolution: calm, hopeful (stripped back, positive)
+        Strategy is keyed by editorial section, not position in the beat list.
         """
         stems = {
             "hook": {
@@ -72,21 +70,28 @@ class AudioLayer:
                 "gain_db": -20,
                 "description": "Sparse, curious"
             },
-            "setup": {
+            "context": {
                 "bpm": 80,
                 "instruments": ["strings", "piano", "pad"],
                 "intensity": 0.5,
                 "gain_db": -15,
                 "description": "Building tension"
             },
-            "conflict": {
+            "evidence": {
                 "bpm": 120,
                 "instruments": ["drums", "bass", "strings", "synth"],
                 "intensity": 0.9,
                 "gain_db": -8,
                 "description": "Intense, driving"
             },
-            "peak": {
+            "rehook": {
+                "bpm": 110,
+                "instruments": ["pad", "percussion"],
+                "intensity": 0.7,
+                "gain_db": -14,
+                "description": "A brief renewed question"
+            },
+            "turn": {
                 "bpm": 140,
                 "instruments": ["drums", "bass", "strings", "brass", "synth"],
                 "intensity": 1.0,
@@ -94,14 +99,14 @@ class AudioLayer:
                 "swell_at_end": True,
                 "description": "Climactic, full"
             },
-            "resolution": {
+            "payoff": {
                 "bpm": 90,
                 "instruments": ["strings", "piano", "pad"],
                 "intensity": 0.6,
                 "gain_db": -18,
                 "description": "Calm, hopeful"
             },
-            "cta": {
+            "ending": {
                 "bpm": 60,
                 "instruments": ["pad"],
                 "intensity": 0.2,
@@ -109,78 +114,49 @@ class AudioLayer:
                 "description": "Minimal, direct"
             }
         }
-        return stems.get(act_name, stems["setup"])
+        return stems.get(act_name, stems["context"])
     
     def _plan_sfx(self, beats: List[Dict[str, Any]], 
                  beat_to_act: Dict[int, str]) -> List[Dict[str, Any]]:
         """
-        Plan SFX cues: whoosh, hit, riser, drop, impact.
-        
-        Strategy:
-        - Whoosh: before transitions (before cut to new beat)
-        - Impact: when stat/graphic appears (synchronized with visual reveal)
-        - Riser: building tension in conflict
-        - Drop: after peak (release)
-        - Transition: between major acts
+        Plan a restrained cue only at a rehook/turn boundary or a key graphic reveal.
         """
         cues = []
         time = 0.0
+        previous = None
         
         for beat_idx, beat in enumerate(beats):
-            act_name = beat_to_act.get(beat_idx, "conflict")
+            act_name = beat_to_act.get(beat_idx, section_for(beat=beat, index=beat_idx, total=len(beats)))
             beat_kind = beat.get("kind", "text")
-            duration = 2.5  # Approximate
-            
-            # Whoosh before most beats (transition)
-            if beat_idx > 0:
-                cues.append({
-                    "beat_index": beat_idx,
-                    "at_second": time - 0.1,
-                    "type": "whoosh",
-                    "duration_ms": 300,
-                    "gain_db": -11,
-                    "purpose": "transition"
-                })
-            
-            # Impact when stat appears
-            if beat_kind == "stat":
-                cues.append({
-                    "beat_index": beat_idx,
-                    "at_second": time + 0.5,  # After VO says number
-                    "type": "impact",
-                    "duration_ms": 200,
-                    "gain_db": -14,
-                    "purpose": "emphasize_stat"
-                })
-            
-            # Riser during conflict (building)
-            if act_name == "conflict" and beat_idx % 3 == 0:
+            duration = max(0.5, beat_seconds(beat))
+            section_sfx = SECTION_STYLES.get(act_name, {}).get("sfx")
+            if previous is not None and act_name != previous and section_sfx:
                 cues.append({
                     "beat_index": beat_idx,
                     "at_second": time,
-                    "type": "riser",
-                    "duration_ms": 1500,
-                    "gain_db": -11,
-                    "purpose": "tension_build"
+                    "offset_s": 0.0,
+                    "type": section_sfx,
+                    "duration_ms": 250,
+                    "gain_db": -14 if section_sfx == "hit" else -12,
+                    "purpose": f"{act_name}_section_change"
                 })
-            
-            # Drop after peak
-            if act_name == "peak" and beat_idx < len(beats) - 1:
+            elif beat_kind in ("stat", "chart", "graphic"):
                 cues.append({
-                    "beat_index": beat_idx + 1,
-                    "at_second": time + duration,
-                    "type": "drop",
-                    "duration_ms": 300,
-                    "gain_db": -9,
-                    "purpose": "peak_release"
+                    "beat_index": beat_idx,
+                    "at_second": time + min(0.4, duration / 3),
+                    "offset_s": min(0.4, duration / 3),
+                    "type": "hit",
+                    "duration_ms": 200,
+                    "gain_db": -14,
+                    "purpose": "emphasize_graphic"
                 })
-            
+            previous = act_name
             time += duration
         
         return cues
     
-    def _build_dynamics(self, music_stems: Dict[str, Any], 
-                       num_beats: int) -> Dict[str, List[Dict[str, Any]]]:
+    def _build_dynamics(self, music_stems: Dict[str, Any],
+                       acts: Dict[str, Any]) -> Dict[str, List[Dict[str, Any]]]:
         """
         Build dynamic automation curves for music.
         
@@ -194,16 +170,12 @@ class AudioLayer:
         
         # Gain automation: transitions between stems
         time = 0.0
-        for act_name, stem in music_stems.items():
-            if act_name == "cta":
+        ordered_acts = sorted(acts.items(), key=lambda item: item[1].get("start_beat_index", 0))
+        for act_name, act_data in ordered_acts:
+            stem = music_stems.get(act_name)
+            if not stem:
                 continue
-            duration = {
-                "hook": 2.5,
-                "setup": 3.5,
-                "conflict": 8.0,
-                "peak": 2.0,
-                "resolution": 3.0
-            }.get(act_name, 2.5)
+            duration = max(0.5, float(act_data.get("duration_target_s", 0.5)))
             
             # Fade in at start
             if time == 0:
@@ -217,16 +189,15 @@ class AudioLayer:
             dynamics["gain_automation"].append({
                 "at_second": time + 0.5,
                 "gain_db": stem["gain_db"],
-                "hold_duration_s": duration - 1.0
+                "hold_duration_s": max(0.0, duration - 1.0)
             })
             
             # Fade out at end (before next stem)
-            if duration < 20:
-                dynamics["gain_automation"].append({
-                    "at_second": time + duration - 0.5,
-                    "gain_db": stem["gain_db"] - 15,
-                    "fade_duration_s": 0.5
-                })
+            dynamics["gain_automation"].append({
+                "at_second": time + max(0.0, duration - 0.5),
+                "gain_db": stem["gain_db"] - 15,
+                "fade_duration_s": min(0.5, duration / 2)
+            })
             
             time += duration
         
@@ -241,7 +212,7 @@ class AudioLayer:
         2. Music swells UNDER key phrases, ducks AFTER
         3. SFX punctuates but never competes (always -6dB below VO)
         4. Sidechain ducking: VO triggers 1.7:1 compression on music (80ms attack, 350ms release)
-        5. No dead air: ambience fills silence (subtle hum, -24dB)
+        5. Planned rests duck the music bed; voiceover remains intact
         6. Music stem transitions: crossfade over 500ms (no cuts)
         7. Final loudness target: -14 LUFS stereo
         """

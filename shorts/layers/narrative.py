@@ -4,10 +4,13 @@ import json
 from typing import Dict, List, Any
 from dataclasses import dataclass, asdict
 
+from ..design import section_for
+from ..timeline import beat_seconds
+
 
 @dataclass
 class Act:
-    """One narrative act (hook, setup, conflict, peak, resolution, cta)."""
+    """One narrative section with timing and emotional metadata."""
     name: str
     start_beat_index: int
     end_beat_index: int
@@ -20,46 +23,46 @@ class Act:
 
 
 class NarrativeLayer:
-    """Builds the emotional arc and pacing strategy for a story."""
+    """Builds section-aware narrative metadata from editorial purposes."""
     
     ACT_TEMPLATE = {
         "hook": {
-            "duration_target_s": 2.5,
             "emotional_intensity": 0.9,
             "pacing_bpm": 60,
             "cuts_per_second": 1.0,
             "tone": "shocking"
         },
-        "setup": {
-            "duration_target_s": 3.5,
+        "context": {
             "emotional_intensity": 0.5,
             "pacing_bpm": 80,
             "cuts_per_second": 1.2,
             "tone": "curious"
         },
-        "conflict": {
-            "duration_target_s": 8.0,
+        "evidence": {
             "emotional_intensity": 0.8,
             "pacing_bpm": 120,
             "cuts_per_second": 1.8,
             "tone": "urgent"
         },
-        "peak": {
-            "duration_target_s": 2.0,
+        "rehook": {
+            "emotional_intensity": 0.75,
+            "pacing_bpm": 110,
+            "cuts_per_second": 1.4,
+            "tone": "curious"
+        },
+        "turn": {
             "emotional_intensity": 1.0,
             "pacing_bpm": 140,
             "cuts_per_second": 1.0,
             "tone": "intense"
         },
-        "resolution": {
-            "duration_target_s": 3.0,
+        "payoff": {
             "emotional_intensity": 0.6,
             "pacing_bpm": 100,
             "cuts_per_second": 1.2,
             "tone": "hopeful"
         },
-        "cta": {
-            "duration_target_s": 2.0,
+        "ending": {
             "emotional_intensity": 0.3,
             "pacing_bpm": 60,
             "cuts_per_second": 0.5,
@@ -84,38 +87,30 @@ class NarrativeLayer:
         if not beats:
             return self._empty_narrative()
         
-        # Classify beats into acts
-        beat_kinds = [b.get("kind", "text") for b in beats]
-        act_sequence = self._classify_beats(beat_kinds, len(beats))
-        
-        # Build acts with timing
-        current_time = 0.0
+        sections = [section_for(beat=b, index=i, total=len(beats)) for i, b in enumerate(beats)]
+        durations = [self._duration(b) for b in beats]
         acts = {}
-        beat_to_act = {}
-        
-        for act_name, beat_indices in act_sequence.items():
-            if not beat_indices:
-                continue
-            start_idx = beat_indices[0]
-            end_idx = beat_indices[-1]
-            duration = self.ACT_TEMPLATE[act_name]["duration_target_s"]
-            
-            acts[act_name] = Act(
-                name=act_name,
-                start_beat_index=start_idx,
-                end_beat_index=end_idx,
-                duration_target_s=duration,
-                emotional_intensity=self.ACT_TEMPLATE[act_name]["emotional_intensity"],
-                pacing_bpm=self.ACT_TEMPLATE[act_name]["pacing_bpm"],
-                cuts_per_second=self.ACT_TEMPLATE[act_name]["cuts_per_second"],
-                tone=self.ACT_TEMPLATE[act_name]["tone"],
-                context=f"Beats {start_idx}-{end_idx}"
-            )
-            
-            for idx in beat_indices:
-                beat_to_act[idx] = act_name
-            
-            current_time += duration
+        beat_to_act = {i: section for i, section in enumerate(sections)}
+        elapsed = 0.0
+        for i, (beat, section, duration) in enumerate(zip(beats, sections, durations)):
+            style = self.ACT_TEMPLATE.get(section, self.ACT_TEMPLATE["evidence"])
+            if section not in acts:
+                acts[section] = Act(
+                    name=section,
+                    start_beat_index=i,
+                    end_beat_index=i,
+                    duration_target_s=0.0,
+                    emotional_intensity=style["emotional_intensity"],
+                    pacing_bpm=style["pacing_bpm"],
+                    cuts_per_second=style["cuts_per_second"],
+                    tone=style["tone"],
+                    context=f"{section} section",
+                )
+            act = acts[section]
+            act.start_beat_index = min(act.start_beat_index, i)
+            act.end_beat_index = i
+            act.duration_target_s += duration
+            elapsed += duration
         
         self.acts = acts
         self.beat_to_act = beat_to_act
@@ -123,119 +118,55 @@ class NarrativeLayer:
         return {
             "acts": {k: asdict(v) for k, v in acts.items()},
             "beat_to_act": beat_to_act,
-            "total_duration_target_s": current_time,
+            "total_duration_target_s": elapsed,
             "emotional_arc": self._build_arc(acts),
-            "silence_moments": self._plan_silence(act_sequence, beats),
+            "silence_moments": self._plan_silence(sections, durations),
         }
-    
-    def _classify_beats(self, beat_kinds: List[str], total: int) -> Dict[str, List[int]]:
-        """
-        Map beats to narrative acts.
-        
-        Strategy:
-        - hook: first beat (kind=='hook')
-        - setup: beats 1-2 (title, early context)
-        - conflict: middle beats with detail/stats
-        - peak: highest intensity moment (usually last stat or headline)
-        - resolution: beat before end
-        - cta: last beat (kind=='end')
-        """
-        sequence = {
-            "hook": [],
-            "setup": [],
-            "conflict": [],
-            "peak": [],
-            "resolution": [],
-            "cta": []
-        }
-        
-        if total == 0:
-            return sequence
-        
-        # Hook is first beat
-        sequence["hook"].append(0)
-        
-        # CTA is last beat
-        sequence["cta"].append(total - 1)
-        
-        # Distribute middle beats
-        middle = list(range(1, total - 1))
-        if not middle:
-            # Only hook + cta
-            sequence["setup"].append(0) if total > 1 else None
-            return sequence
-        
-        # Setup: first 20% of middle beats
-        setup_count = max(1, len(middle) // 5)
-        sequence["setup"] = middle[:setup_count]
-        
-        # Conflict: next 60% of middle beats
-        conflict_start = setup_count
-        conflict_end = setup_count + max(2, int(len(middle) * 0.6))
-        sequence["conflict"] = middle[conflict_start:conflict_end]
-        
-        # Peak: 1 beat
-        if conflict_end < len(middle):
-            sequence["peak"].append(middle[conflict_end])
-            conflict_end += 1
-        
-        # Resolution: remaining beats before CTA
-        sequence["resolution"] = middle[conflict_end:]
-        
-        return sequence
+
+    @staticmethod
+    def _duration(beat):
+        return max(0.5, beat_seconds(beat))
     
     def _build_arc(self, acts: Dict[str, Act]) -> Dict[str, float]:
         """Return emotional intensity over time."""
         return {
             name: float(act.emotional_intensity)
             for name, act in acts.items()
-            if name != "cta"
         }
     
-    def _plan_silence(self, act_sequence: Dict[str, List[int]], beats: List[Dict]) -> List[Dict]:
+    def _plan_silence(self, sections: List[str], durations: List[float]) -> List[Dict]:
         """
         Identify moments where silence would be powerful.
         
-        Strategy:
-        - After hook (1-2s to let it land)
-        - Before peak moment
-        - After peak (dramatic pause)
+        Add short rests immediately before the turn and payoff sections.
         
         Returns list of {at_second: float, duration: float, reason: str}
         """
+        elapsed = 0.0
         silences = []
-        time = 0.0
-        
-        for act_name in ["hook", "setup", "conflict", "peak", "resolution"]:
-            duration = self.ACT_TEMPLATE[act_name]["duration_target_s"]
-            
-            if act_name == "hook":
-                silences.append({
-                    "at_second": time + 2.0,
-                    "duration": 0.5,
-                    "reason": "hook_landing"
-                })
-            elif act_name == "peak":
-                silences.append({
-                    "at_second": time + duration - 0.5,
-                    "duration": 1.0,
-                    "reason": "peak_emphasis"
-                })
-            
-            time += duration
-        
+        seen = set()
+        for beat_index, (section, duration) in enumerate(zip(sections, durations)):
+            if section == "turn" and "turn" not in seen:
+                silences.append({"at_second": max(0.0, elapsed - 0.35), "duration": 0.35,
+                                 "reason": "before_turn", "beat_index": beat_index, "offset_s": -0.35})
+                seen.add("turn")
+            elif section == "payoff" and "payoff" not in seen:
+                silences.append({"at_second": max(0.0, elapsed - 0.25), "duration": 0.25,
+                                 "reason": "before_payoff", "beat_index": beat_index, "offset_s": -0.25})
+                seen.add("payoff")
+            elapsed += duration
         return silences
     
     def get_act_for_beat(self, beat_index: int) -> str:
-        """Return act name for a given beat index."""
-        return self.beat_to_act.get(beat_index, "conflict")
+        """Return section name for a given beat index."""
+        return self.beat_to_act.get(beat_index, "evidence")
     
     def _empty_narrative(self) -> Dict[str, Any]:
         """Return default narrative when no beats."""
         return {
             "acts": {},
             "beat_to_act": {},
-            "total_duration_target_s": 20.0,
+            "total_duration_target_s": 0.0,
             "emotional_arc": {},
             "silence_moments": []
         }

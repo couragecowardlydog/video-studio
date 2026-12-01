@@ -42,7 +42,45 @@
       30,
       75
     ],
-    "wpm": 145
+    "wpm": 145,
+    "questions": [
+      {
+        "id": "risk",
+        "ask": "What exactly is the risk?",
+        "required": true
+      },
+      {
+        "id": "who",
+        "ask": "Who is at risk, and where?",
+        "required": true
+      },
+      {
+        "id": "size",
+        "ask": "How likely or how big is it, in real numbers?",
+        "required": true,
+        "figures": true
+      },
+      {
+        "id": "why",
+        "ask": "Why is this happening now?",
+        "required": true
+      },
+      {
+        "id": "you",
+        "ask": "What should I actually do?",
+        "required": true
+      },
+      {
+        "id": "myth",
+        "ask": "What part of the panic is overblown or wrong?",
+        "required": false
+      },
+      {
+        "id": "next",
+        "ask": "What happens next, and what is still unknown?",
+        "required": false
+      }
+    ]
   },
   "edit": {
     "rhythm": "measured",

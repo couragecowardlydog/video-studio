@@ -3,12 +3,12 @@ import re
 
 from PIL import Image, ImageDraw
 
-from ..core import ACCENT, CAPTION_Y, FPS, HIGHLIGHT, TEXT_W, W, WHITE, ease_out, font
+from ..core import ACCENT, BG, CAPTION_Y, FPS, HIGHLIGHT, TEXT_W, W, WHITE, ease_out, role
+from ..design import CAPTION_FADE
 from .text import fade, text_img, wrap
 
 MAX_WORDS = 3
-FONT = ("bold", 62)
-LINE_H = 76
+STROKE = 4
 
 
 def _display(tok):
@@ -42,7 +42,8 @@ def chunks(tokens):
 
 class Captions:
     def __init__(self, tokens, beat_start_frame, beat_frames):
-        self.fnt = font(*FONT)
+        self.fnt, self.line_h = role("caption")
+        self.y = CAPTION_Y
         self.t0 = beat_start_frame / FPS
         self.end = beat_frames / FPS
         self.chunks = []
@@ -60,7 +61,7 @@ class Captions:
         for k, c in enumerate(self.chunks):
             if c["s"] <= t < c["e"]:
                 active = max((i for i, w in enumerate(c["words"]) if w["s"] - self.t0 <= t + 0.02), default=0)
-                a = round(min(ease_out((t - c["s"]) / 0.08), ease_out((c["e"] - t) / 0.08)), 2)
+                a = round(min(ease_out((t - c["s"]) / CAPTION_FADE), ease_out((c["e"] - t) / CAPTION_FADE)), 2)
                 return k, active, a
         return None
 
@@ -76,16 +77,16 @@ class Captions:
             cw += (sp if cur else 0) + w
             cur.append(i)
         lines.append(cur)
-        img = Image.new("RGBA", (W, LINE_H * len(lines) + 40), (0, 0, 0, 0))
+        img = Image.new("RGBA", (W, self.line_h * len(lines) + 40), (0, 0, 0, 0))
         d = ImageDraw.Draw(img)
         asc, _ = self.fnt.getmetrics()
         for li, idx in enumerate(lines):
             lw = sum(widths[i] for i in idx) + sp * (len(idx) - 1)
             x = (W - lw) / 2
-            y = 20 + li * LINE_H
+            y = 20 + li * self.line_h
             for i in idx:
                 if i == active:
-                    d.rounded_rectangle((x - 12, y - 4, x + widths[i] + 12, y + asc + 14), 12, fill=ACCENT + (235,))
+                    d.rounded_rectangle((x - 14, y - 2, x + widths[i] + 14, y + asc + 18), 14, fill=ACCENT + (255,))
                 x += widths[i] + sp
         text = Image.new("RGBA", img.size, (0, 0, 0, 0))
         for li, idx in enumerate(lines):
@@ -93,8 +94,10 @@ class Captions:
             x = (W - lw) / 2
             for i in idx:
                 em = self.chunks[k]["words"][i].get("em") and i != active
-                w_img, pad = text_img(words[i], self.fnt, HIGHLIGHT if em else WHITE, shadow_strength=1.2)
-                text.alpha_composite(w_img, (int(x) - pad, 20 + li * LINE_H - pad))
+                on_chip = i == active
+                w_img, pad = text_img(words[i], self.fnt, BG if on_chip else HIGHLIGHT if em else WHITE,
+                                      shadow=not on_chip, shadow_strength=1.2, stroke=0 if on_chip else STROKE)
+                text.alpha_composite(w_img, (int(x) - pad, 20 + li * self.line_h - pad))
                 x += widths[i] + sp
         img.alpha_composite(text)
         return img
@@ -106,7 +109,7 @@ class Captions:
         if (k, active) not in self._cache:
             self._cache[(k, active)] = self._render(k, active)
         img = self._cache[(k, active)]
-        canvas.alpha_composite(fade(img, a), (0, CAPTION_Y - img.height // 2))
+        canvas.alpha_composite(fade(img, a), (0, self.y - img.height // 2))
 
 
 class LayerCaptions:
@@ -132,7 +135,8 @@ class LayerCaptions:
         self.fade_out_duration = self._extract_duration(self.animation_out)
         
         # Render the caption text as an image
-        self.fnt = font("bold", 24)
+        self.fnt, self.line_h = role("caption")
+        self.y = CAPTION_Y
         self._render_caption()
         self._cache = {}
     
@@ -140,7 +144,7 @@ class LayerCaptions:
     def _extract_duration(animation_name):
         """Extract duration from animation name like 'fade_in_200ms'."""
         import re
-        match = re.search(r'(\\d+)ms', animation_name)
+        match = re.search(r'(\d+)ms', animation_name)
         if match:
             return float(match.group(1)) / 1000.0
         return 0.2  # default to 200ms
@@ -149,8 +153,8 @@ class LayerCaptions:
         """Render caption text to image."""
         words = self.text.split()
         lines = wrap(self.text, self.fnt, TEXT_W)
-        lh = 76
-        img = Image.new("RGBA", (W, LINE_H * len(lines) + 40), (0, 0, 0, 0))
+        lh = self.line_h
+        img = Image.new("RGBA", (W, self.line_h * len(lines) + 40), (0, 0, 0, 0))
         d = ImageDraw.Draw(img)
         asc, _ = self.fnt.getmetrics()
         
@@ -159,7 +163,7 @@ class LayerCaptions:
         for line in lines:
             x = (W - self.fnt.getlength(line)) / 2
             for word in line.split():
-                w_img, pad = text_img(word, self.fnt, WHITE, shadow_strength=1.2)
+                w_img, pad = text_img(word, self.fnt, WHITE, shadow_strength=1.2, stroke=STROKE)
                 text_layer.alpha_composite(w_img, (int(x) - pad, y - pad))
                 x += self.fnt.getlength(word + " ")
             y += lh
@@ -208,5 +212,5 @@ class LayerCaptions:
         
         # Apply fade by modifying alpha
         faded = fade(self.img, opacity)
-        canvas.alpha_composite(faded, (0, CAPTION_Y - self.height // 2))
+        canvas.alpha_composite(faded, (0, self.y - self.height // 2))
 

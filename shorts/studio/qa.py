@@ -7,6 +7,7 @@ import os
 
 from .. import ai
 from . import length, plugins
+from .team.cold_viewer import clear
 from .team.critic import blockers
 from .team.script import full_text, lint, words
 
@@ -16,13 +17,13 @@ def gate(name, ok, value=None, threshold=None, severity="block", detail=""):
             "detail": detail}
 
 
-def script_gates(draft, review, playbook, min_score, word_range=None, arbitration_band=0.0, cold_viewer=None):
-    problems = lint(draft.get("beats", []), word_range or length.word_range(playbook))
-    n = words(draft.get("beats", []))
-    lo, hi = length.gate_word_range()
+def script_gates(draft, review, playbook, min_score, word_range=None, arbitration_band=0.0, cold_viewer=None,
+                 facts=None, host=None):
+    problems = lint(draft.get("beats", []), word_range, facts, host)
     out = [
         gate("script.lint", not problems, len(problems), 0, detail="; ".join(problems[:5])),
-        gate("script.words", lo <= n <= hi, n, [lo, hi], detail="publishable range for the target platforms"),
+        gate("script.words", True, words(draft.get("beats", [])), None, severity="warn",
+             detail="no length limit: the story sets its own length"),
         _critic_gate(review, min_score, arbitration_band),
         gate("script.blockers", not blockers(review), len(blockers(review)), 0,
              detail="; ".join(i["problem"] for i in blockers(review))[:300]),
@@ -30,8 +31,11 @@ def script_gates(draft, review, playbook, min_score, word_range=None, arbitratio
              detail="; ".join(review.get("unsupported_claims", [])[:3])),
         gate("script.cold_viewer",
              cold_viewer_passes(cold_viewer),
-             (cold_viewer or {}).get("retell"), "plain retell + clear hook + resolved ending",
-             detail=(cold_viewer or {}).get("confusion", "cold-viewer check missing")[:300]),
+             (cold_viewer or {}).get("retell"),
+             "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered"
+             " with their numbers",
+             detail=(_unanswered_note(cold_viewer) or (cold_viewer or {}).get("confusion")
+                     or (cold_viewer or {}).get("why") or "cold-viewer check missing")[:300]),
     ]
     try:
         m = ai.moderator().moderate(full_text(draft))
@@ -44,8 +48,15 @@ def script_gates(draft, review, playbook, min_score, word_range=None, arbitratio
 
 
 def cold_viewer_passes(result):
-    return bool(result and result.get("understood") and result.get("retell") and result.get("opening_promise")
-                and result.get("ending_payoff") and not result.get("confusion"))
+    return bool(clear(result) and not result.get("unanswered") and not result.get("unspoken_figures"))
+
+
+def _unanswered_note(result):
+    missing = (result or {}).get("unanswered")
+    figures = (result or {}).get("unspoken_figures") or {}
+    notes = [f"the script never answers the viewer's questions: {', '.join(missing)}"] if missing else []
+    notes += [f"'{q}' leaves out the researched numbers {', '.join(f)}" for q, f in figures.items()]
+    return "; ".join(notes)
 
 
 def _critic_gate(review, min_score, band):
@@ -69,7 +80,7 @@ def alignment_ratio(build_dir):
 
 def media_gates(report, build_dir=None):
     g = plugins.config()["gates"]
-    _, max_s = length.platform_bounds()
+    fit = length.platform_fit(report.duration_s)
     ratio = alignment_ratio(build_dir)
     return [
         gate("media.exists", report.exists),
@@ -79,9 +90,9 @@ def media_gates(report, build_dir=None):
              g["min_audio_mean_db"], detail="mean volume (dB)"),
         gate("media.silence", report.silent_ratio <= g["max_silent_ratio"], round(report.silent_ratio, 3),
              g["max_silent_ratio"], detail="fraction of runtime below -45 dB"),
-        gate("media.duration", g["min_duration_s"] <= report.duration_s <= max_s,
-             round(report.duration_s, 2), [g["min_duration_s"], max_s],
-             detail=f"publishable on {', '.join(plugins.config()['target_platforms'])}"),
+        # Advisory only: the story sets the length; this records where the file can be uploaded as-is.
+        gate("media.duration", not (fit["too_long"] or fit["too_short"]), round(report.duration_s, 2),
+             fit["fits"], severity="warn", detail=length.fit_note(report.duration_s)),
         gate("media.resolution", (report.width, report.height) == (g["width"], g["height"]),
              f"{report.width}x{report.height}", f"{g['width']}x{g['height']}"),
         gate("media.black_frames", report.black_ratio <= g["max_black_ratio"], round(report.black_ratio, 3),

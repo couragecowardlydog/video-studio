@@ -6,10 +6,13 @@ import sys
 from PIL import Image
 
 from .core import FPS, H, W, log
+from .design import CAPTION_POSITIONS, HEADER_Y, SECTION_STYLES
 from .graphics.captions import Captions, LayerCaptions
 from .graphics.lower_thirds import LowerThirds
 from .graphics.cards import BeatGraphics
+from .graphics.text import KICKER_H
 from .graphics.chart import ChartGraphics
+from .graphics import generated
 from .providers.market import resolve
 
 GRAIN = "noise=alls=5:allf=t+u"
@@ -20,6 +23,8 @@ def build_graphics(story, timeline, data):
     beats = story["beats"]
     out, events, reveal = [], [], {}
     for i, (b, tl) in enumerate(zip(beats, timeline)):
+        if i == len(beats) - 1 and (story.get("host") or {}).get("channel"):
+            b = {**b, "brand": story["host"]["channel"]}
         t0 = tl["start"] / FPS
         if b["kind"] == "chart":
             name = b["series"]
@@ -30,75 +35,63 @@ def build_graphics(story, timeline, data):
                               cont_out=bool(nxt and nxt["kind"] == "chart" and nxt["series"] == name),
                               tokens=tl["tokens"], t0=t0)
             reveal[name] = float(resolve(data[name], b.get("until", "last")))
+        elif b["kind"] == "graphic":
+            g = generated.build(b, tl["frames"], tl["tokens"], t0)
         else:
             g = BeatGraphics(b, tl["frames"], tl["tokens"], t0, b["captions"])
-        # Try to use LayerCaptions from story layers if available
         cap = None
         if b.get("captions"):
-            # Check if we have layer-based captions
-            layers = story.get("layers", {})
-            text_layer = layers.get("text", {})
-            captions_data = text_layer.get("captions", [])
-            beat_idx = b.get("index", i)
-            
-            # Look for caption matching this beat
-            matching_caption = None
-            for cap_data in captions_data:
-                if cap_data.get("beat_index") == beat_idx:
-                    matching_caption = cap_data
-                    break
-            
-            if matching_caption:
-                # Use layer-based caption
-                cap = LayerCaptions(matching_caption, tl["start"])
-            elif tl["tokens"]:
-                # Fall back to token-based caption
+            if tl["tokens"]:
                 cap = Captions(tl["tokens"], tl["start"], tl["frames"])
+            else:
+                # No word timings: fall back to the planned layer caption for this beat.
+                text_layer = story.get("layers", {}).get("text", {})
+                beat_idx = b.get("index", i)
+                planned = next((c for c in text_layer.get("captions", []) if c.get("beat_index") == beat_idx), None)
+                if planned:
+                    cap = LayerCaptions(planned, tl["start"])
+            if cap:
+                cap.y = CAPTION_POSITIONS[SECTION_STYLES[b["section"]]["caption_position"]]
         out.append((g, cap))
         events += [(t0 + t, role) for t, role in g.events]
-    # Add lower thirds to graphics
-    # Store lower thirds in graphics for rendering
-    lower_thirds_info = []
-    layers = story.get("layers", {})
-    text_layer = layers.get("text", {})
-    lower_thirds_data = text_layer.get("lower_thirds", [])
-    
-    # Create LowerThirds objects and track their timeline
-    for lt_data in lower_thirds_data:
-        beat_idx = lt_data.get("beat_index", 0)
-        if beat_idx < len(timeline):
-            lt = LowerThirds(lt_data, timeline[beat_idx]["start"])
-            lower_thirds_info.append((lt, lt_data.get("at_second", 0)))
 
-    # Store lower thirds info for rendering
-    # We'll attach it to graphics for access in render function
-    for i, (g, cap) in enumerate(out):
+    # Each graphic names its own source, so the only strip is the presenter's, on the first beat.
+    for g, _ in out:
         g._lower_thirds = []
-        for lt, offset in lower_thirds_info:
-            # Map lower thirds to graphics frames
-            g._lower_thirds.append(lt)
-
     host = story.get("host") or {}
+    host_cards = []
     if host and timeline and out:
+        y = HEADER_Y if beats[0]["kind"] in ("hook", "title", "end") else HEADER_Y + KICKER_H + 16 + 42 + 20
         host_card = LowerThirds({
-            "text": f"{host['name']} | {host['channel']}",
-            "subtext": host["role"],
+            "text": host["name"],
+            "subtext": f"{host['role']} · {host['channel']}",
             "at_second": 0.8,
             "duration": 3.8,
             "animation": "slide_in_left_300ms",
             "exit_animation": "slide_out_left_300ms",
-        }, timeline[0]["start"])
+        }, timeline[0]["start"], y=y)
         out[0][0]._lower_thirds.append(host_card)
-    
-    return out, events, lower_thirds_info
+        host_cards.append(host_card)
+
+    return out, events, host_cards
 
 
-def black_alpha(f, timeline, total, loop):
+def black_alpha(f, timeline, total, loop, beats=None):
     """Dip-to-black into title cards; fade out at the very end unless the Short loops."""
     a = 0.0
     for tl in timeline:
         if tl["kind"] == "title" and tl["start"] > 0 and abs(f - tl["start"]) < 8:
             a = max(a, 1 - abs(f - tl["start"]) / 8)
+    if beats:
+        for i, tl in enumerate(timeline[1:], 1):
+            beat_index = tl.get("index", i)
+            if beat_index <= 0 or beat_index >= len(beats):
+                continue
+            previous = beats[beat_index - 1].get("section")
+            current = beats[beat_index].get("section")
+            transition = SECTION_STYLES.get(current, {}).get("transition")
+            if previous != current and transition in ("pattern_interrupt", "emphasis_cut"):
+                a = max(a, 1 - abs(f - tl["start"]) / 5)
     if not loop and f > total - 18:
         a = max(a, (f - (total - 18)) / 18)
     return round(a, 2)
@@ -123,7 +116,8 @@ def render(video, story, timeline, total, out, build, graphics):
             (g, cap), lf = graphics[bi], f - timeline[bi]["start"]
             cst = cap.state(lf / FPS) if cap else None
             third_states = tuple(lt.state(lf / FPS) for lt in getattr(g, "_lower_thirds", []))
-            state = (bi, g.frame_state(lf), cst, third_states, black_alpha(f, timeline, total, loop))
+            state = (bi, g.frame_state(lf), cst, third_states,
+                     black_alpha(f, timeline, total, loop, story.get("beats")))
             if state != last_state:
                 canvas = blank.copy()
                 g.draw(canvas, lf)

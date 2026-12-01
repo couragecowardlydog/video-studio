@@ -1,3 +1,5 @@
+import json
+import os
 import tempfile
 import unittest
 import wave
@@ -65,6 +67,24 @@ class AlignmentTests(unittest.TestCase):
             [(1.3, 1.7)])
         self.assertAlmostEqual(result["lines"][0][4]["s"], 1.7)
         self.assertGreater(result["lines"][0][4]["e"], result["lines"][0][4]["s"])
+
+    def test_unmatched_word_between_overlapping_transcript_words_gets_a_valid_slot(self):
+        result = self.align(
+            ["If you need it soon, keep watching the price."],
+            [("If", 0.1, 0.3), ("you", 0.3, 0.7), ("it", 0.6, 0.8), ("soon", 0.8, 1.1),
+             ("keep", 1.2, 1.4), ("watching", 1.4, 1.8), ("the", 1.8, 1.9), ("price", 1.9, 2.3)])
+        row = result["lines"][0]
+        self.assertEqual(row[2]["text"], "need")
+        self.assertTrue(all(t["e"] > t["s"] for t in row))
+        self.assertTrue(all(a["s"] < b["s"] for a, b in zip(row, row[1:])))
+
+    def test_respelled_name_at_line_start_aligns_to_its_slot(self):
+        result = self.align(
+            ["Jrue Holiday still plays basketball."],
+            [("Drew", 0.0, 0.36), ("Holliday", 0.36, 0.98), ("still", 0.98, 1.6),
+             ("plays", 1.6, 2.02), ("basketball.", 2.02, 2.68)])
+        self.assertEqual(result["matched_words"], result["total_words"])
+        self.assertAlmostEqual(result["lines"][0][0]["s"], 0.0)
 
     def test_unrelated_audio_is_rejected(self):
         with self.assertRaisesRegex(SystemExit, "match"):
@@ -136,6 +156,14 @@ class VisualCueTests(unittest.TestCase):
         self.assertAlmostEqual(graphic.counter["t0"] + graphic.counter["dur"], 1.2)
         self.assertAlmostEqual(graphic.events[0][0], 1.2)
 
+    def test_a_long_stat_value_is_shrunk_to_fit_the_frame(self):
+        from shorts.design import TYPE
+        from shorts.graphics.cards import TEXT_W
+        graphic = BeatGraphics({"kind": "stat", "value": "$13.1B / $19.1B"}, 90, [], 0.0, True)
+        self.assertLessEqual(graphic.counter["font"].getlength("$13.1B / $19.1B"), TEXT_W)
+        short = BeatGraphics({"kind": "stat", "value": "3.5M"}, 90, [], 0.0, True)
+        self.assertEqual(short.counter["font"].size, TYPE["stat"][1])
+
     def test_cta_does_not_appear_before_the_spoken_invitation(self):
         graphic = BeatGraphics(
             {"kind": "end", "text": "Bubble or backbone?", "cta": "Comment below",
@@ -148,6 +176,22 @@ class VisualCueTests(unittest.TestCase):
 
 
 class MusicTests(unittest.TestCase):
+    def test_a_cached_track_too_short_for_this_edit_is_not_reused(self):
+        from shorts.providers import freesound
+        with tempfile.TemporaryDirectory() as root:
+            folder = os.path.join(root, "calm-bed")
+            os.makedirs(folder)
+            short = {"id": 1, "path": os.path.join(folder, "1.mp3"), "duration": 45}
+            open(short["path"], "wb").close()
+            with open(os.path.join(folder, "manifest.json"), "w") as f:
+                json.dump([short], f)
+            self.assertEqual(freesound.fetch("calm bed", "k", root, count=1, min_seconds=40, log=print), [short])
+            long_ = {"id": 2, "name": "long", "username": "u", "url": "", "license": "cc0", "duration": 120,
+                     "previews": {"preview-hq-mp3": "x"}}
+            with patch.object(freesound, "_get", side_effect=[json.dumps({"results": [long_]}).encode(), b"mp3"]):
+                [got] = freesound.fetch("calm bed", "k", root, count=1, min_seconds=100, log=lambda *_: None)
+            self.assertEqual(got["id"], 2)
+
     def test_short_non_looping_music_is_not_silently_repeated(self):
         with patch.object(sound, "lufs", return_value=-18), \
                 patch.object(sound, "probe_duration", return_value=20):
@@ -169,6 +213,26 @@ class MusicTests(unittest.TestCase):
             self.assertEqual(fetch.call_args_list[-1].args[0], "upbeat pop")
             with self.assertRaisesRegex(SystemExit, "no CC0 sound"):
                 sound._get({"query": "nothing matches"})
+
+    def test_freesound_outage_uses_the_cache_and_otherwise_renders_without_music(self):
+        import urllib.error
+        from shorts.providers import freesound
+        forbidden = urllib.error.HTTPError("https://freesound.org", 403, "Forbidden", {}, None)
+        with tempfile.TemporaryDirectory() as root:
+            folder = os.path.join(root, "calm-bed")
+            os.makedirs(folder)
+            bed = {"id": 1, "path": os.path.join(folder, "1.mp3"), "duration": 60}
+            open(bed["path"], "wb").close()
+            with open(os.path.join(folder, "manifest.json"), "w") as f:
+                json.dump([bed], f)
+            with patch.object(freesound, "_get", side_effect=forbidden):
+                self.assertEqual(freesound.fetch("calm bed", "k", root, count=3, log=lambda *_: None), [bed])
+                with self.assertRaisesRegex(SystemExit, "unreachable"):
+                    freesound.fetch("never cached", "k", root, log=lambda *_: None)
+            with patch.object(sound.freesound, "_get", side_effect=forbidden), \
+                    patch.object(sound, "CACHE", os.path.join(root, "empty")), \
+                    patch.object(sound, "env", return_value="key"):
+                self.assertIsNone(sound._music({"query": "calm documentary bed"}, 90))
 
 
 if __name__ == "__main__":
@@ -210,6 +274,23 @@ class FootageSelectionTests(unittest.TestCase):
         self.assertEqual((shot["fit"], shot["judged"]), (9, "vision"))
         self.assertNotIn("lemon-slices-bus-window", downloaded)
 
+    def test_a_looping_story_whose_opening_frame_is_a_graphic_gets_its_own_end_footage(self):
+        from shorts import footage
+        cand = {"id": 1, "query": "q", "url": "https://pexels.com/video/end-1", "rank": 0, "portrait": True,
+                "author": "a", "width": 1080, "height": 1920, "duration": 6, "link": "end"}
+        timeline = [{"index": 0, "kind": "hook", "shots": [{"queries": None, "frames": 60}]},
+                    {"index": 1, "kind": "end", "shots": [{"queries": ["q"], "frames": 60}]}]
+        analysis = {"duration": 6.0, "samples": [{"t": t / 6, "motion": 0.02, "luma": 90.0} for t in range(36)]}
+        with patch.object(footage.pexels, "search", return_value=[cand]), \
+                patch.object(footage.pexels, "download", return_value={"id": 1, "query": "q", "url": cand["url"],
+                                                                         "author": "a", "path": "end.mp4"}), \
+                patch.object(footage.footage_judge, "rate", return_value=[None]), \
+                patch.object(footage, "analyze", return_value=analysis):
+            footage.select({"loop": True}, timeline, "key", "/tmp")
+        end = timeline[1]["shots"][0]
+        self.assertEqual(end["clip"], "end.mp4")
+        self.assertNotEqual(end.get("motion"), "loop")
+
 
 class HostCardTests(unittest.TestCase):
     def test_host_card_is_attached_even_when_the_beat_has_no_captions(self):
@@ -219,5 +300,129 @@ class HostCardTests(unittest.TestCase):
         timeline = [{"start": 0, "frames": 60, "tokens": []}]
         graphics, _, _ = compose.build_graphics(story, timeline, None)
         self.assertEqual(len(graphics[0][0]._lower_thirds), 1)
-        self.assertEqual(graphics[0][0]._lower_thirds[0].text, "Maya Chen | Signal & Story")
-        self.assertEqual(graphics[0][0]._lower_thirds[0].subtext, "News & explainers")
+        self.assertEqual(graphics[0][0]._lower_thirds[0].text, "Maya Chen")
+        self.assertEqual(graphics[0][0]._lower_thirds[0].subtext, "News & explainers · Signal & Story")
+
+
+class GeneratedGraphicsTests(unittest.TestCase):
+    def test_every_template_example_validates_and_draws(self):
+        from PIL import Image
+        from shorts.core import BG, FPS, H, W
+        from shorts.graphics import generated
+        with patch("shorts.providers.osm.geocode", side_effect=OSError("offline")), \
+                patch("shorts.graphics.web_render.available", return_value=False):
+            for name, cls in generated.TEMPLATES.items():
+                self.assertEqual(generated.problems(cls.example), [], name)
+                g = generated.build({"graphic": cls.example}, 4 * FPS)
+                canvas = Image.new("RGBA", (W, H), BG + (255,))
+                g.draw(canvas, 2 * FPS)
+                self.assertGreater(len(set(canvas.convert("L").getdata())), 2, name)
+                self.assertEqual(g.frame_state(int(g.settled() * FPS) + 1), g.frame_state(int(g.settled() * FPS) + 2))
+
+    def test_a_web_template_renders_in_the_browser_and_falls_back_to_python(self):
+        from PIL import Image
+        from shorts.core import FPS, H, W
+        from shorts.graphics import generated
+        spec = dict(generated.TEMPLATES["route_map"].example)
+        tmp = self.enterContext(tempfile.TemporaryDirectory())
+        frame = os.path.join(tmp, "f.png")
+        Image.new("RGBA", (W, H), (255, 0, 0, 255)).save(frame)
+        seen = {}
+
+        def fake_render(name, data, duration, assets):
+            seen.update(name=name, data=data, assets=sorted(assets))
+            return [frame]
+        with patch("shorts.providers.osm.geocode", side_effect=OSError("offline")), \
+                patch("shorts.graphics.web_render.available", return_value=True), \
+                patch("shorts.graphics.web_render.render", side_effect=fake_render):
+            g = generated.build({"graphic": spec}, 4 * FPS)
+            self.assertIsNone(g.delegate)
+            self.assertEqual(seen["assets"], ["basemap.png"])
+            self.assertEqual([p["label"] for p in seen["data"]["pins"]], ["Start", "Macy's"])
+            self.assertEqual([e for _, e in g.events], ["hit", "hit"])
+            canvas = Image.new("RGBA", (W, H), (0, 0, 0, 255))
+            g.draw(canvas, FPS)
+            self.assertEqual(canvas.getpixel((10, 10)), (255, 0, 0, 255))
+            with patch("shorts.graphics.web_render.render", side_effect=RuntimeError("chrome crashed")):
+                g = generated.build({"graphic": spec}, 4 * FPS)
+            self.assertEqual(g.delegate.name, "map")
+        from shorts.graphics import web_render
+        self.assertEqual([f for f in os.listdir(web_render.CACHE) if f.endswith(".png")], [])  # basemaps cleaned up
+
+    def test_the_web_renderer_stages_an_offline_project_and_caches_frames(self):
+        import json
+        from shorts.graphics import web_render
+        cache = self.enterContext(tempfile.TemporaryDirectory())
+        calls = []
+
+        def fake_run(cmd, cwd, env, **kw):
+            calls.append(cmd)
+            with open(os.path.join(cwd, "index.html")) as f:
+                html = f.read()
+            self.assertIn('data-duration="2.500"', html)
+            self.assertNotIn("__", html.split("<script>")[0].replace("__hyperframes", ""))
+            self.assertTrue(os.path.exists(os.path.join(cwd, "assets", "gsap.min.js")))
+            with open(os.path.join(cwd, "variables.json")) as f:
+                self.assertEqual(json.loads(json.load(f)["data"])["title"], "Route")
+            self.assertEqual(env["HYPERFRAMES_NO_TELEMETRY"], "1")
+            out = cmd[cmd.index("-o") + 1]
+            os.makedirs(out)
+            for k in range(3):
+                open(os.path.join(out, f"frame_{k:06d}.png"), "wb").close()
+            return type("P", (), {"returncode": 0, "stdout": "", "stderr": ""})()
+        with patch("shorts.graphics.web_render.GSAP", __file__):
+            first = web_render.render("route_map", {"title": "Route"}, 2.5, cache=cache, run=fake_run)
+            again = web_render.render("route_map", {"title": "Route"}, 2.5, cache=cache, run=fake_run)
+        self.assertEqual(len(first), 3)
+        self.assertEqual(first, again)
+        self.assertEqual(len(calls), 1)
+
+    def test_items_appear_when_the_narrator_says_them(self):
+        from shorts.core import FPS
+        from shorts.graphics import generated
+        spec = {"template": "compare", "items": [{"label": "Gusts", "value": 65, "display": "65", "cue": "sixty five"},
+                                                 {"label": "Limit", "value": 34, "display": "34", "cue": "thirty four"}]}
+        tokens = [{"text": w, "s": 10 + k * 0.5, "e": 10 + k * 0.5 + 0.4}
+                  for k, w in enumerate("gusts of sixty five but the limit is thirty four".split())]
+        g = generated.build({"graphic": spec}, 6 * FPS, tokens, t0=10)
+        self.assertEqual(g.cue(spec["items"][1], 0), 4.0)         # "thirty" is the 9th word, 0.5s apart
+
+    def test_unknown_or_unspoken_graphics_are_refused(self):
+        from shorts.graphics import generated
+        self.assertIn("unknown graphic template", generated.problems({"template": "radar"})[0])
+        spec = {"template": "counter", "items": [{"label": "people", "value": 3.5e6, "display": "3.5M", "cue": "crowds"}]}
+        self.assertIn("not spoken", generated.problems(spec, "Millions line the route.")[0])
+
+    def test_a_named_town_is_not_mapped_to_its_county(self):
+        from shorts.providers import osm
+        hits = [{"addresstype": "county", "lat": "39.98", "lon": "-75.77"},
+                {"addresstype": "city", "lat": "39.85", "lon": "-75.36"}]
+        self.assertEqual(osm.best(hits, "Chester, Pennsylvania")["lat"], "39.85")
+        self.assertEqual(osm.best(hits, "Chester County, Pennsylvania")["lat"], "39.98")
+
+    def test_a_corner_is_where_both_streets_share_a_vertex(self):
+        from shorts.providers import osm
+        streets = {"6th Avenue": [(40.7600, -73.9800), (40.7498, -73.9877)],
+                   "West 34th Street": [(40.7498, -73.9877), (40.7510, -73.9906)],
+                   "Lenox Avenue": [(40.8100, -73.9450)]}
+        with patch("shorts.providers.osm._street", side_effect=lambda name, area: streets[name]):
+            self.assertEqual(osm.intersection("6th Avenue", "West 34th Street", "New York"), (40.7498, -73.9877))
+            self.assertIsNone(osm.intersection("Lenox Avenue", "West 34th Street", "New York"))
+
+    def test_a_route_follows_the_roads_and_an_unroutable_leg_is_drawn_dashed(self):
+        from PIL import Image
+        from shorts.core import FPS
+        from shorts.graphics import generated
+        spec = {"template": "map", "route": "drive", "items": [{"place": "A", "label": "A"}, {"place": "B", "label": "B"}]}
+        road = [(40.0, -75.0), (40.01, -75.02), (40.02, -75.0)]
+        blank = os.path.join(self.enterContext(tempfile.TemporaryDirectory()), "tile.png")
+        Image.new("RGB", (256, 256), (200, 200, 200)).save(blank)
+        places = {"A": road[0], "B": road[-1]}
+        with patch("shorts.providers.osm.geocode", side_effect=places.get), \
+                patch("shorts.providers.osm.tile", return_value=blank):
+            with patch("shorts.providers.osm.route", return_value=road):
+                g = generated.build({"graphic": spec}, 4 * FPS)
+            self.assertFalse(g.dashed)
+            self.assertEqual(len(g.legs[0]), len(road) + 2)        # through the road's bend, not a straight line
+            with patch("shorts.providers.osm.route", return_value=None):
+                self.assertTrue(generated.build({"graphic": spec}, 4 * FPS).dashed)

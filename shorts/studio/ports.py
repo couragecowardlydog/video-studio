@@ -5,6 +5,7 @@ below cover everything else a run touches. Adapters register under a name and `s
 selects them, so replacing a vendor is: write an adapter, register it, change one config key.
 """
 from dataclasses import dataclass, field
+from typing import Callable
 
 
 @dataclass
@@ -65,6 +66,37 @@ class Renderer:
         """Render a story JSON file into run_dir using the `shorts.runs` layout. Returns RenderResult."""
         raise NotImplementedError
 
+    def preflight(self):
+        """Cheap checks before any paid step: {"problems": [...] that make a render impossible, "warnings": [...]}."""
+        return {"problems": [], "warnings": []}
+
+
+@dataclass
+class VoiceTrack:
+    """The recorded narration ("the track") the picture edit is cut to. Times are measured, in seconds."""
+    ok: bool
+    audio_path: str = ""
+    onsets: list = field(default_factory=list)      # start of each beat's line
+    lines: list = field(default_factory=list)       # per line: [{"text", "s", "e"}] word timings
+    speech_end: float = 0.0
+    log: str = ""
+
+    def beat_seconds(self):
+        ends = self.onsets[1:] + [self.speech_end]
+        return [round(max(0.0, e - s), 2) for s, e in zip(self.onsets, ends)]
+
+
+class Narrator:
+    """Records the voice track before the picture edit, into the run's build folder."""
+    name = "base"
+
+    def __init__(self, options=None):
+        self.options = options or {}
+
+    def record(self, story, build_dir):
+        """story: {"narration": {...}, "beats": [{"vo", "delivery"?, "pause_before"?}]}. Returns VoiceTrack."""
+        raise NotImplementedError
+
 
 class MediaProbe:
     name = "base"
@@ -74,6 +106,33 @@ class MediaProbe:
 
     def inspect(self, video_path):
         """Return a MediaReport."""
+        raise NotImplementedError
+
+
+@dataclass
+class PublishResult:
+    ok: bool
+    status: str                     # published | draft | skipped | failed
+    post_id: str = ""
+    url: str = ""
+    format: str = ""                # how the platform took it, e.g. reel | video
+    detail: str = ""
+
+
+class Publisher:
+    """Puts a finished video on a social platform with its title, description, tags and place."""
+    name = "base"
+
+    def __init__(self, options=None):
+        self.options = options or {}
+
+    def preflight(self):
+        """Why publishing cannot work right now, without posting: {"problems": [...], "warnings": [...]}."""
+        return {"problems": [], "warnings": []}
+
+    def publish(self, video_path, meta, draft=False):
+        """meta: {"title", "description", "place" (platform place id or ""), "duration_s", "ai_disclosure"}.
+        Returns a PublishResult; must not raise for a platform refusal (report it as status "failed")."""
         raise NotImplementedError
 
 
@@ -92,6 +151,28 @@ class MetricsStore:
         raise NotImplementedError
 
 
+class InsightsSource:
+    """Reads a published post's audience analytics from the platform. Read-only: never posts or edits."""
+    name = "base"
+
+    def __init__(self, options=None):
+        self.options = options or {}
+
+    def fetch(self, post_id):
+        """The platform's insights payload {"data": [{"name", "values": [{"value"}]}]} for one of our posts,
+        read with the active page's credentials. Raises on a platform refusal."""
+        raise NotImplementedError
+
+
+@dataclass
+class AgentTool:
+    """Vendor-neutral function tool; the runtime owns SDK conversion."""
+    name: str
+    description: str
+    parameters: dict
+    invoke: Callable[[dict], dict]
+
+
 @dataclass
 class AgentSpec:
     """A vendor-neutral agent definition: who it is, which AI role powers it, what it must return."""
@@ -100,6 +181,8 @@ class AgentSpec:
     instructions: str
     schema: dict                    # strict JSON schema of the output
     schema_name: str = "result"
+    tools: list[AgentTool] = field(default_factory=list)
+    max_turns: int | None = None    # tool-using agents need more model turns than one-shot ones
 
 
 @dataclass
@@ -118,3 +201,8 @@ class AgentRuntime:
 
     def run(self, spec, prompt):
         raise NotImplementedError
+
+    def can_use_tools(self, role):
+        """Whether this runtime executes function tools for agents of `role` (config-given tools are only
+        attached when it does, so a tool-less runtime keeps working)."""
+        return False

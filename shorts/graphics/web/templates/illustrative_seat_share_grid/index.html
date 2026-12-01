@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" data-composition-variables='[{"id":"data","type":"string","label":"Beat data (JSON)","default":"{}"}]'>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=__W__, height=__H__" />
+<script src="assets/gsap.min.js"></script>
+<style>
+  html, body { margin: 0; width: __W__px; height: __H__px; overflow: hidden; background: transparent; }
+  #root { position: relative; width: 100%; height: 100%; color: #f5f8fc; font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+  #board { position: absolute; top: 296px; left: 60px; right: 60px; box-sizing: border-box;
+           padding: 38px; border-radius: 32px; background: #111d2d; }
+  #note { margin: 0; color: #d3ddea; font-size: 32px; font-weight: 600; line-height: 1.2; }
+  #title { margin: 18px 0 24px; font-size: 56px; line-height: 1.05; }
+  #stats { display: grid; align-items: center; min-height: 60px; margin-bottom: 28px;
+           font-size: 48px; font-weight: 750; font-variant-numeric: tabular-nums; }
+  #stats > span { grid-area: 1 / 1; opacity: 0; }
+  #share { color: #64efd0; }
+  #grid { display: grid; grid-template-columns: repeat(10, minmax(0, 1fr));
+          grid-auto-rows: 44px; gap: 12px; }
+  .seat { border-radius: 8px; background: #626973; opacity: 0; }
+  .seat.hot { background: #64efd0; }
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-width="__W__" data-height="__H__">
+  <div id="layer" class="clip" data-start="0" data-duration="__DURATION__" data-track-index="0">
+    <div id="board" hidden>
+      <p id="note"></p>
+      <h1 id="title"></h1>
+      <div id="stats"><span id="bloc"></span><span id="total"></span><span id="share"></span></div>
+      <div id="grid" aria-hidden="true"></div>
+    </div>
+  </div>
+</div>
+<script>
+  const D = __DURATION__;
+  const data = JSON.parse(window.__hyperframes.getVariables().data || "{}");
+  const tl = gsap.timeline({ paused: true });
+  const [bloc, chamber] = data.items || [];
+  const el = (id) => document.getElementById(id);
+
+  if (bloc && chamber) {
+    const seats = bloc.value, total = chamber.value;
+    const percent = Number((100 * seats / total).toFixed(2));
+    const count = `${seats} of ${total} seats`;
+    el("note").textContent = data.note || "";
+    el("title").textContent = data.title || "";
+    el("bloc").textContent = `${seats} ${seats === 1 ? "seat" : "seats"}`;
+    el("total").textContent = count;
+    el("share").textContent = `${count} = ${percent}%`;
+
+    const accent = [], neutral = [];
+    for (let i = 0; i < total; i++) {
+      const seat = document.createElement("span");
+      const hot = i < seats;
+      seat.className = hot ? "seat hot" : "seat";
+      (hot ? accent : neutral).push(seat);
+      el("grid").appendChild(seat);
+    }
+    el("board").hidden = false;
+
+    tl.set([el("bloc"), ...accent], { opacity: 1 }, bloc.at);
+    tl.set(el("bloc"), { opacity: 0 }, chamber.at);
+    tl.set([el("total"), ...neutral], { opacity: 1 }, chamber.at);
+    tl.set(el("total"), { opacity: 0 }, chamber.share_at);
+    tl.set(el("share"), { opacity: 1 }, chamber.share_at);
+  }
+
+  tl.set({}, {}, D);
+  window.__timelines = window.__timelines || {};
+  window.__timelines["main"] = tl;
+</script>
+</body>
+</html>

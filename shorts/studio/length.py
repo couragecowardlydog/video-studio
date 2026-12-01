@@ -1,8 +1,12 @@
-"""Runtime policy: the story decides its length, bounded by the publishing platforms.
+"""Runtime policy: the story decides its length. There is no floor, ceiling or quota.
 
-Each playbook suggests a `story.duration_s` range and a speaking rate (`story.wpm`); the showrunner
-picks a target inside it; the hard ceiling is the shortest `max_s` across `target_platforms`, minus
-headroom for the intro/outro tail. Word budgets are derived from seconds, never hard-coded.
+The story editor's treatment sums the seconds each beat needs (53 s, 67 s, 81 s, 140 s, whatever the
+material earns) and that number is used as-is. A playbook's `story.duration_s` is only the typical
+range shown to the story editor. Word counts are derived from seconds as guidance for the writer.
+
+Publishing platforms do have upload limits (e.g. Facebook's Reels API stops at 90 s). Those are
+reported as advice (`platform_fit`) so the run can say where the finished video can go. They never
+shorten, block or reject a story.
 """
 from . import plugins
 
@@ -10,34 +14,44 @@ DEFAULT_WPM = 155
 WORD_MARGIN = 0.15
 
 
-def platform_bounds(cfg=None):
-    """(min_s, max_s) a video must satisfy to be publishable on every target platform."""
+def platform_fit(seconds, cfg=None):
+    """Which target platforms accept a video of `seconds`: {"fits": [...], "too_long": [...], "too_short": [...]}."""
     cfg = cfg or plugins.config()
-    targets = cfg["target_platforms"]
-    unknown = [p for p in targets if p not in cfg["platforms"]]
-    if unknown or not targets:
-        raise KeyError(f"target_platforms {unknown or targets} not in platforms {sorted(cfg['platforms'])}")
-    specs = [cfg["platforms"][p] for p in targets]
-    return max(s.get("min_s", 0) for s in specs), min(s["max_s"] for s in specs)
+    out = {"fits": [], "too_long": [], "too_short": []}
+    for name in cfg["target_platforms"]:
+        spec = cfg["platforms"].get(name)
+        if spec is None:
+            raise KeyError(f"target platform '{name}' not in platforms {sorted(cfg['platforms'])}")
+        if seconds > spec["max_s"]:
+            out["too_long"].append(f"{name} (max {spec['max_s']}s)")
+        elif seconds < spec.get("min_s", 0):
+            out["too_short"].append(f"{name} (min {spec['min_s']}s)")
+        else:
+            out["fits"].append(name)
+    return out
 
 
-def story_bounds(playbook, cfg=None):
-    """Allowed narration seconds for this playbook: its range intersected with the platform window."""
-    cfg = cfg or plugins.config()
-    pmin, pmax = platform_bounds(cfg)
-    ceiling = pmax - cfg["duration_headroom_s"]
+def fit_note(seconds, cfg=None):
+    """One line for logs/reports: where a video of this length can be published as-is."""
+    fit = platform_fit(seconds, cfg)
+    misses = fit["too_long"] + fit["too_short"]
+    if not misses:
+        return f"{seconds:.0f}s: publishable on {', '.join(fit['fits'])}"
+    return (f"{seconds:.0f}s: publishable on {', '.join(fit['fits']) or 'no target platform via API'}; "
+            f"outside the upload window for {', '.join(misses)} (publish manually or trim in a later edit)")
+
+
+def story_bounds(playbook):
+    """The playbook's typical runtime range: shown to the story editor as context, never enforced."""
     lo, hi = playbook["story"]["duration_s"]
-    lo = max(lo, pmin, cfg["gates"]["min_duration_s"])
-    hi = min(hi, ceiling)
-    return (min(lo, hi), hi)
+    return (min(lo, hi), max(lo, hi))
 
 
-def target(playbook, requested=None, cfg=None):
-    """Clamp the showrunner's requested seconds into the allowed window (midpoint when unset)."""
-    lo, hi = story_bounds(playbook, cfg)
+def target(playbook, requested=None):
+    """The treatment's runtime, unchanged. The playbook midpoint is used only when the treatment gave none."""
     if not requested:
-        return round((lo + hi) / 2)
-    return round(max(lo, min(hi, float(requested))))
+        return round(sum(story_bounds(playbook)) / 2)
+    return round(float(requested))
 
 
 def wpm(playbook):
@@ -45,18 +59,10 @@ def wpm(playbook):
 
 
 def word_range(playbook, seconds=None):
-    """[lo, hi] spoken words for `seconds` of narration at the playbook's speaking rate."""
+    """About how many words `seconds` of narration takes at the playbook's rate (writer guidance)."""
     seconds = seconds or target(playbook)
     center = seconds * wpm(playbook) / 60
     return [round(center * (1 - WORD_MARGIN)), round(center * (1 + WORD_MARGIN))]
-
-
-def gate_word_range(cfg=None):
-    """Words any publishable script may have, from the platform window at a broad 110-190 wpm."""
-    cfg = cfg or plugins.config()
-    pmin, pmax = platform_bounds(cfg)
-    lo_s = max(pmin, cfg["gates"]["min_duration_s"])
-    return [round(lo_s * 110 / 60), round((pmax - cfg["duration_headroom_s"]) * 190 / 60)]
 
 
 def migrate(pb):

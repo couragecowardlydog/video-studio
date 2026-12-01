@@ -1,7 +1,7 @@
 """Writers' room: a bounded negotiation between the writer and the critic, with the producer as tie-breaker.
 
 The agents never decide how long they talk; this module does. Each step is one agent turn:
-  1. draft      writer drafts from the brief
+  1. draft      writer drafts from the story editor's treatment and the numbered fact dossier
   2. review     critic scores against the rubric: at most 3 prioritised notes with ids, plus the one
                 change that would make it ship
   3. respond    writer answers every note - accept (and fix surgically) or push back with a reason -
@@ -58,13 +58,15 @@ def arbitrable(review, bar, band):
 
 
 def negotiate(tracer, pb, brief, headlines, seconds, word_range, policy, before_turn=lambda what: None,
-              log=lambda *_: None, host=None, research=None):
+              log=lambda *_: None, host=None, research=None, treatment=None, lint_range=None):
+    """word_range is the writer's length estimate; lint_range is an optional word window for the lint
+    (None in the studio: the story sets its own length)."""
     bar = policy["min_critic_score"]
     critic, attempts, transcript = Critic(), [], []
 
     def judged(draft, previous=None, responses=None):
-        review = critic.run(tracer, pb, brief, headlines, draft, word_range=word_range, previous=previous,
-                            responses=responses, host=host, research=research)
+        review = critic.run(tracer, pb, brief, headlines, draft, word_range=lint_range, previous=previous,
+                            responses=responses, host=host, research=research, treatment=treatment)
         attempts.append({"attempt": len(attempts) + 1, "weighted": review["weighted"], "lint": len(review["lint"]),
                          "unsupported": len(review.get("unsupported_claims", [])), "scores": review["scores"],
                          "notes": len(review.get("issues", []))})
@@ -73,7 +75,7 @@ def negotiate(tracer, pb, brief, headlines, seconds, word_range, policy, before_
         return review
 
     draft = Writer().run(tracer, pb, brief, headlines, seconds=seconds, word_range=word_range,
-                         host=host, research=research)
+                         host=host, research=research, treatment=treatment)
     best = (draft, judged(draft))
     result = "consensus" if agreed(best[1], bar) else None
     while result is None:
@@ -82,7 +84,7 @@ def negotiate(tracer, pb, brief, headlines, seconds, word_range, policy, before_
             break
         before_turn("revision")
         rev = Rewrite().run(tracer, pb, brief, headlines, best[0], notes(best[1]), seconds=seconds,
-                            word_range=word_range, host=host, research=research)
+                            word_range=word_range, host=host, research=research, treatment=treatment)
         review = judged(rev["script"], previous=best, responses=rev["responses"])
         gain = round(review["weighted"] - best[1]["weighted"], 2)
         fixed, broke = clean(review) and not clean(best[1]), clean(best[1]) and not clean(review)
@@ -109,21 +111,21 @@ def negotiate(tracer, pb, brief, headlines, seconds, word_range, policy, before_
 
 
 def repair_script_quality(tracer, pb, brief, headlines, draft, review, cold_viewer, seconds, word_range,
-                          host=None, research=None):
-    """One bounded writer/critic repair for lint or cold-viewer failures; there is never a repair loop."""
-    from .team.cold_viewer import ColdViewer
+                          host=None, research=None, treatment=None, lint_range=None, extra_notes=()):
+    """One bounded writer/critic repair for lint or cold-viewer failures; there is never a repair loop.
+    extra_notes: further notes in the critic's note shape (the executive producer's, in autonomous mode)."""
+    from . import questions as viewer_questions
+    from .team.cold_viewer import check as cold_check
     from .team.script import words as count_words
 
     feedback = notes(review)
-    if review.get("lint"):
-        count = count_words(draft["beats"])
-        if count > word_range[1]:
-            delta = count - word_range[1]
-            fix = f"Cut at least {delta} spoken words to fit {word_range[0]}-{word_range[1]}; preserve the verified facts."
-        else:
-            fix = f"Expand the spoken script to at least {word_range[0]} words without padding or adding facts."
-        feedback.append({"id": "word-budget", "severity": "blocker",
-                         "problem": "; ".join(review["lint"]), "fix": fix})
+    lo, hi = lint_range or (0, float("inf"))
+    count = count_words(draft["beats"])
+    if review.get("lint") and not lo <= count <= hi:
+        fix = (f"Cut at least {count - hi} spoken words to fit the requested window. Keep the verified facts."
+               if count > hi else f"The story is too thin to publish; develop it to at least {lo} words with "
+                                  "dossier facts, not padding.")
+        feedback.append({"id": "length", "severity": "blocker", "problem": f"script is {count} words", "fix": fix})
     if not cold_viewer.get("understood") or cold_viewer.get("confusion"):
         problem = cold_viewer.get("confusion") or "The spoken story needs a clearer opening and resolved ending."
         feedback.append({
@@ -133,13 +135,46 @@ def repair_script_quality(tracer, pb, brief, headlines, draft, review, cold_view
             "fix": "Rewrite the first spoken sentence so it names the real subject and stakes; make the ending answer "
                    "that opening. Keep the facts, but do not rely on the title card or outside context.",
         })
+    if cold_viewer.get("worth_following") is False or cold_viewer.get("number") == "":
+        feedback.append({
+            "id": "groundwork",
+            "severity": "blocker",
+            "problem": f"A cold viewer would not follow the channel: {cold_viewer.get('why') or 'nothing new learned'}"
+                       + ("; they remember no number that shows the story's scale" if cold_viewer.get("number") == ""
+                          else ""),
+            "fix": "Replace generic lines with the dossier's strongest specific facts: lead with the surprise, give "
+                   "the key numbers their scale and source, and make every beat add something new.",
+        })
+    if cold_viewer.get("unanswered"):
+        known = viewer_questions.answered((research or {}).get("dossier"))
+        asks = {q["id"]: q["ask"] for q in viewer_questions.for_playbook(pb)}
+        feedback.append({
+            "id": "questions",
+            "severity": "blocker",
+            "problem": "A cold viewer is left with questions the research answers: "
+                       + "; ".join(f"{asks.get(q, q)}" for q in cold_viewer["unanswered"]),
+            "fix": "Say each answer plainly in the beat where the viewer needs it: "
+                   + "; ".join(f"{q} -> {known[q]}" for q in cold_viewer["unanswered"] if q in known),
+        })
+    for qid, figures in (cold_viewer.get("unspoken_figures") or {}).items():
+        known = viewer_questions.answered((research or {}).get("dossier"))
+        feedback.append({
+            "id": f"figures-{qid}",
+            "severity": "blocker",
+            "problem": f"The answer to '{qid}' leaves out researched numbers the viewer needs to grasp its size: "
+                       + ", ".join(figures),
+            "fix": f"Give the viewer these figures with what they measure, in the beat that answers '{qid}' "
+                   f"({known.get(qid, '')}): say the one that matters, and put a list of numbers on a stat card "
+                   "(value/label) rather than reading it out. Never add a disclaimer to them.",
+        })
+    feedback += list(extra_notes)
     if not feedback:
         raise ValueError("Script repair requested without a lint or comprehension issue")
     revision = Rewrite().run(tracer, pb, brief, headlines, draft, feedback, seconds=seconds,
-                             word_range=word_range, host=host, research=research)
+                             word_range=word_range, host=host, research=research, treatment=treatment)
     revised = revision["script"]
-    reviewed = Critic().run(tracer, pb, brief, headlines, revised, word_range=word_range,
+    reviewed = Critic().run(tracer, pb, brief, headlines, revised, word_range=lint_range,
                             previous=(draft, review), responses=revision["responses"],
-                            host=host, research=research)
-    checked = ColdViewer().run(tracer, revised)
+                            host=host, research=research, treatment=treatment)
+    checked = cold_check(tracer, revised, pb, research)
     return revised, reviewed, checked, revision

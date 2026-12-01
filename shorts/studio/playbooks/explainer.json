@@ -31,7 +31,7 @@
     "values": "viewer can explain the mechanism to someone else",
     "rules": [
       "One analogy maximum, make it concrete",
-      "Every number attributed",
+      "Every number sourced (on-screen label; name the source in voice where it matters)",
       "Write numbers in words in vo"
     ],
     "avoid": [
@@ -42,7 +42,45 @@
       40,
       120
     ],
-    "wpm": 150
+    "wpm": 150,
+    "questions": [
+      {
+        "id": "what",
+        "ask": "What is it, in plain words?",
+        "required": true
+      },
+      {
+        "id": "how",
+        "ask": "How does it work?",
+        "required": true
+      },
+      {
+        "id": "why_now",
+        "ask": "Why is it in the news now?",
+        "required": true
+      },
+      {
+        "id": "scale",
+        "ask": "How big is it - money, people, size?",
+        "required": true,
+        "figures": true
+      },
+      {
+        "id": "you",
+        "ask": "What does it mean for me?",
+        "required": true
+      },
+      {
+        "id": "myth",
+        "ask": "What do most people get wrong about it?",
+        "required": false
+      },
+      {
+        "id": "next",
+        "ask": "What happens next?",
+        "required": false
+      }
+    ]
   },
   "edit": {
     "rhythm": "steady",

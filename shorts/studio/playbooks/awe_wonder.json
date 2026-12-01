@@ -39,7 +39,45 @@
       40,
       120
     ],
-    "wpm": 140
+    "wpm": 140,
+    "questions": [
+      {
+        "id": "what",
+        "ask": "What is it?",
+        "required": true
+      },
+      {
+        "id": "where",
+        "ask": "Where is it?",
+        "required": true
+      },
+      {
+        "id": "scale",
+        "ask": "How big, far, old or fast is it, with a comparison?",
+        "required": true,
+        "figures": true
+      },
+      {
+        "id": "how_know",
+        "ask": "How do we know - who found or measured it?",
+        "required": true
+      },
+      {
+        "id": "why",
+        "ask": "Why does it happen or exist?",
+        "required": true
+      },
+      {
+        "id": "you",
+        "ask": "Why should it matter to me?",
+        "required": true
+      },
+      {
+        "id": "next",
+        "ask": "What is still unknown?",
+        "required": false
+      }
+    ]
   },
   "edit": {
     "rhythm": "slow-build",

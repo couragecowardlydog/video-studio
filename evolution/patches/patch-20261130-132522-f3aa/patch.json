@@ -1,0 +1,19 @@
+{
+ "id": "patch-20261130-132522-f3aa",
+ "proposal": "evolution/decisions/total_seats_and_state_share.md",
+ "proposal_key": "graphic:total_seats_and_state_share",
+ "status": "failed",
+ "attempts": [
+  {
+   "turn": 4,
+   "summary": "Add a 1080\u00d71920 HyperFrames template that reveals \u201cTotal seats\u201d and \u201cState\u2019s share\u201d on separate narration cues, then holds both in fixed rows. The existing Compare fallback gets an opt-in text-only mode, so neither render path needs invented values. The patch includes offline tests for discovery, validation, and cue timing. Tests, HyperFrames lint, and the example render have not been run.",
+   "problems": [
+    "rejected by boundaries: shorts/graphics/generated/web.py: outside allowed_paths ['shorts/graphics/web/templates/total_seats_and_state_share/']"
+   ]
+  }
+ ],
+ "summary": "Add a 1080\u00d71920 HyperFrames template that reveals \u201cTotal seats\u201d and \u201cState\u2019s share\u201d on separate narration cues, then holds both in fixed rows. The existing Compare fallback gets an opt-in text-only mode, so neither render path needs invented values. The patch includes offline tests for discovery, validation, and cue timing. Tests, HyperFrames lint, and the example render have not been run.",
+ "root_cause": "The available graphics expect counts, values, or dates. A label-only web template cannot simply declare Compare as its fallback: the web registry validates against the fallback too, and ordinary Compare requires positive numeric values and display strings.",
+ "risk": "medium",
+ "cost_usd": 0.11728
+}

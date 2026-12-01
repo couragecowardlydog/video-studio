@@ -271,7 +271,7 @@ class OpenAIProvider(Provider):
         return base64.b64decode(audio["data"]), audio.get("transcript", ""), usage
 
     def search(self, model, query, *, allowed_domains=None, blocked_domains=None, country=None,
-               context_size="low"):
+               context_size="low", **_):
         tool = {"type": "web_search", "search_context_size": context_size}
         filters = {k: v for k, v in (("allowed_domains", allowed_domains),
                                      ("blocked_domains", blocked_domains)) if v}

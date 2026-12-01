@@ -1,22 +1,141 @@
 {
   "_comment": "Copy to studio.json (or point $STUDIO_CONFIG at it). Only keys you set override the defaults in shorts/studio/plugins.py.",
   "channel": "Signal & Story",
-  "adapters": {"trends": "google_trends", "renderer": "shorts_pipeline", "probe": "ffmpeg", "metrics": "jsonl",
-               "runtime": "openai_agents"},
-  "trace_exporters": ["openai"],
-  "crew_roles": {"showrunner": "editorial", "producer": "editorial", "writer": "creative", "critic": "judge",
-                 "director": "craft", "sound": "craft", "cold_viewer": "fast",
-                 "evolver": "judge", "engineer": "code"},
-  "target_platforms": ["youtube_shorts", "instagram_reels", "facebook_reels"],
-  "platforms": {"youtube_shorts": {"min_s": 1, "max_s": 180}, "instagram_reels": {"min_s": 3, "max_s": 180},
-                "facebook_reels": {"min_s": 3, "max_s": 90}, "tiktok": {"min_s": 3, "max_s": 600}},
-  "run_budget_usd": 0.60,
+  "host_sign_on": "after_hook",
+  "adapters": {
+    "trends": "google_trends",
+    "renderer": "shorts_pipeline",
+    "probe": "ffmpeg",
+    "metrics": "jsonl",
+    "runtime": "openai_agents",
+    "narrator": "shorts_narration"
+  },
+  "trace_exporters": [
+    "openai"
+  ],
+  "crew_roles": {
+    "showrunner": "editorial",
+    "producer": "editorial",
+    "writer": "creative",
+    "critic": "judge",
+    "fact_desk": "judge",
+    "story_editor": "editorial",
+    "director": "craft",
+    "sound": "craft",
+    "cold_viewer": "fast",
+    "evolver": "judge",
+    "engineer": "code",
+    "executive_producer": "editorial",
+    "researcher": "research",
+    "retrospective": "judge",
+    "capability_scout": "editorial"
+  },
+  "orchestration": "scripted",
+  "executive_producer": {
+    "max_turns": 120,
+    "wall_clock_s": 5400,
+    "repeat_limit": 1
+  },
+  "learning": {
+    "retrospective": true,
+    "lessons": true,
+    "lessons_per_agent": 4
+  },
+  "specialists": {
+    "enabled": true,
+    "max_turns": 16,
+    "searches": 10
+  },
+  "capability_scout": {
+    "enabled": true,
+    "registry_search": true,
+    "package_lookup": true
+  },
+  "adoption": {
+    "enabled": true,
+    "licenses": [
+      "MIT",
+      "BSD",
+      "Apache",
+      "ISC",
+      "PSF",
+      "Python",
+      "Unlicense",
+      "0BSD",
+      "Zlib"
+    ],
+    "max_age_days": 730,
+    "max_size_mb": 60,
+    "requirements": "requirements-evolved.txt"
+  },
+  "toolkit": {
+    "enabled": true
+  },
+  "eval": {
+    "autofreeze": true,
+    "max_cases": 40,
+    "required_for_promotion": false,
+    "max_regression": 0.3,
+    "on_propose": 3
+  },
+  "target_platforms": [
+    "youtube_shorts",
+    "instagram_reels",
+    "facebook_reels"
+  ],
+  "platforms": {
+    "youtube_shorts": {
+      "min_s": 1,
+      "max_s": 180
+    },
+    "instagram_reels": {
+      "min_s": 3,
+      "max_s": 180
+    },
+    "facebook_reels": {
+      "min_s": 3,
+      "max_s": 90
+    },
+    "tiktok": {
+      "min_s": 3,
+      "max_s": 600
+    }
+  },
+  "run_budget_usd": 0.6,
   "max_revisions": 2,
   "min_revision_gain": 0.2,
   "min_critic_score": 7.0,
   "arbitration_band": 0.75,
   "explore_rate": 0.25,
   "thumbnail": true,
-  "code_evolution": {"allowed_paths": ["shorts/", "storyteller.py"], "max_files": 6, "max_changed_lines": 250,
-                     "max_turns": 4, "max_cost_usd": 0.50}
+  "google_images": {
+    "enabled": false,
+    "output_dir": "media/google_images"
+  },
+  "graphics_builder": {
+    "enabled": true
+  },
+  "research_follow_ups": 3,
+  "researcher": {
+    "mode": "agent",
+    "search_roles": [
+      "search",
+      "search_hosted"
+    ],
+    "max_turns": 24,
+    "searches_per_desk": 10,
+    "parallel_desks": 5,
+    "fact_desk_dispatch": true,
+    "fact_desk_max_turns": 16
+  },
+  "code_evolution": {
+    "allowed_paths": [
+      "shorts/",
+      "storyteller.py"
+    ],
+    "max_files": 6,
+    "max_changed_lines": 250,
+    "max_turns": 4,
+    "max_cost_usd": 0.5
+  }
 }

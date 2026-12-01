@@ -112,6 +112,13 @@ def _alignment_units(words, spoken=False):
     return units
 
 
+def _sounds_alike(written, heard):
+    """Loose spelling match for a word ASR respelled in the same slot (names, brands); never for numbers."""
+    if written.replace(".", "").isdigit() or heard.replace(".", "").isdigit():
+        return False
+    return difflib.SequenceMatcher(None, written, heard).ratio() >= 0.5
+
+
 def decode(path, sr=SR):
     raw = subprocess.run(["ffmpeg", "-nostdin", "-v", "error", "-i", path, "-f", "f32le",
                           "-ac", "1", "-ar", str(sr), "-"], capture_output=True, check=True).stdout
@@ -270,18 +277,25 @@ def align(path, lines, cache_dir):
     match = {}
     sm = difflib.SequenceMatcher(None, [u["word"] for u in script_units],
                                 [u["word"] for u in spoken_units], autojunk=False)
-    for a, b, n in sm.get_matching_blocks():
-        for k in range(n):
-            su, wu = script_units[a + k], spoken_units[b + k]
-            weights = [max(1, len(flat[i]["text"])) for i in su["indices"]]
-            offset = 0
-            for si, weight in zip(su["indices"], weights):
-                duration = wu["e"] - wu["s"]
-                match[si] = {"s": wu["s"] + duration * offset / sum(weights),
-                             "e": wu["s"] + duration * (offset + weight) / sum(weights),
-                             "first": min(wu["indices"]), "last": max(wu["indices"]),
-                             "timing": "transcribed" if len(weights) == 1 else "estimated"}
-                offset += weight
+    pairs = []
+    for op, a0, a1, b0, b1 in sm.get_opcodes():
+        if op == "equal":
+            pairs += zip(range(a0, a1), range(b0, b1))
+        elif op == "replace" and a1 - a0 == b1 - b0 <= 3:
+            # Proper names come back respelled ("Jrue Holiday" -> "Drew Holliday"); same slot, sounds alike.
+            pairs += [(a, b) for a, b in zip(range(a0, a1), range(b0, b1))
+                      if _sounds_alike(script_units[a]["word"], spoken_units[b]["word"])]
+    for a, b in pairs:
+        su, wu = script_units[a], spoken_units[b]
+        weights = [max(1, len(flat[i]["text"])) for i in su["indices"]]
+        offset = 0
+        for si, weight in zip(su["indices"], weights):
+            duration = wu["e"] - wu["s"]
+            match[si] = {"s": wu["s"] + duration * offset / sum(weights),
+                         "e": wu["s"] + duration * (offset + weight) / sum(weights),
+                         "first": min(wu["indices"]), "last": max(wu["indices"]),
+                         "timing": "transcribed" if len(weights) == 1 else "estimated"}
+            offset += weight
     if not flat or len(match) / len(flat) < 0.75:
         raise SystemExit(f"Narration: unmatched script words; only {len(match)}/{len(flat)} "
                          "words match the audio; check the take.")
@@ -382,6 +396,10 @@ def align(path, lines, cache_dir):
             k = j
         for tok in row:
             tok["s"] = max(tok["s"], start)
+        # Whisper word spans can overlap; a gap-filled word may then start after its successor.
+        for k in range(1, len(row)):
+            row[k]["s"] = max(row[k]["s"], round(row[k - 1]["s"] + 0.02, 3))
+        end = max(end, row[-1]["s"] + 0.02) if row else end
         for k, tok in enumerate(row):
             next_start = row[k + 1]["s"] if k + 1 < len(row) else end
             tok["e"] = min(max(tok["e"], tok["s"] + 0.02), next_start)

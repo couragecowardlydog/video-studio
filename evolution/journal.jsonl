@@ -1,1 +1,25 @@
 {"at": "2026-11-25T14:12:19", "type": "code", "patch": "patch-20261125-141206-e24d", "proposal_key": "script.critic_score", "status": "declined", "cost_usd": 0.027768}
+{"at": "2026-11-28T15:29:13", "type": "code", "patch": "patch-20261128-152847-46ab", "proposal_key": "graphic:signed_change_stat_card", "status": "failed", "cost_usd": 0.077278}
+{"at": "2026-11-28T15:30:22", "type": "code", "patch": "patch-20261128-152920-aa44", "proposal_key": "graphic:spending_components_explainer", "status": "failed", "cost_usd": 0.09508}
+{"at": "2026-11-28T15:50:38", "type": "code", "patch": "patch-20261128-153919-eb1b", "proposal_key": "graphic:shopping_cart_comparison", "status": "failed", "cost_usd": 0.094018}
+{"at": "2026-11-28T15:51:12", "type": "code", "patch": "patch-20261128-155049-be3c", "proposal_key": "graphic:opposing_change_card", "status": "failed", "cost_usd": 0.064266}
+{"at": "2026-11-28T15:52:26", "type": "code", "patch": "patch-20261128-155155-3775", "proposal_key": "graphic:two_cart_example", "status": "failed", "cost_usd": 0.068648}
+{"at": "2026-11-28T15:52:56", "type": "code", "patch": "patch-20261128-155233-5913", "proposal_key": "graphic:opposing_signed_metrics", "status": "failed", "cost_usd": 0.060352}
+{"at": "2026-11-30T12:12:10", "type": "code", "patch": "patch-20261130-120907-53fc", "proposal_key": "graphic:cart_total_scenarios", "status": "failed", "cost_usd": 0.168294}
+{"at": "2026-11-30T12:13:45", "type": "code", "patch": "patch-20261130-121220-c075", "proposal_key": "graphic:orders_versus_spending", "status": "failed", "cost_usd": 0.116608}
+{"at": "2026-11-30T12:44:17", "type": "lesson_retired", "lesson": "L-9ce9e0a880", "status": "retired", "reason": "contradicts the host_sign_on house rule (story first, then sign-on); learned from an EP instruction that read as host-first"}
+{"at": "2026-11-30T12:44:17", "type": "lesson_retired", "lesson": "L-65910ca839", "status": "retired", "reason": "contradicts the host_sign_on house rule (story first, then sign-on); learned from an EP instruction that read as host-first"}
+{"at": "2026-11-30T12:44:17", "type": "lesson_retired", "lesson": "L-784d43025e", "status": "retired", "reason": "contradicts the host_sign_on house rule (story first, then sign-on); learned from an EP instruction that read as host-first"}
+{"at": "2026-11-30T13:14:32", "type": "code", "patch": "patch-20261130-131221-2117", "proposal_key": "graphic:expanding_seat_grid", "status": "failed", "cost_usd": 0.204756}
+{"at": "2026-11-30T13:15:41", "type": "code", "patch": "patch-20261130-131440-805d", "proposal_key": "graphic:hypothetical_constituency_boundary", "status": "failed", "cost_usd": 0.119106}
+{"at": "2026-11-30T13:16:56", "type": "code", "patch": "patch-20261130-131551-17c0", "proposal_key": "graphic:approval_steps", "status": "validated", "cost_usd": 0.107198}
+{"at": "2026-11-30T13:16:58", "type": "code", "patch": "patch-20261130-131551-17c0", "status": "applied"}
+{"at": "2026-11-30T13:18:58", "type": "code", "patch": "patch-20261130-131755-264c", "proposal_key": "graphic:expanding_seat_grid", "status": "validated", "cost_usd": 0.064234}
+{"at": "2026-11-30T13:19:00", "type": "code", "patch": "patch-20261130-131755-264c", "status": "applied"}
+{"at": "2026-11-30T13:20:22", "type": "code", "patch": "patch-20261130-131917-5e90", "proposal_key": "graphic:illustrative_seat_share_grid", "status": "validated", "cost_usd": 0.088366}
+{"at": "2026-11-30T13:20:25", "type": "code", "patch": "patch-20261130-131917-5e90", "status": "applied"}
+{"at": "2026-11-30T13:22:07", "type": "code", "patch": "patch-20261130-132044-2fa3", "proposal_key": "graphic:hypothetical_constituency_boundary", "status": "validated", "cost_usd": 0.096058}
+{"at": "2026-11-30T13:22:09", "type": "code", "patch": "patch-20261130-132044-2fa3", "status": "applied"}
+{"at": "2026-11-30T13:26:31", "type": "code", "patch": "patch-20261130-132522-f3aa", "proposal_key": "graphic:total_seats_and_state_share", "status": "failed", "cost_usd": 0.11728}
+{"at": "2026-11-30T13:27:24", "type": "code", "patch": "patch-20261130-132637-9b6d", "proposal_key": "graphic:scheduled_vote_card", "status": "validated", "cost_usd": 0.045888}
+{"at": "2026-11-30T13:27:26", "type": "code", "patch": "patch-20261130-132637-9b6d", "status": "applied"}

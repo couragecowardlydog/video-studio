@@ -39,7 +39,45 @@
       25,
       75
     ],
-    "wpm": 170
+    "wpm": 170,
+    "questions": [
+      {
+        "id": "what",
+        "ask": "What is it, and what happened?",
+        "required": true
+      },
+      {
+        "id": "who",
+        "ask": "Who is involved?",
+        "required": true
+      },
+      {
+        "id": "why",
+        "ask": "Why are people talking about it right now?",
+        "required": true
+      },
+      {
+        "id": "backstory",
+        "ask": "What is the background a newcomer needs?",
+        "required": true
+      },
+      {
+        "id": "scale",
+        "ask": "Which number shows how big this is (box office, views, sales)?",
+        "required": true,
+        "figures": true
+      },
+      {
+        "id": "you",
+        "ask": "What does it mean for fans - when, where, how to watch?",
+        "required": true
+      },
+      {
+        "id": "next",
+        "ask": "What happens next?",
+        "required": false
+      }
+    ]
   },
   "edit": {
     "rhythm": "punchy",

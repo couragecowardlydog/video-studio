@@ -1,0 +1,32 @@
+{
+  "purpose": "a three-row checklist of pending approvals, revealed in spoken order with every box staying unchecked; use detail for the voting threshold, note for the source, and at for fallback cue seconds",
+  "use_when": "the narration covers the remaining approvals for a Constitution of India Article 368 amendment that requires state ratification; do not use this three-step graphic for other amendments. Put the rows in spoken order and use when for the step labels in the timeline fallback",
+  "item_fields": ["when", "label"],
+  "min_items": 3,
+  "max_items": 3,
+  "numeric": false,
+  "fallback": "timeline",
+  "example": {
+    "title": "Remaining approvals",
+    "note": "Source: Constitution of India, Article 368",
+    "highlight": -1,
+    "items": [
+      {
+        "when": "Step 1",
+        "label": "Both Houses of Parliament",
+        "detail": "In each House: a majority of the total membership and at least two-thirds of members present and voting",
+        "at": 0
+      },
+      {
+        "when": "Step 2",
+        "label": "Ratification by at least half of state legislatures",
+        "at": 3
+      },
+      {
+        "when": "Step 3",
+        "label": "President’s assent",
+        "at": 5
+      }
+    ]
+  }
+}

@@ -30,7 +30,9 @@ Automatically generates **production-quality vertical video shorts** (1080x1920)
 - **[PIPELINE_STATUS.md](PIPELINE_STATUS.md)** - Architecture overview & feature list
 
 ### Core Documentation
+- **[PAGES.md](docs/PAGES.md)** - Run several channels (sports, entertainment, a region...) on one pipeline, from the CLI or a browser console
 - **[STUDIO.md](docs/STUDIO.md)** - Self-evolving agent crew: trend → archetype playbook → video, QA gates, cost, traces, evolution
+- **[NEWSROOM.md](docs/NEWSROOM.md)** - How pro newsrooms make a story, and how the crew copies it (research → verify → treatment → script → track → picture)
 - **[LAYERS.md](docs/LAYERS.md)** - Multi-layer composition framework specification
 - **[FRAMEWORK.md](docs/FRAMEWORK.md)** - Design decisions and layer rationale
 - **[REQUIREMENTS.md](docs/REQUIREMENTS.md)** - Feature requirements & acceptance criteria
@@ -62,6 +64,7 @@ cd ~/Workspace/2.\ Personal/Video-editing
 source .venv/bin/activate
 export OPENAI_API_KEY="sk-..."
 export PEXELS_API_KEY="..."
+export TAVILY_API_KEY="tvly-..."   # researcher agents' web search (studio)
 ```
 
 ### 2. Generate Video
@@ -89,6 +92,13 @@ media/  build/                    shared caches: stock clips, clip analysis, AI 
 Video opens automatically with full audio stack (narration + music + SFX).
 
 **See [QUICK_START.md](docs/QUICK_START.md) for full details.**
+
+### 4. Post on a schedule (GitHub Actions)
+`.github/workflows/autopost.yml` runs `python -m shorts.studio autopost` every 30 minutes: it reads posted reels'
+analytics back, then makes and posts one QA-passed reel when one is due. Set repo secrets (`OPENAI_API_KEY`,
+`TAVILY_API_KEY`, `PEXELS_API_KEY`, `FREESOUND_API_KEY`, `META_PAGE_ID`, `META_PAGE_TOKEN`) and variables
+`REELS_PER_DAY` (default 6, Facebook caps 30 per 24 h), `DAILY_BUDGET_USD` (default 10), optional `STUDIO_PAGE`, and
+`AUTOPOST_PAUSED=true` to stop. Run records, analytics and lessons persist on the `studio-state` branch.
 
 ---
 

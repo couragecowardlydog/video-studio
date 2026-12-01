@@ -1,0 +1,49 @@
+{
+ "id": "patch-20261130-131221-2117",
+ "proposal": "evolution/decisions/expanding_seat_grid.md",
+ "proposal_key": "graphic:expanding_seat_grid",
+ "status": "failed",
+ "attempts": [
+  {
+   "turn": 2,
+   "summary": "Add a reusable portrait seat grid that opens at 20 of 100 seats, reveals five rows in place, and holds at 30 of 150 seats. The 20% stays anchored, and the illustration disclaimer and source remain visible. Use `highlight: -1` for the opening and beat 5 replay, `0` for beat 4\u2019s static start, and `1` for a static end. The offline test checks discovery and example validation; lint and rendering have not been run.",
+   "problems": [
+    "the full test suite fails with the fix"
+   ]
+  },
+  {
+   "turn": 4,
+   "summary": "Add the portrait seat-grid template and an offline registration test. Use `highlight: -1` for the opening and beat 5 replay, `0` for beat 4\u2019s static 100-seat grid, and `1` for a static 150-seat grid. The previous attempt passed the focused test, but the full suite errored because the existing scout test received an empty registry. The available excerpt does not show that test\u2019s setup, so this patch leaves its checks intact. Lint and rendering have not been run.",
+   "problems": [
+    "the full test suite fails with the fix"
+   ]
+  }
+ ],
+ "summary": "Add the portrait seat-grid template and an offline registration test. Use `highlight: -1` for the opening and beat 5 replay, `0` for beat 4\u2019s static 100-seat grid, and `1` for a static 150-seat grid. The previous attempt passed the focused test, but the full suite errored because the existing scout test received an empty registry. The available excerpt does not show that test\u2019s setup, so this patch leaves its checks intact. Lint and rendering have not been run.",
+ "root_cause": "The compare template can display the totals but cannot show one cell per seat or add rows without shifting the existing grid. The prior full-suite error is separate from template discovery: the scout test expected a `flight-path` registry entry and received no entries. The supplied output does not establish why.",
+ "risk": "medium",
+ "cost_usd": 0.204756,
+ "changed_lines": 120,
+ "files": {
+  "tests/test_evolved_expanding_seat_grid.py": {
+   "base_sha": null,
+   "kind": "test",
+   "after": "import unittest\n\nfrom shorts.graphics import generated\n\n\nclass ExpandingSeatGridTest(unittest.TestCase):\n    def test_discovery_and_example_validation(self):\n        generated.reload()\n        self.assertIn(\"expanding_seat_grid\", generated.TEMPLATES)\n        template = generated.TEMPLATES[\"expanding_seat_grid\"]\n        self.assertEqual(template.problems(template.example), [])\n"
+  },
+  "shorts/graphics/web/templates/expanding_seat_grid/template.json": {
+   "base_sha": null,
+   "kind": "fix",
+   "after": "{\n  \"purpose\": \"Show why the highlighted seat count can grow while its share stays at 20%, using one tile per seat and highlighting the left two columns.\",\n  \"use_when\": \"For the illustrative 100-to-150-seat comparison. Supply both totals in order and keep the two-line note from the example. Use highlight -1 to play the expansion (opening and beat 5), 0 to hold the first grid (beat 4), or 1 to hold the final grid. Allow four seconds for the complete sequence.\",\n  \"item_fields\": [\"label\", \"value\", \"display\"],\n  \"min_items\": 2,\n  \"max_items\": 2,\n  \"numeric\": true,\n  \"fallback\": \"compare\",\n  \"example\": {\n    \"title\": \"More highlighted seats. Same share.\",\n    \"note\": \"Illustration\u2014not actual Lok Sabha seats\\nSource: fact desk calculation.\",\n    \"highlight\": -1,\n    \"items\": [\n      {\"label\": \"Starting grid\", \"value\": 100, \"display\": \"20 of 100 seats \u00b7 20%\"},\n      {\"label\": \"Expanded grid\", \"value\": 150, \"display\": \"30 of 150 seats \u00b7 20%\"}\n    ]\n  }\n}\n"
+  },
+  "shorts/graphics/web/templates/expanding_seat_grid/prepare.py": {
+   "base_sha": null,
+   "kind": "fix",
+   "after": "def prepare(tpl):\n    # This comparison opens immediately and reveals on a fixed editorial beat,\n    # not on the default item cues. Only compress timings for very short clips.\n    scale = min(1.0, tpl.duration / 2.25)\n    items = [{**item, \"at\": k * scale} for k, item in enumerate(tpl.items)]\n    settled = 0 if tpl.spec.get(\"highlight\") in (0, 1) else 2 * scale\n    return {\"data\": {\"items\": items}, \"assets\": {}, \"settled\": settled or None}\n"
+  },
+  "shorts/graphics/web/templates/expanding_seat_grid/index.html": {
+   "base_sha": null,
+   "kind": "fix",
+   "after": "<!doctype html>\n<!-- Tile layout and staggered opacity reveal adapted from the Apache-2.0 HyperFrames transitions-grid registry block. -->\n<html lang=\"en\" data-composition-variables='[{\"id\":\"data\",\"type\":\"string\",\"label\":\"Beat data (JSON)\",\"default\":\"{}\"}]'>\n<head>\n<meta charset=\"UTF-8\" />\n<meta name=\"viewport\" content=\"width=__W__, height=__H__\" />\n<script src=\"assets/gsap.min.js\"></script>\n<style>\n  html, body { margin: 0; width: __W__px; height: __H__px; overflow: hidden; background: transparent; }\n  #root { position: relative; width: 100%; height: 100%; color: #fff; font-family: Arial, sans-serif; }\n  #title, #stats, #note { position: absolute; left: 112px; box-sizing: border-box; border-radius: 16px; background: #131d2d; }\n  #title { top: 236px; width: 824px; margin: 0; padding: 14px 20px; font-size: 59px; line-height: 1.06; }\n  #stats { top: 402px; display: grid; grid-template-columns: 420px auto; padding: 9px 20px;\n           font-size: 39px; font-weight: 700; font-variant-numeric: tabular-nums; }\n  #share { color: #fbc75c; }\n  #grid-container { position: absolute; top: 490px; left: 112px; display: grid;\n                    grid-template-rows: repeat(15, 62px); row-gap: 10px; }\n  .seat-row { display: grid; grid-template-columns: repeat(10, 62px); column-gap: 10px; }\n  .seat { border: 2px solid #e4edf7; border-radius: 9px; background: #74859d; }\n  .seat.hot { border-color: #fff0b5; background: #fbc75c; }\n  #note { top: 1584px; margin: 0; padding: 12px 20px; white-space: pre-line;\n          color: #edf2f9; font-size: 29px; line-height: 1.3; }\n  #title:empty, #note:empty { display: none; }\n</style>\n</head>\n<body>\n<div id=\"root\" data-composition-id=\"main\" data-start=\"0\" data-duration=\"__DURATION__\" data-width=\"__W__\" data-height=\"__H__\">\n  <div id=\"layer\" class=\"clip\" data-start=\"0\" data-duration=\"__DURATION__\" data-track-index=\"0\">\n    <h1 id=\"title\"></h1>\n    <div id=\"stats\" hidden><span id=\"count\"></span><span id=\"share\"></span></div>\n    <div id=\"grid-container\" aria-hidden=\"true\"></div>\n    <p id=\"note\"></p>\n  </div>\n</div>\n<script>\n  const D = __DURATION__;\n  const data = JSON.parse(window.__hyperframes.getVariables().data || \"{}\");\n  const tl = gsap.timeline({ paused: true });\n  const [start, end] = data.items || [];\n  const columns = 10, highlighted = 2, maxRows = 15;\n  const rowsFor = (item) => item && Number.isInteger(item.value) && item.value % columns === 0\n    ? Math.max(0, Math.min(maxRows, item.value / columns)) : 0;\n  const startRows = rowsFor(start), endRows = rowsFor(end);\n  const byId = (id) => document.getElementById(id);\n  byId(\"title\").textContent = data.title || \"\";\n  byId(\"note\").textContent = data.note || \"\";\n\n  if (startRows && endRows >= startRows) {\n    const staticEnd = data.highlight === 1;\n    const initialRows = staticEnd ? endRows : startRows;\n    const shownRows = data.highlight === 0 ? startRows : endRows;\n    const scale = Math.min(1, (Number(data.duration) || D) / 2.25);\n    const revealAt = Number.isFinite(end.at) ? end.at : scale;\n    const step = scale / Math.max(1, endRows - startRows);\n    const grid = byId(\"grid-container\"), count = byId(\"count\");\n    const caption = (rows) => `${rows * highlighted} of ${rows * columns} seats`;\n    byId(\"stats\").hidden = false;\n    count.textContent = caption(initialRows);\n    byId(\"share\").textContent = `\u00b7 ${100 * highlighted / columns}%`;\n\n    for (let r = 0; r < shownRows; r++) {\n      const row = document.createElement(\"div\");\n      row.className = \"seat-row\";\n      for (let c = 0; c < columns; c++) {\n        const seat = document.createElement(\"div\");\n        seat.className = c < highlighted ? \"seat hot\" : \"seat\";\n        row.appendChild(seat);\n      }\n      grid.appendChild(row);\n      if (r >= initialRows) {\n        row.style.opacity = \"0\";\n        const at = revealAt + (r - startRows) * step;\n        tl.to(row, { opacity: 1, duration: step, ease: \"power2.out\" }, at);\n        tl.set(count, { textContent: caption(r + 1) }, at + step);\n      }\n    }\n  }\n\n  tl.set({}, {}, D);\n  window.__timelines = window.__timelines || {};\n  window.__timelines[\"main\"] = tl;\n</script>\n</body>\n</html>\n"
+  }
+ }
+}

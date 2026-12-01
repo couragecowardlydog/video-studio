@@ -128,6 +128,9 @@ def select(story, timeline, api_key, analysis_dir):
     usage, by_beat = {}, {}
     loop_shot = timeline[-1]["shots"][-1] if story.get("loop") and timeline[-1]["kind"] == "end" else None
     hook_shot = timeline[0]["shots"][0] if loop_shot else None
+    if hook_shot is not None and hook_shot["queries"] is None:
+        # The opening frame is a graphic or the host, so there is no clip to loop back into.
+        loop_shot = hook_shot = None
     jobs = [{"tl": tl, "shot": shot} for tl in timeline for shot in tl["shots"]
             if shot["queries"] is not None and shot is not loop_shot]
     _pools(story, jobs, api_key, cache_root, analysis_dir, banned)

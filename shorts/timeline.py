@@ -9,7 +9,8 @@ import sys
 from .core import END_TAIL, FPS, VO_DELAY, VO_LEAD, norm_word
 
 READ_WPS = 3.3
-MIN_DUR = {"hook": 3.2, "title": 2.8, "text": 3.6, "stat": 3.4, "chart": 4.0, "headline": 4.0, "end": 4.0}
+MIN_DUR = {"hook": 3.2, "title": 2.8, "text": 3.6, "stat": 3.4, "chart": 4.0, "graphic": 3.6, "headline": 4.0,
+           "end": 4.0}
 MIN_SHOT = 15          # frames
 MONTAGE_SHOT = 0.9     # seconds
 
@@ -35,7 +36,7 @@ def find_phrase(tokens, phrase):
 
 def _shot_specs(b, n):
     """[(queries, at_phrase)] for each shot of a beat of n frames."""
-    if b["kind"] == "chart":
+    if b["kind"] in ("chart", "graphic"):
         return [(None, None)]
     shots = b.get("shots")
     if isinstance(shots, list):

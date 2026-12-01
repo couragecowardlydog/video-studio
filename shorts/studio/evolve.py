@@ -30,7 +30,8 @@ HINTS = {
     "media.has_audio": "Narration/mix produced no audio stream. Check shorts/cli.py narrate() and compose.py mixing.",
     "media.audio_level": "Mix too quiet. Check narration loudness and music/sfx gains in shorts/sound.py.",
     "media.silence": "Long silent stretches. Check sound.max_pause, TTS output and alignment gaps.",
-    "media.duration": "Runtime out of range. Tune story.duration_s / story.wpm (or target_platforms in studio.json).",
+    "media.duration": "Advisory: the file is outside some target platforms' upload window. Length is the story's "
+                      "call; only change target_platforms in studio.json if those platforms matter.",
     "media.narration_alignment": "Script words missing from audio. Check TTS pronunciation (digits, acronyms) "
                                  "and shorts/align.py matching.",
     "media.black_frames": "Near-black video. Usually dark stock picks (night sky, space) - steer the director prompt (shorts/studio/team/director.py) toward bright, high-contrast shot queries; if a shot is truly missing, check fallbacks in shorts/footage.py.",
@@ -48,6 +49,39 @@ HINTS = {
 }
 
 
+GRAPHIC_HINT = (
+    "The picture editor asked for a code-generated graphic no template draws. Build it as a new module in "
+    "shorts/graphics/generated/: a @register'ed subclass of base.Template with name, purpose, use_when, "
+    "item_fields, min_items/max_items, numeric and an example spec; draw it in setup()/draw(canvas, f), "
+    "time each item with self.cue(item, default), set settled() and self.events. Reuse the flat spec "
+    "(title, note, highlight, route, items of label/value/display/when/place/cue) so the director's schema "
+    "needs no change. Add tests/test_evolved_<name>.py that builds the template from its example spec and draws a "
+    "few frames offline (no network): it must fail before the module exists and pass after.")
+
+
+def _graphic_requests_path():
+    return os.path.join(plugins.path(plugins.config()["evolution_dir"]), "graphic_requests.jsonl")
+
+
+def record_graphic_requests(run_id, requests):
+    """Remember graphics the director wanted but no template draws; code_proposals clusters them."""
+    if not requests:
+        return
+    path = _graphic_requests_path()
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "a") as f:
+        for r in requests:
+            f.write(json.dumps({"run_id": run_id, **r}) + "\n")
+
+
+def graphic_requests():
+    path = _graphic_requests_path()
+    if not os.path.exists(path):
+        return []
+    with open(path) as f:
+        return [json.loads(line) for line in f if line.strip()]
+
+
 # Failures the playbook evolver owns; the engineer is not asked to fix these in code.
 PLAYBOOK_OWNED = {"script.critic_score"}
 
@@ -60,7 +94,10 @@ def _journal(entry):
 
 
 def run_fitness(run, metrics=None):
-    """0-10 fitness for one run. None when the run never reached a judgeable stage."""
+    """0-10 fitness for one run. None when the run never reached a judgeable stage.
+    Real viewers outrank the critic once a post is mature (performance.py): the audience score (lift over the
+    page's baseline, 5 = par) carries 70%, rising to 90% as plays grow; an immature post is judged by the critic."""
+    from .performance import MIN_PLAYS
     critic = run.get("critic_weighted")
     if run["status"] in ("failed_qa", "failed_render"):
         return 0.0
@@ -69,9 +106,12 @@ def run_fitness(run, metrics=None):
     if run["status"] not in ("delivered", "planned") or critic is None:
         return None
     m = (metrics or {}).get(run["run_id"]) or {}
-    if "avg_view_pct" in m:
-        return round(0.7 * min(10.0, m["avg_view_pct"] / 10) + 0.3 * critic, 3)
-    return critic
+    views = m.get("views")
+    if "avg_view_pct" not in m or m.get("mature") is False or (views is not None and views < MIN_PLAYS):
+        return critic
+    audience = m["audience_score"] if m.get("audience_score") is not None else min(10.0, m["avg_view_pct"] / 10)
+    w = 0.3 if views is None else max(0.1, 0.3 * min(1.0, MIN_PLAYS / views))
+    return round((1 - w) * audience + w * critic, 3)
 
 
 def fitness(archetype, runs=None, metrics=None):
@@ -176,6 +216,28 @@ def propose_challenger(archetype, tracer, runs=None):
     return pb
 
 
+def graphic_slug(name):
+    return re.sub(r"[^a-z0-9]+", "_", str(name or "").lower()).strip("_")
+
+
+def graphic_proposal(name, reqs, out_dir=None):
+    """Write the engineer's brief for a missing graphic template. Returns its path."""
+    out_dir = out_dir or os.path.join(plugins.path(plugins.config()["evolution_dir"]), "proposals")
+    os.makedirs(out_dir, exist_ok=True)
+    path = os.path.join(out_dir, f"graphic_{name}"[:80] + ".md")
+    lines = [f"# Proposal: recurring `graphic:{name}`", "",
+             f"**Occurrences:** {len({r['run_id'] for r in reqs})} runs  ", f"**Hypothesis:** {GRAPHIC_HINT}", "",
+             "Read shorts/graphics/generated/base.py and shorts/graphics/generated/compare.py first.", "",
+             "## Requests", ""]
+    for r in reqs[-10:]:
+        lines.append(f"- run `{r['run_id']}` beat {r.get('beat')}: {r.get('purpose', '')} "
+                     f"(inputs: {r.get('inputs', '')})"[:300])
+    lines += ["", "## Next step", "", "Implement the template, then `python -m unittest discover -s tests`.", ""]
+    with open(path, "w") as f:
+        f.write("\n".join(lines))
+    return path
+
+
 def code_proposals(runs=None, min_count=2):
     """Write one markdown proposal per recurring failure cluster. Returns the paths written."""
     runs = memory.runs() if runs is None else runs
@@ -186,8 +248,17 @@ def code_proposals(runs=None, min_count=2):
         for e in r.get("errors") or []:
             sig = re.sub(r"\d+", "N", (e.get("error") or "")[:80])
             clusters[f"error:{e['span']}:{sig}"].append(r)
+    requested = defaultdict(list)
+    for req in graphic_requests():
+        name = graphic_slug(req.get("name"))
+        if name:
+            requested[name].append(req)
     out_dir = os.path.join(plugins.path(plugins.config()["evolution_dir"]), "proposals")
     written = []
+    for name, reqs in requested.items():
+        if len({r["run_id"] for r in reqs}) < min_count:
+            continue
+        written.append(graphic_proposal(name, reqs, out_dir))
     for key, rs in clusters.items():
         if len(rs) < min_count:
             continue
@@ -230,7 +301,7 @@ def evolve(propose=True, code=False, log=print):
     evo_id = f"evolve-{datetime.datetime.now():%Y%m%d-%H%M%S}-{uuid.uuid4().hex[:4]}"
     run_dir = os.path.join(plugins.path(plugins.config()["evolution_dir"]), "runs", evo_id)
     exporters, _ = plugins.exporters()
-    result = {"id": evo_id, "selection": [], "challengers": [], "proposals": [], "patches": []}
+    result = {"id": evo_id, "selection": [], "challengers": [], "proposals": [], "patches": [], "team": {}}
     with telemetry.Tracer(run_dir, evo_id, exporters, metadata={"kind": "evolution"}) as tracer:
         with tracer.span("evolve"):
             for arch in playbook.archetypes():
@@ -250,6 +321,9 @@ def evolve(propose=True, code=False, log=print):
                     except ai.AIError as e:
                         log(f"    evolver failed: {e}")
             result["proposals"] = code_proposals(runs)
+            from . import team_evolution
+            with tracer.span("evolve.team"):
+                result["team"] = team_evolution.evolve_team(tracer, propose, runs, metrics, log)
     for p in result["proposals"]:
         log(f"  proposal: {os.path.relpath(p, plugins.path('.'))}")
     if code:

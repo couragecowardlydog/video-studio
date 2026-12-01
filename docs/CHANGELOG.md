@@ -1,5 +1,232 @@
 # Changelog
 
+## Audience feedback loop + unattended posting
+
+- Real Facebook analytics flow back: `insights.py` (snapshots at 24 h / 72 h / 7 d, rate-limited live reads),
+  `performance.py` (watch score, maturity, page baseline, lift), `leaks.py` (which beat lost viewers). Fitness uses
+  only mature posts (100+ plays, 72 h). `insights sync|refresh|show|review` CLI.
+- The analyst agent (`team/analyst.py`, `audience.py`) reviews each post once it matures: page-scoped lessons for the
+  agents and a per-page audience brief the showrunner, story editor and writer read.
+- Read-only agent tools in `shorts/studio/toolkit/` (page_performance, top_leaks, compare_posts, refresh_insights,
+  search_past_runs, best_hooks, past_post_copy, search_lessons), given per agent by config `agent_tools`, capped per
+  turn, attached only on runtimes that execute tools. The Facebook token never reaches an agent.
+- `autopost` CLI + `.github/workflows/autopost.yml`: every 30 min the Action learns from posted reels and, if one is
+  due (REELS_PER_DAY spread over the day, Facebook's 30/24 h cap, the daily AI budget), makes and posts one QA-passed
+  reel. State lives on the `studio-state` branch. Fonts fall back to Liberation/DejaVu where the macOS ones are missing.
+
+## Pages (multi-channel)
+
+- A page (`shorts/studio/pages.py`, `pages/<slug>.json`) is one channel on the same pipeline: its own name, host, beat,
+  news searches, region, story types and Facebook Page credentials. `run --page <slug>`, `pages add|edit|list|show|rm`,
+  `runs|stats --page`, and a local browser console (`python -m shorts.studio serve`). Runs without a page are unchanged.
+  Topic de-duplication is per page. See `docs/PAGES.md`.
+- Dashboard (`python -m shorts.studio serve`, `console.py`, `console.html`): Today inbox (`inbox.py`), script review
+  with approve / send back, retry and cost-stop continue, post or draft, per-page schedule + topic queue + cost cap +
+  pause, autopilot (`scheduler.py`) within the daily budget, Connect Facebook (`list_pages` / `verify`, credentials kept
+  in `.env` by `envfile.py`), studio settings and spend (`settings.py`). Jobs survive a restart.
+
+## Reel design system
+
+- `shorts/design.py` holds the tokens (safe area, type scale, colour, motion, scrims); graphics read from it. Captions,
+  hook text and source credits moved inside the Reels safe area; captions are 72 px with an outline and a
+  contrast-safe active word; kickers are solid chips; stat hedges ("More than") sit above a fitted figure.
+- Fixed: every layer lower-third was attached to every beat, and layer captions rendered at 24 px; token captions
+  now always win and the presenter strip is the only lower-third.
+- `python -m shorts.redesign runs/<id>` re-renders a finished run's graphics with no AI calls and prints a design
+  audit (`shorts/graphics/audit.py`). See `docs/DESIGN.md`.
+
+## Publishing to Facebook
+
+- A publish step after media QA in every mode (`publish.py`, `adapters/facebook_reels.py`, `team/publicist.py`):
+  the publicist writes the title, description, hashtags and place from the verified script and facts; code removes
+  unsupported numbers and reach-bait tags and names the sources; the Page post goes out as a Reel (3-90 s) or, when
+  longer, as a Page video. `python -m shorts.studio publish <run_id> [--dry-run|--draft|--force]`. See STUDIO.md.
+- Verified live: a lean run went from trend to a Reel in the Page's drafts for $0.64 in total, $0.003 of it the post.
+
+## The lean production line
+
+- `orchestration: "lean"` (`python -m shorts.studio run --mode lean`, `shorts/studio/lean.py`, `docs/LEAN.md`):
+  standard work with one pass per step, stop-the-line defects, a cost andon at 2x a step's standard, a script
+  approval gate (`approve` / `reject`), and `resume` from the saved board after a failure.
+- The lab (`lab.py`, CLI `lab build|review|backlog|history`): template building and batch retrospectives run on
+  their own budget; failed builds are logged with the engineer's reason and not retried blindly. The engineer
+  refuses to start on a red test baseline.
+- Cost accounting: nested-run spend rolls up to the owning video (`root_run_id`), `cost_by_stage` is exclusive and
+  sums to the total, ledger rows count model requests, failed agent runs are metered, and `economics.summary()`
+  reports first-pass yield, waste, provider and cash views.
+- Research: identical questions across desks are answered from the run notebook; pages are cached on disk.
+- Fix: a resumed run kept the voice director's per-beat delivery only for the in-memory plan (int keys became
+  strings in the saved board), which would have re-recorded the voice with different direction.
+- Fix: an empty treatment (the editor held the story) now stops a run as `no_story` instead of writing a 0-word script.
+- Fix: render retries no longer re-add earlier render-subprocess usage to the run's cost.
+
+## A team that evolves itself: lessons, craft, specialists, tools, skills, safe adoption and an eval set
+
+- Retrospective agent after every run: it blames the agent at fault and writes a per-agent lesson
+  (`lessons.py`). The next runs show each agent its most relevant lessons. Lessons that lower fitness
+  are retired.
+- Agent definitions as data (`shorts/studio/agents/*.json`) with a versioned house craft per agent
+  (`craft.py`): champion vs challenger, proposed by `evolve` for agents blamed again and again.
+- The executive producer can define and consult new specialists (`propose_specialist`,
+  `consult_specialist`) and request new tools (`request_tool`, `use_tool`). Tools are engineer-built in
+  `shorts/studio/toolkit/` under the strict tool contract.
+- Capability scout (`capability.py`): reuse → registry block → open-source package → build (Python or
+  web) → decline. It records each decision before any code is written.
+- Safe open-source adoption (`adopt.py`, CLI `adopt`): license allowlist, recency and size checks, audit,
+  sandbox install and import test, pinning, and rollback.
+- The engineer can now build HTML/GSAP web templates. Each one must pass `web_render.check` (HyperFrames
+  lint plus a real render) or it is reverted (`engineer.revert`).
+- Skills library (`shorts/skills/*/SKILL.md`, `skills.py`, CLI `skills`). Recipes with learned pitfalls
+  feed the director, the producer and the scout.
+- Eval set (`eval_set.py`, CLI `eval`): runs are frozen automatically. Challengers are replayed against
+  the champion and retired on regression before a real run.
+- Fix: consulting a specialist no longer switches the fact desk into agent mode when research agents are off.
+- Fix: a long video no longer fails its render because the music bed is too short. The Freesound cache now
+  honours the duration window (it used to return a short track cached for an earlier query), and a bed that
+  is still shorter than the edit is looped.
+- Fix: in-run engineer builds can read every existing template (Python and web) for patterns. A file it
+  is not allowed to read is reported back (`not_readable`), so it writes the patch instead of asking again.
+- Fix: a looping story whose opening frame is a graphic or the host no longer crashes footage selection
+  (`KeyError: 'in'`). The end shot gets its own footage instead of looping back into a clip that doesn't exist.
+- Fix: the executive producer killed a story the cold viewer understood (critic 8.33) for putting the hook
+  before the host sign-on, which is the house rule. Its instructions read as "host first", and the
+  retrospective then turned that into lessons. The EP prompt now states the real rule, the retrospective
+  gets the house rules and blames whoever argues against them, and the conflicting lessons are retired
+  with the new `lessons retire` command (`lessons list` shows active lessons).
+- Fix: in-run template builds failed the full suite in the engineer's sandbox because one scout test needed
+  the installed HyperFrames binary (sandboxes have no `node_modules`). The test no longer depends on it.
+- Fix: `direct_visuals` crashed (`TypeError: sequence item 0: expected str instance, list found`) whenever the
+  producer sent notes and the picture editor re-cut with new templates or scout advice. The notes stay a list.
+- Fix: a Freesound outage (it now answers 403 to this network, even for its homepage) crashed the render.
+  The provider falls back to sounds already cached for the query. Missing effects and ambience are skipped
+  as before, and with no music bed at all the video renders with narration only (logged).
+- Fix: a failed render now tells the producer the renderer's actual error and where it came from in our
+  code, instead of "see render_log_tail", a field it cannot read.
+- Fix: a long stat value (e.g. `$13.1B / $19.1B`) shrinks to fit the frame instead of running off the edge.
+- The retrospective and the capability scout get their own crew roles (`judge`, `editorial`).
+- Report: new sections for team changes, the retrospective and agent versions. CLI: new commands `agents`, `skills`, `eval` and `adopt`.
+
+## Autonomous newsroom: an executive producer agent, a board, and a web graphics lane
+
+- `run --mode autonomous` (config `orchestration`): an executive producer agent runs the newsroom, calling
+  each stage as a tool. It loops back (research, treatment, rewrite, re-test, re-cut, re-render) as the story
+  needs and finishes with deliver or kill. Code keeps the invariants: hard script gates, no work built on a
+  stale input, deliver only after a render of the current cut passed media QA, and the run budget. Guards:
+  max turns, wall clock, and repeat detection. A refused finish or an early session end resumes from the board.
+- Stages moved into `newsroom/stages.py` (`Newsroom`), shared by both orchestrations; `crew.py` is the
+  scripted driver. Every stage records a versioned artifact on `runs/<id>/board.json` with its lineage.
+- `decisions.md` and a report section log each producer step with its reason and cost; memory records the
+  orchestration. Config: `orchestration`, `executive_producer` (`max_turns`, `wall_clock_s`, `repeat_limit`),
+  crew role `executive_producer`.
+- Web graphics lane: HTML/GSAP templates rendered by HyperFrames to cached transparent PNG frames, with a
+  Python fallback (`shorts/graphics/web/`, `web_render.py`, `generated/web.py`). First template: `route_map`.
+
+## Researcher agents and a real agent-as-tool fact desk
+
+- Research desks are staffed by tool-using researcher agents: `web_search` and `read_pages`, multi-turn,
+  run in parallel. Each agent plans its own queries, reads sources and follows leads. Findings may only
+  cite URLs its tools returned (`Notebook`); `read_pages` opens only search results on the public web.
+- New `tavily` provider (search, plus page extraction via the new `Provider.extract`). It is the default
+  `search` role at `basic` depth; credits are metered as `Usage.credits` at `prices["tavily:credits"]`.
+  OpenAI hosted search moves to `search_hosted` (fallback engine and `researcher.mode: "hosted"`). The
+  researcher's reasoning model is the new `research` role.
+- The fact desk sends researchers after its own gaps (`ask_researcher`, nested agent runs) before it
+  finishes the dossier. The outer follow-up loop only runs in hosted mode.
+- Every SDK agent run goes through one shared event loop. This fixes "bound to a different event loop"
+  failures when runs are parallel or nested, and carries the caller's span and run id into tool calls so
+  search costs land on the run.
+- `AgentSpec.max_turns` / `Member.max_turns()`: agents that use tools get more model turns than one-shot ones.
+- Config: `researcher` (`mode`, `search_roles`, `max_turns`, `searches_per_desk`, `parallel_desks`,
+  `fact_desk_dispatch`, `fact_desk_max_turns`). `.env` needs `TAVILY_API_KEY`.
+
+## A crew that builds what the story needs, during the run
+
+- No graphics quota: the director uses as many graphic beats as the story needs, back to back when an
+  explanation builds, including the hook. Only the end beat stays a card.
+- Missing graphic templates are built in the same run: the engineer adds a template module plus its test
+  (new files under `shorts/graphics/generated/` only), proven red -> green in a sandbox, applied with
+  automatic rollback, hot-loaded with `generated.reload()`, and the director re-cuts with it. Config:
+  `graphics_builder.enabled`.
+- Follow-up research: the fact desk names its gaps (`follow_up`) and new desks search them until none are
+  left or a round adds nothing (`research_follow_ups`, a safety ceiling). The fact desk no longer caps facts
+  at 20 or connections at 4.
+- Every agent is told today's date, so same-day reporting is judged on its sources instead of being
+  treated as an unverifiable "future" claim (the cause of HOLD treatments and hedged lines).
+
+## Natural scripts, realistic gates, generated graphics
+
+- The writer tells the story as one spoken take (`narration`), then cuts it into beats. A new voice guide
+  covers contractions, causal links and no newsroom-speak, and research caveats are never read aloud.
+  New `STILTED` lint.
+- The critic judges facts against the dossier (no demands for independent confirmation or caveats aloud)
+  and scores unnatural narration down.
+- The cold viewer reads a failing script up to 3 times and the majority decides, so one misreading no
+  longer rejects a script.
+- Figures on a stat card or graphic count as told; "3.5M"-style numbers are parsed.
+- Maps draw real routes: legs are routed along roads (OSRM `drive`/`walk`) through researched waypoints,
+  street corners are geocoded from shared OSM vertices, and a named town is never mapped to its county.
+  Straight connectors are dashed. Map places must be named in the vo or the research.
+- New `graphic` beat kind with code-generated templates (`map` with real OSM tiles, `compare`,
+  `counter`, `timeline`). The picture editor plans graphics; numbers must come from the vo or the
+  dossier. Requests for missing templates become engineer proposals.
+
+## Presenter sign-on and genre viewer questions
+
+- Host says one sign-on line after the hook ("I'm Maya Chen, for Signal and Story."); `host_sign_on`
+  = `after_hook` | `end` | `off`. Lint rejects an introduction in the first sentence and a missing one.
+- Each playbook defines the viewer questions for its genre in `story.questions`, which `playbook.validate`
+  checks and the engineer can change. The questions steer research. The fact desk answers each from cited facts or
+  leaves it unknown, and records cause → effect connections. The story editor assigns answers to beats.
+- New *context* research desk (what it is, precedent, why now, bigger trend).
+- The cold viewer must recall each answerable required question and who presented. A missed answer fails
+  `script.cold_viewer` and gets one bounded repair.
+- `report.md` gains a *Viewer questions* table and the list of connections.
+- Questions flagged `figures` (breaking news "who", alert "size", other genres' "scale") must speak
+  every figure the fact desk's answer cites, so a partial "how many" no longer passes. Spoken numbers
+  are parsed ("three and a half million", "two hundred and forty"), with 5% allowed for rounding. The fact
+  desk cites 1–3 figures covering every affected group.
+
+## Comprehensible storytelling (no more wire-log scripts)
+
+- Shared reel craft now has comprehension rules: explain a thing before using it, give scale in the
+  first two beats, tell events in causal order, keep the reporting process out of the story, and name
+  a source in voice once (on-screen labels carry the rest).
+- Fact desk must cover the story's spine (what it is, scale, cause, impact, next) and carry over every
+  relevant number; report timestamps are capped at one fact. The treatment notes when it uses no number.
+- Breaking-news/explainer playbooks no longer demand voice attribution on every claim.
+- New lint: more than 2 beats of "according to / reported / told / update" sends the script back.
+- Cold viewer must name a scale number it remembers; an empty answer fails the gate and triggers repair.
+
+## Keyless Google Images POC tool
+
+- Added reuse-filtered Google Images browser search, bounded raster downloads, caching and JSON
+  provenance/source-license sidecars. Images remain unverified and are never inserted into renders
+  automatically; consent/CAPTCHA/layout failures are explicit.
+- Added vendor-neutral function tools to `AgentSpec`, execution through the OpenAI Agents runtime,
+  and an opt-in Director tool. The registry runtime reports unsupported tools explicitly.
+- Added CLI/function entry points and tests for extraction, downloads, provenance, unsafe inputs,
+  partial failures, CAPTCHA handling and SDK tool invocation. See `STUDIO.md` for setup/limitations.
+
+## Newsroom-order storytelling, story-driven length, track before picture
+
+- The crew follows a professional newsroom/documentary process (see `docs/NEWSROOM.md`): research
+  desks (story, numbers, people, counter-view) → **fact desk** (numbered, sourced dossier F1…Fn) →
+  **story editor** (treatment: logline, central question, stakes, "why follow" promise, and beats with
+  purpose, facts, seconds and visual) → writers' room → script QA.
+- No length limit: the runtime is the sum of the treatment's beats and is used unchanged. There is no
+  floor (`gates.min_duration_s` removed), no ceiling and no word-count lint. Platform upload windows
+  (e.g. Facebook Reels API 90 s) are advisory only: warn-only `track.duration` / `media.duration` gates
+  record which platforms accept the length as-is.
+- Writer and critic share one reel-craft guide (hook → setup → stakes → evidence with but/so → re-hook
+  → turn → payoff → question). Stat beats must cite a dossier fact id.
+- The cold viewer also reports what it learned and whether it would follow the channel; "no" gets one
+  repair turn, then the script is rejected.
+- The voice track is recorded before the picture edit (new `narrator` port). The director cuts to each
+  beat's measured seconds and word timings, with shots per beat scaled to the line's length. The render
+  reuses the cached TTS take. A failed track stops the run before any footage or render spend.
+- Fixed `invalid timing for line N` render crashes when whisper word spans overlap around an unmatched word.
+- `report.md` shows the treatment, the fact dossier, the voice-track timings and the cold viewer's verdict.
+
 ## Studio hosts and understandable, researched stories
 
 - Added the Signal & Story host lineup: Maya Chen (news/explainers), Leo Brooks (sport), Nina Reyes

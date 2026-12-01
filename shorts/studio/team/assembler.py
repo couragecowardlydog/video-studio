@@ -7,6 +7,7 @@ import tempfile
 from ... import story as story_mod
 from ...auto import _cue_ok
 from ...core import ROOT
+from ...design import section_for
 from ...layers import LayerOrchestrator
 from ...providers import market
 
@@ -54,8 +55,29 @@ def chart_data(ticker, log=lambda *_: None):
                      "title": f"{ticker.upper()} share price (USD)", "note": "Source: Yahoo Finance"}}
 
 
-def build(draft, beats, sound_plan, brief, meta, data=None, research=None):
-    beats = [{**b, "delivery": sound_plan["delivery"][i]} if sound_plan.get("delivery", {}).get(i) else b
+def voiced(beats, sound_plan):
+    """Beats with the voice director's per-line delivery attached. Delivery is keyed by beat index; a plan read
+    back from the saved board (a resumed run) has those keys as strings, and must still be found."""
+    delivery = sound_plan.get("delivery") or {}
+    pick = lambda i: delivery.get(i) or delivery.get(str(i))  # noqa: E731
+    return [{**b, "delivery": pick(i)} if pick(i) else b for i, b in enumerate(beats)]
+
+
+def narration(sound_plan):
+    return {"voice": sound_plan["voice_id"], "instructions": sound_plan["voice_instructions"],
+            "max_pause": sound_plan["max_pause"]}
+
+
+def track_story(beats, sound_plan):
+    """What the voice track is recorded from; identical TTS inputs to the final story, so the render reuses it."""
+    keep = ("vo", "delivery", "pause_before")
+    return {"narration": narration(sound_plan),
+            "beats": [{k: b[k] for k in keep if k in b} for b in voiced(beats, sound_plan)]}
+
+
+def build(draft, beats, sound_plan, brief, meta, data=None, research=None, treatment=None):
+    beats = voiced(beats, sound_plan)
+    beats = [{**b, "section": section_for(b.get("section") or b.get("purpose"), b, i, len(beats))}
              for i, b in enumerate(beats)]
     host = sound_plan.get("host") or {}
     source_list = (research or {}).get("sources", [])
@@ -69,10 +91,10 @@ def build(draft, beats, sound_plan, brief, meta, data=None, research=None):
         "flexible_cues": True,      # cue words were chosen before narration timing was known
         "host": host,
         "research": research or {},
+        "treatment": treatment or {},
         "generated": {**meta, "topic": brief["topic"], "archetype": brief["archetype"], "angle": brief["angle"],
                       "at": datetime.datetime.now().isoformat(timespec="seconds")},
-        "narration": {"voice": sound_plan["voice_id"], "instructions": sound_plan["voice_instructions"],
-                      "max_pause": sound_plan["max_pause"]},
+        "narration": narration(sound_plan),
         "music": {"query": sound_plan["music_query"], "gain_db": sound_plan["music_gain_db"], "start": 0,
                   "end_at": None, "loop": False, "fade_out": 2.2, "drop_at_turn": sound_plan["drop_at_turn"]},
         "sound": {"roles": {r: [{"query": q, "gain_db": SFX_GAIN.get(r, -14)}] for r, q in sound_plan["sfx"].items()},
