@@ -161,6 +161,17 @@ def _cmd_autopost(a):
     return 0 if out["action"] == "idle" or out.get("status") == "delivered" else 1
 
 
+def _cmd_check(a):
+    from . import connections
+    results = connections.check(publish=not a.no_publish)
+    for r in results:
+        mark = "ok  " if r["ok"] else ("FAIL" if r["required"] else "warn")
+        print(f"{mark}  {r['name']:<10} {r['detail']}")
+    ok = connections.ready(results)
+    print("ready" if ok else "NOT READY: fix the FAIL lines before a run spends anything")
+    return 0 if ok else 1
+
+
 def _cmd_insights(a):
     from . import audience, insights
     if a.action == "sync":
@@ -451,6 +462,10 @@ def main(argv=None):
     ap.add_argument("--page", help="the page to post for (default: the default credentials)")
     ap.add_argument("--no-publish", action="store_true", help="make the reel but post nothing")
     ap.set_defaults(fn=_cmd_autopost)
+    ck = sub.add_parser("check", help="test every integration's key with one free call (and ffmpeg, fonts) "
+                                      "before a run spends anything")
+    ck.add_argument("--no-publish", action="store_true", help="Facebook is not needed (nothing will be posted)")
+    ck.set_defaults(fn=_cmd_check)
     a = p.parse_args(argv)
     load_env()
     return a.fn(a)

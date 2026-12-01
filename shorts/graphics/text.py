@@ -146,6 +146,11 @@ def fit_stat(value, max_w=860):
     size = max(STAT_MIN, size)
     while size > STAT_MIN and font(face, size).getlength(value) > max_w:
         size -= 8
+    width = font(face, size).getlength(value)
+    if width > max_w:       # past the design minimum (a long value, or a wider fallback font): fit it anyway
+        size = int(size * max_w / width)
+        while size > 1 and font(face, size).getlength(value) > max_w:
+            size -= 1
     return font(face, size), size
 
 

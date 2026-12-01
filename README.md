@@ -99,7 +99,9 @@ analytics back, then makes and posts one QA-passed reel when one is due. Set rep
 `TAVILY_API_KEY`, `PEXELS_API_KEY`, `FREESOUND_API_KEY`, `META_PAGE_ID`, `META_PAGE_TOKEN`) and variables
 `REELS_PER_DAY` (default 6, Facebook caps 30 per 24 h), `DAILY_BUDGET_USD` (default 10), optional `STUDIO_PAGE`,
 and `AUTOPOST_PAUSED=true` to stop. Run records, analytics and lessons persist on the `studio-state` branch.
-To avoid paying for a broken run, the job runs the test suite first (free), uses the lean line (a preflight
+To avoid paying for a broken run, the job runs the test suite first (free), then
+`python -m shorts.studio check` (one free call per integration: OpenAI, Tavily, Pexels, Freesound, Facebook,
+plus ffmpeg and fonts; run it locally too), uses the lean line (a preflight
 checks keys, renderer and fonts before any AI call), and resumes a run that broke midway (up to twice) with its
 finished, paid-for steps kept instead of starting a new reel.
 

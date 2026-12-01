@@ -161,6 +161,9 @@ class VisualCueTests(unittest.TestCase):
         from shorts.graphics.cards import TEXT_W
         graphic = BeatGraphics({"kind": "stat", "value": "$13.1B / $19.1B"}, 90, [], 0.0, True)
         self.assertLessEqual(graphic.counter["font"].getlength("$13.1B / $19.1B"), TEXT_W)
+        from shorts.graphics.text import fit_stat
+        for wide in ("$13.1B / $19.1B / $25.3B", "1,234,567,890 people"):   # past the design minimum, any font
+            self.assertLessEqual(fit_stat(wide)[0].getlength(wide), TEXT_W)
         short = BeatGraphics({"kind": "stat", "value": "3.5M"}, 90, [], 0.0, True)
         self.assertEqual(short.counter["font"].size, TYPE["stat"][1])
 

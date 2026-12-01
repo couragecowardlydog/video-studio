@@ -1,4 +1,6 @@
 # Unattended reels: every 30 minutes one pass of `python -m shorts.studio autopost`.
+# Stages, cheapest first, so a broken build or a bad key stops before any AI spend:
+#   tests (free) -> check connections (free) -> learn from posted reels -> make + post one reel if due.
 # Each pass reads posted reels' analytics back (and lets the analyst learn from matured ones), then makes and
 # posts at most one reel if one is due: REELS_PER_DAY spread evenly over the day, only QA-passed ("delivered")
 # runs are posted, within the daily AI budget and Facebook's 30-reels-per-24h API cap.
@@ -98,6 +100,17 @@ jobs:
           JSON
           python -c 'import json; json.load(open("studio.json"))'
           python -c 'import json, os; c = json.load(open("ai.json")); c.update(daily_budget_usd=float(os.environ["BUDGET"]), ledger="state/build/ai_usage.jsonl"); json.dump(c, open("ai.ci.json", "w"), indent=1)'
+
+      - name: Check connections (one free call per integration; a bad key stops here, before any spend)
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
+          META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
+          PUBLISH: ${{ github.event_name != 'workflow_dispatch' || inputs.publish }}
+        run: python -m shorts.studio check $([ "$PUBLISH" = "true" ] || echo --no-publish)
 
       - name: Autopost
         env:
