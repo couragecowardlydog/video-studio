@@ -14,9 +14,11 @@ about half an hour, so an edition's run starts `lead_min` before its time; one t
 most once a day: a posted run ends it, and after `max_attempts` runs that were not posted it waits for tomorrow.
 
 An edition lays its own beat, news searches and playbooks over the page for that run (like pages.py), and its
-runtime window over the story editor's estimate. The news editions are rundowns (a lead, quick hits, a close;
-see rundown.py) drawn in their own design theme with the news chrome (shorts/graphics/news.py). The `editions` config key overrides any of the settings below,
-e.g. {"editions": {"lead_min": 30, "list": [...]}}."""
+runtime window over the story editor's estimate. The news editions are rundowns (see rundown.py) drawn in their own
+design theme with the news chrome (shorts/graphics/news.py), each with its own segments:
+    morning  open - lead (what happened, what it means for your day, BY THE NUMBERS) - quick hits - what to watch today
+    evening  open - lead (WHAT CHANGED TODAY, WHY IT MATTERS) - quick hits - human-interest kicker - what to watch tomorrow
+The `editions` config key overrides any of the settings below, e.g. {"editions": {"lead_min": 30, "list": [...]}}."""
 import contextlib
 import datetime
 from zoneinfo import ZoneInfo
@@ -31,11 +33,16 @@ MAX_ATTEMPTS = 2
 EDITIONS = (
     {"slug": "us-morning", "name": "Morning Briefing", "at": "07:00", "runtime_s": [75, 90],
      "label": "Morning Brief", "theme": "news_morning",
-     "rundown": {"quick_hits": 3, "close": "what to watch today"},
+     # Morning (NPR Up First / Axios AM / NYT The Morning): brisk and forward-looking.
+     "rundown": {"quick_hits": 3, "close": "what to watch today",
+                 "lead": ["what happened and what it means for the viewer's day ahead",
+                          "BY THE NUMBERS: one beat (5-8 s, visual \"stat card\") the voice opens with \"By the "
+                          "numbers\" - the one or two dossier figures that give the lead its scale, each with its "
+                          "comparison"]},
      "format": "the morning briefing, a news rundown: the lead is the one development that most affects an "
                "American's day ahead - money, prices, jobs, travel, health or safety - told so the viewer knows "
-               "what it means for them before they leave the house; then the quick hits; then what to watch today. "
-               "Brisk and forward-looking",
+               "what it means for them before they leave the house, with a 'by the numbers' beat; then the quick "
+               "hits; then what to watch today. Brisk and forward-looking",
      "beat": "US morning briefing: developments that affect Americans' day ahead - money and prices, jobs, "
              "travel disruption, product recalls and safety alerts, health, and the national stories people "
              "will talk about today. Not celebrity gossip, not weather (a separate edition covers it).",
@@ -57,13 +64,21 @@ EDITIONS = (
      "include_trends": False, "archetypes": ["alert_panic", "explainer", "breaking_news"]},
     {"slug": "us-evening", "name": "Evening Briefing", "at": "20:00", "runtime_s": [75, 90],
      "label": "Tonight", "theme": "news_night",
-     "rundown": {"quick_hits": 3, "close": "what to watch tomorrow"},
-     "format": "the evening briefing, a news rundown: the lead is what changed today and why it matters; then "
-               "the quick hits from the rest of the day; then what to watch tomorrow. Calmer and explanatory; a "
-               "different lead or a clear new development, never a repeat of this morning's briefing",
+     # Evening (NBC Nightly News / ABC World News Tonight / PBS NewsHour): calmer and explanatory.
+     "rundown": {"quick_hits": 2, "close": "what to watch tomorrow",
+                 "lead": ["WHAT CHANGED TODAY: what is different tonight from this morning, said plainly with when "
+                          "it happened",
+                          "WHY IT MATTERS: one beat the voice opens with \"Why it matters\" - what it means for the "
+                          "viewer and what it sets in motion"],
+                 "kicker": "inspiring human interest story"},
+     "format": "the evening briefing, a news rundown: the lead is the day's biggest story - what changed today and "
+               "why it matters; then the quick hits from the rest of the day; then a human-interest kicker; then "
+               "what to watch tomorrow. Calmer and explanatory; a different lead or a clear new development, never "
+               "a repeat of this morning's briefing",
      "beat": "US evening briefing: the day's most consequential development for Americans - what changed today, "
              "why it matters, and what comes next tomorrow (markets close, Washington decisions, court rulings, "
-             "major events). Not weather (a separate edition covers it).",
+             "major events). Not weather (a separate edition covers it). A feel-good human-interest story is only "
+             "ever the closing kicker, never the lead.",
      "queries": ["US news today", "stock market close today", "what to watch tomorrow"],
      "include_trends": True, "archetypes": ["breaking_news", "explainer", "human_interest"]},
 )
@@ -152,9 +167,16 @@ def overrides(rec):
                         "label": e.get("label") or e["name"], "theme": e.get("theme"),
                         "rundown": dict(e["rundown"]) if e.get("rundown") else None},
             "page": {"slug": page.get("slug"), "name": page.get("name") or plugins.config()["channel"],
-                     "beat": e["beat"], "queries": list(e.get("queries") or []),
+                     "beat": e["beat"], "queries": _queries(e),
                      "include_trends": bool(e.get("include_trends", not e.get("queries"))),
                      "archetypes": list(e.get("archetypes") or [])}}
+
+
+def _queries(e):
+    """The edition's news searches, plus its kicker's search (the kicker is picked from it; rundown.pick)."""
+    queries = list(e.get("queries") or [])
+    kicker = (e.get("rundown") or {}).get("kicker")
+    return queries + [kicker] if kicker and kicker not in queries else queries
 
 
 def activate(rec):

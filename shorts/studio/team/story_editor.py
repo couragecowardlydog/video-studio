@@ -60,16 +60,11 @@ def _edition():
     if e.get("rundown"):
         out += f"""
 - It is a news rundown, not one documentary story. In order:
-  1. the open (2-4 s): the hook - the lead's news in one line, said like a newsreader opening the bulletin;
-  2. the LEAD (about half the runtime): what happened, what it means for the viewer, the one number that
-     gives it scale - the full treatment of the brief's topic;
-  3. the quick hits, brief.rundown in order: one beat each (6-10 s), told only as its outlet reported it,
-     attributed once (vary where the attribution sits, never the same opening twice) - cite the dossier fact
-     whose claim is that headline in fact_ids; never add a detail the headline does not give;
-  4. the close (5-8 s): {e['rundown'].get('close') or 'what to watch next'}, from the dossier, then the sign-off.
+{rundown.outline(e['rundown'])}
 - straps: the on-screen headline strap for each story, the way a news channel labels it - up to
-  {rundown.STRAP_WORDS} words, plain, no full stop: straps[0] for the lead, then one for EVERY quick hit in
-  brief.rundown, in that order - even one you leave out (the strap list stays aligned with brief.rundown)."""
+  {rundown.STRAP_WORDS} words, plain, no full stop: straps[0] for the lead, then one for EVERY item in
+  brief.rundown (the kicker too), in that order - even one you leave out (the strap list stays aligned with
+  brief.rundown)."""
     return out
 
 

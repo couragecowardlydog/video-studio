@@ -108,9 +108,13 @@ most once a day (until one is posted, two tries) and skipped if it cannot start 
 Regular reels keep room for them: at most 27 in 24 h (30 minus 2 editions and 1 slot for timing drift) and budget
 held back for editions still to come. Editions run only on publishing passes. Make one now with
 `python -m shorts.studio autopost --edition us-weather` or the workflow's `edition` input.
-The two briefings are news **rundowns** (`shorts/studio/rundown.py`): the open, a researched lead, up to three quick
-hits (the top headline of each other news search, told only as its outlet reported it) and the close (what to watch
-today / tomorrow). They render in their own news design (`news_morning` / `news_night` themes with an edition bug,
+The two briefings are news **rundowns** (`shorts/studio/rundown.py`), each with its own running order. Quick hits
+are the top headline of each other news search, told only as their outlet reported them:
+- **Morning** (brisk, forward-looking): open - lead (what happened, what it means for your day, **By the numbers**) -
+  up to 3 quick hits - what to watch today.
+- **Evening** (calmer, explanatory): open - lead (**What changed today**, **Why it matters**) - 2 quick hits -
+  a **human-interest kicker** (from its own search) - what to watch tomorrow.
+They render in their own news design (`news_morning` / `news_night` themes with an edition bug,
 date stamp, story counter and headline strap; see [docs/DESIGN.md](docs/DESIGN.md#news-design-system-daily-editions)).
 
 ---

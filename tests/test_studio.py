@@ -403,6 +403,7 @@ class CrewRunTest(StudioTestBase):
         self.assertIn("CBS News reports: Egg recall widens to 12 states",
                       [f["claim"] for f in m["research"]["dossier"]["facts"] if f.get("quick_hit")])
         self.assertIn("news rundown", seen[-1])
+        self.assertIn("BY THE NUMBERS", seen[-1])                   # the morning's own segment
         with open(m["story_path"]) as f:
             story = json.load(f)
         self.assertEqual(story["theme"], "news_morning")

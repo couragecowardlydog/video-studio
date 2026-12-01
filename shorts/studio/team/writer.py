@@ -75,11 +75,13 @@ def _rundown_rule():
     """A daily edition's rundown (rundown.py): each quick hit's beat must cite its headline fact."""
     if not rundown.config():
         return ""
-    return ("\nRundown: this is a news bulletin - the lead, then the quick hits (brief.rundown), then the close. "
-            "Keep each quick hit to its own beat or two, cite its headline fact (the dossier fact whose claim is "
-            "that headline) in that beat's fact_ids, and say no more than the headline did. Hand over between "
-            "stories the way a newsreader does (\"Also today...\", \"Elsewhere...\"), never the same "
-            "phrase twice.")
+    return ("\nRundown: this is a news bulletin in the treatment's running order - the lead (with its labelled "
+            "segments: say \"By the numbers\" / \"Why it matters\" aloud where the treatment has them), then the "
+            "quick hits (brief.rundown), then the kicker if there is one, then the close. "
+            "Keep each quick hit and the kicker to its own beat or two, cite its headline fact (the dossier fact "
+            "whose claim is that headline) in that beat's fact_ids, and say no more than the headline did. Hand "
+            "over between stories the way a newsreader does (\"Also today...\", \"Elsewhere...\", \"And "
+            "finally...\" for the kicker), never the same phrase twice.")
 
 
 class Writer(Member):

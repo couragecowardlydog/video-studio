@@ -69,7 +69,7 @@ row 2  [| Egg recall widens to 12 states ]                    the current story'
 - Captions, cards, sources and scrims are the regular components in the theme's colours; the presenter strip is
   left out (the bug says whose bulletin it is).
 
-Each beat's `story` (0 = open/close, 1 = lead, 2.. = quick hits) and `story.edition` (`label`, `dateline`,
+Each beat's `story` (0 = open/close, 1 = lead, 2.. = quick hits, then the evening's kicker) and `story.edition` (`label`, `dateline`,
 `stories` = the straps) come from `shorts/studio/rundown.py`. Preview any finished run in a news theme without AI
 spend: add `"theme": "news_morning"`, an `edition` block and beat `story` numbers to a copy of its story.json and run
 `python -m shorts.redesign <copy>`. The weather briefing will get its own theme (maps, regional callouts, alert

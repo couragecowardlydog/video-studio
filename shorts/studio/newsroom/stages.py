@@ -222,7 +222,8 @@ class Newsroom:
             if edition.get("rundown"):
                 brief["edition"]["close"] = edition["rundown"].get("close", "")
                 brief["rundown"] = rundown.pick(self.candidates, self.by_id, brief,
-                                                edition["rundown"].get("quick_hits", 3))
+                                                edition["rundown"].get("quick_hits", 3),
+                                                edition["rundown"].get("kicker"))
         self.m["brief"] = brief
         if craft.current():
             craft.current().story(brief["archetype"], brief["topic"])

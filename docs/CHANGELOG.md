@@ -8,7 +8,10 @@
   in between stories. Card headers move below the chrome; the audit and `tests/test_design.py` cover it.
 - Briefings are rundowns (`rundown.py`): a researched lead, up to 3 quick hits from the other news searches (added to
   the dossier as "reported" headline facts, so beats cite them), and a close; the story editor writes one strap per
-  story and every beat is assigned to its story from the facts it cites.
+  story and every beat is assigned to its story from the facts it cites. Each edition has its own running order
+  (`rundown.outline`): the morning lead ends on a "By the numbers" stat beat; the evening lead is "What changed today"
+  then "Why it matters", and 2 quick hits are followed by a human-interest kicker from its own search, before
+  "what to watch tomorrow".
 - Weather Briefing paused (`"paused": true`; not scheduled, `--edition us-weather` still makes one) until it has its
   own design system and data source.
 - `editions.py` + `autopost --editions` (on in the workflow; `US_EDITIONS=false` turns it off): Morning Briefing

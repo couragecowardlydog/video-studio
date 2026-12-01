@@ -1,5 +1,9 @@
 """Rundown: a daily edition told the way a news bulletin is - the open, a lead, quick hits, the close.
 
+Each edition names its own segments (editions.py): the lead's parts (the morning's "by the numbers", the evening's
+"what changed today" and "why it matters") and an optional kicker - a human-interest story after the quick hits,
+the top headline of the edition's kicker search.
+
 The lead is researched like any story. The quick hits are the top headlines of the edition's other news
 searches, told only as their outlet reported them: each one enters the dossier as a "reported" fact, so the
 writer cites it like any other and the script never says more than the headline did. After the cut, every
@@ -41,24 +45,32 @@ def headline(title, source=""):
     return title
 
 
-def pick(candidates, by_id, brief, n):
-    """Up to n quick hits, the top headline of each other news search; none about the lead or each other."""
+def pick(candidates, by_id, brief, n, kicker=None):
+    """Up to n quick hits, the top headline of each other news search; none about the lead or each other.
+    kicker: the search the human-interest kicker comes from; its top fresh headline is told last ("kicker": True)."""
     lead_ids = set(brief.get("headline_ids") or [])
     lead = _words(" ".join([brief.get("topic", "")] + [by_id[i]["title"] for i in lead_ids if i in by_id]))
     hits, taken = [], []
-    for c in candidates:
-        if len(hits) >= n:
-            break
-        if c.get("topic") == brief.get("topic"):
-            continue
+
+    def first(c):
         for h in c.get("headlines", []):
             title = headline(h.get("title", ""), h.get("source", ""))
             words = _words(title)
             if h["id"] in lead_ids or not words or _same(words, lead) or any(_same(words, t) for t in taken):
                 continue
-            hits.append({"n": len(hits) + 2, "title": title, "source": h.get("source", ""),
-                         "date": h.get("date", "")})
             taken.append(words)
+            return {"n": len(hits) + 2, "title": title, "source": h.get("source", ""), "date": h.get("date", "")}
+        return None
+
+    others = [c for c in candidates if c.get("topic") != brief.get("topic")]
+    for c in others:
+        if len(hits) >= n:
+            break
+        if c.get("topic") != kicker and (hit := first(c)):
+            hits.append(hit)
+    for c in others:
+        if kicker and c.get("topic") == kicker and (hit := first(c)):
+            hits.append({**hit, "kicker": True})
             break
     return hits
 
@@ -69,8 +81,27 @@ def add_facts(dossier, hits):
     for h in hits:
         facts.append({"id": f"F{len(facts) + 1}", "claim": f"{h['source'] or 'News reports'} reports: {h['title']}",
                       "figure": "", "comparison": "", "kind": "context", "source": h["source"], "url": "",
-                      "date": h["date"], "confidence": "reported", "quick_hit": h["n"]})
+                      "date": h["date"], "confidence": "reported", "quick_hit": h["n"],
+                      **({"kicker": True} if h.get("kicker") else {})})
     return {**dossier, "facts": facts}
+
+
+def outline(cfg):
+    """The story editor's running order for an edition's rundown, built from its segments (editions.py)."""
+    lead = "".join(f"\n     - {part}" for part in cfg.get("lead") or []) or \
+        "\n     - what happened, what it means for the viewer, the one number that gives it scale"
+    steps = ["the open (2-4 s): the hook - the lead's news in one line, said like a newsreader opening the bulletin",
+             "the LEAD (about half the runtime), the full treatment of the brief's topic, in these beats:" + lead,
+             "the quick hits, the brief.rundown items without \"kicker\", in order: one beat each (6-10 s), told "
+             "only as its outlet reported it, attributed once (vary where the attribution sits, never the same "
+             "opening twice) - cite the dossier fact whose claim is that headline in fact_ids; never add a detail "
+             "the headline does not give"]
+    if cfg.get("kicker"):
+        steps.append("the KICKER (8-12 s): the brief.rundown item marked \"kicker\" - a human-interest story to end "
+                     "the day on, told warmly but only as its outlet reported it, citing its headline fact; when "
+                     "brief.rundown has no kicker, leave this out")
+    steps.append(f"the close (5-8 s): {cfg.get('close') or 'what to watch next'}, from the dossier, then the sign-off.")
+    return "\n".join(f"  {i}. {step}" for i, step in enumerate(steps, 1))
 
 
 def assign(beats, facts):

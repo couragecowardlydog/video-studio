@@ -285,6 +285,39 @@ class RundownTest(unittest.TestCase):
         self.assertEqual([(h["n"], h["title"]) for h in hits],
                          [(2, "Egg recall widens to 12 states"), (3, "Storm grounds flights at three hubs")])
 
+    def test_the_evening_kicker_comes_from_its_own_search_and_is_told_last(self):
+        from shorts.studio import rundown
+        kicker = "inspiring human interest story"
+        candidates = [
+            {"topic": kicker, "headlines": [{"id": 0, "title": "Teen rebuilds town library - AP", "source": "AP"}]},
+            {"topic": "US news", "headlines": [{"id": 1, "title": "Senate passes budget deal", "source": "NBC"}]},
+            {"topic": "markets", "headlines": [{"id": 2, "title": "Stocks close at record high", "source": "CNBC"}]},
+            {"topic": "tomorrow", "headlines": [{"id": 3, "title": "Jobs report due Friday", "source": "CBS"}]},
+        ]
+        hits = rundown.pick(candidates, {}, {"topic": "Fed rates", "headline_ids": []}, 2, kicker)
+        self.assertEqual([(h["n"], h["title"], h.get("kicker", False)) for h in hits],
+                         [(2, "Senate passes budget deal", False), (3, "Stocks close at record high", False),
+                          (4, "Teen rebuilds town library", True)])
+        self.assertTrue(rundown.add_facts({"facts": []}, hits)["facts"][-1]["kicker"])
+        # The kicker search never supplies a quick hit, and is no kicker when it already is the lead.
+        lead_is_kicker = rundown.pick(candidates, {}, {"topic": kicker, "headline_ids": [0]}, 3, kicker)
+        self.assertEqual([h.get("kicker", False) for h in lead_is_kicker], [False, False, False])
+
+    def test_each_edition_has_its_own_running_order(self):
+        from shorts.studio import editions, rundown
+        morning = rundown.outline(editions.find("us-morning")["rundown"])
+        evening = rundown.outline(editions.find("us-evening")["rundown"])
+        self.assertIn("BY THE NUMBERS", morning)
+        self.assertIn("what to watch today", morning)
+        self.assertNotIn("KICKER", morning)
+        for part in ("WHAT CHANGED TODAY", "WHY IT MATTERS", "KICKER", "what to watch tomorrow"):
+            self.assertIn(part, evening)
+        self.assertLess(evening.index("quick hits"), evening.index("KICKER"))
+        self.assertLess(evening.index("KICKER"), evening.index("the close"))
+        with editions.activate({"slug": "us-evening", "date": "2026-12-01"}):
+            from shorts.studio import plugins
+            self.assertEqual(plugins.config()["page"]["queries"][-1], "inspiring human interest story")
+
     def test_beats_are_assigned_to_stories_by_the_facts_they_cite_and_renumbered_without_gaps(self):
         from shorts.studio import rundown
         hits = [{"n": 2, "title": "Egg recall widens to 12 states", "source": "CBS News", "date": ""},
