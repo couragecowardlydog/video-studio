@@ -1,0 +1,2526 @@
+{
+  "run_id": "20261202-012245-5549",
+  "started": "2026-12-02T01:22:45",
+  "status": "delivered",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 202,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.64,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "Simon Edvinsson signed Seattle\u2019s two-year offer sheet, and Detroit has seven days to match it or let him join the Kraken, with a match preventing a trade for one year.",
+      "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+      "severity": "block",
+      "detail": "It offers concrete context beyond the basic contract headline, including the match rate and the one-year restriction on trading Edvinsson."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "track.duration",
+      "ok": true,
+      "value": 69.6,
+      "threshold": [
+        "youtube_shorts",
+        "instagram_reels",
+        "facebook_reels"
+      ],
+      "severity": "warn",
+      "detail": "76s: publishable on youtube_shorts, instagram_reels, facebook_reels"
+    },
+    {
+      "gate": "media.exists",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.has_video",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.has_audio",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": "no audio stream: video would ship silent"
+    },
+    {
+      "gate": "media.audio_level",
+      "ok": true,
+      "value": -18.4,
+      "threshold": -40,
+      "severity": "block",
+      "detail": "mean volume (dB)"
+    },
+    {
+      "gate": "media.silence",
+      "ok": true,
+      "value": 0.0,
+      "threshold": 0.35,
+      "severity": "block",
+      "detail": "fraction of runtime below -45 dB"
+    },
+    {
+      "gate": "media.duration",
+      "ok": true,
+      "value": 72.07,
+      "threshold": [
+        "youtube_shorts",
+        "instagram_reels",
+        "facebook_reels"
+      ],
+      "severity": "warn",
+      "detail": "72s: publishable on youtube_shorts, instagram_reels, facebook_reels"
+    },
+    {
+      "gate": "media.resolution",
+      "ok": true,
+      "value": "1080x1920",
+      "threshold": "1080x1920",
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.black_frames",
+      "ok": true,
+      "value": 0.015,
+      "threshold": 0.05,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.narration_alignment",
+      "ok": true,
+      "value": 1.0,
+      "threshold": 0.85,
+      "severity": "block",
+      "detail": "share of script words found in the narration audio"
+    },
+    {
+      "gate": "footage.relevance",
+      "ok": true,
+      "value": 5,
+      "threshold": 5,
+      "severity": "warn",
+      "detail": ""
+    }
+  ],
+  "notes": [
+    "showrunner risk: Don\u2019t present Edvinsson as a Kraken player or imply Detroit has already decided.",
+    "showrunner risk: Attribute the two-year term and one-week window to reporting; don\u2019t add a salary, compensation details, or an exact deadline not stated in the selected headlines.",
+    "showrunner risk: Use a two-team graphic and a one-week countdown instead of presenting generic rink footage as footage of Edvinsson or either team.",
+    "script received one bounded quality repair before the final comprehension check"
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "orchestration": "lean",
+  "render": true,
+  "seed": null,
+  "page": null,
+  "brief": {
+    "topic": "Simon Edvinsson\u2019s Seattle Kraken offer sheet",
+    "archetype": "sport",
+    "angle": "The twist in Simon Edvinsson signing with Seattle: he could still play for Detroit on the very same deal if the Red Wings match it.",
+    "audience_value": "Understand why a signed NHL offer sheet isn\u2019t a completed switch, and watch Detroit\u2019s decision rather than treating Seattle\u2019s signing as the final word.",
+    "emotion": "surprise",
+    "why_now": "December 1 reports say Edvinsson signed Seattle\u2019s two-year offer sheet, giving Detroit a week to decide whether to match.",
+    "headline_ids": [
+      70,
+      72,
+      73,
+      76,
+      79
+    ],
+    "suitability": 9,
+    "risks": [
+      "Don\u2019t present Edvinsson as a Kraken player or imply Detroit has already decided.",
+      "Attribute the two-year term and one-week window to reporting; don\u2019t add a salary, compensation details, or an exact deadline not stated in the selected headlines.",
+      "Use a two-team graphic and a one-week countdown instead of presenting generic rink footage as footage of Edvinsson or either team."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 70,
+      "title": "Sources: Kraken sign Simon Edvinsson to offer sheet, Red Wings can match - ESPN",
+      "source": "ESPN",
+      "date": "Tue, 01 Dec 2026 19:24:00 GMT",
+      "topic": "edvinsson"
+    },
+    {
+      "id": 72,
+      "title": "Simon Edvinsson signs offer sheet with Seattle Kraken before deadline - Detroit Free Press",
+      "source": "Detroit Free Press",
+      "date": "Tue, 01 Dec 2026 19:09:00 GMT",
+      "topic": "edvinsson"
+    },
+    {
+      "id": 73,
+      "title": "Kraken sign Simon Edvinsson to two-year offer sheet, leaving Red Wings a week to match - Audacy",
+      "source": "Audacy",
+      "date": "Tue, 01 Dec 2026 19:31:00 GMT",
+      "topic": "edvinsson"
+    },
+    {
+      "id": 76,
+      "title": "Seattle signs Simon Edvinsson to offer sheet; Red Wings have decision - MLive.com",
+      "source": "MLive.com",
+      "date": "Tue, 01 Dec 2026 19:08:00 GMT",
+      "topic": "edvinsson"
+    },
+    {
+      "id": 79,
+      "title": "Seattle Kraken Sign Red Wings Defenseman Simon Edvinsson To Offer Sheet - The Hockey News",
+      "source": "The Hockey News",
+      "date": "Tue, 01 Dec 2026 19:11:10 GMT",
+      "topic": "edvinsson"
+    }
+  ],
+  "host": {
+    "name": "Leo Brooks",
+    "role": "Sport",
+    "voice_persona": "energetic",
+    "character": "an enthusiastic sports correspondent who respects the players and knows the stakes",
+    "voice_id": "verse",
+    "channel": "Signal & Story",
+    "sign_on": {
+      "placement": "after_hook",
+      "line": "I'm Leo Brooks, for Signal and Story."
+    }
+  },
+  "playbook": {
+    "archetype": "sport",
+    "version": 1,
+    "slot": "champion"
+  },
+  "lean": {
+    "steps": {
+      "pick": {
+        "standard_usd": 0.02,
+        "actual_usd": 0.021361,
+        "runs": 1
+      },
+      "evidence": {
+        "standard_usd": 0.3,
+        "actual_usd": 0.280475,
+        "runs": 1
+      },
+      "spine": {
+        "standard_usd": 0.04,
+        "actual_usd": 0.036839,
+        "runs": 1
+      },
+      "script": {
+        "standard_usd": 0.15,
+        "actual_usd": 0.139329,
+        "runs": 1
+      },
+      "sound": {
+        "standard_usd": 0.015,
+        "actual_usd": 0.008019,
+        "runs": 1
+      },
+      "voice": {
+        "standard_usd": 0.0348,
+        "actual_usd": 0.029635,
+        "runs": 1
+      },
+      "visuals": {
+        "standard_usd": 0.05,
+        "actual_usd": 0.031204,
+        "runs": 1
+      },
+      "render": {
+        "standard_usd": 0.03,
+        "actual_usd": 0.006645,
+        "runs": 1
+      },
+      "qa": {
+        "standard_usd": 0.07,
+        "actual_usd": 0.0,
+        "runs": 1
+      },
+      "publish": {
+        "standard_usd": 0.01,
+        "actual_usd": 0.004374,
+        "runs": 1
+      }
+    },
+    "andon": [],
+    "acknowledged": []
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: Simon Edvinsson\u2019s Seattle Kraken offer sheet\nAngle: The twist in Simon Edvinsson signing with Seattle: he could still play for Detroit on the very same deal if the Red Wings match it.\nWhy it matters: Understand why a signed NHL offer sheet isn\u2019t a completed switch, and watch Detroit\u2019s decision rather than treating Seattle\u2019s signing as the final word.\nRecent coverage:\n- Sources: Kraken sign Simon Edvinsson to offer sheet, Red Wings can match - ESPN (ESPN)\n- Simon Edvinsson signs offer sheet with Seattle Kraken before deadline - Detroit Free Press (Detroit Free Press)\n- Kraken sign Simon Edvinsson to two-year offer sheet, leaving Red Wings a week to match - Audacy (Audacy)\n- Seattle signs Simon Edvinsson to offer sheet; Red Wings have decision - MLive.com (MLive.com)\n- Seattle Kraken Sign Red Wings Defenseman Simon Edvinsson To Offer Sheet - The Hockey News (The Hockey News)\nThe finished video must answer these viewer questions; find sourced answers to the ones your desk covers:\n- what: What happened - the result or the moment?\n- who: Who did it, and who were they up against?\n- stakes: What was at stake - standings, a record, a career?\n- why: How did it happen - the key turning point?\n- scale: Which number shows how big this is? - with every number that shows its size\n- next: What happens next for them?\n- where: Where and when did it happen? (if the facts allow)\n",
+    "answer": "### Story desk\nSeattle\u2019s offer sheet is a signed agreement, but it does not by itself complete Edvinsson\u2019s move: Detroit has the reported seven-day opportunity to keep him by matching the same two-year, $19 million terms. If Detroit declines, Seattle\u2019s reported draft-pick compensation is a 2027 first-, second- and third-rounder. The key next development is Detroit\u2019s decision; the sources reviewed do not confirm that decision or an official club announcement.\n- On Tuesday, December 1, 2026, restricted free agent Simon Edvinsson signed an offer sheet with the Seattle Kraken, as first reported by Sportsnet\u2019s Elliotte Friedman. (December 1, 2026) Source: Report: Seattle extends offer sheet to Wings defenseman Edvinsson <https://www.centredaily.com/sports/article318342435.html>\n- The reported offer sheet is a two-year contract worth $19 million in total, or an average annual value of $9.5 million. [2 years; $19 million total; $9.5 million AAV] (December 1, 2026) Source: Kraken Sign Simon Edvinsson To Offer Sheet <https://www.prohockeyrumors.com/2026/12/kraken-sign-simon-edvinsson-to-offer-sheet.html>\n- Detroit has seven days to match Seattle\u2019s offer and retain Edvinsson on those terms, or decline to match and let him join Seattle. [7 days] (December 1, 2026) Source: Simon Edvinsson reportedly signs 2-year, $19M offer sheet with Kraken <https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html>\n- If Detroit does not match, the reported compensation is Seattle\u2019s 2027 first-, second- and third-round draft picks. [2027 first-, second- and third-round picks] (December 1, 2026) Source: Simon Edvinsson reportedly signs 2-year, $19M offer sheet with Kraken <https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html>\n- Edvinsson was Detroit\u2019s restricted free agent after reporting to Red Wings training camp in September without a contract; the two sides did not reach a new deal before he left camp unsigned. (September 2026) Source: Simon Edvinsson reportedly signs 2-year, $19M offer sheet with Kraken <https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html>\n- Before the offer sheet, Edvinsson had to sign a contract by 5 p.m. ET on December 1 to remain eligible to play in the NHL during the 2026\u201327 season. [5 p.m. ET] (December 1, 2026) Source: Edvinsson contract saga \u2018over already\u2019 for Red Wings despite no deal - NHL.com <https://www.nhl.com/news/simon-edvinsson-contract-saga-over-already-for-detroit-despite-no-deal>\n- Edvinsson was selected sixth overall by Detroit in the 2021 NHL Draft. [No. 6 overall] (2021) Source: Simon Edvinsson reportedly signs 2-year, $19M offer sheet with Kraken <https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html>\nNot found: I could not verify the offer-sheet terms or match status in an official Kraken, Red Wings or NHL announcement among the sources found; the reported terms and process here come from media coverage. The MLive article was inaccessible when opened.; The opened reporting gives Detroit a seven-day window but does not establish the precise calendar date and time the response is due.; The sources reviewed do not establish Detroit\u2019s final decision after the offer sheet was signed.\n\n### Context desk\nSeattle\u2019s offer sheet is a signed contract offer, not proof Edvinsson has switched teams: Detroit has seven days to match it and keep him on the same terms, while declining would send him to Seattle in exchange for draft picks. The deadline explains why the signing happened when it did, and the reported cap space suggests both clubs had room to consider the deal. Offer sheets are rare and often matched, so the next story beat is Detroit\u2019s decision\u2014not a completed transfer.\n- TSN reported that Seattle signed Detroit restricted free-agent defenseman Simon Edvinsson to an offer sheet, but the signing did not by itself complete a move to Seattle. (December 1, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- The reported offer sheet is worth $19 million over two years, or $9.5 million per year on average. [$19 million; 2 years; $9.5 million average annual value] (December 1, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- Because Edvinsson is a restricted free agent, Detroit has seven days to decide whether to match the offer sheet; matching keeps him in Detroit on those terms, while TSN reports that a match would prevent the Red Wings from trading him for a calendar year. [7 days; 1 calendar year] (December 1, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- If Detroit does not match, Seattle would acquire Edvinsson and owe Detroit one first-, one second- and one third-round draft pick. [1 first-round pick; 1 second-round pick; 1 third-round pick] (December 1, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- The NHL Collective Bargaining Agreement gives the player\u2019s prior club seven days after receiving an offer sheet to exercise its right of first refusal, which is the rule that makes Detroit\u2019s decision a step between signing and a completed change of team. [7 days] Source: CBA.pdf - NHL Media <https://media.nhl.com/site/asset/public/ext/CBA.pdf>\n- The offer sheet arrived just before a 5 p.m. ET deadline for Edvinsson to sign a contract or be ineligible to play in the NHL for the rest of the season, so signing it preserved his eligibility while Detroit\u2019s match decision remained pending. [5 p.m. ET] (December 1, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- TSN reported that Seattle had $14.8 million in cap space for the current season and a projected $50.7 million for 2027\u201328 with 16 players under contract, while Detroit had $20.8 million in projected space and just under $60 million expected to open on July 1 with 13 players signed for the next season. [$14.8 million; $50.7 million; 16 players; $20.8 million; just under $60 million; 13 players] (December 1, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- Fox 17 reported that Edvinsson was 23, had played 175 NHL games for Detroit with 19 goals and 41 assists, and was drafted sixth overall by the Red Wings in 2021. [23 years old; 175 games; 19 goals; 41 assists; 6th overall; 2021] (December 1, 2026) Source: Simon Edvinsson reportedly signs offer sheet with Seattle Kraken; here's what that means <https://www.fox17online.com/sports/simon-edvinsson-reportedly-signs-offer-sheet-with-seattle-kraken-heres-what-that-means>\n- The offer-sheet route is an uncommon but consequential mechanism: Sportsnet reported that 10 of the 14 offer sheets signed in the NHL salary-cap era were matched by the player\u2019s existing team. [10 of 14] Source: Sources: Edvinsson passed on offer sheets to avoid staying in Detroit - Sportsnet.ca <https://www.sportsnet.ca/nhl/article/sources-edvinsson-passed-on-offer-sheets-to-avoid-staying-in-detroit>\n- TSN reported that Edvinsson\u2019s was the third offer sheet of 2026, after Utah matched Barrett Hayton\u2019s one-year deal and Anaheim matched Leo Carlsson\u2019s five-year deal. [3rd offer sheet of 2026; 1 year; 5 years] (December 1, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\nNot found: I could not verify a physical place where the offer sheet was signed; the reports identify the teams and report the signing on December 1, but not a signing venue.; The reviewed sources do not establish the Kraken\u2019s or Red Wings\u2019 founding dates, arena capacity, or organizational size. The event coverage identifies Seattle and Detroit as the teams involved but does not supply those broader background facts.; I did not find a published outcome of Detroit\u2019s match decision in the sources reviewed. They report a seven-day decision window, not a final choice.\n\n### Numbers desk\nSeattle\u2019s offer sheet is a two-year deal reported at a $9.55 million AAV, but signing it did not by itself move Edvinsson: Detroit has seven days to match the terms and keep him. If Detroit declines, Seattle\u2019s reported cost is a 2027 first-, second- and third-round pick; if Detroit matches, it keeps Edvinsson but cannot trade him for one year. The coverage cited here says Detroit was projected to match, not that it had officially done so.\n- Simon Edvinsson signed an offer sheet with the Seattle Kraken on December 1, 2026; it was not yet a completed transfer because Detroit retained the right to match it. [December 1, 2026] (December 1, 2026) Source: Kraken sign Red Wings' Simon Edvinsson to offer sheet <https://www.sportsnet.ca/nhl/article/kraken-sign-red-wings-simon-edvinsson-to-offer-sheet>\n- The reported offer sheet is for two years at a $9.55 million annual average value, the annualized contract figure reported for the deal. [2 years; $9.55 million AAV] (December 1, 2026) Source: Simon Edvinsson signs offer sheet with Seattle Kraken before deadline <https://sports.yahoo.com/nhl/articles/simon-edvinsson-signs-offer-sheet-190927119.html>\n- Detroit has seven days to match Seattle\u2019s terms and keep Edvinsson on the Red Wings under that deal. [7 days] (December 1, 2026) Source: Kraken sign Red Wings' Simon Edvinsson to offer sheet <https://www.sportsnet.ca/nhl/article/kraken-sign-red-wings-simon-edvinsson-to-offer-sheet>\n- If Detroit does not match, the reported compensation is Seattle\u2019s 2027 first-, second- and third-round draft picks\u2014three picks across three rounds. [3 picks: 2027 first-, second- and third-round picks] (December 1, 2026) Source: Simon Edvinsson signs offer sheet with Seattle Kraken before deadline <https://sports.yahoo.com/nhl/articles/simon-edvinsson-signs-offer-sheet-190927119.html>\n- If Detroit matches, Sportsnet reports it cannot trade Edvinsson for one year, so matching would keep him in Detroit on Seattle\u2019s offer rather than simply undoing the deal. [1 year] (December 1, 2026) Source: Kraken sign Red Wings' Simon Edvinsson to offer sheet <https://www.sportsnet.ca/nhl/article/kraken-sign-red-wings-simon-edvinsson-to-offer-sheet>\n- At age 23, Edvinsson would become Detroit\u2019s highest-paid defenseman by AAV, ahead of Moritz Seider\u2019s reported $8.55 million AAV; the difference between the reported figures is $1.00 million per year. [Edvinsson: 23 years old and $9.55 million AAV; Seider: $8.55 million AAV; $1.00 million difference (calculated)] (December 1, 2026) Source: Simon Edvinsson signs offer sheet with Seattle Kraken before deadline <https://sports.yahoo.com/nhl/articles/simon-edvinsson-signs-offer-sheet-190927119.html>\n- Detroit Hockey Now reported that Seattle had more than $22 million in available cap space when the offer sheet was reported, a figure relevant to the Kraken\u2019s ability to make the offer. [More than $22 million in available cap space] (December 1, 2026) Source: Simon Edvinsson Signs offer Sheet with Seattle Kraken; Will Red Wings Match? <https://detroithockeynow.com/simon-edvinsson-signs-offer-sheet-seattle-kraken-will-red-wings-match>\n- The Detroit Free Press report said the Red Wings projected they would match, but that is a projection, not confirmation that Detroit had made its decision. (December 1, 2026) Source: Simon Edvinsson signs offer sheet with Seattle Kraken before deadline <https://sports.yahoo.com/nhl/articles/simon-edvinsson-signs-offer-sheet-190927119.html>\nNot found: I did not find a published Detroit announcement confirming whether it had matched the offer sheet; the Free Press report available through Yahoo described a projection that the team would match.; The reports opened give the AAV and term but not a year-by-year salary schedule or a separate, verified total-cash figure. I have therefore not treated AAV as a published total payout.; The sources opened did not specify the precise clock time of Detroit\u2019s matching deadline.\n\n### People desk\nThe reported Seattle signing is an offer, not a settled transfer: Detroit has a seven-day choice to match the two-year, $19 million deal and keep Edvinsson, or let him go and receive draft picks. The immediate human stakes are Edvinsson\u2019s NHL season and Detroit\u2019s decision about a young defenseman its coach says it wants. The coverage reviewed does not document a direct money, time, health or safety consequence for ordinary viewers.\n- On December 1, 2026, Simon Edvinsson signed a two-year offer sheet with the Seattle Kraken, but the signing did not by itself complete a move from Detroit. [Two years] (December 1, 2026) Source: Sources: Kraken sign Edvinsson, Red Wings can match <https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match>\n- ESPN reported that Detroit has seven days to decide whether to match Seattle\u2019s offer and retain Edvinsson; if Detroit matches, he can play for the Red Wings on the offer-sheet deal. [Seven days] (December 1, 2026) Source: Sources: Kraken sign Edvinsson, Red Wings can match <https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match>\n- Yahoo Sports reported the offer sheet is worth $19 million over two years, an average annual value of $9.5 million. [$19 million total over two years; $9.5 million average annual value] (December 1, 2026) Source: Simon Edvinsson reportedly signs 2-year, $19M offer sheet with Kraken <https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html>\n- Edvinsson is personally affected: he had not played a game that season and faced the risk of being ineligible for the rest of it if he did not sign by the deadline; ESPN says the offer sheet makes him eligible to play this season. [2026\u201327 season] (December 1, 2026) Source: Sources: Kraken sign Edvinsson, Red Wings can match <https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match>\n- Detroit head coach Todd McLellan said the club would like Edvinsson on the ice, describing him as a player it could build around. Source: Kraken sign Simon Edvinsson to two-year offer sheet, leaving Red Wings a ... <https://www.audacy.com/971theticket/sports/detroit-red-wings/simon-edvinsson-offer-sheet>\n- Yahoo Sports reported that if Detroit does not match, Seattle owes Detroit first-, second- and third-round draft picks as compensation. [One first-round, one second-round and one third-round pick] (December 1, 2026) Source: Simon Edvinsson reportedly signs 2-year, $19M offer sheet with Kraken <https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html>\n- Edvinsson was Detroit\u2019s sixth overall pick in 2021 and, over four seasons with the Red Wings, recorded 19 goals and 60 points; Yahoo describes him as having formed a defense pairing with Moritz Seider. [Sixth overall pick; 19 goals and 60 points in four seasons] (December 1, 2026) Source: Simon Edvinsson reportedly signs 2-year, $19M offer sheet with Kraken <https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html>\nNot found: I could not confirm an exact calendar deadline or time for Detroit\u2019s match decision from the pages opened; ESPN reports a seven-day window.; I looked for published, documented effects on ordinary viewers\u2019 money, time, health or safety in the offer-sheet coverage opened, but found none. The reporting describes consequences for Edvinsson, Detroit and Seattle, not a specific cost or other direct impact on fans.\n\n### Counter desk\nSeattle\u2019s two-year, $19 million offer sheet put a concrete deal on the table, not a completed transfer: Detroit could match it and retain Edvinsson, while declining would send Seattle draft-pick compensation to the Red Wings. The non-obvious wrinkle is that a match would also bar Detroit from trading him for a calendar year, despite reports that Edvinsson wanted out. Detroit\u2019s reported cap room means matching was financially possible, but the sources reviewed do not establish what the club decided or what Edvinsson would do if matched.\n- Seattle signed Detroit restricted free agent Simon Edvinsson to a two-year offer sheet, but that did not by itself complete a move to the Kraken. [Two years; $19 million total] (December 01, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- The offer sheet has an average annual value of $9.5 million, and Detroit has seven days to decide whether to match it. [$9.5 million average annual value; seven days] (December 01, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- If Detroit matches, Edvinsson stays with the Red Wings under the offer-sheet terms and cannot be traded for a calendar year. [One calendar year] (December 01, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- If Detroit declines to match, Seattle would owe Detroit first-, second- and third-round draft picks as compensation. [One first-round, one second-round and one third-round pick] (December 01, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- The reported cap figures suggest Detroit has room to match, so the offer sheet does not automatically force Edvinsson to Seattle. [Detroit: $20.8 million in projected space; Seattle: $14.8 million open this season] (December 01, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- Before the offer sheet, reporting said Edvinsson had requested a trade and was avoiding offer-sheet talks because Detroit could match and keep him. (November 30, 2026) Source: What's at stake as Simon Edvinsson contract deadline looms - Sportsnet.ca <https://www.sportsnet.ca/nhl/article/whats-at-stake-as-simon-edvinsson-contract-deadline-looms>\n- Sportsnet attributed Edvinsson\u2019s reported reluctance to play for Detroit to an unnamed source, who said he wanted to be signed and playing but no longer wanted to play for the Red Wings. (November 30, 2026) Source: What's at stake as Simon Edvinsson contract deadline looms - Sportsnet.ca <https://www.sportsnet.ca/nhl/article/whats-at-stake-as-simon-edvinsson-contract-deadline-looms>\n- Detroit had also explored a trade with Seattle, and a report citing Elliotte Friedman said Detroit asked about young forward Berkly Catton but Seattle was reluctant to start talks there. [Catton was drafted eighth overall in 2024 and had eight goals and 11 assists that season, according to the report] (November 27, 2026) Source: Shawn Horcoff's Request for Simon Edvinsson in Seattle Trade Talks Revealed <https://www.si.com/nhl/red-wings/onsi/news/shawn-horcoff-s-request-for-simon-edvinsson-in-seattle-trade-talks-revealed>\n- Offer sheets had already been matched in two other reported 2026 cases, illustrating that a signed offer sheet need not end with the player joining the team that made it. [Barrett Hayton: one year, $4.775 million; Leo Carlsson: five years, $90 million] (December 01, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- Edvinsson was 23 and had played 175 NHL games when the decision deadline approached. [23 years old; 175 NHL games] (November 30, 2026) Source: What's at stake as Simon Edvinsson contract deadline looms - Sportsnet.ca <https://www.sportsnet.ca/nhl/article/whats-at-stake-as-simon-edvinsson-contract-deadline-looms>\nNot found: I could not find a published Detroit decision on whether it would match, or a confirmed final destination, in the sources opened; the TSN report says Detroit had seven days to decide.; I could not find a direct public statement from Edvinsson after signing explaining whether he would accept playing for Detroit if the team matched. The pre-signing account of his wishes comes from an unnamed source cited by Sportsnet.; I could not find a confirmed exact calendar date for Detroit\u2019s decision in the opened reports; they give a seven-day period.",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "Seattle\u2019s offer sheet is a signed agreement, but it does not by itself complete Edvinsson\u2019s move: Detroit has the reported seven-day opportunity to keep him by matching the same two-year, $19 million terms. If Detroit declines, Seattle\u2019s reported draft-pick compensation is a 2027 first-, second- and third-rounder. The key next development is Detroit\u2019s decision; the sources reviewed do not confirm that decision or an official club announcement.\n- On Tuesday, December 1, 2026, restricted free agent Simon Edvinsson signed an offer sheet with the Seattle Kraken, as first reported by Sportsnet\u2019s Elliotte Friedman. (December 1, 2026) Source: Report: Seattle extends offer sheet to Wings defenseman Edvinsson <https://www.centredaily.com/sports/article318342435.html>\n- The reported offer sheet is a two-year contract worth $19 million in total, or an average annual value of $9.5 million. [2 years; $19 million total; $9.5 million AAV] (December 1, 2026) Source: Kraken Sign Simon Edvinsson To Offer Sheet <https://www.prohockeyrumors.com/2026/12/kraken-sign-simon-edvinsson-to-offer-sheet.html>\n- Detroit has seven days to match Seattle\u2019s offer and retain Edvinsson on those terms, or decline to match and let him join Seattle. [7 days] (December 1, 2026) Source: Simon Edvinsson reportedly signs 2-year, $19M offer sheet with Kraken <https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html>\n- If Detroit does not match, the reported compensation is Seattle\u2019s 2027 first-, second- and third-round draft picks. [2027 first-, second- and third-round picks] (December 1, 2026) Source: Simon Edvinsson reportedly signs 2-year, $19M offer sheet with Kraken <https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html>\n- Edvinsson was Detroit\u2019s restricted free agent after reporting to Red Wings training camp in September without a contract; the two sides did not reach a new deal before he left camp unsigned. (September 2026) Source: Simon Edvinsson reportedly signs 2-year, $19M offer sheet with Kraken <https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html>\n- Before the offer sheet, Edvinsson had to sign a contract by 5 p.m. ET on December 1 to remain eligible to play in the NHL during the 2026\u201327 season. [5 p.m. ET] (December 1, 2026) Source: Edvinsson contract saga \u2018over already\u2019 for Red Wings despite no deal - NHL.com <https://www.nhl.com/news/simon-edvinsson-contract-saga-over-already-for-detroit-despite-no-deal>\n- Edvinsson was selected sixth overall by Detroit in the 2021 NHL Draft. [No. 6 overall] (2021) Source: Simon Edvinsson reportedly signs 2-year, $19M offer sheet with Kraken <https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html>\nNot found: I could not verify the offer-sheet terms or match status in an official Kraken, Red Wings or NHL announcement among the sources found; the reported terms and process here come from media coverage. The MLive article was inaccessible when opened.; The opened reporting gives Detroit a seven-day window but does not establish the precise calendar date and time the response is due.; The sources reviewed do not establish Detroit\u2019s final decision after the offer sheet was signed.",
+        "findings": [
+          {
+            "claim": "On Tuesday, December 1, 2026, restricted free agent Simon Edvinsson signed an offer sheet with the Seattle Kraken, as first reported by Sportsnet\u2019s Elliotte Friedman.",
+            "figure": "",
+            "source_url": "https://www.centredaily.com/sports/article318342435.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The reported offer sheet is a two-year contract worth $19 million in total, or an average annual value of $9.5 million.",
+            "figure": "2 years; $19 million total; $9.5 million AAV",
+            "source_url": "https://www.prohockeyrumors.com/2026/12/kraken-sign-simon-edvinsson-to-offer-sheet.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Detroit has seven days to match Seattle\u2019s offer and retain Edvinsson on those terms, or decline to match and let him join Seattle.",
+            "figure": "7 days",
+            "source_url": "https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "If Detroit does not match, the reported compensation is Seattle\u2019s 2027 first-, second- and third-round draft picks.",
+            "figure": "2027 first-, second- and third-round picks",
+            "source_url": "https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Edvinsson was Detroit\u2019s restricted free agent after reporting to Red Wings training camp in September without a contract; the two sides did not reach a new deal before he left camp unsigned.",
+            "figure": "",
+            "source_url": "https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html",
+            "date": "September 2026"
+          },
+          {
+            "claim": "Before the offer sheet, Edvinsson had to sign a contract by 5 p.m. ET on December 1 to remain eligible to play in the NHL during the 2026\u201327 season.",
+            "figure": "5 p.m. ET",
+            "source_url": "https://www.nhl.com/news/simon-edvinsson-contract-saga-over-already-for-detroit-despite-no-deal",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Edvinsson was selected sixth overall by Detroit in the 2021 NHL Draft.",
+            "figure": "No. 6 overall",
+            "source_url": "https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html",
+            "date": "2021"
+          }
+        ],
+        "unknown": [
+          "I could not verify the offer-sheet terms or match status in an official Kraken, Red Wings or NHL announcement among the sources found; the reported terms and process here come from media coverage. The MLive article was inaccessible when opened.",
+          "The opened reporting gives Detroit a seven-day window but does not establish the precise calendar date and time the response is due.",
+          "The sources reviewed do not establish Detroit\u2019s final decision after the offer sheet was signed."
+        ],
+        "sources": [
+          {
+            "title": "Report: Seattle extends offer sheet to Wings defenseman Edvinsson",
+            "url": "https://www.centredaily.com/sports/article318342435.html"
+          },
+          {
+            "title": "Kraken Sign Simon Edvinsson To Offer Sheet",
+            "url": "https://www.prohockeyrumors.com/2026/12/kraken-sign-simon-edvinsson-to-offer-sheet.html"
+          },
+          {
+            "title": "Simon Edvinsson reportedly signs 2-year, $19M offer sheet with Kraken",
+            "url": "https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html"
+          },
+          {
+            "title": "Edvinsson contract saga \u2018over already\u2019 for Red Wings despite no deal - NHL.com",
+            "url": "https://www.nhl.com/news/simon-edvinsson-contract-saga-over-already-for-detroit-despite-no-deal"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "context",
+        "answer": "Seattle\u2019s offer sheet is a signed contract offer, not proof Edvinsson has switched teams: Detroit has seven days to match it and keep him on the same terms, while declining would send him to Seattle in exchange for draft picks. The deadline explains why the signing happened when it did, and the reported cap space suggests both clubs had room to consider the deal. Offer sheets are rare and often matched, so the next story beat is Detroit\u2019s decision\u2014not a completed transfer.\n- TSN reported that Seattle signed Detroit restricted free-agent defenseman Simon Edvinsson to an offer sheet, but the signing did not by itself complete a move to Seattle. (December 1, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- The reported offer sheet is worth $19 million over two years, or $9.5 million per year on average. [$19 million; 2 years; $9.5 million average annual value] (December 1, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- Because Edvinsson is a restricted free agent, Detroit has seven days to decide whether to match the offer sheet; matching keeps him in Detroit on those terms, while TSN reports that a match would prevent the Red Wings from trading him for a calendar year. [7 days; 1 calendar year] (December 1, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- If Detroit does not match, Seattle would acquire Edvinsson and owe Detroit one first-, one second- and one third-round draft pick. [1 first-round pick; 1 second-round pick; 1 third-round pick] (December 1, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- The NHL Collective Bargaining Agreement gives the player\u2019s prior club seven days after receiving an offer sheet to exercise its right of first refusal, which is the rule that makes Detroit\u2019s decision a step between signing and a completed change of team. [7 days] Source: CBA.pdf - NHL Media <https://media.nhl.com/site/asset/public/ext/CBA.pdf>\n- The offer sheet arrived just before a 5 p.m. ET deadline for Edvinsson to sign a contract or be ineligible to play in the NHL for the rest of the season, so signing it preserved his eligibility while Detroit\u2019s match decision remained pending. [5 p.m. ET] (December 1, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- TSN reported that Seattle had $14.8 million in cap space for the current season and a projected $50.7 million for 2027\u201328 with 16 players under contract, while Detroit had $20.8 million in projected space and just under $60 million expected to open on July 1 with 13 players signed for the next season. [$14.8 million; $50.7 million; 16 players; $20.8 million; just under $60 million; 13 players] (December 1, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- Fox 17 reported that Edvinsson was 23, had played 175 NHL games for Detroit with 19 goals and 41 assists, and was drafted sixth overall by the Red Wings in 2021. [23 years old; 175 games; 19 goals; 41 assists; 6th overall; 2021] (December 1, 2026) Source: Simon Edvinsson reportedly signs offer sheet with Seattle Kraken; here's what that means <https://www.fox17online.com/sports/simon-edvinsson-reportedly-signs-offer-sheet-with-seattle-kraken-heres-what-that-means>\n- The offer-sheet route is an uncommon but consequential mechanism: Sportsnet reported that 10 of the 14 offer sheets signed in the NHL salary-cap era were matched by the player\u2019s existing team. [10 of 14] Source: Sources: Edvinsson passed on offer sheets to avoid staying in Detroit - Sportsnet.ca <https://www.sportsnet.ca/nhl/article/sources-edvinsson-passed-on-offer-sheets-to-avoid-staying-in-detroit>\n- TSN reported that Edvinsson\u2019s was the third offer sheet of 2026, after Utah matched Barrett Hayton\u2019s one-year deal and Anaheim matched Leo Carlsson\u2019s five-year deal. [3rd offer sheet of 2026; 1 year; 5 years] (December 1, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\nNot found: I could not verify a physical place where the offer sheet was signed; the reports identify the teams and report the signing on December 1, but not a signing venue.; The reviewed sources do not establish the Kraken\u2019s or Red Wings\u2019 founding dates, arena capacity, or organizational size. The event coverage identifies Seattle and Detroit as the teams involved but does not supply those broader background facts.; I did not find a published outcome of Detroit\u2019s match decision in the sources reviewed. They report a seven-day decision window, not a final choice.",
+        "findings": [
+          {
+            "claim": "TSN reported that Seattle signed Detroit restricted free-agent defenseman Simon Edvinsson to an offer sheet, but the signing did not by itself complete a move to Seattle.",
+            "figure": "",
+            "source_url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The reported offer sheet is worth $19 million over two years, or $9.5 million per year on average.",
+            "figure": "$19 million; 2 years; $9.5 million average annual value",
+            "source_url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Because Edvinsson is a restricted free agent, Detroit has seven days to decide whether to match the offer sheet; matching keeps him in Detroit on those terms, while TSN reports that a match would prevent the Red Wings from trading him for a calendar year.",
+            "figure": "7 days; 1 calendar year",
+            "source_url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "If Detroit does not match, Seattle would acquire Edvinsson and owe Detroit one first-, one second- and one third-round draft pick.",
+            "figure": "1 first-round pick; 1 second-round pick; 1 third-round pick",
+            "source_url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The NHL Collective Bargaining Agreement gives the player\u2019s prior club seven days after receiving an offer sheet to exercise its right of first refusal, which is the rule that makes Detroit\u2019s decision a step between signing and a completed change of team.",
+            "figure": "7 days",
+            "source_url": "https://media.nhl.com/site/asset/public/ext/CBA.pdf",
+            "date": ""
+          },
+          {
+            "claim": "The offer sheet arrived just before a 5 p.m. ET deadline for Edvinsson to sign a contract or be ineligible to play in the NHL for the rest of the season, so signing it preserved his eligibility while Detroit\u2019s match decision remained pending.",
+            "figure": "5 p.m. ET",
+            "source_url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "TSN reported that Seattle had $14.8 million in cap space for the current season and a projected $50.7 million for 2027\u201328 with 16 players under contract, while Detroit had $20.8 million in projected space and just under $60 million expected to open on July 1 with 13 players signed for the next season.",
+            "figure": "$14.8 million; $50.7 million; 16 players; $20.8 million; just under $60 million; 13 players",
+            "source_url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Fox 17 reported that Edvinsson was 23, had played 175 NHL games for Detroit with 19 goals and 41 assists, and was drafted sixth overall by the Red Wings in 2021.",
+            "figure": "23 years old; 175 games; 19 goals; 41 assists; 6th overall; 2021",
+            "source_url": "https://www.fox17online.com/sports/simon-edvinsson-reportedly-signs-offer-sheet-with-seattle-kraken-heres-what-that-means",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The offer-sheet route is an uncommon but consequential mechanism: Sportsnet reported that 10 of the 14 offer sheets signed in the NHL salary-cap era were matched by the player\u2019s existing team.",
+            "figure": "10 of 14",
+            "source_url": "https://www.sportsnet.ca/nhl/article/sources-edvinsson-passed-on-offer-sheets-to-avoid-staying-in-detroit",
+            "date": ""
+          },
+          {
+            "claim": "TSN reported that Edvinsson\u2019s was the third offer sheet of 2026, after Utah matched Barrett Hayton\u2019s one-year deal and Anaheim matched Leo Carlsson\u2019s five-year deal.",
+            "figure": "3rd offer sheet of 2026; 1 year; 5 years",
+            "source_url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+            "date": "December 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I could not verify a physical place where the offer sheet was signed; the reports identify the teams and report the signing on December 1, but not a signing venue.",
+          "The reviewed sources do not establish the Kraken\u2019s or Red Wings\u2019 founding dates, arena capacity, or organizational size. The event coverage identifies Seattle and Detroit as the teams involved but does not supply those broader background facts.",
+          "I did not find a published outcome of Detroit\u2019s match decision in the sources reviewed. They report a seven-day decision window, not a final choice."
+        ],
+        "sources": [
+          {
+            "title": "Kraken sign Red Wings RFA Edvinsson to offer sheet",
+            "url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet"
+          },
+          {
+            "title": "CBA.pdf - NHL Media",
+            "url": "https://media.nhl.com/site/asset/public/ext/CBA.pdf"
+          },
+          {
+            "title": "Simon Edvinsson reportedly signs offer sheet with Seattle Kraken; here's what that means",
+            "url": "https://www.fox17online.com/sports/simon-edvinsson-reportedly-signs-offer-sheet-with-seattle-kraken-heres-what-that-means"
+          },
+          {
+            "title": "Sources: Edvinsson passed on offer sheets to avoid staying in Detroit - Sportsnet.ca",
+            "url": "https://www.sportsnet.ca/nhl/article/sources-edvinsson-passed-on-offer-sheets-to-avoid-staying-in-detroit"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "numbers",
+        "answer": "Seattle\u2019s offer sheet is a two-year deal reported at a $9.55 million AAV, but signing it did not by itself move Edvinsson: Detroit has seven days to match the terms and keep him. If Detroit declines, Seattle\u2019s reported cost is a 2027 first-, second- and third-round pick; if Detroit matches, it keeps Edvinsson but cannot trade him for one year. The coverage cited here says Detroit was projected to match, not that it had officially done so.\n- Simon Edvinsson signed an offer sheet with the Seattle Kraken on December 1, 2026; it was not yet a completed transfer because Detroit retained the right to match it. [December 1, 2026] (December 1, 2026) Source: Kraken sign Red Wings' Simon Edvinsson to offer sheet <https://www.sportsnet.ca/nhl/article/kraken-sign-red-wings-simon-edvinsson-to-offer-sheet>\n- The reported offer sheet is for two years at a $9.55 million annual average value, the annualized contract figure reported for the deal. [2 years; $9.55 million AAV] (December 1, 2026) Source: Simon Edvinsson signs offer sheet with Seattle Kraken before deadline <https://sports.yahoo.com/nhl/articles/simon-edvinsson-signs-offer-sheet-190927119.html>\n- Detroit has seven days to match Seattle\u2019s terms and keep Edvinsson on the Red Wings under that deal. [7 days] (December 1, 2026) Source: Kraken sign Red Wings' Simon Edvinsson to offer sheet <https://www.sportsnet.ca/nhl/article/kraken-sign-red-wings-simon-edvinsson-to-offer-sheet>\n- If Detroit does not match, the reported compensation is Seattle\u2019s 2027 first-, second- and third-round draft picks\u2014three picks across three rounds. [3 picks: 2027 first-, second- and third-round picks] (December 1, 2026) Source: Simon Edvinsson signs offer sheet with Seattle Kraken before deadline <https://sports.yahoo.com/nhl/articles/simon-edvinsson-signs-offer-sheet-190927119.html>\n- If Detroit matches, Sportsnet reports it cannot trade Edvinsson for one year, so matching would keep him in Detroit on Seattle\u2019s offer rather than simply undoing the deal. [1 year] (December 1, 2026) Source: Kraken sign Red Wings' Simon Edvinsson to offer sheet <https://www.sportsnet.ca/nhl/article/kraken-sign-red-wings-simon-edvinsson-to-offer-sheet>\n- At age 23, Edvinsson would become Detroit\u2019s highest-paid defenseman by AAV, ahead of Moritz Seider\u2019s reported $8.55 million AAV; the difference between the reported figures is $1.00 million per year. [Edvinsson: 23 years old and $9.55 million AAV; Seider: $8.55 million AAV; $1.00 million difference (calculated)] (December 1, 2026) Source: Simon Edvinsson signs offer sheet with Seattle Kraken before deadline <https://sports.yahoo.com/nhl/articles/simon-edvinsson-signs-offer-sheet-190927119.html>\n- Detroit Hockey Now reported that Seattle had more than $22 million in available cap space when the offer sheet was reported, a figure relevant to the Kraken\u2019s ability to make the offer. [More than $22 million in available cap space] (December 1, 2026) Source: Simon Edvinsson Signs offer Sheet with Seattle Kraken; Will Red Wings Match? <https://detroithockeynow.com/simon-edvinsson-signs-offer-sheet-seattle-kraken-will-red-wings-match>\n- The Detroit Free Press report said the Red Wings projected they would match, but that is a projection, not confirmation that Detroit had made its decision. (December 1, 2026) Source: Simon Edvinsson signs offer sheet with Seattle Kraken before deadline <https://sports.yahoo.com/nhl/articles/simon-edvinsson-signs-offer-sheet-190927119.html>\nNot found: I did not find a published Detroit announcement confirming whether it had matched the offer sheet; the Free Press report available through Yahoo described a projection that the team would match.; The reports opened give the AAV and term but not a year-by-year salary schedule or a separate, verified total-cash figure. I have therefore not treated AAV as a published total payout.; The sources opened did not specify the precise clock time of Detroit\u2019s matching deadline.",
+        "findings": [
+          {
+            "claim": "Simon Edvinsson signed an offer sheet with the Seattle Kraken on December 1, 2026; it was not yet a completed transfer because Detroit retained the right to match it.",
+            "figure": "December 1, 2026",
+            "source_url": "https://www.sportsnet.ca/nhl/article/kraken-sign-red-wings-simon-edvinsson-to-offer-sheet",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The reported offer sheet is for two years at a $9.55 million annual average value, the annualized contract figure reported for the deal.",
+            "figure": "2 years; $9.55 million AAV",
+            "source_url": "https://sports.yahoo.com/nhl/articles/simon-edvinsson-signs-offer-sheet-190927119.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Detroit has seven days to match Seattle\u2019s terms and keep Edvinsson on the Red Wings under that deal.",
+            "figure": "7 days",
+            "source_url": "https://www.sportsnet.ca/nhl/article/kraken-sign-red-wings-simon-edvinsson-to-offer-sheet",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "If Detroit does not match, the reported compensation is Seattle\u2019s 2027 first-, second- and third-round draft picks\u2014three picks across three rounds.",
+            "figure": "3 picks: 2027 first-, second- and third-round picks",
+            "source_url": "https://sports.yahoo.com/nhl/articles/simon-edvinsson-signs-offer-sheet-190927119.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "If Detroit matches, Sportsnet reports it cannot trade Edvinsson for one year, so matching would keep him in Detroit on Seattle\u2019s offer rather than simply undoing the deal.",
+            "figure": "1 year",
+            "source_url": "https://www.sportsnet.ca/nhl/article/kraken-sign-red-wings-simon-edvinsson-to-offer-sheet",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "At age 23, Edvinsson would become Detroit\u2019s highest-paid defenseman by AAV, ahead of Moritz Seider\u2019s reported $8.55 million AAV; the difference between the reported figures is $1.00 million per year.",
+            "figure": "Edvinsson: 23 years old and $9.55 million AAV; Seider: $8.55 million AAV; $1.00 million difference (calculated)",
+            "source_url": "https://sports.yahoo.com/nhl/articles/simon-edvinsson-signs-offer-sheet-190927119.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Detroit Hockey Now reported that Seattle had more than $22 million in available cap space when the offer sheet was reported, a figure relevant to the Kraken\u2019s ability to make the offer.",
+            "figure": "More than $22 million in available cap space",
+            "source_url": "https://detroithockeynow.com/simon-edvinsson-signs-offer-sheet-seattle-kraken-will-red-wings-match",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The Detroit Free Press report said the Red Wings projected they would match, but that is a projection, not confirmation that Detroit had made its decision.",
+            "figure": "",
+            "source_url": "https://sports.yahoo.com/nhl/articles/simon-edvinsson-signs-offer-sheet-190927119.html",
+            "date": "December 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I did not find a published Detroit announcement confirming whether it had matched the offer sheet; the Free Press report available through Yahoo described a projection that the team would match.",
+          "The reports opened give the AAV and term but not a year-by-year salary schedule or a separate, verified total-cash figure. I have therefore not treated AAV as a published total payout.",
+          "The sources opened did not specify the precise clock time of Detroit\u2019s matching deadline."
+        ],
+        "sources": [
+          {
+            "title": "Kraken sign Red Wings' Simon Edvinsson to offer sheet",
+            "url": "https://www.sportsnet.ca/nhl/article/kraken-sign-red-wings-simon-edvinsson-to-offer-sheet"
+          },
+          {
+            "title": "Simon Edvinsson signs offer sheet with Seattle Kraken before deadline",
+            "url": "https://sports.yahoo.com/nhl/articles/simon-edvinsson-signs-offer-sheet-190927119.html"
+          },
+          {
+            "title": "Simon Edvinsson Signs offer Sheet with Seattle Kraken; Will Red Wings Match?",
+            "url": "https://detroithockeynow.com/simon-edvinsson-signs-offer-sheet-seattle-kraken-will-red-wings-match"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "people",
+        "answer": "The reported Seattle signing is an offer, not a settled transfer: Detroit has a seven-day choice to match the two-year, $19 million deal and keep Edvinsson, or let him go and receive draft picks. The immediate human stakes are Edvinsson\u2019s NHL season and Detroit\u2019s decision about a young defenseman its coach says it wants. The coverage reviewed does not document a direct money, time, health or safety consequence for ordinary viewers.\n- On December 1, 2026, Simon Edvinsson signed a two-year offer sheet with the Seattle Kraken, but the signing did not by itself complete a move from Detroit. [Two years] (December 1, 2026) Source: Sources: Kraken sign Edvinsson, Red Wings can match <https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match>\n- ESPN reported that Detroit has seven days to decide whether to match Seattle\u2019s offer and retain Edvinsson; if Detroit matches, he can play for the Red Wings on the offer-sheet deal. [Seven days] (December 1, 2026) Source: Sources: Kraken sign Edvinsson, Red Wings can match <https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match>\n- Yahoo Sports reported the offer sheet is worth $19 million over two years, an average annual value of $9.5 million. [$19 million total over two years; $9.5 million average annual value] (December 1, 2026) Source: Simon Edvinsson reportedly signs 2-year, $19M offer sheet with Kraken <https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html>\n- Edvinsson is personally affected: he had not played a game that season and faced the risk of being ineligible for the rest of it if he did not sign by the deadline; ESPN says the offer sheet makes him eligible to play this season. [2026\u201327 season] (December 1, 2026) Source: Sources: Kraken sign Edvinsson, Red Wings can match <https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match>\n- Detroit head coach Todd McLellan said the club would like Edvinsson on the ice, describing him as a player it could build around. Source: Kraken sign Simon Edvinsson to two-year offer sheet, leaving Red Wings a ... <https://www.audacy.com/971theticket/sports/detroit-red-wings/simon-edvinsson-offer-sheet>\n- Yahoo Sports reported that if Detroit does not match, Seattle owes Detroit first-, second- and third-round draft picks as compensation. [One first-round, one second-round and one third-round pick] (December 1, 2026) Source: Simon Edvinsson reportedly signs 2-year, $19M offer sheet with Kraken <https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html>\n- Edvinsson was Detroit\u2019s sixth overall pick in 2021 and, over four seasons with the Red Wings, recorded 19 goals and 60 points; Yahoo describes him as having formed a defense pairing with Moritz Seider. [Sixth overall pick; 19 goals and 60 points in four seasons] (December 1, 2026) Source: Simon Edvinsson reportedly signs 2-year, $19M offer sheet with Kraken <https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html>\nNot found: I could not confirm an exact calendar deadline or time for Detroit\u2019s match decision from the pages opened; ESPN reports a seven-day window.; I looked for published, documented effects on ordinary viewers\u2019 money, time, health or safety in the offer-sheet coverage opened, but found none. The reporting describes consequences for Edvinsson, Detroit and Seattle, not a specific cost or other direct impact on fans.",
+        "findings": [
+          {
+            "claim": "On December 1, 2026, Simon Edvinsson signed a two-year offer sheet with the Seattle Kraken, but the signing did not by itself complete a move from Detroit.",
+            "figure": "Two years",
+            "source_url": "https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "ESPN reported that Detroit has seven days to decide whether to match Seattle\u2019s offer and retain Edvinsson; if Detroit matches, he can play for the Red Wings on the offer-sheet deal.",
+            "figure": "Seven days",
+            "source_url": "https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Yahoo Sports reported the offer sheet is worth $19 million over two years, an average annual value of $9.5 million.",
+            "figure": "$19 million total over two years; $9.5 million average annual value",
+            "source_url": "https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Edvinsson is personally affected: he had not played a game that season and faced the risk of being ineligible for the rest of it if he did not sign by the deadline; ESPN says the offer sheet makes him eligible to play this season.",
+            "figure": "2026\u201327 season",
+            "source_url": "https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Detroit head coach Todd McLellan said the club would like Edvinsson on the ice, describing him as a player it could build around.",
+            "figure": "",
+            "source_url": "https://www.audacy.com/971theticket/sports/detroit-red-wings/simon-edvinsson-offer-sheet",
+            "date": ""
+          },
+          {
+            "claim": "Yahoo Sports reported that if Detroit does not match, Seattle owes Detroit first-, second- and third-round draft picks as compensation.",
+            "figure": "One first-round, one second-round and one third-round pick",
+            "source_url": "https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Edvinsson was Detroit\u2019s sixth overall pick in 2021 and, over four seasons with the Red Wings, recorded 19 goals and 60 points; Yahoo describes him as having formed a defense pairing with Moritz Seider.",
+            "figure": "Sixth overall pick; 19 goals and 60 points in four seasons",
+            "source_url": "https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html",
+            "date": "December 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I could not confirm an exact calendar deadline or time for Detroit\u2019s match decision from the pages opened; ESPN reports a seven-day window.",
+          "I looked for published, documented effects on ordinary viewers\u2019 money, time, health or safety in the offer-sheet coverage opened, but found none. The reporting describes consequences for Edvinsson, Detroit and Seattle, not a specific cost or other direct impact on fans."
+        ],
+        "sources": [
+          {
+            "title": "Sources: Kraken sign Edvinsson, Red Wings can match",
+            "url": "https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match"
+          },
+          {
+            "title": "Simon Edvinsson reportedly signs 2-year, $19M offer sheet with Kraken",
+            "url": "https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html"
+          },
+          {
+            "title": "Kraken sign Simon Edvinsson to two-year offer sheet, leaving Red Wings a ...",
+            "url": "https://www.audacy.com/971theticket/sports/detroit-red-wings/simon-edvinsson-offer-sheet"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "counter",
+        "answer": "Seattle\u2019s two-year, $19 million offer sheet put a concrete deal on the table, not a completed transfer: Detroit could match it and retain Edvinsson, while declining would send Seattle draft-pick compensation to the Red Wings. The non-obvious wrinkle is that a match would also bar Detroit from trading him for a calendar year, despite reports that Edvinsson wanted out. Detroit\u2019s reported cap room means matching was financially possible, but the sources reviewed do not establish what the club decided or what Edvinsson would do if matched.\n- Seattle signed Detroit restricted free agent Simon Edvinsson to a two-year offer sheet, but that did not by itself complete a move to the Kraken. [Two years; $19 million total] (December 01, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- The offer sheet has an average annual value of $9.5 million, and Detroit has seven days to decide whether to match it. [$9.5 million average annual value; seven days] (December 01, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- If Detroit matches, Edvinsson stays with the Red Wings under the offer-sheet terms and cannot be traded for a calendar year. [One calendar year] (December 01, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- If Detroit declines to match, Seattle would owe Detroit first-, second- and third-round draft picks as compensation. [One first-round, one second-round and one third-round pick] (December 01, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- The reported cap figures suggest Detroit has room to match, so the offer sheet does not automatically force Edvinsson to Seattle. [Detroit: $20.8 million in projected space; Seattle: $14.8 million open this season] (December 01, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- Before the offer sheet, reporting said Edvinsson had requested a trade and was avoiding offer-sheet talks because Detroit could match and keep him. (November 30, 2026) Source: What's at stake as Simon Edvinsson contract deadline looms - Sportsnet.ca <https://www.sportsnet.ca/nhl/article/whats-at-stake-as-simon-edvinsson-contract-deadline-looms>\n- Sportsnet attributed Edvinsson\u2019s reported reluctance to play for Detroit to an unnamed source, who said he wanted to be signed and playing but no longer wanted to play for the Red Wings. (November 30, 2026) Source: What's at stake as Simon Edvinsson contract deadline looms - Sportsnet.ca <https://www.sportsnet.ca/nhl/article/whats-at-stake-as-simon-edvinsson-contract-deadline-looms>\n- Detroit had also explored a trade with Seattle, and a report citing Elliotte Friedman said Detroit asked about young forward Berkly Catton but Seattle was reluctant to start talks there. [Catton was drafted eighth overall in 2024 and had eight goals and 11 assists that season, according to the report] (November 27, 2026) Source: Shawn Horcoff's Request for Simon Edvinsson in Seattle Trade Talks Revealed <https://www.si.com/nhl/red-wings/onsi/news/shawn-horcoff-s-request-for-simon-edvinsson-in-seattle-trade-talks-revealed>\n- Offer sheets had already been matched in two other reported 2026 cases, illustrating that a signed offer sheet need not end with the player joining the team that made it. [Barrett Hayton: one year, $4.775 million; Leo Carlsson: five years, $90 million] (December 01, 2026) Source: Kraken sign Red Wings RFA Edvinsson to offer sheet <https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet>\n- Edvinsson was 23 and had played 175 NHL games when the decision deadline approached. [23 years old; 175 NHL games] (November 30, 2026) Source: What's at stake as Simon Edvinsson contract deadline looms - Sportsnet.ca <https://www.sportsnet.ca/nhl/article/whats-at-stake-as-simon-edvinsson-contract-deadline-looms>\nNot found: I could not find a published Detroit decision on whether it would match, or a confirmed final destination, in the sources opened; the TSN report says Detroit had seven days to decide.; I could not find a direct public statement from Edvinsson after signing explaining whether he would accept playing for Detroit if the team matched. The pre-signing account of his wishes comes from an unnamed source cited by Sportsnet.; I could not find a confirmed exact calendar date for Detroit\u2019s decision in the opened reports; they give a seven-day period.",
+        "findings": [
+          {
+            "claim": "Seattle signed Detroit restricted free agent Simon Edvinsson to a two-year offer sheet, but that did not by itself complete a move to the Kraken.",
+            "figure": "Two years; $19 million total",
+            "source_url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+            "date": "December 01, 2026"
+          },
+          {
+            "claim": "The offer sheet has an average annual value of $9.5 million, and Detroit has seven days to decide whether to match it.",
+            "figure": "$9.5 million average annual value; seven days",
+            "source_url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+            "date": "December 01, 2026"
+          },
+          {
+            "claim": "If Detroit matches, Edvinsson stays with the Red Wings under the offer-sheet terms and cannot be traded for a calendar year.",
+            "figure": "One calendar year",
+            "source_url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+            "date": "December 01, 2026"
+          },
+          {
+            "claim": "If Detroit declines to match, Seattle would owe Detroit first-, second- and third-round draft picks as compensation.",
+            "figure": "One first-round, one second-round and one third-round pick",
+            "source_url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+            "date": "December 01, 2026"
+          },
+          {
+            "claim": "The reported cap figures suggest Detroit has room to match, so the offer sheet does not automatically force Edvinsson to Seattle.",
+            "figure": "Detroit: $20.8 million in projected space; Seattle: $14.8 million open this season",
+            "source_url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+            "date": "December 01, 2026"
+          },
+          {
+            "claim": "Before the offer sheet, reporting said Edvinsson had requested a trade and was avoiding offer-sheet talks because Detroit could match and keep him.",
+            "figure": "",
+            "source_url": "https://www.sportsnet.ca/nhl/article/whats-at-stake-as-simon-edvinsson-contract-deadline-looms",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "Sportsnet attributed Edvinsson\u2019s reported reluctance to play for Detroit to an unnamed source, who said he wanted to be signed and playing but no longer wanted to play for the Red Wings.",
+            "figure": "",
+            "source_url": "https://www.sportsnet.ca/nhl/article/whats-at-stake-as-simon-edvinsson-contract-deadline-looms",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "Detroit had also explored a trade with Seattle, and a report citing Elliotte Friedman said Detroit asked about young forward Berkly Catton but Seattle was reluctant to start talks there.",
+            "figure": "Catton was drafted eighth overall in 2024 and had eight goals and 11 assists that season, according to the report",
+            "source_url": "https://www.si.com/nhl/red-wings/onsi/news/shawn-horcoff-s-request-for-simon-edvinsson-in-seattle-trade-talks-revealed",
+            "date": "November 27, 2026"
+          },
+          {
+            "claim": "Offer sheets had already been matched in two other reported 2026 cases, illustrating that a signed offer sheet need not end with the player joining the team that made it.",
+            "figure": "Barrett Hayton: one year, $4.775 million; Leo Carlsson: five years, $90 million",
+            "source_url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+            "date": "December 01, 2026"
+          },
+          {
+            "claim": "Edvinsson was 23 and had played 175 NHL games when the decision deadline approached.",
+            "figure": "23 years old; 175 NHL games",
+            "source_url": "https://www.sportsnet.ca/nhl/article/whats-at-stake-as-simon-edvinsson-contract-deadline-looms",
+            "date": "November 30, 2026"
+          }
+        ],
+        "unknown": [
+          "I could not find a published Detroit decision on whether it would match, or a confirmed final destination, in the sources opened; the TSN report says Detroit had seven days to decide.",
+          "I could not find a direct public statement from Edvinsson after signing explaining whether he would accept playing for Detroit if the team matched. The pre-signing account of his wishes comes from an unnamed source cited by Sportsnet.",
+          "I could not find a confirmed exact calendar date for Detroit\u2019s decision in the opened reports; they give a seven-day period."
+        ],
+        "sources": [
+          {
+            "title": "Kraken sign Red Wings RFA Edvinsson to offer sheet",
+            "url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet"
+          },
+          {
+            "title": "What's at stake as Simon Edvinsson contract deadline looms - Sportsnet.ca",
+            "url": "https://www.sportsnet.ca/nhl/article/whats-at-stake-as-simon-edvinsson-contract-deadline-looms"
+          },
+          {
+            "title": "Shawn Horcoff's Request for Simon Edvinsson in Seattle Trade Talks Revealed",
+            "url": "https://www.si.com/nhl/red-wings/onsi/news/shawn-horcoff-s-request-for-simon-edvinsson-in-seattle-trade-talks-revealed"
+          }
+        ],
+        "dropped_uncited": 0
+      }
+    ],
+    "sources": [
+      {
+        "title": "Report: Seattle extends offer sheet to Wings defenseman Edvinsson",
+        "url": "https://www.centredaily.com/sports/article318342435.html"
+      },
+      {
+        "title": "Kraken Sign Simon Edvinsson To Offer Sheet",
+        "url": "https://www.prohockeyrumors.com/2026/12/kraken-sign-simon-edvinsson-to-offer-sheet.html"
+      },
+      {
+        "title": "Simon Edvinsson reportedly signs 2-year, $19M offer sheet with Kraken",
+        "url": "https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html"
+      },
+      {
+        "title": "Edvinsson contract saga \u2018over already\u2019 for Red Wings despite no deal - NHL.com",
+        "url": "https://www.nhl.com/news/simon-edvinsson-contract-saga-over-already-for-detroit-despite-no-deal"
+      },
+      {
+        "title": "Kraken sign Red Wings RFA Edvinsson to offer sheet",
+        "url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet"
+      },
+      {
+        "title": "CBA.pdf - NHL Media",
+        "url": "https://media.nhl.com/site/asset/public/ext/CBA.pdf"
+      },
+      {
+        "title": "Simon Edvinsson reportedly signs offer sheet with Seattle Kraken; here's what that means",
+        "url": "https://www.fox17online.com/sports/simon-edvinsson-reportedly-signs-offer-sheet-with-seattle-kraken-heres-what-that-means"
+      },
+      {
+        "title": "Sources: Edvinsson passed on offer sheets to avoid staying in Detroit - Sportsnet.ca",
+        "url": "https://www.sportsnet.ca/nhl/article/sources-edvinsson-passed-on-offer-sheets-to-avoid-staying-in-detroit"
+      },
+      {
+        "title": "Kraken sign Red Wings' Simon Edvinsson to offer sheet",
+        "url": "https://www.sportsnet.ca/nhl/article/kraken-sign-red-wings-simon-edvinsson-to-offer-sheet"
+      },
+      {
+        "title": "Simon Edvinsson signs offer sheet with Seattle Kraken before deadline",
+        "url": "https://sports.yahoo.com/nhl/articles/simon-edvinsson-signs-offer-sheet-190927119.html"
+      },
+      {
+        "title": "Simon Edvinsson Signs offer Sheet with Seattle Kraken; Will Red Wings Match?",
+        "url": "https://detroithockeynow.com/simon-edvinsson-signs-offer-sheet-seattle-kraken-will-red-wings-match"
+      },
+      {
+        "title": "Sources: Kraken sign Edvinsson, Red Wings can match",
+        "url": "https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match"
+      },
+      {
+        "title": "Kraken sign Simon Edvinsson to two-year offer sheet, leaving Red Wings a ...",
+        "url": "https://www.audacy.com/971theticket/sports/detroit-red-wings/simon-edvinsson-offer-sheet"
+      },
+      {
+        "title": "What's at stake as Simon Edvinsson contract deadline looms - Sportsnet.ca",
+        "url": "https://www.sportsnet.ca/nhl/article/whats-at-stake-as-simon-edvinsson-contract-deadline-looms"
+      },
+      {
+        "title": "Shawn Horcoff's Request for Simon Edvinsson in Seattle Trade Talks Revealed",
+        "url": "https://www.si.com/nhl/red-wings/onsi/news/shawn-horcoff-s-request-for-simon-edvinsson-in-seattle-trade-talks-revealed"
+      }
+    ],
+    "searches": [
+      "Simon Edvinsson Seattle offer sheet details AAV compensation 2026 Detroit Free Press",
+      "NHL collective bargaining offer sheet player remains with original team if matched offer sheet exact rule",
+      "Simon Edvinsson Seattle Kraken offer sheet December 2026 terms matching deadline official",
+      "NHL offer sheet matching period seven days compensation draft pick thresholds 2026 official",
+      "Detroit Red Wings Simon Edvinsson offer sheet Seattle two year offer sheet terms deadline official",
+      "site:nhl.com Simon Edvinsson offer sheet Seattle Kraken December 2026",
+      "Simon Edvinsson Seattle Kraken offer sheet December 2 2026 Detroit match counter analysis",
+      "Simon Edvinsson offer sheet reaction expert analysis cap hit compensation 2026",
+      "Simon Edvinsson offer sheet Seattle Kraken official two year terms matching deadline",
+      "Simon Edvinsson Seattle Kraken offer sheet December 2026 amount two-year offer sheet deadline Red Wings match",
+      "NHL official offer sheet Simon Edvinsson Seattle December 2 2026",
+      "Simon Edvinsson Seattle offer sheet quote Steve Yzerman match December 2026",
+      "site:nhl.com Kraken Simon Edvinsson offer sheet December 2026 two-year terms deadline match",
+      "Simon Edvinsson Seattle Kraken offer sheet December 2026 exact terms Red Wings deadline",
+      "NHL offer sheet rules player salary cap ordinary fans ticket impact Simon Edvinsson quote expert",
+      "Simon Edvinsson Seattle offer sheet Detroit Free Press December 2026 deadline quote",
+      "NHL official offer sheet matching rights compensation restricted free agent rules seven days CBA",
+      "Simon Edvinsson Seattle Kraken offer sheet 2 year terms match Detroit 2025",
+      "\"Kraken sign Simon Edvinsson to offer sheet\" ESPN date",
+      "NHL offer sheets history 2025 offer sheet Simon Edvinsson Seattle"
+    ],
+    "pages_read": [
+      "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+      "https://www.sportsnet.ca/nhl/article/whats-at-stake-as-simon-edvinsson-contract-deadline-looms",
+      "https://www.si.com/nhl/red-wings/onsi/news/shawn-horcoff-s-request-for-simon-edvinsson-in-seattle-trade-talks-revealed",
+      "https://soundofhockey.com/2025/03/20/explaining-how-offer-sheets-work-in-the-nhl",
+      "https://www.pensionplanpuppets.com/mondays-ftb-tick-tock-on-edvinsson",
+      "https://www.sportsnet.ca/nhl/article/kraken-sign-red-wings-simon-edvinsson-to-offer-sheet",
+      "https://detroithockeynow.com/simon-edvinsson-signs-offer-sheet-seattle-kraken-will-red-wings-match",
+      "https://sports.yahoo.com/nhl/articles/simon-edvinsson-signs-offer-sheet-190927119.html",
+      "https://www.instagram.com/p/DgasIkENoz1",
+      "https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match",
+      "https://www.audacy.com/971theticket/sports/detroit-red-wings/simon-edvinsson-offer-sheet",
+      "https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html",
+      "https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html",
+      "https://www.prohockeyrumors.com/2026/12/kraken-sign-simon-edvinsson-to-offer-sheet.html",
+      "https://www.nhl.com/news/simon-edvinsson-contract-saga-over-already-for-detroit-despite-no-deal",
+      "https://www.centredaily.com/sports/article318342435.html",
+      "https://media.nhl.com/site/asset/public/ext/CBA.pdf",
+      "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+      "https://www.mlive.com/redwings/2026/11/edvinsson-spurning-offer-sheets-to-prevent-red-wings-from-matching.html",
+      "https://www.sportsnet.ca/nhl/article/sources-edvinsson-passed-on-offer-sheets-to-avoid-staying-in-detroit",
+      "https://www.fox17online.com/sports/simon-edvinsson-reportedly-signs-offer-sheet-with-seattle-kraken-heres-what-that-means",
+      "https://www.bleachernation.com/blackhawks/2026/12/01/seattle-kraken-sign-defenseman-simon-edvinsson-to-an-offer-sheet-report"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "Detroit restricted free-agent defenseman Simon Edvinsson reportedly signed an offer sheet with the Seattle Kraken on December 1, 2026.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "TSN",
+          "url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F1"
+        },
+        {
+          "claim": "The signing did not by itself make Edvinsson a Kraken player.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "The NHL collective bargaining agreement gives a restricted free agent\u2019s previous club seven days from receipt of an offer sheet to exercise its right to match.",
+          "figure": "7 days",
+          "comparison": "One week",
+          "kind": "context",
+          "source": "NHL Media",
+          "url": "https://media.nhl.com/site/asset/public/ext/CBA.pdf",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F3"
+        },
+        {
+          "claim": "Detroit reportedly has seven days to decide whether to match Seattle\u2019s offer.",
+          "figure": "7 days",
+          "comparison": "One week",
+          "kind": "timeline",
+          "source": "Sportsnet",
+          "url": "https://www.sportsnet.ca/nhl/article/kraken-sign-red-wings-simon-edvinsson-to-offer-sheet",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F4"
+        },
+        {
+          "claim": "Seattle\u2019s offer sheet reportedly covers two years.",
+          "figure": "2 years",
+          "comparison": "",
+          "kind": "number",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F5"
+        },
+        {
+          "claim": "If the Red Wings match, Edvinsson stays with Detroit on the same terms he signed with Seattle.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F6"
+        },
+        {
+          "claim": "If Detroit does not match, Edvinsson joins Seattle.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "TSN",
+          "url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F7"
+        },
+        {
+          "claim": "If Detroit matches, it cannot trade Edvinsson for one calendar year, according to TSN.",
+          "figure": "1 calendar year",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "TSN",
+          "url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F8"
+        },
+        {
+          "claim": "Edvinsson left Detroit\u2019s September training camp without a new contract.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html",
+          "date": "September 2026",
+          "confidence": "reported",
+          "id": "F9"
+        },
+        {
+          "claim": "Edvinsson had to sign a contract by 5 p.m. ET on December 1 to remain eligible to play in the 2026\u201327 NHL season.",
+          "figure": "5 p.m. ET",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "NHL.com",
+          "url": "https://www.nhl.com/news/simon-edvinsson-contract-saga-over-already-for-detroit-despite-no-deal",
+          "date": "December 1, 2026",
+          "confidence": "confirmed",
+          "id": "F10"
+        },
+        {
+          "claim": "Edvinsson had not played an NHL game in the 2026\u201327 season before signing the offer sheet.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F11"
+        },
+        {
+          "claim": "Signing the offer sheet preserved Edvinsson\u2019s eligibility to play in the 2026\u201327 NHL season.",
+          "figure": "2026\u201327 season",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nhl/story/_/id/50656194/kraken-sign-edvinsson-red-wings-match",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F12"
+        },
+        {
+          "claim": "Detroit drafted Edvinsson sixth overall in the 2021 NHL Draft.",
+          "figure": "6th overall",
+          "comparison": "",
+          "kind": "context",
+          "source": "Fox 17",
+          "url": "https://www.fox17online.com/sports/simon-edvinsson-reportedly-signs-offer-sheet-with-seattle-kraken-heres-what-that-means",
+          "date": "2021",
+          "confidence": "reported",
+          "id": "F13"
+        },
+        {
+          "claim": "Edvinsson was 23 when he signed the offer sheet.",
+          "figure": "23 years old",
+          "comparison": "",
+          "kind": "human",
+          "source": "Fox 17",
+          "url": "https://www.fox17online.com/sports/simon-edvinsson-reportedly-signs-offer-sheet-with-seattle-kraken-heres-what-that-means",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F14"
+        },
+        {
+          "claim": "Edvinsson had played 175 NHL games for Detroit before signing the offer sheet.",
+          "figure": "175 NHL games",
+          "comparison": "",
+          "kind": "number",
+          "source": "Fox 17",
+          "url": "https://www.fox17online.com/sports/simon-edvinsson-reportedly-signs-offer-sheet-with-seattle-kraken-heres-what-that-means",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F15"
+        },
+        {
+          "claim": "Edvinsson had scored 19 NHL goals for Detroit.",
+          "figure": "19 goals",
+          "comparison": "",
+          "kind": "number",
+          "source": "Fox 17",
+          "url": "https://www.fox17online.com/sports/simon-edvinsson-reportedly-signs-offer-sheet-with-seattle-kraken-heres-what-that-means",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F16"
+        },
+        {
+          "claim": "Edvinsson had recorded 41 NHL assists for Detroit.",
+          "figure": "41 assists",
+          "comparison": "",
+          "kind": "number",
+          "source": "Fox 17",
+          "url": "https://www.fox17online.com/sports/simon-edvinsson-reportedly-signs-offer-sheet-with-seattle-kraken-heres-what-that-means",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F17"
+        },
+        {
+          "claim": "Edvinsson had recorded 60 points over four seasons with Detroit.",
+          "figure": "60 points in four seasons",
+          "comparison": "",
+          "kind": "number",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nhl/breaking-news/article/simon-edvinsson-reportedly-signs-2-year-19m-offer-sheet-with-kraken-red-wings-have-7-days-to-match-193850143.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F18"
+        },
+        {
+          "claim": "Sportsnet counted 10 matches among 14 signed NHL offer sheets in the salary-cap era.",
+          "figure": "10 of 14",
+          "comparison": "More than half",
+          "kind": "number",
+          "source": "Sportsnet",
+          "url": "https://www.sportsnet.ca/nhl/article/sources-edvinsson-passed-on-offer-sheets-to-avoid-staying-in-detroit",
+          "date": "",
+          "confidence": "reported",
+          "id": "F19"
+        },
+        {
+          "claim": "TSN reported that Edvinsson\u2019s was the third NHL offer sheet of 2026.",
+          "figure": "3rd offer sheet of 2026",
+          "comparison": "",
+          "kind": "number",
+          "source": "TSN",
+          "url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F20"
+        },
+        {
+          "claim": "Utah matched Barrett Hayton\u2019s one-year offer sheet earlier in 2026.",
+          "figure": "1 year",
+          "comparison": "",
+          "kind": "context",
+          "source": "TSN",
+          "url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F21"
+        },
+        {
+          "claim": "Anaheim matched Leo Carlsson\u2019s five-year offer sheet earlier in 2026.",
+          "figure": "5 years",
+          "comparison": "",
+          "kind": "context",
+          "source": "TSN",
+          "url": "https://www.tsn.ca/nhl/article/kraken-sign-red-wings-rfa-edvinsson-to-offer-sheet",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F22"
+        },
+        {
+          "claim": "Detroit coach Todd McLellan described Edvinsson as a player the Red Wings could build around.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "97.1 The Ticket",
+          "url": "https://www.audacy.com/971theticket/sports/detroit-red-wings/simon-edvinsson-offer-sheet",
+          "date": "",
+          "confidence": "reported",
+          "id": "F23"
+        }
+      ],
+      "answers": [
+        {
+          "id": "what",
+          "answer": "Simon Edvinsson reportedly signed Seattle\u2019s offer sheet, but that did not make him a Kraken player.",
+          "fact_ids": [
+            "F1",
+            "F2"
+          ]
+        },
+        {
+          "id": "who",
+          "answer": "The Seattle Kraken made the offer to Simon Edvinsson, a restricted free-agent defenseman whose previous team, the Detroit Red Wings, can match it.",
+          "fact_ids": [
+            "F1",
+            "F4",
+            "F6"
+          ]
+        },
+        {
+          "id": "stakes",
+          "answer": "Signing kept Edvinsson eligible to play this NHL season, but Detroit\u2019s choice determines which team he can play for.",
+          "fact_ids": [
+            "F12",
+            "F6",
+            "F7"
+          ]
+        },
+        {
+          "id": "why",
+          "answer": "The turning point was Edvinsson signing before his eligibility deadline, while NHL rules still gave Detroit the right to match Seattle\u2019s offer.",
+          "fact_ids": [
+            "F1",
+            "F10",
+            "F12",
+            "F3",
+            "F4"
+          ]
+        },
+        {
+          "id": "scale",
+          "answer": "Seattle\u2019s reported offer runs for two years, Detroit has a reported seven days to match, and a match would prevent Detroit from trading Edvinsson for one calendar year.",
+          "fact_ids": [
+            "F5",
+            "F4",
+            "F8"
+          ]
+        },
+        {
+          "id": "next",
+          "answer": "Detroit can match and keep Edvinsson on Seattle\u2019s terms or let him join the Kraken.",
+          "fact_ids": [
+            "F4",
+            "F6",
+            "F7"
+          ]
+        },
+        {
+          "id": "where",
+          "answer": "The signing was reported on December 1, 2026, and the teams involved were Seattle and Detroit.",
+          "fact_ids": [
+            "F1"
+          ]
+        }
+      ],
+      "connections": [
+        "F1 + F3 + F4 -> F2: Because NHL rules let Detroit match the offer sheet, Edvinsson\u2019s signature did not settle which team he would join.",
+        "F4 -> F6 or F7: Detroit\u2019s decision determines where Edvinsson plays; matching keeps him on the terms Seattle offered.",
+        "F6 -> F8: Matching would keep Edvinsson in Detroit and prevent the Red Wings from trading him for one calendar year.",
+        "F9 + F10 + F1 -> F12: Edvinsson had left camp unsigned, and signing Seattle\u2019s offer sheet before the eligibility cutoff meant he could still play this season.",
+        "F10 vs. F3\u2013F4: The 5 p.m. ET cutoff was for Edvinsson to sign a contract; Detroit\u2019s separate seven-day window runs from receipt of the offer sheet.",
+        "F21 + F22 -> F19: The Utah and Anaheim matches are recent examples of the same rule allowing the previous club to keep a player who signed elsewhere."
+      ],
+      "surprise": "Edvinsson signed Seattle\u2019s offer sheet, but Detroit can still keep him on the very same deal.",
+      "human_stake": "Edvinsson had not played an NHL game this season; signing kept him eligible to play, but did not settle where. No direct effect on ordinary viewers\u2019 money, time, health or safety was documented.",
+      "viewer_relevance": "Watch for Detroit\u2019s decision, not another signing headline: Seattle has a signed offer sheet, not a completed move.",
+      "open_questions": [
+        "Has Detroit decided whether to match?",
+        "What exact date and time does Detroit\u2019s matching window close?",
+        "Where did Edvinsson physically sign the offer sheet?",
+        "What are the official filed financial terms? The cited reports differ on annual average value.",
+        "What would Edvinsson do if Detroit matched? The reviewed coverage contains no direct post-signing statement from him on that question."
+      ],
+      "visual_world": [
+        "A blank contract page and pen on a desk, illustrative rather than footage of the signing",
+        "An unbranded hockey jersey on a locker-room hook",
+        "A pair of skates on a locker-room bench",
+        "A puck resting on an ice rink\u2019s blue line",
+        "An empty players\u2019 bench at an ice rink",
+        "A wall clock above a rink entrance",
+        "A paper calendar with seven days marked",
+        "A map with Seattle and Detroit marked, paired with a one-week countdown graphic that gives no exact cutoff"
+      ],
+      "follow_up": []
+    }
+  },
+  "research_rounds": 0,
+  "treatment": {
+    "logline": "Simon Edvinsson\u2019s reported two-year offer sheet with Seattle kept his NHL season alive, but Detroit has a week from receipt to decide whether he\u2019ll play for the Red Wings on that very same deal.",
+    "central_question": "How could Simon Edvinsson sign Seattle\u2019s offer sheet and still play for Detroit on the same deal?",
+    "surprise": "Detroit doesn\u2019t need to negotiate a new contract to keep Edvinsson: it can match the deal he already signed with Seattle.",
+    "viewer_stakes": "If you\u2019re following either team\u2019s roster, the signing tells you Edvinsson can still play this season\u2014not whose blue line he\u2019ll play on.",
+    "subscribe_promise": "See what the signing actually settled, why the two clocks are separate, and which decision confirms where Edvinsson will play.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "Lead with the contradiction: Simon Edvinsson signed Seattle\u2019s offer sheet, but that didn\u2019t make him a Kraken player.",
+        "fact_ids": [
+          "F1",
+          "F2"
+        ],
+        "answers": [
+          "what"
+        ],
+        "seconds": 4.0,
+        "visual": "Seattle\u2013Detroit split screen with Edvinsson\u2019s name between them; stamp Seattle\u2019s offer \u2018SIGNED\u2019 without moving his name to either side."
+      },
+      {
+        "purpose": "setup",
+        "point": "After Leo\u2019s sign-on, establish that on December 1, Detroit\u2019s restricted free-agent defenseman signed a reported two-year contract offer from the Seattle Kraken.",
+        "fact_ids": [
+          "F1",
+          "F5"
+        ],
+        "answers": [
+          "where",
+          "who",
+          "scale"
+        ],
+        "seconds": 10.0,
+        "visual": "Two-team contract graphic labeled \u2018December 1, 2026\u2019 and \u20182 years, reported,\u2019 with TSN and ESPN source labels."
+      },
+      {
+        "purpose": "stakes",
+        "point": "Edvinsson left Detroit\u2019s September camp unsigned and hadn\u2019t played a game this season, so the December 1 cutoff threatened his entire NHL season.",
+        "fact_ids": [
+          "F9",
+          "F10",
+          "F11"
+        ],
+        "answers": [],
+        "seconds": 8.0,
+        "visual": "Illustrative empty rink bench beside a timeline from \u2018September camp: unsigned\u2019 to \u2018Dec. 1, 5 p.m. ET: player signing cutoff.\u2019"
+      },
+      {
+        "purpose": "evidence",
+        "point": "Signing before that cutoff kept Edvinsson eligible to play in 2026\u201327, but it didn\u2019t decide which team he\u2019d play for.",
+        "fact_ids": [
+          "F1",
+          "F10",
+          "F12",
+          "F6",
+          "F7"
+        ],
+        "answers": [
+          "stakes",
+          "why"
+        ],
+        "seconds": 6.0,
+        "visual": "Check off \u2018Eligible to play\u2019 while the Seattle and Detroit destinations both stay open."
+      },
+      {
+        "purpose": "escalation",
+        "point": "Explain the separate clock: NHL rules let a restricted free agent\u2019s previous club match another team\u2019s offer within seven days of receiving it, which is why Detroit still has a say.",
+        "fact_ids": [
+          "F2",
+          "F3",
+          "F4"
+        ],
+        "answers": [
+          "who",
+          "why",
+          "scale"
+        ],
+        "seconds": 10.0,
+        "visual": "Switch from the player\u2019s cutoff to a seven-day Detroit countdown labeled \u2018Starts on receipt,\u2019 with no exact end date or time; cite the NHL agreement and Sportsnet on screen."
+      },
+      {
+        "purpose": "rehook",
+        "point": "Make clear that matching isn\u2019t just a technicality: Sportsnet counted 10 matches among 14 signed offer sheets in the salary-cap era.",
+        "fact_ids": [
+          "F19"
+        ],
+        "answers": [],
+        "seconds": 6.0,
+        "visual": "Light up 10 of 14 contract icons; use Utah\u2019s Barrett Hayton match and Anaheim\u2019s Leo Carlsson match as two labeled 2026 examples, sourced to TSN."
+      },
+      {
+        "purpose": "payoff",
+        "point": "If Detroit matches, Edvinsson stays on the exact terms he signed with Seattle; if Detroit doesn\u2019t, he joins the Kraken.",
+        "fact_ids": [
+          "F4",
+          "F6",
+          "F7"
+        ],
+        "answers": [
+          "next",
+          "stakes"
+        ],
+        "seconds": 8.0,
+        "visual": "Branch the same signed contract into \u2018Match \u2192 Detroit, same deal\u2019 and \u2018No match \u2192 Seattle.\u2019"
+      },
+      {
+        "purpose": "turn",
+        "point": "Matching would also lock in a roster consequence for Detroit: the Red Wings couldn\u2019t trade Edvinsson for one calendar year.",
+        "fact_ids": [
+          "F6",
+          "F8"
+        ],
+        "answers": [
+          "scale"
+        ],
+        "seconds": 6.0,
+        "visual": "Add a padlock to the Detroit branch and a \u2018No trade for 1 calendar year\u2019 card with TSN attribution."
+      },
+      {
+        "purpose": "takeaway",
+        "point": "Detroit\u2019s decision is still unknown, so watch for whether the Red Wings match rather than treating Seattle\u2019s signing headline as a completed move.",
+        "fact_ids": [
+          "F2",
+          "F4",
+          "F6",
+          "F7"
+        ],
+        "answers": [
+          "next"
+        ],
+        "seconds": 6.0,
+        "visual": "Return to the two-team countdown graphic and mark Detroit\u2019s decision \u2018Pending.\u2019"
+      },
+      {
+        "purpose": "question",
+        "point": "Ask whether fans would match Seattle\u2019s deal if it meant giving up the option to trade Edvinsson for a year.",
+        "fact_ids": [
+          "F6",
+          "F8"
+        ],
+        "answers": [],
+        "seconds": 5.0,
+        "visual": "Keep the \u20181 calendar year\u2019 lock on the Detroit branch as \u2018Match or pass?\u2019 appears."
+      }
+    ],
+    "runtime_reason": "The 69-second edit gives each clock its own beat, shows why matching is a real possibility, and leaves time for the same-deal payoff and its one-year trade restriction.",
+    "runtime_s": 69,
+    "notes": []
+  },
+  "target_duration_s": 69,
+  "script": {
+    "title": "He Signed Seattle\u2019s Offer. Detroit Can Keep Him.",
+    "description": "Simon Edvinsson\u2019s offer sheet keeps his season alive, but Detroit gets the next move. Sources: ESPN, TSN, Sportsnet and the NHL collective bargaining agreement. #NHL #RedWings #Kraken #Hockey",
+    "narration": "Simon Edvinsson signed Seattle\u2019s contract offer, but Detroit can still keep him on the same deal. I'm Leo Brooks, for Signal and Story. On December first, the Detroit defenseman signed what the hockey league calls an offer sheet: a contract offer his old team can match. Seattle\u2019s deal runs two years. Edvinsson had left Detroit\u2019s training camp without a contract and hadn\u2019t played a game this season. He needed to sign by December first to stay eligible for the NHL season, and he made it. But that deadline settled whether he could play, not where. Detroit has its own clock: under NHL rules, the Red Wings get seven days from receiving the offer to match it. And matching isn\u2019t just a technicality. Sportsnet counted ten matches among fourteen signed offer sheets in the salary-cap era. If Detroit matches, Edvinsson stays with the Red Wings on the same terms he signed with Seattle. If Detroit passes, he joins the Kraken. But there\u2019s a catch for Detroit: a match means the Red Wings can\u2019t trade him for one calendar year. The next thing to watch is whether Detroit matches. Would you match Seattle\u2019s deal if it meant you couldn\u2019t trade him for a year?",
+    "beats": [
+      {
+        "kind": "hook",
+        "section": "hook",
+        "vo": "Simon Edvinsson signed Seattle\u2019s contract offer, but Detroit can still keep him on the same deal. I'm Leo Brooks, for Signal and Story.",
+        "text": "Seattle\u2019s offer: signed. Team: undecided.",
+        "kicker": "Offer sheet twist",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "blank contract pen",
+          "ice hockey rink blue line"
+        ],
+        "emphasis": [
+          "the same deal"
+        ],
+        "fact_ids": [
+          "F1",
+          "F2",
+          "F6"
+        ]
+      },
+      {
+        "kind": "headline",
+        "section": "context",
+        "vo": "On December first, the Detroit defenseman signed what the hockey league calls an offer sheet: a contract offer his old team can match. Seattle\u2019s deal runs two years.",
+        "text": "Seattle offer: two-year deal",
+        "kicker": "Reported signing",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "ESPN",
+        "date": "Dec 1, 2026",
+        "highlight": "two-year deal",
+        "highlight_cue": "two years",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "contract page pen close up",
+          "hockey skates locker room bench"
+        ],
+        "emphasis": [
+          "his old team can match"
+        ],
+        "fact_ids": [
+          "F1",
+          "F3",
+          "F5"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "context",
+        "vo": "Edvinsson had left Detroit\u2019s training camp without a contract and hadn\u2019t played a game this season.",
+        "text": "Unsigned and waiting to play",
+        "kicker": "The stakes",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "empty hockey players bench",
+          "hockey skates on bench"
+        ],
+        "emphasis": [
+          "hadn\u2019t played a game"
+        ],
+        "fact_ids": [
+          "F9",
+          "F11"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "evidence",
+        "vo": "He needed to sign by December first to stay eligible for the NHL season, and he made it. But that deadline settled whether he could play, not where.",
+        "text": "Eligible to play. Team undecided.",
+        "kicker": "First clock",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "NHL.com / ESPN",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "wall clock ice rink",
+          "calendar page deadline"
+        ],
+        "emphasis": [
+          "whether he could play, not where"
+        ],
+        "fact_ids": [
+          "F10",
+          "F12",
+          "F6",
+          "F7"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "evidence",
+        "vo": "Detroit has its own clock: under NHL rules, the Red Wings get seven days from receiving the offer to match it.",
+        "text": "",
+        "kicker": "Second clock",
+        "value": "7 days",
+        "value_cue": "seven days",
+        "label": "Detroit\u2019s window starts on receipt",
+        "source": "NHL collective bargaining agreement / Sportsnet",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "calendar days marked",
+          "paper contract close up"
+        ],
+        "emphasis": [
+          "from receiving the offer"
+        ],
+        "fact_ids": [
+          "F3",
+          "F4"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "rehook",
+        "vo": "And matching isn\u2019t just a technicality. Sportsnet counted ten matches among fourteen signed offer sheets in the salary-cap era.",
+        "text": "",
+        "kicker": "Recent history",
+        "value": "10 of 14",
+        "value_cue": "ten matches among fourteen signed offer sheets",
+        "label": "NHL offer sheets matched in the salary-cap era",
+        "source": "Sportsnet",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "contract pages stacked desk",
+          "hockey puck ice close up"
+        ],
+        "emphasis": [
+          "ten matches"
+        ],
+        "fact_ids": [
+          "F19"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "payoff",
+        "vo": "If Detroit matches, Edvinsson stays with the Red Wings on the same terms he signed with Seattle. If Detroit passes, he joins the Kraken.",
+        "text": "Match: Detroit. Pass: Seattle.",
+        "kicker": "The decision",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "ESPN / TSN",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "contract pen desk close up",
+          "hockey jersey locker room hook"
+        ],
+        "emphasis": [
+          "the same terms"
+        ],
+        "fact_ids": [
+          "F6",
+          "F7"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "turn",
+        "vo": "But there\u2019s a catch for Detroit: a match means the Red Wings can\u2019t trade him for one calendar year.",
+        "text": "",
+        "kicker": "The catch",
+        "value": "1 year",
+        "value_cue": "one calendar year",
+        "label": "Detroit cannot trade him after matching",
+        "source": "TSN",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "padlock close up",
+          "calendar pages on desk"
+        ],
+        "emphasis": [
+          "can\u2019t trade him"
+        ],
+        "fact_ids": [
+          "F6",
+          "F8"
+        ]
+      },
+      {
+        "kind": "end",
+        "section": "ending",
+        "vo": "The next thing to watch is whether Detroit matches. Would you match Seattle\u2019s deal if it meant you couldn\u2019t trade him for a year?",
+        "text": "Would you match?",
+        "kicker": "Detroit decides",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "Match or pass?",
+        "cta_cue": "Would you match Seattle\u2019s deal",
+        "turn": false,
+        "queries": [
+          "empty ice hockey rink",
+          "hockey puck on blue line"
+        ],
+        "emphasis": [
+          "whether Detroit matches"
+        ],
+        "fact_ids": [
+          "F4",
+          "F8"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "clarity": 8,
+      "emotional_arc": 7,
+      "value": 8,
+      "novelty": 7,
+      "factuality": 9,
+      "pacing": 7,
+      "cta": 8
+    },
+    "issues": [
+      {
+        "id": "n4",
+        "beat": 6,
+        "criterion": "pacing",
+        "severity": "minor",
+        "problem": "\u201cMatching isn\u2019t just a technicality\u201d sounds like rules commentary. The history is the re-hook: matching has been the more common outcome.",
+        "fix": "Lead with the finding: \u201cTeams have matched more often than not. Sportsnet counted 10 matches in 14 signed offer sheets in the salary-cap era.\u201d Keep the 10-of-14 card."
+      }
+    ],
+    "rulings": [],
+    "unsupported_claims": [],
+    "strongest_moment": "\u201cBut that deadline settled whether he could play, not where.\u201d It turns the two deadlines into a distinction fans can repeat: Edvinsson\u2019s signature saved his season; Detroit\u2019s decision determines his team.",
+    "ship_condition": "",
+    "summary": "Ship. The plain-language hook and corrected opening card deliver the contradiction without implying a completed move. The setup dates the signing, explains the offer sheet, and sources the two-year term on screen. The one-year trade restriction gives fans a concrete reason to debate whether Detroit should match.",
+    "weighted": 7.64,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 6.58,
+      "lint": 0,
+      "unsupported": 1,
+      "scores": {
+        "hook": 6,
+        "clarity": 4,
+        "emotional_arc": 7,
+        "value": 8,
+        "novelty": 7,
+        "factuality": 7,
+        "pacing": 7,
+        "cta": 8
+      },
+      "notes": 3
+    },
+    {
+      "attempt": 2,
+      "weighted": 7.64,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 7,
+        "clarity": 8,
+        "emotional_arc": 7,
+        "value": 8,
+        "novelty": 7,
+        "factuality": 9,
+        "pacing": 7,
+        "cta": 8
+      },
+      "notes": 1,
+      "quality_repair": true
+    }
+  ],
+  "negotiation": {
+    "result": "exhausted",
+    "revisions": 0,
+    "arbitration": null,
+    "transcript": [
+      {
+        "round": 1,
+        "gain": 0,
+        "angle": "Signing Seattle\u2019s offer kept Edvinsson\u2019s season alive, but Detroit can still keep him on the same deal.",
+        "quality_repair": true,
+        "responses": [
+          {
+            "id": "fact1",
+            "decision": "accept",
+            "reason": "Rephrased the setup to date the signing, not the offer, and cited F1 and F5."
+          },
+          {
+            "id": "n1",
+            "decision": "accept",
+            "reason": "The hook now explains the offer in plain language, and the card makes clear the team is undecided."
+          },
+          {
+            "id": "n2",
+            "decision": "accept",
+            "reason": "The setup explains an offer sheet and attributes the two-year term to ESPN on screen."
+          },
+          {
+            "id": "n3",
+            "decision": "accept",
+            "reason": "The ending now tells viewers to watch for Detroit\u2019s decision before asking the trade-lock question."
+          }
+        ],
+        "rulings": []
+      }
+    ]
+  },
+  "cold_viewer": {
+    "understood": true,
+    "retell": "Simon Edvinsson signed Seattle\u2019s two-year offer sheet, and Detroit has seven days to match it or let him join the Kraken, with a match preventing a trade for one year.",
+    "opening_promise": "The opening clearly names Edvinsson, Seattle\u2019s offer, and Detroit\u2019s choice to keep him on the deal.",
+    "ending_payoff": "The ending points to Detroit\u2019s decision and the one-year trade restriction, then asks whether matching is worthwhile.",
+    "confusion": "",
+    "learned": "Sportsnet counted ten matches among fourteen signed offer sheets in the salary-cap era.",
+    "number": "Seven days \u2014 the time Detroit has from receiving the offer to match it.",
+    "answers": [
+      {
+        "id": "what",
+        "heard": "Edvinsson signed Seattle\u2019s two-year offer sheet; Detroit can match it or let him join Seattle."
+      },
+      {
+        "id": "who",
+        "heard": "Simon Edvinsson signed Seattle\u2019s offer. Detroit\u2019s Red Wings are deciding whether to match it; if they pass, he joins the Kraken."
+      },
+      {
+        "id": "stakes",
+        "heard": "Whether Edvinsson stays with Detroit or joins Seattle, and whether Detroit would be unable to trade him for a year if it matches."
+      },
+      {
+        "id": "why",
+        "heard": "Edvinsson signed by the December first deadline to remain eligible to play this NHL season; that deadline did not decide which team he plays for."
+      },
+      {
+        "id": "scale",
+        "heard": "Ten of fourteen signed offer sheets were matched in the salary-cap era, according to Sportsnet."
+      },
+      {
+        "id": "next",
+        "heard": "Detroit must decide whether to match Seattle\u2019s offer within seven days of receiving it."
+      },
+      {
+        "id": "where",
+        "heard": "The script identifies Edvinsson as a Detroit defenseman and Seattle as the team making the offer, but gives no location for the signing. It says he signed on December first."
+      }
+    ],
+    "presenter": "Leo Brooks, for Signal and Story.",
+    "worth_following": true,
+    "why": "It offers concrete context beyond the basic contract headline, including the match rate and the one-year restriction on trading Edvinsson.",
+    "readings": "1/1 clear",
+    "unanswered": [],
+    "unspoken_figures": {}
+  },
+  "sound_plan": {
+    "voice_persona": "energetic",
+    "direction": {
+      "character": "Leo Brooks, an enthusiastic sports correspondent explaining the stakes to one curious viewer.",
+      "affect": "Engaged and surprised, with respect for the player and both teams.",
+      "tone": "Conversational sports insight, not a generic play-by-play call.",
+      "pacing": "Around 165\u2013175 wpm; move briskly through the setup, then slow for the choice and trade restriction.",
+      "emotional_arc": "Open with intrigued surprise, clarify the rules, build tension around Detroit's choice, and close with an inviting question.",
+      "emphasis": "Use selective, natural stress on the contrasting outcomes and the one-year restriction; avoid punching every statistic.",
+      "breath_and_pauses": "Breathe after the hook and between the two possible outcomes. Leave a short beat before the trade restriction, then let the final question land."
+    },
+    "delivery": {
+      "0": {
+        "emotion": "Intrigued surprise",
+        "pace": "brisk",
+        "stress": [
+          "Detroit",
+          "same deal"
+        ],
+        "note": "Make the contrast feel like a discovery; ease into the sign-on."
+      },
+      "1": {
+        "emotion": "Helpful clarity",
+        "pace": "conversational",
+        "stress": [
+          "offer sheet",
+          "match"
+        ],
+        "note": "Explain the term as if answering a friend's question."
+      },
+      "2": {
+        "emotion": "Measured concern",
+        "pace": "measured",
+        "stress": [
+          "without a contract"
+        ],
+        "note": "Lower the energy and respect the player's situation."
+      },
+      "3": {
+        "emotion": "Relief turning to curiosity",
+        "pace": "brisk",
+        "stress": [
+          "whether",
+          "where"
+        ],
+        "note": "Lift on 'he made it,' then sharpen the distinction."
+      },
+      "4": {
+        "emotion": "Focused urgency",
+        "pace": "conversational",
+        "stress": [
+          "seven days"
+        ],
+        "note": "Give the clock weight without sounding like a countdown."
+      },
+      "5": {
+        "emotion": "Analytical interest",
+        "pace": "measured",
+        "stress": [
+          "ten",
+          "fourteen"
+        ],
+        "note": "Let the numbers speak without overstating what they predict."
+      },
+      "6": {
+        "emotion": "Clear-eyed anticipation",
+        "pace": "conversational",
+        "stress": [
+          "matches",
+          "passes"
+        ],
+        "note": "Separate the two outcomes with a breath; don't imply a decision."
+      },
+      "7": {
+        "emotion": "Surprised caution",
+        "pace": "measured",
+        "stress": [
+          "can\u2019t trade",
+          "one calendar year"
+        ],
+        "note": "Hold briefly after 'catch,' then land the restriction."
+      },
+      "8": {
+        "emotion": "Inviting curiosity",
+        "pace": "conversational",
+        "stress": [
+          "match",
+          "year"
+        ],
+        "note": "Ask the viewer genuinely, not as a broadcast sign-off."
+      }
+    },
+    "music_query": "sports tension drums",
+    "music_gain_db": -19.0,
+    "drop_at_turn": true,
+    "max_pause": 0.6,
+    "sfx": {
+      "whoosh": "soft sweep",
+      "hit": "muted impact",
+      "riser": "subtle drum riser",
+      "drop": "low impact"
+    },
+    "by_kind": {
+      "title": "hit"
+    },
+    "voice_id": "verse",
+    "voice_instructions": "Character: Leo Brooks, an enthusiastic sports correspondent explaining the stakes to one curious viewer.\nAffect: Engaged and surprised, with respect for the player and both teams.\nTone: Conversational sports insight, not a generic play-by-play call.\nPacing: Around 165\u2013175 wpm; move briskly through the setup, then slow for the choice and trade restriction.\nEmotional arc: Open with intrigued surprise, clarify the rules, build tension around Detroit's choice, and close with an inviting question.\nEmphasis: Use selective, natural stress on the contrasting outcomes and the one-year restriction; avoid punching every statistic.\nBreath and pauses: Breathe after the hook and between the two possible outcomes. Leave a short beat before the trade restriction, then let the final question land.",
+    "host": {
+      "name": "Leo Brooks",
+      "role": "Sport",
+      "voice_persona": "energetic",
+      "character": "an enthusiastic sports correspondent who respects the players and knows the stakes",
+      "voice_id": "verse",
+      "channel": "Signal & Story",
+      "sign_on": {
+        "placement": "after_hook",
+        "line": "I'm Leo Brooks, for Signal and Story."
+      }
+    }
+  },
+  "voice_track": {
+    "seconds": 69.604,
+    "beat_seconds": [
+      8.6,
+      10.4,
+      5.43,
+      9.62,
+      6.97,
+      8.04,
+      8.22,
+      5.72,
+      6.54
+    ]
+  },
+  "graphic_requests": [],
+  "template_builds": [],
+  "edit_plan": {
+    "beats": [
+      {
+        "index": 0,
+        "kind": "hook",
+        "shots": [
+          {
+            "query": "hockey player skating",
+            "at": ""
+          },
+          {
+            "query": "contract pen signing",
+            "at": "signed"
+          },
+          {
+            "query": "hockey players bench",
+            "at": "but"
+          },
+          {
+            "query": "contract paper pen",
+            "at": "the same deal"
+          },
+          {
+            "query": "hockey rink ice",
+            "at": "I'm Leo Brooks"
+          }
+        ],
+        "montage": true,
+        "captions": false,
+        "emphasis": [
+          "the same deal"
+        ],
+        "pause_before": 0,
+        "ambience": "ice rink crowd",
+        "graphic": {
+          "template": "none",
+          "title": "Seattle\u2019s offer: signed. Team: undecided.",
+          "note": "Illustrative footage; player not identified.",
+          "highlight": -1,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 1,
+        "kind": "graphic",
+        "shots": [
+          {
+            "query": "hockey player skating",
+            "at": ""
+          },
+          {
+            "query": "contract pen signing",
+            "at": "signed"
+          },
+          {
+            "query": "hockey rink players",
+            "at": "hockey league"
+          },
+          {
+            "query": "contract paper pen",
+            "at": "offer sheet"
+          },
+          {
+            "query": "hockey players bench",
+            "at": "his old team"
+          },
+          {
+            "query": "hockey puck ice",
+            "at": "Seattle\u2019s deal"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "his old team can match"
+        ],
+        "pause_before": 0,
+        "ambience": "ice rink ambience",
+        "graphic": {
+          "template": "counter",
+          "title": "Seattle\u2019s reported offer",
+          "note": "Source: ESPN",
+          "highlight": 0,
+          "route": "none",
+          "items": [
+            {
+              "label": "length of Seattle\u2019s offer",
+              "value": 2,
+              "display": "2 years",
+              "when": "December 1, 2026",
+              "place": "",
+              "cue": "two years"
+            }
+          ]
+        }
+      },
+      {
+        "index": 2,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "hockey practice rink",
+            "at": ""
+          },
+          {
+            "query": "hockey skates bench",
+            "at": "training camp"
+          },
+          {
+            "query": "contract paper pen",
+            "at": "without a contract"
+          },
+          {
+            "query": "hockey bench empty",
+            "at": "hadn\u2019t played"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "hadn\u2019t played a game"
+        ],
+        "pause_before": 0,
+        "ambience": "ice rink ambience",
+        "graphic": {
+          "template": "none",
+          "title": "",
+          "note": "",
+          "highlight": -1,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 3,
+        "kind": "graphic",
+        "shots": [
+          {
+            "query": "contract pen signing",
+            "at": ""
+          },
+          {
+            "query": "calendar page December",
+            "at": "December first"
+          },
+          {
+            "query": "hockey player skating",
+            "at": "eligible"
+          },
+          {
+            "query": "contract pen signing",
+            "at": "he made it"
+          },
+          {
+            "query": "hockey rink ice",
+            "at": "But"
+          },
+          {
+            "query": "hockey players bench",
+            "at": "could play"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "whether he could play, not where"
+        ],
+        "pause_before": 0,
+        "ambience": "ice rink ambience",
+        "graphic": {
+          "template": "recap",
+          "title": "The signing deadline",
+          "note": "Sources: NHL.com / ESPN",
+          "highlight": -1,
+          "route": "none",
+          "items": [
+            {
+              "label": "Signed by December 1",
+              "value": 0,
+              "display": "",
+              "when": "",
+              "place": "",
+              "cue": "December first"
+            },
+            {
+              "label": "Eligible to play",
+              "value": 0,
+              "display": "",
+              "when": "",
+              "place": "",
+              "cue": "eligible"
+            },
+            {
+              "label": "Team still undecided",
+              "value": 0,
+              "display": "",
+              "when": "",
+              "place": "",
+              "cue": "not where"
+            }
+          ]
+        }
+      },
+      {
+        "index": 4,
+        "kind": "graphic",
+        "shots": [
+          {
+            "query": "hockey rink clock",
+            "at": ""
+          },
+          {
+            "query": "hockey rulebook pages",
+            "at": "NHL rules"
+          },
+          {
+            "query": "hockey players bench",
+            "at": "Red Wings"
+          },
+          {
+            "query": "calendar page days",
+            "at": "seven days"
+          },
+          {
+            "query": "contract paper pen",
+            "at": "receiving the offer"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "from receiving the offer"
+        ],
+        "pause_before": 0,
+        "ambience": "ice rink ambience",
+        "graphic": {
+          "template": "counter",
+          "title": "Detroit\u2019s matching window",
+          "note": "Starts on receipt of the offer. Sources: NHL CBA / Sportsnet",
+          "highlight": 0,
+          "route": "none",
+          "items": [
+            {
+              "label": "days Detroit has to match",
+              "value": 7,
+              "display": "7 days",
+              "when": "",
+              "place": "",
+              "cue": "seven days"
+            }
+          ]
+        }
+      },
+      {
+        "index": 5,
+        "kind": "graphic",
+        "shots": [
+          {
+            "query": "contract paper pen",
+            "at": ""
+          },
+          {
+            "query": "hockey players bench",
+            "at": "technicality"
+          },
+          {
+            "query": "hockey puck ice",
+            "at": "Sportsnet counted"
+          },
+          {
+            "query": "contract pages desk",
+            "at": "ten matches"
+          },
+          {
+            "query": "hockey rink ice",
+            "at": "salary-cap era"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "ten matches"
+        ],
+        "pause_before": 0,
+        "ambience": "ice rink ambience",
+        "graphic": {
+          "template": "counter",
+          "title": "Offer-sheet history",
+          "note": "Source: Sportsnet; salary-cap era",
+          "highlight": 0,
+          "route": "none",
+          "items": [
+            {
+              "label": "signed NHL offer sheets matched",
+              "value": 10,
+              "display": "10 of 14",
+              "when": "",
+              "place": "",
+              "cue": "ten matches"
+            }
+          ]
+        }
+      },
+      {
+        "index": 6,
+        "kind": "graphic",
+        "shots": [
+          {
+            "query": "hockey players bench",
+            "at": ""
+          },
+          {
+            "query": "hockey player skating",
+            "at": "Edvinsson stays"
+          },
+          {
+            "query": "contract paper pen",
+            "at": "same terms"
+          },
+          {
+            "query": "hockey jersey locker",
+            "at": "Seattle"
+          },
+          {
+            "query": "hockey player skating",
+            "at": "Detroit passes"
+          },
+          {
+            "query": "hockey rink ice",
+            "at": "joins the Kraken"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "the same terms"
+        ],
+        "pause_before": 0,
+        "ambience": "ice rink crowd",
+        "graphic": {
+          "template": "two_paths",
+          "title": "Detroit\u2019s decision",
+          "note": "Sources: ESPN / TSN",
+          "highlight": -1,
+          "route": "none",
+          "items": [
+            {
+              "label": "Match",
+              "value": 0,
+              "display": "Detroit: same terms",
+              "when": "",
+              "place": "",
+              "cue": "Detroit matches"
+            },
+            {
+              "label": "Pass",
+              "value": 0,
+              "display": "Seattle",
+              "when": "",
+              "place": "",
+              "cue": "Detroit passes"
+            }
+          ]
+        }
+      },
+      {
+        "index": 7,
+        "kind": "graphic",
+        "shots": [
+          {
+            "query": "hockey player skating",
+            "at": ""
+          },
+          {
+            "query": "hockey players bench",
+            "at": "a match"
+          },
+          {
+            "query": "hockey jersey locker",
+            "at": "can\u2019t trade him"
+          },
+          {
+            "query": "calendar page days",
+            "at": "one calendar year"
+          }
+        ],
+        "montage": true,
+        "captions": true,
+        "emphasis": [
+          "can\u2019t trade him"
+        ],
+        "pause_before": 0.6,
+        "ambience": "ice rink crowd",
+        "graphic": {
+          "template": "counter",
+          "title": "The catch if Detroit matches",
+          "note": "Source: TSN",
+          "highlight": 0,
+          "route": "none",
+          "items": [
+            {
+              "label": "Detroit cannot trade him after matching",
+              "value": 1,
+              "display": "1 calendar year",
+              "when": "",
+              "place": "",
+              "cue": "one calendar year"
+            }
+          ]
+        }
+      },
+      {
+        "index": 8,
+        "kind": "end",
+        "shots": [
+          {
+            "query": "hockey players bench",
+            "at": ""
+          },
+          {
+            "query": "contract paper pen",
+            "at": "Detroit matches"
+          },
+          {
+            "query": "hockey puck ice",
+            "at": "Would you match"
+          },
+          {
+            "query": "hockey jersey locker",
+            "at": "couldn\u2019t trade him"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "whether Detroit matches"
+        ],
+        "pause_before": 0.8,
+        "ambience": "ice rink ambience",
+        "graphic": {
+          "template": "none",
+          "title": "Would you match?",
+          "note": "Match or pass?",
+          "highlight": -1,
+          "route": "none",
+          "items": []
+        }
+      }
+    ],
+    "graphic_requests": [],
+    "thumbnail_prompt": "Vertical 9:16, a black hockey puck on bright white ice beside a signed generic contract and pen, a red jersey and a deep teal jersey facing each other in the background, bold clean contrast, no people, no logos, no text.",
+    "style_note": "Fast, high-contrast hockey package. Use illustrative stock without implying generic players or signatures are Edvinsson\u2019s. Keep graphic cues synchronized to the voice and source notes legible; do not show an exact matching deadline."
+  },
+  "graphics": [
+    "counter",
+    "recap",
+    "counter",
+    "counter",
+    "two_paths",
+    "counter"
+  ],
+  "story_path": "/home/runner/work/video-studio/video-studio/state/runs/20261202-012245-5549/story.json",
+  "name": "he_signed_seattle_s_offer_detroi",
+  "video": "/home/runner/work/video-studio/video-studio/state/runs/20261202-012245-5549/video.mp4",
+  "build_dir": "/home/runner/work/video-studio/video-studio/state/runs/20261202-012245-5549/build",
+  "render_log_tail": ".07s  The next thing to watch is whether Detroit matches. Would you match Seattle\u2019s deal if it meant you couldn\u2019t trade him for a year?\n2/7 Timeline: 9 beats, 24 shots, 72.1s\n3/7 Footage (Pexels) + cut points\n    footage judge: 17/17 shots scored from preview frames (41.3s)\n    'hockey player skating': 29 candidates -> a-hockey-team-walking-in-the-ice-rink-6848143 (fit 5)\n    'contract pen signing': 14 candidates -> a-person-signing-documents-8814707 (fit 8)\n    'hockey players bench': 26 candidates -> ice-hockey-players-cheering-altogether-8960561 (fit 7)\n    'contract paper pen': 16 candidates -> flat-lay-of-a-contract-7841865 (fit 9)\n    'hockey player skating': 29 candidates -> a-hockey-team-walking-in-the-ice-rink-6848143 (fit 6)\n    'contract pen signing': 14 candidates -> a-person-signing-documents-8814707 (fit 8)\n    'hockey players bench': 26 candidates -> ice-hockey-players-cheering-altogether-8960561 (fit 8)\n    'contract paper pen': 16 candidates -> flat-lay-of-a-contract-7841865 (fit 9)\n    'hockey player skating': 29 candidates -> a-hockey-team-walking-in-the-ice-rink-6848143 (fit 6)\n    'contract pen signing': 14 candidates -> a-person-signing-documents-8814707 (fit 8)\n    'hockey practice rink': 29 candidates -> ice-hockey-training-with-skaters-and-coaches-40168220 (fit 7)\n    'hockey skates bench': 27 candidates -> a-man-putting-on-his-hockey-skates-6847949 (fit 6)\n    'contract paper pen': 16 candidates -> flat-lay-of-a-contract-7841865 (fit 8)\n    'hockey bench empty': 23 candidates -> empty-ice-rink-with-zamboni-in-arena-28880650 (fit 8)\n    'hockey players bench': 26 candidates -> ice-hockey-players-cheering-altogether-8960561 (fit 8)\n    'contract paper pen': 16 candidates -> flat-lay-of-a-contract-7841865 (fit 10)\n    'hockey puck ice': 30 candidates -> two-players-during-an-ice-hockey-match-6338358 (fit 6)\n4/7 Rendering shots\n5/7 Graphics + captions + grain\n      0.0s / 72.1s\n      5.0s / 72.1s\n     10.0s / 72.1s\n     15.0s / 72.1s\n     20.0s / 72.1s\n     25.0s / 72.1s\n     30.0s / 72.1s\n     35.0s / 72.1s\n     40.0s / 72.1s\n     45.0s / 72.1s\n     50.0s / 72.1s\n     55.0s / 72.1s\n     60.0s / 72.1s\n     65.0s / 72.1s\n     70.0s / 72.1s\n6/7 Sound design + mix\n    freesound 'soft sweep': 1 sound(s)\n    freesound 'muted impact': 1 sound(s)\n    freesound 'subtle drum riser': 0 sound(s)\n    freesound 'subtle drum': 1 sound(s)\n    freesound 'low impact': 1 sound(s)\n    freesound 'sports tension drums': 0 sound(s)\n    freesound 'sports tension': 0 sound(s)\n    freesound 'sports': 1 sound(s)\n    freesound 'ice rink crowd': 0 sound(s)\n    freesound 'ice rink': 1 sound(s)\n    freesound 'ice rink ambience': 1 sound(s)\n    freesound 'ice rink crowd': 0 sound(s)\n    freesound 'ice rink crowd': 0 sound(s)\n    narration + music + 9 ambience + 9 sfx\n    music bed: -19.0 LU vs processed VO, source 0.00\u201372.07s\n7/7 Contact sheet + credits\n\nDone: /home/runner/work/video-studio/video-studio/state/runs/20261202-012245-5549/video.mp4 (72.07s)\n\n",
+  "footage": {
+    "shots": 18,
+    "judged": 18,
+    "mean_fit": 7.0,
+    "min_fit": 5,
+    "misses": []
+  },
+  "media": {
+    "exists": true,
+    "duration_s": 72.067,
+    "width": 1080,
+    "height": 1920,
+    "has_video": true,
+    "has_audio": true,
+    "audio_mean_db": -18.4,
+    "audio_max_db": -0.4,
+    "silent_ratio": 0.0,
+    "black_ratio": 0.015263560298055976,
+    "size_mb": 49.122827
+  },
+  "publish": {
+    "status": "published",
+    "url": "https://www.facebook.com/reel/2107449823273138",
+    "post_id": "2107449823273138",
+    "format": "reel",
+    "detail": "",
+    "title": "Simon Edvinsson signed Seattle\u2019s offer, but Detroit can keep him",
+    "description": "Simon Edvinsson signed Seattle\u2019s two-year offer, but Detroit can match it and keep him.\nFor Red Wings and Kraken fans, the signing doesn\u2019t settle which team he\u2019ll play for.\nDetroit has seven days from receiving the offer to match, and a match would prevent a trade for one year.\n\nWould you match Seattle\u2019s offer if Detroit couldn\u2019t trade Edvinsson for a year?\n\nSources: tsn.ca, espn.com, media.nhl.com\n\n#Sports #SimonEdvinsson #RedWings #SeattleKraken #SignalAndStory",
+    "hashtags": [
+      "Sports",
+      "SimonEdvinsson",
+      "RedWings",
+      "SeattleKraken",
+      "SignalAndStory"
+    ],
+    "place_name": "",
+    "place": "",
+    "ai_disclosure": false,
+    "dropped": [],
+    "at": "2026-12-02T01:38:57",
+    "platform": "facebook_reels"
+  },
+  "retrospective": {
+    "summary": "The opening made the twist clear: signing Seattle\u2019s offer didn\u2019t rule out staying in Detroit on the same terms. The cold viewer retained the seven-day decision window, the one-year trade restriction, and the historical match rate, but the critic found that a generic lead-in dulled the match rate\u2019s impact as a mid-video hook.",
+    "blame": [
+      {
+        "agent": "writer",
+        "failure": "A generic transition delayed the stronger mid-video hook: historically, matching was the more common outcome.",
+        "severity": "minor"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "L-9ddadd4388",
+        "agent": "writer",
+        "lesson": "After explaining a sports rule, lead the next beat with the sourced historical outcome if it changes what viewers expect; don\u2019t introduce it with a line telling them the rule matters.",
+        "evidence": "The critic flagged \u201cMatching isn\u2019t just a technicality\u201d as rules commentary and identified the ten matches in fourteen signed offer sheets as the real re-hook. The cold viewer singled out that statistic as something they learned."
+      }
+    ]
+  },
+  "agent_versions": {
+    "cold_viewer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "cold_viewer@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "director": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "director@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "publicist": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "publicist@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "showrunner": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "sound": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "sound@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer@sport": {
+      "version": 1,
+      "slot": "champion"
+    }
+  },
+  "lessons_shown": {
+    "director": [
+      "L-1575602307",
+      "L-5bc40fee50",
+      "L-77a22a9ef9"
+    ],
+    "sound": [
+      "L-de08383e67"
+    ],
+    "story_editor": [
+      "L-02d277aea1",
+      "L-05f3dc71da",
+      "L-ae2e67928b",
+      "L-d87a463ae4"
+    ],
+    "writer": [
+      "L-2507d91ef0",
+      "L-469e195644",
+      "L-52cf737703",
+      "L-d7e30527e3"
+    ]
+  },
+  "eval_case": "20261202-012245-5549",
+  "finished": "2026-12-02T01:39:04",
+  "cost_usd": 0.56411,
+  "cost_by_stage": {
+    "showrunner": 0.021361,
+    "research": 0.223543,
+    "fact_desk": 0.056932,
+    "treatment": 0.036839,
+    "writing": 0.08317,
+    "script_qa": 0.000324,
+    "script_repair": 0.055835,
+    "sound": 0.008019,
+    "voice_track": 0.029635,
+    "direction": 0.031204,
+    "render": 0.006645,
+    "publish": 0.004374,
+    "overhead": 1e-06,
+    "retrospective": 0.006228
+  },
+  "ai_calls": 61,
+  "model_requests": 79,
+  "rework": {
+    "script_repairs": 1,
+    "voice_takes": 1,
+    "renders": 1,
+    "direction_runs": 1,
+    "follow_up_research": 0,
+    "template_builds": 0,
+    "writer_runs": 2,
+    "critic_runs": 2
+  },
+  "export_errors": [],
+  "errors": []
+}

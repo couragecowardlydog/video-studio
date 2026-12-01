@@ -1,0 +1,1756 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 264,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 26,
+    "queries": [
+     "hockey player skating"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/hockey-player-skating/6848143.mp4",
+    "in": 6.717,
+    "speed": 1.0,
+    "luma": 131.0,
+    "query": "hockey player skating",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/a-hockey-team-walking-in-the-ice-rink-6848143/"
+    },
+    "fit": 5,
+    "why": "Red-uniformed hockey player skating",
+    "judged": "vision",
+    "motion": "loop"
+   },
+   {
+    "start": 26,
+    "frames": 27,
+    "queries": [
+     "contract pen signing"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/contract-pen-signing/8814707.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 160.0,
+    "query": "contract pen signing",
+    "credit": {
+     "author": "Kampus Production",
+     "url": "https://www.pexels.com/video/a-person-signing-documents-8814707/"
+    },
+    "fit": 8,
+    "why": "Person signs contract beside document folder",
+    "judged": "vision"
+   },
+   {
+    "start": 53,
+    "frames": 26,
+    "queries": [
+     "hockey players bench"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/hockey-players-bench/8960555.mp4",
+    "in": 13.15,
+    "speed": 1.0,
+    "luma": 94.8,
+    "query": "hockey players bench",
+    "credit": {
+     "author": "Ron Lach",
+     "url": "https://www.pexels.com/video/a-man-skating-on-the-ice-8960555/"
+    },
+    "fit": 7,
+    "why": "Hockey players react together on bench",
+    "judged": "vision"
+   },
+   {
+    "start": 79,
+    "frames": 27,
+    "queries": [
+     "contract paper pen"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/contract-paper-pen/7841865.mp4",
+    "in": 4.9,
+    "speed": 1.0,
+    "luma": 161.5,
+    "query": "contract paper pen",
+    "credit": {
+     "author": "RDNE Stock project",
+     "url": "https://www.pexels.com/video/flat-lay-of-a-contract-7841865/"
+    },
+    "fit": 9,
+    "why": "Contract document with pen on desk",
+    "judged": "vision"
+   },
+   {
+    "start": 106,
+    "frames": 26,
+    "queries": [
+     "hockey player skating"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/hockey-player-skating/6848071.mp4",
+    "in": 12.9,
+    "speed": 1.0,
+    "luma": 126.1,
+    "query": "hockey player skating",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/man-playing-ice-hockey-6848071/"
+    },
+    "fit": 6,
+    "why": "Red-uniform player stickhandles on rink",
+    "judged": "vision"
+   },
+   {
+    "start": 132,
+    "frames": 26,
+    "queries": [
+     "contract pen signing"
+    ],
+    "punch": 17,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/contract-pen-signing/8725953.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 143.0,
+    "query": "contract pen signing",
+    "credit": {
+     "author": "Kampus Production",
+     "url": "https://www.pexels.com/video/person-signing-a-document-8725953/"
+    },
+    "fit": 8,
+    "why": "People sign paperwork across a folder",
+    "judged": "vision"
+   },
+   {
+    "start": 158,
+    "frames": 27,
+    "queries": [
+     "hockey players bench"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/hockey-players-bench/8960561.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 120.4,
+    "query": "hockey players bench",
+    "credit": {
+     "author": "Ron Lach",
+     "url": "https://www.pexels.com/video/ice-hockey-players-cheering-altogether-8960561/"
+    },
+    "fit": 8,
+    "why": "Hockey team gathered along the bench",
+    "judged": "vision"
+   },
+   {
+    "start": 185,
+    "frames": 26,
+    "queries": [
+     "contract paper pen"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/contract-paper-pen/5519941.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 142.1,
+    "query": "contract paper pen",
+    "credit": {
+     "author": "Pavel Danilyuk",
+     "url": "https://www.pexels.com/video/a-person-signing-a-contract-5519941/"
+    },
+    "fit": 7,
+    "why": "Person signs a printed document",
+    "judged": "vision"
+   },
+   {
+    "start": 211,
+    "frames": 27,
+    "queries": [
+     "hockey player skating"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/hockey-player-skating/6338119.mp4",
+    "in": 1.9,
+    "speed": 1.0,
+    "luma": 140.7,
+    "query": "hockey player skating",
+    "credit": {
+     "author": "Tony Schnagl",
+     "url": "https://www.pexels.com/video/ice-hockey-team-entering-the-rink-6338119/"
+    },
+    "fit": 6,
+    "why": "Players skating during practice",
+    "judged": "vision"
+   },
+   {
+    "start": 238,
+    "frames": 26,
+    "queries": [
+     "contract pen signing"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/contract-pen-signing/8814711.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 140.6,
+    "query": "contract pen signing",
+    "credit": {
+     "author": "Kampus Production",
+     "url": "https://www.pexels.com/video/a-person-handing-over-the-document-to-the-client-8814711/"
+    },
+    "fit": 8,
+    "why": "People sign documents and exchange a pen",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Simon",
+    "s": 0.31,
+    "e": 0.61,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Edvinsson",
+    "s": 0.61,
+    "e": 1.03,
+    "timing": "transcribed"
+   },
+   {
+    "text": "signed",
+    "s": 1.03,
+    "e": 1.49,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Seattle\u2019s",
+    "s": 1.49,
+    "e": 2.15,
+    "timing": "transcribed"
+   },
+   {
+    "text": "contract",
+    "s": 2.15,
+    "e": 2.51,
+    "timing": "transcribed"
+   },
+   {
+    "text": "offer,",
+    "s": 2.51,
+    "e": 2.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 3.315,
+    "e": 3.51,
+    "timing": "estimated"
+   },
+   {
+    "text": "Detroit",
+    "s": 3.51,
+    "e": 3.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 3.89,
+    "e": 4.17,
+    "timing": "transcribed"
+   },
+   {
+    "text": "still",
+    "s": 4.17,
+    "e": 4.47,
+    "timing": "transcribed"
+   },
+   {
+    "text": "keep",
+    "s": 4.47,
+    "e": 4.71,
+    "timing": "transcribed"
+   },
+   {
+    "text": "him",
+    "s": 4.71,
+    "e": 4.85,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 4.85,
+    "e": 5.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 5.01,
+    "e": 5.15,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "same",
+    "s": 5.15,
+    "e": 5.41,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "deal.",
+    "s": 5.41,
+    "e": 5.67,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "I'm",
+    "s": 6.275,
+    "e": 6.516,
+    "timing": "estimated"
+   },
+   {
+    "text": "Leo",
+    "s": 6.516,
+    "e": 6.676,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Brooks,",
+    "s": 6.676,
+    "e": 7.036,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 7.036,
+    "e": 7.436,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Signal",
+    "s": 7.436,
+    "e": 7.736,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 7.736,
+    "e": 7.896,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Story.",
+    "s": 7.896,
+    "e": 8.236,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "graphic",
+  "start": 264,
+  "frames": 313,
+  "shots": [
+   {
+    "start": 264,
+    "frames": 313,
+    "queries": null,
+    "punch": 192,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "On",
+    "s": 8.915,
+    "e": 9.073,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 9.073,
+    "e": 9.333,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first,",
+    "s": 9.333,
+    "e": 9.713,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 10.053,
+    "e": 10.293,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Detroit",
+    "s": 10.293,
+    "e": 10.713,
+    "timing": "transcribed"
+   },
+   {
+    "text": "defenseman",
+    "s": 10.713,
+    "e": 11.233,
+    "timing": "transcribed"
+   },
+   {
+    "text": "signed",
+    "s": 11.233,
+    "e": 11.753,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 11.753,
+    "e": 11.973,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 11.973,
+    "e": 12.113,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hockey",
+    "s": 12.113,
+    "e": 12.353,
+    "timing": "transcribed"
+   },
+   {
+    "text": "league",
+    "s": 12.353,
+    "e": 12.613,
+    "timing": "transcribed"
+   },
+   {
+    "text": "calls",
+    "s": 12.613,
+    "e": 12.973,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 12.973,
+    "e": 13.213,
+    "timing": "transcribed"
+   },
+   {
+    "text": "offer",
+    "s": 13.213,
+    "e": 13.553,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sheet:",
+    "s": 13.553,
+    "e": 13.853,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 14.273,
+    "e": 14.393,
+    "timing": "transcribed"
+   },
+   {
+    "text": "contract",
+    "s": 14.393,
+    "e": 14.853,
+    "timing": "transcribed"
+   },
+   {
+    "text": "offer",
+    "s": 14.853,
+    "e": 15.233,
+    "timing": "transcribed"
+   },
+   {
+    "text": "his",
+    "s": 15.233,
+    "e": 15.433,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "old",
+    "s": 15.433,
+    "e": 15.693,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "team",
+    "s": 15.693,
+    "e": 15.913,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "can",
+    "s": 15.913,
+    "e": 16.093,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "match.",
+    "s": 16.093,
+    "e": 16.413,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Seattle\u2019s",
+    "s": 16.913,
+    "e": 17.493,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deal",
+    "s": 17.493,
+    "e": 17.633,
+    "timing": "transcribed"
+   },
+   {
+    "text": "runs",
+    "s": 17.633,
+    "e": 18.013,
+    "timing": "transcribed"
+   },
+   {
+    "text": "two",
+    "s": 18.013,
+    "e": 18.313,
+    "timing": "transcribed"
+   },
+   {
+    "text": "years.",
+    "s": 18.313,
+    "e": 18.653,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "text",
+  "start": 577,
+  "frames": 162,
+  "shots": [
+   {
+    "start": 577,
+    "frames": 44,
+    "queries": [
+     "hockey practice rink"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/hockey-practice-rink/40168220.mp4",
+    "in": 1.9,
+    "speed": 1.0,
+    "luma": 126.4,
+    "query": "hockey practice rink",
+    "credit": {
+     "author": "Polina Istomina",
+     "url": "https://www.pexels.com/video/ice-hockey-training-with-skaters-and-coaches-40168220/"
+    },
+    "fit": 7,
+    "why": "Hockey players practice drills on the ice.",
+    "judged": "vision"
+   },
+   {
+    "start": 621,
+    "frames": 17,
+    "queries": [
+     "hockey skates bench"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/hockey-skates-bench/6847580.mp4",
+    "in": 18.4,
+    "speed": 1.0,
+    "luma": 46.0,
+    "query": "hockey skates bench",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/a-man-putting-on-his-hockey-skates-6847580/"
+    },
+    "fit": 6,
+    "why": "Hockey player preparing skates",
+    "judged": "vision"
+   },
+   {
+    "start": 638,
+    "frames": 45,
+    "queries": [
+     "contract paper pen"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/contract-paper-pen/7579664.mp4",
+    "in": 3.15,
+    "speed": 1.0,
+    "luma": 126.9,
+    "query": "contract paper pen",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/person-signing-on-a-paper-7579664/"
+    },
+    "fit": 6,
+    "why": "Hand writing on a document",
+    "judged": "vision"
+   },
+   {
+    "start": 683,
+    "frames": 56,
+    "queries": [
+     "hockey bench empty"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/hockey-bench-empty/28880650.mp4",
+    "in": 8.9,
+    "speed": 1.0,
+    "luma": 124.6,
+    "query": "hockey bench empty",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/empty-ice-rink-with-zamboni-in-arena-28880650/"
+    },
+    "fit": 8,
+    "why": "Empty hockey rink and vacant player bench",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Edvinsson",
+    "s": 19.317,
+    "e": 19.693,
+    "timing": "transcribed"
+   },
+   {
+    "text": "had",
+    "s": 19.693,
+    "e": 20.033,
+    "timing": "transcribed"
+   },
+   {
+    "text": "left",
+    "s": 20.033,
+    "e": 20.293,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Detroit\u2019s",
+    "s": 20.293,
+    "e": 20.813,
+    "timing": "transcribed"
+   },
+   {
+    "text": "training",
+    "s": 20.813,
+    "e": 21.013,
+    "timing": "transcribed"
+   },
+   {
+    "text": "camp",
+    "s": 21.013,
+    "e": 21.373,
+    "timing": "transcribed"
+   },
+   {
+    "text": "without",
+    "s": 21.373,
+    "e": 21.713,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 21.713,
+    "e": 21.873,
+    "timing": "transcribed"
+   },
+   {
+    "text": "contract",
+    "s": 21.873,
+    "e": 22.293,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 22.739,
+    "e": 22.853,
+    "timing": "estimated"
+   },
+   {
+    "text": "hadn\u2019t",
+    "s": 22.853,
+    "e": 23.173,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "played",
+    "s": 23.173,
+    "e": 23.353,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "a",
+    "s": 23.353,
+    "e": 23.493,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "game",
+    "s": 23.493,
+    "e": 23.673,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "this",
+    "s": 23.673,
+    "e": 23.893,
+    "timing": "transcribed"
+   },
+   {
+    "text": "season.",
+    "s": 24.173,
+    "e": 24.231,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "graphic",
+  "start": 739,
+  "frames": 289,
+  "shots": [
+   {
+    "start": 739,
+    "frames": 289,
+    "queries": null,
+    "punch": 221,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "He",
+    "s": 24.742,
+    "e": 24.853,
+    "timing": "transcribed"
+   },
+   {
+    "text": "needed",
+    "s": 24.853,
+    "e": 25.093,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 25.093,
+    "e": 25.313,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sign",
+    "s": 25.313,
+    "e": 25.553,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 25.553,
+    "e": 25.773,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 25.773,
+    "e": 26.073,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first",
+    "s": 26.073,
+    "e": 26.733,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 26.733,
+    "e": 26.893,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stay",
+    "s": 26.893,
+    "e": 27.213,
+    "timing": "transcribed"
+   },
+   {
+    "text": "eligible",
+    "s": 27.213,
+    "e": 27.613,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 27.613,
+    "e": 27.933,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 27.933,
+    "e": 28.053,
+    "timing": "transcribed"
+   },
+   {
+    "text": "NHL",
+    "s": 28.053,
+    "e": 28.533,
+    "timing": "transcribed"
+   },
+   {
+    "text": "season,",
+    "s": 28.533,
+    "e": 28.953,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 29.373,
+    "e": 29.493,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he",
+    "s": 29.493,
+    "e": 29.673,
+    "timing": "transcribed"
+   },
+   {
+    "text": "made",
+    "s": 29.673,
+    "e": 29.853,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it.",
+    "s": 29.853,
+    "e": 30.093,
+    "timing": "transcribed"
+   },
+   {
+    "text": "But",
+    "s": 30.638,
+    "e": 30.878,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 30.878,
+    "e": 31.158,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deadline",
+    "s": 31.158,
+    "e": 31.658,
+    "timing": "transcribed"
+   },
+   {
+    "text": "settled",
+    "s": 31.658,
+    "e": 32.038,
+    "timing": "transcribed"
+   },
+   {
+    "text": "whether",
+    "s": 32.038,
+    "e": 32.318,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "he",
+    "s": 32.318,
+    "e": 32.558,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "could",
+    "s": 32.558,
+    "e": 32.698,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "play,",
+    "s": 32.698,
+    "e": 32.998,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "not",
+    "s": 33.178,
+    "e": 33.418,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "where.",
+    "s": 33.418,
+    "e": 33.758,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "graphic",
+  "start": 1028,
+  "frames": 209,
+  "shots": [
+   {
+    "start": 1028,
+    "frames": 209,
+    "queries": null,
+    "punch": 136,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Detroit",
+    "s": 34.362,
+    "e": 34.657,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 34.657,
+    "e": 34.897,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 34.897,
+    "e": 35.077,
+    "timing": "transcribed"
+   },
+   {
+    "text": "own",
+    "s": 35.077,
+    "e": 35.257,
+    "timing": "transcribed"
+   },
+   {
+    "text": "clock:",
+    "s": 35.257,
+    "e": 35.557,
+    "timing": "transcribed"
+   },
+   {
+    "text": "under",
+    "s": 36.032,
+    "e": 36.257,
+    "timing": "estimated"
+   },
+   {
+    "text": "NHL",
+    "s": 36.257,
+    "e": 36.697,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rules,",
+    "s": 36.697,
+    "e": 37.077,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 37.437,
+    "e": 37.537,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Red",
+    "s": 37.537,
+    "e": 37.717,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Wings",
+    "s": 37.717,
+    "e": 37.897,
+    "timing": "transcribed"
+   },
+   {
+    "text": "get",
+    "s": 37.897,
+    "e": 38.157,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seven",
+    "s": 38.157,
+    "e": 38.557,
+    "timing": "transcribed"
+   },
+   {
+    "text": "days",
+    "s": 38.557,
+    "e": 38.837,
+    "timing": "transcribed"
+   },
+   {
+    "text": "from",
+    "s": 38.837,
+    "e": 39.097,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "receiving",
+    "s": 39.097,
+    "e": 39.437,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "the",
+    "s": 39.437,
+    "e": 39.677,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "offer",
+    "s": 39.677,
+    "e": 39.937,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "to",
+    "s": 39.937,
+    "e": 40.257,
+    "timing": "transcribed"
+   },
+   {
+    "text": "match",
+    "s": 40.257,
+    "e": 40.477,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it.",
+    "s": 40.477,
+    "e": 40.722,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "graphic",
+  "start": 1237,
+  "frames": 241,
+  "shots": [
+   {
+    "start": 1237,
+    "frames": 241,
+    "queries": null,
+    "punch": 108,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "And",
+    "s": 41.328,
+    "e": 41.477,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matching",
+    "s": 41.477,
+    "e": 41.877,
+    "timing": "transcribed"
+   },
+   {
+    "text": "isn\u2019t",
+    "s": 41.877,
+    "e": 42.337,
+    "timing": "transcribed"
+   },
+   {
+    "text": "just",
+    "s": 42.337,
+    "e": 42.617,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 42.617,
+    "e": 42.777,
+    "timing": "transcribed"
+   },
+   {
+    "text": "technicality.",
+    "s": 42.777,
+    "e": 43.477,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Sportsnet",
+    "s": 43.898,
+    "e": 44.437,
+    "timing": "estimated"
+   },
+   {
+    "text": "counted",
+    "s": 44.437,
+    "e": 44.857,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ten",
+    "s": 44.857,
+    "e": 45.177,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "matches",
+    "s": 45.177,
+    "e": 45.617,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "among",
+    "s": 45.617,
+    "e": 45.937,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fourteen",
+    "s": 45.937,
+    "e": 46.477,
+    "timing": "transcribed"
+   },
+   {
+    "text": "signed",
+    "s": 46.477,
+    "e": 46.877,
+    "timing": "transcribed"
+   },
+   {
+    "text": "offer",
+    "s": 46.877,
+    "e": 47.197,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sheets",
+    "s": 47.197,
+    "e": 47.477,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 47.477,
+    "e": 47.737,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 47.737,
+    "e": 47.897,
+    "timing": "transcribed"
+   },
+   {
+    "text": "salary-cap",
+    "s": 48.177,
+    "e": 48.457,
+    "timing": "transcribed"
+   },
+   {
+    "text": "era.",
+    "s": 48.457,
+    "e": 48.771,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "graphic",
+  "start": 1478,
+  "frames": 247,
+  "shots": [
+   {
+    "start": 1478,
+    "frames": 247,
+    "queries": null,
+    "punch": 95,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "If",
+    "s": 49.371,
+    "e": 49.493,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Detroit",
+    "s": 49.493,
+    "e": 49.833,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matches,",
+    "s": 49.833,
+    "e": 50.293,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Edvinsson",
+    "s": 50.695,
+    "e": 51.053,
+    "timing": "estimated"
+   },
+   {
+    "text": "stays",
+    "s": 51.053,
+    "e": 51.473,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 51.473,
+    "e": 51.713,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 51.713,
+    "e": 51.853,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Red",
+    "s": 51.853,
+    "e": 51.993,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Wings",
+    "s": 51.993,
+    "e": 52.213,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 52.213,
+    "e": 52.453,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 52.453,
+    "e": 52.613,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "same",
+    "s": 52.613,
+    "e": 52.853,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "terms",
+    "s": 52.853,
+    "e": 53.153,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "he",
+    "s": 53.153,
+    "e": 53.353,
+    "timing": "transcribed"
+   },
+   {
+    "text": "signed",
+    "s": 53.353,
+    "e": 53.593,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 53.593,
+    "e": 53.753,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Seattle.",
+    "s": 53.753,
+    "e": 54.113,
+    "timing": "transcribed"
+   },
+   {
+    "text": "If",
+    "s": 54.784,
+    "e": 54.89,
+    "timing": "estimated"
+   },
+   {
+    "text": "Detroit",
+    "s": 54.89,
+    "e": 55.21,
+    "timing": "transcribed"
+   },
+   {
+    "text": "passes,",
+    "s": 55.21,
+    "e": 55.65,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he",
+    "s": 56.07,
+    "e": 56.17,
+    "timing": "transcribed"
+   },
+   {
+    "text": "joins",
+    "s": 56.17,
+    "e": 56.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 56.45,
+    "e": 56.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Kraken.",
+    "s": 56.63,
+    "e": 56.87,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "graphic",
+  "start": 1725,
+  "frames": 172,
+  "shots": [
+   {
+    "start": 1725,
+    "frames": 172,
+    "queries": null,
+    "punch": 90,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "But",
+    "s": 57.593,
+    "e": 57.727,
+    "timing": "transcribed"
+   },
+   {
+    "text": "there\u2019s",
+    "s": 57.727,
+    "e": 57.947,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 57.947,
+    "e": 58.047,
+    "timing": "transcribed"
+   },
+   {
+    "text": "catch",
+    "s": 58.047,
+    "e": 58.247,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 58.247,
+    "e": 58.467,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Detroit:",
+    "s": 58.467,
+    "e": 58.767,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 59.327,
+    "e": 59.447,
+    "timing": "estimated"
+   },
+   {
+    "text": "match",
+    "s": 59.447,
+    "e": 59.667,
+    "timing": "transcribed"
+   },
+   {
+    "text": "means",
+    "s": 59.667,
+    "e": 59.967,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 59.967,
+    "e": 60.187,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Red",
+    "s": 60.187,
+    "e": 60.347,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Wings",
+    "s": 60.347,
+    "e": 60.527,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can\u2019t",
+    "s": 60.527,
+    "e": 61.027,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "trade",
+    "s": 61.027,
+    "e": 61.187,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "him",
+    "s": 61.187,
+    "e": 61.367,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "for",
+    "s": 61.367,
+    "e": 61.567,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 61.567,
+    "e": 61.827,
+    "timing": "transcribed"
+   },
+   {
+    "text": "calendar",
+    "s": 61.827,
+    "e": 62.147,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year.",
+    "s": 62.147,
+    "e": 62.487,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 8,
+  "kind": "end",
+  "start": 1897,
+  "frames": 265,
+  "shots": [
+   {
+    "start": 1897,
+    "frames": 45,
+    "queries": [
+     "hockey players bench"
+    ],
+    "punch": 40,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/hockey-players-bench/8960562.mp4",
+    "in": 2.15,
+    "speed": 1.0,
+    "luma": 133.9,
+    "query": "hockey players bench",
+    "credit": {
+     "author": "Ron Lach",
+     "url": "https://www.pexels.com/video/team-of-hockey-players-sitting-on-a-bench-8960562/"
+    },
+    "fit": 8,
+    "why": "Hockey players seated along bench",
+    "judged": "vision"
+   },
+   {
+    "start": 1942,
+    "frames": 47,
+    "queries": [
+     "contract paper pen"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/contract-paper-pen/7710488.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 161.4,
+    "query": "contract paper pen",
+    "credit": {
+     "author": "kaboompics",
+     "url": "https://www.pexels.com/video/close-up-view-of-a-person-writing-on-paper-7710488/"
+    },
+    "fit": 8,
+    "why": "Writing on a paper form",
+    "judged": "vision"
+   },
+   {
+    "start": 1989,
+    "frames": 60,
+    "queries": [
+     "hockey puck ice"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/hockey-puck-ice/6338358.mp4",
+    "in": 2.4,
+    "speed": 1.0,
+    "luma": 115.9,
+    "query": "hockey puck ice",
+    "credit": {
+     "author": "Tony Schnagl",
+     "url": "https://www.pexels.com/video/two-players-during-an-ice-hockey-match-6338358/"
+    },
+    "fit": 6,
+    "why": "Close-up of skates and puck",
+    "judged": "vision"
+   },
+   {
+    "start": 2049,
+    "frames": 113,
+    "queries": [
+     "hockey jersey locker"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/hockey-player-skating/6848143.mp4",
+    "speed": 1.0,
+    "query": "hockey player skating",
+    "credit": {
+     "author": "Tima Miroshnichenko",
+     "url": "https://www.pexels.com/video/a-hockey-team-walking-in-the-ice-rink-6848143/"
+    },
+    "luma": 131.0,
+    "fit": 5,
+    "why": "Red-uniformed hockey player skating",
+    "judged": "vision",
+    "in": 2.95,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 63.318,
+    "e": 63.404,
+    "timing": "transcribed"
+   },
+   {
+    "text": "next",
+    "s": 63.404,
+    "e": 63.624,
+    "timing": "transcribed"
+   },
+   {
+    "text": "thing",
+    "s": 63.624,
+    "e": 63.844,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 63.844,
+    "e": 64.00399999999999,
+    "timing": "transcribed"
+   },
+   {
+    "text": "watch",
+    "s": 64.00399999999999,
+    "e": 64.264,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 64.264,
+    "e": 64.604,
+    "timing": "transcribed"
+   },
+   {
+    "text": "whether",
+    "s": 64.604,
+    "e": 64.844,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "Detroit",
+    "s": 64.844,
+    "e": 65.244,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "matches.",
+    "s": 65.244,
+    "e": 65.644,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Would",
+    "s": 66.384,
+    "e": 66.584,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 66.584,
+    "e": 66.824,
+    "timing": "transcribed"
+   },
+   {
+    "text": "match",
+    "s": 66.824,
+    "e": 67.064,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Seattle\u2019s",
+    "s": 67.064,
+    "e": 67.584,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deal",
+    "s": 67.584,
+    "e": 67.764,
+    "timing": "transcribed"
+   },
+   {
+    "text": "if",
+    "s": 67.764,
+    "e": 68.004,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 68.004,
+    "e": 68.104,
+    "timing": "transcribed"
+   },
+   {
+    "text": "meant",
+    "s": 68.104,
+    "e": 68.244,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 68.244,
+    "e": 68.404,
+    "timing": "transcribed"
+   },
+   {
+    "text": "couldn\u2019t",
+    "s": 68.404,
+    "e": 68.684,
+    "timing": "transcribed"
+   },
+   {
+    "text": "trade",
+    "s": 68.684,
+    "e": 68.884,
+    "timing": "transcribed"
+   },
+   {
+    "text": "him",
+    "s": 68.884,
+    "e": 69.064,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 69.064,
+    "e": 69.224,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 69.224,
+    "e": 69.344,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year?",
+    "s": 69.344,
+    "e": 69.544,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1346 @@
+{
+ "audio": "/home/runner/work/video-studio/video-studio/state/runs/20261202-012245-5549/build/vo_edit_82b2ed894ed6.wav",
+ "onsets": [
+  0.06,
+  8.665,
+  19.067,
+  24.492,
+  34.112,
+  41.078,
+  49.121,
+  57.343,
+  63.068
+ ],
+ "lines": [
+  [
+   {
+    "text": "Simon",
+    "s": 0.06,
+    "e": 0.36,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Edvinsson",
+    "s": 0.36,
+    "e": 0.78,
+    "timing": "transcribed"
+   },
+   {
+    "text": "signed",
+    "s": 0.78,
+    "e": 1.24,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Seattle\u2019s",
+    "s": 1.24,
+    "e": 1.9,
+    "timing": "transcribed"
+   },
+   {
+    "text": "contract",
+    "s": 1.9,
+    "e": 2.26,
+    "timing": "transcribed"
+   },
+   {
+    "text": "offer,",
+    "s": 2.26,
+    "e": 2.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 3.065,
+    "e": 3.26,
+    "timing": "estimated"
+   },
+   {
+    "text": "Detroit",
+    "s": 3.26,
+    "e": 3.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 3.64,
+    "e": 3.92,
+    "timing": "transcribed"
+   },
+   {
+    "text": "still",
+    "s": 3.92,
+    "e": 4.22,
+    "timing": "transcribed"
+   },
+   {
+    "text": "keep",
+    "s": 4.22,
+    "e": 4.46,
+    "timing": "transcribed"
+   },
+   {
+    "text": "him",
+    "s": 4.46,
+    "e": 4.6,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 4.6,
+    "e": 4.76,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 4.76,
+    "e": 4.9,
+    "timing": "transcribed"
+   },
+   {
+    "text": "same",
+    "s": 4.9,
+    "e": 5.16,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deal.",
+    "s": 5.16,
+    "e": 5.42,
+    "timing": "transcribed"
+   },
+   {
+    "text": "I'm",
+    "s": 6.025,
+    "e": 6.266,
+    "timing": "estimated"
+   },
+   {
+    "text": "Leo",
+    "s": 6.266,
+    "e": 6.426,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Brooks,",
+    "s": 6.426,
+    "e": 6.786,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 6.786,
+    "e": 7.186,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Signal",
+    "s": 7.186,
+    "e": 7.486,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 7.486,
+    "e": 7.646,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Story.",
+    "s": 7.646,
+    "e": 7.986,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "On",
+    "s": 8.665,
+    "e": 8.823,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 8.823,
+    "e": 9.083,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first,",
+    "s": 9.083,
+    "e": 9.463,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 9.803,
+    "e": 10.043,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Detroit",
+    "s": 10.043,
+    "e": 10.463,
+    "timing": "transcribed"
+   },
+   {
+    "text": "defenseman",
+    "s": 10.463,
+    "e": 10.983,
+    "timing": "transcribed"
+   },
+   {
+    "text": "signed",
+    "s": 10.983,
+    "e": 11.503,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 11.503,
+    "e": 11.723,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 11.723,
+    "e": 11.863,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hockey",
+    "s": 11.863,
+    "e": 12.103,
+    "timing": "transcribed"
+   },
+   {
+    "text": "league",
+    "s": 12.103,
+    "e": 12.363,
+    "timing": "transcribed"
+   },
+   {
+    "text": "calls",
+    "s": 12.363,
+    "e": 12.723,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 12.723,
+    "e": 12.963,
+    "timing": "transcribed"
+   },
+   {
+    "text": "offer",
+    "s": 12.963,
+    "e": 13.303,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sheet:",
+    "s": 13.303,
+    "e": 13.603,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 14.023,
+    "e": 14.143,
+    "timing": "transcribed"
+   },
+   {
+    "text": "contract",
+    "s": 14.143,
+    "e": 14.603,
+    "timing": "transcribed"
+   },
+   {
+    "text": "offer",
+    "s": 14.603,
+    "e": 14.983,
+    "timing": "transcribed"
+   },
+   {
+    "text": "his",
+    "s": 14.983,
+    "e": 15.183,
+    "timing": "transcribed"
+   },
+   {
+    "text": "old",
+    "s": 15.183,
+    "e": 15.443,
+    "timing": "transcribed"
+   },
+   {
+    "text": "team",
+    "s": 15.443,
+    "e": 15.663,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 15.663,
+    "e": 15.843,
+    "timing": "transcribed"
+   },
+   {
+    "text": "match.",
+    "s": 15.843,
+    "e": 16.163,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Seattle\u2019s",
+    "s": 16.663,
+    "e": 17.243,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deal",
+    "s": 17.243,
+    "e": 17.383,
+    "timing": "transcribed"
+   },
+   {
+    "text": "runs",
+    "s": 17.383,
+    "e": 17.763,
+    "timing": "transcribed"
+   },
+   {
+    "text": "two",
+    "s": 17.763,
+    "e": 18.063,
+    "timing": "transcribed"
+   },
+   {
+    "text": "years.",
+    "s": 18.063,
+    "e": 18.403,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Edvinsson",
+    "s": 19.067,
+    "e": 19.443,
+    "timing": "transcribed"
+   },
+   {
+    "text": "had",
+    "s": 19.443,
+    "e": 19.783,
+    "timing": "transcribed"
+   },
+   {
+    "text": "left",
+    "s": 19.783,
+    "e": 20.043,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Detroit\u2019s",
+    "s": 20.043,
+    "e": 20.563,
+    "timing": "transcribed"
+   },
+   {
+    "text": "training",
+    "s": 20.563,
+    "e": 20.763,
+    "timing": "transcribed"
+   },
+   {
+    "text": "camp",
+    "s": 20.763,
+    "e": 21.123,
+    "timing": "transcribed"
+   },
+   {
+    "text": "without",
+    "s": 21.123,
+    "e": 21.463,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 21.463,
+    "e": 21.623,
+    "timing": "transcribed"
+   },
+   {
+    "text": "contract",
+    "s": 21.623,
+    "e": 22.043,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 22.489,
+    "e": 22.603,
+    "timing": "estimated"
+   },
+   {
+    "text": "hadn\u2019t",
+    "s": 22.603,
+    "e": 22.923,
+    "timing": "transcribed"
+   },
+   {
+    "text": "played",
+    "s": 22.923,
+    "e": 23.103,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 23.103,
+    "e": 23.243,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 23.243,
+    "e": 23.423,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 23.423,
+    "e": 23.643,
+    "timing": "transcribed"
+   },
+   {
+    "text": "season.",
+    "s": 23.923,
+    "e": 23.981,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "He",
+    "s": 24.492,
+    "e": 24.603,
+    "timing": "transcribed"
+   },
+   {
+    "text": "needed",
+    "s": 24.603,
+    "e": 24.843,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 24.843,
+    "e": 25.063,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sign",
+    "s": 25.063,
+    "e": 25.303,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 25.303,
+    "e": 25.523,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 25.523,
+    "e": 25.823,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first",
+    "s": 25.823,
+    "e": 26.483,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 26.483,
+    "e": 26.643,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stay",
+    "s": 26.643,
+    "e": 26.963,
+    "timing": "transcribed"
+   },
+   {
+    "text": "eligible",
+    "s": 26.963,
+    "e": 27.363,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 27.363,
+    "e": 27.683,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 27.683,
+    "e": 27.803,
+    "timing": "transcribed"
+   },
+   {
+    "text": "NHL",
+    "s": 27.803,
+    "e": 28.283,
+    "timing": "transcribed"
+   },
+   {
+    "text": "season,",
+    "s": 28.283,
+    "e": 28.703,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 29.123,
+    "e": 29.243,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he",
+    "s": 29.243,
+    "e": 29.423,
+    "timing": "transcribed"
+   },
+   {
+    "text": "made",
+    "s": 29.423,
+    "e": 29.603,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it.",
+    "s": 29.603,
+    "e": 29.843,
+    "timing": "transcribed"
+   },
+   {
+    "text": "But",
+    "s": 30.388,
+    "e": 30.628,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 30.628,
+    "e": 30.908,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deadline",
+    "s": 30.908,
+    "e": 31.408,
+    "timing": "transcribed"
+   },
+   {
+    "text": "settled",
+    "s": 31.408,
+    "e": 31.788,
+    "timing": "transcribed"
+   },
+   {
+    "text": "whether",
+    "s": 31.788,
+    "e": 32.068,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he",
+    "s": 32.068,
+    "e": 32.308,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 32.308,
+    "e": 32.448,
+    "timing": "transcribed"
+   },
+   {
+    "text": "play,",
+    "s": 32.448,
+    "e": 32.748,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 32.928,
+    "e": 33.168,
+    "timing": "transcribed"
+   },
+   {
+    "text": "where.",
+    "s": 33.168,
+    "e": 33.508,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Detroit",
+    "s": 34.112,
+    "e": 34.407,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 34.407,
+    "e": 34.647,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 34.647,
+    "e": 34.827,
+    "timing": "transcribed"
+   },
+   {
+    "text": "own",
+    "s": 34.827,
+    "e": 35.007,
+    "timing": "transcribed"
+   },
+   {
+    "text": "clock:",
+    "s": 35.007,
+    "e": 35.307,
+    "timing": "transcribed"
+   },
+   {
+    "text": "under",
+    "s": 35.782,
+    "e": 36.007,
+    "timing": "estimated"
+   },
+   {
+    "text": "NHL",
+    "s": 36.007,
+    "e": 36.447,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rules,",
+    "s": 36.447,
+    "e": 36.827,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 37.187,
+    "e": 37.287,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Red",
+    "s": 37.287,
+    "e": 37.467,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Wings",
+    "s": 37.467,
+    "e": 37.647,
+    "timing": "transcribed"
+   },
+   {
+    "text": "get",
+    "s": 37.647,
+    "e": 37.907,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seven",
+    "s": 37.907,
+    "e": 38.307,
+    "timing": "transcribed"
+   },
+   {
+    "text": "days",
+    "s": 38.307,
+    "e": 38.587,
+    "timing": "transcribed"
+   },
+   {
+    "text": "from",
+    "s": 38.587,
+    "e": 38.847,
+    "timing": "transcribed"
+   },
+   {
+    "text": "receiving",
+    "s": 38.847,
+    "e": 39.187,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 39.187,
+    "e": 39.427,
+    "timing": "transcribed"
+   },
+   {
+    "text": "offer",
+    "s": 39.427,
+    "e": 39.687,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 39.687,
+    "e": 40.007,
+    "timing": "transcribed"
+   },
+   {
+    "text": "match",
+    "s": 40.007,
+    "e": 40.227,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it.",
+    "s": 40.227,
+    "e": 40.472,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "And",
+    "s": 41.078,
+    "e": 41.227,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matching",
+    "s": 41.227,
+    "e": 41.627,
+    "timing": "transcribed"
+   },
+   {
+    "text": "isn\u2019t",
+    "s": 41.627,
+    "e": 42.087,
+    "timing": "transcribed"
+   },
+   {
+    "text": "just",
+    "s": 42.087,
+    "e": 42.367,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 42.367,
+    "e": 42.527,
+    "timing": "transcribed"
+   },
+   {
+    "text": "technicality.",
+    "s": 42.527,
+    "e": 43.227,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Sportsnet",
+    "s": 43.648,
+    "e": 44.187,
+    "timing": "estimated"
+   },
+   {
+    "text": "counted",
+    "s": 44.187,
+    "e": 44.607,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ten",
+    "s": 44.607,
+    "e": 44.927,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matches",
+    "s": 44.927,
+    "e": 45.367,
+    "timing": "transcribed"
+   },
+   {
+    "text": "among",
+    "s": 45.367,
+    "e": 45.687,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fourteen",
+    "s": 45.687,
+    "e": 46.227,
+    "timing": "transcribed"
+   },
+   {
+    "text": "signed",
+    "s": 46.227,
+    "e": 46.627,
+    "timing": "transcribed"
+   },
+   {
+    "text": "offer",
+    "s": 46.627,
+    "e": 46.947,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sheets",
+    "s": 46.947,
+    "e": 47.227,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 47.227,
+    "e": 47.487,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 47.487,
+    "e": 47.647,
+    "timing": "transcribed"
+   },
+   {
+    "text": "salary-cap",
+    "s": 47.927,
+    "e": 48.207,
+    "timing": "transcribed"
+   },
+   {
+    "text": "era.",
+    "s": 48.207,
+    "e": 48.521,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "If",
+    "s": 49.121,
+    "e": 49.243,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Detroit",
+    "s": 49.243,
+    "e": 49.583,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matches,",
+    "s": 49.583,
+    "e": 50.043,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Edvinsson",
+    "s": 50.445,
+    "e": 50.803,
+    "timing": "estimated"
+   },
+   {
+    "text": "stays",
+    "s": 50.803,
+    "e": 51.223,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 51.223,
+    "e": 51.463,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 51.463,
+    "e": 51.603,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Red",
+    "s": 51.603,
+    "e": 51.743,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Wings",
+    "s": 51.743,
+    "e": 51.963,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 51.963,
+    "e": 52.203,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 52.203,
+    "e": 52.363,
+    "timing": "transcribed"
+   },
+   {
+    "text": "same",
+    "s": 52.363,
+    "e": 52.603,
+    "timing": "transcribed"
+   },
+   {
+    "text": "terms",
+    "s": 52.603,
+    "e": 52.903,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he",
+    "s": 52.903,
+    "e": 53.103,
+    "timing": "transcribed"
+   },
+   {
+    "text": "signed",
+    "s": 53.103,
+    "e": 53.343,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 53.343,
+    "e": 53.503,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Seattle.",
+    "s": 53.503,
+    "e": 53.863,
+    "timing": "transcribed"
+   },
+   {
+    "text": "If",
+    "s": 54.534,
+    "e": 54.64,
+    "timing": "estimated"
+   },
+   {
+    "text": "Detroit",
+    "s": 54.64,
+    "e": 54.96,
+    "timing": "transcribed"
+   },
+   {
+    "text": "passes,",
+    "s": 54.96,
+    "e": 55.4,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he",
+    "s": 55.82,
+    "e": 55.92,
+    "timing": "transcribed"
+   },
+   {
+    "text": "joins",
+    "s": 55.92,
+    "e": 56.2,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 56.2,
+    "e": 56.38,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Kraken.",
+    "s": 56.38,
+    "e": 56.62,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "But",
+    "s": 57.343,
+    "e": 57.477,
+    "timing": "transcribed"
+   },
+   {
+    "text": "there\u2019s",
+    "s": 57.477,
+    "e": 57.697,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 57.697,
+    "e": 57.797,
+    "timing": "transcribed"
+   },
+   {
+    "text": "catch",
+    "s": 57.797,
+    "e": 57.997,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 57.997,
+    "e": 58.217,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Detroit:",
+    "s": 58.217,
+    "e": 58.517,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 59.077,
+    "e": 59.197,
+    "timing": "estimated"
+   },
+   {
+    "text": "match",
+    "s": 59.197,
+    "e": 59.417,
+    "timing": "transcribed"
+   },
+   {
+    "text": "means",
+    "s": 59.417,
+    "e": 59.717,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 59.717,
+    "e": 59.937,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Red",
+    "s": 59.937,
+    "e": 60.097,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Wings",
+    "s": 60.097,
+    "e": 60.277,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can\u2019t",
+    "s": 60.277,
+    "e": 60.777,
+    "timing": "transcribed"
+   },
+   {
+    "text": "trade",
+    "s": 60.777,
+    "e": 60.937,
+    "timing": "transcribed"
+   },
+   {
+    "text": "him",
+    "s": 60.937,
+    "e": 61.117,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 61.117,
+    "e": 61.317,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 61.317,
+    "e": 61.577,
+    "timing": "transcribed"
+   },
+   {
+    "text": "calendar",
+    "s": 61.577,
+    "e": 61.897,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year.",
+    "s": 61.897,
+    "e": 62.237,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "The",
+    "s": 63.068,
+    "e": 63.154,
+    "timing": "transcribed"
+   },
+   {
+    "text": "next",
+    "s": 63.154,
+    "e": 63.374,
+    "timing": "transcribed"
+   },
+   {
+    "text": "thing",
+    "s": 63.374,
+    "e": 63.594,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 63.594,
+    "e": 63.754,
+    "timing": "transcribed"
+   },
+   {
+    "text": "watch",
+    "s": 63.754,
+    "e": 64.014,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 64.014,
+    "e": 64.354,
+    "timing": "transcribed"
+   },
+   {
+    "text": "whether",
+    "s": 64.354,
+    "e": 64.594,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Detroit",
+    "s": 64.594,
+    "e": 64.994,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matches.",
+    "s": 64.994,
+    "e": 65.394,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Would",
+    "s": 66.134,
+    "e": 66.334,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 66.334,
+    "e": 66.574,
+    "timing": "transcribed"
+   },
+   {
+    "text": "match",
+    "s": 66.574,
+    "e": 66.814,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Seattle\u2019s",
+    "s": 66.814,
+    "e": 67.334,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deal",
+    "s": 67.334,
+    "e": 67.514,
+    "timing": "transcribed"
+   },
+   {
+    "text": "if",
+    "s": 67.514,
+    "e": 67.754,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 67.754,
+    "e": 67.854,
+    "timing": "transcribed"
+   },
+   {
+    "text": "meant",
+    "s": 67.854,
+    "e": 67.994,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 67.994,
+    "e": 68.154,
+    "timing": "transcribed"
+   },
+   {
+    "text": "couldn\u2019t",
+    "s": 68.154,
+    "e": 68.434,
+    "timing": "transcribed"
+   },
+   {
+    "text": "trade",
+    "s": 68.434,
+    "e": 68.634,
+    "timing": "transcribed"
+   },
+   {
+    "text": "him",
+    "s": 68.634,
+    "e": 68.814,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 68.814,
+    "e": 68.974,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 68.974,
+    "e": 69.094,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year?",
+    "s": 69.094,
+    "e": 69.294,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 69.604,
+ "duration": 69.604,
+ "pauses": [
+  [
+   2.683,
+   3.065
+  ],
+  [
+   5.425,
+   6.025
+  ],
+  [
+   8.065,
+   8.665
+  ],
+  [
+   13.64,
+   14.04
+  ],
+  [
+   16.217,
+   16.675
+  ],
+  [
+   18.498,
+   19.067
+  ],
+  [
+   22.108,
+   22.489
+  ],
+  [
+   23.981,
+   24.492
+  ],
+  [
+   28.758,
+   29.108
+  ],
+  [
+   29.804,
+   30.404
+  ],
+  [
+   33.512,
+   34.112
+  ],
+  [
+   35.401,
+   35.782
+  ],
+  [
+   36.905,
+   37.18
+  ],
+  [
+   40.472,
+   41.078
+  ],
+  [
+   43.198,
+   43.648
+  ],
+  [
+   48.521,
+   49.121
+  ],
+  [
+   50.14,
+   50.445
+  ],
+  [
+   53.934,
+   54.534
+  ],
+  [
+   55.587,
+   55.84
+  ],
+  [
+   56.742,
+   57.342
+  ],
+  [
+   58.613,
+   59.077
+  ],
+  [
+   62.268,
+   63.068
+  ],
+  [
+   65.59,
+   66.144
+  ]
+ ],
+ "matched_words": 202,
+ "total_words": 202,
+ "removed": 0.8,
+ "added": 0.06
+}
