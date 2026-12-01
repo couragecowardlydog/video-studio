@@ -1,0 +1,1339 @@
+{
+ "audio": "/home/runner/work/video-studio/video-studio/state/runs/20261201-133021-d738/build/vo_edit_f0c3f3581acf.wav",
+ "onsets": [
+  0.0,
+  6.278,
+  17.003,
+  24.243,
+  32.079,
+  34.491,
+  40.662,
+  46.484,
+  57.017,
+  62.612
+ ],
+ "lines": [
+  [
+   {
+    "text": "Bangladesh",
+    "s": 0.0,
+    "e": 0.4,
+    "timing": "transcribed"
+   },
+   {
+    "text": "have",
+    "s": 0.4,
+    "e": 0.72,
+    "timing": "transcribed"
+   },
+   {
+    "text": "already",
+    "s": 0.72,
+    "e": 1.16,
+    "timing": "transcribed"
+   },
+   {
+    "text": "won",
+    "s": 1.16,
+    "e": 1.4,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 1.4,
+    "e": 1.54,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one-day",
+    "s": 1.74,
+    "e": 1.98,
+    "timing": "transcribed"
+   },
+   {
+    "text": "series",
+    "s": 1.98,
+    "e": 2.26,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 2.26,
+    "e": 2.52,
+    "timing": "transcribed"
+   },
+   {
+    "text": "South",
+    "s": 2.52,
+    "e": 2.72,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Africa,",
+    "s": 2.72,
+    "e": 3.14,
+    "timing": "transcribed"
+   },
+   {
+    "text": "so",
+    "s": 3.565,
+    "e": 3.86,
+    "timing": "estimated"
+   },
+   {
+    "text": "why",
+    "s": 4.185,
+    "e": 4.44,
+    "timing": "estimated"
+   },
+   {
+    "text": "isn't",
+    "s": 4.44,
+    "e": 4.7,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 4.7,
+    "e": 4.9,
+    "timing": "transcribed"
+   },
+   {
+    "text": "enough",
+    "s": 4.9,
+    "e": 5.22,
+    "timing": "transcribed"
+   },
+   {
+    "text": "now?",
+    "s": 5.22,
+    "e": 5.62,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "I'm",
+    "s": 6.278,
+    "e": 6.562,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Leo",
+    "s": 6.562,
+    "e": 6.722,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Brooks,",
+    "s": 6.722,
+    "e": 7.062,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 7.062,
+    "e": 7.522,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Signal",
+    "s": 7.522,
+    "e": 7.862,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 7.862,
+    "e": 8.182,
+    "timing": "estimated"
+   },
+   {
+    "text": "Story.",
+    "s": 8.182,
+    "e": 8.522,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bangladesh",
+    "s": 9.184,
+    "e": 9.542,
+    "timing": "estimated"
+   },
+   {
+    "text": "face",
+    "s": 9.542,
+    "e": 9.962,
+    "timing": "transcribed"
+   },
+   {
+    "text": "South",
+    "s": 9.962,
+    "e": 10.262,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Africa",
+    "s": 10.262,
+    "e": 10.642,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 10.642,
+    "e": 11.002,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Buffalo",
+    "s": 11.002,
+    "e": 11.322,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Park",
+    "s": 11.322,
+    "e": 11.702,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 11.702,
+    "e": 12.002,
+    "timing": "transcribed"
+   },
+   {
+    "text": "KuGompo",
+    "s": 12.002,
+    "e": 12.482,
+    "timing": "transcribed"
+   },
+   {
+    "text": "City,",
+    "s": 12.482,
+    "e": 12.862,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 13.306,
+    "e": 13.402,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 13.402,
+    "e": 13.562,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first",
+    "s": 13.562,
+    "e": 13.822,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 13.822,
+    "e": 14.062,
+    "timing": "transcribed"
+   },
+   {
+    "text": "three",
+    "s": 14.062,
+    "e": 14.422,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matches",
+    "s": 14.422,
+    "e": 14.902,
+    "timing": "transcribed"
+   },
+   {
+    "text": "scheduled",
+    "s": 14.902,
+    "e": 15.262,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 15.262,
+    "e": 15.562,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 15.562,
+    "e": 15.842,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first.",
+    "s": 15.842,
+    "e": 16.202,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Captain",
+    "s": 17.003,
+    "e": 17.341,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Litton",
+    "s": 17.341,
+    "e": 17.601,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Das",
+    "s": 17.601,
+    "e": 17.941,
+    "timing": "transcribed"
+   },
+   {
+    "text": "told",
+    "s": 17.941,
+    "e": 18.321,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cricinfo",
+    "s": 18.321,
+    "e": 18.881,
+    "timing": "transcribed"
+   },
+   {
+    "text": "his",
+    "s": 18.881,
+    "e": 19.161,
+    "timing": "transcribed"
+   },
+   {
+    "text": "team",
+    "s": 19.161,
+    "e": 19.401,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hasn't",
+    "s": 19.401,
+    "e": 19.781,
+    "timing": "transcribed"
+   },
+   {
+    "text": "coped",
+    "s": 19.781,
+    "e": 20.061,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 20.061,
+    "e": 20.181,
+    "timing": "transcribed"
+   },
+   {
+    "text": "opponents",
+    "s": 20.181,
+    "e": 20.541,
+    "timing": "transcribed"
+   },
+   {
+    "text": "away",
+    "s": 20.541,
+    "e": 20.841,
+    "timing": "transcribed"
+   },
+   {
+    "text": "from",
+    "s": 20.841,
+    "e": 21.041,
+    "timing": "transcribed"
+   },
+   {
+    "text": "home.",
+    "s": 21.041,
+    "e": 21.281,
+    "timing": "transcribed"
+   },
+   {
+    "text": "And",
+    "s": 21.928,
+    "e": 22.041,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 22.041,
+    "e": 22.181,
+    "timing": "transcribed"
+   },
+   {
+    "text": "contrast",
+    "s": 22.181,
+    "e": 22.681,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 22.681,
+    "e": 23.061,
+    "timing": "transcribed"
+   },
+   {
+    "text": "striking.",
+    "s": 23.061,
+    "e": 23.541,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Earlier",
+    "s": 24.243,
+    "e": 24.394,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 24.394,
+    "e": 24.754,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year,",
+    "s": 24.754,
+    "e": 25.114,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bangladesh",
+    "s": 25.554,
+    "e": 25.794,
+    "timing": "transcribed"
+   },
+   {
+    "text": "won",
+    "s": 25.794,
+    "e": 26.234,
+    "timing": "transcribed"
+   },
+   {
+    "text": "three",
+    "s": 26.234,
+    "e": 26.594,
+    "timing": "transcribed"
+   },
+   {
+    "text": "straight",
+    "s": 26.594,
+    "e": 27.034,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one-day",
+    "s": 27.334,
+    "e": 27.574,
+    "timing": "transcribed"
+   },
+   {
+    "text": "series",
+    "s": 27.574,
+    "e": 27.914,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 27.914,
+    "e": 28.114,
+    "timing": "transcribed"
+   },
+   {
+    "text": "home,",
+    "s": 28.114,
+    "e": 28.434,
+    "timing": "transcribed"
+   },
+   {
+    "text": "beating",
+    "s": 28.804,
+    "e": 28.974,
+    "timing": "estimated"
+   },
+   {
+    "text": "Pakistan,",
+    "s": 28.974,
+    "e": 29.634,
+    "timing": "transcribed"
+   },
+   {
+    "text": "New",
+    "s": 30.054,
+    "e": 30.174,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Zealand",
+    "s": 30.174,
+    "e": 30.574,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 30.794,
+    "e": 30.874,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Australia.",
+    "s": 30.874,
+    "e": 31.434,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "But",
+    "s": 32.079,
+    "e": 32.18,
+    "timing": "transcribed"
+   },
+   {
+    "text": "they",
+    "s": 32.18,
+    "e": 32.34,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lost",
+    "s": 32.34,
+    "e": 32.58,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 32.58,
+    "e": 32.84,
+    "timing": "transcribed"
+   },
+   {
+    "text": "series",
+    "s": 32.84,
+    "e": 33.12,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 33.12,
+    "e": 33.36,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Zimbabwe.",
+    "s": 33.36,
+    "e": 33.68,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Then",
+    "s": 34.491,
+    "e": 34.811,
+    "timing": "transcribed"
+   },
+   {
+    "text": "defeats",
+    "s": 34.811,
+    "e": 35.211,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 35.211,
+    "e": 35.511,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Zimbabwe",
+    "s": 35.511,
+    "e": 35.971,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 35.971,
+    "e": 36.351,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Afghanistan",
+    "s": 36.351,
+    "e": 37.031,
+    "timing": "transcribed"
+   },
+   {
+    "text": "knocked",
+    "s": 37.031,
+    "e": 37.631,
+    "timing": "transcribed"
+   },
+   {
+    "text": "them",
+    "s": 37.631,
+    "e": 37.831,
+    "timing": "transcribed"
+   },
+   {
+    "text": "out",
+    "s": 37.831,
+    "e": 37.991,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 37.991,
+    "e": 38.071,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 38.071,
+    "e": 38.191,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tournament",
+    "s": 38.191,
+    "e": 38.471,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 38.471,
+    "e": 38.751,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 38.751,
+    "e": 38.851,
+    "timing": "transcribed"
+   },
+   {
+    "text": "United",
+    "s": 38.851,
+    "e": 39.131,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Arab",
+    "s": 39.131,
+    "e": 39.491,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Emirates.",
+    "s": 39.491,
+    "e": 39.851,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Now",
+    "s": 40.662,
+    "e": 40.926,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Litton",
+    "s": 40.926,
+    "e": 41.186,
+    "timing": "transcribed"
+   },
+   {
+    "text": "wants",
+    "s": 41.186,
+    "e": 41.526,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 41.526,
+    "e": 41.786,
+    "timing": "transcribed"
+   },
+   {
+    "text": "South",
+    "s": 41.786,
+    "e": 42.026,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Africa",
+    "s": 42.026,
+    "e": 42.426,
+    "timing": "transcribed"
+   },
+   {
+    "text": "series",
+    "s": 42.426,
+    "e": 42.706,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 42.706,
+    "e": 43.006,
+    "timing": "transcribed"
+   },
+   {
+    "text": "help",
+    "s": 43.006,
+    "e": 43.166,
+    "timing": "transcribed"
+   },
+   {
+    "text": "build",
+    "s": 43.166,
+    "e": 43.486,
+    "timing": "transcribed"
+   },
+   {
+    "text": "his",
+    "s": 43.486,
+    "e": 43.746,
+    "timing": "transcribed"
+   },
+   {
+    "text": "team",
+    "s": 43.746,
+    "e": 44.006,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 44.006,
+    "e": 44.206,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 44.206,
+    "e": 44.326,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 44.326,
+    "e": 44.756,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-seven",
+    "s": 44.756,
+    "e": 45.186,
+    "timing": "estimated"
+   },
+   {
+    "text": "World",
+    "s": 45.186,
+    "e": 45.486,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cup.",
+    "s": 45.486,
+    "e": 45.806,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "That",
+    "s": 46.484,
+    "e": 46.676,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 46.676,
+    "e": 46.976,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-two",
+    "s": 46.976,
+    "e": 47.276,
+    "timing": "estimated"
+   },
+   {
+    "text": "win",
+    "s": 47.276,
+    "e": 47.776,
+    "timing": "transcribed"
+   },
+   {
+    "text": "showed",
+    "s": 47.776,
+    "e": 48.096,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bangladesh",
+    "s": 48.096,
+    "e": 48.596,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 48.596,
+    "e": 48.896,
+    "timing": "transcribed"
+   },
+   {
+    "text": "do",
+    "s": 48.896,
+    "e": 49.056,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 49.056,
+    "e": 49.196,
+    "timing": "transcribed"
+   },
+   {
+    "text": "there.",
+    "s": 49.196,
+    "e": 49.456,
+    "timing": "transcribed"
+   },
+   {
+    "text": "But",
+    "s": 49.456,
+    "e": 50.172,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 50.172,
+    "e": 50.312,
+    "timing": "transcribed"
+   },
+   {
+    "text": "good",
+    "s": 50.312,
+    "e": 50.532,
+    "timing": "transcribed"
+   },
+   {
+    "text": "opener",
+    "s": 50.532,
+    "e": 50.832,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 50.832,
+    "e": 51.132,
+    "timing": "transcribed"
+   },
+   {
+    "text": "just",
+    "s": 51.132,
+    "e": 51.352,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 51.352,
+    "e": 51.652,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sign:",
+    "s": 51.652,
+    "e": 52.012,
+    "timing": "transcribed"
+   },
+   {
+    "text": "watch",
+    "s": 52.587,
+    "e": 52.812,
+    "timing": "estimated"
+   },
+   {
+    "text": "how",
+    "s": 52.812,
+    "e": 53.032,
+    "timing": "transcribed"
+   },
+   {
+    "text": "they",
+    "s": 53.032,
+    "e": 53.172,
+    "timing": "transcribed"
+   },
+   {
+    "text": "adjust",
+    "s": 53.172,
+    "e": 53.492,
+    "timing": "transcribed"
+   },
+   {
+    "text": "when",
+    "s": 53.492,
+    "e": 53.712,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 53.712,
+    "e": 53.832,
+    "timing": "transcribed"
+   },
+   {
+    "text": "plan",
+    "s": 53.832,
+    "e": 54.052,
+    "timing": "transcribed"
+   },
+   {
+    "text": "isn't",
+    "s": 54.052,
+    "e": 54.412,
+    "timing": "transcribed"
+   },
+   {
+    "text": "working,",
+    "s": 54.412,
+    "e": 54.752,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 55.188,
+    "e": 55.292,
+    "timing": "estimated"
+   },
+   {
+    "text": "whether",
+    "s": 55.292,
+    "e": 55.492,
+    "timing": "transcribed"
+   },
+   {
+    "text": "they",
+    "s": 55.492,
+    "e": 55.712,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 55.712,
+    "e": 55.852,
+    "timing": "transcribed"
+   },
+   {
+    "text": "do",
+    "s": 55.852,
+    "e": 55.992,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 55.992,
+    "e": 56.092,
+    "timing": "transcribed"
+   },
+   {
+    "text": "again.",
+    "s": 56.092,
+    "e": 56.372,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Two",
+    "s": 57.017,
+    "e": 57.215,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 57.215,
+    "e": 57.415,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matches",
+    "s": 57.415,
+    "e": 57.715,
+    "timing": "transcribed"
+   },
+   {
+    "text": "follow,",
+    "s": 57.715,
+    "e": 58.115,
+    "timing": "transcribed"
+   },
+   {
+    "text": "then",
+    "s": 58.495,
+    "e": 58.635,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 58.635,
+    "e": 58.855,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tri-nation",
+    "s": 59.015,
+    "e": 59.295,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tournament",
+    "s": 59.295,
+    "e": 59.635,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 59.635,
+    "e": 60.015,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 60.015,
+    "e": 60.135,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Asia",
+    "s": 60.135,
+    "e": 60.415,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cup",
+    "s": 60.415,
+    "e": 60.655,
+    "timing": "transcribed"
+   },
+   {
+    "text": "are",
+    "s": 60.655,
+    "e": 61.135,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 61.135,
+    "e": 61.295,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 61.295,
+    "e": 61.435,
+    "timing": "transcribed"
+   },
+   {
+    "text": "schedule.",
+    "s": 61.435,
+    "e": 61.735,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "One",
+    "s": 62.612,
+    "e": 62.879,
+    "timing": "transcribed"
+   },
+   {
+    "text": "win",
+    "s": 62.879,
+    "e": 63.099,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 63.099,
+    "e": 63.359,
+    "timing": "transcribed"
+   },
+   {
+    "text": "start",
+    "s": 63.359,
+    "e": 63.659,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 63.659,
+    "e": 63.799,
+    "timing": "transcribed"
+   },
+   {
+    "text": "answer,",
+    "s": 63.799,
+    "e": 64.119,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 64.518,
+    "e": 64.659,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 64.659,
+    "e": 64.859,
+    "timing": "transcribed"
+   },
+   {
+    "text": "series",
+    "s": 64.859,
+    "e": 65.119,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tells",
+    "s": 65.119,
+    "e": 65.419,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 65.419,
+    "e": 65.599,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more.",
+    "s": 65.599,
+    "e": 65.819,
+    "timing": "transcribed"
+   },
+   {
+    "text": "What",
+    "s": 66.454,
+    "e": 66.674,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 66.674,
+    "e": 66.894,
+    "timing": "transcribed"
+   },
+   {
+    "text": "convince",
+    "s": 66.894,
+    "e": 67.214,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 67.214,
+    "e": 67.454,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more:",
+    "s": 67.454,
+    "e": 67.694,
+    "timing": "transcribed"
+   },
+   {
+    "text": "winning",
+    "s": 68.198,
+    "e": 68.434,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 68.434,
+    "e": 68.674,
+    "timing": "transcribed"
+   },
+   {
+    "text": "opener,",
+    "s": 68.674,
+    "e": 68.994,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 69.402,
+    "e": 69.494,
+    "timing": "estimated"
+   },
+   {
+    "text": "making",
+    "s": 69.494,
+    "e": 69.734,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 69.734,
+    "e": 69.934,
+    "timing": "transcribed"
+   },
+   {
+    "text": "adjustment",
+    "s": 69.934,
+    "e": 70.314,
+    "timing": "transcribed"
+   },
+   {
+    "text": "work",
+    "s": 70.314,
+    "e": 70.694,
+    "timing": "transcribed"
+   },
+   {
+    "text": "again",
+    "s": 70.694,
+    "e": 70.994,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 70.994,
+    "e": 71.234,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 71.234,
+    "e": 71.354,
+    "timing": "transcribed"
+   },
+   {
+    "text": "next",
+    "s": 71.354,
+    "e": 71.574,
+    "timing": "transcribed"
+   },
+   {
+    "text": "match?",
+    "s": 71.574,
+    "e": 71.834,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 72.174,
+ "duration": 72.174,
+ "pauses": [
+  [
+   3.248,
+   3.565
+  ],
+  [
+   3.907,
+   4.185
+  ],
+  [
+   5.678,
+   6.278
+  ],
+  [
+   8.575,
+   9.184
+  ],
+  [
+   12.905,
+   13.306
+  ],
+  [
+   16.404,
+   17.004
+  ],
+  [
+   21.343,
+   21.928
+  ],
+  [
+   23.643,
+   24.243
+  ],
+  [
+   28.423,
+   28.804
+  ],
+  [
+   31.478,
+   32.078
+  ],
+  [
+   33.891,
+   34.491
+  ],
+  [
+   40.061,
+   40.661
+  ],
+  [
+   45.885,
+   46.485
+  ],
+  [
+   49.421,
+   50.021
+  ],
+  [
+   52.1,
+   52.587
+  ],
+  [
+   54.844,
+   55.188
+  ],
+  [
+   56.417,
+   57.017
+  ],
+  [
+   61.812,
+   62.612
+  ],
+  [
+   64.16,
+   64.518
+  ],
+  [
+   65.868,
+   66.468
+  ],
+  [
+   67.696,
+   68.198
+  ],
+  [
+   69.08,
+   69.402
+  ]
+ ],
+ "matched_words": 196,
+ "total_words": 201,
+ "removed": 1.53,
+ "added": 0.2
+}

@@ -1,0 +1,2013 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 193,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 28,
+    "queries": [
+     "cricket ball closeup"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-ball-closeup/36088022.mp4",
+    "in": 5.833,
+    "speed": 1.0,
+    "luma": 130.7,
+    "query": "cricket ball closeup",
+    "credit": {
+     "author": "Shulabh Singh  Chauhan",
+     "url": "https://www.pexels.com/video/exciting-cricket-match-on-sunny-day-36088022/"
+    },
+    "fit": 7,
+    "why": "Batter faces bowler during practice",
+    "judged": "vision",
+    "motion": "loop"
+   },
+   {
+    "start": 28,
+    "frames": 27,
+    "queries": [
+     "cricket team celebrating"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-team-celebrating/36631395.mp4",
+    "in": 21.15,
+    "speed": 1.0,
+    "luma": 119.5,
+    "query": "cricket team celebrating",
+    "credit": {
+     "author": "Shulabh Singh  Chauhan",
+     "url": "https://www.pexels.com/video/cricket-team-huddle-under-blue-sky-36631395/"
+    },
+    "fit": 7,
+    "why": "Cricketers gather in a team huddle",
+    "judged": "vision"
+   },
+   {
+    "start": 55,
+    "frames": 28,
+    "queries": [
+     "cricket stadium stands"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-stadium-stands/27745639.mp4",
+    "in": 12.9,
+    "speed": 1.0,
+    "luma": 107.8,
+    "query": "cricket stadium stands",
+    "credit": {
+     "author": "David Pickup |  Advertising & Marketing  \ud83c\uddec\ud83c\udde7",
+     "url": "https://www.pexels.com/video/an-aerial-view-of-the-cricket-stadium-27745639/"
+    },
+    "fit": 8,
+    "why": "Aerial view of cricket pitch and blue stands",
+    "judged": "vision"
+   },
+   {
+    "start": 83,
+    "frames": 27,
+    "queries": [
+     "cricket batter crease"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-batter-crease/32928952.mp4",
+    "in": 3.15,
+    "speed": 1.0,
+    "luma": 128.8,
+    "query": "cricket batter crease",
+    "credit": {
+     "author": "Gokuldham Nar",
+     "url": "https://www.pexels.com/video/dynamic-cricket-practice-session-outdoors-32928952/"
+    },
+    "fit": 8,
+    "why": "Batter swinging at ball in nets",
+    "judged": "vision"
+   },
+   {
+    "start": 110,
+    "frames": 28,
+    "queries": [
+     "cricket ball closeup"
+    ],
+    "punch": 22,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-ball-closeup/36088033.mp4",
+    "in": 4.4,
+    "speed": 1.0,
+    "luma": 124.1,
+    "query": "cricket ball closeup",
+    "credit": {
+     "author": "Shulabh Singh  Chauhan",
+     "url": "https://www.pexels.com/video/intense-cricket-match-in-action-on-field-36088033/"
+    },
+    "fit": 6,
+    "why": "Batter and bowler at the crease",
+    "judged": "vision"
+   },
+   {
+    "start": 138,
+    "frames": 27,
+    "queries": [
+     "cricket team celebrating"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-team-celebrating/36631394.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 134.4,
+    "query": "cricket team celebrating",
+    "credit": {
+     "author": "Shulabh Singh  Chauhan",
+     "url": "https://www.pexels.com/video/cricket-team-huddle-on-the-field-36631394/"
+    },
+    "fit": 7,
+    "why": "Cricket team huddles with hands together",
+    "judged": "vision"
+   },
+   {
+    "start": 165,
+    "frames": 28,
+    "queries": [
+     "cricket stadium stands"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-stadium-stands/27745649.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 114.8,
+    "query": "cricket stadium stands",
+    "credit": {
+     "author": "David Pickup |  Advertising & Marketing  \ud83c\uddec\ud83c\udde7",
+     "url": "https://www.pexels.com/video/an-aerial-view-of-the-cricket-stadium-in-london-27745649/"
+    },
+    "fit": 8,
+    "why": "Cricket ground with pitch and surrounding stands",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Bangladesh",
+    "s": 0.25,
+    "e": 0.65,
+    "timing": "transcribed"
+   },
+   {
+    "text": "have",
+    "s": 0.65,
+    "e": 0.97,
+    "timing": "transcribed"
+   },
+   {
+    "text": "already",
+    "s": 0.97,
+    "e": 1.41,
+    "timing": "transcribed"
+   },
+   {
+    "text": "won",
+    "s": 1.41,
+    "e": 1.65,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 1.65,
+    "e": 1.79,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one-day",
+    "s": 1.99,
+    "e": 2.23,
+    "timing": "transcribed"
+   },
+   {
+    "text": "series",
+    "s": 2.23,
+    "e": 2.51,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 2.51,
+    "e": 2.77,
+    "timing": "transcribed"
+   },
+   {
+    "text": "South",
+    "s": 2.77,
+    "e": 2.97,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Africa,",
+    "s": 2.97,
+    "e": 3.39,
+    "timing": "transcribed"
+   },
+   {
+    "text": "so",
+    "s": 3.815,
+    "e": 4.109999999999999,
+    "timing": "estimated"
+   },
+   {
+    "text": "why",
+    "s": 4.435,
+    "e": 4.69,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "isn't",
+    "s": 4.69,
+    "e": 4.95,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "that",
+    "s": 4.95,
+    "e": 5.15,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "enough",
+    "s": 5.15,
+    "e": 5.47,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "now?",
+    "s": 5.47,
+    "e": 5.87,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "graphic",
+  "start": 193,
+  "frames": 322,
+  "shots": [
+   {
+    "start": 193,
+    "frames": 322,
+    "queries": null,
+    "punch": null,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "I'm",
+    "s": 6.528,
+    "e": 6.812,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Leo",
+    "s": 6.812,
+    "e": 6.972,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Brooks,",
+    "s": 6.972,
+    "e": 7.312,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 7.312,
+    "e": 7.772,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Signal",
+    "s": 7.772,
+    "e": 8.112,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 8.112,
+    "e": 8.432,
+    "timing": "estimated"
+   },
+   {
+    "text": "Story.",
+    "s": 8.432,
+    "e": 8.772,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bangladesh",
+    "s": 9.434,
+    "e": 9.792,
+    "timing": "estimated"
+   },
+   {
+    "text": "face",
+    "s": 9.792,
+    "e": 10.212,
+    "timing": "transcribed"
+   },
+   {
+    "text": "South",
+    "s": 10.212,
+    "e": 10.512,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Africa",
+    "s": 10.512,
+    "e": 10.892,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 10.892,
+    "e": 11.252,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Buffalo",
+    "s": 11.252,
+    "e": 11.572,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Park",
+    "s": 11.572,
+    "e": 11.952,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 11.952,
+    "e": 12.252,
+    "timing": "transcribed"
+   },
+   {
+    "text": "KuGompo",
+    "s": 12.252,
+    "e": 12.732,
+    "timing": "transcribed"
+   },
+   {
+    "text": "City,",
+    "s": 12.732,
+    "e": 13.112,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 13.556,
+    "e": 13.652,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 13.652,
+    "e": 13.812,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first",
+    "s": 13.812,
+    "e": 14.072,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 14.072,
+    "e": 14.312,
+    "timing": "transcribed"
+   },
+   {
+    "text": "three",
+    "s": 14.312,
+    "e": 14.672,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matches",
+    "s": 14.672,
+    "e": 15.152,
+    "timing": "transcribed"
+   },
+   {
+    "text": "scheduled",
+    "s": 15.152,
+    "e": 15.512,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 15.512,
+    "e": 15.812,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 15.812,
+    "e": 16.092,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first.",
+    "s": 16.092,
+    "e": 16.452,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "text",
+  "start": 515,
+  "frames": 217,
+  "shots": [
+   {
+    "start": 515,
+    "frames": 56,
+    "queries": [
+     "cricket batter nets"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-batter-nets/37743499.mp4",
+    "in": 2.4,
+    "speed": 1.0,
+    "luma": 115.9,
+    "query": "cricket batter nets",
+    "credit": {
+     "author": "Joaquin Reyes Ramos",
+     "url": "https://www.pexels.com/video/cricketer-practicing-in-outdoor-net-session-37743499/"
+    },
+    "fit": 8,
+    "why": "Batter practicing shots inside net",
+    "judged": "vision"
+   },
+   {
+    "start": 571,
+    "frames": 50,
+    "queries": [
+     "cricket gloves bat"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-gloves-bat/38997475.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 138.2,
+    "query": "cricket gloves bat",
+    "credit": {
+     "author": "Sulabh Singh",
+     "url": "https://www.pexels.com/video/cricketer-practicing-batting-on-field-38997475/"
+    },
+    "fit": 7,
+    "why": "Batter practicing a shot outdoors",
+    "judged": "vision"
+   },
+   {
+    "start": 621,
+    "frames": 49,
+    "queries": [
+     "cricket batter practice"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-batter-practice/38997473.mp4",
+    "in": 14.9,
+    "speed": 1.0,
+    "luma": 159.3,
+    "query": "cricket batter practice",
+    "credit": {
+     "author": "Sulabh Singh",
+     "url": "https://www.pexels.com/video/young-cricketer-practicing-batting-shots-outdoors-38997473/"
+    },
+    "fit": 8,
+    "why": "Batter practicing shots in a net",
+    "judged": "vision"
+   },
+   {
+    "start": 670,
+    "frames": 62,
+    "queries": [
+     "cricket players field"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-players-field/40663292.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 146.8,
+    "query": "cricket players field",
+    "credit": {
+     "author": "LayG Traveller",
+     "url": "https://www.pexels.com/video/women-s-cricket-practice-on-sunny-day-40663292/"
+    },
+    "fit": 6,
+    "why": "Fielders move during cricket practice",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Captain",
+    "s": 17.253,
+    "e": 17.591,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Litton",
+    "s": 17.591,
+    "e": 17.851,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Das",
+    "s": 17.851,
+    "e": 18.191,
+    "timing": "transcribed"
+   },
+   {
+    "text": "told",
+    "s": 18.191,
+    "e": 18.571,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cricinfo",
+    "s": 18.571,
+    "e": 19.131,
+    "timing": "transcribed"
+   },
+   {
+    "text": "his",
+    "s": 19.131,
+    "e": 19.411,
+    "timing": "transcribed"
+   },
+   {
+    "text": "team",
+    "s": 19.411,
+    "e": 19.651,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hasn't",
+    "s": 19.651,
+    "e": 20.031,
+    "timing": "transcribed"
+   },
+   {
+    "text": "coped",
+    "s": 20.031,
+    "e": 20.311,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 20.311,
+    "e": 20.431,
+    "timing": "transcribed"
+   },
+   {
+    "text": "opponents",
+    "s": 20.431,
+    "e": 20.791,
+    "timing": "transcribed"
+   },
+   {
+    "text": "away",
+    "s": 20.791,
+    "e": 21.091,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "from",
+    "s": 21.091,
+    "e": 21.291,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "home.",
+    "s": 21.291,
+    "e": 21.531,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "And",
+    "s": 22.178,
+    "e": 22.291,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 22.291,
+    "e": 22.431,
+    "timing": "transcribed"
+   },
+   {
+    "text": "contrast",
+    "s": 22.431,
+    "e": 22.931,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 22.931,
+    "e": 23.311,
+    "timing": "transcribed"
+   },
+   {
+    "text": "striking.",
+    "s": 23.311,
+    "e": 23.791,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "graphic",
+  "start": 732,
+  "frames": 235,
+  "shots": [
+   {
+    "start": 732,
+    "frames": 235,
+    "queries": null,
+    "punch": 62,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Earlier",
+    "s": 24.493,
+    "e": 24.644,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 24.644,
+    "e": 25.004,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year,",
+    "s": 25.004,
+    "e": 25.364,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bangladesh",
+    "s": 25.804,
+    "e": 26.044,
+    "timing": "transcribed"
+   },
+   {
+    "text": "won",
+    "s": 26.044,
+    "e": 26.484,
+    "timing": "transcribed"
+   },
+   {
+    "text": "three",
+    "s": 26.484,
+    "e": 26.844,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "straight",
+    "s": 26.844,
+    "e": 27.284,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "one-day",
+    "s": 27.584,
+    "e": 27.824,
+    "timing": "transcribed"
+   },
+   {
+    "text": "series",
+    "s": 27.824,
+    "e": 28.164,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 28.164,
+    "e": 28.364,
+    "timing": "transcribed"
+   },
+   {
+    "text": "home,",
+    "s": 28.364,
+    "e": 28.684,
+    "timing": "transcribed"
+   },
+   {
+    "text": "beating",
+    "s": 29.054,
+    "e": 29.224,
+    "timing": "estimated"
+   },
+   {
+    "text": "Pakistan,",
+    "s": 29.224,
+    "e": 29.884,
+    "timing": "transcribed"
+   },
+   {
+    "text": "New",
+    "s": 30.304,
+    "e": 30.424,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Zealand",
+    "s": 30.424,
+    "e": 30.824,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 31.044,
+    "e": 31.124,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Australia.",
+    "s": 31.124,
+    "e": 31.684,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "text",
+  "start": 967,
+  "frames": 72,
+  "shots": [
+   {
+    "start": 967,
+    "frames": 38,
+    "queries": [
+     "cricket stumps crease"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-stumps-crease/37317981.mp4",
+    "in": 4.4,
+    "speed": 1.0,
+    "luma": 125.0,
+    "query": "cricket stumps crease",
+    "credit": {
+     "author": "Shulabh Singh  Chauhan",
+     "url": "https://www.pexels.com/video/exciting-cricket-match-on-sunny-day-37317981/"
+    },
+    "fit": 8,
+    "why": "Batter beside clearly visible stumps",
+    "judged": "vision"
+   },
+   {
+    "start": 1005,
+    "frames": 34,
+    "queries": [
+     "cricket players field"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-players-field/40380166.mp4",
+    "in": 0.9,
+    "speed": 1.0,
+    "luma": 158.8,
+    "query": "cricket players field",
+    "credit": {
+     "author": "LayG Traveller",
+     "url": "https://www.pexels.com/video/women-s-cricket-practice-in-sunny-australia-40380166/"
+    },
+    "fit": 7,
+    "why": "Distant players spread across cricket field",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "But",
+    "s": 32.329,
+    "e": 32.43,
+    "timing": "transcribed"
+   },
+   {
+    "text": "they",
+    "s": 32.43,
+    "e": 32.59,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lost",
+    "s": 32.59,
+    "e": 32.83,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 32.83,
+    "e": 33.09,
+    "timing": "transcribed"
+   },
+   {
+    "text": "series",
+    "s": 33.09,
+    "e": 33.37,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 33.37,
+    "e": 33.61,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Zimbabwe.",
+    "s": 33.61,
+    "e": 33.93,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "graphic",
+  "start": 1039,
+  "frames": 185,
+  "shots": [
+   {
+    "start": 1039,
+    "frames": 185,
+    "queries": null,
+    "punch": 78,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Then",
+    "s": 34.741,
+    "e": 35.061,
+    "timing": "transcribed"
+   },
+   {
+    "text": "defeats",
+    "s": 35.061,
+    "e": 35.461,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 35.461,
+    "e": 35.761,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Zimbabwe",
+    "s": 35.761,
+    "e": 36.221,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 36.221,
+    "e": 36.601,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Afghanistan",
+    "s": 36.601,
+    "e": 37.281,
+    "timing": "transcribed"
+   },
+   {
+    "text": "knocked",
+    "s": 37.281,
+    "e": 37.881,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "them",
+    "s": 37.881,
+    "e": 38.081,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "out",
+    "s": 38.081,
+    "e": 38.241,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "of",
+    "s": 38.241,
+    "e": 38.321,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 38.321,
+    "e": 38.441,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tournament",
+    "s": 38.441,
+    "e": 38.721,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 38.721,
+    "e": 39.001,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 39.001,
+    "e": 39.101,
+    "timing": "transcribed"
+   },
+   {
+    "text": "United",
+    "s": 39.101,
+    "e": 39.381,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Arab",
+    "s": 39.381,
+    "e": 39.741,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Emirates.",
+    "s": 39.741,
+    "e": 40.101,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "text",
+  "start": 1224,
+  "frames": 175,
+  "shots": [
+   {
+    "start": 1224,
+    "frames": 29,
+    "queries": [
+     "cricket team practice"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-team-practice/38997509.mp4",
+    "in": 33.4,
+    "speed": 1.0,
+    "luma": 134.9,
+    "query": "cricket team practice",
+    "credit": {
+     "author": "Sulabh Singh",
+     "url": "https://www.pexels.com/video/cricket-training-session-outdoors-38997509/"
+    },
+    "fit": 9,
+    "why": "Players doing cricket fitness drills",
+    "judged": "vision"
+   },
+   {
+    "start": 1253,
+    "frames": 29,
+    "queries": [
+     "cricket batter nets"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-batter-nets/37743498.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 113.6,
+    "query": "cricket batter nets",
+    "credit": {
+     "author": "Joaquin Reyes Ramos",
+     "url": "https://www.pexels.com/video/young-cricketer-practicing-in-outdoor-net-37743498/"
+    },
+    "fit": 8,
+    "why": "Batter takes a shot in practice nets",
+    "judged": "vision"
+   },
+   {
+    "start": 1282,
+    "frames": 30,
+    "queries": [
+     "cricket players training"
+    ],
+    "punch": 19,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-players-training/36088029.mp4",
+    "in": 4.9,
+    "speed": 1.0,
+    "luma": 143.0,
+    "query": "cricket players training",
+    "credit": {
+     "author": "Shulabh Singh  Chauhan",
+     "url": "https://www.pexels.com/video/youth-cricket-match-in-urban-outdoor-field-36088029/"
+    },
+    "fit": 9,
+    "why": "Players batting and fielding during practice",
+    "judged": "vision"
+   },
+   {
+    "start": 1312,
+    "frames": 29,
+    "queries": [
+     "cricket trophy closeup"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-trophy-closeup/40662730.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 142.6,
+    "query": "cricket trophy closeup",
+    "credit": {
+     "author": "LayG Traveller",
+     "url": "https://www.pexels.com/video/women-s-cricket-training-in-australia-40662730/"
+    },
+    "fit": 8,
+    "why": "Cricket players gathered during practice",
+    "judged": "vision"
+   },
+   {
+    "start": 1341,
+    "frames": 29,
+    "queries": [
+     "cricket team practice"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-team-practice/36088031.mp4",
+    "in": 7.4,
+    "speed": 1.0,
+    "luma": 143.0,
+    "query": "cricket team practice",
+    "credit": {
+     "author": "Shulabh Singh  Chauhan",
+     "url": "https://www.pexels.com/video/dynamic-cricket-practice-at-urban-outdoor-field-36088031/"
+    },
+    "fit": 8,
+    "why": "Cricketers practicing on outdoor pitch",
+    "judged": "vision"
+   },
+   {
+    "start": 1370,
+    "frames": 29,
+    "queries": [
+     "cricket batter nets"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-batter-nets/33923676.mp4",
+    "in": 6.4,
+    "speed": 1.0,
+    "luma": 143.5,
+    "query": "cricket batter nets",
+    "credit": {
+     "author": "Gokuldham Nar",
+     "url": "https://www.pexels.com/video/cricket-training-session-at-outdoor-nets-33923676/"
+    },
+    "fit": 8,
+    "why": "Batter practices inside enclosed cricket nets",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Now",
+    "s": 40.912,
+    "e": 41.176,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Litton",
+    "s": 41.176,
+    "e": 41.436,
+    "timing": "transcribed"
+   },
+   {
+    "text": "wants",
+    "s": 41.436,
+    "e": 41.776,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 41.776,
+    "e": 42.036,
+    "timing": "transcribed"
+   },
+   {
+    "text": "South",
+    "s": 42.036,
+    "e": 42.276,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Africa",
+    "s": 42.276,
+    "e": 42.676,
+    "timing": "transcribed"
+   },
+   {
+    "text": "series",
+    "s": 42.676,
+    "e": 42.956,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 42.956,
+    "e": 43.256,
+    "timing": "transcribed"
+   },
+   {
+    "text": "help",
+    "s": 43.256,
+    "e": 43.416,
+    "timing": "transcribed"
+   },
+   {
+    "text": "build",
+    "s": 43.416,
+    "e": 43.736,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "his",
+    "s": 43.736,
+    "e": 43.996,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "team",
+    "s": 43.996,
+    "e": 44.256,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "for",
+    "s": 44.256,
+    "e": 44.456,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 44.456,
+    "e": 44.576,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 44.576,
+    "e": 45.006,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-seven",
+    "s": 45.006,
+    "e": 45.436,
+    "timing": "estimated"
+   },
+   {
+    "text": "World",
+    "s": 45.436,
+    "e": 45.736,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cup.",
+    "s": 45.736,
+    "e": 46.056,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "text",
+  "start": 1399,
+  "frames": 316,
+  "shots": [
+   {
+    "start": 1399,
+    "frames": 48,
+    "queries": [
+     "cricket team celebrating"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-team-celebrating/36631394.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 126.0,
+    "query": "cricket team celebrating",
+    "credit": {
+     "author": "Shulabh Singh  Chauhan",
+     "url": "https://www.pexels.com/video/cricket-team-huddle-on-the-field-36631394/"
+    },
+    "fit": 7,
+    "why": "Cricket team huddles with hands together",
+    "judged": "vision"
+   },
+   {
+    "start": 1447,
+    "frames": 41,
+    "queries": [
+     "cricket players field"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-players-field/40663293.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 146.9,
+    "query": "cricket players field",
+    "credit": {
+     "author": "LayG Traveller",
+     "url": "https://www.pexels.com/video/women-s-cricket-match-in-australia-40663293/"
+    },
+    "fit": 7,
+    "why": "Fielders move during cricket play",
+    "judged": "vision"
+   },
+   {
+    "start": 1488,
+    "frames": 32,
+    "queries": [
+     "cricket batter crease"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-batter-crease/40797858.mp4",
+    "in": 6.65,
+    "speed": 1.0,
+    "luma": 126.4,
+    "query": "cricket batter crease",
+    "credit": {
+     "author": "LayG Traveller",
+     "url": "https://www.pexels.com/video/female-cricket-match-in-australia-outdoors-40797858/"
+    },
+    "fit": 6,
+    "why": "Several players stand around the cricket pitch",
+    "judged": "vision"
+   },
+   {
+    "start": 1520,
+    "frames": 62,
+    "queries": [
+     "cricket ball delivery"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-ball-delivery/37317943.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 142.3,
+    "query": "cricket ball delivery",
+    "credit": {
+     "author": "Shulabh Singh  Chauhan",
+     "url": "https://www.pexels.com/video/cricket-practice-in-outdoor-net-session-37317943/"
+    },
+    "fit": 8,
+    "why": "Bowler delivers inside practice net",
+    "judged": "vision"
+   },
+   {
+    "start": 1582,
+    "frames": 44,
+    "queries": [
+     "cricket team huddle"
+    ],
+    "punch": 9,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-team-huddle/5449937.mp4",
+    "in": 7.15,
+    "speed": 1.0,
+    "luma": 107.4,
+    "query": "cricket team huddle",
+    "credit": {
+     "author": "Gustavo Fring",
+     "url": "https://www.pexels.com/video/a-team-huddling-while-at-the-field-5449937/"
+    },
+    "fit": 7,
+    "why": "Players form a close team huddle",
+    "judged": "vision"
+   },
+   {
+    "start": 1626,
+    "frames": 37,
+    "queries": [
+     "cricket batter practice"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-batter-practice/38997473.mp4",
+    "in": 5.4,
+    "speed": 1.0,
+    "luma": 159.3,
+    "query": "cricket batter practice",
+    "credit": {
+     "author": "Sulabh Singh",
+     "url": "https://www.pexels.com/video/young-cricketer-practicing-batting-shots-outdoors-38997473/"
+    },
+    "fit": 9,
+    "why": "Batter practicing shots in nets",
+    "judged": "vision"
+   },
+   {
+    "start": 1663,
+    "frames": 52,
+    "queries": [
+     "cricket bowler runup"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-bowler-runup/37317947.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 139.9,
+    "query": "cricket bowler runup",
+    "credit": {
+     "author": "Shulabh Singh  Chauhan",
+     "url": "https://www.pexels.com/video/young-cricketer-practicing-bowling-outdoors-37317947/"
+    },
+    "fit": 8,
+    "why": "Bowler runs up and delivers in net",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "That",
+    "s": 46.734,
+    "e": 46.926,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 46.926,
+    "e": 47.226,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-two",
+    "s": 47.226,
+    "e": 47.526,
+    "timing": "estimated"
+   },
+   {
+    "text": "win",
+    "s": 47.526,
+    "e": 48.026,
+    "timing": "transcribed"
+   },
+   {
+    "text": "showed",
+    "s": 48.026,
+    "e": 48.346,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bangladesh",
+    "s": 48.346,
+    "e": 48.846,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 48.846,
+    "e": 49.146,
+    "timing": "transcribed"
+   },
+   {
+    "text": "do",
+    "s": 49.146,
+    "e": 49.306,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 49.306,
+    "e": 49.446,
+    "timing": "transcribed"
+   },
+   {
+    "text": "there.",
+    "s": 49.446,
+    "e": 49.706,
+    "timing": "transcribed"
+   },
+   {
+    "text": "But",
+    "s": 49.706,
+    "e": 50.422,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 50.422,
+    "e": 50.562,
+    "timing": "transcribed"
+   },
+   {
+    "text": "good",
+    "s": 50.562,
+    "e": 50.782,
+    "timing": "transcribed"
+   },
+   {
+    "text": "opener",
+    "s": 50.782,
+    "e": 51.082,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 51.082,
+    "e": 51.382,
+    "timing": "transcribed"
+   },
+   {
+    "text": "just",
+    "s": 51.382,
+    "e": 51.602,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 51.602,
+    "e": 51.902,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sign:",
+    "s": 51.902,
+    "e": 52.262,
+    "timing": "transcribed"
+   },
+   {
+    "text": "watch",
+    "s": 52.837,
+    "e": 53.062,
+    "timing": "estimated"
+   },
+   {
+    "text": "how",
+    "s": 53.062,
+    "e": 53.282,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "they",
+    "s": 53.282,
+    "e": 53.422,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "adjust",
+    "s": 53.422,
+    "e": 53.742,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "when",
+    "s": 53.742,
+    "e": 53.962,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 53.962,
+    "e": 54.082,
+    "timing": "transcribed"
+   },
+   {
+    "text": "plan",
+    "s": 54.082,
+    "e": 54.302,
+    "timing": "transcribed"
+   },
+   {
+    "text": "isn't",
+    "s": 54.302,
+    "e": 54.662,
+    "timing": "transcribed"
+   },
+   {
+    "text": "working,",
+    "s": 54.662,
+    "e": 55.002,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 55.438,
+    "e": 55.542,
+    "timing": "estimated"
+   },
+   {
+    "text": "whether",
+    "s": 55.542,
+    "e": 55.742,
+    "timing": "transcribed"
+   },
+   {
+    "text": "they",
+    "s": 55.742,
+    "e": 55.962,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 55.962,
+    "e": 56.102,
+    "timing": "transcribed"
+   },
+   {
+    "text": "do",
+    "s": 56.102,
+    "e": 56.242,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 56.242,
+    "e": 56.342,
+    "timing": "transcribed"
+   },
+   {
+    "text": "again.",
+    "s": 56.342,
+    "e": 56.622,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 8,
+  "kind": "graphic",
+  "start": 1715,
+  "frames": 168,
+  "shots": [
+   {
+    "start": 1715,
+    "frames": 168,
+    "queries": null,
+    "punch": null,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Two",
+    "s": 57.267,
+    "e": 57.465,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 57.465,
+    "e": 57.665,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matches",
+    "s": 57.665,
+    "e": 57.965,
+    "timing": "transcribed"
+   },
+   {
+    "text": "follow,",
+    "s": 57.965,
+    "e": 58.365,
+    "timing": "transcribed"
+   },
+   {
+    "text": "then",
+    "s": 58.745,
+    "e": 58.885,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 58.885,
+    "e": 59.105,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tri-nation",
+    "s": 59.265,
+    "e": 59.545,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tournament",
+    "s": 59.545,
+    "e": 59.885,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 59.885,
+    "e": 60.265,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 60.265,
+    "e": 60.385,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Asia",
+    "s": 60.385,
+    "e": 60.665,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cup",
+    "s": 60.665,
+    "e": 60.905,
+    "timing": "transcribed"
+   },
+   {
+    "text": "are",
+    "s": 60.905,
+    "e": 61.385,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 61.385,
+    "e": 61.545,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 61.545,
+    "e": 61.685,
+    "timing": "transcribed"
+   },
+   {
+    "text": "schedule.",
+    "s": 61.685,
+    "e": 61.985,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 9,
+  "kind": "end",
+  "start": 1883,
+  "frames": 356,
+  "shots": [
+   {
+    "start": 1883,
+    "frames": 61,
+    "queries": [
+     "cricket stumps practice"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-stumps-practice/37115439.mp4",
+    "in": 1.15,
+    "speed": 1.0,
+    "luma": 175.7,
+    "query": "cricket stumps practice",
+    "credit": {
+     "author": "Dhanush N",
+     "url": "https://www.pexels.com/video/cricket-training-session-with-players-practicing-37115439/"
+    },
+    "fit": 8,
+    "why": "Batter practices shots with stumps visible",
+    "judged": "vision"
+   },
+   {
+    "start": 1944,
+    "frames": 54,
+    "queries": [
+     "cricket ball pitch"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-ball-pitch/40380171.mp4",
+    "in": 8.65,
+    "speed": 1.0,
+    "luma": 136.7,
+    "query": "cricket ball pitch",
+    "credit": {
+     "author": "LayG Traveller",
+     "url": "https://www.pexels.com/video/women-s-cricket-match-on-a-sunny-day-40380171/"
+    },
+    "fit": 8,
+    "why": "Cricket players practicing in the field",
+    "judged": "vision"
+   },
+   {
+    "start": 1998,
+    "frames": 52,
+    "queries": [
+     "cricket batter crease"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-batter-crease/40663290.mp4",
+    "in": 4.4,
+    "speed": 1.0,
+    "luma": 138.1,
+    "query": "cricket batter crease",
+    "credit": {
+     "author": "LayG Traveller",
+     "url": "https://www.pexels.com/video/women-s-cricket-practice-in-australian-field-40663290/"
+    },
+    "fit": 7,
+    "why": "Cricket play with batter and fielders",
+    "judged": "vision"
+   },
+   {
+    "start": 2050,
+    "frames": 39,
+    "queries": [
+     "cricket bowler delivery"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-bowler-delivery/32746340.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 100.2,
+    "query": "cricket bowler delivery",
+    "credit": {
+     "author": "Gokuldham Nar",
+     "url": "https://www.pexels.com/video/dynamic-cricket-practice-session-in-outdoor-net-32746340/"
+    },
+    "fit": 8,
+    "why": "Bowler practicing a delivery in the nets",
+    "judged": "vision"
+   },
+   {
+    "start": 2089,
+    "frames": 56,
+    "queries": [
+     "cricket team huddle"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-team-huddle/40663187.mp4",
+    "in": 4.9,
+    "speed": 1.0,
+    "luma": 132.1,
+    "query": "cricket team huddle",
+    "credit": {
+     "author": "LayG Traveller",
+     "url": "https://www.pexels.com/video/women-s-cricket-team-huddling-during-practice-40663187/"
+    },
+    "fit": 6,
+    "why": "Distant team huddle on cricket field",
+    "judged": "vision"
+   },
+   {
+    "start": 2145,
+    "frames": 94,
+    "queries": [
+     "cricket stumps crease"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cricket-ball-closeup/36088022.mp4",
+    "speed": 1.0,
+    "query": "cricket ball closeup",
+    "credit": {
+     "author": "Shulabh Singh  Chauhan",
+     "url": "https://www.pexels.com/video/exciting-cricket-match-on-sunny-day-36088022/"
+    },
+    "luma": 130.7,
+    "fit": 7,
+    "why": "Batter faces bowler during practice",
+    "judged": "vision",
+    "in": 2.7,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "One",
+    "s": 62.862,
+    "e": 63.129,
+    "timing": "transcribed"
+   },
+   {
+    "text": "win",
+    "s": 63.129,
+    "e": 63.349,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 63.349,
+    "e": 63.609,
+    "timing": "transcribed"
+   },
+   {
+    "text": "start",
+    "s": 63.609,
+    "e": 63.909,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 63.909,
+    "e": 64.049,
+    "timing": "transcribed"
+   },
+   {
+    "text": "answer,",
+    "s": 64.049,
+    "e": 64.369,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 64.768,
+    "e": 64.909,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 64.909,
+    "e": 65.109,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "series",
+    "s": 65.109,
+    "e": 65.369,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "tells",
+    "s": 65.369,
+    "e": 65.669,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "you",
+    "s": 65.669,
+    "e": 65.849,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "more.",
+    "s": 65.849,
+    "e": 66.069,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "What",
+    "s": 66.704,
+    "e": 66.924,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 66.924,
+    "e": 67.144,
+    "timing": "transcribed"
+   },
+   {
+    "text": "convince",
+    "s": 67.144,
+    "e": 67.464,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 67.464,
+    "e": 67.704,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more:",
+    "s": 67.704,
+    "e": 67.944,
+    "timing": "transcribed"
+   },
+   {
+    "text": "winning",
+    "s": 68.448,
+    "e": 68.684,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 68.684,
+    "e": 68.924,
+    "timing": "transcribed"
+   },
+   {
+    "text": "opener,",
+    "s": 68.924,
+    "e": 69.244,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 69.652,
+    "e": 69.744,
+    "timing": "estimated"
+   },
+   {
+    "text": "making",
+    "s": 69.744,
+    "e": 69.984,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 69.984,
+    "e": 70.184,
+    "timing": "transcribed"
+   },
+   {
+    "text": "adjustment",
+    "s": 70.184,
+    "e": 70.564,
+    "timing": "transcribed"
+   },
+   {
+    "text": "work",
+    "s": 70.564,
+    "e": 70.944,
+    "timing": "transcribed"
+   },
+   {
+    "text": "again",
+    "s": 70.944,
+    "e": 71.244,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 71.244,
+    "e": 71.484,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 71.484,
+    "e": 71.604,
+    "timing": "transcribed"
+   },
+   {
+    "text": "next",
+    "s": 71.604,
+    "e": 71.824,
+    "timing": "transcribed"
+   },
+   {
+    "text": "match?",
+    "s": 71.824,
+    "e": 72.084,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]
