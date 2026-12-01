@@ -27,7 +27,7 @@ Automatically generates **production-quality vertical video shorts** (1080x1920)
 
 ### Getting Started
 - **[QUICK_START.md](docs/QUICK_START.md)** - Run pipeline in 2 steps
-- **[PIPELINE_STATUS.md](PIPELINE_STATUS.md)** - Architecture overview & feature list
+- **[FEATURES.md](docs/FEATURES.md)** - Complete feature list
 
 ### Core Documentation
 - **[PAGES.md](docs/PAGES.md)** - Run several channels (sports, entertainment, a region...) on one pipeline, from the CLI or a browser console
@@ -37,21 +37,13 @@ Automatically generates **production-quality vertical video shorts** (1080x1920)
 - **[FRAMEWORK.md](docs/FRAMEWORK.md)** - Design decisions and layer rationale
 - **[REQUIREMENTS.md](docs/REQUIREMENTS.md)** - Feature requirements & acceptance criteria
 
-### Implementation & Integration
-- **[INTEGRATION_COMPLETE.md](docs/INTEGRATION_COMPLETE.md)** - 15 completed integration tasks
-- **[INTEGRATION_CHECKLIST.md](docs/INTEGRATION_CHECKLIST.md)** - Full wiring matrix
-- **[IMPLEMENTATION_SUMMARY.md](docs/IMPLEMENTATION_SUMMARY.md)** - Code changes & modules
-
 ### Latest Updates
 - **[CHANGELOG.md](docs/CHANGELOG.md)** - Latest fixes: narration repairs, sound module bugs
-- **[CHECKPOINT_AUDIO_FIX.md](docs/CHECKPOINT_AUDIO_FIX.md)** - Audio integration fixes & test results
 
 ### Troubleshooting & Debugging
 - **[DEBUGGING.md](docs/DEBUGGING.md)** - Common issues & solutions
-- **[DELIVERABLES.md](docs/DELIVERABLES.md)** - What's included & expected outputs
 
-### Session References
-- **[SESSION_SUMMARY.md](docs/SESSION_SUMMARY.md)** - Full session history & decisions
+### Design Notes
 - **[CREATIVE_LAYERING.md](docs/CREATIVE_LAYERING.md)** - Multi-layer design thinking
 
 ---
@@ -129,7 +121,7 @@ Input: Story JSON (beats + layers)
 Output: Production-ready video (1080x1920)
 ```
 
-**See [PIPELINE_STATUS.md](PIPELINE_STATUS.md) for architecture details.**
+**See [FRAMEWORK.md](docs/FRAMEWORK.md) for architecture details.**
 
 ---
 
@@ -321,9 +313,8 @@ ffprobe runs/manual-check/video.mp4
 For questions about:
 - **Pipeline usage**: See [QUICK_START.md](docs/QUICK_START.md)
 - **Layer specifications**: See [LAYERS.md](docs/LAYERS.md)
-- **Integration details**: See [INTEGRATION_COMPLETE.md](docs/INTEGRATION_COMPLETE.md)
 - **Debugging issues**: See [DEBUGGING.md](docs/DEBUGGING.md)
-- **Session history**: See [SESSION_SUMMARY.md](docs/SESSION_SUMMARY.md)
+- **Changes over time**: See [CHANGELOG.md](docs/CHANGELOG.md)
 
 ---
 

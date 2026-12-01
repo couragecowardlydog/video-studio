@@ -306,7 +306,6 @@ This framework asks: **"What would a professional video editor do?"**
 ### For Developers
 1. Read [FRAMEWORK.md](./FRAMEWORK.md) — high-level 5-layer concept
 2. Read [LAYERS.md](./LAYERS.md) — implementation details per layer
-3. Use [INTEGRATION_CHECKLIST.md](./INTEGRATION_CHECKLIST.md) — wire layers into rendering
 
 ### For Creative Directors
 1. Generate a story: `python -m shorts.auto`
@@ -316,9 +315,7 @@ This framework asks: **"What would a professional video editor do?"**
 
 ### For Product Owners
 1. Framework is **stable** and **fully self-documenting** (see story.json)
-2. Rendering integration is **15 tasks** in INTEGRATION_CHECKLIST.md
-3. Estimated **2-3 hours per task** (8-10 hours total to fully wire)
-4. Once integrated, all future videos will use this system
+2. See [CHANGELOG.md](./CHANGELOG.md) for what has been built and known issues
 
 ---
 
@@ -329,7 +326,6 @@ This framework asks: **"What would a professional video editor do?"**
 | [FRAMEWORK.md](./FRAMEWORK.md) | Full 5-layer architecture (detailed) |
 | [LAYERS.md](./LAYERS.md) | Layer implementation details + examples |
 | [CHANGELOG.md](./CHANGELOG.md) | What we built, known issues, next steps |
-| [INTEGRATION_CHECKLIST.md](./INTEGRATION_CHECKLIST.md) | 15 tasks to wire layers into rendering |
 | [QUICK_START.md](./QUICK_START.md) | This file — high-level overview |
 | `shorts/layers/` | Python code for all 5 layers |
 | `stories/auto_*.json` | Generated stories with full layer metadata |

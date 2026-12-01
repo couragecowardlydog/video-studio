@@ -91,10 +91,11 @@ jobs:
           BUDGET: ${{ vars.DAILY_BUDGET_USD || '10' }}
         run: |
           mkdir -p state/runs state/evolution state/build
-          # lean line: a preflight before any spend, and a broken run resumes with its paid-for steps kept
+          # lean line: a preflight before any spend, and a broken run resumes with its paid-for steps kept.
+          # thumbnail off: the Reels upload never uses it, so its image call (~7% of a reel) bought nothing.
           cat > studio.json <<'JSON'
           {"runs_dir": "state/runs", "memory": "state/runs/memory.jsonl", "evolution_dir": "state/evolution",
-           "options": {"jsonl": {"path": "state/runs/metrics.jsonl"}}, "orchestration": "lean",
+           "options": {"jsonl": {"path": "state/runs/metrics.jsonl"}}, "orchestration": "lean", "thumbnail": false,
            "lean": {"approve_script": false,
                     "overrides": {"learning": {"retrospective": true}, "agent_tools": {"enabled": true}}}}
           JSON
