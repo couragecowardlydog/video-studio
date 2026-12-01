@@ -61,7 +61,14 @@ def normalize(result):
 def parse_rss(body):
     results = []
     for item in ET.fromstring(body).findall("./channel/item")[:5]:
-        results.append({"title": item.findtext("title", ""), "url": item.findtext("link", ""),
+        link = item.findtext("link", "")
+        parsed = urllib.parse.urlsplit(link)
+        target = urllib.parse.parse_qs(parsed.query).get("url", [""])[0]
+        url = link
+        if (parsed.hostname in ("www.bing.com", "bing.com") and parsed.path == "/news/apiclick.aspx"
+                and urllib.parse.urlsplit(target).scheme == "https"):
+            url = target
+        results.append({"title": item.findtext("title", ""), "url": url, "discovery_url": link,
                         "snippet": "", "published": item.findtext("pubDate", ""),
                         "publisher": item.findtext("source", "")})
     return results
@@ -164,7 +171,7 @@ def summarize(rows):
 def extraction_urls(rows):
     urls = list(PAGES)
     for case, _, _, _ in CASES:
-        for method in ("ddgs-bing", "publisher-rss"):
+        for method in ("ddgs-bing", "bing-rss", "publisher-rss"):
             for row in rows:
                 if row["method"] != method or row["case"] != f"{case}:1":
                     continue
@@ -206,7 +213,7 @@ def run(args):
                        lambda m=method: search(m, query, kind, timelimit, args.searxng))
                 time.sleep(args.delay)
 
-    source_rows = json.loads(Path(args.source_results).read_text())["rows"] + rows if args.source_results else rows
+    source_rows = rows + json.loads(Path(args.source_results).read_text())["rows"] if args.source_results else rows
     for url in extraction_urls(source_rows):
         record("trafilatura", url, lambda u=url: extract_http(u))
         if args.browser:

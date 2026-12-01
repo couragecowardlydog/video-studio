@@ -26,6 +26,13 @@ class SearchBenchmarkTest(unittest.TestCase):
         self.assertIn("news.google.com", result["url"])
         self.assertEqual(result["snippet"], "")
 
+    def test_bing_rss_exposes_publisher_target_but_preserves_original_link(self):
+        body = b"""<rss><channel><item><title>News</title><link>http://www.bing.com/news/apiclick.aspx?url=https%3A%2F%2Fpublisher.example%2Fstory</link>
+        </item></channel></rss>"""
+        result = parse_rss(body)[0]
+        self.assertEqual(result["url"], "https://publisher.example/story")
+        self.assertIn("bing.com", result["discovery_url"])
+
     def test_block_page_is_not_success_even_if_it_is_long(self):
         self.assertEqual(article_status("Verify you are human. " + "word " * 200), "blocked")
         self.assertEqual(article_status("Nothing found"), "short")

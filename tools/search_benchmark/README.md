@@ -26,11 +26,13 @@ The workflow records the downloaded image digest because the `latest` tag change
 - DDGS automatic selection plus individual DuckDuckGo, Bing, Yahoo, Brave and Google backends.
   Unsupported news backends are reported as such, not counted as successful attempts.
 - Google/Bing news RSS, including dates and aggregator links.
+  Bing's explicit HTTPS publisher target is unwrapped while retaining its discovery link;
+  Google opaque redirect links are kept unchanged.
 - SearXNG JSON search, including upstream engine errors.
 - Follow-up publisher RSS snapshots (NASA, BBC World/Cricket, The Hindu cinema/Tamil Nadu).
   These measure curated discovery and direct publisher links, not arbitrary-query search.
 - Trafilatura HTTP extraction and Crawl4AI browser extraction on identical URLs:
-  five fixed reference/index pages, one Bing-discovered URL per case, and an aggregator URL;
+  five fixed reference/index pages, one DDGS/Bing-RSS-discovered URL per case, and a Google aggregator URL;
   the follow-up also includes one direct article from each reachable publisher feed.
 - Counts, errors, latency, publication metadata and small samples, not full article archives.
 - JSONL checkpoints preserve measurements if a runner times out; JSON contains the final summary.
