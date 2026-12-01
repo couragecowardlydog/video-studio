@@ -97,7 +97,8 @@ Video opens automatically with full audio stack (narration + music + SFX).
 `.github/workflows/autopost.yml` runs `python -m shorts.studio autopost` every 30 minutes: it reads posted reels'
 analytics back, then makes and posts one QA-passed reel when one is due. Set repo secrets (`OPENAI_API_KEY`,
 `TAVILY_API_KEY`, `PEXELS_API_KEY`, `FREESOUND_API_KEY`, `META_PAGE_ID`, `META_PAGE_TOKEN`) and variables
-`REELS_PER_DAY` (default 6, Facebook caps 30 per 24 h), `DAILY_BUDGET_USD` (default 10), optional `STUDIO_PAGE`, and
+`REELS_PER_DAY` (default 6, Facebook caps 30 per 24 h), `DAILY_BUDGET_USD` (default 10), `RUN_BUDGET_USD` (per reel,
+default 1.5), optional `STUDIO_PAGE`, and
 `AUTOPOST_PAUSED=true` to stop. Run records, analytics and lessons persist on the `studio-state` branch.
 
 ---
