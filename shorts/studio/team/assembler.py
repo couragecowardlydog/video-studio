@@ -75,7 +75,8 @@ def track_story(beats, sound_plan):
             "beats": [{k: b[k] for k in keep if k in b} for b in voiced(beats, sound_plan)]}
 
 
-def build(draft, beats, sound_plan, brief, meta, data=None, research=None, treatment=None):
+def build(draft, beats, sound_plan, brief, meta, data=None, research=None, treatment=None, edition=None):
+    """edition: a daily edition's story fields (theme, edition rail and straps; see rundown.finish)."""
     beats = voiced(beats, sound_plan)
     beats = [{**b, "section": section_for(b.get("section") or b.get("purpose"), b, i, len(beats))}
              for i, b in enumerate(beats)]
@@ -101,6 +102,10 @@ def build(draft, beats, sound_plan, brief, meta, data=None, research=None, treat
                   "by_kind": sound_plan["by_kind"], "ambience_gain_db": -24},
         "beats": beats,
     }
+    if edition:
+        story["edition"] = edition["edition"]
+        if edition.get("theme"):
+            story["theme"] = edition["theme"]
     if data and any(b["kind"] == "chart" for b in beats):
         story["data"] = data
     layers = LayerOrchestrator().build_all_layers(beats)

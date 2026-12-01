@@ -1,3 +1,8 @@
+import json
+import os
+import subprocess
+import sys
+import tempfile
 import unittest
 
 from shorts.design import ACCENT, BG, HIGHLIGHT, PAPER, PAPER_INK, WHITE, contrast
@@ -43,6 +48,56 @@ class DesignSystemTest(unittest.TestCase):
         self.assertEqual(split_qualifier("39M+"), ("", "39M+"))
         fnt, _ = fit_stat("39 million")
         self.assertLessEqual(fnt.getlength("39 million"), TEXT_W)
+
+
+class NewsDesignTest(unittest.TestCase):
+    def test_every_news_theme_keeps_text_readable_on_its_surfaces(self):
+        from shorts.design import THEMES
+        for name, t in THEMES.items():
+            for fg, bg in ((t["BG"], t["ACCENT"]), (t["BG"], t["HIGHLIGHT"]), (t["PAPER_INK"], t["PAPER"]),
+                           (WHITE, t["BG"]), (t["ACCENT"], t["BG"])):
+                self.assertGreaterEqual(contrast(fg, bg), 4.5, (name, fg, bg))
+
+    def test_a_story_theme_reaches_every_graphic_before_it_loads(self):
+        with tempfile.TemporaryDirectory() as d:
+            path = os.path.join(d, "story.json")
+            with open(path, "w") as f:
+                json.dump({"theme": "news_night", "beats": []}, f)
+            code = ("import sys; from shorts import theme; theme.from_argv(sys.argv[1:]); "
+                    "from shorts.graphics import cards, news; from shorts import design; "
+                    "print(cards.BG, news.ACCENT, design.HEADER_Y > design.NEWS_BOTTOM)")
+            env = {k: v for k, v in os.environ.items() if k != "SHORTS_THEME"}
+            out = subprocess.run([sys.executable, "-c", code, d], capture_output=True, text=True, env=env,
+                                 cwd=os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
+        self.assertEqual(out.stdout.strip(), "(7, 12, 28) (77, 163, 255) True", out.stderr)
+
+    def test_the_news_chrome_stays_inside_the_safe_area_and_clear_of_card_headers(self):
+        from shorts.graphics import news
+        from shorts.design import NEWS_BOTTOM, SAFE_TOP
+        beats = [{"kind": "hook", "text": "Fed holds rates as prices cool", "story": 0},
+                 {"kind": "stat", "value": "4.5%", "label": "The Fed's benchmark rate", "story": 1},
+                 {"kind": "text", "text": "x", "story": 1},
+                 {"kind": "text", "text": "x", "story": 2},
+                 {"kind": "end", "text": "What to watch today", "story": 0}]
+        story = {"beats": beats, "theme": "news_morning", "edition": {"label": "Morning Brief", "dateline": "TUE, DEC 1", "stories": [
+            "Fed holds rates steady", "A very long strap about an egg recall that keeps going across states "
+                                      "and needs cutting to fit"]}}
+        chrome = news.chrome(story, [FRAMES] * len(beats), FPS)
+        self.assertEqual([(c.story_in, c.story_out) for c in chrome],
+                         [(False, False), (True, False), (False, True), (True, True), (False, False)])
+        self.assertLessEqual(chrome[3].strap.width, TEXT_W)
+        graphics, timeline = [], []
+        for i, (b, c) in enumerate(zip(beats, chrome)):
+            b.update(index=i, captions=True)
+            toks = tokens("one two three four five six seven eight")
+            g = BeatGraphics(b, FRAMES, toks, 0.0, True)
+            g._lower_thirds = [c]
+            graphics.append((g, Captions(toks, 0, FRAMES)))
+            timeline.append({"frames": FRAMES})
+        self.assertEqual(audit(graphics, timeline, beats), [])
+        self.assertGreaterEqual(news.NEWS_RAIL_Y, SAFE_TOP)
+        self.assertEqual(news.chrome({**story, "theme": None}, [FRAMES] * len(beats), FPS), [])
+        self.assertLess(NEWS_BOTTOM, 450)       # the first card element (stat kicker) starts below the chrome
 
 
 if __name__ == "__main__":

@@ -14,7 +14,8 @@ about half an hour, so an edition's run starts `lead_min` before its time; one t
 most once a day: a posted run ends it, and after `max_attempts` runs that were not posted it waits for tomorrow.
 
 An edition lays its own beat, news searches and playbooks over the page for that run (like pages.py), and its
-runtime window over the story editor's estimate. The `editions` config key overrides any of the settings below,
+runtime window over the story editor's estimate. The news editions are rundowns (a lead, quick hits, a close;
+see rundown.py) drawn in their own design theme with the news chrome (shorts/graphics/news.py). The `editions` config key overrides any of the settings below,
 e.g. {"editions": {"lead_min": 30, "list": [...]}}."""
 import contextlib
 import datetime
@@ -29,9 +30,12 @@ MAX_ATTEMPTS = 2
 
 EDITIONS = (
     {"slug": "us-morning", "name": "Morning Briefing", "at": "07:00", "runtime_s": [75, 90],
-     "format": "the morning briefing: the one development that most affects an American's day ahead - money, "
-               "prices, jobs, travel, health or safety - told so the viewer knows what it means for them before "
-               "they leave the house, and what to watch for today",
+     "label": "Morning Brief", "theme": "news_morning",
+     "rundown": {"quick_hits": 3, "close": "what to watch today"},
+     "format": "the morning briefing, a news rundown: the lead is the one development that most affects an "
+               "American's day ahead - money, prices, jobs, travel, health or safety - told so the viewer knows "
+               "what it means for them before they leave the house; then the quick hits; then what to watch today. "
+               "Brisk and forward-looking",
      "beat": "US morning briefing: developments that affect Americans' day ahead - money and prices, jobs, "
              "travel disruption, product recalls and safety alerts, health, and the national stories people "
              "will talk about today. Not celebrity gossip, not weather (a separate edition covers it).",
@@ -40,6 +44,7 @@ EDITIONS = (
      "include_trends": True, "archetypes": ["breaking_news", "explainer", "alert_panic"]},
     # Paused until it has its own design system and data source (NWS forecasts and alerts); --edition still makes one.
     {"slug": "us-weather", "name": "Weather Briefing", "at": "07:30", "runtime_s": [45, 60], "paused": True,
+     "label": "Weather",
      "topic": "United States weather forecast today",
      "format": "the national weather briefing: a US overview first, then each affected region labeled by name "
                "(e.g. Northeast, Southeast, Midwest, Plains, West) with what to expect, when, and the practical "
@@ -51,8 +56,11 @@ EDITIONS = (
      "queries": ["National Weather Service forecast", "weather warning storm", "weather travel delays"],
      "include_trends": False, "archetypes": ["alert_panic", "explainer", "breaking_news"]},
     {"slug": "us-evening", "name": "Evening Briefing", "at": "20:00", "runtime_s": [75, 90],
-     "format": "the evening briefing: what changed today and why it matters, ending on what to watch tomorrow; "
-               "a different story or a clear new development, never a repeat of this morning's briefing",
+     "label": "Tonight", "theme": "news_night",
+     "rundown": {"quick_hits": 3, "close": "what to watch tomorrow"},
+     "format": "the evening briefing, a news rundown: the lead is what changed today and why it matters; then "
+               "the quick hits from the rest of the day; then what to watch tomorrow. Calmer and explanatory; a "
+               "different lead or a clear new development, never a repeat of this morning's briefing",
      "beat": "US evening briefing: the day's most consequential development for Americans - what changed today, "
              "why it matters, and what comes next tomorrow (markets close, Washington decisions, court rulings, "
              "major events). Not weather (a separate edition covers it).",
@@ -140,7 +148,9 @@ def overrides(rec):
     e, page = find(rec["slug"]), plugins.config().get("page") or {}
     return {"region": "US",
             "edition": {**rec, "name": e["name"], "at": e["at"], "timezone": settings()["timezone"],
-                        "format": e["format"], "runtime_s": list(e["runtime_s"])},
+                        "format": e["format"], "runtime_s": list(e["runtime_s"]),
+                        "label": e.get("label") or e["name"], "theme": e.get("theme"),
+                        "rundown": dict(e["rundown"]) if e.get("rundown") else None},
             "page": {"slug": page.get("slug"), "name": page.get("name") or plugins.config()["channel"],
                      "beat": e["beat"], "queries": list(e.get("queries") or []),
                      "include_trends": bool(e.get("include_trends", not e.get("queries"))),

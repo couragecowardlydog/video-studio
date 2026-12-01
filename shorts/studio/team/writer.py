@@ -1,7 +1,7 @@
 """Writer: turns a brief + the archetype playbook into a beat-by-beat narrated script."""
 import json
 
-from .. import length, questions as viewer_questions
+from .. import length, questions as viewer_questions, rundown
 from . import B, Member, S, arr, enum, obj
 
 BEAT = obj(kind=enum(["hook", "title", "text", "stat", "headline", "end"]),
@@ -71,6 +71,17 @@ def _sign_on_rule(host):
             "the story. No other greeting, no \"welcome back\", no \"in today's video\".")
 
 
+def _rundown_rule():
+    """A daily edition's rundown (rundown.py): each quick hit's beat must cite its headline fact."""
+    if not rundown.config():
+        return ""
+    return ("\nRundown: this is a news bulletin - the lead, then the quick hits (brief.rundown), then the close. "
+            "Keep each quick hit to its own beat or two, cite its headline fact (the dossier fact whose claim is "
+            "that headline) in that beat's fact_ids, and say no more than the headline did. Hand over between "
+            "stories the way a newsreader does (\"Also today...\", \"Elsewhere...\"), never the same "
+            "phrase twice.")
+
+
 class Writer(Member):
     key = "writer"
     title = "Writer"
@@ -110,7 +121,7 @@ listener hears it ("the city says"), never as spelled-out call letters; on-scree
 Host: {json.dumps(host or {})}. A fictional studio presenter, not a witness: keep their point of view and
 warmth, never invent first-hand experience. {_sign_on_rule(host)}
 Length: about {seconds} seconds (~{word_range[0]}-{word_range[1]} spoken words at ~{length.wpm(playbook)} wpm), an
-estimate from the material, not a quota - no padding, nothing essential cut.
+estimate from the material, not a quota - no padding, nothing essential cut.{_rundown_rule()}
 {CRAFT}"""
 
     def run(self, tracer, playbook, brief, headlines, seconds=None, word_range=None, host=None, research=None,

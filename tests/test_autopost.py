@@ -267,3 +267,41 @@ class EditionsTest(AutopostBase):
         self.assertIsNone(plugins.config().get("edition"))
         self.assertEqual(editions.topic(rec), "United States weather forecast today")
         self.assertIsNone(editions.topic({"slug": "us-morning", "date": "2026-12-01"}))
+
+
+class RundownTest(unittest.TestCase):
+    def test_quick_hits_skip_the_lead_and_repeats_and_drop_the_outlet_tail(self):
+        from shorts.studio import rundown
+        by_id = {0: {"title": "Fed holds rates steady - Reuters"}, 1: {"title": "Fed holds rates, signals cuts"}}
+        candidates = [
+            {"topic": "US news", "headlines": [{"id": 0, "title": "Fed holds rates steady - Reuters", "source": "Reuters"}]},
+            {"topic": "economy", "headlines": [{"id": 2, "title": "Fed holds rates steady as expected", "source": "AP"},
+                                               {"id": 3, "title": "Egg recall widens to 12 states - CBS News",
+                                                "source": "CBS News", "date": "Dec 1"}]},
+            {"topic": "recalls", "headlines": [{"id": 4, "title": "Egg recall widens across 12 states", "source": "NBC"}]},
+            {"topic": "travel", "headlines": [{"id": 5, "title": "Storm grounds flights at three hubs", "source": "AP"}]},
+        ]
+        hits = rundown.pick(candidates, by_id, {"topic": "Fed rates", "headline_ids": [0, 1]}, 3)
+        self.assertEqual([(h["n"], h["title"]) for h in hits],
+                         [(2, "Egg recall widens to 12 states"), (3, "Storm grounds flights at three hubs")])
+
+    def test_beats_are_assigned_to_stories_by_the_facts_they_cite_and_renumbered_without_gaps(self):
+        from shorts.studio import rundown
+        hits = [{"n": 2, "title": "Egg recall widens to 12 states", "source": "CBS News", "date": ""},
+                {"n": 3, "title": "Storm grounds flights", "source": "AP", "date": ""}]
+        dossier = rundown.add_facts({"facts": [{"id": "F1", "claim": "Fed holds"}]}, hits)
+        self.assertEqual([f["id"] for f in dossier["facts"]], ["F1", "F2", "F3"])
+        self.assertEqual(rundown.add_facts(dossier, hits[:1])["facts"][-1]["id"], "F2")   # replaced, not doubled
+        beats = [{"kind": "hook", "fact_ids": ["F1"]}, {"kind": "text", "fact_ids": ["F1"]}, {"kind": "text"},
+                 {"kind": "text", "fact_ids": ["F3"]}, {"kind": "end", "section": "ending", "fact_ids": ["F1"]}]
+        told = rundown.assign(beats, dossier["facts"])
+        self.assertEqual([b["story"] for b in told], [0, 1, 1, 3, 0])
+        edition = {"slug": "us-evening", "label": "Tonight", "theme": "news_night", "date": "2026-12-01"}
+        beats, fields = rundown.finish(edition, told, {"straps": ["Fed holds rates steady.", "Eggs", "Storm grounds "
+                                                                  "flights at three major airport hubs"]},
+                                       {"topic": "Fed", "rundown": hits})
+        # The skipped hit leaves no gap in the counter; straps stay aligned with brief.rundown, so hit 3 keeps its own.
+        self.assertEqual([b["story"] for b in beats], [0, 1, 1, 2, 0])
+        self.assertEqual(fields, {"theme": "news_night", "edition": {
+            "slug": "us-evening", "label": "Tonight", "dateline": "TUE, DEC 1",
+            "stories": ["Fed holds rates steady", "Storm grounds flights at three major"]}})

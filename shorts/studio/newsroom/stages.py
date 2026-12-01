@@ -16,6 +16,7 @@ import re
 from ... import ai, runs, telemetry
 from ...core import ROOT
 from .. import craft, editions, evolve, graphics_builder, hosts, length, memory, negotiation, playbook, plugins, qa
+from .. import rundown
 from .. import publish as publish_mod
 from .. import questions as viewer_questions
 from ..team import assembler, director as director_mod, fact_desk, sound as sound_mod
@@ -218,6 +219,10 @@ class Newsroom:
         edition = self.cfg.get("edition")
         if edition:
             brief["edition"] = {k: edition[k] for k in ("name", "format", "runtime_s")}
+            if edition.get("rundown"):
+                brief["edition"]["close"] = edition["rundown"].get("close", "")
+                brief["rundown"] = rundown.pick(self.candidates, self.by_id, brief,
+                                                edition["rundown"].get("quick_hits", 3))
         self.m["brief"] = brief
         if craft.current():
             craft.current().story(brief["archetype"], brief["topic"])
@@ -288,6 +293,8 @@ class Newsroom:
         elif chase_gaps is True or (chase_gaps == "required" and required_open):
             research, rounds = follow_up(self.tracer, research, brief, self.board.get("headlines"), self.region,
                                          self.asked, self.cfg, self.log, self.notebook)
+        if brief.get("rundown"):
+            research["dossier"] = rundown.add_facts(research["dossier"], brief["rundown"])
         facts = research["dossier"]["facts"]
         known = viewer_questions.answered(research["dossier"])
         self.m["research"] = research
@@ -549,9 +556,14 @@ class Newsroom:
         with self.tracer.span("stage.assemble") as s:
             meta = {"run_id": self.m["run_id"], "playbook_version": pb_entry["pb"]["version"],
                     "playbook_slot": pb_entry["slot"]}
-            beats = self.board.get("cut")["beats"]
-            story = assembler.build(cur["draft"], beats, self.board.get("sound"), self.board.get("brief"), meta,
-                                    self.data, self.board.get("research"), self.board.get("treatment"))
+            beats, brief, extra = self.board.get("cut")["beats"], self.board.get("brief"), None
+            edition = self.cfg.get("edition")
+            if edition:
+                if edition.get("rundown"):
+                    beats = rundown.assign(beats, self.board.get("research")["dossier"]["facts"])
+                beats, extra = rundown.finish(edition, beats, self.board.get("treatment"), brief)
+            story = assembler.build(cur["draft"], beats, self.board.get("sound"), brief, meta,
+                                    self.data, self.board.get("research"), self.board.get("treatment"), extra)
             path = self.files["story"]
             with open(path, "w") as f:
                 json.dump(story, f, indent=2)

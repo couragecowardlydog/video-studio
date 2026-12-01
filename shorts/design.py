@@ -7,7 +7,12 @@ Rules this encodes (research and rationale in docs/DESIGN.md):
   * Two typefaces (heavy sans + a serif for quoted headlines), one accent, one emphasis colour.
   * Every text colour is checked against its backing for >= 4.5:1 contrast (see contrast()).
   * Entrances are animated, existence is not; text stays up >= 0.3s per word.
+
+A theme (SHORTS_THEME, set from story["theme"] before this module loads) swaps tokens for a whole render;
+the news themes give the daily editions their broadcast look (see THEMES at the end).
 """
+import os
+
 W, H, FPS = 1080, 1920, 30
 
 # --- safe area -----------------------------------------------------------------------------------
@@ -134,3 +139,29 @@ def contrast(fg, bg):
         return 0.2126 * r + 0.7152 * g + 0.0722 * b
     hi, lo = sorted((lum(fg), lum(bg)), reverse=True)
     return (hi + 0.05) / (lo + 0.05)
+
+
+# --- news chrome (daily editions): an edition rail and a story strap across the top of the safe area -
+NEWS_RAIL_Y = SAFE_TOP + 12             # row 1: edition bug + date stamp, story counter on the right
+NEWS_ROW_H = 54
+NEWS_STRAP_Y = NEWS_RAIL_Y + NEWS_ROW_H + 10   # row 2: the current story's headline strap (chyron)
+NEWS_STRAP_H = 60
+NEWS_BOTTOM = NEWS_STRAP_Y + NEWS_STRAP_H
+NEWS_STRAP_EDGE = ACCENT
+
+# --- themes: token overrides for a whole render ---------------------------------------------------
+# news_morning: sunrise amber on deep navy, cream paper - warm, brisk, "your day ahead".
+# news_night:   cool blue on near-black navy, a red strap edge - calmer, "what changed today".
+# Both reserve the top of the safe area for the news chrome, so card headers start below it.
+THEMES = {
+    "news_morning": {"BG": (14, 27, 51), "ACCENT": (255, 166, 77), "HIGHLIGHT": (255, 221, 87),
+                     "RED": (229, 57, 53), "PAPER": (255, 249, 239), "PAPER_INK": (20, 24, 33),
+                     "NEWS_STRAP_EDGE": (255, 166, 77), "HEADER_Y": NEWS_BOTTOM + 36},
+    "news_night": {"BG": (7, 12, 28), "ACCENT": (77, 163, 255), "HIGHLIGHT": (255, 214, 10),
+                   "RED": (232, 49, 61), "PAPER": (243, 246, 251), "PAPER_INK": (12, 17, 30),
+                   "NEWS_STRAP_EDGE": (232, 49, 61), "HEADER_Y": NEWS_BOTTOM + 36},
+}
+THEME = os.environ.get("SHORTS_THEME") or "default"
+if THEME != "default" and THEME not in THEMES:
+    raise SystemExit(f"Unknown design theme {THEME!r}; use one of {['default', *THEMES]}")
+globals().update(THEMES.get(THEME, {}))

@@ -37,6 +37,44 @@ that is up for less than `0.3 s/word + 0.4 s`. `tests/test_design.py` enforces c
 - **News headline card**: paper surface, serif headline, kicker chip above it.
 - **Scrims**: named stops in `SCRIMS`; the bottom of the frame is always darkened under the caption band.
 
+## News design system (daily editions)
+
+The Morning and Evening Briefings (`shorts/studio/editions.py`) are rundowns, and they look like a news bulletin
+rather than a documentary reel. A story's `theme` picks a token set from `THEMES` in `design.py`: the render entry
+points (`python -m shorts`, `shorts.redesign`) read it through `shorts/theme.py` and set `SHORTS_THEME` **before** any
+graphics module imports the tokens, so every component picks the theme up without changes.
+
+| | `news_morning` (Morning Brief, 07:00 ET) | `news_night` (Tonight, 20:00 ET) |
+|---|---|---|
+| Mood | brisk, warm, "your day ahead" | calmer, explanatory, "what changed today" |
+| Accent (bug, kickers, caption chip) | sunrise amber | cool blue |
+| Surface (`BG`) / paper card | deep navy / cream | near-black navy / cool white |
+| Strap edge | amber | red |
+
+Both reserve the top of the safe area for the **news chrome** (`shorts/graphics/news.py`, `NEWS_*` tokens), and
+`HEADER_Y` moves below it so card headers never collide with it:
+
+```
+row 1  [MORNING BRIEF][TUE, DEC 2]                 [2 OF 4]   edition bug + date stamp (ET), story counter
+row 2  [| Egg recall widens to 12 states ]                    the current story's headline strap (chyron)
+```
+
+- **Edition bug + date stamp**: up for the whole video (a consistent daily slot is what earns follows); it slides in
+  on the first beat. No "LIVE" label: these are packaged briefings.
+- **Story strap**: one line, up to six words, on the paper surface, largest size that fits (floor 30 px). It wipes
+  in behind an accent bar when a story starts (the bumper between stories) and wipes out when the story ends.
+- **Story counter**: "N OF M", only when the bulletin has two or more stories; the progress cue that keeps a digest
+  watched to the end.
+- The open (first beat) and the close ("what to watch today/tomorrow") carry the bug only, no strap.
+- Captions, cards, sources and scrims are the regular components in the theme's colours; the presenter strip is
+  left out (the bug says whose bulletin it is).
+
+Each beat's `story` (0 = open/close, 1 = lead, 2.. = quick hits) and `story.edition` (`label`, `dateline`,
+`stories` = the straps) come from `shorts/studio/rundown.py`. Preview any finished run in a news theme without AI
+spend: add `"theme": "news_morning"`, an `edition` block and beat `story` numbers to a copy of its story.json and run
+`python -m shorts.redesign <copy>`. The weather briefing will get its own theme (maps, regional callouts, alert
+chips) before it is unpaused.
+
 ## Adding a graphic
 
 Use `role(name)` for fonts (nothing below 30 px), the colour tokens, `kicker_el` / `meta_el` / `source_el`, and keep

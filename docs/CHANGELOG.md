@@ -2,6 +2,13 @@
 
 ## Daily US editions
 
+- News design system for the briefings: `THEMES` in `design.py` (`news_morning` amber/navy, `news_night` blue/red on
+  near-black), chosen by story `theme` and applied before the graphics load (`shorts/theme.py`); news chrome
+  (`shorts/graphics/news.py`): edition bug + ET date stamp, "N OF M" story counter, per-story headline strap that wipes
+  in between stories. Card headers move below the chrome; the audit and `tests/test_design.py` cover it.
+- Briefings are rundowns (`rundown.py`): a researched lead, up to 3 quick hits from the other news searches (added to
+  the dossier as "reported" headline facts, so beats cite them), and a close; the story editor writes one strap per
+  story and every beat is assigned to its story from the facts it cites.
 - Weather Briefing paused (`"paused": true`; not scheduled, `--edition us-weather` still makes one) until it has its
   own design system and data source.
 - `editions.py` + `autopost --editions` (on in the workflow; `US_EDITIONS=false` turns it off): Morning Briefing

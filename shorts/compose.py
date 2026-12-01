@@ -12,7 +12,7 @@ from .graphics.lower_thirds import LowerThirds
 from .graphics.cards import BeatGraphics
 from .graphics.text import KICKER_H
 from .graphics.chart import ChartGraphics
-from .graphics import generated
+from .graphics import generated, news
 from .providers.market import resolve
 
 GRAIN = "noise=alls=5:allf=t+u"
@@ -60,7 +60,10 @@ def build_graphics(story, timeline, data):
         g._lower_thirds = []
     host = story.get("host") or {}
     host_cards = []
-    if host and timeline and out:
+    chrome = news.chrome(story, [tl["frames"] for tl in timeline], FPS)
+    for (g, _), c in zip(out, chrome):
+        g._lower_thirds.append(c)
+    if host and timeline and out and not chrome:     # an edition's rail already says whose bulletin it is
         y = HEADER_Y if beats[0]["kind"] in ("hook", "title", "end") else HEADER_Y + KICKER_H + 16 + 42 + 20
         host_card = LowerThirds({
             "text": host["name"],

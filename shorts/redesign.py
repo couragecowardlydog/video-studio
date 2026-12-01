@@ -9,11 +9,16 @@ import argparse
 import json
 import os
 import subprocess
+import sys
 
-from . import compose, output, story as story_mod
-from .core import FPS, H, W, log, probe_duration, run
-from .graphics.audit import audit, frame_difference
-from PIL import Image
+from . import theme
+
+theme.from_argv(sys.argv[1:])
+
+from . import compose, output, story as story_mod  # noqa: E402
+from .core import FPS, H, W, log, probe_duration, run  # noqa: E402
+from .graphics.audit import audit, frame_difference  # noqa: E402
+from PIL import Image  # noqa: E402
 
 
 def main():

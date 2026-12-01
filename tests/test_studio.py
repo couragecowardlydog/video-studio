@@ -382,8 +382,13 @@ class CrewRunTest(StudioTestBase):
         from shorts.studio import team
         seen = []
         real = team.story_editor.StoryEditor.instructions
+        other_news = {"product recall warning": [{"title": "Egg recall widens to 12 states - CBS News",
+                                                  "source": "CBS News", "date": "Dec 1, 2026"}],
+                      "flight delays travel": [{"title": "Storm grounds flights at three hubs - Reuters",
+                                                "source": "Reuters", "date": "Dec 1, 2026"}]}
         with mock.patch.object(team.story_editor.StoryEditor, "instructions",
-                               lambda me, **kw: seen.append(real(me, **kw)) or seen[-1]):
+                               lambda me, **kw: seen.append(real(me, **kw)) or seen[-1]), \
+                mock.patch.object(FakeTrends, "coverage", lambda me, topic, region: other_news.get(topic, HEADLINES)):
             m = self.run_crew(edition={"slug": "us-morning", "date": "2026-12-01"})
         self.assertEqual(m["status"], "delivered", m.get("reason"))
         self.assertEqual(m["edition"], {"slug": "us-morning", "date": "2026-12-01"})
@@ -392,6 +397,19 @@ class CrewRunTest(StudioTestBase):
         self.assertEqual(m["target_duration_s"], 75)                 # the 67 s treatment, lifted to the slot
         self.assertIn("daily Morning Briefing", seen[-1])
         self.assertIsNone(plugins.config().get("edition"))
+        # A rundown: the other searches' top headlines are the quick hits, cited as what their outlet reported.
+        self.assertEqual([h["title"] for h in m["brief"]["rundown"]],
+                         ["Egg recall widens to 12 states", "Storm grounds flights at three hubs"])
+        self.assertIn("CBS News reports: Egg recall widens to 12 states",
+                      [f["claim"] for f in m["research"]["dossier"]["facts"] if f.get("quick_hit")])
+        self.assertIn("news rundown", seen[-1])
+        with open(m["story_path"]) as f:
+            story = json.load(f)
+        self.assertEqual(story["theme"], "news_morning")
+        self.assertEqual(story["edition"], {"slug": "us-morning", "label": "Morning Brief", "dateline": "TUE, DEC 1",
+                                            "stories": ["sodium batteries"]})
+        self.assertEqual(story["beats"][0]["story"], 0)              # the open carries no strap
+        self.assertEqual({b["story"] for b in story["beats"][1:-1]}, {1})
 
     def test_silent_video_is_never_delivered(self):
         FakeProbe.report = MediaReport(**{**vars(GOOD_MEDIA), "has_audio": False, "audio_mean_db": -120,
