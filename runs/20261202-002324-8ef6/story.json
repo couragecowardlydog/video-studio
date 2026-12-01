@@ -1,0 +1,2982 @@
+{
+  "title": "What Meta\u2019s $299 AI Charm Does Without Your Phone",
+  "description": "The Muse Charm includes a year of Verizon 5G. Here\u2019s what that connection changes\u2014and what buyers still don\u2019t know. Sources: CNBC, Meta, MacRumors, Built In, Man of Many and BigGo Finance. #Meta #AI #MuseCharm #TechNews\n\nPresented by Maya Chen for Signal & Story.\n\nSources:\nMeta is testing whether AI agents can sell hardware: https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html\nMuse Charm - Personal AI Agent | Meta (en-BR): https://www.meta.com/muse-charm\nMeta to price Muse Charm gadget at $300, The Information reports | Business | lufkindailynews.com: https://lufkindailynews.com/news_reuters/business/meta-to-price-muse-charm-gadget-at-300-the-information-reports/article_029bb856-db33-522d-9a47-e4698fc00bd7.html\nMeta's AI Devices: VR Glasses, Smart Glasses and Charm Pendant, Explained | Built In: https://builtin.com/articles/meta-ai-devices\nMeta's New Muse Charm Gives Its AI Agent a Gadget of Its Own | Man of Many: https://manofmany.com/tech/gear/meta-muse-charm\nMeta unveils Muse Charm handheld device as AI agent's user base grows: https://tech.yahoo.com/ai/meta-ai/articles/meta-unveils-muse-charm-handheld-135900796.html",
+  "loop": true,
+  "flexible_cues": true,
+  "host": {
+    "name": "Maya Chen",
+    "role": "News & explainers",
+    "voice_persona": "warm",
+    "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+    "voice_id": "marin",
+    "channel": "Signal & Story",
+    "sign_on": {
+      "placement": "after_hook",
+      "line": "I'm Maya Chen, for Signal and Story."
+    }
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: Meta\u2019s $299 Muse Charm AI keychain\nAngle: The most revealing part of Meta\u2019s $299 AI keychain isn\u2019t the keychain: a year of bundled Verizon 5G makes the launch a test of whether people want a second connected device alongside their phone.\nWhy it matters: Viewers will understand what the $299 launch offer includes and why a separate data connection matters more to the phone-replacement pitch than the keychain form factor alone.\nRecent coverage:\n- Muse Charm launches this week, and it goes on sale today - The Verge (The Verge)\n- Meta\u2019s Muse Charm Shows That AI Devices Are Poised to Rival Phones - Bloomberg (Bloomberg)\n- Meta Launches $299 Muse Charm - MacRumors (MacRumors)\n- Meta Puts $299 Muse Charm AI Keychain on Sale With a Year of Verizon 5G - Startup Fortune (Startup Fortune)\n- Meta Opens Muse Charm Orders with Bundled Verizon 5G Service - Unite.AI (Unite.AI)\n- Meta launches $299 Muse Charm gadget to take on the smartphone habit - Crypto Briefing (Crypto Briefing)\nThe finished video must answer these viewer questions; find sourced answers to the ones your desk covers:\n- what: What is it, in plain words?\n- how: How does it work?\n- why_now: Why is it in the news now?\n- scale: How big is it - money, people, size? - with every number that shows its size\n- you: What does it mean for me?\n- myth: What do most people get wrong about it? (if the facts allow)\n- next: What happens next? (if the facts allow)\n",
+    "answer": "### Story desk\nMeta moved the Muse Charm from a September 2026 preview to paid orders on December 1, pricing it at $299 and bundling a year of Verizon 5G service in the US. The product is a small handheld interface for Meta\u2019s Muse AI agent, with Wi-Fi and Bluetooth as well as the included cellular service. The available reporting confirms the bundle and headline hardware details, but not the plan\u2019s fine print or a firm delivery date.\n- Meta CEO Mark Zuckerberg first presented the Muse Charm at Meta Connect in September 2026 and said the company aimed to have it ready for the holidays. [September 2026] (September 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- Meta opened orders for the Muse Charm on December 1, 2026, through its Muse AI app and website. (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- Meta priced the Muse Charm at $299 and included one year of free Verizon 5G wireless service in the United States. [$299; one year] (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- The Charm is a handheld, buzzer-like gadget designed to let people use Meta\u2019s Muse AI agent without relying only on a phone. (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- Reported hardware details include a battery rated for up to 24 hours, a 2-inch OLED screen, a 5-megapixel front camera and a 9-megapixel rear camera. [Up to 24 hours; 2 inches; 5 megapixels; 9 megapixels] (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- The device has Wi-Fi and Bluetooth connectivity, and Meta says its microphone and cameras are activated by users rather than always-on or proactively recording. (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- Meta\u2019s own product page describes the Muse Charm as its first device made for Muse, its personal AI agent. Source: Muse Charm - Personal AI Agent | Meta (en-BR) <https://www.meta.com/muse-charm>\nNot found: The exact shipping or delivery date was not specified in the pages reviewed; CNBC reported a holiday shipping target, not a firm date.; The Verizon plan\u2019s data allowance, activation requirements, whether it uses a separate phone number or account, and its price after the included year were not specified in the pages reviewed.; The official Meta product page returned in this search was localized for Brazil and said the product was not available in that region; it did not provide a US checkout or fuller terms. US ordering was reported by CNBC.\n\n### Context desk\nThe reported pitch is a small, push-to-talk screen for Meta\u2019s existing AI assistant, with built-in 5G intended to make access possible on the go without opening a phone app. That separate connection matters to the idea of a phone-adjacent or phone-independent assistant\u2014but the available reporting only says Meta planned to bundle up to 12 months of Verizon data, and does not confirm the final offer, post-promo cost, or that Charm is on sale today. Earlier dedicated AI gadgets had a difficult reception, while Charm is framed as a new doorway to an assistant already available through Meta\u2019s apps.\n- Meta describes Muse Charm as the first device made for its Muse personal AI agent, which can handle tasks such as finding deals, booking reservations and managing an inbox. Source: Muse Charm - Personal AI Agent | Meta (en-BR) <https://www.meta.com/muse-charm>\n- Meta\u2019s product page says Charm is not yet available in the region shown on its Brazil-locale page; it does not give a U.S. on-sale date. Source: Muse Charm - Personal AI Agent | Meta (en-BR) <https://www.meta.com/muse-charm>\n- Reuters reported on November 19 that Meta planned to price the pocket-sized Charm at $300 and include up to 12 months of free Verizon 5G data, citing a person familiar with the matter. [$300; up to 12 months] (November 19, 2026) Source: Meta to price Muse Charm gadget at $300, The Information reports | Business | lufkindailynews.com <https://lufkindailynews.com/news_reuters/business/meta-to-price-muse-charm-gadget-at-300-the-information-reports/article_029bb856-db33-522d-9a47-e4698fc00bd7.html>\n- Reuters said Verizon had not immediately responded to a request for comment, and a Meta spokesperson said the company would have more to share soon; the report therefore did not establish the price or bundle as officially confirmed. (November 19, 2026) Source: Meta to price Muse Charm gadget at $300, The Information reports | Business | lufkindailynews.com <https://lufkindailynews.com/news_reuters/business/meta-to-price-muse-charm-gadget-at-300-the-information-reports/article_029bb856-db33-522d-9a47-e4698fc00bd7.html>\n- Built In describes Charm as a pendant-sized device with a 2-inch touchscreen and push-to-talk interaction, intended to let users reach Muse without opening a phone or wearing smart glasses. [2 inches] (December 2026 (planned release, as reported)) Source: Meta's AI Devices: VR Glasses, Smart Glasses and Charm Pendant, Explained | Built In <https://builtin.com/articles/meta-ai-devices>\n- Man of Many reports that Charm has built-in 5G, which would let it connect on the go, and presents it as another way to reach Meta\u2019s existing Muse agent rather than a new AI ecosystem. (December 2026 (target release, as reported)) Source: Meta's New Muse Charm Gives Its AI Agent a Gadget of Its Own | Man of Many <https://manofmany.com/tech/gear/meta-muse-charm>\n- Man of Many says Muse was already accessible through a mobile app, WhatsApp, the web and macOS, so Charm is being presented as an additional access point for the same assistant. Source: Meta's New Muse Charm Gives Its AI Agent a Gadget of Its Own | Man of Many <https://manofmany.com/tech/gear/meta-muse-charm>\n- A Yahoo-hosted Proactive report says analytics firm Apptopia estimated Muse had 642,000 daily active U.S. users in its first 12 days, compared with 231,000 for ChatGPT at the same stage of its mobile launch; those are assistant-app estimates, not Charm sales. [642,000 daily active U.S. users; 12 days; 231,000] (September 2026 (Muse app release, as reported)) Source: Meta unveils Muse Charm handheld device as AI agent's user base grows <https://tech.yahoo.com/ai/meta-ai/articles/meta-unveils-muse-charm-handheld-135900796.html>\n- The same report says more than 95% of Muse\u2019s early adopters also used Facebook and 63% used Instagram, suggesting the assistant\u2019s early audience overlapped with Meta\u2019s existing social-app users. [More than 95%; 63%] (September 2026 (early adoption, as reported)) Source: Meta unveils Muse Charm handheld device as AI agent's user base grows <https://tech.yahoo.com/ai/meta-ai/articles/meta-unveils-muse-charm-handheld-135900796.html>\n- Built In traces the dedicated AI-gadget push to earlier products: Humane launched its AI Pin in late 2023, later sold its intellectual property to HP for $116 million, and Rabbit launched the R1 in early 2024; the article says those products drew poor reception. [$116 million] (Late 2023; early 2024; February 2025 (as reported)) Source: Meta's AI Devices: VR Glasses, Smart Glasses and Charm Pendant, Explained | Built In <https://builtin.com/articles/meta-ai-devices>\n- Built In places Charm within a wider consumer-tech effort to develop AI-first devices that could shift some interactions away from smartphones, while Man of Many describes Charm as an extra way to access an already-existing assistant. Source: Meta's AI Devices: VR Glasses, Smart Glasses and Charm Pendant, Explained | Built In <https://builtin.com/articles/meta-ai-devices>\nNot found: I looked for official Meta confirmation of the U.S. $299 price, the Verizon offer\u2019s exact terms, and a sale date of December 2. The Meta product page I opened does not publish those details; Reuters\u2019 November 19 report attributes the $300 and up-to-12-month offer to a source familiar with the matter and records Meta\u2019s response as \u201cmore to share soon.\u201d The sources opened do not establish that the device is on sale today.; I looked for a published explanation of what happens to cellular service after the included period, whether any ongoing plan is required, and whether the Charm can perform all advertised functions without a phone. The sources opened do not specify those terms.; I looked for reliable published dimensions beyond the reported 2-inch screen, weight, battery life, storage, shipping quantity, and expected number of buyers. The sources opened do not provide them.; The sources opened do not establish Meta\u2019s headquarters, founding age, or employee count. They identify the company as Meta Platforms but do not supply those requested company-context facts.\n\n### Numbers desk\nThe key numbers make the offer more than a $299 keychain: buyers get one year of Verizon 5G, which lets the Charm reach Meta\u2019s AI away from Wi-Fi without relying on a phone connection after setup. That makes the separate data link central to the standalone-device pitch, but it also leaves an important consumer cost unanswered: the price of service after the included year. Orders opened December 1, with launch set for December 3; the physical device\u2019s exact dimensions and weight were not published in the sources reviewed.\n- Meta announced a U.S. price of $299 on December 1, 2026; that is $1 below the round $300 mark. [$299] (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- The launch bundle includes 12 months of Verizon 5G service at no extra charge\u2014one year of its own cellular connection, rather than a connection that must come from a nearby phone or Wi-Fi. [12 months] (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- After the included 12 months, a paid cellular plan is required; the price of that plan was not listed in the launch coverage reviewed. [12 months] (December 1, 2026) Source: Meta Launches $299 Muse Charm <https://www.macrumors.com/2026/12/01/meta-launches-muse-charm>\n- Orders opened December 1 and the device is set to launch December 3, so the reported retail launch is two days after orders began. [December 1; December 3; 2 days] (December 1, 2026) Source: Meta Launches $299 Muse Charm <https://www.macrumors.com/2026/12/01/meta-launches-muse-charm>\n- The Charm has a 2-inch OLED screen, a pocket-sized display intended to show its customizable AI character. [2 inches] (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- Meta says the battery lasts up to 24 hours\u2014about one day\u2014though that is a maximum, not a guaranteed run time. [Up to 24 hours] (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- The device has two cameras: a 5-megapixel front camera and a 9-megapixel rear camera. [2 cameras; 5 megapixels front; 9 megapixels rear] (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- The Charm can reach Meta\u2019s Muse assistant over its own 5G connection away from Wi-Fi, but it still needs an iPhone or Android device for setup; MacRumors reports that the phone is not required afterward. (December 1, 2026) Source: Meta Launches $299 Muse Charm <https://www.macrumors.com/2026/12/01/meta-launches-muse-charm>\n- The launch coverage says the Charm is initially available only in the United States. (December 1, 2026) Source: Meta Launches $299 Muse Charm <https://www.macrumors.com/2026/12/01/meta-launches-muse-charm>\nNot found: I could not find a published price for the cellular service after the included year, or detailed limits and eligibility terms for the Verizon offer, in the CNBC and MacRumors launch coverage reviewed.; I could not find exact body dimensions or weight in the launch coverage reviewed; the 2-inch figure is the screen size, not the device\u2019s overall size.; I could not find a confirmed delivery date for orders placed after they opened in the launch coverage reviewed.\n\n### People desk\nThe immediate, concrete consumer effect is financial and practical: buyers face a reported $299 purchase price, while a year of Verizon 5G is included so the device can connect to Muse away from Wi-Fi. That makes the cellular connection central to testing whether people will carry a second connected device, but the available reporting does not establish what service costs after the bundle or document real Charm users\u2019 outcomes. Separate Muse privacy reporting gives a reason for users and nearby people to pay attention to permissions, but it is not evidence of a Charm-specific incident.\n- Meta opened orders for Muse Charm on December 1, 2026, at a reported price of $299, with one year of Verizon 5G service included for U.S. buyers. [$299; 1 year of Verizon 5G service] (December 1, 2026) Source: Meta opens $299 orders for Muse Charm, its pocket-size AI device <https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device>\n- The bundled connection is meant to let Charm reach Meta\u2019s Muse service over cellular without relying on Wi-Fi; the launch coverage describes it as a separate connected gadget, not a phone replacement with calling. [5G] (November 20, 2026) Source: Meta Muse Charm Price: $300 With Free Verizon 5G <https://www.technology.org/2026/11/20/meta-muse-charm-price-300-verizon-5g-report>\n- For a buyer, the confirmed launch offer means paying $299 up front for the device while getting a year of data bundled; the price or terms of service after that year were not stated in the launch report. [$299; 1 year] (December 1, 2026) Source: Meta opens $299 orders for Muse Charm, its pocket-size AI device <https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device>\n- A report summarizing a Reuters investigation says testers reproduced Muse accessing encrypted messaging content through app permissions; this is a reported issue with the Muse software, not a documented incident involving a Charm customer. (November 20, 2026) Source: Meta's Muse Charm Could Cost $300 As Its Agent Faces Privacy Questions - Techstrong.ai <https://techstrong.ai/articles/metas-muse-charm-could-cost-300>\n- Meta spokesperson Daniel Roberts said the reported incidents were isolated, that some apparent account mix-ups were hallucinations the company had addressed, and that Muse accesses other apps only with users\u2019 permission. (November 20, 2026) Source: Meta's Muse Charm Could Cost $300 As Its Agent Faces Privacy Questions - Techstrong.ai <https://techstrong.ai/articles/metas-muse-charm-could-cost-300>\n- The launch coverage says Meta\u2019s stated approach is that Charm\u2019s microphone and cameras are activated by the user and do not record proactively, a point relevant to people nearby as well as the owner. [2 cameras] (December 1, 2026) Source: Meta opens $299 orders for Muse Charm, its pocket-size AI device <https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device>\n- At Meta Connect, CEO Mark Zuckerberg described Charm as packing \u201cthe whole Muse experience, including the real-time voice and avatar stack\u201d into a keychain-sized device. (September 2026) Source: Meta Muse Charm Price: $300 With Free Verizon 5G <https://www.technology.org/2026/11/20/meta-muse-charm-price-300-verizon-5g-report>\nNot found: I looked in the opened Techstrong.ai, Technology.org, TechRadar and Superpower Daily coverage for a documented Charm buyer\u2019s experience or a Charm-specific privacy or safety incident; I found none. The reported messaging-access issue concerns Muse software, and the articles do not establish that Charm caused it.; I did not find published post-promotion Verizon pricing, the bundle\u2019s detailed eligibility or coverage terms, or whether buyers will owe any other recurring charge after the included year in the opened launch coverage.; I did not find an exact direct quotation from a fully named independent expert on how Charm changes ordinary users\u2019 lives. TechRadar\u2019s opened article discusses safety concerns but does not provide a specific Charm-user case in the text returned.\n\n### Counter desk\nThe interesting counterpoint is that Verizon 5G makes the Charm less dependent on a nearby phone or Wi-Fi for reaching Muse, but the reported inability to make calls keeps it from replacing a phone in the ordinary sense. The $299 offer is presented as including a year of cellular service, yet the terms that would show the bundle\u2019s real value\u2014and the price of keeping it connected afterward\u2014remain unpublished in the sources reviewed. The launch is thus a test of whether people will pay for a separate always-available AI endpoint, not proof that they want another device.\n- Meta\u2019s Muse Charm is presented as dedicated hardware for its Muse AI agent, while Meta\u2019s product page describes Muse as handling tasks such as finding deals, booking reservations and managing an inbox. Source: Muse Charm - Personal AI Agent | Meta (en-BR) <https://www.meta.com/muse-charm>\n- A launch report says U.S. orders opened on December 1, 2026, for $299, with one year of Verizon 5G service included. [$299; one year of Verizon 5G service] (December 1, 2026) Source: Meta opens $299 orders for Muse Charm, its pocket-size AI device <https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device>\n- A report on the device says its built-in 5G connection lets it reach Muse without Wi-Fi, but it cannot place phone calls. [5G] (November 19, 2026) Source: Meta's Muse Charm AI pendant reportedly priced at $300 with a year of free Verizon 5G \u2014 BigGo Finance <https://finance.biggo.com/news/d8959278-b8cb-41fe-8768-ab7e5f985a4b>\n- The no-phone-use pitch therefore has a meaningful limit: cellular data may let the Charm reach its AI away from Wi-Fi, but the reported device is not a substitute for a phone call. (November 19, 2026) Source: Meta's Muse Charm AI pendant reportedly priced at $300 with a year of free Verizon 5G \u2014 BigGo Finance <https://finance.biggo.com/news/d8959278-b8cb-41fe-8768-ab7e5f985a4b>\n- Before the reported sale, The Information\u2019s pricing and carrier-bundle details were reported secondhand, and Engadget\u2019s Yahoo-hosted article said it had asked Meta for comment. [Up to 12 months of Verizon 5G] (November 19, 2026) Source: Meta's Muse Charm Will Reportedly Cost $300 And Come With Free Verizon 5G <https://tech.yahoo.com/ai/meta-ai/articles/metas-muse-charm-reportedly-cost-225642436.html>\n- The launch report describes a 2-inch OLED screen, a 5-megapixel front camera, a 9-megapixel rear camera, and battery life of up to 24 hours; those are reported specifications, not independent test results. [2-inch screen; 5-megapixel front camera; 9-megapixel rear camera; up to 24 hours of battery life] (December 1, 2026) Source: Meta opens $299 orders for Muse Charm, its pocket-size AI device <https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device>\n- Meta\u2019s product page says the Charm is not yet available in the region shown on that page, so that page alone does not establish U.S. availability or the U.S. offer\u2019s terms. Source: Muse Charm - Personal AI Agent | Meta (en-BR) <https://www.meta.com/muse-charm>\nNot found: I looked at Meta\u2019s product page and the launch and prelaunch reports above, but did not find published Verizon fine print confirming whether the included year has data caps, activation deadlines, eligibility restrictions, or an automatic paid renewal.; I did not find a published price or plan for Verizon service after the included year.; I did not find an authoritative source establishing whether Charm can be set up, managed, or used fully without a smartphone, or whether it requires a Meta account or companion app.; I did not find an independent hands-on test confirming real-world battery life, cellular coverage, reliability, privacy behavior, or how well Muse works away from a demo.; I did not find published sales figures, preorder totals, or evidence of consumer demand for the Charm. A bundle and an order opening do not establish that buyers want a second connected device.",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "Meta moved the Muse Charm from a September 2026 preview to paid orders on December 1, pricing it at $299 and bundling a year of Verizon 5G service in the US. The product is a small handheld interface for Meta\u2019s Muse AI agent, with Wi-Fi and Bluetooth as well as the included cellular service. The available reporting confirms the bundle and headline hardware details, but not the plan\u2019s fine print or a firm delivery date.\n- Meta CEO Mark Zuckerberg first presented the Muse Charm at Meta Connect in September 2026 and said the company aimed to have it ready for the holidays. [September 2026] (September 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- Meta opened orders for the Muse Charm on December 1, 2026, through its Muse AI app and website. (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- Meta priced the Muse Charm at $299 and included one year of free Verizon 5G wireless service in the United States. [$299; one year] (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- The Charm is a handheld, buzzer-like gadget designed to let people use Meta\u2019s Muse AI agent without relying only on a phone. (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- Reported hardware details include a battery rated for up to 24 hours, a 2-inch OLED screen, a 5-megapixel front camera and a 9-megapixel rear camera. [Up to 24 hours; 2 inches; 5 megapixels; 9 megapixels] (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- The device has Wi-Fi and Bluetooth connectivity, and Meta says its microphone and cameras are activated by users rather than always-on or proactively recording. (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- Meta\u2019s own product page describes the Muse Charm as its first device made for Muse, its personal AI agent. Source: Muse Charm - Personal AI Agent | Meta (en-BR) <https://www.meta.com/muse-charm>\nNot found: The exact shipping or delivery date was not specified in the pages reviewed; CNBC reported a holiday shipping target, not a firm date.; The Verizon plan\u2019s data allowance, activation requirements, whether it uses a separate phone number or account, and its price after the included year were not specified in the pages reviewed.; The official Meta product page returned in this search was localized for Brazil and said the product was not available in that region; it did not provide a US checkout or fuller terms. US ordering was reported by CNBC.",
+        "findings": [
+          {
+            "claim": "Meta CEO Mark Zuckerberg first presented the Muse Charm at Meta Connect in September 2026 and said the company aimed to have it ready for the holidays.",
+            "figure": "September 2026",
+            "source_url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+            "date": "September 2026"
+          },
+          {
+            "claim": "Meta opened orders for the Muse Charm on December 1, 2026, through its Muse AI app and website.",
+            "figure": "",
+            "source_url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Meta priced the Muse Charm at $299 and included one year of free Verizon 5G wireless service in the United States.",
+            "figure": "$299; one year",
+            "source_url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The Charm is a handheld, buzzer-like gadget designed to let people use Meta\u2019s Muse AI agent without relying only on a phone.",
+            "figure": "",
+            "source_url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Reported hardware details include a battery rated for up to 24 hours, a 2-inch OLED screen, a 5-megapixel front camera and a 9-megapixel rear camera.",
+            "figure": "Up to 24 hours; 2 inches; 5 megapixels; 9 megapixels",
+            "source_url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The device has Wi-Fi and Bluetooth connectivity, and Meta says its microphone and cameras are activated by users rather than always-on or proactively recording.",
+            "figure": "",
+            "source_url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Meta\u2019s own product page describes the Muse Charm as its first device made for Muse, its personal AI agent.",
+            "figure": "",
+            "source_url": "https://www.meta.com/muse-charm",
+            "date": ""
+          }
+        ],
+        "unknown": [
+          "The exact shipping or delivery date was not specified in the pages reviewed; CNBC reported a holiday shipping target, not a firm date.",
+          "The Verizon plan\u2019s data allowance, activation requirements, whether it uses a separate phone number or account, and its price after the included year were not specified in the pages reviewed.",
+          "The official Meta product page returned in this search was localized for Brazil and said the product was not available in that region; it did not provide a US checkout or fuller terms. US ordering was reported by CNBC."
+        ],
+        "sources": [
+          {
+            "title": "Meta is testing whether AI agents can sell hardware",
+            "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+          },
+          {
+            "title": "Muse Charm - Personal AI Agent | Meta (en-BR)",
+            "url": "https://www.meta.com/muse-charm"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "context",
+        "answer": "The reported pitch is a small, push-to-talk screen for Meta\u2019s existing AI assistant, with built-in 5G intended to make access possible on the go without opening a phone app. That separate connection matters to the idea of a phone-adjacent or phone-independent assistant\u2014but the available reporting only says Meta planned to bundle up to 12 months of Verizon data, and does not confirm the final offer, post-promo cost, or that Charm is on sale today. Earlier dedicated AI gadgets had a difficult reception, while Charm is framed as a new doorway to an assistant already available through Meta\u2019s apps.\n- Meta describes Muse Charm as the first device made for its Muse personal AI agent, which can handle tasks such as finding deals, booking reservations and managing an inbox. Source: Muse Charm - Personal AI Agent | Meta (en-BR) <https://www.meta.com/muse-charm>\n- Meta\u2019s product page says Charm is not yet available in the region shown on its Brazil-locale page; it does not give a U.S. on-sale date. Source: Muse Charm - Personal AI Agent | Meta (en-BR) <https://www.meta.com/muse-charm>\n- Reuters reported on November 19 that Meta planned to price the pocket-sized Charm at $300 and include up to 12 months of free Verizon 5G data, citing a person familiar with the matter. [$300; up to 12 months] (November 19, 2026) Source: Meta to price Muse Charm gadget at $300, The Information reports | Business | lufkindailynews.com <https://lufkindailynews.com/news_reuters/business/meta-to-price-muse-charm-gadget-at-300-the-information-reports/article_029bb856-db33-522d-9a47-e4698fc00bd7.html>\n- Reuters said Verizon had not immediately responded to a request for comment, and a Meta spokesperson said the company would have more to share soon; the report therefore did not establish the price or bundle as officially confirmed. (November 19, 2026) Source: Meta to price Muse Charm gadget at $300, The Information reports | Business | lufkindailynews.com <https://lufkindailynews.com/news_reuters/business/meta-to-price-muse-charm-gadget-at-300-the-information-reports/article_029bb856-db33-522d-9a47-e4698fc00bd7.html>\n- Built In describes Charm as a pendant-sized device with a 2-inch touchscreen and push-to-talk interaction, intended to let users reach Muse without opening a phone or wearing smart glasses. [2 inches] (December 2026 (planned release, as reported)) Source: Meta's AI Devices: VR Glasses, Smart Glasses and Charm Pendant, Explained | Built In <https://builtin.com/articles/meta-ai-devices>\n- Man of Many reports that Charm has built-in 5G, which would let it connect on the go, and presents it as another way to reach Meta\u2019s existing Muse agent rather than a new AI ecosystem. (December 2026 (target release, as reported)) Source: Meta's New Muse Charm Gives Its AI Agent a Gadget of Its Own | Man of Many <https://manofmany.com/tech/gear/meta-muse-charm>\n- Man of Many says Muse was already accessible through a mobile app, WhatsApp, the web and macOS, so Charm is being presented as an additional access point for the same assistant. Source: Meta's New Muse Charm Gives Its AI Agent a Gadget of Its Own | Man of Many <https://manofmany.com/tech/gear/meta-muse-charm>\n- A Yahoo-hosted Proactive report says analytics firm Apptopia estimated Muse had 642,000 daily active U.S. users in its first 12 days, compared with 231,000 for ChatGPT at the same stage of its mobile launch; those are assistant-app estimates, not Charm sales. [642,000 daily active U.S. users; 12 days; 231,000] (September 2026 (Muse app release, as reported)) Source: Meta unveils Muse Charm handheld device as AI agent's user base grows <https://tech.yahoo.com/ai/meta-ai/articles/meta-unveils-muse-charm-handheld-135900796.html>\n- The same report says more than 95% of Muse\u2019s early adopters also used Facebook and 63% used Instagram, suggesting the assistant\u2019s early audience overlapped with Meta\u2019s existing social-app users. [More than 95%; 63%] (September 2026 (early adoption, as reported)) Source: Meta unveils Muse Charm handheld device as AI agent's user base grows <https://tech.yahoo.com/ai/meta-ai/articles/meta-unveils-muse-charm-handheld-135900796.html>\n- Built In traces the dedicated AI-gadget push to earlier products: Humane launched its AI Pin in late 2023, later sold its intellectual property to HP for $116 million, and Rabbit launched the R1 in early 2024; the article says those products drew poor reception. [$116 million] (Late 2023; early 2024; February 2025 (as reported)) Source: Meta's AI Devices: VR Glasses, Smart Glasses and Charm Pendant, Explained | Built In <https://builtin.com/articles/meta-ai-devices>\n- Built In places Charm within a wider consumer-tech effort to develop AI-first devices that could shift some interactions away from smartphones, while Man of Many describes Charm as an extra way to access an already-existing assistant. Source: Meta's AI Devices: VR Glasses, Smart Glasses and Charm Pendant, Explained | Built In <https://builtin.com/articles/meta-ai-devices>\nNot found: I looked for official Meta confirmation of the U.S. $299 price, the Verizon offer\u2019s exact terms, and a sale date of December 2. The Meta product page I opened does not publish those details; Reuters\u2019 November 19 report attributes the $300 and up-to-12-month offer to a source familiar with the matter and records Meta\u2019s response as \u201cmore to share soon.\u201d The sources opened do not establish that the device is on sale today.; I looked for a published explanation of what happens to cellular service after the included period, whether any ongoing plan is required, and whether the Charm can perform all advertised functions without a phone. The sources opened do not specify those terms.; I looked for reliable published dimensions beyond the reported 2-inch screen, weight, battery life, storage, shipping quantity, and expected number of buyers. The sources opened do not provide them.; The sources opened do not establish Meta\u2019s headquarters, founding age, or employee count. They identify the company as Meta Platforms but do not supply those requested company-context facts.",
+        "findings": [
+          {
+            "claim": "Meta describes Muse Charm as the first device made for its Muse personal AI agent, which can handle tasks such as finding deals, booking reservations and managing an inbox.",
+            "figure": "",
+            "source_url": "https://www.meta.com/muse-charm",
+            "date": ""
+          },
+          {
+            "claim": "Meta\u2019s product page says Charm is not yet available in the region shown on its Brazil-locale page; it does not give a U.S. on-sale date.",
+            "figure": "",
+            "source_url": "https://www.meta.com/muse-charm",
+            "date": ""
+          },
+          {
+            "claim": "Reuters reported on November 19 that Meta planned to price the pocket-sized Charm at $300 and include up to 12 months of free Verizon 5G data, citing a person familiar with the matter.",
+            "figure": "$300; up to 12 months",
+            "source_url": "https://lufkindailynews.com/news_reuters/business/meta-to-price-muse-charm-gadget-at-300-the-information-reports/article_029bb856-db33-522d-9a47-e4698fc00bd7.html",
+            "date": "November 19, 2026"
+          },
+          {
+            "claim": "Reuters said Verizon had not immediately responded to a request for comment, and a Meta spokesperson said the company would have more to share soon; the report therefore did not establish the price or bundle as officially confirmed.",
+            "figure": "",
+            "source_url": "https://lufkindailynews.com/news_reuters/business/meta-to-price-muse-charm-gadget-at-300-the-information-reports/article_029bb856-db33-522d-9a47-e4698fc00bd7.html",
+            "date": "November 19, 2026"
+          },
+          {
+            "claim": "Built In describes Charm as a pendant-sized device with a 2-inch touchscreen and push-to-talk interaction, intended to let users reach Muse without opening a phone or wearing smart glasses.",
+            "figure": "2 inches",
+            "source_url": "https://builtin.com/articles/meta-ai-devices",
+            "date": "December 2026 (planned release, as reported)"
+          },
+          {
+            "claim": "Man of Many reports that Charm has built-in 5G, which would let it connect on the go, and presents it as another way to reach Meta\u2019s existing Muse agent rather than a new AI ecosystem.",
+            "figure": "",
+            "source_url": "https://manofmany.com/tech/gear/meta-muse-charm",
+            "date": "December 2026 (target release, as reported)"
+          },
+          {
+            "claim": "Man of Many says Muse was already accessible through a mobile app, WhatsApp, the web and macOS, so Charm is being presented as an additional access point for the same assistant.",
+            "figure": "",
+            "source_url": "https://manofmany.com/tech/gear/meta-muse-charm",
+            "date": ""
+          },
+          {
+            "claim": "A Yahoo-hosted Proactive report says analytics firm Apptopia estimated Muse had 642,000 daily active U.S. users in its first 12 days, compared with 231,000 for ChatGPT at the same stage of its mobile launch; those are assistant-app estimates, not Charm sales.",
+            "figure": "642,000 daily active U.S. users; 12 days; 231,000",
+            "source_url": "https://tech.yahoo.com/ai/meta-ai/articles/meta-unveils-muse-charm-handheld-135900796.html",
+            "date": "September 2026 (Muse app release, as reported)"
+          },
+          {
+            "claim": "The same report says more than 95% of Muse\u2019s early adopters also used Facebook and 63% used Instagram, suggesting the assistant\u2019s early audience overlapped with Meta\u2019s existing social-app users.",
+            "figure": "More than 95%; 63%",
+            "source_url": "https://tech.yahoo.com/ai/meta-ai/articles/meta-unveils-muse-charm-handheld-135900796.html",
+            "date": "September 2026 (early adoption, as reported)"
+          },
+          {
+            "claim": "Built In traces the dedicated AI-gadget push to earlier products: Humane launched its AI Pin in late 2023, later sold its intellectual property to HP for $116 million, and Rabbit launched the R1 in early 2024; the article says those products drew poor reception.",
+            "figure": "$116 million",
+            "source_url": "https://builtin.com/articles/meta-ai-devices",
+            "date": "Late 2023; early 2024; February 2025 (as reported)"
+          },
+          {
+            "claim": "Built In places Charm within a wider consumer-tech effort to develop AI-first devices that could shift some interactions away from smartphones, while Man of Many describes Charm as an extra way to access an already-existing assistant.",
+            "figure": "",
+            "source_url": "https://builtin.com/articles/meta-ai-devices",
+            "date": ""
+          }
+        ],
+        "unknown": [
+          "I looked for official Meta confirmation of the U.S. $299 price, the Verizon offer\u2019s exact terms, and a sale date of December 2. The Meta product page I opened does not publish those details; Reuters\u2019 November 19 report attributes the $300 and up-to-12-month offer to a source familiar with the matter and records Meta\u2019s response as \u201cmore to share soon.\u201d The sources opened do not establish that the device is on sale today.",
+          "I looked for a published explanation of what happens to cellular service after the included period, whether any ongoing plan is required, and whether the Charm can perform all advertised functions without a phone. The sources opened do not specify those terms.",
+          "I looked for reliable published dimensions beyond the reported 2-inch screen, weight, battery life, storage, shipping quantity, and expected number of buyers. The sources opened do not provide them.",
+          "The sources opened do not establish Meta\u2019s headquarters, founding age, or employee count. They identify the company as Meta Platforms but do not supply those requested company-context facts."
+        ],
+        "sources": [
+          {
+            "title": "Muse Charm - Personal AI Agent | Meta (en-BR)",
+            "url": "https://www.meta.com/muse-charm"
+          },
+          {
+            "title": "Meta to price Muse Charm gadget at $300, The Information reports | Business | lufkindailynews.com",
+            "url": "https://lufkindailynews.com/news_reuters/business/meta-to-price-muse-charm-gadget-at-300-the-information-reports/article_029bb856-db33-522d-9a47-e4698fc00bd7.html"
+          },
+          {
+            "title": "Meta's AI Devices: VR Glasses, Smart Glasses and Charm Pendant, Explained | Built In",
+            "url": "https://builtin.com/articles/meta-ai-devices"
+          },
+          {
+            "title": "Meta's New Muse Charm Gives Its AI Agent a Gadget of Its Own | Man of Many",
+            "url": "https://manofmany.com/tech/gear/meta-muse-charm"
+          },
+          {
+            "title": "Meta unveils Muse Charm handheld device as AI agent's user base grows",
+            "url": "https://tech.yahoo.com/ai/meta-ai/articles/meta-unveils-muse-charm-handheld-135900796.html"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "numbers",
+        "answer": "The key numbers make the offer more than a $299 keychain: buyers get one year of Verizon 5G, which lets the Charm reach Meta\u2019s AI away from Wi-Fi without relying on a phone connection after setup. That makes the separate data link central to the standalone-device pitch, but it also leaves an important consumer cost unanswered: the price of service after the included year. Orders opened December 1, with launch set for December 3; the physical device\u2019s exact dimensions and weight were not published in the sources reviewed.\n- Meta announced a U.S. price of $299 on December 1, 2026; that is $1 below the round $300 mark. [$299] (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- The launch bundle includes 12 months of Verizon 5G service at no extra charge\u2014one year of its own cellular connection, rather than a connection that must come from a nearby phone or Wi-Fi. [12 months] (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- After the included 12 months, a paid cellular plan is required; the price of that plan was not listed in the launch coverage reviewed. [12 months] (December 1, 2026) Source: Meta Launches $299 Muse Charm <https://www.macrumors.com/2026/12/01/meta-launches-muse-charm>\n- Orders opened December 1 and the device is set to launch December 3, so the reported retail launch is two days after orders began. [December 1; December 3; 2 days] (December 1, 2026) Source: Meta Launches $299 Muse Charm <https://www.macrumors.com/2026/12/01/meta-launches-muse-charm>\n- The Charm has a 2-inch OLED screen, a pocket-sized display intended to show its customizable AI character. [2 inches] (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- Meta says the battery lasts up to 24 hours\u2014about one day\u2014though that is a maximum, not a guaranteed run time. [Up to 24 hours] (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- The device has two cameras: a 5-megapixel front camera and a 9-megapixel rear camera. [2 cameras; 5 megapixels front; 9 megapixels rear] (December 1, 2026) Source: Meta is testing whether AI agents can sell hardware <https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html>\n- The Charm can reach Meta\u2019s Muse assistant over its own 5G connection away from Wi-Fi, but it still needs an iPhone or Android device for setup; MacRumors reports that the phone is not required afterward. (December 1, 2026) Source: Meta Launches $299 Muse Charm <https://www.macrumors.com/2026/12/01/meta-launches-muse-charm>\n- The launch coverage says the Charm is initially available only in the United States. (December 1, 2026) Source: Meta Launches $299 Muse Charm <https://www.macrumors.com/2026/12/01/meta-launches-muse-charm>\nNot found: I could not find a published price for the cellular service after the included year, or detailed limits and eligibility terms for the Verizon offer, in the CNBC and MacRumors launch coverage reviewed.; I could not find exact body dimensions or weight in the launch coverage reviewed; the 2-inch figure is the screen size, not the device\u2019s overall size.; I could not find a confirmed delivery date for orders placed after they opened in the launch coverage reviewed.",
+        "findings": [
+          {
+            "claim": "Meta announced a U.S. price of $299 on December 1, 2026; that is $1 below the round $300 mark.",
+            "figure": "$299",
+            "source_url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The launch bundle includes 12 months of Verizon 5G service at no extra charge\u2014one year of its own cellular connection, rather than a connection that must come from a nearby phone or Wi-Fi.",
+            "figure": "12 months",
+            "source_url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "After the included 12 months, a paid cellular plan is required; the price of that plan was not listed in the launch coverage reviewed.",
+            "figure": "12 months",
+            "source_url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Orders opened December 1 and the device is set to launch December 3, so the reported retail launch is two days after orders began.",
+            "figure": "December 1; December 3; 2 days",
+            "source_url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The Charm has a 2-inch OLED screen, a pocket-sized display intended to show its customizable AI character.",
+            "figure": "2 inches",
+            "source_url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Meta says the battery lasts up to 24 hours\u2014about one day\u2014though that is a maximum, not a guaranteed run time.",
+            "figure": "Up to 24 hours",
+            "source_url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The device has two cameras: a 5-megapixel front camera and a 9-megapixel rear camera.",
+            "figure": "2 cameras; 5 megapixels front; 9 megapixels rear",
+            "source_url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The Charm can reach Meta\u2019s Muse assistant over its own 5G connection away from Wi-Fi, but it still needs an iPhone or Android device for setup; MacRumors reports that the phone is not required afterward.",
+            "figure": "",
+            "source_url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The launch coverage says the Charm is initially available only in the United States.",
+            "figure": "",
+            "source_url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm",
+            "date": "December 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I could not find a published price for the cellular service after the included year, or detailed limits and eligibility terms for the Verizon offer, in the CNBC and MacRumors launch coverage reviewed.",
+          "I could not find exact body dimensions or weight in the launch coverage reviewed; the 2-inch figure is the screen size, not the device\u2019s overall size.",
+          "I could not find a confirmed delivery date for orders placed after they opened in the launch coverage reviewed."
+        ],
+        "sources": [
+          {
+            "title": "Meta is testing whether AI agents can sell hardware",
+            "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+          },
+          {
+            "title": "Meta Launches $299 Muse Charm",
+            "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "people",
+        "answer": "The immediate, concrete consumer effect is financial and practical: buyers face a reported $299 purchase price, while a year of Verizon 5G is included so the device can connect to Muse away from Wi-Fi. That makes the cellular connection central to testing whether people will carry a second connected device, but the available reporting does not establish what service costs after the bundle or document real Charm users\u2019 outcomes. Separate Muse privacy reporting gives a reason for users and nearby people to pay attention to permissions, but it is not evidence of a Charm-specific incident.\n- Meta opened orders for Muse Charm on December 1, 2026, at a reported price of $299, with one year of Verizon 5G service included for U.S. buyers. [$299; 1 year of Verizon 5G service] (December 1, 2026) Source: Meta opens $299 orders for Muse Charm, its pocket-size AI device <https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device>\n- The bundled connection is meant to let Charm reach Meta\u2019s Muse service over cellular without relying on Wi-Fi; the launch coverage describes it as a separate connected gadget, not a phone replacement with calling. [5G] (November 20, 2026) Source: Meta Muse Charm Price: $300 With Free Verizon 5G <https://www.technology.org/2026/11/20/meta-muse-charm-price-300-verizon-5g-report>\n- For a buyer, the confirmed launch offer means paying $299 up front for the device while getting a year of data bundled; the price or terms of service after that year were not stated in the launch report. [$299; 1 year] (December 1, 2026) Source: Meta opens $299 orders for Muse Charm, its pocket-size AI device <https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device>\n- A report summarizing a Reuters investigation says testers reproduced Muse accessing encrypted messaging content through app permissions; this is a reported issue with the Muse software, not a documented incident involving a Charm customer. (November 20, 2026) Source: Meta's Muse Charm Could Cost $300 As Its Agent Faces Privacy Questions - Techstrong.ai <https://techstrong.ai/articles/metas-muse-charm-could-cost-300>\n- Meta spokesperson Daniel Roberts said the reported incidents were isolated, that some apparent account mix-ups were hallucinations the company had addressed, and that Muse accesses other apps only with users\u2019 permission. (November 20, 2026) Source: Meta's Muse Charm Could Cost $300 As Its Agent Faces Privacy Questions - Techstrong.ai <https://techstrong.ai/articles/metas-muse-charm-could-cost-300>\n- The launch coverage says Meta\u2019s stated approach is that Charm\u2019s microphone and cameras are activated by the user and do not record proactively, a point relevant to people nearby as well as the owner. [2 cameras] (December 1, 2026) Source: Meta opens $299 orders for Muse Charm, its pocket-size AI device <https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device>\n- At Meta Connect, CEO Mark Zuckerberg described Charm as packing \u201cthe whole Muse experience, including the real-time voice and avatar stack\u201d into a keychain-sized device. (September 2026) Source: Meta Muse Charm Price: $300 With Free Verizon 5G <https://www.technology.org/2026/11/20/meta-muse-charm-price-300-verizon-5g-report>\nNot found: I looked in the opened Techstrong.ai, Technology.org, TechRadar and Superpower Daily coverage for a documented Charm buyer\u2019s experience or a Charm-specific privacy or safety incident; I found none. The reported messaging-access issue concerns Muse software, and the articles do not establish that Charm caused it.; I did not find published post-promotion Verizon pricing, the bundle\u2019s detailed eligibility or coverage terms, or whether buyers will owe any other recurring charge after the included year in the opened launch coverage.; I did not find an exact direct quotation from a fully named independent expert on how Charm changes ordinary users\u2019 lives. TechRadar\u2019s opened article discusses safety concerns but does not provide a specific Charm-user case in the text returned.",
+        "findings": [
+          {
+            "claim": "Meta opened orders for Muse Charm on December 1, 2026, at a reported price of $299, with one year of Verizon 5G service included for U.S. buyers.",
+            "figure": "$299; 1 year of Verizon 5G service",
+            "source_url": "https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The bundled connection is meant to let Charm reach Meta\u2019s Muse service over cellular without relying on Wi-Fi; the launch coverage describes it as a separate connected gadget, not a phone replacement with calling.",
+            "figure": "5G",
+            "source_url": "https://www.technology.org/2026/11/20/meta-muse-charm-price-300-verizon-5g-report",
+            "date": "November 20, 2026"
+          },
+          {
+            "claim": "For a buyer, the confirmed launch offer means paying $299 up front for the device while getting a year of data bundled; the price or terms of service after that year were not stated in the launch report.",
+            "figure": "$299; 1 year",
+            "source_url": "https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "A report summarizing a Reuters investigation says testers reproduced Muse accessing encrypted messaging content through app permissions; this is a reported issue with the Muse software, not a documented incident involving a Charm customer.",
+            "figure": "",
+            "source_url": "https://techstrong.ai/articles/metas-muse-charm-could-cost-300",
+            "date": "November 20, 2026"
+          },
+          {
+            "claim": "Meta spokesperson Daniel Roberts said the reported incidents were isolated, that some apparent account mix-ups were hallucinations the company had addressed, and that Muse accesses other apps only with users\u2019 permission.",
+            "figure": "",
+            "source_url": "https://techstrong.ai/articles/metas-muse-charm-could-cost-300",
+            "date": "November 20, 2026"
+          },
+          {
+            "claim": "The launch coverage says Meta\u2019s stated approach is that Charm\u2019s microphone and cameras are activated by the user and do not record proactively, a point relevant to people nearby as well as the owner.",
+            "figure": "2 cameras",
+            "source_url": "https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "At Meta Connect, CEO Mark Zuckerberg described Charm as packing \u201cthe whole Muse experience, including the real-time voice and avatar stack\u201d into a keychain-sized device.",
+            "figure": "",
+            "source_url": "https://www.technology.org/2026/11/20/meta-muse-charm-price-300-verizon-5g-report",
+            "date": "September 2026"
+          }
+        ],
+        "unknown": [
+          "I looked in the opened Techstrong.ai, Technology.org, TechRadar and Superpower Daily coverage for a documented Charm buyer\u2019s experience or a Charm-specific privacy or safety incident; I found none. The reported messaging-access issue concerns Muse software, and the articles do not establish that Charm caused it.",
+          "I did not find published post-promotion Verizon pricing, the bundle\u2019s detailed eligibility or coverage terms, or whether buyers will owe any other recurring charge after the included year in the opened launch coverage.",
+          "I did not find an exact direct quotation from a fully named independent expert on how Charm changes ordinary users\u2019 lives. TechRadar\u2019s opened article discusses safety concerns but does not provide a specific Charm-user case in the text returned."
+        ],
+        "sources": [
+          {
+            "title": "Meta opens $299 orders for Muse Charm, its pocket-size AI device",
+            "url": "https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device"
+          },
+          {
+            "title": "Meta Muse Charm Price: $300 With Free Verizon 5G",
+            "url": "https://www.technology.org/2026/11/20/meta-muse-charm-price-300-verizon-5g-report"
+          },
+          {
+            "title": "Meta's Muse Charm Could Cost $300 As Its Agent Faces Privacy Questions - Techstrong.ai",
+            "url": "https://techstrong.ai/articles/metas-muse-charm-could-cost-300"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "counter",
+        "answer": "The interesting counterpoint is that Verizon 5G makes the Charm less dependent on a nearby phone or Wi-Fi for reaching Muse, but the reported inability to make calls keeps it from replacing a phone in the ordinary sense. The $299 offer is presented as including a year of cellular service, yet the terms that would show the bundle\u2019s real value\u2014and the price of keeping it connected afterward\u2014remain unpublished in the sources reviewed. The launch is thus a test of whether people will pay for a separate always-available AI endpoint, not proof that they want another device.\n- Meta\u2019s Muse Charm is presented as dedicated hardware for its Muse AI agent, while Meta\u2019s product page describes Muse as handling tasks such as finding deals, booking reservations and managing an inbox. Source: Muse Charm - Personal AI Agent | Meta (en-BR) <https://www.meta.com/muse-charm>\n- A launch report says U.S. orders opened on December 1, 2026, for $299, with one year of Verizon 5G service included. [$299; one year of Verizon 5G service] (December 1, 2026) Source: Meta opens $299 orders for Muse Charm, its pocket-size AI device <https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device>\n- A report on the device says its built-in 5G connection lets it reach Muse without Wi-Fi, but it cannot place phone calls. [5G] (November 19, 2026) Source: Meta's Muse Charm AI pendant reportedly priced at $300 with a year of free Verizon 5G \u2014 BigGo Finance <https://finance.biggo.com/news/d8959278-b8cb-41fe-8768-ab7e5f985a4b>\n- The no-phone-use pitch therefore has a meaningful limit: cellular data may let the Charm reach its AI away from Wi-Fi, but the reported device is not a substitute for a phone call. (November 19, 2026) Source: Meta's Muse Charm AI pendant reportedly priced at $300 with a year of free Verizon 5G \u2014 BigGo Finance <https://finance.biggo.com/news/d8959278-b8cb-41fe-8768-ab7e5f985a4b>\n- Before the reported sale, The Information\u2019s pricing and carrier-bundle details were reported secondhand, and Engadget\u2019s Yahoo-hosted article said it had asked Meta for comment. [Up to 12 months of Verizon 5G] (November 19, 2026) Source: Meta's Muse Charm Will Reportedly Cost $300 And Come With Free Verizon 5G <https://tech.yahoo.com/ai/meta-ai/articles/metas-muse-charm-reportedly-cost-225642436.html>\n- The launch report describes a 2-inch OLED screen, a 5-megapixel front camera, a 9-megapixel rear camera, and battery life of up to 24 hours; those are reported specifications, not independent test results. [2-inch screen; 5-megapixel front camera; 9-megapixel rear camera; up to 24 hours of battery life] (December 1, 2026) Source: Meta opens $299 orders for Muse Charm, its pocket-size AI device <https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device>\n- Meta\u2019s product page says the Charm is not yet available in the region shown on that page, so that page alone does not establish U.S. availability or the U.S. offer\u2019s terms. Source: Muse Charm - Personal AI Agent | Meta (en-BR) <https://www.meta.com/muse-charm>\nNot found: I looked at Meta\u2019s product page and the launch and prelaunch reports above, but did not find published Verizon fine print confirming whether the included year has data caps, activation deadlines, eligibility restrictions, or an automatic paid renewal.; I did not find a published price or plan for Verizon service after the included year.; I did not find an authoritative source establishing whether Charm can be set up, managed, or used fully without a smartphone, or whether it requires a Meta account or companion app.; I did not find an independent hands-on test confirming real-world battery life, cellular coverage, reliability, privacy behavior, or how well Muse works away from a demo.; I did not find published sales figures, preorder totals, or evidence of consumer demand for the Charm. A bundle and an order opening do not establish that buyers want a second connected device.",
+        "findings": [
+          {
+            "claim": "Meta\u2019s Muse Charm is presented as dedicated hardware for its Muse AI agent, while Meta\u2019s product page describes Muse as handling tasks such as finding deals, booking reservations and managing an inbox.",
+            "figure": "",
+            "source_url": "https://www.meta.com/muse-charm",
+            "date": ""
+          },
+          {
+            "claim": "A launch report says U.S. orders opened on December 1, 2026, for $299, with one year of Verizon 5G service included.",
+            "figure": "$299; one year of Verizon 5G service",
+            "source_url": "https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "A report on the device says its built-in 5G connection lets it reach Muse without Wi-Fi, but it cannot place phone calls.",
+            "figure": "5G",
+            "source_url": "https://finance.biggo.com/news/d8959278-b8cb-41fe-8768-ab7e5f985a4b",
+            "date": "November 19, 2026"
+          },
+          {
+            "claim": "The no-phone-use pitch therefore has a meaningful limit: cellular data may let the Charm reach its AI away from Wi-Fi, but the reported device is not a substitute for a phone call.",
+            "figure": "",
+            "source_url": "https://finance.biggo.com/news/d8959278-b8cb-41fe-8768-ab7e5f985a4b",
+            "date": "November 19, 2026"
+          },
+          {
+            "claim": "Before the reported sale, The Information\u2019s pricing and carrier-bundle details were reported secondhand, and Engadget\u2019s Yahoo-hosted article said it had asked Meta for comment.",
+            "figure": "Up to 12 months of Verizon 5G",
+            "source_url": "https://tech.yahoo.com/ai/meta-ai/articles/metas-muse-charm-reportedly-cost-225642436.html",
+            "date": "November 19, 2026"
+          },
+          {
+            "claim": "The launch report describes a 2-inch OLED screen, a 5-megapixel front camera, a 9-megapixel rear camera, and battery life of up to 24 hours; those are reported specifications, not independent test results.",
+            "figure": "2-inch screen; 5-megapixel front camera; 9-megapixel rear camera; up to 24 hours of battery life",
+            "source_url": "https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Meta\u2019s product page says the Charm is not yet available in the region shown on that page, so that page alone does not establish U.S. availability or the U.S. offer\u2019s terms.",
+            "figure": "",
+            "source_url": "https://www.meta.com/muse-charm",
+            "date": ""
+          }
+        ],
+        "unknown": [
+          "I looked at Meta\u2019s product page and the launch and prelaunch reports above, but did not find published Verizon fine print confirming whether the included year has data caps, activation deadlines, eligibility restrictions, or an automatic paid renewal.",
+          "I did not find a published price or plan for Verizon service after the included year.",
+          "I did not find an authoritative source establishing whether Charm can be set up, managed, or used fully without a smartphone, or whether it requires a Meta account or companion app.",
+          "I did not find an independent hands-on test confirming real-world battery life, cellular coverage, reliability, privacy behavior, or how well Muse works away from a demo.",
+          "I did not find published sales figures, preorder totals, or evidence of consumer demand for the Charm. A bundle and an order opening do not establish that buyers want a second connected device."
+        ],
+        "sources": [
+          {
+            "title": "Muse Charm - Personal AI Agent | Meta (en-BR)",
+            "url": "https://www.meta.com/muse-charm"
+          },
+          {
+            "title": "Meta opens $299 orders for Muse Charm, its pocket-size AI device",
+            "url": "https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device"
+          },
+          {
+            "title": "Meta's Muse Charm AI pendant reportedly priced at $300 with a year of free Verizon 5G \u2014 BigGo Finance",
+            "url": "https://finance.biggo.com/news/d8959278-b8cb-41fe-8768-ab7e5f985a4b"
+          },
+          {
+            "title": "Meta's Muse Charm Will Reportedly Cost $300 And Come With Free Verizon 5G",
+            "url": "https://tech.yahoo.com/ai/meta-ai/articles/metas-muse-charm-reportedly-cost-225642436.html"
+          }
+        ],
+        "dropped_uncited": 0
+      }
+    ],
+    "sources": [
+      {
+        "title": "Meta is testing whether AI agents can sell hardware",
+        "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html"
+      },
+      {
+        "title": "Muse Charm - Personal AI Agent | Meta (en-BR)",
+        "url": "https://www.meta.com/muse-charm"
+      },
+      {
+        "title": "Meta to price Muse Charm gadget at $300, The Information reports | Business | lufkindailynews.com",
+        "url": "https://lufkindailynews.com/news_reuters/business/meta-to-price-muse-charm-gadget-at-300-the-information-reports/article_029bb856-db33-522d-9a47-e4698fc00bd7.html"
+      },
+      {
+        "title": "Meta's AI Devices: VR Glasses, Smart Glasses and Charm Pendant, Explained | Built In",
+        "url": "https://builtin.com/articles/meta-ai-devices"
+      },
+      {
+        "title": "Meta's New Muse Charm Gives Its AI Agent a Gadget of Its Own | Man of Many",
+        "url": "https://manofmany.com/tech/gear/meta-muse-charm"
+      },
+      {
+        "title": "Meta unveils Muse Charm handheld device as AI agent's user base grows",
+        "url": "https://tech.yahoo.com/ai/meta-ai/articles/meta-unveils-muse-charm-handheld-135900796.html"
+      },
+      {
+        "title": "Meta Launches $299 Muse Charm",
+        "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm"
+      },
+      {
+        "title": "Meta opens $299 orders for Muse Charm, its pocket-size AI device",
+        "url": "https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device"
+      },
+      {
+        "title": "Meta Muse Charm Price: $300 With Free Verizon 5G",
+        "url": "https://www.technology.org/2026/11/20/meta-muse-charm-price-300-verizon-5g-report"
+      },
+      {
+        "title": "Meta's Muse Charm Could Cost $300 As Its Agent Faces Privacy Questions - Techstrong.ai",
+        "url": "https://techstrong.ai/articles/metas-muse-charm-could-cost-300"
+      },
+      {
+        "title": "Meta's Muse Charm AI pendant reportedly priced at $300 with a year of free Verizon 5G \u2014 BigGo Finance",
+        "url": "https://finance.biggo.com/news/d8959278-b8cb-41fe-8768-ab7e5f985a4b"
+      },
+      {
+        "title": "Meta's Muse Charm Will Reportedly Cost $300 And Come With Free Verizon 5G",
+        "url": "https://tech.yahoo.com/ai/meta-ai/articles/metas-muse-charm-reportedly-cost-225642436.html"
+      }
+    ],
+    "searches": [
+      "\"Meta\u2019s Muse Charm\" Bloomberg AI Devices poised rival phones",
+      "Meta Muse Charm Verizon year 5G official announcement December 2026",
+      "Meta Muse Charm AI keychain named expert quote phone replacement consumers",
+      "Meta Muse Charm $299 Verizon 5G official launch December 2026",
+      "Meta official Muse Charm $299 Verizon 5G keychain launch today",
+      "\"Muse Charm\" Meta launch this week sale today The Verge",
+      "Meta Muse Charm $299 Verizon 5G official launch December 2026",
+      "Meta Muse Charm $299 Verizon 5G year official launch",
+      "Meta Muse Charm privacy recording safety wearable keychain concerns",
+      "site:meta.com Muse Charm Verizon 5G",
+      "Meta Muse Charm AI keychain review limitations phone connectivity independent Verizon",
+      "Meta Muse Charm device specifications AI keychain launch official",
+      "Meta Muse Charm launch Verizon 5G quote expert people safety privacy real case",
+      "Meta Muse Charm experts phone replacement AI keychain counter evidence",
+      "Meta AI device keychain phone replacement second connected device trend Humane AI Pin Rabbit R1 Meta history",
+      "Meta Muse Charm Verizon 5G year bundled $299 launch coverage",
+      "Meta Muse Charm specifications price size screen battery weight Verizon year 5G December 2026",
+      "\"Muse Charm\" \"on sale\" Verizon December 2 2026 Meta"
+    ],
+    "pages_read": [
+      "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+      "https://www.meta.com/muse-charm",
+      "https://www.theverge.com/tech/1038087/meta-muse-charm-ai-price",
+      "https://www.engadget.com/2322541/metas-muse-charm-will-reportedly-cost-300-and-come-with-free-verizon-5g",
+      "https://www.unite.ai/meta-opens-muse-charm-orders-with-bundled-verizon-5g-service",
+      "https://www.meta.com/muse-charm",
+      "https://lufkindailynews.com/news_reuters/business/meta-to-price-muse-charm-gadget-at-300-the-information-reports/article_029bb856-db33-522d-9a47-e4698fc00bd7.html",
+      "https://builtin.com/articles/meta-ai-devices",
+      "https://manofmany.com/tech/gear/meta-muse-charm",
+      "https://tech.yahoo.com/ai/meta-ai/articles/meta-unveils-muse-charm-handheld-135900796.html",
+      "https://www.meta.com/muse-charm",
+      "https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device",
+      "https://tech.yahoo.com/ai/meta-ai/articles/metas-muse-charm-reportedly-cost-225642436.html",
+      "https://finance.biggo.com/news/d8959278-b8cb-41fe-8768-ab7e5f985a4b",
+      "https://shattered.io/meta-muse-charm-300-price-the-information-verizon-5g-up-to-12-months",
+      "https://startupfortune.com/meta-puts-299-muse-charm-ai-keychain-on-sale-with-a-year-of-verizon-5g",
+      "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm",
+      "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+      "https://techstrong.ai/articles/metas-muse-charm-could-cost-300",
+      "https://www.technology.org/2026/11/20/meta-muse-charm-price-300-verizon-5g-report",
+      "https://www.techradar.com/vpn/vpn-privacy-security/is-mark-zuckerbergs-cute-new-ai-assistant-a-surveillance-trap-why-child-safety-experts-are-sounding-the-alarm-over-meta-muse",
+      "https://superpowerdaily.com/posts/meta-opens-299-orders-for-muse-charm-its-pocket-size-ai-device"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "Meta describes the Muse Charm as its first device built for Muse, its personal AI assistant.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Meta",
+          "url": "https://www.meta.com/muse-charm",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F1"
+        },
+        {
+          "claim": "The Charm is a small handheld device designed to give people a way to use Muse other than through a phone.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "Meta previewed the Charm at Meta Connect in September 2026.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+          "date": "September 2026",
+          "confidence": "reported",
+          "id": "F3"
+        },
+        {
+          "claim": "Meta opened Charm orders through its Muse AI app and website on December 1, 2026.",
+          "figure": "December 1, 2026",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F4"
+        },
+        {
+          "claim": "The reported U.S. launch price for the Charm is $299.",
+          "figure": "$299",
+          "comparison": "$1 below $300",
+          "kind": "number",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F5"
+        },
+        {
+          "claim": "The U.S. launch offer includes 12 months of Verizon 5G service at no extra charge.",
+          "figure": "12 months",
+          "comparison": "One year",
+          "kind": "number",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F6"
+        },
+        {
+          "claim": "The Charm can use its own 5G connection to reach Muse without nearby Wi-Fi or a phone supplying the connection.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F7"
+        },
+        {
+          "claim": "MacRumors reports that the Charm requires an iPhone or Android phone for initial setup.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F8"
+        },
+        {
+          "claim": "MacRumors reports that the Charm does not need a phone after setup.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F9"
+        },
+        {
+          "claim": "BigGo Finance reported before launch that the Charm cannot place phone calls.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "BigGo Finance",
+          "url": "https://finance.biggo.com/news/d8959278-b8cb-41fe-8768-ab7e5f985a4b",
+          "date": "November 19, 2026",
+          "confidence": "reported",
+          "id": "F10"
+        },
+        {
+          "claim": "MacRumors reports that the Charm is initially available only in the United States.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F11"
+        },
+        {
+          "claim": "MacRumors reports a December 3 retail launch for the Charm.",
+          "figure": "December 3",
+          "comparison": "2 days after orders opened",
+          "kind": "timeline",
+          "source": "MacRumors",
+          "url": "https://www.macrumors.com/2026/12/01/meta-launches-muse-charm",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F12"
+        },
+        {
+          "claim": "The Charm has a 2-inch OLED screen.",
+          "figure": "2 inches",
+          "comparison": "",
+          "kind": "number",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F13"
+        },
+        {
+          "claim": "The Charm\u2019s battery is rated for up to 24 hours.",
+          "figure": "Up to 24 hours",
+          "comparison": "Up to one day, not a guaranteed run time",
+          "kind": "number",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F14"
+        },
+        {
+          "claim": "The Charm has two cameras.",
+          "figure": "2 cameras",
+          "comparison": "One front and one rear",
+          "kind": "number",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F15"
+        },
+        {
+          "claim": "The Charm\u2019s front camera has a resolution of 5 megapixels.",
+          "figure": "5 megapixels",
+          "comparison": "",
+          "kind": "number",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F16"
+        },
+        {
+          "claim": "The Charm\u2019s rear camera has a resolution of 9 megapixels.",
+          "figure": "9 megapixels",
+          "comparison": "",
+          "kind": "number",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F17"
+        },
+        {
+          "claim": "The Charm supports Wi-Fi.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F18"
+        },
+        {
+          "claim": "The Charm supports Bluetooth.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F19"
+        },
+        {
+          "claim": "Built In describes the Charm as using push-to-talk controls for voice interaction.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Built In",
+          "url": "https://builtin.com/articles/meta-ai-devices",
+          "date": "",
+          "confidence": "reported",
+          "id": "F20"
+        },
+        {
+          "claim": "Meta says the Charm\u2019s microphone and cameras are activated by the user rather than recording on their own.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F21"
+        },
+        {
+          "claim": "Meta lists finding deals, booking reservations and managing an inbox as examples of what Muse can do.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Meta",
+          "url": "https://www.meta.com/muse-charm",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F22"
+        },
+        {
+          "claim": "Muse was already accessible through a mobile app, WhatsApp, the web and macOS.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Man of Many",
+          "url": "https://manofmany.com/tech/gear/meta-muse-charm",
+          "date": "",
+          "confidence": "reported",
+          "id": "F23"
+        },
+        {
+          "claim": "Apptopia estimated that the Muse app had 642,000 daily active U.S. users in its first 12 days.",
+          "figure": "642,000 daily active U.S. users; 12 days",
+          "comparison": "231,000 for ChatGPT at the same stage of its mobile launch; neither figure measures Charm sales",
+          "kind": "number",
+          "source": "Proactive via Yahoo",
+          "url": "https://tech.yahoo.com/ai/meta-ai/articles/meta-unveils-muse-charm-handheld-135900796.html",
+          "date": "September 2026",
+          "confidence": "estimate",
+          "id": "F24"
+        },
+        {
+          "claim": "Proactive reported that more than 95% of early Muse adopters also used Facebook.",
+          "figure": "More than 95%",
+          "comparison": "",
+          "kind": "number",
+          "source": "Proactive via Yahoo",
+          "url": "https://tech.yahoo.com/ai/meta-ai/articles/meta-unveils-muse-charm-handheld-135900796.html",
+          "date": "September 2026",
+          "confidence": "estimate",
+          "id": "F25"
+        },
+        {
+          "claim": "Proactive reported that 63% of early Muse adopters also used Instagram.",
+          "figure": "63%",
+          "comparison": "",
+          "kind": "number",
+          "source": "Proactive via Yahoo",
+          "url": "https://tech.yahoo.com/ai/meta-ai/articles/meta-unveils-muse-charm-handheld-135900796.html",
+          "date": "September 2026",
+          "confidence": "estimate",
+          "id": "F26"
+        },
+        {
+          "claim": "Humane launched its dedicated AI Pin in late 2023.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Built In",
+          "url": "https://builtin.com/articles/meta-ai-devices",
+          "date": "Late 2023",
+          "confidence": "reported",
+          "id": "F27"
+        },
+        {
+          "claim": "Rabbit launched its dedicated R1 AI gadget in early 2024.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Built In",
+          "url": "https://builtin.com/articles/meta-ai-devices",
+          "date": "Early 2024",
+          "confidence": "reported",
+          "id": "F28"
+        },
+        {
+          "claim": "Built In describes the reception of the Humane AI Pin and Rabbit R1 as poor.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "Built In",
+          "url": "https://builtin.com/articles/meta-ai-devices",
+          "date": "",
+          "confidence": "reported",
+          "id": "F29"
+        },
+        {
+          "claim": "Humane sold its intellectual property to HP for $116 million.",
+          "figure": "$116 million",
+          "comparison": "",
+          "kind": "number",
+          "source": "Built In",
+          "url": "https://builtin.com/articles/meta-ai-devices",
+          "date": "February 2025",
+          "confidence": "reported",
+          "id": "F30"
+        }
+      ],
+      "answers": [
+        {
+          "id": "what",
+          "answer": "The Muse Charm is a small handheld device built to give Meta\u2019s existing AI assistant a home outside the phone app.",
+          "fact_ids": [
+            "F1",
+            "F2",
+            "F23"
+          ]
+        },
+        {
+          "id": "how",
+          "answer": "You press to talk to Muse, and after phone setup the Charm can reach the assistant over its own 5G connection without using your phone for data.",
+          "fact_ids": [
+            "F7",
+            "F8",
+            "F9",
+            "F20"
+          ]
+        },
+        {
+          "id": "why_now",
+          "answer": "Meta opened paid orders on December 1 after previewing the Charm in September.",
+          "fact_ids": [
+            "F3",
+            "F4",
+            "F5"
+          ]
+        },
+        {
+          "id": "scale",
+          "answer": "The U.S. launch offer is $299 for a device with a 2-inch screen and 12 months of Verizon 5G included.",
+          "fact_ids": [
+            "F5",
+            "F6",
+            "F11",
+            "F13"
+          ]
+        },
+        {
+          "id": "you",
+          "answer": "A U.S. buyer pays $299 up front and gets a year of cellular service that lets the Charm reach Muse away from Wi-Fi.",
+          "fact_ids": [
+            "F5",
+            "F6",
+            "F7",
+            "F11"
+          ]
+        },
+        {
+          "id": "myth",
+          "answer": "Having its own 5G data connection does not mean the Charm can make phone calls, according to prelaunch reporting.",
+          "fact_ids": [
+            "F7",
+            "F10"
+          ]
+        },
+        {
+          "id": "next",
+          "answer": "MacRumors reports a December 3 retail launch, two days after orders opened.",
+          "fact_ids": [
+            "F4",
+            "F12"
+          ]
+        }
+      ],
+      "connections": [
+        "F6 -> F7: The bundle provides the cellular link that lets the Charm reach Muse away from Wi-Fi without borrowing a phone\u2019s data connection.",
+        "F8 -> F9: A phone is reportedly needed to get started, but not to keep using the Charm after setup.",
+        "F7 -> F10: Independent access to Muse over cellular data is not the same as the ability to place a phone call.",
+        "F1 + F23 -> F2: The Charm gives an existing assistant another way to reach users; it is not a new assistant.",
+        "F24 -> F4: Early Muse app usage counts people using the software, not people ordering the hardware."
+      ],
+      "surprise": "The Charm reportedly needs a smartphone to get started, but can reach Muse over its own cellular connection afterward.",
+      "human_stake": "A U.S. buyer pays $299 for a second device that can reach Muse away from Wi-Fi, with the first year of cellular service included but no published price for keeping that connection afterward.",
+      "viewer_relevance": "The launch offer puts a price on a practical choice: would you pay $299 to carry a separate AI gadget when the same assistant is already available on your phone?",
+      "open_questions": [
+        "What will it cost to keep cellular service after the included year, and what will work without a paid cellular plan?",
+        "What are the included plan\u2019s data limits, coverage, eligibility, activation and renewal terms, and does it need a separate number or account?",
+        "When will orders actually arrive? The reported retail launch date is not a confirmed delivery date.",
+        "What are the Charm\u2019s exact body dimensions and weight? The 2-inch measurement is for the screen.",
+        "Which features, account settings or management tasks, if any, still need a phone after setup?",
+        "How do battery life, coverage, reliability and privacy controls hold up in everyday use?",
+        "How many people will buy the Charm, and will they keep carrying it alongside their phones?"
+      ],
+      "visual_world": [
+        "An unbranded key ring resting beside a smartphone, labeled as illustrative footage",
+        "A hand putting a generic key ring and a smartphone into separate pockets",
+        "A close-up of a generic phone\u2019s cellular signal indicator",
+        "A cellular tower seen from street level",
+        "A home Wi-Fi router with its status lights on",
+        "A labeled graphic showing $299 and 12 months of included cellular service",
+        "A ruler beside a labeled 2-inch screen outline, not a product mockup",
+        "A calendar graphic marking December 1 orders and the reported December 3 retail launch"
+      ],
+      "follow_up": [
+        {
+          "desk": "retail_launch",
+          "task": "Corroborate MacRumors\u2019 December 3 retail launch date with the U.S. Muse order listing or Meta\u2019s launch announcement; keep it distinct from delivery timing."
+        },
+        {
+          "desk": "calling",
+          "task": "Check the prelaunch no-calling claim against Meta\u2019s U.S. feature list or device help pages before stating it without attribution."
+        }
+      ]
+    }
+  },
+  "treatment": {
+    "logline": "Meta\u2019s $299 Muse Charm is now on sale in the U.S. with a year of Verizon 5G included, testing whether access to the same AI assistant away from your phone is worth buying and carrying a second device.",
+    "central_question": "What does the Charm\u2019s own 5G connection let you leave your phone behind for\u2014and what doesn\u2019t it replace?",
+    "surprise": "The Charm reportedly needs an iPhone or Android phone for initial setup, but afterward it can reach Muse over its own 5G connection without borrowing the phone\u2019s data.",
+    "viewer_stakes": "Before spending $299, decide whether you\u2019d carry a second gadget for an assistant you can already use on your phone, especially when the cost of cellular service after year one is unknown.",
+    "subscribe_promise": "Signal & Story separates what the $299 buys, what the 5G connection changes, and what the launch offer still doesn\u2019t tell buyers.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "Lead with the unexpected inclusion: Meta\u2019s AI keychain comes with a year of 5G.",
+        "fact_ids": [
+          "F1",
+          "F2",
+          "F5",
+          "F6"
+        ],
+        "answers": [],
+        "seconds": 4.0,
+        "visual": "Illustrative footage of a generic key ring beside a smartphone, with a stat card: \u201cMeta Muse Charm | $299 U.S. launch | 12 months of Verizon 5G included.\u201d"
+      },
+      {
+        "purpose": "setup",
+        "point": "After Maya\u2019s sign-on, establish that the Charm is a handheld device with a 2-inch screen built for Muse, the same Meta AI assistant already available on phones.",
+        "fact_ids": [
+          "F1",
+          "F2",
+          "F13",
+          "F23"
+        ],
+        "answers": [
+          "what",
+          "scale"
+        ],
+        "seconds": 10.0,
+        "visual": "Maya on camera for the sign-on, then a ruler beside an outline labeled \u201c2-inch screen,\u201d not a product mockup; keep the price and service bundle in a small corner card."
+      },
+      {
+        "purpose": "stakes",
+        "point": "With U.S. orders open December 1 after the September preview, buyers now have a real choice: pay $299 for a second device or keep using Muse on the phone they already carry.",
+        "fact_ids": [
+          "F3",
+          "F4",
+          "F5",
+          "F11",
+          "F23"
+        ],
+        "answers": [
+          "why_now"
+        ],
+        "seconds": 10.0,
+        "visual": "A September-to-December 1 calendar strip over illustrative footage of a hand putting a phone and an unbranded key ring into separate pockets."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Explain the sequence: set up the Charm with an iPhone or Android phone, then press to talk to Muse, with the included Verizon connection carrying the request when there\u2019s no Wi-Fi and without using the phone\u2019s data.",
+        "fact_ids": [
+          "F6",
+          "F7",
+          "F8",
+          "F9",
+          "F20"
+        ],
+        "answers": [
+          "how",
+          "you"
+        ],
+        "seconds": 14.0,
+        "visual": "A labeled connection diagram moves from \u201cPhone: initial setup\u201d to \u201cCharm \u2192 Verizon 5G \u2192 Muse,\u201d with the phone removed from the second path; no simulated interface or product demo."
+      },
+      {
+        "purpose": "turn",
+        "point": "Draw the distinction that keeps the phone-replacement question open: the Charm can reach Muse on its own, but BigGo Finance reported before launch that it can\u2019t place phone calls.",
+        "fact_ids": [
+          "F7",
+          "F9",
+          "F10"
+        ],
+        "answers": [
+          "myth"
+        ],
+        "seconds": 9.0,
+        "visual": "Split stat card: \u201cConnect to Muse: own 5G\u201d and \u201cPlace phone calls: not supported, per prelaunch reporting.\u201d"
+      },
+      {
+        "purpose": "payoff",
+        "point": "Frame the offer as a test of whether buyers will carry a second connected device for phone-free access to Muse, not proof they can replace their phones.",
+        "fact_ids": [
+          "F5",
+          "F6",
+          "F7",
+          "F8",
+          "F10",
+          "F23"
+        ],
+        "answers": [],
+        "seconds": 7.0,
+        "visual": "Return to the two-pocket footage, with \u201cReach Muse without your phone\u201d over the key ring and \u201cNot a phone replacement\u201d over the split frame."
+      },
+      {
+        "purpose": "takeaway",
+        "point": "Distinguish the reported December 3 retail launch from the still-unknowns that matter to buyers: delivery timing, what cellular service will cost after year one, and what will work without a paid plan.",
+        "fact_ids": [
+          "F4",
+          "F6",
+          "F12"
+        ],
+        "answers": [
+          "next"
+        ],
+        "seconds": 11.0,
+        "visual": "Calendar card: \u201cDec. 1: orders opened\u201d and \u201cDec. 3: reported retail launch\u201d; follow with \u201cAfter year one: service price and features without a paid plan unknown.\u201d"
+      },
+      {
+        "purpose": "question",
+        "point": "Ask which task, if any, would make viewers pay $299 to use Muse without pulling out their phone.",
+        "fact_ids": [
+          "F5",
+          "F7",
+          "F23"
+        ],
+        "answers": [],
+        "seconds": 5.0,
+        "visual": "Hold on the illustrative key ring and phone beside the $299 price card."
+      }
+    ],
+    "runtime_reason": "At 70 seconds, the treatment has room to show why the included data matters, distinguish connecting to Muse from making calls, and leave buyers with the practical questions the launch hasn\u2019t answered.",
+    "runtime_s": 70,
+    "notes": []
+  },
+  "generated": {
+    "run_id": "20261202-002324-8ef6",
+    "playbook_version": 1,
+    "playbook_slot": "champion",
+    "topic": "Meta\u2019s $299 Muse Charm AI keychain",
+    "archetype": "explainer",
+    "angle": "The most revealing part of Meta\u2019s $299 AI keychain isn\u2019t the keychain: a year of bundled Verizon 5G makes the launch a test of whether people want a second connected device alongside their phone.",
+    "at": "2026-12-02T00:28:31"
+  },
+  "narration": {
+    "voice": "marin",
+    "instructions": "Character: Maya is a curious, clear-eyed correspondent explaining a new gadget to one interested viewer.\nAffect: Engaged and conversational, with genuine curiosity rather than hype.\nTone: Clear and grounded; gently skeptical when distinguishing connectivity from phone replacement.\nPacing: Conversational at about 150 words per minute; ease back for the bundled offer, setup requirements and unanswered questions.\nEmotional arc: Open with intrigued surprise, build understanding of the offer, turn sober at the limitation, and end on an open question.\nEmphasis: Use selective, natural stress on contrasts and concrete facts, not every product name or number.\nBreath and pauses: Breathe after the sign-on and between setup and independent use. Leave a short beat at the turn and let the final question land.",
+    "max_pause": 0.7
+  },
+  "music": {
+    "query": "minimal electronic documentary",
+    "gain_db": -20.0,
+    "start": 0,
+    "end_at": null,
+    "loop": false,
+    "fade_out": 2.2,
+    "drop_at_turn": true
+  },
+  "sound": {
+    "roles": {
+      "whoosh": [
+        {
+          "query": "soft transition",
+          "gain_db": -12
+        }
+      ],
+      "hit": [
+        {
+          "query": "subtle pulse",
+          "gain_db": -14
+        }
+      ],
+      "riser": [
+        {
+          "query": "soft tension",
+          "gain_db": -12
+        }
+      ],
+      "drop": [
+        {
+          "query": "muted bass",
+          "gain_db": -10
+        }
+      ]
+    },
+    "by_kind": {},
+    "ambience_gain_db": -24
+  },
+  "beats": [
+    {
+      "kind": "hook",
+      "section": "hook",
+      "vo": "Meta's AI keychain has its own five G.",
+      "text": "Muse Charm | $299 U.S. launch",
+      "kicker": "Its own 5G",
+      "source": "CNBC; MacRumors",
+      "queries": [
+        "keychain smartphone table",
+        "cell tower street",
+        "key ring smartphone table"
+      ],
+      "emphasis": [
+        "its own five G"
+      ],
+      "fact_ids": [
+        "F1",
+        "F2",
+        "F5",
+        "F7"
+      ],
+      "shots": [
+        {
+          "query": "keychain smartphone table"
+        },
+        {
+          "query": "cell tower street",
+          "at": "five G"
+        }
+      ],
+      "captions": false,
+      "delivery": {
+        "emotion": "curious surprise",
+        "pace": "conversational",
+        "stress": [
+          "own"
+        ],
+        "note": "Share the discovery with a slight lift."
+      }
+    },
+    {
+      "kind": "graphic",
+      "section": "context",
+      "vo": "I'm Maya Chen, for Signal and Story. A year of Verizon service comes with the two hundred and ninety nine dollar United States launch price.",
+      "kicker": "Launch offer",
+      "value": "$299 \u00b7 2-inch screen \u00b7 12 months 5G",
+      "value_cue": "two hundred and ninety nine dollar",
+      "label": "U.S. Charm price, screen size and included Verizon service",
+      "source": "CNBC",
+      "queries": [
+        "key ring close up",
+        "ruler measuring screen"
+      ],
+      "emphasis": [
+        "A year of Verizon service"
+      ],
+      "fact_ids": [
+        "F5",
+        "F6",
+        "F11",
+        "F13"
+      ],
+      "graphic": {
+        "template": "counter",
+        "title": "U.S. launch offer",
+        "note": "CNBC \u00b7 12 months of Verizon 5G included",
+        "highlight": 0,
+        "route": "none",
+        "items": [
+          {
+            "label": "U.S. Charm launch price",
+            "value": 299,
+            "display": "$299",
+            "cue": "two hundred and ninety nine dollar"
+          }
+        ]
+      },
+      "captions": true,
+      "delivery": {
+        "emotion": "welcoming clarity",
+        "pace": "measured",
+        "stress": [
+          "year",
+          "Verizon"
+        ],
+        "note": "Make the sign-on personal, then settle into the offer."
+      }
+    },
+    {
+      "kind": "text",
+      "section": "context",
+      "vo": "The Muse Charm is a small handheld device with a two inch screen, built for Meta's AI assistant, Muse. But Muse is already available on your phone.",
+      "text": "Same assistant, separate device",
+      "kicker": "Meet the Charm",
+      "source": "Meta; CNBC; Man of Many",
+      "queries": [
+        "keychain hand",
+        "ruler measuring screen",
+        "smartphone hand",
+        "phone in pocket"
+      ],
+      "emphasis": [
+        "already available on your phone"
+      ],
+      "fact_ids": [
+        "F1",
+        "F2",
+        "F13",
+        "F23"
+      ],
+      "shots": [
+        {
+          "query": "keychain hand"
+        },
+        {
+          "query": "ruler measuring screen",
+          "at": "two inch screen"
+        },
+        {
+          "query": "smartphone hand",
+          "at": "But"
+        }
+      ],
+      "captions": true,
+      "delivery": {
+        "emotion": "thoughtful curiosity",
+        "pace": "conversational",
+        "stress": [
+          "already",
+          "phone"
+        ],
+        "note": "Let the last sentence register as a gentle question."
+      }
+    },
+    {
+      "kind": "graphic",
+      "section": "context",
+      "vo": "Meta opened orders in the United States on December first, after previewing the Charm in September.",
+      "text": "U.S. orders are open",
+      "kicker": "Why now",
+      "source": "CNBC; MacRumors",
+      "queries": [
+        "calendar close up",
+        "online shopping phone"
+      ],
+      "fact_ids": [
+        "F3",
+        "F4",
+        "F11"
+      ],
+      "emphasis": [],
+      "graphic": {
+        "template": "timeline",
+        "title": "Preview to orders",
+        "note": "CNBC; MacRumors",
+        "highlight": 1,
+        "route": "none",
+        "items": [
+          {
+            "label": "Charm preview",
+            "value": 0,
+            "when": "September 2026",
+            "cue": "September"
+          },
+          {
+            "label": "U.S. orders opened",
+            "value": 0,
+            "when": "December 1, 2026",
+            "cue": "December first"
+          }
+        ]
+      },
+      "captions": true,
+      "delivery": {
+        "emotion": "matter-of-fact",
+        "pace": "brisk",
+        "stress": [
+          "December",
+          "September"
+        ],
+        "note": "Keep the timeline light and clear."
+      }
+    },
+    {
+      "kind": "graphic",
+      "section": "evidence",
+      "vo": "Here's the catch: you need an iPhone or Android phone to set it up. After that, press to talk, and the included Verizon service connects you to Muse without Wi-Fi or your phone.",
+      "text": "Phone for setup, then own 5G",
+      "kicker": "How it works",
+      "source": "MacRumors; CNBC; Built In",
+      "queries": [
+        "smartphone setup hands",
+        "cell tower network"
+      ],
+      "emphasis": [
+        "without Wi-Fi or your phone"
+      ],
+      "fact_ids": [
+        "F6",
+        "F7",
+        "F8",
+        "F9",
+        "F20"
+      ],
+      "graphic": {
+        "template": "steps",
+        "title": "Setup, then connection",
+        "note": "MacRumors; CNBC; Built In",
+        "highlight": 0,
+        "route": "none",
+        "items": [
+          {
+            "label": "Set up with iPhone or Android phone",
+            "value": 0,
+            "cue": "you need an iPhone or Android phone"
+          },
+          {
+            "label": "Press to talk",
+            "value": 0,
+            "cue": "press to talk"
+          },
+          {
+            "label": "Verizon service connects to Muse without Wi-Fi or your phone",
+            "value": 0,
+            "cue": "the included Verizon service"
+          }
+        ]
+      },
+      "captions": true,
+      "delivery": {
+        "emotion": "practical insight",
+        "pace": "measured",
+        "stress": [
+          "without"
+        ],
+        "note": "Separate the setup requirement from what follows."
+      }
+    },
+    {
+      "kind": "text",
+      "section": "evidence",
+      "vo": "Muse can help find deals or book reservations.",
+      "text": "Find deals, book reservations",
+      "kicker": "What Muse does",
+      "source": "Meta",
+      "queries": [
+        "online shopping phone",
+        "restaurant reservation phone"
+      ],
+      "fact_ids": [
+        "F22"
+      ],
+      "emphasis": [],
+      "shots": [
+        {
+          "query": "online shopping phone"
+        },
+        {
+          "query": "restaurant reservation phone",
+          "at": "book reservations"
+        }
+      ],
+      "captions": true,
+      "delivery": {
+        "emotion": "helpful interest",
+        "pace": "conversational",
+        "stress": [
+          "deals"
+        ],
+        "note": "Offer the examples without overselling them."
+      }
+    },
+    {
+      "kind": "graphic",
+      "section": "turn",
+      "vo": "But a connection isn't the same as a phone: BigGo Finance said before launch that the Charm can't make phone calls.",
+      "text": "Its own 5G, but no calls",
+      "kicker": "The distinction",
+      "source": "BigGo Finance, prelaunch reporting",
+      "turn": true,
+      "queries": [
+        "phone call smartphone",
+        "cell tower close up"
+      ],
+      "emphasis": [
+        "can't make phone calls"
+      ],
+      "fact_ids": [
+        "F7",
+        "F10"
+      ],
+      "graphic": {
+        "template": "two_paths",
+        "title": "A connection isn't a phone",
+        "note": "No-calling claim: BigGo Finance, prelaunch reporting; 5G: MacRumors",
+        "highlight": 0,
+        "route": "none",
+        "items": [
+          {
+            "label": "Connect to Muse",
+            "value": 0,
+            "display": "Own 5G connection",
+            "cue": "connection"
+          },
+          {
+            "label": "Make phone calls",
+            "value": 0,
+            "display": "Not supported, per prelaunch reporting",
+            "cue": "can't make phone calls"
+          }
+        ]
+      },
+      "captions": true,
+      "pause_before": 0.6,
+      "delivery": {
+        "emotion": "clear-eyed caution",
+        "pace": "measured",
+        "stress": [
+          "isn't",
+          "can't"
+        ],
+        "note": "Hold briefly after phone, then land the limitation plainly."
+      }
+    },
+    {
+      "kind": "stat",
+      "section": "payoff",
+      "vo": "MacRumors puts the retail launch on December third. But after that included year, we still don't know what the connection will cost, or what will work without a paid plan.",
+      "kicker": "What comes next",
+      "value": "Dec. 3",
+      "value_cue": "December third",
+      "label": "Retail launch, per MacRumors; delivery timing unclear",
+      "source": "MacRumors",
+      "queries": [
+        "calendar closeup",
+        "retail store shelves",
+        "cell tower street",
+        "smartphone hand"
+      ],
+      "emphasis": [
+        "what the connection will cost"
+      ],
+      "fact_ids": [
+        "F6",
+        "F12"
+      ],
+      "shots": [
+        {
+          "query": "calendar closeup"
+        },
+        {
+          "query": "retail store shelves",
+          "at": "December third"
+        },
+        {
+          "query": "cell tower street",
+          "at": "included year"
+        },
+        {
+          "query": "smartphone hand",
+          "at": "paid plan"
+        }
+      ],
+      "captions": true,
+      "delivery": {
+        "emotion": "measured uncertainty",
+        "pace": "slow",
+        "stress": [
+          "don't",
+          "cost"
+        ],
+        "note": "Give the unknowns room without implying an answer."
+      }
+    },
+    {
+      "kind": "end",
+      "section": "ending",
+      "vo": "So the choice is whether phone-free access to Muse is worth a second device. What would you actually pay two hundred and ninety nine dollars to ask Muse without your phone?",
+      "text": "Worth $299 and a second device?",
+      "kicker": "Your call",
+      "source": "CNBC; MacRumors; Man of Many",
+      "cta": "What would you pay $299 to ask?",
+      "cta_cue": "What would you actually pay two hundred and ninety nine dollars to ask Muse without your phone?",
+      "queries": [
+        "keychain smartphone table",
+        "smartphone pocket",
+        "keychain hand",
+        "smartphone table"
+      ],
+      "emphasis": [
+        "worth a second device"
+      ],
+      "fact_ids": [
+        "F5",
+        "F7",
+        "F9",
+        "F23"
+      ],
+      "pause_before": 0.8,
+      "shots": [
+        {
+          "query": "keychain smartphone table"
+        },
+        {
+          "query": "smartphone pocket",
+          "at": "second device"
+        },
+        {
+          "query": "keychain hand",
+          "at": "What would you actually pay"
+        },
+        {
+          "query": "smartphone table",
+          "at": "without your phone"
+        }
+      ],
+      "captions": false,
+      "delivery": {
+        "emotion": "inviting curiosity",
+        "pace": "conversational",
+        "stress": [
+          "second",
+          "actually"
+        ],
+        "note": "Turn the final question directly to the viewer."
+      }
+    }
+  ],
+  "layers": {
+    "narrative": {
+      "acts": {
+        "hook": {
+          "name": "hook",
+          "start_beat_index": 0,
+          "end_beat_index": 0,
+          "duration_target_s": 3.5272727272727273,
+          "emotional_intensity": 0.9,
+          "pacing_bpm": 60,
+          "cuts_per_second": 1.0,
+          "tone": "shocking",
+          "context": "hook section"
+        },
+        "context": {
+          "name": "context",
+          "start_beat_index": 1,
+          "end_beat_index": 3,
+          "duration_target_s": 13.757575757575758,
+          "emotional_intensity": 0.5,
+          "pacing_bpm": 80,
+          "cuts_per_second": 1.2,
+          "tone": "curious",
+          "context": "context section"
+        },
+        "evidence": {
+          "name": "evidence",
+          "start_beat_index": 4,
+          "end_beat_index": 5,
+          "duration_target_s": 7.2,
+          "emotional_intensity": 0.8,
+          "pacing_bpm": 120,
+          "cuts_per_second": 1.8,
+          "tone": "urgent",
+          "context": "evidence section"
+        },
+        "turn": {
+          "name": "turn",
+          "start_beat_index": 6,
+          "end_beat_index": 6,
+          "duration_target_s": 3.6,
+          "emotional_intensity": 1.0,
+          "pacing_bpm": 140,
+          "cuts_per_second": 1.0,
+          "tone": "intense",
+          "context": "turn section"
+        },
+        "payoff": {
+          "name": "payoff",
+          "start_beat_index": 7,
+          "end_beat_index": 7,
+          "duration_target_s": 4.4363636363636365,
+          "emotional_intensity": 0.6,
+          "pacing_bpm": 100,
+          "cuts_per_second": 1.2,
+          "tone": "hopeful",
+          "context": "payoff section"
+        },
+        "ending": {
+          "name": "ending",
+          "start_beat_index": 8,
+          "end_beat_index": 8,
+          "duration_target_s": 5.345454545454546,
+          "emotional_intensity": 0.3,
+          "pacing_bpm": 60,
+          "cuts_per_second": 0.5,
+          "tone": "direct",
+          "context": "ending section"
+        }
+      },
+      "beat_to_act": {
+        "0": "hook",
+        "1": "context",
+        "2": "context",
+        "3": "context",
+        "4": "evidence",
+        "5": "evidence",
+        "6": "turn",
+        "7": "payoff",
+        "8": "ending"
+      },
+      "total_duration_target_s": 37.86666666666667,
+      "emotional_arc": {
+        "hook": 0.9,
+        "context": 0.5,
+        "evidence": 0.8,
+        "turn": 1.0,
+        "payoff": 0.6,
+        "ending": 0.3
+      },
+      "silence_moments": [
+        {
+          "at_second": 24.134848484848487,
+          "duration": 0.35,
+          "reason": "before_turn",
+          "beat_index": 6,
+          "offset_s": -0.35
+        },
+        {
+          "at_second": 27.83484848484849,
+          "duration": 0.25,
+          "reason": "before_payoff",
+          "beat_index": 7,
+          "offset_s": -0.25
+        }
+      ]
+    },
+    "visual": {
+      "compositions": [
+        {
+          "beat_index": 0,
+          "shot_type": "establishing",
+          "motion": "push_in_2s",
+          "color_grade": {
+            "saturation": 10,
+            "brightness": 0,
+            "contrast": 1.15
+          },
+          "duration_s": 3.5272727272727273,
+          "primary_query": "keychain smartphone table",
+          "secondary_visuals": [
+            {
+              "layer_type": "lower_third",
+              "content": "CNBC; MacRumors",
+              "tertiary": "",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            }
+          ],
+          "composition_hierarchy": {
+            "primary": "keychain smartphone table",
+            "secondary": "cell tower street",
+            "tertiary": "key ring smartphone table"
+          }
+        },
+        {
+          "beat_index": 1,
+          "shot_type": "motion_graphic",
+          "motion": "animated_reveal",
+          "color_grade": {
+            "saturation": 0,
+            "brightness": 0,
+            "contrast": 1.0
+          },
+          "duration_s": 6.557575757575758,
+          "primary_query": "key ring close up",
+          "secondary_visuals": [
+            {
+              "layer_type": "lower_third",
+              "content": "CNBC",
+              "tertiary": "",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            }
+          ],
+          "composition_hierarchy": {
+            "primary": "key ring close up",
+            "secondary": "ruler measuring screen",
+            "tertiary": ""
+          }
+        },
+        {
+          "beat_index": 2,
+          "shot_type": "establishing",
+          "motion": "push_in_2s",
+          "color_grade": {
+            "saturation": 0,
+            "brightness": 0,
+            "contrast": 1.0
+          },
+          "duration_s": 3.6,
+          "primary_query": "keychain hand",
+          "secondary_visuals": [
+            {
+              "layer_type": "lower_third",
+              "content": "Meta; CNBC; Man of Many",
+              "tertiary": "",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            }
+          ],
+          "composition_hierarchy": {
+            "primary": "keychain hand",
+            "secondary": "ruler measuring screen",
+            "tertiary": "smartphone hand"
+          }
+        },
+        {
+          "beat_index": 3,
+          "shot_type": "motion_graphic",
+          "motion": "animated_reveal",
+          "color_grade": {
+            "saturation": 0,
+            "brightness": 0,
+            "contrast": 1.0
+          },
+          "duration_s": 3.6,
+          "primary_query": "calendar close up",
+          "secondary_visuals": [
+            {
+              "layer_type": "lower_third",
+              "content": "CNBC; MacRumors",
+              "tertiary": "",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            }
+          ],
+          "composition_hierarchy": {
+            "primary": "calendar close up",
+            "secondary": "online shopping phone",
+            "tertiary": ""
+          }
+        },
+        {
+          "beat_index": 4,
+          "shot_type": "motion_graphic",
+          "motion": "animated_reveal",
+          "color_grade": {
+            "saturation": -10,
+            "brightness": 0,
+            "contrast": 1.1
+          },
+          "duration_s": 3.6,
+          "primary_query": "smartphone setup hands",
+          "secondary_visuals": [
+            {
+              "layer_type": "lower_third",
+              "content": "MacRumors; CNBC; Built In",
+              "tertiary": "",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            }
+          ],
+          "composition_hierarchy": {
+            "primary": "smartphone setup hands",
+            "secondary": "cell tower network",
+            "tertiary": ""
+          }
+        },
+        {
+          "beat_index": 5,
+          "shot_type": "cutaway",
+          "motion": "static",
+          "color_grade": {
+            "saturation": -10,
+            "brightness": 0,
+            "contrast": 1.1
+          },
+          "duration_s": 3.6,
+          "primary_query": "online shopping phone",
+          "secondary_visuals": [
+            {
+              "layer_type": "lower_third",
+              "content": "Meta",
+              "tertiary": "",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            }
+          ],
+          "composition_hierarchy": {
+            "primary": "online shopping phone",
+            "secondary": "restaurant reservation phone",
+            "tertiary": ""
+          }
+        },
+        {
+          "beat_index": 6,
+          "shot_type": "motion_graphic",
+          "motion": "animated_reveal",
+          "color_grade": {
+            "saturation": 15,
+            "brightness": 2,
+            "contrast": 1.2
+          },
+          "duration_s": 3.6,
+          "primary_query": "phone call smartphone",
+          "secondary_visuals": [
+            {
+              "layer_type": "lower_third",
+              "content": "BigGo Finance, prelaunch reporting",
+              "tertiary": "",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            }
+          ],
+          "composition_hierarchy": {
+            "primary": "phone call smartphone",
+            "secondary": "cell tower close up",
+            "tertiary": ""
+          }
+        },
+        {
+          "beat_index": 7,
+          "shot_type": "motion_graphic",
+          "motion": "animated_reveal",
+          "color_grade": {
+            "saturation": 10,
+            "brightness": 5,
+            "contrast": 1.05
+          },
+          "duration_s": 4.4363636363636365,
+          "primary_query": "calendar closeup",
+          "secondary_visuals": [
+            {
+              "layer_type": "lower_third",
+              "content": "MacRumors",
+              "tertiary": "",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            },
+            {
+              "layer_type": "data_card",
+              "primary": "Dec. 3",
+              "secondary": "Retail launch, per MacRumors; delivery timing unclear",
+              "animation": "count_up",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            }
+          ],
+          "composition_hierarchy": {
+            "primary": "calendar closeup",
+            "secondary": "retail store shelves",
+            "tertiary": "cell tower street"
+          }
+        },
+        {
+          "beat_index": 8,
+          "shot_type": "establishing",
+          "motion": "push_in_2s",
+          "color_grade": {
+            "saturation": 0,
+            "brightness": 0,
+            "contrast": 1.0
+          },
+          "duration_s": 5.345454545454546,
+          "primary_query": "keychain smartphone table",
+          "secondary_visuals": [
+            {
+              "layer_type": "lower_third",
+              "content": "CNBC; MacRumors; Man of Many",
+              "tertiary": "",
+              "entrance_delay": 0.5,
+              "exit_delay": 0.5
+            }
+          ],
+          "composition_hierarchy": {
+            "primary": "keychain smartphone table",
+            "secondary": "smartphone pocket",
+            "tertiary": "keychain hand"
+          }
+        }
+      ],
+      "shot_distribution": {
+        "establishing": 3,
+        "motion_graphic": 5,
+        "cutaway": 1
+      },
+      "rhythm": {
+        "events": [
+          {
+            "at_beat": 0,
+            "at_second": 0.0,
+            "shot_type": "establishing",
+            "duration": 3.5272727272727273,
+            "motion": "push_in_2s",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.9
+          },
+          {
+            "at_beat": 1,
+            "at_second": 3.5272727272727273,
+            "shot_type": "motion_graphic",
+            "duration": 6.557575757575758,
+            "motion": "animated_reveal",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.5
+          },
+          {
+            "at_beat": 2,
+            "at_second": 10.084848484848486,
+            "shot_type": "establishing",
+            "duration": 3.6,
+            "motion": "push_in_2s",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.5
+          },
+          {
+            "at_beat": 3,
+            "at_second": 13.684848484848485,
+            "shot_type": "motion_graphic",
+            "duration": 3.6,
+            "motion": "animated_reveal",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.5
+          },
+          {
+            "at_beat": 4,
+            "at_second": 17.284848484848485,
+            "shot_type": "motion_graphic",
+            "duration": 3.6,
+            "motion": "animated_reveal",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.8
+          },
+          {
+            "at_beat": 5,
+            "at_second": 20.884848484848487,
+            "shot_type": "cutaway",
+            "duration": 3.6,
+            "motion": "static",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.8
+          },
+          {
+            "at_beat": 6,
+            "at_second": 24.484848484848488,
+            "shot_type": "motion_graphic",
+            "duration": 3.6,
+            "motion": "animated_reveal",
+            "sub_cuts": 1,
+            "emotional_intensity": 1.0
+          },
+          {
+            "at_beat": 7,
+            "at_second": 28.08484848484849,
+            "shot_type": "motion_graphic",
+            "duration": 4.4363636363636365,
+            "motion": "animated_reveal",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.6
+          },
+          {
+            "at_beat": 8,
+            "at_second": 32.52121212121212,
+            "shot_type": "establishing",
+            "duration": 5.345454545454546,
+            "motion": "push_in_2s",
+            "sub_cuts": 1,
+            "emotional_intensity": 0.3
+          }
+        ],
+        "total_duration": 37.86666666666667
+      }
+    },
+    "audio": {
+      "music_stems": {
+        "hook": {
+          "bpm": 60,
+          "instruments": [
+            "strings",
+            "pad"
+          ],
+          "intensity": 0.3,
+          "gain_db": -20,
+          "description": "Sparse, curious"
+        },
+        "context": {
+          "bpm": 80,
+          "instruments": [
+            "strings",
+            "piano",
+            "pad"
+          ],
+          "intensity": 0.5,
+          "gain_db": -15,
+          "description": "Building tension"
+        },
+        "evidence": {
+          "bpm": 120,
+          "instruments": [
+            "drums",
+            "bass",
+            "strings",
+            "synth"
+          ],
+          "intensity": 0.9,
+          "gain_db": -8,
+          "description": "Intense, driving"
+        },
+        "turn": {
+          "bpm": 140,
+          "instruments": [
+            "drums",
+            "bass",
+            "strings",
+            "brass",
+            "synth"
+          ],
+          "intensity": 1.0,
+          "gain_db": -3,
+          "swell_at_end": true,
+          "description": "Climactic, full"
+        },
+        "payoff": {
+          "bpm": 90,
+          "instruments": [
+            "strings",
+            "piano",
+            "pad"
+          ],
+          "intensity": 0.6,
+          "gain_db": -18,
+          "description": "Calm, hopeful"
+        },
+        "ending": {
+          "bpm": 60,
+          "instruments": [
+            "pad"
+          ],
+          "intensity": 0.2,
+          "gain_db": -24,
+          "description": "Minimal, direct"
+        }
+      },
+      "sfx_strategy": {
+        "cues": [
+          {
+            "beat_index": 1,
+            "at_second": 3.9272727272727272,
+            "offset_s": 0.4,
+            "type": "hit",
+            "duration_ms": 200,
+            "gain_db": -14,
+            "purpose": "emphasize_graphic"
+          },
+          {
+            "beat_index": 3,
+            "at_second": 14.084848484848486,
+            "offset_s": 0.4,
+            "type": "hit",
+            "duration_ms": 200,
+            "gain_db": -14,
+            "purpose": "emphasize_graphic"
+          },
+          {
+            "beat_index": 4,
+            "at_second": 17.684848484848484,
+            "offset_s": 0.4,
+            "type": "hit",
+            "duration_ms": 200,
+            "gain_db": -14,
+            "purpose": "emphasize_graphic"
+          },
+          {
+            "beat_index": 6,
+            "at_second": 24.484848484848488,
+            "offset_s": 0.0,
+            "type": "hit",
+            "duration_ms": 250,
+            "gain_db": -14,
+            "purpose": "turn_section_change"
+          },
+          {
+            "beat_index": 7,
+            "at_second": 28.484848484848488,
+            "offset_s": 0.4,
+            "type": "hit",
+            "duration_ms": 200,
+            "gain_db": -14,
+            "purpose": "emphasize_graphic"
+          }
+        ],
+        "total_cues": 5,
+        "philosophy": "punctuate_key_moments"
+      },
+      "silence_moments": [
+        {
+          "at_second": 24.134848484848487,
+          "duration": 0.35,
+          "reason": "before_turn",
+          "beat_index": 6,
+          "offset_s": -0.35
+        },
+        {
+          "at_second": 27.83484848484849,
+          "duration": 0.25,
+          "reason": "before_payoff",
+          "beat_index": 7,
+          "offset_s": -0.25
+        }
+      ],
+      "dynamics": {
+        "gain_automation": [
+          {
+            "at_second": 0,
+            "gain_db": -40,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 0.5,
+            "gain_db": -20,
+            "hold_duration_s": 2.5272727272727273
+          },
+          {
+            "at_second": 3.0272727272727273,
+            "gain_db": -35,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 4.027272727272727,
+            "gain_db": -15,
+            "hold_duration_s": 12.757575757575758
+          },
+          {
+            "at_second": 16.784848484848485,
+            "gain_db": -30,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 17.784848484848485,
+            "gain_db": -8,
+            "hold_duration_s": 6.2
+          },
+          {
+            "at_second": 23.984848484848484,
+            "gain_db": -23,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 24.984848484848484,
+            "gain_db": -3,
+            "hold_duration_s": 2.6
+          },
+          {
+            "at_second": 27.584848484848486,
+            "gain_db": -18,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 28.584848484848486,
+            "gain_db": -18,
+            "hold_duration_s": 3.4363636363636365
+          },
+          {
+            "at_second": 32.02121212121212,
+            "gain_db": -33,
+            "fade_duration_s": 0.5
+          },
+          {
+            "at_second": 33.02121212121212,
+            "gain_db": -24,
+            "hold_duration_s": 4.345454545454546
+          },
+          {
+            "at_second": 37.36666666666667,
+            "gain_db": -39,
+            "fade_duration_s": 0.5
+          }
+        ],
+        "eq_automation": [],
+        "reverb_automation": []
+      },
+      "mixing_notes": "\n        Audio mixing strategy:\n        \n        1. VO is master: everything else serves dialogue\n        2. Music swells UNDER key phrases, ducks AFTER\n        3. SFX punctuates but never competes (always -6dB below VO)\n        4. Sidechain ducking: VO triggers 1.7:1 compression on music (80ms attack, 350ms release)\n        5. Planned rests duck the music bed; voiceover remains intact\n        6. Music stem transitions: crossfade over 500ms (no cuts)\n        7. Final loudness target: -14 LUFS stereo\n        "
+    },
+    "text": {
+      "captions": [
+        {
+          "beat_index": 0,
+          "at_second": 0.5,
+          "text": "Muse Charm | $299 U.S. launch",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 1.5,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 2,
+          "at_second": 4.5,
+          "text": "Same assistant, separate device",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 4.05,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 5,
+          "at_second": 13.55,
+          "text": "Find deals, book reservations",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 1.5,
+          "exit_animation": "fade_out_200ms"
+        },
+        {
+          "beat_index": 8,
+          "at_second": 20.05,
+          "text": "Worth $299 and a second device?",
+          "max_lines": 2,
+          "max_words_per_line": 7,
+          "font": "bold_sans_serif",
+          "font_size_pt": 24,
+          "color": "white",
+          "background_alpha": 0.3,
+          "animation": "fade_in_200ms",
+          "duration": 4.6499999999999995,
+          "exit_animation": "fade_out_200ms"
+        }
+      ],
+      "data_cards": [
+        {
+          "beat_index": 7,
+          "at_second": 18.0,
+          "primary": "Dec. 3",
+          "secondary": "Retail launch, per MacRumors; delivery timing unclear",
+          "tertiary": "MacRumors",
+          "animation": "counter_up_2s",
+          "color": "blue",
+          "font_size_primary_pt": 56,
+          "font_size_secondary_pt": 24,
+          "font_size_tertiary_pt": 14,
+          "duration": 3.0,
+          "entrance_animation": "scale_in_300ms",
+          "exit_animation": "fade_out_200ms",
+          "has_counter": false
+        }
+      ],
+      "lower_thirds": [
+        {
+          "beat_index": 0,
+          "at_second": 0.0,
+          "text": "CNBC; MacRumors",
+          "subtext": "",
+          "animation": "slide_in_left_300ms",
+          "exit_animation": "slide_out_left_300ms",
+          "duration": 4.0,
+          "font_size_primary_pt": 20,
+          "font_size_secondary_pt": 14,
+          "color": "white",
+          "background_color": "rgba(0,0,0,0.6)"
+        },
+        {
+          "beat_index": 1,
+          "at_second": 2.5,
+          "text": "CNBC",
+          "subtext": "",
+          "animation": "slide_in_left_300ms",
+          "exit_animation": "slide_out_left_300ms",
+          "duration": 4.0,
+          "font_size_primary_pt": 20,
+          "font_size_secondary_pt": 14,
+          "color": "white",
+          "background_color": "rgba(0,0,0,0.6)"
+        },
+        {
+          "beat_index": 2,
+          "at_second": 5.0,
+          "text": "Meta; CNBC; Man of Many",
+          "subtext": "",
+          "animation": "slide_in_left_300ms",
+          "exit_animation": "slide_out_left_300ms",
+          "duration": 4.0,
+          "font_size_primary_pt": 20,
+          "font_size_secondary_pt": 14,
+          "color": "white",
+          "background_color": "rgba(0,0,0,0.6)"
+        },
+        {
+          "beat_index": 3,
+          "at_second": 7.5,
+          "text": "CNBC; MacRumors",
+          "subtext": "",
+          "animation": "slide_in_left_300ms",
+          "exit_animation": "slide_out_left_300ms",
+          "duration": 4.0,
+          "font_size_primary_pt": 20,
+          "font_size_secondary_pt": 14,
+          "color": "white",
+          "background_color": "rgba(0,0,0,0.6)"
+        },
+        {
+          "beat_index": 4,
+          "at_second": 10.0,
+          "text": "MacRumors; CNBC; Built In",
+          "subtext": "",
+          "animation": "slide_in_left_300ms",
+          "exit_animation": "slide_out_left_300ms",
+          "duration": 4.0,
+          "font_size_primary_pt": 20,
+          "font_size_secondary_pt": 14,
+          "color": "white",
+          "background_color": "rgba(0,0,0,0.6)"
+        },
+        {
+          "beat_index": 5,
+          "at_second": 12.5,
+          "text": "Meta",
+          "subtext": "",
+          "animation": "slide_in_left_300ms",
+          "exit_animation": "slide_out_left_300ms",
+          "duration": 4.0,
+          "font_size_primary_pt": 20,
+          "font_size_secondary_pt": 14,
+          "color": "white",
+          "background_color": "rgba(0,0,0,0.6)"
+        },
+        {
+          "beat_index": 6,
+          "at_second": 15.0,
+          "text": "BigGo Finance, prelaunch reporting",
+          "subtext": "",
+          "animation": "slide_in_left_300ms",
+          "exit_animation": "slide_out_left_300ms",
+          "duration": 4.0,
+          "font_size_primary_pt": 20,
+          "font_size_secondary_pt": 14,
+          "color": "white",
+          "background_color": "rgba(0,0,0,0.6)"
+        },
+        {
+          "beat_index": 7,
+          "at_second": 17.5,
+          "text": "MacRumors",
+          "subtext": "",
+          "animation": "slide_in_left_300ms",
+          "exit_animation": "slide_out_left_300ms",
+          "duration": 4.0,
+          "font_size_primary_pt": 20,
+          "font_size_secondary_pt": 14,
+          "color": "white",
+          "background_color": "rgba(0,0,0,0.6)"
+        },
+        {
+          "beat_index": 8,
+          "at_second": 20.0,
+          "text": "CNBC; MacRumors; Man of Many",
+          "subtext": "",
+          "animation": "slide_in_left_300ms",
+          "exit_animation": "slide_out_left_300ms",
+          "duration": 4.0,
+          "font_size_primary_pt": 20,
+          "font_size_secondary_pt": 14,
+          "color": "white",
+          "background_color": "rgba(0,0,0,0.6)"
+        }
+      ],
+      "timing_strategy": {
+        "general": "Text appears AFTER VO says it (0.5s offset), not synchronous",
+        "captions": "Display only on key beats (hook, title, headline, end)",
+        "data_cards": "Counter animation matches VO duration; show value as it's mentioned",
+        "lower_thirds": "Change when source changes; stay 3-5s per card",
+        "exit": "All text fades out cleanly; no abrupt disappearance",
+        "readability": "Legible at 1080p 30fps; sufficient contrast for all backgrounds"
+      },
+      "hierarchy": {
+        "level_1_primary": {
+          "content": "Main stat or key message",
+          "font_size_pt": 48,
+          "color": "white",
+          "position": "center",
+          "emphasis": "highest"
+        },
+        "level_2_secondary": {
+          "content": "Context, label, or explanation",
+          "font_size_pt": 24,
+          "color": "white_80",
+          "position": "sub_center",
+          "emphasis": "medium"
+        },
+        "level_3_tertiary": {
+          "content": "Source, date, attribution",
+          "font_size_pt": 14,
+          "color": "gray",
+          "position": "bottom_right",
+          "emphasis": "low"
+        }
+      }
+    },
+    "pacing": {
+      "shot_durations": [
+        {
+          "beat_index": 0,
+          "act": "hook",
+          "duration": 3.5272727272727273,
+          "reasoning": "hook_pacing"
+        },
+        {
+          "beat_index": 1,
+          "act": "context",
+          "duration": 6.557575757575758,
+          "reasoning": "context_pacing"
+        },
+        {
+          "beat_index": 2,
+          "act": "context",
+          "duration": 3.6,
+          "reasoning": "context_pacing"
+        },
+        {
+          "beat_index": 3,
+          "act": "context",
+          "duration": 3.6,
+          "reasoning": "context_pacing"
+        },
+        {
+          "beat_index": 4,
+          "act": "evidence",
+          "duration": 3.6,
+          "reasoning": "evidence_pacing"
+        },
+        {
+          "beat_index": 5,
+          "act": "evidence",
+          "duration": 3.6,
+          "reasoning": "evidence_pacing"
+        },
+        {
+          "beat_index": 6,
+          "act": "turn",
+          "duration": 3.6,
+          "reasoning": "turn_pacing"
+        },
+        {
+          "beat_index": 7,
+          "act": "payoff",
+          "duration": 4.4363636363636365,
+          "reasoning": "payoff_pacing"
+        },
+        {
+          "beat_index": 8,
+          "act": "ending",
+          "duration": 5.345454545454546,
+          "reasoning": "ending_pacing"
+        }
+      ],
+      "cut_pacing": [
+        {
+          "beat_index": 0,
+          "at_second": 0.0,
+          "act": "hook",
+          "tempo": "slow",
+          "avg_hold_duration": 2.5,
+          "motion_strategy": {
+            "strategy": "slow_push_in"
+          }
+        },
+        {
+          "beat_index": 1,
+          "at_second": 3.5272727272727273,
+          "act": "context",
+          "tempo": "medium",
+          "avg_hold_duration": 2.5,
+          "motion_strategy": {
+            "strategy": "static_or_slow_pan"
+          }
+        },
+        {
+          "beat_index": 2,
+          "at_second": 10.084848484848486,
+          "act": "context",
+          "tempo": "medium",
+          "avg_hold_duration": 2.5,
+          "motion_strategy": {
+            "strategy": "static_or_slow_pan"
+          }
+        },
+        {
+          "beat_index": 3,
+          "at_second": 13.684848484848485,
+          "act": "context",
+          "tempo": "medium",
+          "avg_hold_duration": 2.5,
+          "motion_strategy": {
+            "strategy": "static_or_slow_pan"
+          }
+        },
+        {
+          "beat_index": 4,
+          "at_second": 17.284848484848485,
+          "act": "evidence",
+          "tempo": "fast",
+          "avg_hold_duration": 1.0,
+          "motion_strategy": {
+            "strategy": "cuts_and_zooms"
+          }
+        },
+        {
+          "beat_index": 5,
+          "at_second": 20.884848484848487,
+          "act": "evidence",
+          "tempo": "fast",
+          "avg_hold_duration": 1.0,
+          "motion_strategy": {
+            "strategy": "cuts_and_zooms"
+          }
+        },
+        {
+          "beat_index": 6,
+          "at_second": 24.484848484848488,
+          "act": "turn",
+          "tempo": "slow",
+          "avg_hold_duration": 2.5,
+          "motion_strategy": {
+            "strategy": "hold"
+          }
+        },
+        {
+          "beat_index": 7,
+          "at_second": 28.08484848484849,
+          "act": "payoff",
+          "tempo": "medium",
+          "avg_hold_duration": 2.5,
+          "motion_strategy": {
+            "strategy": "slow_pullback"
+          }
+        },
+        {
+          "beat_index": 8,
+          "at_second": 32.52121212121212,
+          "act": "ending",
+          "tempo": "slow",
+          "avg_hold_duration": 2.0,
+          "motion_strategy": {
+            "strategy": "static"
+          }
+        }
+      ],
+      "emphasis_moments": [
+        {
+          "beat_index": 0,
+          "type": "slow_push_in",
+          "intensity": 0.6,
+          "duration_s": 2.5,
+          "timing": "over_whole_shot"
+        },
+        {
+          "beat_index": 6,
+          "type": "hold",
+          "intensity": 1.0,
+          "duration_s": 1.5,
+          "timing": "at_climax"
+        }
+      ],
+      "temporal_curve": {
+        "energy_curve": [
+          {
+            "at_second": 0.0,
+            "beat_index": 0,
+            "act": "hook",
+            "energy_level": 0.9,
+            "shot_duration": 3.5272727272727273
+          },
+          {
+            "at_second": 3.5272727272727273,
+            "beat_index": 1,
+            "act": "context",
+            "energy_level": 0.5,
+            "shot_duration": 6.557575757575758
+          },
+          {
+            "at_second": 10.084848484848486,
+            "beat_index": 2,
+            "act": "context",
+            "energy_level": 0.5,
+            "shot_duration": 3.6
+          },
+          {
+            "at_second": 13.684848484848485,
+            "beat_index": 3,
+            "act": "context",
+            "energy_level": 0.5,
+            "shot_duration": 3.6
+          },
+          {
+            "at_second": 17.284848484848485,
+            "beat_index": 4,
+            "act": "evidence",
+            "energy_level": 0.8,
+            "shot_duration": 3.6
+          },
+          {
+            "at_second": 20.884848484848487,
+            "beat_index": 5,
+            "act": "evidence",
+            "energy_level": 0.8,
+            "shot_duration": 3.6
+          },
+          {
+            "at_second": 24.484848484848488,
+            "beat_index": 6,
+            "act": "turn",
+            "energy_level": 1.0,
+            "shot_duration": 3.6
+          },
+          {
+            "at_second": 28.08484848484849,
+            "beat_index": 7,
+            "act": "payoff",
+            "energy_level": 0.6,
+            "shot_duration": 4.4363636363636365
+          },
+          {
+            "at_second": 32.52121212121212,
+            "beat_index": 8,
+            "act": "ending",
+            "energy_level": 0.3,
+            "shot_duration": 5.345454545454546
+          }
+        ]
+      },
+      "total_video_duration_s": 37.86666666666667
+    }
+  },
+  "unified_timeline": [
+    {
+      "type": "shot",
+      "at_second": 0.0,
+      "beat_index": 0,
+      "act": "hook",
+      "shot_type": "establishing",
+      "motion": "push_in_2s",
+      "color_grade": {
+        "saturation": 10,
+        "brightness": 0,
+        "contrast": 1.15
+      },
+      "duration": 3.5272727272727273
+    },
+    {
+      "type": "lower_third",
+      "at_second": 0.0,
+      "beat_index": 0,
+      "text": "CNBC; MacRumors",
+      "subtext": "",
+      "duration": 4.0
+    },
+    {
+      "type": "caption",
+      "at_second": 0.5,
+      "beat_index": 0,
+      "text": "Muse Charm | $299 U.S. launch",
+      "animation": "fade_in_200ms",
+      "duration": 1.5
+    },
+    {
+      "type": "emphasis",
+      "at_second": 0.5,
+      "beat_index": 0,
+      "effect": "slow_push_in",
+      "intensity": 0.6,
+      "duration": 2.5
+    },
+    {
+      "type": "shot",
+      "at_second": 3.5272727272727273,
+      "beat_index": 1,
+      "act": "context",
+      "shot_type": "motion_graphic",
+      "motion": "animated_reveal",
+      "color_grade": {
+        "saturation": 0,
+        "brightness": 0,
+        "contrast": 1.0
+      },
+      "duration": 6.557575757575758
+    },
+    {
+      "type": "sfx",
+      "at_second": 3.9272727272727272,
+      "beat_index": 1,
+      "sfx_type": "hit",
+      "duration_ms": 200,
+      "purpose": "emphasize_graphic"
+    },
+    {
+      "type": "lower_third",
+      "at_second": 6.027272727272727,
+      "beat_index": 1,
+      "text": "CNBC",
+      "subtext": "",
+      "duration": 4.0
+    },
+    {
+      "type": "shot",
+      "at_second": 10.084848484848486,
+      "beat_index": 2,
+      "act": "context",
+      "shot_type": "establishing",
+      "motion": "push_in_2s",
+      "color_grade": {
+        "saturation": 0,
+        "brightness": 0,
+        "contrast": 1.0
+      },
+      "duration": 3.6
+    },
+    {
+      "type": "shot",
+      "at_second": 13.684848484848485,
+      "beat_index": 3,
+      "act": "context",
+      "shot_type": "motion_graphic",
+      "motion": "animated_reveal",
+      "color_grade": {
+        "saturation": 0,
+        "brightness": 0,
+        "contrast": 1.0
+      },
+      "duration": 3.6
+    },
+    {
+      "type": "sfx",
+      "at_second": 14.084848484848486,
+      "beat_index": 3,
+      "sfx_type": "hit",
+      "duration_ms": 200,
+      "purpose": "emphasize_graphic"
+    },
+    {
+      "type": "caption",
+      "at_second": 14.584848484848486,
+      "beat_index": 2,
+      "text": "Same assistant, separate device",
+      "animation": "fade_in_200ms",
+      "duration": 4.05
+    },
+    {
+      "type": "lower_third",
+      "at_second": 15.084848484848486,
+      "beat_index": 2,
+      "text": "Meta; CNBC; Man of Many",
+      "subtext": "",
+      "duration": 4.0
+    },
+    {
+      "type": "shot",
+      "at_second": 17.284848484848485,
+      "beat_index": 4,
+      "act": "evidence",
+      "shot_type": "motion_graphic",
+      "motion": "animated_reveal",
+      "color_grade": {
+        "saturation": -10,
+        "brightness": 0,
+        "contrast": 1.1
+      },
+      "duration": 3.6
+    },
+    {
+      "type": "sfx",
+      "at_second": 17.684848484848484,
+      "beat_index": 4,
+      "sfx_type": "hit",
+      "duration_ms": 200,
+      "purpose": "emphasize_graphic"
+    },
+    {
+      "type": "shot",
+      "at_second": 20.884848484848487,
+      "beat_index": 5,
+      "act": "evidence",
+      "shot_type": "cutaway",
+      "motion": "static",
+      "color_grade": {
+        "saturation": -10,
+        "brightness": 0,
+        "contrast": 1.1
+      },
+      "duration": 3.6
+    },
+    {
+      "type": "lower_third",
+      "at_second": 21.184848484848487,
+      "beat_index": 3,
+      "text": "CNBC; MacRumors",
+      "subtext": "",
+      "duration": 4.0
+    },
+    {
+      "type": "silence",
+      "at_second": 24.134848484848487,
+      "duration": 0.35,
+      "reason": "before_turn"
+    },
+    {
+      "type": "shot",
+      "at_second": 24.484848484848488,
+      "beat_index": 6,
+      "act": "turn",
+      "shot_type": "motion_graphic",
+      "motion": "animated_reveal",
+      "color_grade": {
+        "saturation": 15,
+        "brightness": 2,
+        "contrast": 1.2
+      },
+      "duration": 3.6
+    },
+    {
+      "type": "sfx",
+      "at_second": 24.484848484848488,
+      "beat_index": 6,
+      "sfx_type": "hit",
+      "duration_ms": 250,
+      "purpose": "turn_section_change"
+    },
+    {
+      "type": "emphasis",
+      "at_second": 24.984848484848488,
+      "beat_index": 6,
+      "effect": "hold",
+      "intensity": 1.0,
+      "duration": 1.5
+    },
+    {
+      "type": "lower_third",
+      "at_second": 27.284848484848485,
+      "beat_index": 4,
+      "text": "MacRumors; CNBC; Built In",
+      "subtext": "",
+      "duration": 4.0
+    },
+    {
+      "type": "silence",
+      "at_second": 27.83484848484849,
+      "duration": 0.25,
+      "reason": "before_payoff"
+    },
+    {
+      "type": "shot",
+      "at_second": 28.08484848484849,
+      "beat_index": 7,
+      "act": "payoff",
+      "shot_type": "motion_graphic",
+      "motion": "animated_reveal",
+      "color_grade": {
+        "saturation": 10,
+        "brightness": 5,
+        "contrast": 1.05
+      },
+      "duration": 4.4363636363636365
+    },
+    {
+      "type": "sfx",
+      "at_second": 28.484848484848488,
+      "beat_index": 7,
+      "sfx_type": "hit",
+      "duration_ms": 200,
+      "purpose": "emphasize_graphic"
+    },
+    {
+      "type": "shot",
+      "at_second": 32.52121212121212,
+      "beat_index": 8,
+      "act": "ending",
+      "shot_type": "establishing",
+      "motion": "push_in_2s",
+      "color_grade": {
+        "saturation": 0,
+        "brightness": 0,
+        "contrast": 1.0
+      },
+      "duration": 5.345454545454546
+    },
+    {
+      "type": "lower_third",
+      "at_second": 33.38484848484849,
+      "beat_index": 5,
+      "text": "Meta",
+      "subtext": "",
+      "duration": 4.0
+    },
+    {
+      "type": "caption",
+      "at_second": 34.43484848484849,
+      "beat_index": 5,
+      "text": "Find deals, book reservations",
+      "animation": "fade_in_200ms",
+      "duration": 1.5
+    },
+    {
+      "type": "lower_third",
+      "at_second": 39.484848484848484,
+      "beat_index": 6,
+      "text": "BigGo Finance, prelaunch reporting",
+      "subtext": "",
+      "duration": 4.0
+    },
+    {
+      "type": "lower_third",
+      "at_second": 45.58484848484849,
+      "beat_index": 7,
+      "text": "MacRumors",
+      "subtext": "",
+      "duration": 4.0
+    },
+    {
+      "type": "data_card",
+      "at_second": 46.08484848484849,
+      "beat_index": 7,
+      "primary": "Dec. 3",
+      "secondary": "Retail launch, per MacRumors; delivery timing unclear",
+      "animation": "counter_up_2s",
+      "color": "blue",
+      "duration": 3.0
+    },
+    {
+      "type": "lower_third",
+      "at_second": 52.52121212121212,
+      "beat_index": 8,
+      "text": "CNBC; MacRumors; Man of Many",
+      "subtext": "",
+      "duration": 4.0
+    },
+    {
+      "type": "caption",
+      "at_second": 52.57121212121213,
+      "beat_index": 8,
+      "text": "Worth $299 and a second device?",
+      "animation": "fade_in_200ms",
+      "duration": 4.6499999999999995
+    }
+  ],
+  "creative_brief": {
+    "brief": "CREATIVE BRIEF\n============================================================\n\nNARRATIVE ARC:\n  HOOK: Intensity 0.9, Tone: shocking\n  CONTEXT: Intensity 0.5, Tone: curious\n  EVIDENCE: Intensity 0.8, Tone: urgent\n  TURN: Intensity 1.0, Tone: intense\n  PAYOFF: Intensity 0.6, Tone: hopeful\n  ENDING: Intensity 0.3, Tone: direct\n\nVISUAL STRATEGY:\n  - Use shot types strategically (establishing, cutaway, insert, montage)\n  - Hook: slow push-in; Conflict: fast cuts; Peak: hold\n  - Color grade matches emotion: red=crisis, green=recovery, blue=neutral\n\nAUDIO DESIGN:\n  - Music changes per act (not flat bed)\n  - Silence is powerful: use 2-3x for emphasis\n  - SFX punctuates key moments (stats, transitions)\n\nTEXT & GRAPHICS:\n  - Captions appear 0.5s AFTER VO (not synchronous)\n  - Data cards have animated counters, matched to context\n  - Lower thirds persist 3-5s per section\n\nPACING:\n  - Total duration: 37.9s\n  - Hook/Peak: 1-2 cuts (slow); Conflict: 2-4 cuts (fast)\n  - Emphasis moments: zoom on stats, hold on peak\n"
+  }
+}

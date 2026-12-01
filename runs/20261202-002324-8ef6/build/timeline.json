@@ -1,0 +1,1659 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 93,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 58,
+    "queries": [
+     "keychain smartphone table"
+    ],
+    "punch": 51,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/keychain-smartphone-table/7986194.mp4",
+    "in": 3.683,
+    "speed": 1.0,
+    "luma": 126.2,
+    "query": "keychain smartphone table",
+    "credit": {
+     "author": "SHVETS production",
+     "url": "https://www.pexels.com/video/a-person-getting-keys-on-the-table-7986194/"
+    },
+    "fit": 8,
+    "why": "Hand places small keychain-like device beside sunglasses",
+    "judged": "vision",
+    "motion": "loop"
+   },
+   {
+    "start": 58,
+    "frames": 35,
+    "queries": [
+     "cell tower street"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cell-tower-street/9788589.mp4",
+    "in": 2.65,
+    "speed": 1.0,
+    "luma": 158.9,
+    "query": "cell tower street",
+    "credit": {
+     "author": "Kindel Media",
+     "url": "https://www.pexels.com/video/tilt-shot-of-a-solar-panel-below-a-light-tower-9788589/"
+    },
+    "fit": 9,
+    "why": "Several cellular antennas against sky",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Meta's",
+    "s": 0.25,
+    "e": 0.71,
+    "timing": "transcribed"
+   },
+   {
+    "text": "AI",
+    "s": 0.71,
+    "e": 1.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "keychain",
+    "s": 1.01,
+    "e": 1.47,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 1.47,
+    "e": 1.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 1.73,
+    "e": 1.89,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "own",
+    "s": 1.89,
+    "e": 2.05,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "five",
+    "s": 2.05,
+    "e": 2.3,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "G.",
+    "s": 2.3,
+    "e": 2.55,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "graphic",
+  "start": 93,
+  "frames": 255,
+  "shots": [
+   {
+    "start": 93,
+    "frames": 255,
+    "queries": null,
+    "punch": 89,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "I'm",
+    "s": 3.198,
+    "e": 3.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Maya",
+    "s": 3.45,
+    "e": 3.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chen,",
+    "s": 3.63,
+    "e": 3.91,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 4.431,
+    "e": 4.53,
+    "timing": "estimated"
+   },
+   {
+    "text": "Signal",
+    "s": 4.53,
+    "e": 4.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 4.89,
+    "e": 5.13,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Story.",
+    "s": 5.13,
+    "e": 5.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "A",
+    "s": 6.115,
+    "e": 6.21,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "year",
+    "s": 6.21,
+    "e": 6.45,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "of",
+    "s": 6.45,
+    "e": 6.63,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Verizon",
+    "s": 6.63,
+    "e": 6.95,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "service",
+    "s": 6.95,
+    "e": 7.45,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "comes",
+    "s": 7.45,
+    "e": 7.79,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 7.79,
+    "e": 7.99,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 7.99,
+    "e": 8.152999999999999,
+    "timing": "estimated"
+   },
+   {
+    "text": "two",
+    "s": 8.152999999999999,
+    "e": 8.316,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 8.316,
+    "e": 8.479,
+    "timing": "estimated"
+   },
+   {
+    "text": "and",
+    "s": 8.479,
+    "e": 8.641,
+    "timing": "estimated"
+   },
+   {
+    "text": "ninety",
+    "s": 8.641,
+    "e": 8.804,
+    "timing": "estimated"
+   },
+   {
+    "text": "nine",
+    "s": 8.804,
+    "e": 8.967,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollar",
+    "s": 8.967,
+    "e": 9.13,
+    "timing": "estimated"
+   },
+   {
+    "text": "United",
+    "s": 9.13,
+    "e": 9.97,
+    "timing": "transcribed"
+   },
+   {
+    "text": "States",
+    "s": 9.97,
+    "e": 10.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "launch",
+    "s": 10.35,
+    "e": 10.59,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price.",
+    "s": 10.59,
+    "e": 10.95,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "text",
+  "start": 348,
+  "frames": 270,
+  "shots": [
+   {
+    "start": 348,
+    "frames": 80,
+    "queries": [
+     "keychain hand"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/keychain-hand/8320971.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 78.4,
+    "query": "keychain hand",
+    "credit": {
+     "author": "Mark Embry",
+     "url": "https://www.pexels.com/video/person-handing-a-key-8320971/"
+    },
+    "fit": 5,
+    "why": "People exchanging a blue keychain",
+    "judged": "vision"
+   },
+   {
+    "start": 428,
+    "frames": 112,
+    "queries": [
+     "ruler measuring screen"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/ruler-measuring-screen/6654036.mp4",
+    "in": 1.9,
+    "speed": 1.0,
+    "luma": 80.1,
+    "query": "ruler measuring screen",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/close-up-person-working-on-leather-6654036/"
+    },
+    "fit": 5,
+    "why": "Close-up ruler beside a small black rectangle",
+    "judged": "vision"
+   },
+   {
+    "start": 540,
+    "frames": 78,
+    "queries": [
+     "smartphone hand"
+    ],
+    "punch": 18,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/smartphone-hand/8551164.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 127.7,
+    "query": "smartphone hand",
+    "credit": {
+     "author": "Liliana Drew",
+     "url": "https://www.pexels.com/video/a-person-using-a-mobile-phone-8551164/"
+    },
+    "fit": 7,
+    "why": "Person tapping a smartphone",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 11.713,
+    "e": 11.81,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Muse",
+    "s": 11.81,
+    "e": 12.07,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Charm",
+    "s": 12.07,
+    "e": 12.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 12.35,
+    "e": 12.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 12.73,
+    "e": 12.91,
+    "timing": "transcribed"
+   },
+   {
+    "text": "small",
+    "s": 12.91,
+    "e": 13.21,
+    "timing": "transcribed"
+   },
+   {
+    "text": "handheld",
+    "s": 13.21,
+    "e": 13.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "device",
+    "s": 13.63,
+    "e": 14.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 14.01,
+    "e": 14.23,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 14.23,
+    "e": 14.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "two",
+    "s": 14.35,
+    "e": 14.53,
+    "timing": "transcribed"
+   },
+   {
+    "text": "inch",
+    "s": 14.53,
+    "e": 14.67,
+    "timing": "transcribed"
+   },
+   {
+    "text": "screen,",
+    "s": 14.67,
+    "e": 15.09,
+    "timing": "transcribed"
+   },
+   {
+    "text": "built",
+    "s": 15.598,
+    "e": 15.71,
+    "timing": "estimated"
+   },
+   {
+    "text": "for",
+    "s": 15.71,
+    "e": 15.97,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Meta's",
+    "s": 15.97,
+    "e": 16.23,
+    "timing": "transcribed"
+   },
+   {
+    "text": "AI",
+    "s": 16.23,
+    "e": 16.53,
+    "timing": "transcribed"
+   },
+   {
+    "text": "assistant,",
+    "s": 16.53,
+    "e": 16.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Muse.",
+    "s": 17.19,
+    "e": 17.33,
+    "timing": "transcribed"
+   },
+   {
+    "text": "But",
+    "s": 18.113,
+    "e": 18.21,
+    "timing": "estimated"
+   },
+   {
+    "text": "Muse",
+    "s": 18.21,
+    "e": 18.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 18.45,
+    "e": 18.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "already",
+    "s": 18.63,
+    "e": 18.97,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "available",
+    "s": 18.97,
+    "e": 19.31,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "on",
+    "s": 19.31,
+    "e": 19.65,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "your",
+    "s": 19.65,
+    "e": 19.81,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "phone.",
+    "s": 19.81,
+    "e": 20.03,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "graphic",
+  "start": 618,
+  "frames": 174,
+  "shots": [
+   {
+    "start": 618,
+    "frames": 174,
+    "queries": null,
+    "punch": null,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Meta",
+    "s": 20.71,
+    "e": 20.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "opened",
+    "s": 20.93,
+    "e": 21.23,
+    "timing": "transcribed"
+   },
+   {
+    "text": "orders",
+    "s": 21.23,
+    "e": 21.47,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 21.47,
+    "e": 21.79,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 21.79,
+    "e": 21.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "United",
+    "s": 21.87,
+    "e": 22.05,
+    "timing": "transcribed"
+   },
+   {
+    "text": "States",
+    "s": 22.05,
+    "e": 22.47,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 22.47,
+    "e": 22.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 22.69,
+    "e": 22.99,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first,",
+    "s": 22.99,
+    "e": 23.83,
+    "timing": "transcribed"
+   },
+   {
+    "text": "after",
+    "s": 23.976,
+    "e": 24.21,
+    "timing": "estimated"
+   },
+   {
+    "text": "previewing",
+    "s": 24.21,
+    "e": 24.81,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 24.81,
+    "e": 24.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Charm",
+    "s": 24.93,
+    "e": 25.17,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 25.17,
+    "e": 25.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "September.",
+    "s": 25.35,
+    "e": 25.73,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "graphic",
+  "start": 792,
+  "frames": 323,
+  "shots": [
+   {
+    "start": 792,
+    "frames": 323,
+    "queries": null,
+    "punch": 260,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Here's",
+    "s": 26.506,
+    "e": 26.73,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 26.73,
+    "e": 26.85,
+    "timing": "transcribed"
+   },
+   {
+    "text": "catch:",
+    "s": 26.85,
+    "e": 27.11,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 27.639,
+    "e": 27.75,
+    "timing": "estimated"
+   },
+   {
+    "text": "need",
+    "s": 27.75,
+    "e": 27.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 27.87,
+    "e": 28.05,
+    "timing": "transcribed"
+   },
+   {
+    "text": "iPhone",
+    "s": 28.05,
+    "e": 28.41,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 28.41,
+    "e": 28.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Android",
+    "s": 28.69,
+    "e": 29.09,
+    "timing": "transcribed"
+   },
+   {
+    "text": "phone",
+    "s": 29.09,
+    "e": 29.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 29.35,
+    "e": 29.55,
+    "timing": "transcribed"
+   },
+   {
+    "text": "set",
+    "s": 29.55,
+    "e": 29.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 29.69,
+    "e": 29.79,
+    "timing": "transcribed"
+   },
+   {
+    "text": "up.",
+    "s": 29.79,
+    "e": 30.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "After",
+    "s": 30.65,
+    "e": 30.89,
+    "timing": "estimated"
+   },
+   {
+    "text": "that,",
+    "s": 30.89,
+    "e": 31.19,
+    "timing": "transcribed"
+   },
+   {
+    "text": "press",
+    "s": 31.556,
+    "e": 31.73,
+    "timing": "estimated"
+   },
+   {
+    "text": "to",
+    "s": 31.73,
+    "e": 31.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "talk,",
+    "s": 31.87,
+    "e": 32.11,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 32.11,
+    "e": 32.49,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 32.49,
+    "e": 32.61,
+    "timing": "transcribed"
+   },
+   {
+    "text": "included",
+    "s": 32.61,
+    "e": 32.97,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Verizon",
+    "s": 32.97,
+    "e": 33.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "service",
+    "s": 33.35,
+    "e": 33.77,
+    "timing": "transcribed"
+   },
+   {
+    "text": "connects",
+    "s": 33.77,
+    "e": 34.09,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 34.09,
+    "e": 34.37,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 34.37,
+    "e": 34.43,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Muse",
+    "s": 34.43,
+    "e": 34.61,
+    "timing": "transcribed"
+   },
+   {
+    "text": "without",
+    "s": 35.086,
+    "e": 35.33,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "Wi-Fi",
+    "s": 35.61,
+    "e": 35.89,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "or",
+    "s": 35.89,
+    "e": 36.11,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "your",
+    "s": 36.11,
+    "e": 36.27,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "phone.",
+    "s": 36.27,
+    "e": 36.51,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "text",
+  "start": 1115,
+  "frames": 84,
+  "shots": [
+   {
+    "start": 1115,
+    "frames": 36,
+    "queries": [
+     "online shopping phone"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/online-shopping-phone/5700371.mp4",
+    "in": 6.4,
+    "speed": 1.0,
+    "luma": 129.5,
+    "query": "online shopping phone",
+    "credit": {
+     "author": "RDNE Stock project",
+     "url": "https://www.pexels.com/video/person-scrolling-through-an-online-application-5700371/"
+    },
+    "fit": 7,
+    "why": "Person browsing products on phone",
+    "judged": "vision"
+   },
+   {
+    "start": 1151,
+    "frames": 48,
+    "queries": [
+     "restaurant reservation phone"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/restaurant-reservation-phone/6322500.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 99.8,
+    "query": "restaurant reservation phone",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/coffee-being-ordered-through-a-written-text-6322500/"
+    },
+    "fit": 9,
+    "why": "Phone app used at a restaurant table",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Muse",
+    "s": 37.253,
+    "e": 37.41,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 37.41,
+    "e": 37.59,
+    "timing": "transcribed"
+   },
+   {
+    "text": "help",
+    "s": 37.59,
+    "e": 37.75,
+    "timing": "transcribed"
+   },
+   {
+    "text": "find",
+    "s": 37.75,
+    "e": 38.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deals",
+    "s": 38.01,
+    "e": 38.25,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 38.25,
+    "e": 38.47,
+    "timing": "transcribed"
+   },
+   {
+    "text": "book",
+    "s": 38.47,
+    "e": 38.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reservations.",
+    "s": 38.69,
+    "e": 39.17,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "graphic",
+  "start": 1199,
+  "frames": 199,
+  "shots": [
+   {
+    "start": 1199,
+    "frames": 199,
+    "queries": null,
+    "punch": 150,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "But",
+    "s": 40.064,
+    "e": 40.148,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 40.148,
+    "e": 40.228,
+    "timing": "transcribed"
+   },
+   {
+    "text": "connection",
+    "s": 40.228,
+    "e": 40.568,
+    "timing": "transcribed"
+   },
+   {
+    "text": "isn't",
+    "s": 40.568,
+    "e": 40.968,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 40.968,
+    "e": 41.128,
+    "timing": "transcribed"
+   },
+   {
+    "text": "same",
+    "s": 41.128,
+    "e": 41.308,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 41.308,
+    "e": 41.468,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 41.468,
+    "e": 41.588,
+    "timing": "transcribed"
+   },
+   {
+    "text": "phone:",
+    "s": 41.588,
+    "e": 41.808,
+    "timing": "transcribed"
+   },
+   {
+    "text": "BigGo",
+    "s": 41.808,
+    "e": 42.558,
+    "timing": "estimated"
+   },
+   {
+    "text": "Finance",
+    "s": 42.558,
+    "e": 43.248,
+    "timing": "estimated"
+   },
+   {
+    "text": "said",
+    "s": 43.248,
+    "e": 43.568,
+    "timing": "transcribed"
+   },
+   {
+    "text": "before",
+    "s": 43.568,
+    "e": 43.888,
+    "timing": "transcribed"
+   },
+   {
+    "text": "launch",
+    "s": 43.888,
+    "e": 44.248,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 44.248,
+    "e": 44.648,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 44.648,
+    "e": 44.788,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Charm",
+    "s": 44.788,
+    "e": 45.008,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can't",
+    "s": 45.008,
+    "e": 45.368,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "make",
+    "s": 45.368,
+    "e": 45.488,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "phone",
+    "s": 45.488,
+    "e": 45.708,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "calls.",
+    "s": 45.708,
+    "e": 46.068,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "stat",
+  "start": 1398,
+  "frames": 286,
+  "shots": [
+   {
+    "start": 1398,
+    "frames": 54,
+    "queries": [
+     "calendar closeup"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/calendar-closeup/9057559.mp4",
+    "in": 6.4,
+    "speed": 1.0,
+    "luma": 157.9,
+    "query": "calendar closeup",
+    "credit": {
+     "author": "SHVETS production",
+     "url": "https://www.pexels.com/video/a-person-marking-on-calendar-9057559/"
+    },
+    "fit": 8,
+    "why": "Hand circles a calendar date",
+    "judged": "vision"
+   },
+   {
+    "start": 1452,
+    "frames": 51,
+    "queries": [
+     "retail store shelves"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/retail-store-shelves/34506445.mp4",
+    "in": 0.9,
+    "speed": 1.0,
+    "luma": 106.9,
+    "query": "retail store shelves",
+    "credit": {
+     "author": "JMT 35",
+     "url": "https://www.pexels.com/video/typical-day-in-a-store-aisle-34506445/"
+    },
+    "fit": 7,
+    "why": "Electronics store displays and shelves",
+    "judged": "vision"
+   },
+   {
+    "start": 1503,
+    "frames": 139,
+    "queries": [
+     "cell tower street"
+    ],
+    "punch": 59,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cell-tower-street/6618027.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 128.1,
+    "query": "cell tower street",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/drone-footage-of-a-cell-tower-and-roads-6618027/"
+    },
+    "fit": 7,
+    "why": "Cell tower clearly visible near roads",
+    "judged": "vision"
+   },
+   {
+    "start": 1642,
+    "frames": 42,
+    "queries": [
+     "smartphone hand"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/smartphone-hand/11698130.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 108.1,
+    "query": "smartphone hand",
+    "credit": {
+     "author": "Mger Akopian",
+     "url": "https://www.pexels.com/video/hand-holding-phone-with-icons-on-screen-11698130/"
+    },
+    "fit": 5,
+    "why": "Hand holding phone outdoors",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "MacRumors",
+    "s": 46.713,
+    "e": 47.248,
+    "timing": "transcribed"
+   },
+   {
+    "text": "puts",
+    "s": 47.248,
+    "e": 47.488,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 47.488,
+    "e": 47.688,
+    "timing": "transcribed"
+   },
+   {
+    "text": "retail",
+    "s": 47.688,
+    "e": 47.968,
+    "timing": "transcribed"
+   },
+   {
+    "text": "launch",
+    "s": 47.968,
+    "e": 48.288,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 48.288,
+    "e": 48.488,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 48.488,
+    "e": 48.688,
+    "timing": "transcribed"
+   },
+   {
+    "text": "third.",
+    "s": 48.688,
+    "e": 49.468,
+    "timing": "transcribed"
+   },
+   {
+    "text": "But",
+    "s": 49.736,
+    "e": 49.808,
+    "timing": "estimated"
+   },
+   {
+    "text": "after",
+    "s": 49.808,
+    "e": 50.028,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 50.028,
+    "e": 50.188,
+    "timing": "transcribed"
+   },
+   {
+    "text": "included",
+    "s": 50.188,
+    "e": 50.468,
+    "timing": "transcribed"
+   },
+   {
+    "text": "year,",
+    "s": 50.468,
+    "e": 50.808,
+    "timing": "transcribed"
+   },
+   {
+    "text": "we",
+    "s": 51.364,
+    "e": 51.468,
+    "timing": "estimated"
+   },
+   {
+    "text": "still",
+    "s": 51.468,
+    "e": 51.728,
+    "timing": "transcribed"
+   },
+   {
+    "text": "don't",
+    "s": 51.728,
+    "e": 51.928,
+    "timing": "transcribed"
+   },
+   {
+    "text": "know",
+    "s": 51.928,
+    "e": 52.088,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 52.088,
+    "e": 52.228,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "the",
+    "s": 52.228,
+    "e": 52.348,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "connection",
+    "s": 52.348,
+    "e": 52.628,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "will",
+    "s": 52.628,
+    "e": 52.868,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "cost,",
+    "s": 52.868,
+    "e": 53.248,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "or",
+    "s": 53.767,
+    "e": 53.888,
+    "timing": "estimated"
+   },
+   {
+    "text": "what",
+    "s": 53.888,
+    "e": 54.088,
+    "timing": "transcribed"
+   },
+   {
+    "text": "will",
+    "s": 54.088,
+    "e": 54.248,
+    "timing": "transcribed"
+   },
+   {
+    "text": "work",
+    "s": 54.248,
+    "e": 54.448,
+    "timing": "transcribed"
+   },
+   {
+    "text": "without",
+    "s": 54.448,
+    "e": 54.688,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 54.688,
+    "e": 54.828,
+    "timing": "transcribed"
+   },
+   {
+    "text": "paid",
+    "s": 54.828,
+    "e": 54.988,
+    "timing": "transcribed"
+   },
+   {
+    "text": "plan.",
+    "s": 54.988,
+    "e": 55.348,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 8,
+  "kind": "end",
+  "start": 1684,
+  "frames": 334,
+  "shots": [
+   {
+    "start": 1684,
+    "frames": 84,
+    "queries": [
+     "keychain smartphone table"
+    ],
+    "punch": 75,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/keychain-smartphone-table/6961755.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 148.8,
+    "query": "keychain smartphone table",
+    "credit": {
+     "author": "ArtHouse Studio",
+     "url": "https://www.pexels.com/video/person-getting-a-book-6961755/"
+    },
+    "fit": 5,
+    "why": "Phone rests on a living-room table",
+    "judged": "vision"
+   },
+   {
+    "start": 1768,
+    "frames": 43,
+    "queries": [
+     "smartphone pocket"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/smartphone-pocket/6473432.mp4",
+    "in": 11.15,
+    "speed": 1.0,
+    "luma": 107.8,
+    "query": "smartphone pocket",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/a-person-getting-condom-from-a-jean-s-pocket-6473432/"
+    },
+    "fit": 9,
+    "why": "Person slips phone into back pocket",
+    "judged": "vision"
+   },
+   {
+    "start": 1811,
+    "frames": 110,
+    "queries": [
+     "keychain hand"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/keychain-hand/8320980.mp4",
+    "in": 0.0,
+    "speed": 1.0,
+    "luma": 81.4,
+    "query": "keychain hand",
+    "credit": {
+     "author": "Mark Embry",
+     "url": "https://www.pexels.com/video/video-of-a-person-giving-a-key-8320980/"
+    },
+    "fit": 7,
+    "why": "Hands exchange a keychain",
+    "judged": "vision"
+   },
+   {
+    "start": 1921,
+    "frames": 97,
+    "queries": [
+     "smartphone table"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/keychain-smartphone-table/7986194.mp4",
+    "speed": 1.0,
+    "query": "keychain smartphone table",
+    "credit": {
+     "author": "SHVETS production",
+     "url": "https://www.pexels.com/video/a-person-getting-keys-on-the-table-7986194/"
+    },
+    "luma": 126.2,
+    "fit": 8,
+    "why": "Hand places small keychain-like device beside sunglasses",
+    "judged": "vision",
+    "in": 0.45,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "So",
+    "s": 56.22,
+    "e": 56.332,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 56.332,
+    "e": 56.452,
+    "timing": "transcribed"
+   },
+   {
+    "text": "choice",
+    "s": 56.452,
+    "e": 56.652,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 56.652,
+    "e": 56.832,
+    "timing": "transcribed"
+   },
+   {
+    "text": "whether",
+    "s": 56.832,
+    "e": 57.032,
+    "timing": "transcribed"
+   },
+   {
+    "text": "phone-free",
+    "s": 57.332,
+    "e": 57.532,
+    "timing": "transcribed"
+   },
+   {
+    "text": "access",
+    "s": 57.532,
+    "e": 57.932,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 57.932,
+    "e": 58.192,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Muse",
+    "s": 58.192,
+    "e": 58.352,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 58.352,
+    "e": 58.652,
+    "timing": "transcribed"
+   },
+   {
+    "text": "worth",
+    "s": 58.652,
+    "e": 58.832,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "a",
+    "s": 58.832,
+    "e": 59.032,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "second",
+    "s": 59.032,
+    "e": 59.212,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "device.",
+    "s": 59.212,
+    "e": 59.672,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "What",
+    "s": 60.46,
+    "e": 60.672,
+    "timing": "estimated"
+   },
+   {
+    "text": "would",
+    "s": 60.672,
+    "e": 61.032,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 61.032,
+    "e": 61.172,
+    "timing": "transcribed"
+   },
+   {
+    "text": "actually",
+    "s": 61.172,
+    "e": 61.552,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pay",
+    "s": 61.552,
+    "e": 61.892,
+    "timing": "transcribed"
+   },
+   {
+    "text": "two",
+    "s": 61.892,
+    "e": 62.042,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 62.042,
+    "e": 62.192,
+    "timing": "estimated"
+   },
+   {
+    "text": "and",
+    "s": 62.192,
+    "e": 62.342,
+    "timing": "estimated"
+   },
+   {
+    "text": "ninety",
+    "s": 62.342,
+    "e": 62.492,
+    "timing": "estimated"
+   },
+   {
+    "text": "nine",
+    "s": 62.492,
+    "e": 62.642,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollars",
+    "s": 62.642,
+    "e": 62.792,
+    "timing": "estimated"
+   },
+   {
+    "text": "to",
+    "s": 62.792,
+    "e": 63.592,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ask",
+    "s": 63.592,
+    "e": 63.812,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Muse",
+    "s": 63.812,
+    "e": 64.132,
+    "timing": "transcribed"
+   },
+   {
+    "text": "without",
+    "s": 64.132,
+    "e": 64.552,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 64.552,
+    "e": 64.732,
+    "timing": "transcribed"
+   },
+   {
+    "text": "phone?",
+    "s": 64.732,
+    "e": 64.932,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]
