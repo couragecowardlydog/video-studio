@@ -1,4 +1,6 @@
 # Unattended reels: every 30 minutes one pass of `python -m shorts.studio autopost`.
+# GitHub's cron never fired for this repo, so each publishing pass also starts the next one ~30 minutes after it
+# began (workflow_dispatch; at most one waiting). The cron stays as a backup; one manual publish run starts the chain.
 # Stages, cheapest first, so a broken build or a bad key stops before any AI spend:
 #   tests (free) -> check connections (free) -> learn from posted reels -> make + post one reel if due.
 # Each pass reads posted reels' analytics back (and lets the analyst learn from matured ones), then makes and
@@ -27,9 +29,14 @@ on:
       per_day:
         description: "Override REELS_PER_DAY for this pass"
         required: false
+      chain:
+        description: "Keep going: start the next pass ~30 minutes after this one began"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
+  actions: write     # the next pass is dispatched from this one
 
 concurrency:
   group: autopost
@@ -44,6 +51,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 100
     steps:
+      - name: Note the start (the next pass is paced from here)
+        run: echo "PASS_START=$(date +%s)" >> "$GITHUB_ENV"
+
       - uses: actions/checkout@v4
 
       - name: Check out studio state
@@ -162,3 +172,15 @@ jobs:
           path: state/runs/*/video.mp4
           if-no-files-found: ignore
           retention-days: 7
+
+      - name: Next pass (~30 minutes after this one began)
+        if: ${{ !cancelled() && vars.AUTOPOST_PAUSED != 'true' && (github.event_name == 'schedule' || (inputs.publish && inputs.chain)) }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          wait=$(( 1800 - ($(date +%s) - PASS_START) ))
+          if [ "$wait" -gt 0 ]; then sleep "$wait"; fi
+          waiting=$(gh run list -R "$GITHUB_REPOSITORY" --workflow autopost.yml --limit 20 --json status \
+                    --jq '[.[] | select(.status == "queued" or .status == "pending" or .status == "waiting")] | length')
+          if [ "$waiting" -gt 0 ]; then echo "a pass is already waiting"; exit 0; fi
+          gh workflow run autopost.yml -R "$GITHUB_REPOSITORY" --ref main -f publish=true -f chain=true

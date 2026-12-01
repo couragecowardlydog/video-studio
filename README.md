@@ -90,7 +90,9 @@ Video opens automatically with full audio stack (narration + music + SFX).
 analytics back, then makes and posts one QA-passed reel when one is due. Set repo secrets (`OPENAI_API_KEY`,
 `TAVILY_API_KEY`, `PEXELS_API_KEY`, `FREESOUND_API_KEY`, `META_PAGE_ID`, `META_PAGE_TOKEN`) and variables
 `REELS_PER_DAY` (default 6, Facebook caps 30 per 24 h), `DAILY_BUDGET_USD` (default 10), optional `STUDIO_PAGE`,
-and `AUTOPOST_PAUSED=true` to stop. Run records, analytics and lessons persist on the `studio-state` branch.
+and `AUTOPOST_PAUSED=true` to stop. GitHub's cron can silently never fire, so each publishing pass also dispatches
+the next one ~30 minutes after it began (at most one waiting): start the chain once with a manual
+`publish` run; a dry run (`publish` off) or `chain` off does not continue it. Run records, analytics and lessons persist on the `studio-state` branch.
 To avoid paying for a broken run, the job runs the test suite first (free), then
 `python -m shorts.studio check` (one free call per integration: OpenAI, Tavily, Pexels, Freesound, Facebook,
 plus ffmpeg and fonts; run it locally too), uses the lean line (a preflight
