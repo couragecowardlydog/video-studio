@@ -1,0 +1,2929 @@
+{
+  "run_id": "20261201-225415-2fa0",
+  "started": "2026-12-01T22:54:15",
+  "status": "delivered",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 220,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 6.81,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": "producer ship: The fixture readout and the 6,000-ticket disclaimer slow the story, but the sound cut gives viewers a reason to stay: why would home fans go quiet for the other side? The police operation and the Stuttgart group\u2019s response answer that question, while the ending makes clear the gesture was planned, not confirmed."
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "Stuttgart\u2019s Ultras Schwabensturm planned to withhold organized cheering and keep banners down during the German Cup match against Dynamo Dresden, in solidarity with Dresden\u2019s ultras after a police operation detained around 450 Dresden fans.",
+      "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+      "severity": "block",
+      "detail": "The script gives concrete details about the police operation and the planned form of protest, beyond a generic match headline."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "track.duration",
+      "ok": true,
+      "value": 78.55,
+      "threshold": [
+        "youtube_shorts",
+        "instagram_reels",
+        "facebook_reels"
+      ],
+      "severity": "warn",
+      "detail": "85s: publishable on youtube_shorts, instagram_reels, facebook_reels"
+    },
+    {
+      "gate": "media.exists",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.has_video",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.has_audio",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": "no audio stream: video would ship silent"
+    },
+    {
+      "gate": "media.audio_level",
+      "ok": true,
+      "value": -18.4,
+      "threshold": -40,
+      "severity": "block",
+      "detail": "mean volume (dB)"
+    },
+    {
+      "gate": "media.silence",
+      "ok": true,
+      "value": 0.0,
+      "threshold": 0.35,
+      "severity": "block",
+      "detail": "fraction of runtime below -45 dB"
+    },
+    {
+      "gate": "media.duration",
+      "ok": true,
+      "value": 81.03,
+      "threshold": [
+        "youtube_shorts",
+        "instagram_reels",
+        "facebook_reels"
+      ],
+      "severity": "warn",
+      "detail": "81s: publishable on youtube_shorts, instagram_reels, facebook_reels"
+    },
+    {
+      "gate": "media.resolution",
+      "ok": true,
+      "value": "1080x1920",
+      "threshold": "1080x1920",
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.black_frames",
+      "ok": true,
+      "value": 0.002,
+      "threshold": 0.05,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.narration_alignment",
+      "ok": true,
+      "value": 0.945,
+      "threshold": 0.85,
+      "severity": "block",
+      "detail": "share of script words found in the narration audio"
+    },
+    {
+      "gate": "footage.relevance",
+      "ok": false,
+      "value": 4,
+      "threshold": 5,
+      "severity": "warn",
+      "detail": "'football stadium gates' fit 4: Packed stadium stands during a match"
+    }
+  ],
+  "notes": [
+    "showrunner risk: Attribute the plan to Yahoo Sports and do not say it happened without confirmation.",
+    "showrunner risk: Do not invent the reason for the gesture, its duration, or how many supporters planned to take part.",
+    "showrunner risk: Use generic crowd footage and the sound cut as illustration, not as purported footage or audio from the match.",
+    "open after the one follow-up: What happens next for them?"
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "orchestration": "lean",
+  "render": true,
+  "seed": null,
+  "page": null,
+  "brief": {
+    "topic": "Stuttgart fans\u2019 planned silence in solidarity with Dynamo Dresden",
+    "archetype": "sport",
+    "angle": "Open on the roar you expect from a knockout match, then cut the sound: Stuttgart fans planned to use silence to stand with the supporters on the other side.",
+    "audience_value": "A fresh way to read a quiet football crowd: silence can be a deliberate show of solidarity, not a lack of passion.",
+    "emotion": "empathy",
+    "why_now": "Stuttgart and Dynamo Dresden meet in the DFB-Pokal round of 16 today, and Yahoo Sports reports that Stuttgart fans plan to stay silent in solidarity with Dresden.",
+    "headline_ids": [
+      50,
+      51,
+      52,
+      55
+    ],
+    "suitability": 8,
+    "risks": [
+      "Attribute the plan to Yahoo Sports and do not say it happened without confirmation.",
+      "Do not invent the reason for the gesture, its duration, or how many supporters planned to take part.",
+      "Use generic crowd footage and the sound cut as illustration, not as purported footage or audio from the match."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 50,
+      "title": "Liveticker | VfB Stuttgart - SG Dynamo Dresden | DFB Cup - Bundesliga | official website",
+      "source": "Bundesliga | official website",
+      "date": "Tue, 01 Dec 2026 15:03:29 GMT",
+      "topic": "vfb stuttgart vs dynamo"
+    },
+    {
+      "id": 51,
+      "title": "Stuttgart fans to be silent during Cup game in solidarity with Dresden - Yahoo Sports",
+      "source": "Yahoo Sports",
+      "date": "Tue, 01 Dec 2026 13:03:38 GMT",
+      "topic": "vfb stuttgart vs dynamo"
+    },
+    {
+      "id": 52,
+      "title": "Stuttgart vs Dynamo Dresden: German DFB Pokal stats & head-to-head - BBC",
+      "source": "BBC",
+      "date": "Tue, 01 Dec 2026 08:37:17 GMT",
+      "topic": "vfb stuttgart vs dynamo"
+    },
+    {
+      "id": 55,
+      "title": "DFB-Pokal last 16 opens with Stuttgart at Dresden and K\u00f6ln at Holstein Kiel - \u61c2\u7403\u5e1d",
+      "source": "\u61c2\u7403\u5e1d",
+      "date": "Mon, 30 Nov 2026 14:36:00 GMT",
+      "topic": "vfb stuttgart vs dynamo"
+    }
+  ],
+  "host": {
+    "name": "Leo Brooks",
+    "role": "Sport",
+    "voice_persona": "energetic",
+    "character": "an enthusiastic sports correspondent who respects the players and knows the stakes",
+    "voice_id": "verse",
+    "channel": "Signal & Story",
+    "sign_on": {
+      "placement": "after_hook",
+      "line": "I'm Leo Brooks, for Signal and Story."
+    }
+  },
+  "playbook": {
+    "archetype": "sport",
+    "version": 1,
+    "slot": "champion"
+  },
+  "lean": {
+    "steps": {
+      "pick": {
+        "standard_usd": 0.02,
+        "actual_usd": 0.027957,
+        "runs": 1
+      },
+      "evidence": {
+        "standard_usd": 0.3,
+        "actual_usd": 0.427669,
+        "runs": 1
+      },
+      "spine": {
+        "standard_usd": 0.04,
+        "actual_usd": 0.044811,
+        "runs": 1
+      },
+      "script": {
+        "standard_usd": 0.15,
+        "actual_usd": 0.116655,
+        "runs": 1
+      },
+      "sound": {
+        "standard_usd": 0.015,
+        "actual_usd": 0.008265,
+        "runs": 1
+      },
+      "voice": {
+        "standard_usd": 0.0393,
+        "actual_usd": 0.034021,
+        "runs": 1
+      },
+      "visuals": {
+        "standard_usd": 0.05,
+        "actual_usd": 0.035831,
+        "runs": 1
+      },
+      "render": {
+        "standard_usd": 0.03,
+        "actual_usd": 0.022762,
+        "runs": 1
+      },
+      "qa": {
+        "standard_usd": 0.07,
+        "actual_usd": 0.0,
+        "runs": 1
+      },
+      "publish": {
+        "standard_usd": 0.01,
+        "actual_usd": 0.005965,
+        "runs": 1
+      }
+    },
+    "andon": [],
+    "acknowledged": []
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: Stuttgart fans\u2019 planned silence in solidarity with Dynamo Dresden\nAngle: Open on the roar you expect from a knockout match, then cut the sound: Stuttgart fans planned to use silence to stand with the supporters on the other side.\nWhy it matters: A fresh way to read a quiet football crowd: silence can be a deliberate show of solidarity, not a lack of passion.\nRecent coverage:\n- Liveticker | VfB Stuttgart - SG Dynamo Dresden | DFB Cup - Bundesliga | official website (Bundesliga | official website)\n- Stuttgart fans to be silent during Cup game in solidarity with Dresden - Yahoo Sports (Yahoo Sports)\n- Stuttgart vs Dynamo Dresden: German DFB Pokal stats & head-to-head - BBC (BBC)\n- DFB-Pokal last 16 opens with Stuttgart at Dresden and K\u00f6ln at Holstein Kiel - \u61c2\u7403\u5e1d (\u61c2\u7403\u5e1d)\nThe finished video must answer these viewer questions; find sourced answers to the ones your desk covers:\n- what: What happened - the result or the moment?\n- who: Who did it, and who were they up against?\n- stakes: What was at stake - standings, a record, a career?\n- why: How did it happen - the key turning point?\n- scale: Which number shows how big this is? - with every number that shows its size\n- next: What happens next for them?\n- where: Where and when did it happen? (if the facts allow)\n",
+    "answer": "### Story desk\nThe official source establishes a scheduled DFB Cup Round-of-16 tie between Stuttgart and Dynamo Dresden on December 1, 2026, with a place in the quarterfinals as Stuttgart\u2019s stated sporting aim. It does not establish the central solidarity detail: who planned the silence, why, how long it was intended to last, or whether it occurred. The available official coverage was pre-match, so the result, venue, and next step remain unverified here.\n- The official Bundesliga fixture page lists VfB Stuttgart against SG Dynamo Dresden in the DFB Cup\u2019s 2026\u201327 Round of 16. [Round of 16] (2026\u201327 season) Source: Liveticker | VfB Stuttgart - SG Dynamo Dresden | DFB Cup <https://www.bundesliga.com/en/dfb-cup/matchday/2026-2027/round-of-16/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker>\n- The official fixture page scheduled the match for Tuesday, December 1, 2026, at 17:00. [17:00] (Tue, 01.12.2026) Source: Liveticker | VfB Stuttgart - SG Dynamo Dresden | DFB Cup <https://www.bundesliga.com/en/dfb-cup/matchday/2026-2027/round-of-16/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker>\n- In its pre-match coverage, the Bundesliga site quoted Stuttgart coach Sebastian Hoene\u00df saying the team wanted to use the match as an opportunity to reach the quarterfinals. (2026) Source: Liveticker | VfB Stuttgart - SG Dynamo Dresden | DFB Pokal <https://www.bundesliga.com/de/dfb-pokal/spieltag/2026-2027/achtelfinale/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker>\nNot found: I could not verify the planned silence, its organizers, intended duration, or stated reason from the official Bundesliga pages I opened. The Yahoo headline named in the brief was not available to open in this search run.; The pages I opened showed pre-match coverage, not a final score or confirmation that the silence took place; I could not establish the result or what happens next.; The opened fixture page did not identify the stadium by name, so I could not verify the venue.\n\n### Context desk\nThe planned quiet was a deliberate statement by Stuttgart\u2019s Ultras Schwabensturm, not evidence that the crowd lacked passion: the group said it would stop organized support and banner display to stand with Dynamo\u2019s ultras after a large police operation. The immediate cause was the operation after Dresden\u2019s 2\u20131 win over St. Pauli; its scale and the seizure of a prominent ultras banner threatened the Dresden supporters\u2019 planned away presence. Dynamo\u2019s history of large-scale fan displays and an earlier police investigation following a fan protest help explain why the dispute could resonate beyond this one cup tie. The available reporting is pre-match, so the actual result and whether the planned actions occurred remain unverified here.\n- Stuttgart\u2019s Ultras Schwabensturm said it would withhold organized support and pitch-side banners during the Dynamo Dresden cup match as a protest against police measures targeting Ultras Dynamo. (Tuesday, December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php>\n- The Stuttgart group called the police action a \u201cmassive blow to German fan culture,\u201d framing its protest as solidarity with Dresden\u2019s supporters. (Tuesday, December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php>\n- The police operation followed Dynamo Dresden\u2019s home game against FC St. Pauli, which Dresden won 2\u20131, on the preceding Saturday. [2\u20131] (Saturday before December 1, 2026) Source: VfB Stuttgart im DFB-Pokal: Aufregung bei Dynamo Dresden \u2013 Fanboykott am Dienstag? | stuttgarter-nachrichten.de <https://www.stuttgarter-nachrichten.de/sport/vfb-stuttgart/vfb-stuttgart-im-dfb-pokal-aufregung-bei-dynamo-dresden-fanboykott-am-dienstag-79798348.html>\n- A report said about 1,000 police officers held around 450 Dresden fans at the stadium to identify members of Ultras Dynamo. [About 1,000 police officers; around 450 fans] (Saturday, November 28, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php>\n- Police searched five commercial properties, 63 private residences and one vehicle for evidence connected to what police described as a criminal organization. [5 commercial properties; 63 private residences; 1 vehicle] (Over the weekend of November 28\u201329, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php>\n- The report said police made four arrests on Saturday and one more on Sunday; the allegations reported against Ultras Dynamo are not findings of guilt. [4 arrests on Saturday; 1 on Sunday] (November 28\u201329, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php>\n- Dresden supporters had sold out their 6,000 allocated away tickets and had planned a march to Stuttgart\u2019s MHP Arena in Bad Cannstatt, but a local report said the march and organized away support were then expected not to happen after the raid and seizure of the ultras\u2019 large banner. [6,000 away tickets] (Tuesday, December 1, 2026) Source: Dresden k\u00e4mpft um Stimmung: Fanmarsch und Support beim VfB Stuttgart drohen auszufallen <https://www.tag24.de/sport/fussball/verein/sg-dynamo-dresden/ultras-dynamo-auswaertiger-support-beim-dfb-pokal-gefaehrdet-nach-razzia-und-fahnen-einkassierung-3553409>\n- The same report floated about 500 Dresden fans as a possible low turnout, not as a confirmed attendance figure. [About 500 fans (speculative estimate)] (Tuesday, December 1, 2026) Source: Dresden k\u00e4mpft um Stimmung: Fanmarsch und Support beim VfB Stuttgart drohen auszufallen <https://www.tag24.de/sport/fussball/verein/sg-dynamo-dresden/ultras-dynamo-auswaertiger-support-beim-dfb-pokal-gefaehrdet-nach-razzia-und-fahnen-einkassierung-3553409>\n- The match was a German Cup knockout tie at Stuttgart\u2019s MHP Arena in Bad Cannstatt, and was scheduled for Tuesday evening. (Tuesday, December 1, 2026) Source: Dresden k\u00e4mpft um Stimmung: Fanmarsch und Support beim VfB Stuttgart drohen auszufallen <https://www.tag24.de/sport/fussball/verein/sg-dynamo-dresden/ultras-dynamo-auswaertiger-support-beim-dfb-pokal-gefaehrdet-nach-razzia-und-fahnen-einkassierung-3553409>\n- Dynamo Dresden is described by Bundesliga.com as East Germany\u2019s most successful club, with eight league titles, seven cup titles and 98 matches in UEFA competitions. [8 league titles; 7 cup titles; 98 UEFA competition matches] Source: Bundesliga club-by-club historical guide: Dynamo Dresden | Bundesliga <https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217>\n- Bundesliga.com reported Dynamo Dresden had 26,076 members, illustrating the scale of the club\u2019s base beyond the matchgoing ultras. [26,076 members] (June 2023) Source: Bundesliga club-by-club historical guide: Dynamo Dresden | Bundesliga <https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217>\n- Dresden\u2019s large-scale supporter displays are part of its fan-culture context: Bundesliga.com says a Dynamo tifo at a third-division match against Magdeburg covered about 13,000 square metres and was then the largest recorded at a European game. [About 13,000 square metres] (October 2015) Source: Bundesliga club-by-club historical guide: Dynamo Dresden | Bundesliga <https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217>\n- There is a precedent for conflict over Dynamo fan protests: Deutsche Welle reported that after a 2018 march protesting football\u2019s over-commercialization, police raided 28 supporters\u2019 homes and the investigation later expanded to 58 fans. [28 homes raided; investigation expanded to 58 fans] (2018) Source: Dynamo Dresden: '58 affected \u2013 but they mean all of us' <https://www.dw.com/en/dynamo-dresden-and-the-soko-dynamo-58-affected-but-they-mean-all-of-us/a-51033143>\n- In that earlier case, Dynamo supporters\u2019 solidarity committee said the affected fans were suspected of organizing the march; the committee argued that the case threatened the wider active fan scene, a view that helps explain the resonance of solidarity protests but is the committee\u2019s position, not an established finding. [58 fans in the investigation, according to the report] Source: Dynamo Dresden: '58 affected \u2013 but they mean all of us' <https://www.dw.com/en/dynamo-dresden-and-the-soko-dynamo-58-affected-but-they-mean-all-of-us/a-51033143>\nNot found: The pages consulted are pre-match reports: they do not establish the final score, the match\u2019s turning point, the eventual attendance, or whether the planned silence and banner boycott took place as announced.; I did not find, in the opened sources, an official police statement setting out the detailed basis for the 2026 investigation, or an adjudicated finding about the allegations.; I did not find a sourced founding date or stadium capacity/age in the opened pages; the sources identify the match venue as MHP Arena in Bad Cannstatt but do not give those venue figures.\n\n### Numbers desk\nThe available figures establish the setting and tournament stakes: Stuttgart were due to host Dresden in a knockout round, with the teams\u2019 prior listed cup meeting a narrow Stuttgart win. BBC\u2019s pre-match season tally showed Dresden ahead of Stuttgart by 3 cup goals, but these sources do not verify the planned silence\u2019s size or duration. Because the match listing was still prospective in the pages opened, its outcome and any next-round implications remain unconfirmed here.\n- VfB Stuttgart were scheduled to host Dynamo Dresden at MHPArena on December 1, 2026, in the DFB-Pokal round of 16. [December 1, 2026; 17:00 UTC (18:00 in Stuttgart); round of 16] (December 1, 2026) Source: VfB Stuttgart vs Dynamo Dresden - live score, predicted lineups and H2H stats <https://www.fotmob.com/matches/dynamo-dresden-vs-vfb-stuttgart/2wnkzn>\n- Before the scheduled match, BBC listed Stuttgart with 5 goals and Dresden with 8 in the DFB-Pokal season so far; Dresden had 3 more, or 60% more, than Stuttgart. [Stuttgart: 5 goals; Dynamo Dresden: 8 goals] (Season so far, as shown on the page on December 1, 2026) Source: Stuttgart vs Dynamo Dresden: German DFB Pokal stats & head-to-head - BBC Sport <https://www.bbc.com/sport/football/live/cw62pnqzne54t>\n- The teams\u2019 previous listed DFB-Pokal meeting ended with Stuttgart beating Dynamo Dresden 1\u20130 on July 29, 2022. [1\u20130] (July 29, 2022) Source: Stuttgart vs Dynamo Dresden: German DFB Pokal stats & head-to-head - BBC Sport <https://www.bbc.com/sport/football/live/cw62pnqzne54t>\n- BBC also lists two previous league meetings: Stuttgart won 2\u20130 on May 31, 2020, and Dresden won 5\u20130 on October 15, 2016. [2\u20130; 5\u20130] (May 31, 2020; October 15, 2016) Source: Stuttgart vs Dynamo Dresden: German DFB Pokal stats & head-to-head - BBC Sport <https://www.bbc.com/sport/football/live/cw62pnqzne54t>\nNot found: I could not verify the reported silence plan, how many Stuttgart supporters would take part, or how long the silence was intended to last from the pages opened; the match listing and BBC stats page did not provide those details.; I could not find an attendance figure, ticket count, or stadium-capacity figure in the pages opened, so the scale of the crowd cannot be quantified here.; The match was listed as scheduled for later on December 1, 2026, and the pages opened did not establish a final score, a match turning point, whether the planned silence took place, or what happens next in the cup.\n\n### People desk\nThe solidarity gesture was a planned withdrawal of organised chanting and banners by Stuttgart\u2019s Ultras Schwabensturm, in response to a police operation affecting Dresden supporters. AP\u2019s report gives the scale\u2014about 1,000 officers, around 450 fans held for identification, searches at homes and businesses, and five arrests\u2014but does not document an individual\u2019s experience or quantify personal costs. That leaves the wider impact on ordinary fans\u2019 time, money or safety unclear from the sources reviewed.\n- Stuttgart\u2019s Ultras Schwabensturm said it would withhold organised support and pitch-side banners for the Dynamo Dresden match as a protest against police measures directed at Ultras Dynamo. (December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\n- The Stuttgart group called the Dresden operation \u201ca massive blow to German fan culture.\u201d (December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\n- About 1,000 police officers held around 450 Dresden fans at the club\u2019s stadium while seeking to identify members of Ultras Dynamo. [About 1,000 police officers; around 450 fans] (Saturday, November 28, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\n- Police searched 63 private residences, five commercial properties and one vehicle over the weekend for evidence related to what they described as a criminal organization. [63 private residences; 5 commercial properties; 1 vehicle] (Weekend of November 28\u201329, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\n- Police made four arrests on Saturday and one more on Sunday. [4 arrests on Saturday; 1 on Sunday] (November 28\u201329, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\n- The report says police confiscated items, drugs and money, and attributes to police the claim that Ultras Dynamo members had been involved in violent altercations with rival fan groups. (Reported December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\n- Media reports said Dresden supporters had also called off a planned fan march to the stadium in protest against the police measures. (Reported December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\n- VfB Stuttgart and Dynamo Dresden were paired in the DFB-Pokal round of 16, with matches scheduled for December 1 and 2. [Round of 16; match dates: December 1 and 2] (November 1, 2026) Source: DFB-Pokal round of 16 draw produces several big clashes - Yahoo Sports <https://sports.yahoo.com/articles/dfb-pokal-round-16-draw-185500342.html>\nNot found: I could not find a documented individual fan\u2019s account of being held, searched or otherwise affected; the available AP-syndicated coverage gives group totals rather than a named case.; I could not find a named police official or independent expert quoted on the operation or its effects. The Stuttgart group\u2019s statement is quoted, and the report attributes the claims about alleged violence to police.; I could not establish a specific change to an ordinary viewer\u2019s money, time, health or safety beyond the reported detentions, searches and cancelled march; the coverage does not quantify those personal effects.; The cited coverage describes the Stuttgart fans\u2019 action as planned for the match later on December 1. I could not verify from these sources whether the silence occurred as planned or what the match result was.\n\n### Counter desk\nThe strongest counterpoint to a simple \u201cstadium went silent\u201d narrative is that the reported plan was narrower: one named ultras group said it would suspend organised support and banners, which does not establish that all fans were quiet. The stated solidarity concerns police action against Dresden\u2019s fan scene, but the coverage available here does not independently verify the operation\u2019s scale or settle the allegations behind it; the large police and location counts come from a social-media post. Match execution, outcome, and even the round label remain unresolved in the sources opened.\n- The action reported was a plan by Stuttgart ultras group Ultras Schwabensturm to withhold organised support and pitch-side banners for the cup match, rather than a confirmed pledge that every Stuttgart supporter would be silent. (December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://kdhnews.com/sports/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids/article_df485280-7b0e-5fb0-8631-6b35eca0ba52.html>\n- The group said it was acting in solidarity with Ultras Dynamo after police measures in Dresden, which it described as a blow to German fan culture; that is the supporters\u2019 characterization, not an independently established finding about the police operation. (December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://kdhnews.com/sports/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids/article_df485280-7b0e-5fb0-8631-6b35eca0ba52.html>\n- A separate social-media post said the Dresden operation involved about 1,000 officers and targeted nearly 70 locations, including a local fan project, but the material available here did not independently verify those counts. [Around 1,000 officers; nearly 70 locations] (December 1, 2026) Source: Casual Ultra on Facebook: \"\ud83d\udea8\ud83c\udde9\ud83c\uddea Stuttgart\u2019s Cannstatter Kurve to suspend organised support against Dynamo Dresden tonight! The V\u2026\" <https://www.facebook.com/TheCasualUltra/posts/-stuttgarts-cannstatter-kurve-to-suspend-organised-support-against-dynamo-dresde/1617932010368214>\n- The AP report refers to Dresden supporters as alleged hooligans, while the available coverage does not establish that the people targeted by the raids were convicted of wrongdoing. (December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://kdhnews.com/sports/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids/article_df485280-7b0e-5fb0-8631-6b35eca0ba52.html>\n- The accounts differ on the cup-round description: ESPN identifies the fixture as the Round of 16, while the AP report calls it a third-round tie. (December 1, 2026) Source: Stuttgart vs. D Dresden (Dec 1, 2026) Live Score - ESPN <https://www.espn.com/soccer/match/_/gameId/401932937/dynamo-dresden-vfb-stuttgart>\n- Before kickoff, ESPN listed Stuttgart versus Dynamo Dresden for December 1 at 5:00 p.m.; its page did not provide a result, so the match outcome and whether the planned protest was carried out are not confirmed by that source. [5:00 p.m.] (December 1, 2026) Source: Stuttgart vs. D Dresden (Dec 1, 2026) Live Score - ESPN <https://www.espn.com/soccer/match/_/gameId/401932937/dynamo-dresden-vfb-stuttgart>\n- The AP report says media reports indicated Dresden supporters had also called off a planned fan march in protest, but it presents that as reported rather than independently confirmed. (December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://kdhnews.com/sports/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids/article_df485280-7b0e-5fb0-8631-6b35eca0ba52.html>\nNot found: I could not confirm from the pages opened whether the planned withdrawal of organised support actually happened, how quiet the stadium was, or what the match result and attendance were; ESPN\u2019s page showed a scheduled fixture and no result.; I could not find a police statement explaining the grounds, scope, or legal status of the Dresden raids, or a response from Dynamo Dresden, in the pages available for this desk.; I could not independently verify the social-media post\u2019s figures of around 1,000 officers and nearly 70 locations.; I found no expert disagreement or independent expert assessment in the pages opened; the available account chiefly reports the ultras\u2019 stated view and the existence of police measures.; The sources opened do not resolve why the AP account calls this a third-round tie while ESPN labels it the Round of 16.\n\n### Follow_up_1_source_check desk\nThe Yahoo Sports solidarity report has been located and checked; it is distinct from Yahoo\u2019s draw article and reports a planned protest by Ultras Schwabensturm 2002, rather than confirming that the crowd actually fell silent. Yahoo and an AP report carried by FOX Sports both connect the plan to police action against Dresden\u2019s Ultras Dynamo, while the AP account supplies the scale of the operation. The sources checked do not establish the protest\u2019s eventual execution, duration, or match result.\n- The Yahoo Sports solidarity report named in the brief is available at a separate Yahoo URL from the draw story: its headline is \u201cStuttgart fans to be silent during Cup game in solidarity with Dresden,\u201d and it describes a plan, not a confirmed post-match event. (Tue, 01 Dec 2026 13:00:00 GMT) Source: Stuttgart fans to be silent during Cup game in solidarity with Dresden <https://sports.yahoo.com/soccer/articles/stuttgart-fans-silent-during-cup-130338991.html>\n- Yahoo reported that VfB Stuttgart\u2019s Ultras Schwabensturm 2002 planned \u201cno organized support\u201d for Stuttgart\u2019s German Cup last-16 match against Dynamo Dresden, in protest at the treatment of some Dresden supporters. (1 December 2026) Source: Stuttgart fans to be silent during Cup game in solidarity with Dresden <https://sports.yahoo.com/soccer/articles/stuttgart-fans-silent-during-cup-130338991.html>\n- Yahoo reported that Stuttgart had sold away tickets to Dynamo Dresden fans. [6,000 away tickets] (1 December 2026) Source: Stuttgart fans to be silent during Cup game in solidarity with Dresden <https://sports.yahoo.com/soccer/articles/stuttgart-fans-silent-during-cup-130338991.html>\n- An Associated Press report carried by FOX Sports independently described Ultras Schwabensturm\u2019s plan to refrain from organized support and display no pitch-side banners, in solidarity with Ultras Dynamo after police measures against its members. (Tuesday, 1 December 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\n- The AP report said police held Dresden fans at the club\u2019s stadium during the operation and searched properties and a vehicle over the weekend. [About 1,000 police officers; around 450 fans held; 5 commercial properties, 63 private residences, and 1 vehicle searched] (Saturday and the weekend before 1 December 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\nNot found: Whether Stuttgart supporters actually carried out the planned silence, and how it sounded in the stadium: the Yahoo report is pre-match and says the fans were \u201cset to\u201d keep quiet; the Yahoo and AP pages opened did not confirm the outcome.; How long the planned silence was meant to last: no duration was given in the Yahoo or AP pages opened.; The match result: it was not reported in the Yahoo solidarity story or the AP pages opened.\n\n### Follow_up_1_police_figures desk\nReports describe a large police operation at Dynamo Dresden\u2019s November 28 match, with about 1,000 officers and around 450 fans held for identification. The reported arrest count grows from four at the stadium on Saturday to five including a Sunday arrest; a later report gives 68 premises searched, while AP\u2019s earlier account says more than 30 locations. Because I could not verify these counts against the requested Dresden police or Saxon prosecutor release, treat them as reported figures\u2014not officially cross-checked graphics figures.\n- An Associated Press report said about 1,000 police officers took part in the operation at Dynamo Dresden\u2019s match against St. Pauli. [About 1,000 police officers] (November 28, 2026) Source: Police conduct huge raid on Dynamo Dresden fans to find alleged members of criminal group - Newsday <https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712>\n- The AP report said police held fans at Rudolf Harbig Stadium to establish their identities. [Around 450 fans] (November 28, 2026) Source: Police conduct huge raid on Dynamo Dresden fans to find alleged members of criminal group - Newsday <https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712>\n- The AP report said four people were arrested at the stadium, and three were placed in pre-trial detention. [4 arrested; 3 placed in pre-trial detention] (November 28, 2026) Source: Police conduct huge raid on Dynamo Dresden fans to find alleged members of criminal group - Newsday <https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712>\n- A follow-up report said a fifth person was arrested on Sunday, November 29. [1 additional arrest; 5 arrests reported across Saturday and Sunday] (November 29, 2026) Source: Dresden Police Raid Dynamo Stadium, Arrest Five in Ultras Dynamo Probe | All Football <https://m.dongqiudi.com/en/news/298040>\n- The follow-up report attributed to a Monday police statement said searches covered 68 premises: five commercial properties and 63 private residences, as well as one vehicle. [68 premises (5 commercial properties and 63 private residences); 1 vehicle] (November 30, 2026) Source: Dresden Police Raid Dynamo Stadium, Arrest Five in Ultras Dynamo Probe | All Football <https://m.dongqiudi.com/en/news/298040>\n- The AP report described the searches as covering more than 30 private residences and other locations, an earlier and less specific count than the later reported total of 68 premises. [More than 30 locations] (November 29, 2026) Source: Police conduct huge raid on Dynamo Dresden fans to find alleged members of criminal group - Newsday <https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712>\n- The follow-up report said police were investigating 87 suspected members of the Ultras Dynamo supporters\u2019 group. [87 suspected members] (November 30, 2026) Source: Dresden Police Raid Dynamo Stadium, Arrest Five in Ultras Dynamo Probe | All Football <https://m.dongqiudi.com/en/news/298040>\nNot found: I could not find or open a Dresden police or Saxon prosecutor press release for November 28\u201329 in the search results. The figures above are reported by AP or a secondary report summarizing a later police statement; I could not independently check the counts against the requested official release. The initial AP account gives a less specific search count than the follow-up report, and the reports differ on whether the arrest total is four or five across the weekend.",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "The official source establishes a scheduled DFB Cup Round-of-16 tie between Stuttgart and Dynamo Dresden on December 1, 2026, with a place in the quarterfinals as Stuttgart\u2019s stated sporting aim. It does not establish the central solidarity detail: who planned the silence, why, how long it was intended to last, or whether it occurred. The available official coverage was pre-match, so the result, venue, and next step remain unverified here.\n- The official Bundesliga fixture page lists VfB Stuttgart against SG Dynamo Dresden in the DFB Cup\u2019s 2026\u201327 Round of 16. [Round of 16] (2026\u201327 season) Source: Liveticker | VfB Stuttgart - SG Dynamo Dresden | DFB Cup <https://www.bundesliga.com/en/dfb-cup/matchday/2026-2027/round-of-16/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker>\n- The official fixture page scheduled the match for Tuesday, December 1, 2026, at 17:00. [17:00] (Tue, 01.12.2026) Source: Liveticker | VfB Stuttgart - SG Dynamo Dresden | DFB Cup <https://www.bundesliga.com/en/dfb-cup/matchday/2026-2027/round-of-16/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker>\n- In its pre-match coverage, the Bundesliga site quoted Stuttgart coach Sebastian Hoene\u00df saying the team wanted to use the match as an opportunity to reach the quarterfinals. (2026) Source: Liveticker | VfB Stuttgart - SG Dynamo Dresden | DFB Pokal <https://www.bundesliga.com/de/dfb-pokal/spieltag/2026-2027/achtelfinale/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker>\nNot found: I could not verify the planned silence, its organizers, intended duration, or stated reason from the official Bundesliga pages I opened. The Yahoo headline named in the brief was not available to open in this search run.; The pages I opened showed pre-match coverage, not a final score or confirmation that the silence took place; I could not establish the result or what happens next.; The opened fixture page did not identify the stadium by name, so I could not verify the venue.",
+        "findings": [
+          {
+            "claim": "The official Bundesliga fixture page lists VfB Stuttgart against SG Dynamo Dresden in the DFB Cup\u2019s 2026\u201327 Round of 16.",
+            "figure": "Round of 16",
+            "source_url": "https://www.bundesliga.com/en/dfb-cup/matchday/2026-2027/round-of-16/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker",
+            "date": "2026\u201327 season"
+          },
+          {
+            "claim": "The official fixture page scheduled the match for Tuesday, December 1, 2026, at 17:00.",
+            "figure": "17:00",
+            "source_url": "https://www.bundesliga.com/en/dfb-cup/matchday/2026-2027/round-of-16/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker",
+            "date": "Tue, 01.12.2026"
+          },
+          {
+            "claim": "In its pre-match coverage, the Bundesliga site quoted Stuttgart coach Sebastian Hoene\u00df saying the team wanted to use the match as an opportunity to reach the quarterfinals.",
+            "figure": "",
+            "source_url": "https://www.bundesliga.com/de/dfb-pokal/spieltag/2026-2027/achtelfinale/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker",
+            "date": "2026"
+          }
+        ],
+        "unknown": [
+          "I could not verify the planned silence, its organizers, intended duration, or stated reason from the official Bundesliga pages I opened. The Yahoo headline named in the brief was not available to open in this search run.",
+          "The pages I opened showed pre-match coverage, not a final score or confirmation that the silence took place; I could not establish the result or what happens next.",
+          "The opened fixture page did not identify the stadium by name, so I could not verify the venue."
+        ],
+        "sources": [
+          {
+            "title": "Liveticker | VfB Stuttgart - SG Dynamo Dresden | DFB Cup",
+            "url": "https://www.bundesliga.com/en/dfb-cup/matchday/2026-2027/round-of-16/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker"
+          },
+          {
+            "title": "Liveticker | VfB Stuttgart - SG Dynamo Dresden | DFB Pokal",
+            "url": "https://www.bundesliga.com/de/dfb-pokal/spieltag/2026-2027/achtelfinale/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "context",
+        "answer": "The planned quiet was a deliberate statement by Stuttgart\u2019s Ultras Schwabensturm, not evidence that the crowd lacked passion: the group said it would stop organized support and banner display to stand with Dynamo\u2019s ultras after a large police operation. The immediate cause was the operation after Dresden\u2019s 2\u20131 win over St. Pauli; its scale and the seizure of a prominent ultras banner threatened the Dresden supporters\u2019 planned away presence. Dynamo\u2019s history of large-scale fan displays and an earlier police investigation following a fan protest help explain why the dispute could resonate beyond this one cup tie. The available reporting is pre-match, so the actual result and whether the planned actions occurred remain unverified here.\n- Stuttgart\u2019s Ultras Schwabensturm said it would withhold organized support and pitch-side banners during the Dynamo Dresden cup match as a protest against police measures targeting Ultras Dynamo. (Tuesday, December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php>\n- The Stuttgart group called the police action a \u201cmassive blow to German fan culture,\u201d framing its protest as solidarity with Dresden\u2019s supporters. (Tuesday, December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php>\n- The police operation followed Dynamo Dresden\u2019s home game against FC St. Pauli, which Dresden won 2\u20131, on the preceding Saturday. [2\u20131] (Saturday before December 1, 2026) Source: VfB Stuttgart im DFB-Pokal: Aufregung bei Dynamo Dresden \u2013 Fanboykott am Dienstag? | stuttgarter-nachrichten.de <https://www.stuttgarter-nachrichten.de/sport/vfb-stuttgart/vfb-stuttgart-im-dfb-pokal-aufregung-bei-dynamo-dresden-fanboykott-am-dienstag-79798348.html>\n- A report said about 1,000 police officers held around 450 Dresden fans at the stadium to identify members of Ultras Dynamo. [About 1,000 police officers; around 450 fans] (Saturday, November 28, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php>\n- Police searched five commercial properties, 63 private residences and one vehicle for evidence connected to what police described as a criminal organization. [5 commercial properties; 63 private residences; 1 vehicle] (Over the weekend of November 28\u201329, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php>\n- The report said police made four arrests on Saturday and one more on Sunday; the allegations reported against Ultras Dynamo are not findings of guilt. [4 arrests on Saturday; 1 on Sunday] (November 28\u201329, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php>\n- Dresden supporters had sold out their 6,000 allocated away tickets and had planned a march to Stuttgart\u2019s MHP Arena in Bad Cannstatt, but a local report said the march and organized away support were then expected not to happen after the raid and seizure of the ultras\u2019 large banner. [6,000 away tickets] (Tuesday, December 1, 2026) Source: Dresden k\u00e4mpft um Stimmung: Fanmarsch und Support beim VfB Stuttgart drohen auszufallen <https://www.tag24.de/sport/fussball/verein/sg-dynamo-dresden/ultras-dynamo-auswaertiger-support-beim-dfb-pokal-gefaehrdet-nach-razzia-und-fahnen-einkassierung-3553409>\n- The same report floated about 500 Dresden fans as a possible low turnout, not as a confirmed attendance figure. [About 500 fans (speculative estimate)] (Tuesday, December 1, 2026) Source: Dresden k\u00e4mpft um Stimmung: Fanmarsch und Support beim VfB Stuttgart drohen auszufallen <https://www.tag24.de/sport/fussball/verein/sg-dynamo-dresden/ultras-dynamo-auswaertiger-support-beim-dfb-pokal-gefaehrdet-nach-razzia-und-fahnen-einkassierung-3553409>\n- The match was a German Cup knockout tie at Stuttgart\u2019s MHP Arena in Bad Cannstatt, and was scheduled for Tuesday evening. (Tuesday, December 1, 2026) Source: Dresden k\u00e4mpft um Stimmung: Fanmarsch und Support beim VfB Stuttgart drohen auszufallen <https://www.tag24.de/sport/fussball/verein/sg-dynamo-dresden/ultras-dynamo-auswaertiger-support-beim-dfb-pokal-gefaehrdet-nach-razzia-und-fahnen-einkassierung-3553409>\n- Dynamo Dresden is described by Bundesliga.com as East Germany\u2019s most successful club, with eight league titles, seven cup titles and 98 matches in UEFA competitions. [8 league titles; 7 cup titles; 98 UEFA competition matches] Source: Bundesliga club-by-club historical guide: Dynamo Dresden | Bundesliga <https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217>\n- Bundesliga.com reported Dynamo Dresden had 26,076 members, illustrating the scale of the club\u2019s base beyond the matchgoing ultras. [26,076 members] (June 2023) Source: Bundesliga club-by-club historical guide: Dynamo Dresden | Bundesliga <https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217>\n- Dresden\u2019s large-scale supporter displays are part of its fan-culture context: Bundesliga.com says a Dynamo tifo at a third-division match against Magdeburg covered about 13,000 square metres and was then the largest recorded at a European game. [About 13,000 square metres] (October 2015) Source: Bundesliga club-by-club historical guide: Dynamo Dresden | Bundesliga <https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217>\n- There is a precedent for conflict over Dynamo fan protests: Deutsche Welle reported that after a 2018 march protesting football\u2019s over-commercialization, police raided 28 supporters\u2019 homes and the investigation later expanded to 58 fans. [28 homes raided; investigation expanded to 58 fans] (2018) Source: Dynamo Dresden: '58 affected \u2013 but they mean all of us' <https://www.dw.com/en/dynamo-dresden-and-the-soko-dynamo-58-affected-but-they-mean-all-of-us/a-51033143>\n- In that earlier case, Dynamo supporters\u2019 solidarity committee said the affected fans were suspected of organizing the march; the committee argued that the case threatened the wider active fan scene, a view that helps explain the resonance of solidarity protests but is the committee\u2019s position, not an established finding. [58 fans in the investigation, according to the report] Source: Dynamo Dresden: '58 affected \u2013 but they mean all of us' <https://www.dw.com/en/dynamo-dresden-and-the-soko-dynamo-58-affected-but-they-mean-all-of-us/a-51033143>\nNot found: The pages consulted are pre-match reports: they do not establish the final score, the match\u2019s turning point, the eventual attendance, or whether the planned silence and banner boycott took place as announced.; I did not find, in the opened sources, an official police statement setting out the detailed basis for the 2026 investigation, or an adjudicated finding about the allegations.; I did not find a sourced founding date or stadium capacity/age in the opened pages; the sources identify the match venue as MHP Arena in Bad Cannstatt but do not give those venue figures.",
+        "findings": [
+          {
+            "claim": "Stuttgart\u2019s Ultras Schwabensturm said it would withhold organized support and pitch-side banners during the Dynamo Dresden cup match as a protest against police measures targeting Ultras Dynamo.",
+            "figure": "",
+            "source_url": "https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php",
+            "date": "Tuesday, December 1, 2026"
+          },
+          {
+            "claim": "The Stuttgart group called the police action a \u201cmassive blow to German fan culture,\u201d framing its protest as solidarity with Dresden\u2019s supporters.",
+            "figure": "",
+            "source_url": "https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php",
+            "date": "Tuesday, December 1, 2026"
+          },
+          {
+            "claim": "The police operation followed Dynamo Dresden\u2019s home game against FC St. Pauli, which Dresden won 2\u20131, on the preceding Saturday.",
+            "figure": "2\u20131",
+            "source_url": "https://www.stuttgarter-nachrichten.de/sport/vfb-stuttgart/vfb-stuttgart-im-dfb-pokal-aufregung-bei-dynamo-dresden-fanboykott-am-dienstag-79798348.html",
+            "date": "Saturday before December 1, 2026"
+          },
+          {
+            "claim": "A report said about 1,000 police officers held around 450 Dresden fans at the stadium to identify members of Ultras Dynamo.",
+            "figure": "About 1,000 police officers; around 450 fans",
+            "source_url": "https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php",
+            "date": "Saturday, November 28, 2026"
+          },
+          {
+            "claim": "Police searched five commercial properties, 63 private residences and one vehicle for evidence connected to what police described as a criminal organization.",
+            "figure": "5 commercial properties; 63 private residences; 1 vehicle",
+            "source_url": "https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php",
+            "date": "Over the weekend of November 28\u201329, 2026"
+          },
+          {
+            "claim": "The report said police made four arrests on Saturday and one more on Sunday; the allegations reported against Ultras Dynamo are not findings of guilt.",
+            "figure": "4 arrests on Saturday; 1 on Sunday",
+            "source_url": "https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php",
+            "date": "November 28\u201329, 2026"
+          },
+          {
+            "claim": "Dresden supporters had sold out their 6,000 allocated away tickets and had planned a march to Stuttgart\u2019s MHP Arena in Bad Cannstatt, but a local report said the march and organized away support were then expected not to happen after the raid and seizure of the ultras\u2019 large banner.",
+            "figure": "6,000 away tickets",
+            "source_url": "https://www.tag24.de/sport/fussball/verein/sg-dynamo-dresden/ultras-dynamo-auswaertiger-support-beim-dfb-pokal-gefaehrdet-nach-razzia-und-fahnen-einkassierung-3553409",
+            "date": "Tuesday, December 1, 2026"
+          },
+          {
+            "claim": "The same report floated about 500 Dresden fans as a possible low turnout, not as a confirmed attendance figure.",
+            "figure": "About 500 fans (speculative estimate)",
+            "source_url": "https://www.tag24.de/sport/fussball/verein/sg-dynamo-dresden/ultras-dynamo-auswaertiger-support-beim-dfb-pokal-gefaehrdet-nach-razzia-und-fahnen-einkassierung-3553409",
+            "date": "Tuesday, December 1, 2026"
+          },
+          {
+            "claim": "The match was a German Cup knockout tie at Stuttgart\u2019s MHP Arena in Bad Cannstatt, and was scheduled for Tuesday evening.",
+            "figure": "",
+            "source_url": "https://www.tag24.de/sport/fussball/verein/sg-dynamo-dresden/ultras-dynamo-auswaertiger-support-beim-dfb-pokal-gefaehrdet-nach-razzia-und-fahnen-einkassierung-3553409",
+            "date": "Tuesday, December 1, 2026"
+          },
+          {
+            "claim": "Dynamo Dresden is described by Bundesliga.com as East Germany\u2019s most successful club, with eight league titles, seven cup titles and 98 matches in UEFA competitions.",
+            "figure": "8 league titles; 7 cup titles; 98 UEFA competition matches",
+            "source_url": "https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217",
+            "date": ""
+          },
+          {
+            "claim": "Bundesliga.com reported Dynamo Dresden had 26,076 members, illustrating the scale of the club\u2019s base beyond the matchgoing ultras.",
+            "figure": "26,076 members",
+            "source_url": "https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217",
+            "date": "June 2023"
+          },
+          {
+            "claim": "Dresden\u2019s large-scale supporter displays are part of its fan-culture context: Bundesliga.com says a Dynamo tifo at a third-division match against Magdeburg covered about 13,000 square metres and was then the largest recorded at a European game.",
+            "figure": "About 13,000 square metres",
+            "source_url": "https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217",
+            "date": "October 2015"
+          },
+          {
+            "claim": "There is a precedent for conflict over Dynamo fan protests: Deutsche Welle reported that after a 2018 march protesting football\u2019s over-commercialization, police raided 28 supporters\u2019 homes and the investigation later expanded to 58 fans.",
+            "figure": "28 homes raided; investigation expanded to 58 fans",
+            "source_url": "https://www.dw.com/en/dynamo-dresden-and-the-soko-dynamo-58-affected-but-they-mean-all-of-us/a-51033143",
+            "date": "2018"
+          },
+          {
+            "claim": "In that earlier case, Dynamo supporters\u2019 solidarity committee said the affected fans were suspected of organizing the march; the committee argued that the case threatened the wider active fan scene, a view that helps explain the resonance of solidarity protests but is the committee\u2019s position, not an established finding.",
+            "figure": "58 fans in the investigation, according to the report",
+            "source_url": "https://www.dw.com/en/dynamo-dresden-and-the-soko-dynamo-58-affected-but-they-mean-all-of-us/a-51033143",
+            "date": ""
+          }
+        ],
+        "unknown": [
+          "The pages consulted are pre-match reports: they do not establish the final score, the match\u2019s turning point, the eventual attendance, or whether the planned silence and banner boycott took place as announced.",
+          "I did not find, in the opened sources, an official police statement setting out the detailed basis for the 2026 investigation, or an adjudicated finding about the allegations.",
+          "I did not find a sourced founding date or stadium capacity/age in the opened pages; the sources identify the match venue as MHP Arena in Bad Cannstatt but do not give those venue figures."
+        ],
+        "sources": [
+          {
+            "title": "Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids",
+            "url": "https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php"
+          },
+          {
+            "title": "VfB Stuttgart im DFB-Pokal: Aufregung bei Dynamo Dresden \u2013 Fanboykott am Dienstag? | stuttgarter-nachrichten.de",
+            "url": "https://www.stuttgarter-nachrichten.de/sport/vfb-stuttgart/vfb-stuttgart-im-dfb-pokal-aufregung-bei-dynamo-dresden-fanboykott-am-dienstag-79798348.html"
+          },
+          {
+            "title": "Dresden k\u00e4mpft um Stimmung: Fanmarsch und Support beim VfB Stuttgart drohen auszufallen",
+            "url": "https://www.tag24.de/sport/fussball/verein/sg-dynamo-dresden/ultras-dynamo-auswaertiger-support-beim-dfb-pokal-gefaehrdet-nach-razzia-und-fahnen-einkassierung-3553409"
+          },
+          {
+            "title": "Bundesliga club-by-club historical guide: Dynamo Dresden | Bundesliga",
+            "url": "https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217"
+          },
+          {
+            "title": "Dynamo Dresden: '58 affected \u2013 but they mean all of us'",
+            "url": "https://www.dw.com/en/dynamo-dresden-and-the-soko-dynamo-58-affected-but-they-mean-all-of-us/a-51033143"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "numbers",
+        "answer": "The available figures establish the setting and tournament stakes: Stuttgart were due to host Dresden in a knockout round, with the teams\u2019 prior listed cup meeting a narrow Stuttgart win. BBC\u2019s pre-match season tally showed Dresden ahead of Stuttgart by 3 cup goals, but these sources do not verify the planned silence\u2019s size or duration. Because the match listing was still prospective in the pages opened, its outcome and any next-round implications remain unconfirmed here.\n- VfB Stuttgart were scheduled to host Dynamo Dresden at MHPArena on December 1, 2026, in the DFB-Pokal round of 16. [December 1, 2026; 17:00 UTC (18:00 in Stuttgart); round of 16] (December 1, 2026) Source: VfB Stuttgart vs Dynamo Dresden - live score, predicted lineups and H2H stats <https://www.fotmob.com/matches/dynamo-dresden-vs-vfb-stuttgart/2wnkzn>\n- Before the scheduled match, BBC listed Stuttgart with 5 goals and Dresden with 8 in the DFB-Pokal season so far; Dresden had 3 more, or 60% more, than Stuttgart. [Stuttgart: 5 goals; Dynamo Dresden: 8 goals] (Season so far, as shown on the page on December 1, 2026) Source: Stuttgart vs Dynamo Dresden: German DFB Pokal stats & head-to-head - BBC Sport <https://www.bbc.com/sport/football/live/cw62pnqzne54t>\n- The teams\u2019 previous listed DFB-Pokal meeting ended with Stuttgart beating Dynamo Dresden 1\u20130 on July 29, 2022. [1\u20130] (July 29, 2022) Source: Stuttgart vs Dynamo Dresden: German DFB Pokal stats & head-to-head - BBC Sport <https://www.bbc.com/sport/football/live/cw62pnqzne54t>\n- BBC also lists two previous league meetings: Stuttgart won 2\u20130 on May 31, 2020, and Dresden won 5\u20130 on October 15, 2016. [2\u20130; 5\u20130] (May 31, 2020; October 15, 2016) Source: Stuttgart vs Dynamo Dresden: German DFB Pokal stats & head-to-head - BBC Sport <https://www.bbc.com/sport/football/live/cw62pnqzne54t>\nNot found: I could not verify the reported silence plan, how many Stuttgart supporters would take part, or how long the silence was intended to last from the pages opened; the match listing and BBC stats page did not provide those details.; I could not find an attendance figure, ticket count, or stadium-capacity figure in the pages opened, so the scale of the crowd cannot be quantified here.; The match was listed as scheduled for later on December 1, 2026, and the pages opened did not establish a final score, a match turning point, whether the planned silence took place, or what happens next in the cup.",
+        "findings": [
+          {
+            "claim": "VfB Stuttgart were scheduled to host Dynamo Dresden at MHPArena on December 1, 2026, in the DFB-Pokal round of 16.",
+            "figure": "December 1, 2026; 17:00 UTC (18:00 in Stuttgart); round of 16",
+            "source_url": "https://www.fotmob.com/matches/dynamo-dresden-vs-vfb-stuttgart/2wnkzn",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Before the scheduled match, BBC listed Stuttgart with 5 goals and Dresden with 8 in the DFB-Pokal season so far; Dresden had 3 more, or 60% more, than Stuttgart.",
+            "figure": "Stuttgart: 5 goals; Dynamo Dresden: 8 goals",
+            "source_url": "https://www.bbc.com/sport/football/live/cw62pnqzne54t",
+            "date": "Season so far, as shown on the page on December 1, 2026"
+          },
+          {
+            "claim": "The teams\u2019 previous listed DFB-Pokal meeting ended with Stuttgart beating Dynamo Dresden 1\u20130 on July 29, 2022.",
+            "figure": "1\u20130",
+            "source_url": "https://www.bbc.com/sport/football/live/cw62pnqzne54t",
+            "date": "July 29, 2022"
+          },
+          {
+            "claim": "BBC also lists two previous league meetings: Stuttgart won 2\u20130 on May 31, 2020, and Dresden won 5\u20130 on October 15, 2016.",
+            "figure": "2\u20130; 5\u20130",
+            "source_url": "https://www.bbc.com/sport/football/live/cw62pnqzne54t",
+            "date": "May 31, 2020; October 15, 2016"
+          }
+        ],
+        "unknown": [
+          "I could not verify the reported silence plan, how many Stuttgart supporters would take part, or how long the silence was intended to last from the pages opened; the match listing and BBC stats page did not provide those details.",
+          "I could not find an attendance figure, ticket count, or stadium-capacity figure in the pages opened, so the scale of the crowd cannot be quantified here.",
+          "The match was listed as scheduled for later on December 1, 2026, and the pages opened did not establish a final score, a match turning point, whether the planned silence took place, or what happens next in the cup."
+        ],
+        "sources": [
+          {
+            "title": "VfB Stuttgart vs Dynamo Dresden - live score, predicted lineups and H2H stats",
+            "url": "https://www.fotmob.com/matches/dynamo-dresden-vs-vfb-stuttgart/2wnkzn"
+          },
+          {
+            "title": "Stuttgart vs Dynamo Dresden: German DFB Pokal stats & head-to-head - BBC Sport",
+            "url": "https://www.bbc.com/sport/football/live/cw62pnqzne54t"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "people",
+        "answer": "The solidarity gesture was a planned withdrawal of organised chanting and banners by Stuttgart\u2019s Ultras Schwabensturm, in response to a police operation affecting Dresden supporters. AP\u2019s report gives the scale\u2014about 1,000 officers, around 450 fans held for identification, searches at homes and businesses, and five arrests\u2014but does not document an individual\u2019s experience or quantify personal costs. That leaves the wider impact on ordinary fans\u2019 time, money or safety unclear from the sources reviewed.\n- Stuttgart\u2019s Ultras Schwabensturm said it would withhold organised support and pitch-side banners for the Dynamo Dresden match as a protest against police measures directed at Ultras Dynamo. (December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\n- The Stuttgart group called the Dresden operation \u201ca massive blow to German fan culture.\u201d (December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\n- About 1,000 police officers held around 450 Dresden fans at the club\u2019s stadium while seeking to identify members of Ultras Dynamo. [About 1,000 police officers; around 450 fans] (Saturday, November 28, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\n- Police searched 63 private residences, five commercial properties and one vehicle over the weekend for evidence related to what they described as a criminal organization. [63 private residences; 5 commercial properties; 1 vehicle] (Weekend of November 28\u201329, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\n- Police made four arrests on Saturday and one more on Sunday. [4 arrests on Saturday; 1 on Sunday] (November 28\u201329, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\n- The report says police confiscated items, drugs and money, and attributes to police the claim that Ultras Dynamo members had been involved in violent altercations with rival fan groups. (Reported December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\n- Media reports said Dresden supporters had also called off a planned fan march to the stadium in protest against the police measures. (Reported December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\n- VfB Stuttgart and Dynamo Dresden were paired in the DFB-Pokal round of 16, with matches scheduled for December 1 and 2. [Round of 16; match dates: December 1 and 2] (November 1, 2026) Source: DFB-Pokal round of 16 draw produces several big clashes - Yahoo Sports <https://sports.yahoo.com/articles/dfb-pokal-round-16-draw-185500342.html>\nNot found: I could not find a documented individual fan\u2019s account of being held, searched or otherwise affected; the available AP-syndicated coverage gives group totals rather than a named case.; I could not find a named police official or independent expert quoted on the operation or its effects. The Stuttgart group\u2019s statement is quoted, and the report attributes the claims about alleged violence to police.; I could not establish a specific change to an ordinary viewer\u2019s money, time, health or safety beyond the reported detentions, searches and cancelled march; the coverage does not quantify those personal effects.; The cited coverage describes the Stuttgart fans\u2019 action as planned for the match later on December 1. I could not verify from these sources whether the silence occurred as planned or what the match result was.",
+        "findings": [
+          {
+            "claim": "Stuttgart\u2019s Ultras Schwabensturm said it would withhold organised support and pitch-side banners for the Dynamo Dresden match as a protest against police measures directed at Ultras Dynamo.",
+            "figure": "",
+            "source_url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The Stuttgart group called the Dresden operation \u201ca massive blow to German fan culture.\u201d",
+            "figure": "",
+            "source_url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "About 1,000 police officers held around 450 Dresden fans at the club\u2019s stadium while seeking to identify members of Ultras Dynamo.",
+            "figure": "About 1,000 police officers; around 450 fans",
+            "source_url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+            "date": "Saturday, November 28, 2026"
+          },
+          {
+            "claim": "Police searched 63 private residences, five commercial properties and one vehicle over the weekend for evidence related to what they described as a criminal organization.",
+            "figure": "63 private residences; 5 commercial properties; 1 vehicle",
+            "source_url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+            "date": "Weekend of November 28\u201329, 2026"
+          },
+          {
+            "claim": "Police made four arrests on Saturday and one more on Sunday.",
+            "figure": "4 arrests on Saturday; 1 on Sunday",
+            "source_url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+            "date": "November 28\u201329, 2026"
+          },
+          {
+            "claim": "The report says police confiscated items, drugs and money, and attributes to police the claim that Ultras Dynamo members had been involved in violent altercations with rival fan groups.",
+            "figure": "",
+            "source_url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+            "date": "Reported December 1, 2026"
+          },
+          {
+            "claim": "Media reports said Dresden supporters had also called off a planned fan march to the stadium in protest against the police measures.",
+            "figure": "",
+            "source_url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+            "date": "Reported December 1, 2026"
+          },
+          {
+            "claim": "VfB Stuttgart and Dynamo Dresden were paired in the DFB-Pokal round of 16, with matches scheduled for December 1 and 2.",
+            "figure": "Round of 16; match dates: December 1 and 2",
+            "source_url": "https://sports.yahoo.com/articles/dfb-pokal-round-16-draw-185500342.html",
+            "date": "November 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I could not find a documented individual fan\u2019s account of being held, searched or otherwise affected; the available AP-syndicated coverage gives group totals rather than a named case.",
+          "I could not find a named police official or independent expert quoted on the operation or its effects. The Stuttgart group\u2019s statement is quoted, and the report attributes the claims about alleged violence to police.",
+          "I could not establish a specific change to an ordinary viewer\u2019s money, time, health or safety beyond the reported detentions, searches and cancelled march; the coverage does not quantify those personal effects.",
+          "The cited coverage describes the Stuttgart fans\u2019 action as planned for the match later on December 1. I could not verify from these sources whether the silence occurred as planned or what the match result was."
+        ],
+        "sources": [
+          {
+            "title": "Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports",
+            "url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids"
+          },
+          {
+            "title": "DFB-Pokal round of 16 draw produces several big clashes - Yahoo Sports",
+            "url": "https://sports.yahoo.com/articles/dfb-pokal-round-16-draw-185500342.html"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "counter",
+        "answer": "The strongest counterpoint to a simple \u201cstadium went silent\u201d narrative is that the reported plan was narrower: one named ultras group said it would suspend organised support and banners, which does not establish that all fans were quiet. The stated solidarity concerns police action against Dresden\u2019s fan scene, but the coverage available here does not independently verify the operation\u2019s scale or settle the allegations behind it; the large police and location counts come from a social-media post. Match execution, outcome, and even the round label remain unresolved in the sources opened.\n- The action reported was a plan by Stuttgart ultras group Ultras Schwabensturm to withhold organised support and pitch-side banners for the cup match, rather than a confirmed pledge that every Stuttgart supporter would be silent. (December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://kdhnews.com/sports/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids/article_df485280-7b0e-5fb0-8631-6b35eca0ba52.html>\n- The group said it was acting in solidarity with Ultras Dynamo after police measures in Dresden, which it described as a blow to German fan culture; that is the supporters\u2019 characterization, not an independently established finding about the police operation. (December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://kdhnews.com/sports/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids/article_df485280-7b0e-5fb0-8631-6b35eca0ba52.html>\n- A separate social-media post said the Dresden operation involved about 1,000 officers and targeted nearly 70 locations, including a local fan project, but the material available here did not independently verify those counts. [Around 1,000 officers; nearly 70 locations] (December 1, 2026) Source: Casual Ultra on Facebook: \"\ud83d\udea8\ud83c\udde9\ud83c\uddea Stuttgart\u2019s Cannstatter Kurve to suspend organised support against Dynamo Dresden tonight! The V\u2026\" <https://www.facebook.com/TheCasualUltra/posts/-stuttgarts-cannstatter-kurve-to-suspend-organised-support-against-dynamo-dresde/1617932010368214>\n- The AP report refers to Dresden supporters as alleged hooligans, while the available coverage does not establish that the people targeted by the raids were convicted of wrongdoing. (December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://kdhnews.com/sports/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids/article_df485280-7b0e-5fb0-8631-6b35eca0ba52.html>\n- The accounts differ on the cup-round description: ESPN identifies the fixture as the Round of 16, while the AP report calls it a third-round tie. (December 1, 2026) Source: Stuttgart vs. D Dresden (Dec 1, 2026) Live Score - ESPN <https://www.espn.com/soccer/match/_/gameId/401932937/dynamo-dresden-vfb-stuttgart>\n- Before kickoff, ESPN listed Stuttgart versus Dynamo Dresden for December 1 at 5:00 p.m.; its page did not provide a result, so the match outcome and whether the planned protest was carried out are not confirmed by that source. [5:00 p.m.] (December 1, 2026) Source: Stuttgart vs. D Dresden (Dec 1, 2026) Live Score - ESPN <https://www.espn.com/soccer/match/_/gameId/401932937/dynamo-dresden-vfb-stuttgart>\n- The AP report says media reports indicated Dresden supporters had also called off a planned fan march in protest, but it presents that as reported rather than independently confirmed. (December 1, 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids <https://kdhnews.com/sports/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids/article_df485280-7b0e-5fb0-8631-6b35eca0ba52.html>\nNot found: I could not confirm from the pages opened whether the planned withdrawal of organised support actually happened, how quiet the stadium was, or what the match result and attendance were; ESPN\u2019s page showed a scheduled fixture and no result.; I could not find a police statement explaining the grounds, scope, or legal status of the Dresden raids, or a response from Dynamo Dresden, in the pages available for this desk.; I could not independently verify the social-media post\u2019s figures of around 1,000 officers and nearly 70 locations.; I found no expert disagreement or independent expert assessment in the pages opened; the available account chiefly reports the ultras\u2019 stated view and the existence of police measures.; The sources opened do not resolve why the AP account calls this a third-round tie while ESPN labels it the Round of 16.",
+        "findings": [
+          {
+            "claim": "The action reported was a plan by Stuttgart ultras group Ultras Schwabensturm to withhold organised support and pitch-side banners for the cup match, rather than a confirmed pledge that every Stuttgart supporter would be silent.",
+            "figure": "",
+            "source_url": "https://kdhnews.com/sports/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids/article_df485280-7b0e-5fb0-8631-6b35eca0ba52.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The group said it was acting in solidarity with Ultras Dynamo after police measures in Dresden, which it described as a blow to German fan culture; that is the supporters\u2019 characterization, not an independently established finding about the police operation.",
+            "figure": "",
+            "source_url": "https://kdhnews.com/sports/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids/article_df485280-7b0e-5fb0-8631-6b35eca0ba52.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "A separate social-media post said the Dresden operation involved about 1,000 officers and targeted nearly 70 locations, including a local fan project, but the material available here did not independently verify those counts.",
+            "figure": "Around 1,000 officers; nearly 70 locations",
+            "source_url": "https://www.facebook.com/TheCasualUltra/posts/-stuttgarts-cannstatter-kurve-to-suspend-organised-support-against-dynamo-dresde/1617932010368214",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The AP report refers to Dresden supporters as alleged hooligans, while the available coverage does not establish that the people targeted by the raids were convicted of wrongdoing.",
+            "figure": "",
+            "source_url": "https://kdhnews.com/sports/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids/article_df485280-7b0e-5fb0-8631-6b35eca0ba52.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The accounts differ on the cup-round description: ESPN identifies the fixture as the Round of 16, while the AP report calls it a third-round tie.",
+            "figure": "",
+            "source_url": "https://www.espn.com/soccer/match/_/gameId/401932937/dynamo-dresden-vfb-stuttgart",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Before kickoff, ESPN listed Stuttgart versus Dynamo Dresden for December 1 at 5:00 p.m.; its page did not provide a result, so the match outcome and whether the planned protest was carried out are not confirmed by that source.",
+            "figure": "5:00 p.m.",
+            "source_url": "https://www.espn.com/soccer/match/_/gameId/401932937/dynamo-dresden-vfb-stuttgart",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The AP report says media reports indicated Dresden supporters had also called off a planned fan march in protest, but it presents that as reported rather than independently confirmed.",
+            "figure": "",
+            "source_url": "https://kdhnews.com/sports/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids/article_df485280-7b0e-5fb0-8631-6b35eca0ba52.html",
+            "date": "December 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I could not confirm from the pages opened whether the planned withdrawal of organised support actually happened, how quiet the stadium was, or what the match result and attendance were; ESPN\u2019s page showed a scheduled fixture and no result.",
+          "I could not find a police statement explaining the grounds, scope, or legal status of the Dresden raids, or a response from Dynamo Dresden, in the pages available for this desk.",
+          "I could not independently verify the social-media post\u2019s figures of around 1,000 officers and nearly 70 locations.",
+          "I found no expert disagreement or independent expert assessment in the pages opened; the available account chiefly reports the ultras\u2019 stated view and the existence of police measures.",
+          "The sources opened do not resolve why the AP account calls this a third-round tie while ESPN labels it the Round of 16."
+        ],
+        "sources": [
+          {
+            "title": "Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids",
+            "url": "https://kdhnews.com/sports/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids/article_df485280-7b0e-5fb0-8631-6b35eca0ba52.html"
+          },
+          {
+            "title": "Casual Ultra on Facebook: \"\ud83d\udea8\ud83c\udde9\ud83c\uddea Stuttgart\u2019s Cannstatter Kurve to suspend organised support against Dynamo Dresden tonight! The V\u2026\"",
+            "url": "https://www.facebook.com/TheCasualUltra/posts/-stuttgarts-cannstatter-kurve-to-suspend-organised-support-against-dynamo-dresde/1617932010368214"
+          },
+          {
+            "title": "Stuttgart vs. D Dresden (Dec 1, 2026) Live Score - ESPN",
+            "url": "https://www.espn.com/soccer/match/_/gameId/401932937/dynamo-dresden-vfb-stuttgart"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "follow_up_1_source_check",
+        "answer": "The Yahoo Sports solidarity report has been located and checked; it is distinct from Yahoo\u2019s draw article and reports a planned protest by Ultras Schwabensturm 2002, rather than confirming that the crowd actually fell silent. Yahoo and an AP report carried by FOX Sports both connect the plan to police action against Dresden\u2019s Ultras Dynamo, while the AP account supplies the scale of the operation. The sources checked do not establish the protest\u2019s eventual execution, duration, or match result.\n- The Yahoo Sports solidarity report named in the brief is available at a separate Yahoo URL from the draw story: its headline is \u201cStuttgart fans to be silent during Cup game in solidarity with Dresden,\u201d and it describes a plan, not a confirmed post-match event. (Tue, 01 Dec 2026 13:00:00 GMT) Source: Stuttgart fans to be silent during Cup game in solidarity with Dresden <https://sports.yahoo.com/soccer/articles/stuttgart-fans-silent-during-cup-130338991.html>\n- Yahoo reported that VfB Stuttgart\u2019s Ultras Schwabensturm 2002 planned \u201cno organized support\u201d for Stuttgart\u2019s German Cup last-16 match against Dynamo Dresden, in protest at the treatment of some Dresden supporters. (1 December 2026) Source: Stuttgart fans to be silent during Cup game in solidarity with Dresden <https://sports.yahoo.com/soccer/articles/stuttgart-fans-silent-during-cup-130338991.html>\n- Yahoo reported that Stuttgart had sold away tickets to Dynamo Dresden fans. [6,000 away tickets] (1 December 2026) Source: Stuttgart fans to be silent during Cup game in solidarity with Dresden <https://sports.yahoo.com/soccer/articles/stuttgart-fans-silent-during-cup-130338991.html>\n- An Associated Press report carried by FOX Sports independently described Ultras Schwabensturm\u2019s plan to refrain from organized support and display no pitch-side banners, in solidarity with Ultras Dynamo after police measures against its members. (Tuesday, 1 December 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\n- The AP report said police held Dresden fans at the club\u2019s stadium during the operation and searched properties and a vehicle over the weekend. [About 1,000 police officers; around 450 fans held; 5 commercial properties, 63 private residences, and 1 vehicle searched] (Saturday and the weekend before 1 December 2026) Source: Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports <https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids>\nNot found: Whether Stuttgart supporters actually carried out the planned silence, and how it sounded in the stadium: the Yahoo report is pre-match and says the fans were \u201cset to\u201d keep quiet; the Yahoo and AP pages opened did not confirm the outcome.; How long the planned silence was meant to last: no duration was given in the Yahoo or AP pages opened.; The match result: it was not reported in the Yahoo solidarity story or the AP pages opened.",
+        "findings": [
+          {
+            "claim": "The Yahoo Sports solidarity report named in the brief is available at a separate Yahoo URL from the draw story: its headline is \u201cStuttgart fans to be silent during Cup game in solidarity with Dresden,\u201d and it describes a plan, not a confirmed post-match event.",
+            "figure": "",
+            "source_url": "https://sports.yahoo.com/soccer/articles/stuttgart-fans-silent-during-cup-130338991.html",
+            "date": "Tue, 01 Dec 2026 13:00:00 GMT"
+          },
+          {
+            "claim": "Yahoo reported that VfB Stuttgart\u2019s Ultras Schwabensturm 2002 planned \u201cno organized support\u201d for Stuttgart\u2019s German Cup last-16 match against Dynamo Dresden, in protest at the treatment of some Dresden supporters.",
+            "figure": "",
+            "source_url": "https://sports.yahoo.com/soccer/articles/stuttgart-fans-silent-during-cup-130338991.html",
+            "date": "1 December 2026"
+          },
+          {
+            "claim": "Yahoo reported that Stuttgart had sold away tickets to Dynamo Dresden fans.",
+            "figure": "6,000 away tickets",
+            "source_url": "https://sports.yahoo.com/soccer/articles/stuttgart-fans-silent-during-cup-130338991.html",
+            "date": "1 December 2026"
+          },
+          {
+            "claim": "An Associated Press report carried by FOX Sports independently described Ultras Schwabensturm\u2019s plan to refrain from organized support and display no pitch-side banners, in solidarity with Ultras Dynamo after police measures against its members.",
+            "figure": "",
+            "source_url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+            "date": "Tuesday, 1 December 2026"
+          },
+          {
+            "claim": "The AP report said police held Dresden fans at the club\u2019s stadium during the operation and searched properties and a vehicle over the weekend.",
+            "figure": "About 1,000 police officers; around 450 fans held; 5 commercial properties, 63 private residences, and 1 vehicle searched",
+            "source_url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+            "date": "Saturday and the weekend before 1 December 2026"
+          }
+        ],
+        "unknown": [
+          "Whether Stuttgart supporters actually carried out the planned silence, and how it sounded in the stadium: the Yahoo report is pre-match and says the fans were \u201cset to\u201d keep quiet; the Yahoo and AP pages opened did not confirm the outcome.",
+          "How long the planned silence was meant to last: no duration was given in the Yahoo or AP pages opened.",
+          "The match result: it was not reported in the Yahoo solidarity story or the AP pages opened."
+        ],
+        "sources": [
+          {
+            "title": "Stuttgart fans to be silent during Cup game in solidarity with Dresden",
+            "url": "https://sports.yahoo.com/soccer/articles/stuttgart-fans-silent-during-cup-130338991.html"
+          },
+          {
+            "title": "Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports",
+            "url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "follow_up_1_police_figures",
+        "answer": "Reports describe a large police operation at Dynamo Dresden\u2019s November 28 match, with about 1,000 officers and around 450 fans held for identification. The reported arrest count grows from four at the stadium on Saturday to five including a Sunday arrest; a later report gives 68 premises searched, while AP\u2019s earlier account says more than 30 locations. Because I could not verify these counts against the requested Dresden police or Saxon prosecutor release, treat them as reported figures\u2014not officially cross-checked graphics figures.\n- An Associated Press report said about 1,000 police officers took part in the operation at Dynamo Dresden\u2019s match against St. Pauli. [About 1,000 police officers] (November 28, 2026) Source: Police conduct huge raid on Dynamo Dresden fans to find alleged members of criminal group - Newsday <https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712>\n- The AP report said police held fans at Rudolf Harbig Stadium to establish their identities. [Around 450 fans] (November 28, 2026) Source: Police conduct huge raid on Dynamo Dresden fans to find alleged members of criminal group - Newsday <https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712>\n- The AP report said four people were arrested at the stadium, and three were placed in pre-trial detention. [4 arrested; 3 placed in pre-trial detention] (November 28, 2026) Source: Police conduct huge raid on Dynamo Dresden fans to find alleged members of criminal group - Newsday <https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712>\n- A follow-up report said a fifth person was arrested on Sunday, November 29. [1 additional arrest; 5 arrests reported across Saturday and Sunday] (November 29, 2026) Source: Dresden Police Raid Dynamo Stadium, Arrest Five in Ultras Dynamo Probe | All Football <https://m.dongqiudi.com/en/news/298040>\n- The follow-up report attributed to a Monday police statement said searches covered 68 premises: five commercial properties and 63 private residences, as well as one vehicle. [68 premises (5 commercial properties and 63 private residences); 1 vehicle] (November 30, 2026) Source: Dresden Police Raid Dynamo Stadium, Arrest Five in Ultras Dynamo Probe | All Football <https://m.dongqiudi.com/en/news/298040>\n- The AP report described the searches as covering more than 30 private residences and other locations, an earlier and less specific count than the later reported total of 68 premises. [More than 30 locations] (November 29, 2026) Source: Police conduct huge raid on Dynamo Dresden fans to find alleged members of criminal group - Newsday <https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712>\n- The follow-up report said police were investigating 87 suspected members of the Ultras Dynamo supporters\u2019 group. [87 suspected members] (November 30, 2026) Source: Dresden Police Raid Dynamo Stadium, Arrest Five in Ultras Dynamo Probe | All Football <https://m.dongqiudi.com/en/news/298040>\nNot found: I could not find or open a Dresden police or Saxon prosecutor press release for November 28\u201329 in the search results. The figures above are reported by AP or a secondary report summarizing a later police statement; I could not independently check the counts against the requested official release. The initial AP account gives a less specific search count than the follow-up report, and the reports differ on whether the arrest total is four or five across the weekend.",
+        "findings": [
+          {
+            "claim": "An Associated Press report said about 1,000 police officers took part in the operation at Dynamo Dresden\u2019s match against St. Pauli.",
+            "figure": "About 1,000 police officers",
+            "source_url": "https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712",
+            "date": "November 28, 2026"
+          },
+          {
+            "claim": "The AP report said police held fans at Rudolf Harbig Stadium to establish their identities.",
+            "figure": "Around 450 fans",
+            "source_url": "https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712",
+            "date": "November 28, 2026"
+          },
+          {
+            "claim": "The AP report said four people were arrested at the stadium, and three were placed in pre-trial detention.",
+            "figure": "4 arrested; 3 placed in pre-trial detention",
+            "source_url": "https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712",
+            "date": "November 28, 2026"
+          },
+          {
+            "claim": "A follow-up report said a fifth person was arrested on Sunday, November 29.",
+            "figure": "1 additional arrest; 5 arrests reported across Saturday and Sunday",
+            "source_url": "https://m.dongqiudi.com/en/news/298040",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "The follow-up report attributed to a Monday police statement said searches covered 68 premises: five commercial properties and 63 private residences, as well as one vehicle.",
+            "figure": "68 premises (5 commercial properties and 63 private residences); 1 vehicle",
+            "source_url": "https://m.dongqiudi.com/en/news/298040",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "The AP report described the searches as covering more than 30 private residences and other locations, an earlier and less specific count than the later reported total of 68 premises.",
+            "figure": "More than 30 locations",
+            "source_url": "https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "The follow-up report said police were investigating 87 suspected members of the Ultras Dynamo supporters\u2019 group.",
+            "figure": "87 suspected members",
+            "source_url": "https://m.dongqiudi.com/en/news/298040",
+            "date": "November 30, 2026"
+          }
+        ],
+        "unknown": [
+          "I could not find or open a Dresden police or Saxon prosecutor press release for November 28\u201329 in the search results. The figures above are reported by AP or a secondary report summarizing a later police statement; I could not independently check the counts against the requested official release. The initial AP account gives a less specific search count than the follow-up report, and the reports differ on whether the arrest total is four or five across the weekend."
+        ],
+        "sources": [
+          {
+            "title": "Police conduct huge raid on Dynamo Dresden fans to find alleged members of criminal group - Newsday",
+            "url": "https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712"
+          },
+          {
+            "title": "Dresden Police Raid Dynamo Stadium, Arrest Five in Ultras Dynamo Probe | All Football",
+            "url": "https://m.dongqiudi.com/en/news/298040"
+          }
+        ],
+        "dropped_uncited": 0
+      }
+    ],
+    "sources": [
+      {
+        "title": "Liveticker | VfB Stuttgart - SG Dynamo Dresden | DFB Cup",
+        "url": "https://www.bundesliga.com/en/dfb-cup/matchday/2026-2027/round-of-16/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker"
+      },
+      {
+        "title": "Liveticker | VfB Stuttgart - SG Dynamo Dresden | DFB Pokal",
+        "url": "https://www.bundesliga.com/de/dfb-pokal/spieltag/2026-2027/achtelfinale/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker"
+      },
+      {
+        "title": "Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids",
+        "url": "https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php"
+      },
+      {
+        "title": "VfB Stuttgart im DFB-Pokal: Aufregung bei Dynamo Dresden \u2013 Fanboykott am Dienstag? | stuttgarter-nachrichten.de",
+        "url": "https://www.stuttgarter-nachrichten.de/sport/vfb-stuttgart/vfb-stuttgart-im-dfb-pokal-aufregung-bei-dynamo-dresden-fanboykott-am-dienstag-79798348.html"
+      },
+      {
+        "title": "Dresden k\u00e4mpft um Stimmung: Fanmarsch und Support beim VfB Stuttgart drohen auszufallen",
+        "url": "https://www.tag24.de/sport/fussball/verein/sg-dynamo-dresden/ultras-dynamo-auswaertiger-support-beim-dfb-pokal-gefaehrdet-nach-razzia-und-fahnen-einkassierung-3553409"
+      },
+      {
+        "title": "Bundesliga club-by-club historical guide: Dynamo Dresden | Bundesliga",
+        "url": "https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217"
+      },
+      {
+        "title": "Dynamo Dresden: '58 affected \u2013 but they mean all of us'",
+        "url": "https://www.dw.com/en/dynamo-dresden-and-the-soko-dynamo-58-affected-but-they-mean-all-of-us/a-51033143"
+      },
+      {
+        "title": "VfB Stuttgart vs Dynamo Dresden - live score, predicted lineups and H2H stats",
+        "url": "https://www.fotmob.com/matches/dynamo-dresden-vs-vfb-stuttgart/2wnkzn"
+      },
+      {
+        "title": "Stuttgart vs Dynamo Dresden: German DFB Pokal stats & head-to-head - BBC Sport",
+        "url": "https://www.bbc.com/sport/football/live/cw62pnqzne54t"
+      },
+      {
+        "title": "Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids - FOX Sports",
+        "url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids"
+      },
+      {
+        "title": "DFB-Pokal round of 16 draw produces several big clashes - Yahoo Sports",
+        "url": "https://sports.yahoo.com/articles/dfb-pokal-round-16-draw-185500342.html"
+      },
+      {
+        "title": "Stuttgart ultras declare solidarity with alleged Dresden hooligans after massive police raids",
+        "url": "https://kdhnews.com/sports/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids/article_df485280-7b0e-5fb0-8631-6b35eca0ba52.html"
+      },
+      {
+        "title": "Casual Ultra on Facebook: \"\ud83d\udea8\ud83c\udde9\ud83c\uddea Stuttgart\u2019s Cannstatter Kurve to suspend organised support against Dynamo Dresden tonight! The V\u2026\"",
+        "url": "https://www.facebook.com/TheCasualUltra/posts/-stuttgarts-cannstatter-kurve-to-suspend-organised-support-against-dynamo-dresde/1617932010368214"
+      },
+      {
+        "title": "Stuttgart vs. D Dresden (Dec 1, 2026) Live Score - ESPN",
+        "url": "https://www.espn.com/soccer/match/_/gameId/401932937/dynamo-dresden-vfb-stuttgart"
+      },
+      {
+        "title": "Stuttgart fans to be silent during Cup game in solidarity with Dresden",
+        "url": "https://sports.yahoo.com/soccer/articles/stuttgart-fans-silent-during-cup-130338991.html"
+      },
+      {
+        "title": "Police conduct huge raid on Dynamo Dresden fans to find alleged members of criminal group - Newsday",
+        "url": "https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712"
+      },
+      {
+        "title": "Dresden Police Raid Dynamo Stadium, Arrest Five in Ultras Dynamo Probe | All Football",
+        "url": "https://m.dongqiudi.com/en/news/298040"
+      }
+    ],
+    "searches": [
+      "site:vfb.de Dynamo Dresden Fans Schweigen Solidarit\u00e4t Stuttgart DFB-Pokal",
+      "VfB Stuttgart Dynamo Dresden silence fans solidarity planned silence December 2026 match",
+      "site:vfb.de Stuttgart Dynamo Dresden silence fans solidarity 2026",
+      "Stuttgart fans silent Cup game solidarity Dresden planned silence date",
+      "Dynamo Dresden fans Stuttgart silent solidarity reason protest police match silence",
+      "site:bundesliga.com Liveticker VfB Stuttgart SG Dynamo Dresden DFB Cup silence fans",
+      "VfB Stuttgart Dynamo Dresden DFB Pokal December 1 2026 result attendance silence supporters",
+      "DFB-Pokal Stuttgart Dynamo Dresden match result December 2026 silence supporters",
+      "site:vfb.de Stuttgart Dresden silent solidarity Dynamo fans supporters planned silence",
+      "Stuttgart fans silent Dresden solidarity planned silence quote supporters reason 2026 DFB Pokal",
+      "site:bundesliga.com Liveticker VfB Stuttgart SG Dynamo Dresden DFB Cup date result attendance",
+      "VfB Stuttgart Dynamo Dresden DFB Pokal stats head to head BBC",
+      "site:bundesliga.com Stuttgart Dynamo Dresden silence fans DFB Cup planned silent solidarity",
+      "Stuttgart fans silent solidarity Dynamo Dresden DFB Cup exact attendance score December match",
+      "VfB Stuttgart club founded stadium capacity location official club facts",
+      "Dynamo Dresden club founded supporters fan culture history official club facts",
+      "Stuttgart fans to be silent during Cup game in solidarity with Dresden Yahoo Sports",
+      "Dynamo Dresden supporters Stuttgart fans solidarity silence protest DFB Pokal 2025 background",
+      "Stuttgart fans silent Cup game solidarity Dresden supporters reason December 2025 silence",
+      "VfB Stuttgart Dynamo Dresden fans silence solidarity numbers ticket revenue attendance 2025",
+      "VfB Stuttgart Dynamo Dresden silence solidarity supporters ticket allocation police 2026 official",
+      "site:vfb.de Dynamo Dresden Fans Schweigen Solidarit\u00e4t Stuttgart DFB-Pokal",
+      "VfB Stuttgart Dynamo Dresden silence fans solidarity planned silence December 2026 match",
+      "site:vfb.de Stuttgart Dynamo Dresden silence fans solidarity 2026",
+      "Stuttgart fans silent Cup game solidarity Dresden planned silence date",
+      "Dynamo Dresden fans Stuttgart silent solidarity reason protest police match silence",
+      "site:bundesliga.com Liveticker VfB Stuttgart SG Dynamo Dresden DFB Cup silence fans",
+      "VfB Stuttgart Dynamo Dresden DFB Pokal December 1 2026 result attendance silence supporters",
+      "DFB-Pokal Stuttgart Dynamo Dresden match result December 2026 silence supporters",
+      "site:vfb.de Stuttgart Dresden silent solidarity Dynamo fans supporters planned silence",
+      "Stuttgart fans silent Dresden solidarity planned silence quote supporters reason 2026 DFB Pokal",
+      "site:bundesliga.com Liveticker VfB Stuttgart SG Dynamo Dresden DFB Cup date result attendance",
+      "VfB Stuttgart Dynamo Dresden DFB Pokal stats head to head BBC",
+      "site:bundesliga.com Stuttgart Dynamo Dresden silence fans DFB Cup planned silent solidarity",
+      "Stuttgart fans silent solidarity Dynamo Dresden DFB Cup exact attendance score December match",
+      "VfB Stuttgart club founded stadium capacity location official club facts",
+      "Dynamo Dresden club founded supporters fan culture history official club facts",
+      "Stuttgart fans to be silent during Cup game in solidarity with Dresden Yahoo Sports",
+      "Dynamo Dresden supporters Stuttgart fans solidarity silence protest DFB Pokal 2025 background",
+      "Stuttgart fans silent Cup game solidarity Dresden supporters reason December 2025 silence",
+      "VfB Stuttgart Dynamo Dresden fans silence solidarity numbers ticket revenue attendance 2025",
+      "VfB Stuttgart Dynamo Dresden silence solidarity supporters ticket allocation police 2026 official",
+      "Yahoo Sports syndication archive Stuttgart fans silent Cup game solidarity Dresden",
+      "site:polizei.sachsen.de Dresden Polizei 28.11. 29.11. Stuttgart Dynamo Dresden Polizeieinsatz Festnahmen Gewahrsam Durchsuchungen",
+      "\"Stuttgart fans\" \"solidarity with Dresden\" silence Cup match report",
+      "Dresden police November 28 29 Stuttgart Dynamo Dresden officers detained searched arrests police press release",
+      "Stuttgart fans silent solidarity Dynamo Dresden police figures officers arrests November 28 29",
+      "\"VfB Stuttgart ultras are set to join Dynamo Dresden fans\" dpa December 1 2026"
+    ],
+    "pages_read": [
+      "https://www.bundesliga.com/en/dfb-cup/matchday/2026-2027/round-of-16/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker",
+      "https://www.bundesliga.com/de/dfb-pokal/spieltag/2026-2027/achtelfinale/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker",
+      "https://www.bundesliga.com/en/dfb-cup/matchday/2026-2027/round-of-16/vfb-stuttgart-vs-sg-dynamo-dresden/stats",
+      "https://kdhnews.com/sports/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids/article_df485280-7b0e-5fb0-8631-6b35eca0ba52.html",
+      "https://www.facebook.com/TheCasualUltra/posts/-stuttgarts-cannstatter-kurve-to-suspend-organised-support-against-dynamo-dresde/1617932010368214",
+      "https://www.espn.com/soccer/match/_/gameId/401932937/dynamo-dresden-vfb-stuttgart",
+      "https://sports.yahoo.com/soccer/articles/vfb-stuttgart-vs-dynamo-dresden-150300397.html",
+      "https://www.sportskeeda.com/football/vfb-stuttgart-vs-dynamo-dresden-prediction-betting-tips-december-1st-2026",
+      "https://www.bbc.com/sport/football/live/cw62pnqzne54t",
+      "https://www.espn.com/soccer/match/_/gameId/401932937/dynamo-dresden-vfb-stuttgart",
+      "https://www.fotmob.com/matches/dynamo-dresden-vs-vfb-stuttgart/2wnkzn",
+      "https://www.whoscored.com/matches/2039885/show/germany-dfb-pokal-2026-2027-vfb-stuttgart-dynamo-dresden",
+      "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+      "https://bleacherreport.com/articles/25539930-stuttgart-ultras-declare-solidarity-alleged-dresden-hooligans-after-massive-police-raids",
+      "https://sports.yahoo.com/articles/dfb-pokal-round-16-draw-185500342.html",
+      "https://www.stuttgarter-nachrichten.de/sport/vfb-stuttgart/vfb-stuttgart-im-dfb-pokal-aufregung-bei-dynamo-dresden-fanboykott-am-dienstag-79798348.html",
+      "https://www.tag24.de/sport/fussball/verein/sg-dynamo-dresden/ultras-dynamo-auswaertiger-support-beim-dfb-pokal-gefaehrdet-nach-razzia-und-fahnen-einkassierung-3553409",
+      "https://www.dw.com/en/dynamo-dresden-and-the-soko-dynamo-58-affected-but-they-mean-all-of-us/a-51033143",
+      "https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217",
+      "https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php",
+      "https://www.ctinsider.com/sports/article/stuttgart-ultras-declare-solidarity-with-alleged-22558179.php",
+      "https://www.stuttgarter-nachrichten.de/sport/vfb-stuttgart/vfb-stuttgart-im-dfb-pokal-aufregung-bei-dynamo-dresden-fanboykott-am-dienstag-79798348.html",
+      "https://www.tag24.de/sport/fussball/verein/sg-dynamo-dresden/ultras-dynamo-auswaertiger-support-beim-dfb-pokal-gefaehrdet-nach-razzia-und-fahnen-einkassierung-3553409"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "Yahoo Sports reported that Stuttgart\u2019s Ultras Schwabensturm 2002 planned to withhold organized support at the cup match against Dynamo Dresden.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/stuttgart-fans-silent-during-cup-130338991.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F1"
+        },
+        {
+          "claim": "Ultras Schwabensturm planned not to display its pitch-side banners at the match.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Associated Press via FOX Sports",
+          "url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "Ultras Schwabensturm said the gesture was in solidarity with Ultras Dynamo after police measures targeting the Dresden group.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Associated Press via FOX Sports",
+          "url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F3"
+        },
+        {
+          "claim": "Ultras Schwabensturm called the police operation \u201ca massive blow to German fan culture.\u201d",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "Associated Press via FOX Sports",
+          "url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F4"
+        },
+        {
+          "claim": "The official Bundesliga fixture lists VfB Stuttgart against SG Dynamo Dresden in the 2026\u201327 German Cup round of 16.",
+          "figure": "Round of 16",
+          "comparison": "",
+          "kind": "context",
+          "source": "Bundesliga",
+          "url": "https://www.bundesliga.com/en/dfb-cup/matchday/2026-2027/round-of-16/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker",
+          "date": "2026\u201327 season",
+          "confidence": "confirmed",
+          "id": "F5"
+        },
+        {
+          "claim": "Kickoff was scheduled for Tuesday, December 1, 2026, at 17:00 UTC, or 18:00 in Stuttgart.",
+          "figure": "17:00 UTC (18:00 in Stuttgart)",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "FotMob",
+          "url": "https://www.fotmob.com/matches/dynamo-dresden-vs-vfb-stuttgart/2wnkzn",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F6"
+        },
+        {
+          "claim": "The match was scheduled at Stuttgart\u2019s MHP Arena in Bad Cannstatt.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "TAG24",
+          "url": "https://www.tag24.de/sport/fussball/verein/sg-dynamo-dresden/ultras-dynamo-auswaertiger-support-beim-dfb-pokal-gefaehrdet-nach-razzia-und-fahnen-einkassierung-3553409",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F7"
+        },
+        {
+          "claim": "Stuttgart coach Sebastian Hoene\u00df said the team wanted to use the tie to reach the quarterfinals.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "Bundesliga",
+          "url": "https://www.bundesliga.com/de/dfb-pokal/spieltag/2026-2027/achtelfinale/vfb-stuttgart-vs-sg-dynamo-dresden/liveticker",
+          "date": "2026",
+          "confidence": "confirmed",
+          "id": "F8"
+        },
+        {
+          "claim": "The police operation followed Dresden\u2019s home match against St. Pauli.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Stuttgarter Nachrichten",
+          "url": "https://www.stuttgarter-nachrichten.de/sport/vfb-stuttgart/vfb-stuttgart-im-dfb-pokal-aufregung-bei-dynamo-dresden-fanboykott-am-dienstag-79798348.html",
+          "date": "Saturday before December 1, 2026",
+          "confidence": "reported",
+          "id": "F9"
+        },
+        {
+          "claim": "Dresden beat St. Pauli 2\u20131 in that home match.",
+          "figure": "2\u20131",
+          "comparison": "",
+          "kind": "number",
+          "source": "Stuttgarter Nachrichten",
+          "url": "https://www.stuttgarter-nachrichten.de/sport/vfb-stuttgart/vfb-stuttgart-im-dfb-pokal-aufregung-bei-dynamo-dresden-fanboykott-am-dienstag-79798348.html",
+          "date": "Saturday before December 1, 2026",
+          "confidence": "reported",
+          "id": "F10"
+        },
+        {
+          "claim": "AP reported that about 1,000 officers took part in the operation at Dresden\u2019s match against St. Pauli.",
+          "figure": "About 1,000 police officers",
+          "comparison": "",
+          "kind": "number",
+          "source": "Associated Press via Newsday",
+          "url": "https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712",
+          "date": "November 28, 2026",
+          "confidence": "reported",
+          "id": "F11"
+        },
+        {
+          "claim": "AP reported that police held around 450 Dresden fans at Rudolf Harbig Stadium to establish their identities.",
+          "figure": "Around 450 fans",
+          "comparison": "",
+          "kind": "human",
+          "source": "Associated Press via Newsday",
+          "url": "https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712",
+          "date": "November 28, 2026",
+          "confidence": "reported",
+          "id": "F12"
+        },
+        {
+          "claim": "AP reported that police searched 63 private residences over the weekend.",
+          "figure": "63 private residences",
+          "comparison": "",
+          "kind": "number",
+          "source": "Associated Press via FOX Sports",
+          "url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+          "date": "November 28\u201329, 2026",
+          "confidence": "reported",
+          "id": "F13"
+        },
+        {
+          "claim": "AP reported that police searched five commercial properties over the weekend.",
+          "figure": "5 commercial properties",
+          "comparison": "",
+          "kind": "number",
+          "source": "Associated Press via FOX Sports",
+          "url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+          "date": "November 28\u201329, 2026",
+          "confidence": "reported",
+          "id": "F14"
+        },
+        {
+          "claim": "AP reported that police searched one vehicle over the weekend.",
+          "figure": "1 vehicle",
+          "comparison": "",
+          "kind": "number",
+          "source": "Associated Press via FOX Sports",
+          "url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+          "date": "November 28\u201329, 2026",
+          "confidence": "reported",
+          "id": "F15"
+        },
+        {
+          "claim": "A follow-up report attributed a total of 68 premises searched to a Monday police statement.",
+          "figure": "68 premises",
+          "comparison": "63 private residences and 5 commercial properties; the vehicle was separate",
+          "kind": "number",
+          "source": "All Football",
+          "url": "https://m.dongqiudi.com/en/news/298040",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F16"
+        },
+        {
+          "claim": "An earlier AP account put the number of locations searched at more than 30.",
+          "figure": "More than 30 locations",
+          "comparison": "An earlier, less specific count than the later reported total of 68 premises",
+          "kind": "counter",
+          "source": "Associated Press via Newsday",
+          "url": "https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712",
+          "date": "November 29, 2026",
+          "confidence": "reported",
+          "id": "F17"
+        },
+        {
+          "claim": "AP reported that police arrested four people at the Dresden stadium on Saturday.",
+          "figure": "4 arrested",
+          "comparison": "",
+          "kind": "number",
+          "source": "Associated Press via Newsday",
+          "url": "https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712",
+          "date": "November 28, 2026",
+          "confidence": "reported",
+          "id": "F18"
+        },
+        {
+          "claim": "AP reported that three of the four people arrested at the stadium were placed in pre-trial detention.",
+          "figure": "3 placed in pre-trial detention",
+          "comparison": "Three of the four people arrested at the stadium",
+          "kind": "consequence",
+          "source": "Associated Press via Newsday",
+          "url": "https://www.newsday.com/sports/soccer/police-operation-dresden-ultras-fans-germany-s80712",
+          "date": "November 28, 2026",
+          "confidence": "reported",
+          "id": "F19"
+        },
+        {
+          "claim": "AP reported one more arrest on Sunday, bringing the reported weekend total to five.",
+          "figure": "1 on Sunday; 5 across the weekend",
+          "comparison": "Four on Saturday and one on Sunday",
+          "kind": "timeline",
+          "source": "Associated Press via FOX Sports",
+          "url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+          "date": "November 28\u201329, 2026",
+          "confidence": "reported",
+          "id": "F20"
+        },
+        {
+          "claim": "All Football reported that police were investigating 87 suspected members of Ultras Dynamo.",
+          "figure": "87 suspected members",
+          "comparison": "",
+          "kind": "number",
+          "source": "All Football",
+          "url": "https://m.dongqiudi.com/en/news/298040",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F21"
+        },
+        {
+          "claim": "AP reported that police were seeking evidence related to what police described as a criminal organization.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Associated Press via FOX Sports",
+          "url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F22"
+        },
+        {
+          "claim": "AP attributed to police the allegation that Ultras Dynamo members had been involved in violent altercations with rival fan groups.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "Associated Press via FOX Sports",
+          "url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F23"
+        },
+        {
+          "claim": "Yahoo Sports reported that 6,000 away tickets had been sold to Dresden supporters.",
+          "figure": "6,000 away tickets",
+          "comparison": "The full away allocation, according to TAG24",
+          "kind": "number",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/soccer/articles/stuttgart-fans-silent-during-cup-130338991.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F24"
+        },
+        {
+          "claim": "AP cited media reports that Dresden supporters had called off their planned march to the stadium in protest at the police measures.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "Associated Press via FOX Sports",
+          "url": "https://www.foxsports.com/articles/soccer/stuttgart-ultras-declare-solidarity-with-alleged-dresden-hooligans-after-massive-police-raids",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F25"
+        },
+        {
+          "claim": "TAG24 reported that police had seized a large Dresden ultras banner.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "TAG24",
+          "url": "https://www.tag24.de/sport/fussball/verein/sg-dynamo-dresden/ultras-dynamo-auswaertiger-support-beim-dfb-pokal-gefaehrdet-nach-razzia-und-fahnen-einkassierung-3553409",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F26"
+        },
+        {
+          "claim": "TAG24 reported that organized Dresden support at the cup tie was expected not to go ahead after the raid and banner seizure.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "TAG24",
+          "url": "https://www.tag24.de/sport/fussball/verein/sg-dynamo-dresden/ultras-dynamo-auswaertiger-support-beim-dfb-pokal-gefaehrdet-nach-razzia-und-fahnen-einkassierung-3553409",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F27"
+        },
+        {
+          "claim": "TAG24 floated around 500 Dresden fans as a possible low turnout, not an attendance count.",
+          "figure": "About 500 fans",
+          "comparison": "Against 6,000 away tickets sold; the turnout figure was speculative",
+          "kind": "counter",
+          "source": "TAG24",
+          "url": "https://www.tag24.de/sport/fussball/verein/sg-dynamo-dresden/ultras-dynamo-auswaertiger-support-beim-dfb-pokal-gefaehrdet-nach-razzia-und-fahnen-einkassierung-3553409",
+          "date": "December 1, 2026",
+          "confidence": "estimate",
+          "id": "F28"
+        },
+        {
+          "claim": "Bundesliga\u2019s historical guide describes Dynamo Dresden as East Germany\u2019s most successful club.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Bundesliga",
+          "url": "https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F29"
+        },
+        {
+          "claim": "Dynamo Dresden won eight league titles in East Germany.",
+          "figure": "8 league titles",
+          "comparison": "",
+          "kind": "number",
+          "source": "Bundesliga",
+          "url": "https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F30"
+        },
+        {
+          "claim": "Dynamo Dresden won seven cup titles in East Germany.",
+          "figure": "7 cup titles",
+          "comparison": "",
+          "kind": "number",
+          "source": "Bundesliga",
+          "url": "https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F31"
+        },
+        {
+          "claim": "Bundesliga\u2019s historical guide lists 98 matches for Dynamo Dresden in UEFA competitions.",
+          "figure": "98 UEFA competition matches",
+          "comparison": "",
+          "kind": "number",
+          "source": "Bundesliga",
+          "url": "https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F32"
+        },
+        {
+          "claim": "Dynamo Dresden had 26,076 club members in June 2023.",
+          "figure": "26,076 members",
+          "comparison": "",
+          "kind": "number",
+          "source": "Bundesliga",
+          "url": "https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217",
+          "date": "June 2023",
+          "confidence": "confirmed",
+          "id": "F33"
+        },
+        {
+          "claim": "A Dresden supporter display at a third-division match against Magdeburg covered about 13,000 square metres.",
+          "figure": "About 13,000 square metres",
+          "comparison": "Then the largest supporter display recorded at a European match, according to Bundesliga",
+          "kind": "number",
+          "source": "Bundesliga",
+          "url": "https://www.bundesliga.com/en/bundesliga/news/dynamo-dresden-club-by-club-historical-guide-24217",
+          "date": "October 2015",
+          "confidence": "confirmed",
+          "id": "F34"
+        },
+        {
+          "claim": "Deutsche Welle reported that police raided 28 Dresden supporters\u2019 homes after a 2018 march protesting football\u2019s over-commercialization.",
+          "figure": "28 homes raided",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/dynamo-dresden-and-the-soko-dynamo-58-affected-but-they-mean-all-of-us/a-51033143",
+          "date": "2018",
+          "confidence": "reported",
+          "id": "F35"
+        },
+        {
+          "claim": "Deutsche Welle reported that the investigation following the 2018 march later expanded to 58 fans.",
+          "figure": "58 fans",
+          "comparison": "",
+          "kind": "number",
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/dynamo-dresden-and-the-soko-dynamo-58-affected-but-they-mean-all-of-us/a-51033143",
+          "date": "After the 2018 march",
+          "confidence": "reported",
+          "id": "F36"
+        },
+        {
+          "claim": "A Dresden supporters\u2019 solidarity committee argued that the investigation following the 2018 march threatened the wider active fan scene.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "Deutsche Welle",
+          "url": "https://www.dw.com/en/dynamo-dresden-and-the-soko-dynamo-58-affected-but-they-mean-all-of-us/a-51033143",
+          "date": "",
+          "confidence": "reported",
+          "id": "F37"
+        },
+        {
+          "claim": "BBC Sport listed Stuttgart with five German Cup goals that season before the Dresden tie.",
+          "figure": "5 goals",
+          "comparison": "",
+          "kind": "number",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.com/sport/football/live/cw62pnqzne54t",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F38"
+        },
+        {
+          "claim": "BBC Sport listed Dresden with eight German Cup goals that season before the Stuttgart tie.",
+          "figure": "8 goals",
+          "comparison": "3 more goals than Stuttgart, or 60% more",
+          "kind": "number",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.com/sport/football/live/cw62pnqzne54t",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F39"
+        },
+        {
+          "claim": "Stuttgart won the teams\u2019 previous listed German Cup meeting 1\u20130.",
+          "figure": "1\u20130",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.com/sport/football/live/cw62pnqzne54t",
+          "date": "July 29, 2022",
+          "confidence": "reported",
+          "id": "F40"
+        },
+        {
+          "claim": "Stuttgart beat Dresden 2\u20130 in their May 2020 league meeting.",
+          "figure": "2\u20130",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.com/sport/football/live/cw62pnqzne54t",
+          "date": "May 31, 2020",
+          "confidence": "reported",
+          "id": "F41"
+        },
+        {
+          "claim": "Dresden beat Stuttgart 5\u20130 in their October 2016 league meeting.",
+          "figure": "5\u20130",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "BBC Sport",
+          "url": "https://www.bbc.com/sport/football/live/cw62pnqzne54t",
+          "date": "October 15, 2016",
+          "confidence": "reported",
+          "id": "F42"
+        },
+        {
+          "claim": "The German Cup draw scheduled round-of-16 ties for December 1 and 2.",
+          "figure": "December 1 and 2",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/articles/dfb-pokal-round-16-draw-185500342.html",
+          "date": "November 1, 2026",
+          "confidence": "reported",
+          "id": "F43"
+        }
+      ],
+      "answers": [
+        {
+          "id": "what",
+          "answer": "Yahoo Sports reported that a Stuttgart ultras group planned to withhold organized support in solidarity with Dresden\u2019s ultras.",
+          "fact_ids": [
+            "F1",
+            "F3"
+          ]
+        },
+        {
+          "id": "who",
+          "answer": "VfB Stuttgart were due to face Dynamo Dresden on the pitch, while Stuttgart\u2019s Ultras Schwabensturm 2002 planned to stand with Dresden\u2019s Ultras Dynamo.",
+          "fact_ids": [
+            "F1",
+            "F3",
+            "F5"
+          ]
+        },
+        {
+          "id": "stakes",
+          "answer": "A place in the German Cup quarterfinals was at stake.",
+          "fact_ids": [
+            "F5",
+            "F8"
+          ]
+        },
+        {
+          "id": "why",
+          "answer": "Stuttgart\u2019s ultras said they planned the gesture in response to police measures targeting Dresden\u2019s Ultras Dynamo after the St. Pauli match.",
+          "fact_ids": [
+            "F1",
+            "F3",
+            "F9"
+          ]
+        },
+        {
+          "id": "scale",
+          "answer": "AP reported about 1,000 officers in the operation and around 450 Dresden fans held for identification, while Yahoo Sports reported 6,000 away tickets sold for the cup tie.",
+          "fact_ids": [
+            "F11",
+            "F12",
+            "F24"
+          ]
+        },
+        {
+          "id": "next",
+          "answer": "",
+          "fact_ids": []
+        },
+        {
+          "id": "where",
+          "answer": "The match was scheduled for Tuesday, December 1, 2026, at 18:00 local time at Stuttgart\u2019s MHP Arena in Bad Cannstatt.",
+          "fact_ids": [
+            "F6",
+            "F7"
+          ]
+        }
+      ],
+      "connections": [
+        "F5 -> F8: This was the round of 16, so winning the tie meant reaching the quarterfinals.",
+        "F9, F11, F12 -> F3, F1, F2: The police action in Dresden was the stated reason Stuttgart\u2019s ultras planned to withhold organized support and banners.",
+        "F1, F2 -> F3: Withholding organized support was the group\u2019s way of backing the opposing ultras; the announcement did not commit every Stuttgart fan to silence.",
+        "F26 -> F27: TAG24 linked the police raid and banner seizure to the prospect of Dresden\u2019s organized away support not going ahead.",
+        "F24 -> F28: A sold-out away allocation measures tickets sold, not the number who turned up; the lower turnout figure was only a scenario.",
+        "F18 -> F20: The four arrests were Saturday\u2019s count; the additional Sunday arrest brought the reported weekend total to five.",
+        "F13, F14 -> F16: The 63 homes and five commercial properties account for the reported 68 premises; F15 was a separate vehicle search.",
+        "F22, F23 -> F18, F20: The police allegations explain the reported investigative context; the arrests do not establish guilt."
+      ],
+      "surprise": "A Stuttgart supporters\u2019 group planned to withhold organized support at a knockout match as a show of solidarity with supporters of the team it was facing.",
+      "human_stake": "A Dresden supporter among those held at Rudolf Harbig Stadium had to remain there while police established identities; the reporting does not say how long any individual was held.",
+      "viewer_relevance": "At today\u2019s cup tie, a quieter stand was part of one group\u2019s plan to stand with rival supporters, not evidence that the crowd cared less.",
+      "open_questions": [
+        "Did Ultras Schwabensturm carry out the planned withdrawal of organized support and banners, and how quiet was its section?",
+        "How long was the withdrawal meant to last, and how many Stuttgart supporters planned to take part?",
+        "What was the final score, what was the match\u2019s turning point, and what happens next for each club in the cup?",
+        "How many Dresden supporters attended, and did their march or organized away support go ahead?",
+        "What was the detailed legal basis for the police operation, and what findings, if any, followed the allegations?",
+        "How long were individual fans held, and what other personal effects did the operation have?"
+      ],
+      "visual_world": [
+        "Wide shot of a football stand with a chanting crowd, clearly labeled as illustration",
+        "Rows of supporters standing on concrete terraces",
+        "Hands holding plain scarves above heads",
+        "A pitch-side railing without banners",
+        "A rolled fabric banner beside stadium steps",
+        "Away supporters filing through turnstiles",
+        "A match ticket being scanned at a stadium gate",
+        "A street leading toward a stadium entrance"
+      ],
+      "follow_up": []
+    }
+  },
+  "research_rounds": 1,
+  "treatment": {
+    "logline": "As VfB Stuttgart and Dynamo Dresden meet in today\u2019s German Cup round of 16, one Stuttgart supporters\u2019 group plans to withhold its organized backing to stand with the fans on the other side.",
+    "central_question": "Why would a Stuttgart supporters\u2019 group go quiet in a knockout match to back the opposing fans?",
+    "surprise": "Stuttgart\u2019s Ultras Schwabensturm 2002 planned to withhold organized support and leave its banners down as a show of solidarity with Dresden\u2019s Ultras Dynamo.",
+    "viewer_stakes": "If you\u2019re watching the cup tie, a quieter section needn\u2019t mean the fans care less: one group planned to make a point by withholding the support you\u2019d normally hear and see.",
+    "subscribe_promise": "Signal & Story connects what you hear in the stands to what happened outside the match, and separates what supporters planned from what\u2019s confirmed.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "A Stuttgart fan group plans to go quiet for Dresden\u2019s fans.",
+        "fact_ids": [
+          "F1",
+          "F3"
+        ],
+        "answers": [],
+        "seconds": 4.0,
+        "visual": "Open on a generic chanting football stand and cut the crowd audio sharply; label the shot and sound cut as illustration, not match footage."
+      },
+      {
+        "purpose": "setup",
+        "point": "After Leo\u2019s sign-on, place VfB Stuttgart and Dynamo Dresden in today\u2019s German Cup round of 16 at Stuttgart\u2019s MHP Arena in Bad Cannstatt.",
+        "fact_ids": [
+          "F5",
+          "F6",
+          "F7"
+        ],
+        "answers": [
+          "where"
+        ],
+        "seconds": 9.0,
+        "visual": "Leo on camera for the sign-on, then a fixture card held long enough to read: VfB Stuttgart vs. Dynamo Dresden | Tuesday, Dec. 1, 2026 | 18:00 local | MHP Arena, Bad Cannstatt."
+      },
+      {
+        "purpose": "stakes",
+        "point": "The winner reaches the quarterfinals, but Yahoo Sports reports that Stuttgart\u2019s Ultras Schwabensturm 2002 planned to withhold organized support to back Dresden\u2019s Ultras Dynamo.",
+        "fact_ids": [
+          "F1",
+          "F3",
+          "F5",
+          "F8"
+        ],
+        "answers": [
+          "what",
+          "who",
+          "stakes"
+        ],
+        "seconds": 10.0,
+        "visual": "Show the fixture feeding into a quarterfinal bracket slot, then match the two supporters\u2019 group names to their clubs on a card marked \u2018Planned gesture.\u2019"
+      },
+      {
+        "purpose": "evidence",
+        "point": "The plan followed a police operation after Dresden\u2019s home match against St. Pauli that involved about 1,000 officers and saw around 450 Dresden fans held so police could establish their identities.",
+        "fact_ids": [
+          "F3",
+          "F9",
+          "F11",
+          "F12"
+        ],
+        "answers": [
+          "scale"
+        ],
+        "seconds": 12.0,
+        "visual": "Use a Saturday timeline and a sourced stat card, revealing \u2018About 1,000 officers\u2019 and \u2018Around 450 fans held for identification\u2019 one at a time."
+      },
+      {
+        "purpose": "escalation",
+        "point": "Police alleged that Ultras Dynamo members had been involved in violent altercations with rival fan groups, while Stuttgart\u2019s ultras described the operation as a blow to fan culture.",
+        "fact_ids": [
+          "F3",
+          "F4",
+          "F23"
+        ],
+        "answers": [
+          "why"
+        ],
+        "seconds": 12.0,
+        "visual": "Use two clearly labeled cards, \u2018Police allegation\u2019 and \u2018Stuttgart ultras\u2019 response,\u2019 with the group\u2019s phrase \u2018a massive blow to German fan culture\u2019 on the second."
+      },
+      {
+        "purpose": "rehook",
+        "point": "All 6,000 away tickets were reported sold, but that tells you how many tickets were bought, not how many Dresden fans would turn up or whether they would cheer together.",
+        "fact_ids": [
+          "F24",
+          "F27",
+          "F28"
+        ],
+        "answers": [
+          "scale"
+        ],
+        "seconds": 10.0,
+        "visual": "Show an illustrative ticket scan, then hold \u20186,000 away tickets sold\u2019 on screen with \u2018Not an attendance count\u2019 beneath it."
+      },
+      {
+        "purpose": "payoff",
+        "point": "In response to the police operation, Stuttgart\u2019s ultras planned to keep their banners down and withhold organized cheering as a show of solidarity, not to speak for the whole stadium.",
+        "fact_ids": [
+          "F1",
+          "F2",
+          "F3",
+          "F9"
+        ],
+        "answers": [
+          "why"
+        ],
+        "seconds": 12.0,
+        "visual": "Cut from a rolled banner to a bare pitch-side railing, both labeled as illustration, while highlighting the Stuttgart group\u2019s name rather than the entire home stand."
+      },
+      {
+        "purpose": "takeaway",
+        "point": "If the stand sounds quieter, don\u2019t assume apathy or a stadium-wide protest: whether the group followed through, for how long, and with how many fans is unconfirmed.",
+        "fact_ids": [
+          "F1",
+          "F2",
+          "F3"
+        ],
+        "answers": [],
+        "seconds": 10.0,
+        "visual": "Return to the opening stand shot with a simple overlay: \u2018One group\u2019s plan; not a confirmed match event.\u2019"
+      },
+      {
+        "purpose": "question",
+        "point": "Ask whether viewers would join their own supporters\u2019 group in going quiet to back the away fans in a knockout match.",
+        "fact_ids": [
+          "F1",
+          "F3",
+          "F5"
+        ],
+        "answers": [],
+        "seconds": 6.0,
+        "visual": "Show a split screen of generic home and away terraces, then repeat the opening sound cut."
+      }
+    ],
+    "runtime_reason": "The 85-second cut gives the fixture and sign-on room to land, lets each of the three scale figures register, and distinguishes the group\u2019s intended gesture from what anyone can confirm about the crowd.",
+    "runtime_s": 85,
+    "notes": []
+  },
+  "target_duration_s": 85,
+  "script": {
+    "title": "Why Stuttgart Fans Planned to Go Quiet",
+    "description": "A Stuttgart supporters\u2019 group planned to withhold organized backing in solidarity with Dresden\u2019s ultras. Sources: Yahoo Sports, Associated Press via FOX Sports and Newsday, Bundesliga, FotMob and TAG24. #DFBPokal #Stuttgart #DynamoDresden #Football #FanCulture",
+    "narration": "A Stuttgart fan group plans to go quiet in a knockout match... for the fans on the other side. I'm Leo Brooks, for Signal and Story. Stuttgart face Dynamo Dresden today at the MHP Arena in Bad Cannstatt, with kickoff set for six in the evening local time. It's the German Cup round of sixteen, with a place in the quarterfinals on the line. But Yahoo Sports says Stuttgart's Ultras Schwabensturm planned to withhold organized support in solidarity with Dresden's Ultras Dynamo. Here's why. After Dresden's home match against St. Pauli, a police operation targeted the Dresden group. About one thousand officers were involved, and police held around four hundred and fifty Dresden fans to establish their identities. Police allege members of Ultras Dynamo had been involved in violent clashes with rival fan groups. Stuttgart's ultras called the operation a massive blow to German fan culture. All six thousand away tickets were sold, but that doesn't tell us how many Dresden fans will turn up. And the Stuttgart group planned to leave its pitch-side banners down as well as withhold organized cheering. So if their section sounds quieter, it could be solidarity, not a lack of passion - but we don't know if the group followed through. Would you go quiet in a knockout match to back the away fans?",
+    "beats": [
+      {
+        "kind": "hook",
+        "section": "hook",
+        "vo": "A Stuttgart fan group plans to go quiet in a knockout match... for the fans on the other side.",
+        "text": "Illustration: crowd and sound cut",
+        "kicker": "A different kind of support",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "football crowd chanting stadium wide",
+          "football supporters terrace cheering"
+        ],
+        "emphasis": [
+          "the fans on the other side"
+        ],
+        "fact_ids": [
+          "F1",
+          "F3",
+          "F5"
+        ]
+      },
+      {
+        "kind": "title",
+        "section": "context",
+        "vo": "I'm Leo Brooks, for Signal and Story. Stuttgart face Dynamo Dresden today at the MHP Arena in Bad Cannstatt, with kickoff set for six in the evening local time.",
+        "text": "Stuttgart vs. Dynamo Dresden",
+        "kicker": "Dec. 1 \u00b7 18:00 local",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Bundesliga; FotMob; TAG24",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "football stadium exterior evening",
+          "football pitch stadium lights"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F5",
+          "F6",
+          "F7"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "context",
+        "vo": "It's the German Cup round of sixteen, with a place in the quarterfinals on the line.",
+        "text": "Winner reaches the quarterfinals",
+        "kicker": "German Cup",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Bundesliga",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "football match stadium wide",
+          "football players walking onto pitch"
+        ],
+        "emphasis": [
+          "quarterfinals"
+        ],
+        "fact_ids": [
+          "F5",
+          "F8"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "context",
+        "vo": "But Yahoo Sports says Stuttgart's Ultras Schwabensturm planned to withhold organized support in solidarity with Dresden's Ultras Dynamo. Here's why.",
+        "text": "One group\u2019s planned gesture",
+        "kicker": "Support across the divide",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Yahoo Sports; Associated Press via FOX Sports",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "football supporters holding scarves",
+          "football fans stadium terrace"
+        ],
+        "emphasis": [
+          "in solidarity"
+        ],
+        "fact_ids": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "evidence",
+        "vo": "After Dresden's home match against St. Pauli, a police operation targeted the Dresden group.",
+        "text": "Police operation in Dresden",
+        "kicker": "The backstory",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Stuttgarter Nachrichten; Associated Press via FOX Sports",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "police officers outside football stadium",
+          "stadium entrance police crowd"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F3",
+          "F9"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "evidence",
+        "vo": "About one thousand officers were involved, and police held around four hundred and fifty Dresden fans to establish their identities.",
+        "text": "",
+        "kicker": "Dresden operation",
+        "value": "About 1,000",
+        "value_cue": "About one thousand",
+        "label": "officers involved \u00b7 around 450 fans held for identification",
+        "source": "Associated Press via Newsday",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "police officers outside stadium",
+          "football stadium gates crowd"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F11",
+          "F12"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "turn",
+        "vo": "Police allege members of Ultras Dynamo had been involved in violent clashes with rival fan groups. Stuttgart's ultras called the operation a massive blow to German fan culture.",
+        "text": "Police allegation; ultras\u2019 response",
+        "kicker": "Two perspectives",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Associated Press via FOX Sports",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "football stadium exterior police",
+          "football supporters holding plain scarves"
+        ],
+        "emphasis": [
+          "a massive blow to German fan culture"
+        ],
+        "fact_ids": [
+          "F23",
+          "F4"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "rehook",
+        "vo": "All six thousand away tickets were sold, but that doesn't tell us how many Dresden fans will turn up.",
+        "text": "",
+        "kicker": "Away allocation",
+        "value": "6,000",
+        "value_cue": "six thousand",
+        "label": "away tickets sold \u00b7 not an attendance count",
+        "source": "Yahoo Sports; TAG24",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "football ticket scan stadium entrance",
+          "supporters entering stadium turnstiles"
+        ],
+        "emphasis": [
+          "doesn't tell us how many"
+        ],
+        "fact_ids": [
+          "F24"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "payoff",
+        "vo": "And the Stuttgart group planned to leave its pitch-side banners down as well as withhold organized cheering.",
+        "text": "Illustration: banners left down",
+        "kicker": "The planned gesture",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Associated Press via FOX Sports; Yahoo Sports",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "rolled fabric banner stadium steps",
+          "empty railing football stadium"
+        ],
+        "emphasis": [
+          "banners down"
+        ],
+        "fact_ids": [
+          "F1",
+          "F2"
+        ]
+      },
+      {
+        "kind": "end",
+        "section": "ending",
+        "vo": "So if their section sounds quieter, it could be solidarity, not a lack of passion - but we don't know if the group followed through. Would you go quiet in a knockout match to back the away fans?",
+        "text": "Would you go quiet for them?",
+        "kicker": "One group\u2019s plan",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "Would you go quiet for them?",
+        "cta_cue": "Would you go quiet in a knockout match to back the away fans?",
+        "turn": false,
+        "queries": [
+          "football stadium supporters wide",
+          "football fans terrace scarves"
+        ],
+        "emphasis": [
+          "solidarity, not a lack of passion"
+        ],
+        "fact_ids": [
+          "F1",
+          "F2",
+          "F3"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "clarity": 5,
+      "emotional_arc": 6,
+      "value": 7,
+      "novelty": 7,
+      "factuality": 9,
+      "pacing": 5,
+      "cta": 8
+    },
+    "issues": [
+      {
+        "id": "n1",
+        "beat": 8,
+        "criterion": "pacing",
+        "severity": "major",
+        "problem": "The 6,000-ticket figure should raise the stakes for what viewers might hear. Instead, the attendance disclaimer stops the story just as the police response gives it momentum.",
+        "fix": "Replace the VO with: \u201cDresden sold all six thousand away tickets. But TAG24 reported that after the raid and the seizure of a Dresden banner, the away fans\u2019 organized chants weren\u2019t expected to go ahead.\u201d Keep \u201cTickets sold, not attendance\u201d on screen."
+      },
+      {
+        "id": "n2",
+        "beat": 2,
+        "criterion": "pacing",
+        "severity": "major",
+        "problem": "The sign-on and fixture logistics drain the energy of the sound cut. The knockout stakes arrive a beat later, and the scale of the police operation arrives much later.",
+        "fix": "Merge beats 2 and 3: \u201cI'm Leo Brooks, for Signal and Story. Stuttgart host Dresden at six tonight at the MHP Arena. Winner goes to the German Cup quarterfinals. But this protest goes back to a police operation involving about a thousand officers.\u201d Keep Bad Cannstatt on the fixture card and save the 450 fans held for the evidence beat."
+      },
+      {
+        "id": "n3",
+        "beat": 9,
+        "criterion": "clarity",
+        "severity": "major",
+        "problem": "The payoff adds banners with an \u201cAnd,\u201d rather than making clear why leaving them down was part of the same gesture. The ending then switches from a pre-match setup to a retrospective caveat.",
+        "fix": "Replace the payoff and takeaway with: \u201cThat\u2019s why this Stuttgart group planned to leave its banners down and skip the chants: to stand with Dresden\u2019s supporters. If that section goes quiet, it might be making a point.\u201d Keep \u201cOne group\u2019s plan\u201d on screen, then go straight to the existing question."
+      },
+      {
+        "id": "n4",
+        "beat": 4,
+        "criterion": "clarity",
+        "severity": "minor",
+        "problem": "Two unfamiliar group names and the phrase \u201cwithhold organized support in solidarity\u201d make a simple idea harder to catch on one listen.",
+        "fix": "Say: \u201cYahoo Sports says one Stuttgart supporters\u2019 group plans to skip its usual chants to back Dynamo Dresden\u2019s fan group.\u201d Put both group names on screen next to their clubs."
+      }
+    ],
+    "rulings": [],
+    "unsupported_claims": [],
+    "strongest_moment": "The opening roar cutting to silence makes the reversal audible: in a knockout match, one home supporters\u2019 group plans to go quiet for the people backing the other team.",
+    "ship_condition": "Turn the 6,000-ticket beat into a causal re-hook: explain why Dresden\u2019s organized chants were in doubt, then show how Stuttgart\u2019s planned silence was a response.",
+    "summary": "The sound-cut hook and closing question work, and the script keeps the plan scoped to one group. The police figures add real reporting. But the fixture readout slows the opening, and the middle turns its best crowd contrast into a disclaimer. Make the sold-out allocation set up what viewers might not hear, and the ending will feel like a payoff rather than a recap.",
+    "weighted": 6.81,
+    "lint": [],
+    "verdict": "ok",
+    "arbitration": {
+      "decision": "ship",
+      "reason": "The fixture readout and the 6,000-ticket disclaimer slow the story, but the sound cut gives viewers a reason to stay: why would home fans go quiet for the other side? The police operation and the Stuttgart group\u2019s response answer that question, while the ending makes clear the gesture was planned, not confirmed.",
+      "expected_impact": "Viewers come away hearing a quiet stand differently: for one Stuttgart supporters\u2019 group, holding back its usual chants and banners was meant as a show of solidarity, not a lack of passion."
+    }
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 6.81,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 7,
+        "clarity": 5,
+        "emotional_arc": 6,
+        "value": 7,
+        "novelty": 7,
+        "factuality": 9,
+        "pacing": 5,
+        "cta": 8
+      },
+      "notes": 4
+    }
+  ],
+  "negotiation": {
+    "result": "exhausted",
+    "revisions": 0,
+    "arbitration": {
+      "decision": "ship",
+      "reason": "The fixture readout and the 6,000-ticket disclaimer slow the story, but the sound cut gives viewers a reason to stay: why would home fans go quiet for the other side? The police operation and the Stuttgart group\u2019s response answer that question, while the ending makes clear the gesture was planned, not confirmed.",
+      "expected_impact": "Viewers come away hearing a quiet stand differently: for one Stuttgart supporters\u2019 group, holding back its usual chants and banners was meant as a show of solidarity, not a lack of passion."
+    },
+    "transcript": []
+  },
+  "cold_viewer": {
+    "understood": true,
+    "retell": "Stuttgart\u2019s Ultras Schwabensturm planned to withhold organized cheering and keep banners down during the German Cup match against Dynamo Dresden, in solidarity with Dresden\u2019s ultras after a police operation detained around 450 Dresden fans.",
+    "opening_promise": "The opening says a Stuttgart fan group plans to go quiet in a knockout match to support fans on the other side; the script then explains the planned protest and its reason.",
+    "ending_payoff": "The ending says a quieter section could signal solidarity, but whether the group followed through is unknown.",
+    "confusion": "",
+    "learned": "Stuttgart\u2019s ultras also planned to leave their pitch-side banners down, not just stop organized cheering.",
+    "number": "Around 450 Dresden fans were held by police to establish their identities.",
+    "answers": [
+      {
+        "id": "what",
+        "heard": "Stuttgart\u2019s ultras planned to withhold organized cheering and leave their pitch-side banners down during the match."
+      },
+      {
+        "id": "who",
+        "heard": "Stuttgart\u2019s Ultras Schwabensturm planned the protest in solidarity with Dynamo Dresden\u2019s Ultras Dynamo, after a police operation targeted the Dresden group."
+      },
+      {
+        "id": "stakes",
+        "heard": "A place in the German Cup quarterfinals was on the line."
+      },
+      {
+        "id": "why",
+        "heard": "The plan followed a police operation after Dresden\u2019s match against St. Pauli; Stuttgart\u2019s ultras called it a massive blow to German fan culture."
+      },
+      {
+        "id": "scale",
+        "heard": "Around 450 Dresden fans were held by police to establish their identities."
+      },
+      {
+        "id": "next",
+        "heard": "The match was due to be played that day, but the script says it is unknown whether the group followed through."
+      },
+      {
+        "id": "where",
+        "heard": "At the MHP Arena in Bad Cannstatt, Stuttgart, with kickoff set for six in the evening local time; the script calls it the German Cup round of sixteen."
+      }
+    ],
+    "presenter": "Leo Brooks, for Signal and Story.",
+    "worth_following": true,
+    "why": "The script gives concrete details about the police operation and the planned form of protest, beyond a generic match headline.",
+    "readings": "1/1 clear",
+    "unanswered": [],
+    "unspoken_figures": {}
+  },
+  "sound_plan": {
+    "voice_persona": "energetic",
+    "direction": {
+      "character": "Leo Brooks, an engaged sports correspondent talking to one football fan, with respect for supporters on both sides.",
+      "affect": "Empathetic, alert and genuinely curious.",
+      "tone": "Conversational sports energy, restrained around the police operation and careful with what remains unconfirmed.",
+      "pacing": "Around 160 words per minute; lift for the knockout stakes, then slow for the reported gesture and its context.",
+      "emotional_arc": "Start with the anticipation of a big match, pull back into curiosity at the planned silence, approach the disputed context soberly, and end with an open, thoughtful question.",
+      "emphasis": "Use selective, natural stress rather than punching every football term or number.",
+      "breath_and_pauses": "Let the hook breathe before 'for the fans'; pause briefly before the police allegation and the final question. Leave space without making the silence theatrical."
+    },
+    "delivery": {
+      "0": {
+        "emotion": "intrigued anticipation",
+        "pace": "measured",
+        "stress": [
+          "quiet",
+          "other side"
+        ],
+        "note": "Begin with match-day energy, then soften on the contrast."
+      },
+      "1": {
+        "emotion": "welcoming focus",
+        "pace": "conversational",
+        "stress": [
+          "today"
+        ],
+        "note": "Give the sign-on warmth, then move cleanly through the details."
+      },
+      "2": {
+        "emotion": "sporting anticipation",
+        "pace": "brisk",
+        "stress": [
+          "quarterfinals"
+        ],
+        "note": "Lift slightly on the stakes."
+      },
+      "3": {
+        "emotion": "curious empathy",
+        "pace": "measured",
+        "stress": [
+          "Yahoo Sports",
+          "solidarity"
+        ],
+        "note": "Make the attribution clear; invite the listener into the context."
+      },
+      "4": {
+        "emotion": "sober attention",
+        "pace": "conversational",
+        "stress": [
+          "police operation"
+        ],
+        "note": "Settle the energy without sounding ominous."
+      },
+      "5": {
+        "emotion": "concern",
+        "pace": "measured",
+        "stress": [
+          "one thousand",
+          "four hundred and fifty"
+        ],
+        "note": "Give each figure room to register."
+      },
+      "6": {
+        "emotion": "careful gravity",
+        "pace": "measured",
+        "stress": [
+          "allege",
+          "massive blow"
+        ],
+        "note": "Keep the allegation distinct from the supporters' response."
+      },
+      "7": {
+        "emotion": "measured caution",
+        "pace": "conversational",
+        "stress": [
+          "sold",
+          "doesn't"
+        ],
+        "note": "Turn gently on the uncertainty."
+      },
+      "8": {
+        "emotion": "quiet understanding",
+        "pace": "measured",
+        "stress": [
+          "banners",
+          "cheering"
+        ],
+        "note": "Keep the planned action matter-of-fact."
+      },
+      "9": {
+        "emotion": "empathetic curiosity",
+        "pace": "conversational",
+        "stress": [
+          "could",
+          "know"
+        ],
+        "note": "Land the caveat clearly, then ask the question person to person."
+      }
+    },
+    "music_query": "restrained sports drums",
+    "music_gain_db": -19.0,
+    "drop_at_turn": true,
+    "max_pause": 0.6,
+    "sfx": {
+      "whoosh": "soft whoosh",
+      "hit": "muted impact",
+      "riser": "soft drum roll",
+      "drop": "crowd fade"
+    },
+    "by_kind": {},
+    "voice_id": "verse",
+    "voice_instructions": "Character: Leo Brooks, an engaged sports correspondent talking to one football fan, with respect for supporters on both sides.\nAffect: Empathetic, alert and genuinely curious.\nTone: Conversational sports energy, restrained around the police operation and careful with what remains unconfirmed.\nPacing: Around 160 words per minute; lift for the knockout stakes, then slow for the reported gesture and its context.\nEmotional arc: Start with the anticipation of a big match, pull back into curiosity at the planned silence, approach the disputed context soberly, and end with an open, thoughtful question.\nEmphasis: Use selective, natural stress rather than punching every football term or number.\nBreath and pauses: Let the hook breathe before 'for the fans'; pause briefly before the police allegation and the final question. Leave space without making the silence theatrical.",
+    "host": {
+      "name": "Leo Brooks",
+      "role": "Sport",
+      "voice_persona": "energetic",
+      "character": "an enthusiastic sports correspondent who respects the players and knows the stakes",
+      "voice_id": "verse",
+      "channel": "Signal & Story",
+      "sign_on": {
+        "placement": "after_hook",
+        "line": "I'm Leo Brooks, for Signal and Story."
+      }
+    }
+  },
+  "voice_track": {
+    "seconds": 78.554,
+    "beat_seconds": [
+      6.18,
+      11.38,
+      4.77,
+      9.81,
+      5.73,
+      7.71,
+      10.71,
+      5.83,
+      5.79,
+      10.64
+    ]
+  },
+  "graphic_requests": [
+    {
+      "name": "fixture_card",
+      "beat": 1,
+      "purpose": "Show the fixture and scheduled venue and kickoff after the sign-on.",
+      "inputs": "VfB Stuttgart vs. Dynamo Dresden; Tuesday, December 1, 2026; 18:00 local; MHP Arena, Bad Cannstatt. Sources: Bundesliga, FotMob, TAG24. Reveal teams at 'Stuttgart face Dynamo Dresden', venue at 'MHP Arena', and time at 'six in the evening local time'."
+    },
+    {
+      "name": "knockout_bracket",
+      "beat": 2,
+      "purpose": "Show the round-of-16 fixture feeding into a quarterfinal slot without implying a winner.",
+      "inputs": "German Cup; round of 16; Stuttgart vs. Dynamo Dresden; winner reaches the quarterfinals. Source: Bundesliga. Cues: 'round of sixteen', 'quarterfinals'."
+    },
+    {
+      "name": "supporters_gesture_card",
+      "beat": 3,
+      "purpose": "Identify the two groups and distinguish the planned gesture from a confirmed match event.",
+      "inputs": "Stuttgart: Ultras Schwabensturm; Dresden: Ultras Dynamo; planned withdrawal of organized support in solidarity. Sources: Yahoo Sports; Associated Press via FOX Sports."
+    },
+    {
+      "name": "sequential_stat_cards",
+      "beat": 5,
+      "purpose": "Reveal two sourced figures separately without implying they are comparable quantities.",
+      "inputs": "About 1,000 officers involved, cue 'About one thousand'; around 450 Dresden fans held to establish identities, cue 'around four hundred and fifty'. Source: Associated Press via Newsday."
+    },
+    {
+      "name": "perspective_cards",
+      "beat": 6,
+      "purpose": "Present the police allegation and Stuttgart ultras' response as distinct attributed perspectives.",
+      "inputs": "Police allegation: Ultras Dynamo members involved in violent clashes with rival fan groups, cue 'Police allege'. Stuttgart ultras' response: 'a massive blow to German fan culture', cue 'Stuttgart's ultras'. Source: Associated Press via FOX Sports."
+    }
+  ],
+  "template_builds": [],
+  "edit_plan": {
+    "beats": [
+      {
+        "index": 0,
+        "kind": "hook",
+        "shots": [
+          {
+            "query": "football supporters chanting",
+            "at": ""
+          },
+          {
+            "query": "football fans terrace",
+            "at": "go quiet"
+          },
+          {
+            "query": "football match stadium",
+            "at": "knockout match"
+          },
+          {
+            "query": "football away supporters",
+            "at": "the fans on the other side"
+          }
+        ],
+        "montage": true,
+        "captions": false,
+        "emphasis": [
+          "the fans on the other side"
+        ],
+        "pause_before": 0,
+        "ambience": "football crowd chant",
+        "graphic": {
+          "template": "none",
+          "title": "Illustration: crowd and sound cut; one group's plan, not a confirmed match event.",
+          "note": "Cut the illustrative crowd sound sharply at 'go quiet'.",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 1,
+        "kind": "title",
+        "shots": [
+          {
+            "query": "football presenter microphone",
+            "at": ""
+          },
+          {
+            "query": "football stadium exterior",
+            "at": "Stuttgart face"
+          },
+          {
+            "query": "football supporters scarves",
+            "at": "Dynamo Dresden"
+          },
+          {
+            "query": "football stadium entrance",
+            "at": "MHP Arena"
+          },
+          {
+            "query": "football stadium stands",
+            "at": "Bad Cannstatt"
+          },
+          {
+            "query": "football pitch stadium",
+            "at": "kickoff"
+          },
+          {
+            "query": "football stadium clock",
+            "at": "six in the evening"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [],
+        "pause_before": 0,
+        "ambience": "football stadium crowd",
+        "graphic": {
+          "template": "none",
+          "title": "",
+          "note": "",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 2,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "football match pitch",
+            "at": ""
+          },
+          {
+            "query": "football players running",
+            "at": "round of sixteen"
+          },
+          {
+            "query": "football goal net",
+            "at": "quarterfinals"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "quarterfinals"
+        ],
+        "pause_before": 0,
+        "ambience": "football match crowd",
+        "graphic": {
+          "template": "none",
+          "title": "",
+          "note": "",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 3,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "football supporters terrace",
+            "at": ""
+          },
+          {
+            "query": "football fans scarves",
+            "at": "Stuttgart's Ultras Schwabensturm"
+          },
+          {
+            "query": "football stadium railing",
+            "at": "withhold organized support"
+          },
+          {
+            "query": "football supporters scarves",
+            "at": "in solidarity"
+          },
+          {
+            "query": "football away supporters",
+            "at": "Dresden's Ultras Dynamo"
+          },
+          {
+            "query": "football stadium exterior",
+            "at": "Here's why"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "in solidarity"
+        ],
+        "pause_before": 0,
+        "ambience": "football crowd",
+        "graphic": {
+          "template": "none",
+          "title": "",
+          "note": "",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 4,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "football match stadium",
+            "at": ""
+          },
+          {
+            "query": "football players pitch",
+            "at": "against St. Pauli"
+          },
+          {
+            "query": "police stadium entrance",
+            "at": "police operation"
+          },
+          {
+            "query": "football supporters terrace",
+            "at": "the Dresden group"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [],
+        "pause_before": 0,
+        "ambience": "stadium crowd",
+        "graphic": {
+          "template": "none",
+          "title": "",
+          "note": "",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 5,
+        "kind": "stat",
+        "shots": [
+          {
+            "query": "police stadium entrance",
+            "at": ""
+          },
+          {
+            "query": "police officers stadium",
+            "at": "officers were involved"
+          },
+          {
+            "query": "football stadium gates",
+            "at": "police held"
+          },
+          {
+            "query": "football supporters entrance",
+            "at": "four hundred and fifty"
+          },
+          {
+            "query": "identity card hands",
+            "at": "establish their identities"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [],
+        "pause_before": 0,
+        "ambience": "stadium entrance crowd",
+        "graphic": {
+          "template": "none",
+          "title": "",
+          "note": "",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 6,
+        "kind": "graphic",
+        "shots": [
+          {
+            "query": "police officers stadium",
+            "at": ""
+          },
+          {
+            "query": "football supporters terrace",
+            "at": "Ultras Dynamo"
+          },
+          {
+            "query": "police stadium entrance",
+            "at": "violent clashes"
+          },
+          {
+            "query": "football fans scarves",
+            "at": "rival fan groups"
+          },
+          {
+            "query": "football supporters terrace",
+            "at": "Stuttgart's ultras"
+          },
+          {
+            "query": "football stadium railing",
+            "at": "the operation"
+          },
+          {
+            "query": "football supporters scarves",
+            "at": "massive blow"
+          },
+          {
+            "query": "football crowd stands",
+            "at": "German fan culture"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "a massive blow to German fan culture"
+        ],
+        "pause_before": 0.6,
+        "ambience": "stadium crowd",
+        "graphic": {
+          "template": "quote",
+          "title": "Stuttgart ultras' response",
+          "note": "Associated Press via FOX Sports. Police allege involvement in violent clashes; the allegation is not a finding of guilt.",
+          "highlight": 0,
+          "route": "none",
+          "items": [
+            {
+              "label": "\u201ca massive blow to German fan culture\u201d",
+              "value": 0,
+              "display": "",
+              "when": "Ultras Schwabensturm",
+              "place": "",
+              "cue": "a massive blow to German fan culture"
+            }
+          ]
+        }
+      },
+      {
+        "index": 7,
+        "kind": "graphic",
+        "shots": [
+          {
+            "query": "football tickets hands",
+            "at": ""
+          },
+          {
+            "query": "stadium ticket scanner",
+            "at": "away tickets"
+          },
+          {
+            "query": "football stadium turnstiles",
+            "at": "but"
+          },
+          {
+            "query": "football away supporters",
+            "at": "Dresden fans"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "doesn't tell us how many"
+        ],
+        "pause_before": 0,
+        "ambience": "stadium turnstile crowd",
+        "graphic": {
+          "template": "counter",
+          "title": "Away allocation",
+          "note": "Yahoo Sports; TAG24. Tickets sold are not an attendance count.",
+          "highlight": 0,
+          "route": "none",
+          "items": [
+            {
+              "label": "away tickets sold",
+              "value": 6000,
+              "display": "6,000",
+              "when": "",
+              "place": "",
+              "cue": "six thousand"
+            }
+          ]
+        }
+      },
+      {
+        "index": 8,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "football supporters terrace",
+            "at": ""
+          },
+          {
+            "query": "fabric banner rolled",
+            "at": "pitch-side banners down"
+          },
+          {
+            "query": "football stadium railing",
+            "at": "as well as"
+          },
+          {
+            "query": "football supporters scarves",
+            "at": "withhold organized cheering"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "banners down"
+        ],
+        "pause_before": 0,
+        "ambience": "football stadium crowd",
+        "graphic": {
+          "template": "none",
+          "title": "Illustration: one group's planned gesture",
+          "note": "",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 9,
+        "kind": "end",
+        "shots": [
+          {
+            "query": "football supporters terrace",
+            "at": ""
+          },
+          {
+            "query": "football fans scarves",
+            "at": "solidarity"
+          },
+          {
+            "query": "football crowd stands",
+            "at": "lack of passion"
+          },
+          {
+            "query": "football stadium railing",
+            "at": "we don't know"
+          },
+          {
+            "query": "football supporters terrace",
+            "at": "followed through"
+          },
+          {
+            "query": "football match stadium",
+            "at": "Would you go quiet"
+          },
+          {
+            "query": "football away supporters",
+            "at": "back the away fans"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "solidarity, not a lack of passion"
+        ],
+        "pause_before": 0.8,
+        "ambience": "football crowd",
+        "graphic": {
+          "template": "none",
+          "title": "Would you go quiet for them?",
+          "note": "One group's plan; not a confirmed match event.",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      }
+    ],
+    "graphic_requests": [
+      {
+        "name": "fixture_card",
+        "beat": 1,
+        "purpose": "Show the fixture and scheduled venue and kickoff after the sign-on.",
+        "inputs": "VfB Stuttgart vs. Dynamo Dresden; Tuesday, December 1, 2026; 18:00 local; MHP Arena, Bad Cannstatt. Sources: Bundesliga, FotMob, TAG24. Reveal teams at 'Stuttgart face Dynamo Dresden', venue at 'MHP Arena', and time at 'six in the evening local time'."
+      },
+      {
+        "name": "knockout_bracket",
+        "beat": 2,
+        "purpose": "Show the round-of-16 fixture feeding into a quarterfinal slot without implying a winner.",
+        "inputs": "German Cup; round of 16; Stuttgart vs. Dynamo Dresden; winner reaches the quarterfinals. Source: Bundesliga. Cues: 'round of sixteen', 'quarterfinals'."
+      },
+      {
+        "name": "supporters_gesture_card",
+        "beat": 3,
+        "purpose": "Identify the two groups and distinguish the planned gesture from a confirmed match event.",
+        "inputs": "Stuttgart: Ultras Schwabensturm; Dresden: Ultras Dynamo; planned withdrawal of organized support in solidarity. Sources: Yahoo Sports; Associated Press via FOX Sports."
+      },
+      {
+        "name": "sequential_stat_cards",
+        "beat": 5,
+        "purpose": "Reveal two sourced figures separately without implying they are comparable quantities.",
+        "inputs": "About 1,000 officers involved, cue 'About one thousand'; around 450 Dresden fans held to establish identities, cue 'around four hundred and fifty'. Source: Associated Press via Newsday."
+      },
+      {
+        "name": "perspective_cards",
+        "beat": 6,
+        "purpose": "Present the police allegation and Stuttgart ultras' response as distinct attributed perspectives.",
+        "inputs": "Police allegation: Ultras Dynamo members involved in violent clashes with rival fan groups, cue 'Police allege'. Stuttgart ultras' response: 'a massive blow to German fan culture', cue 'Stuttgart's ultras'. Source: Associated Press via FOX Sports."
+      }
+    ],
+    "thumbnail_prompt": "Vertical 9:16 documentary illustration of two brightly lit football terraces facing a green pitch, one filled with raised plain scarves and the other with supporters standing silently, a bare pitch-side railing in the foreground, vivid red and yellow accents, no identifiable people, no text, no logos.",
+    "style_note": "Fast, high-contrast sports edit. Label generic crowd, police and banner footage as illustration; do not imply it depicts the reported incident. Keep the planned gesture distinct from a confirmed outcome. Use the supplied sign-on footage if available rather than presenting stock as Leo. Hold the end question as a readable card and cue it at 'Would you go quiet'."
+  },
+  "graphics": [
+    "quote",
+    "counter"
+  ],
+  "story_path": "/home/runner/work/video-studio/video-studio/state/runs/20261201-225415-2fa0/story.json",
+  "name": "why_stuttgart_fans_planned_to_go",
+  "video": "/home/runner/work/video-studio/video-studio/state/runs/20261201-225415-2fa0/video.mp4",
+  "build_dir": "/home/runner/work/video-studio/video-studio/state/runs/20261201-225415-2fa0/build",
+  "render_log_tail": "7)\n    'police stadium entrance': 23 candidates -> station-checkpoint-kamera-grenze-4417762 (fit 7)\n    'police officers stadium': 21 candidates -> group-of-armed-police-officers-in-formation-38831087 (fit 7)\n    'football stadium gates': 13 candidates -> vibrant-crowd-at-sports-stadium-in-morocco-34686015 (fit 5)\n    'football supporters entrance': 28 candidates -> energetic-crowd-at-stadium-entrance-on-game-day-39239779 (fit 6)\n    'identity card hands': 22 candidates -> blank-identification-card-7317017 (fit 6)\n    'football supporters terrace': 26 candidates -> excited-soccer-fans-cheering-in-stadium-39711248 (fit 6)\n    'fabric banner rolled': 21 candidates -> colorful-prayer-flags-fluttering-in-forest-breeze-28902927 (fit 7)\n    'football stadium railing': 18 candidates -> lively-football-crowd-in-moroccan-stadium-34466875 (fit 6)\n    'football supporters scarves': 28 candidates -> spanish-fans-in-vibrant-jerseys-celebrate-30992041 (fit 6)\n    'football supporters terrace': 26 candidates -> excited-soccer-fans-cheering-in-stadium-39711248 (fit 6)\n    'football fans scarves': 25 candidates -> vibrant-football-fans-with-colorful-flags-35147211 (fit 8)\n    'football crowd stands': 24 candidates -> vibrant-soccer-match-with-enthusiastic-fans-34519294 (fit 8)\n    'football stadium railing': 18 candidates -> lively-football-crowd-in-moroccan-stadium-34466875 (fit 8)\n    'football supporters terrace': 26 candidates -> excited-soccer-fans-cheering-in-stadium-39711248 (fit 6)\n    'football match stadium': 21 candidates -> vibrant-soccer-stadium-crowded-with-fans-40059252 (fit 8)\n4/7 Rendering shots\n5/7 Graphics + captions + grain\n      0.0s / 81.0s\n      5.0s / 81.0s\n     10.0s / 81.0s\n     15.0s / 81.0s\n     20.0s / 81.0s\n     25.0s / 81.0s\n     30.0s / 81.0s\n     35.0s / 81.0s\n     40.0s / 81.0s\n     45.0s / 81.0s\n     50.0s / 81.0s\n     55.0s / 81.0s\n     60.0s / 81.0s\n     65.0s / 81.0s\n     70.0s / 81.0s\n     75.0s / 81.0s\n     80.0s / 81.0s\n6/7 Sound design + mix\n    freesound 'soft whoosh': 1 sound(s)\n    freesound 'muted impact': 1 sound(s)\n    freesound 'soft drum roll': 1 sound(s)\n    freesound 'crowd fade': 1 sound(s)\n    freesound 'restrained sports drums': 0 sound(s)\n    freesound 'restrained sports': 0 sound(s)\n    freesound 'restrained': 1 sound(s)\n    freesound 'football crowd chant': 1 sound(s)\n    freesound 'football stadium crowd': 1 sound(s)\n    freesound 'football match crowd': 1 sound(s)\n    freesound 'football crowd': 1 sound(s)\n    freesound 'stadium crowd': 1 sound(s)\n    freesound 'stadium entrance crowd': 0 sound(s)\n    freesound 'stadium entrance': 0 sound(s)\n    freesound 'stadium': 1 sound(s)\n    freesound 'stadium turnstile crowd': 0 sound(s)\n    freesound 'stadium turnstile': 0 sound(s)\n    narration + music + 10 ambience + 4 sfx\n    music bed: -19.0 LU vs processed VO, source 0.00\u201381.00s\n7/7 Contact sheet + credits\n\nDone: /home/runner/work/video-studio/video-studio/state/runs/20261201-225415-2fa0/video.mp4 (81.03s)\n\n",
+  "footage": {
+    "shots": 43,
+    "judged": 43,
+    "mean_fit": 6.84,
+    "min_fit": 4,
+    "misses": [
+      {
+        "query": "football stadium gates",
+        "fit": 4,
+        "why": "Packed stadium stands during a match"
+      }
+    ]
+  },
+  "media": {
+    "exists": true,
+    "duration_s": 81.033333,
+    "width": 1080,
+    "height": 1920,
+    "has_video": true,
+    "has_audio": true,
+    "audio_mean_db": -18.4,
+    "audio_max_db": -1.2,
+    "silent_ratio": 0.0,
+    "black_ratio": 0.002468120125331634,
+    "size_mb": 106.900459
+  },
+  "publish": {
+    "status": "published",
+    "url": "https://www.facebook.com/reel/1469331404648849",
+    "post_id": "1469331404648849",
+    "format": "reel",
+    "detail": "",
+    "title": "Stuttgart fans planned silence in solidarity with Dresden",
+    "description": "A Stuttgart fan group planned to go quiet after police held around 450 Dresden fans to establish their identities.\nA quiet crowd can signal solidarity, not a lack of passion.\nThe group also planned to leave its banners down at Stuttgart\u2019s MHP Arena. It\u2019s not clear whether the group followed through.\n\nWould you go quiet at a knockout match to support the away fans?\n\nSources: sports.yahoo.com, foxsports.com, bundesliga.com\n\n#Sports #Stuttgart #DynamoDresden #GermanCup #SignalAndStory",
+    "hashtags": [
+      "Sports",
+      "Stuttgart",
+      "DynamoDresden",
+      "GermanCup",
+      "SignalAndStory"
+    ],
+    "place_name": "MHP Arena",
+    "place": "",
+    "ai_disclosure": false,
+    "dropped": [],
+    "at": "2026-12-01T23:19:59",
+    "platform": "facebook_reels"
+  },
+  "retrospective": {
+    "summary": "The sound-cut hook and concrete protest details made the story worth following: the cold viewer accurately retold why Stuttgart fans planned to go quiet and leave their banners down. Clarity and pacing both scored 5 because logistics and jargon delayed the explanation, the ticket caveat interrupted it, and the ending shifted away from the pre-match framing.",
+    "blame": [
+      {
+        "agent": "writer",
+        "failure": "Fixture logistics slowed the opening after the required sign-on, delaying the quarterfinal stakes and the reason for the protest.",
+        "severity": "major"
+      },
+      {
+        "agent": "writer",
+        "failure": "Two unfamiliar group names and abstract wording made the central action harder to process on one listen.",
+        "severity": "minor"
+      },
+      {
+        "agent": "writer",
+        "failure": "The ticket caveat broke momentum, the banner reveal read as an add-on, and the final caveat shifted out of the pre-match frame.",
+        "severity": "major"
+      },
+      {
+        "agent": "director",
+        "failure": "Selected footage of packed stands for a stadium-gates shot.",
+        "severity": "minor"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "L-d7e30527e3",
+        "agent": "writer",
+        "lesson": "Put the stakes in the hook's first sentence, keep the exact host sign-on immediately after it, then move straight to why the action matters. Save venue and kickoff details for later if they earn a place.",
+        "evidence": "The hook set up a knockout match, but the venue and kickoff came before the quarterfinal stakes, and the scale of the police operation arrived several beats later."
+      },
+      {
+        "id": "L-9c06293829",
+        "agent": "writer",
+        "lesson": "Describe a fan protest in terms viewers can hear or see before introducing unfamiliar group names. Present quiet and lowered banners together when they express the same gesture.",
+        "evidence": "The critic flagged the two group names and \u201cwithhold organized support in solidarity\u201d as hard to catch on one listen. The cold viewer singled out the lowered banners as something new they learned, but the script introduced them as an add-on."
+      },
+      {
+        "id": "L-2d23e086dd",
+        "agent": "writer",
+        "lesson": "Keep a pre-event script in the same time frame through the close. State planned actions as plans, and if a ticket-sales figure earns its place, identify it as sales without creating a separate detour about attendance.",
+        "evidence": "The critic said the attendance disclaimer stalled momentum after the police account and the final follow-through caveat sounded retrospective."
+      },
+      {
+        "id": "L-5bc40fee50",
+        "agent": "director",
+        "lesson": "Check the selected clip for the specific subject named in the shot query, not just for a related setting.",
+        "evidence": "The query for football stadium gates returned packed stands during a match and scored 4 for fit."
+      }
+    ]
+  },
+  "agent_versions": {
+    "cold_viewer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "cold_viewer@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "director": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "director@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "producer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "producer@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "publicist": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "publicist@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "showrunner": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "sound": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "sound@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor@sport": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer@sport": {
+      "version": 1,
+      "slot": "champion"
+    }
+  },
+  "lessons_shown": {
+    "director": [
+      "L-1575602307",
+      "L-77a22a9ef9"
+    ],
+    "sound": [
+      "L-de08383e67"
+    ],
+    "story_editor": [
+      "L-02d277aea1",
+      "L-05f3dc71da",
+      "L-98e8192eda",
+      "L-ae2e67928b"
+    ],
+    "writer": [
+      "L-2507d91ef0",
+      "L-2614cc1449",
+      "L-82edeff2ff",
+      "L-92bb6c8e76"
+    ]
+  },
+  "eval_case": "20261201-225415-2fa0",
+  "finished": "2026-12-01T23:20:15",
+  "cost_usd": 0.734563,
+  "cost_by_stage": {
+    "showrunner": 0.027957,
+    "research": 0.222267,
+    "fact_desk": 0.136276,
+    "follow_up_research": 0.069126,
+    "treatment": 0.044811,
+    "writing": 0.11633,
+    "script_qa": 0.000325,
+    "sound": 0.008265,
+    "voice_track": 0.034021,
+    "direction": 0.035831,
+    "render": 0.022762,
+    "publish": 0.005965,
+    "overhead": 4e-06,
+    "retrospective": 0.010623
+  },
+  "ai_calls": 97,
+  "model_requests": 121,
+  "rework": {
+    "script_repairs": 0,
+    "voice_takes": 1,
+    "renders": 1,
+    "direction_runs": 1,
+    "follow_up_research": 1,
+    "template_builds": 0,
+    "writer_runs": 1,
+    "critic_runs": 1
+  },
+  "export_errors": [],
+  "errors": []
+}

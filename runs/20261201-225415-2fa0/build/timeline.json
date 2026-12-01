@@ -1,0 +1,2330 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 190,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 27,
+    "queries": [
+     "football supporters chanting"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-supporters-chanting/32337290.mp4",
+    "in": 6.567,
+    "speed": 1.0,
+    "luma": 97.3,
+    "query": "football supporters chanting",
+    "credit": {
+     "author": "Sami  Abdullah",
+     "url": "https://www.pexels.com/video/energetic-stadium-crowd-with-vibrant-flags-32337290/"
+    },
+    "fit": 8,
+    "why": "Dense supporters waving yellow and red flags",
+    "judged": "vision",
+    "motion": "loop"
+   },
+   {
+    "start": 27,
+    "frames": 27,
+    "queries": [
+     "football fans terrace"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-fans-terrace/35117249.mp4",
+    "in": 14.65,
+    "speed": 1.0,
+    "luma": 90.5,
+    "query": "football fans terrace",
+    "credit": {
+     "author": "Anna  Chip",
+     "url": "https://www.pexels.com/video/energetic-crowd-celebrating-at-soccer-stadium-35117249/"
+    },
+    "fit": 7,
+    "why": "Supporters wave flags inside stadium",
+    "judged": "vision"
+   },
+   {
+    "start": 54,
+    "frames": 27,
+    "queries": [
+     "football match stadium"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-match-stadium/39711245.mp4",
+    "in": 3.9,
+    "speed": 1.0,
+    "luma": 106.3,
+    "query": "football match stadium",
+    "credit": {
+     "author": "Hassan Ehsan",
+     "url": "https://www.pexels.com/video/vibrant-soccer-stadium-celebration-in-full-swing-39711245/"
+    },
+    "fit": 7,
+    "why": "Blue-clad fans waving flags in stands",
+    "judged": "vision"
+   },
+   {
+    "start": 81,
+    "frames": 28,
+    "queries": [
+     "football away supporters"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-away-supporters/34605059.mp4",
+    "in": 4.15,
+    "speed": 1.0,
+    "luma": 100.8,
+    "query": "football away supporters",
+    "credit": {
+     "author": "Necip Duman",
+     "url": "https://www.pexels.com/video/excited-soccer-stadium-crowd-cheering-at-match-34605059/"
+    },
+    "fit": 7,
+    "why": "Crowd of yellow-shirted football supporters",
+    "judged": "vision"
+   },
+   {
+    "start": 109,
+    "frames": 27,
+    "queries": [
+     "football supporters chanting"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-supporters-chanting/34426519.mp4",
+    "in": 6.15,
+    "speed": 1.0,
+    "luma": 97.3,
+    "query": "football supporters chanting",
+    "credit": {
+     "author": "Yunus KARA",
+     "url": "https://www.pexels.com/video/vibrant-football-fans-at-stadium-event-34426519/"
+    },
+    "fit": 8,
+    "why": "Red-and-yellow supporters waving flags",
+    "judged": "vision"
+   },
+   {
+    "start": 136,
+    "frames": 27,
+    "queries": [
+     "football fans terrace"
+    ],
+    "punch": 1,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-fans-terrace/39711248.mp4",
+    "in": 2.9,
+    "speed": 1.0,
+    "luma": 101.9,
+    "query": "football fans terrace",
+    "credit": {
+     "author": "Hassan Ehsan",
+     "url": "https://www.pexels.com/video/excited-soccer-fans-cheering-in-stadium-39711248/"
+    },
+    "fit": 7,
+    "why": "Blue-and-white supporters cheer from stands",
+    "judged": "vision"
+   },
+   {
+    "start": 163,
+    "frames": 27,
+    "queries": [
+     "football match stadium"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-match-stadium/34466875.mp4",
+    "in": 2.15,
+    "speed": 1.0,
+    "luma": 116.2,
+    "query": "football match stadium",
+    "credit": {
+     "author": "Earth Photart",
+     "url": "https://www.pexels.com/video/lively-football-crowd-in-moroccan-stadium-34466875/"
+    },
+    "fit": 6,
+    "why": "Red-clad crowd overlooking football pitch",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "A",
+    "s": 0.25,
+    "e": 0.49,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Stuttgart",
+    "s": 0.49,
+    "e": 0.83,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fan",
+    "s": 0.83,
+    "e": 1.17,
+    "timing": "transcribed"
+   },
+   {
+    "text": "group",
+    "s": 1.17,
+    "e": 1.43,
+    "timing": "transcribed"
+   },
+   {
+    "text": "plans",
+    "s": 1.43,
+    "e": 1.79,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 1.79,
+    "e": 2.05,
+    "timing": "transcribed"
+   },
+   {
+    "text": "go",
+    "s": 2.05,
+    "e": 2.27,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quiet",
+    "s": 2.27,
+    "e": 2.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 2.69,
+    "e": 2.99,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 2.99,
+    "e": 3.13,
+    "timing": "transcribed"
+   },
+   {
+    "text": "knockout",
+    "s": 3.13,
+    "e": 3.39,
+    "timing": "transcribed"
+   },
+   {
+    "text": "match...",
+    "s": 3.39,
+    "e": 3.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 4.483,
+    "e": 4.604,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 4.604,
+    "e": 4.744,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "fans",
+    "s": 4.744,
+    "e": 5.024,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "on",
+    "s": 5.024,
+    "e": 5.244,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "the",
+    "s": 5.244,
+    "e": 5.344,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "other",
+    "s": 5.344,
+    "e": 5.504,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "side.",
+    "s": 5.504,
+    "e": 5.832,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "title",
+  "start": 190,
+  "frames": 341,
+  "shots": [
+   {
+    "start": 190,
+    "frames": 96,
+    "queries": [
+     "football presenter microphone"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-presenter-microphone/40277969.mp4",
+    "in": 6.15,
+    "speed": 1.0,
+    "luma": 143.6,
+    "query": "football presenter microphone",
+    "credit": {
+     "author": "This And No Internet 25",
+     "url": "https://www.pexels.com/video/young-woman-speaking-into-microphone-indoors-40277969/"
+    },
+    "fit": 6,
+    "why": "Woman speaking into microphone at event",
+    "judged": "vision"
+   },
+   {
+    "start": 286,
+    "frames": 28,
+    "queries": [
+     "football stadium exterior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-stadium-exterior/34686015.mp4",
+    "in": 8.65,
+    "speed": 1.0,
+    "luma": 132.2,
+    "query": "football stadium exterior",
+    "credit": {
+     "author": "Earth Photart",
+     "url": "https://www.pexels.com/video/vibrant-crowd-at-sports-stadium-in-morocco-34686015/"
+    },
+    "fit": 6,
+    "why": "People outside a stadium",
+    "judged": "vision"
+   },
+   {
+    "start": 314,
+    "frames": 49,
+    "queries": [
+     "football supporters scarves"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-supporters-scarves/34466870.mp4",
+    "in": 4.15,
+    "speed": 1.0,
+    "luma": 108.2,
+    "query": "football supporters scarves",
+    "credit": {
+     "author": "Earth Photart",
+     "url": "https://www.pexels.com/video/vibrant-football-match-in-moroccan-stadium-34466870/"
+    },
+    "fit": 6,
+    "why": "Wide view of a packed football stadium",
+    "judged": "vision"
+   },
+   {
+    "start": 363,
+    "frames": 38,
+    "queries": [
+     "football stadium entrance"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-stadium-entrance/34686008.mp4",
+    "in": 2.15,
+    "speed": 1.0,
+    "luma": 125.9,
+    "query": "football stadium entrance",
+    "credit": {
+     "author": "Earth Photart",
+     "url": "https://www.pexels.com/video/crowd-gathering-at-stadium-entrance-in-morocco-34686008/"
+    },
+    "fit": 5,
+    "why": "Fans approaching a stadium entrance",
+    "judged": "vision"
+   },
+   {
+    "start": 401,
+    "frames": 43,
+    "queries": [
+     "football stadium stands"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-stadium-stands/34452587.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 108.3,
+    "query": "football stadium stands",
+    "credit": {
+     "author": "Earth Photart",
+     "url": "https://www.pexels.com/video/vibrant-football-stadium-with-fans-gathering-34452587/"
+    },
+    "fit": 8,
+    "why": "Red stands overlooking football pitch",
+    "judged": "vision"
+   },
+   {
+    "start": 444,
+    "frames": 27,
+    "queries": [
+     "football pitch stadium"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-pitch-stadium/34452592.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 109.3,
+    "query": "football pitch stadium",
+    "credit": {
+     "author": "Earth Photart",
+     "url": "https://www.pexels.com/video/panoramic-view-of-empty-soccer-stadium-34452592/"
+    },
+    "fit": 7,
+    "why": "Football pitch with red stadium seating",
+    "judged": "vision"
+   },
+   {
+    "start": 471,
+    "frames": 60,
+    "queries": [
+     "football stadium clock"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-stadium-clock/34466878.mp4",
+    "in": 6.65,
+    "speed": 1.0,
+    "luma": 108.0,
+    "query": "football stadium clock",
+    "credit": {
+     "author": "Earth Photart",
+     "url": "https://www.pexels.com/video/vibrant-football-match-in-moroccan-stadium-34466878/"
+    },
+    "fit": 8,
+    "why": "Soccer crowd inside a packed stadium",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "I'm",
+    "s": 6.432,
+    "e": 6.721,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Leo",
+    "s": 6.721,
+    "e": 6.881,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Brooks,",
+    "s": 6.881,
+    "e": 7.261,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 7.261,
+    "e": 7.821,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Signal",
+    "s": 7.821,
+    "e": 8.161,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 8.161,
+    "e": 8.621,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Story.",
+    "s": 8.621,
+    "e": 9.001,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Stuttgart",
+    "s": 9.646,
+    "e": 10.193,
+    "timing": "estimated"
+   },
+   {
+    "text": "face",
+    "s": 10.193,
+    "e": 10.553,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Dynamo",
+    "s": 10.553,
+    "e": 11.013,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Dresden",
+    "s": 11.013,
+    "e": 11.373,
+    "timing": "transcribed"
+   },
+   {
+    "text": "today",
+    "s": 11.373,
+    "e": 11.793,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 11.793,
+    "e": 12.093,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 12.093,
+    "e": 12.213,
+    "timing": "transcribed"
+   },
+   {
+    "text": "MHP",
+    "s": 12.213,
+    "e": 12.813,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Arena",
+    "s": 12.813,
+    "e": 13.073,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 13.073,
+    "e": 13.453,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bad",
+    "s": 13.453,
+    "e": 13.713,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cannstatt,",
+    "s": 13.713,
+    "e": 14.253,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 14.74,
+    "e": 14.893,
+    "timing": "estimated"
+   },
+   {
+    "text": "kickoff",
+    "s": 14.893,
+    "e": 15.353,
+    "timing": "estimated"
+   },
+   {
+    "text": "set",
+    "s": 15.353,
+    "e": 15.633,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 15.633,
+    "e": 15.813,
+    "timing": "transcribed"
+   },
+   {
+    "text": "six",
+    "s": 15.813,
+    "e": 16.012999999999998,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 16.012999999999998,
+    "e": 16.153,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 16.153,
+    "e": 16.273,
+    "timing": "transcribed"
+   },
+   {
+    "text": "evening",
+    "s": 16.273,
+    "e": 16.553,
+    "timing": "transcribed"
+   },
+   {
+    "text": "local",
+    "s": 16.553,
+    "e": 16.773,
+    "timing": "transcribed"
+   },
+   {
+    "text": "time.",
+    "s": 16.773,
+    "e": 17.193,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "text",
+  "start": 531,
+  "frames": 143,
+  "shots": [
+   {
+    "start": 531,
+    "frames": 25,
+    "queries": [
+     "football match pitch"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-match-pitch/34452603.mp4",
+    "in": 13.9,
+    "speed": 1.0,
+    "luma": 112.6,
+    "query": "football match pitch",
+    "credit": {
+     "author": "Earth Photart",
+     "url": "https://www.pexels.com/video/exciting-football-match-in-moroccan-stadium-34452603/"
+    },
+    "fit": 9,
+    "why": "Live football match in a stadium",
+    "judged": "vision"
+   },
+   {
+    "start": 556,
+    "frames": 65,
+    "queries": [
+     "football players running"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-players-running/31370183.mp4",
+    "in": 13.4,
+    "speed": 1.0,
+    "luma": 115.1,
+    "query": "football players running",
+    "credit": {
+     "author": "Usman AbdulrasheedGambo",
+     "url": "https://www.pexels.com/video/aerial-view-of-youth-soccer-match-in-action-31370183/"
+    },
+    "fit": 8,
+    "why": "Players compete in a soccer match",
+    "judged": "vision"
+   },
+   {
+    "start": 621,
+    "frames": 53,
+    "queries": [
+     "football goal net"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-goal-net/31511129.mp4",
+    "in": 5.4,
+    "speed": 1.0,
+    "luma": 128.4,
+    "query": "football goal net",
+    "credit": {
+     "author": "O\u011fuzhan \u00c7oban",
+     "url": "https://www.pexels.com/video/exciting-soccer-free-kick-goal-celebration-31511129/"
+    },
+    "fit": 8,
+    "why": "Stadium match with goal and players",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "It's",
+    "s": 17.809,
+    "e": 17.961,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 17.961,
+    "e": 18.101,
+    "timing": "transcribed"
+   },
+   {
+    "text": "German",
+    "s": 18.101,
+    "e": 18.421,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cup",
+    "s": 18.421,
+    "e": 18.641,
+    "timing": "transcribed"
+   },
+   {
+    "text": "round",
+    "s": 18.641,
+    "e": 18.901,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 18.901,
+    "e": 19.081,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sixteen,",
+    "s": 19.081,
+    "e": 19.541,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 20.017,
+    "e": 20.101,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 20.101,
+    "e": 20.241,
+    "timing": "transcribed"
+   },
+   {
+    "text": "place",
+    "s": 20.241,
+    "e": 20.481,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 20.481,
+    "e": 20.701,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 20.701,
+    "e": 20.801,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quarterfinals",
+    "s": 20.801,
+    "e": 21.341,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "on",
+    "s": 21.341,
+    "e": 21.621,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 21.621,
+    "e": 21.741,
+    "timing": "transcribed"
+   },
+   {
+    "text": "line.",
+    "s": 21.741,
+    "e": 21.98,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "text",
+  "start": 674,
+  "frames": 295,
+  "shots": [
+   {
+    "start": 674,
+    "frames": 36,
+    "queries": [
+     "football supporters terrace"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-supporters-terrace/39239777.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 101.9,
+    "query": "football supporters terrace",
+    "credit": {
+     "author": "Hassan Ehsan",
+     "url": "https://www.pexels.com/video/crowd-cheering-at-sports-stadium-event-39239777/"
+    },
+    "fit": 7,
+    "why": "Packed terrace of football supporters",
+    "judged": "vision"
+   },
+   {
+    "start": 710,
+    "frames": 84,
+    "queries": [
+     "football fans scarves"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-fans-scarves/37305130.mp4",
+    "in": 1.15,
+    "speed": 1.0,
+    "luma": 103.2,
+    "query": "football fans scarves",
+    "credit": {
+     "author": "Joolsmagools  \u00ae\ufe0f",
+     "url": "https://www.pexels.com/video/vibrant-soccer-crowd-at-stadium-37305130/"
+    },
+    "fit": 7,
+    "why": "Packed red-and-white supporter section",
+    "judged": "vision"
+   },
+   {
+    "start": 794,
+    "frames": 43,
+    "queries": [
+     "football stadium railing"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-stadium-railing/34452593.mp4",
+    "in": 5.4,
+    "speed": 1.0,
+    "luma": 96.1,
+    "query": "football stadium railing",
+    "credit": {
+     "author": "Earth Photart",
+     "url": "https://www.pexels.com/video/vibrant-stadium-scene-with-enthusiastic-crowd-34452593/"
+    },
+    "fit": 7,
+    "why": "Red-seated football stadium with foreground railing",
+    "judged": "vision"
+   },
+   {
+    "start": 837,
+    "frames": 42,
+    "queries": [
+     "football supporters scarves"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-supporters-scarves/39591860.mp4",
+    "in": 2.65,
+    "speed": 1.0,
+    "luma": 100.5,
+    "query": "football supporters scarves",
+    "credit": {
+     "author": "Alperen Sevgen",
+     "url": "https://www.pexels.com/video/vibrant-football-match-crowd-with-flags-and-banners-39591860/"
+    },
+    "fit": 7,
+    "why": "Stadium crowd watches from the stands",
+    "judged": "vision"
+   },
+   {
+    "start": 879,
+    "frames": 55,
+    "queries": [
+     "football away supporters"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-away-supporters/34605094.mp4",
+    "in": 4.9,
+    "speed": 1.0,
+    "luma": 98.2,
+    "query": "football away supporters",
+    "credit": {
+     "author": "Necip Duman",
+     "url": "https://www.pexels.com/video/cheering-fans-in-a-vibrant-football-stadium-34605094/"
+    },
+    "fit": 7,
+    "why": "Yellow-and-black supporters cheering in packed stand",
+    "judged": "vision"
+   },
+   {
+    "start": 934,
+    "frames": 35,
+    "queries": [
+     "football stadium exterior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-stadium-exterior/28892415.mp4",
+    "in": 16.65,
+    "speed": 1.0,
+    "luma": 124.8,
+    "query": "football stadium exterior",
+    "credit": {
+     "author": "David Pickup |  Advertising & Marketing  \ud83c\uddec\ud83c\udde7",
+     "url": "https://www.pexels.com/video/aerial-view-of-elland-road-stadium-in-leeds-28892415/"
+    },
+    "fit": 8,
+    "why": "Soccer stadium and pitch aerial",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "But",
+    "s": 22.58,
+    "e": 22.686,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Yahoo",
+    "s": 22.686,
+    "e": 23.026,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Sports",
+    "s": 23.026,
+    "e": 23.386,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 23.386,
+    "e": 23.766,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Stuttgart's",
+    "s": 23.766,
+    "e": 24.526,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Ultras",
+    "s": 24.526,
+    "e": 25.065,
+    "timing": "estimated"
+   },
+   {
+    "text": "Schwabensturm",
+    "s": 25.065,
+    "e": 25.604,
+    "timing": "estimated"
+   },
+   {
+    "text": "planned",
+    "s": 25.604,
+    "e": 26.143,
+    "timing": "estimated"
+   },
+   {
+    "text": "to",
+    "s": 26.143,
+    "e": 26.566,
+    "timing": "estimated"
+   },
+   {
+    "text": "withhold",
+    "s": 26.566,
+    "e": 26.946,
+    "timing": "transcribed"
+   },
+   {
+    "text": "organized",
+    "s": 26.946,
+    "e": 27.426,
+    "timing": "transcribed"
+   },
+   {
+    "text": "support",
+    "s": 27.426,
+    "e": 27.986,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 27.986,
+    "e": 28.326,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "solidarity",
+    "s": 28.326,
+    "e": 28.906,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "with",
+    "s": 28.906,
+    "e": 29.386,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Dresden's",
+    "s": 29.386,
+    "e": 29.946,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Ultras",
+    "s": 29.946,
+    "e": 30.246,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Dynamo.",
+    "s": 30.246,
+    "e": 30.546,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Here's",
+    "s": 31.241,
+    "e": 31.534,
+    "timing": "estimated"
+   },
+   {
+    "text": "why.",
+    "s": 31.534,
+    "e": 31.789,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "text",
+  "start": 969,
+  "frames": 172,
+  "shots": [
+   {
+    "start": 969,
+    "frames": 38,
+    "queries": [
+     "football match stadium"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-match-stadium/40059252.mp4",
+    "in": 1.9,
+    "speed": 1.0,
+    "luma": 101.5,
+    "query": "football match stadium",
+    "credit": {
+     "author": "Hassan Ehsan",
+     "url": "https://www.pexels.com/video/vibrant-soccer-stadium-crowded-with-fans-40059252/"
+    },
+    "fit": 5,
+    "why": "Fans watching match from stands",
+    "judged": "vision"
+   },
+   {
+    "start": 1007,
+    "frames": 46,
+    "queries": [
+     "football players pitch"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-players-pitch/34452595.mp4",
+    "in": 7.4,
+    "speed": 1.0,
+    "luma": 107.6,
+    "query": "football players pitch",
+    "credit": {
+     "author": "Earth Photart",
+     "url": "https://www.pexels.com/video/vibrant-soccer-stadium-with-cheerful-crowd-34452595/"
+    },
+    "fit": 5,
+    "why": "Stadium crowd watching a football match",
+    "judged": "vision"
+   },
+   {
+    "start": 1053,
+    "frames": 42,
+    "queries": [
+     "police stadium entrance"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/police-stadium-entrance/4417762.mp4",
+    "in": 0.9,
+    "speed": 1.0,
+    "luma": 136.7,
+    "query": "police stadium entrance",
+    "credit": {
+     "author": "Peggy Anke",
+     "url": "https://www.pexels.com/video/station-checkpoint-kamera-grenze-4417762/"
+    },
+    "fit": 7,
+    "why": "Uniformed officer at building entrance",
+    "judged": "vision"
+   },
+   {
+    "start": 1095,
+    "frames": 46,
+    "queries": [
+     "football supporters terrace"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-supporters-terrace/34590669.mp4",
+    "in": 4.9,
+    "speed": 1.0,
+    "luma": 102.8,
+    "query": "football supporters terrace",
+    "credit": {
+     "author": "Necip Duman",
+     "url": "https://www.pexels.com/video/excited-crowd-at-night-football-match-34590669/"
+    },
+    "fit": 7,
+    "why": "Yellow-and-black supporters in packed stand",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "After",
+    "s": 32.389,
+    "e": 32.655,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Dresden's",
+    "s": 32.655,
+    "e": 33.195,
+    "timing": "transcribed"
+   },
+   {
+    "text": "home",
+    "s": 33.195,
+    "e": 33.355,
+    "timing": "transcribed"
+   },
+   {
+    "text": "match",
+    "s": 33.355,
+    "e": 33.675,
+    "timing": "transcribed"
+   },
+   {
+    "text": "against",
+    "s": 33.675,
+    "e": 33.995,
+    "timing": "transcribed"
+   },
+   {
+    "text": "St.",
+    "s": 33.995,
+    "e": 34.275,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Pauli,",
+    "s": 34.495,
+    "e": 34.775,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 35.103,
+    "e": 35.195,
+    "timing": "estimated"
+   },
+   {
+    "text": "police",
+    "s": 35.195,
+    "e": 35.495,
+    "timing": "transcribed"
+   },
+   {
+    "text": "operation",
+    "s": 35.495,
+    "e": 36.155,
+    "timing": "transcribed"
+   },
+   {
+    "text": "targeted",
+    "s": 36.155,
+    "e": 36.615,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 36.615,
+    "e": 36.835,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Dresden",
+    "s": 36.835,
+    "e": 37.115,
+    "timing": "transcribed"
+   },
+   {
+    "text": "group.",
+    "s": 37.115,
+    "e": 37.455,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "stat",
+  "start": 1141,
+  "frames": 231,
+  "shots": [
+   {
+    "start": 1141,
+    "frames": 30,
+    "queries": [
+     "police stadium entrance"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/police-stadium-entrance/3405719.mp4",
+    "in": 4.4,
+    "speed": 1.0,
+    "luma": 87.4,
+    "query": "police stadium entrance",
+    "credit": {
+     "author": "George Morina",
+     "url": "https://www.pexels.com/video/wembley-park-station-entrance-3405719/"
+    },
+    "fit": 6,
+    "why": "Crowds outside Wembley entrance",
+    "judged": "vision"
+   },
+   {
+    "start": 1171,
+    "frames": 51,
+    "queries": [
+     "police officers stadium"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/police-officers-stadium/38831080.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 129.1,
+    "query": "police officers stadium",
+    "credit": {
+     "author": "Arian Ojili",
+     "url": "https://www.pexels.com/video/cadet-training-parade-outdoors-in-uniform-38831080/"
+    },
+    "fit": 7,
+    "why": "Formation of uniformed officers in helmets",
+    "judged": "vision"
+   },
+   {
+    "start": 1222,
+    "frames": 27,
+    "queries": [
+     "football stadium gates"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-stadium-gates/31343045.mp4",
+    "in": 5.4,
+    "speed": 1.0,
+    "luma": 117.9,
+    "query": "football stadium gates",
+    "credit": {
+     "author": "Hasan Y\u0131lmaz",
+     "url": "https://www.pexels.com/video/vibrant-soccer-stadium-crowd-cheering-31343045/"
+    },
+    "fit": 4,
+    "why": "Packed stadium stands during a match",
+    "judged": "vision"
+   },
+   {
+    "start": 1249,
+    "frames": 66,
+    "queries": [
+     "football supporters entrance"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-supporters-entrance/39239779.mp4",
+    "in": 8.4,
+    "speed": 1.0,
+    "luma": 119.0,
+    "query": "football supporters entrance",
+    "credit": {
+     "author": "Hassan Ehsan",
+     "url": "https://www.pexels.com/video/energetic-crowd-at-stadium-entrance-on-game-day-39239779/"
+    },
+    "fit": 6,
+    "why": "Supporters gathered at stadium entrance",
+    "judged": "vision"
+   },
+   {
+    "start": 1315,
+    "frames": 57,
+    "queries": [
+     "identity card hands"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/identity-card-hands/7317017.mp4",
+    "in": 4.4,
+    "speed": 1.0,
+    "luma": 86.0,
+    "query": "identity card hands",
+    "credit": {
+     "author": "Angela Roma",
+     "url": "https://www.pexels.com/video/blank-identification-card-7317017/"
+    },
+    "fit": 6,
+    "why": "Blank ID badge on lanyard",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "About",
+    "s": 38.123,
+    "e": 38.367,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 38.367,
+    "e": 38.747,
+    "timing": "estimated"
+   },
+   {
+    "text": "thousand",
+    "s": 38.747,
+    "e": 39.127,
+    "timing": "estimated"
+   },
+   {
+    "text": "officers",
+    "s": 39.127,
+    "e": 39.507,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 39.507,
+    "e": 39.807,
+    "timing": "transcribed"
+   },
+   {
+    "text": "involved,",
+    "s": 39.807,
+    "e": 40.227,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 40.721,
+    "e": 40.847,
+    "timing": "estimated"
+   },
+   {
+    "text": "police",
+    "s": 40.847,
+    "e": 41.167,
+    "timing": "transcribed"
+   },
+   {
+    "text": "held",
+    "s": 41.167,
+    "e": 41.467,
+    "timing": "transcribed"
+   },
+   {
+    "text": "around",
+    "s": 41.467,
+    "e": 41.747,
+    "timing": "transcribed"
+   },
+   {
+    "text": "four",
+    "s": 41.747,
+    "e": 41.957,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 41.957,
+    "e": 42.167,
+    "timing": "estimated"
+   },
+   {
+    "text": "and",
+    "s": 42.167,
+    "e": 42.377,
+    "timing": "estimated"
+   },
+   {
+    "text": "fifty",
+    "s": 42.377,
+    "e": 42.587,
+    "timing": "estimated"
+   },
+   {
+    "text": "Dresden",
+    "s": 42.587,
+    "e": 43.087,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fans",
+    "s": 43.087,
+    "e": 43.447,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 43.842,
+    "e": 43.927,
+    "timing": "estimated"
+   },
+   {
+    "text": "establish",
+    "s": 43.927,
+    "e": 44.407,
+    "timing": "transcribed"
+   },
+   {
+    "text": "their",
+    "s": 44.407,
+    "e": 44.647,
+    "timing": "transcribed"
+   },
+   {
+    "text": "identities.",
+    "s": 44.647,
+    "e": 45.087,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "graphic",
+  "start": 1372,
+  "frames": 321,
+  "shots": [
+   {
+    "start": 1372,
+    "frames": 321,
+    "queries": null,
+    "punch": 230,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Police",
+    "s": 45.83,
+    "e": 46.14,
+    "timing": "transcribed"
+   },
+   {
+    "text": "allege",
+    "s": 46.14,
+    "e": 46.48,
+    "timing": "transcribed"
+   },
+   {
+    "text": "members",
+    "s": 46.48,
+    "e": 46.88,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 46.88,
+    "e": 47.12,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Ultras",
+    "s": 47.12,
+    "e": 47.48,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Dynamo",
+    "s": 47.48,
+    "e": 47.8,
+    "timing": "transcribed"
+   },
+   {
+    "text": "had",
+    "s": 47.8,
+    "e": 48.24,
+    "timing": "transcribed"
+   },
+   {
+    "text": "been",
+    "s": 48.24,
+    "e": 48.36,
+    "timing": "transcribed"
+   },
+   {
+    "text": "involved",
+    "s": 48.36,
+    "e": 48.66,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 48.66,
+    "e": 48.88,
+    "timing": "transcribed"
+   },
+   {
+    "text": "violent",
+    "s": 48.88,
+    "e": 49.18,
+    "timing": "transcribed"
+   },
+   {
+    "text": "clashes",
+    "s": 49.18,
+    "e": 49.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 49.64,
+    "e": 49.9,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rival",
+    "s": 49.9,
+    "e": 50.34,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fan",
+    "s": 50.34,
+    "e": 50.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "groups.",
+    "s": 50.64,
+    "e": 50.94,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Stuttgart's",
+    "s": 51.551,
+    "e": 52.24,
+    "timing": "estimated"
+   },
+   {
+    "text": "ultras",
+    "s": 52.24,
+    "e": 52.54,
+    "timing": "transcribed"
+   },
+   {
+    "text": "called",
+    "s": 52.54,
+    "e": 52.8,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 52.8,
+    "e": 52.96,
+    "timing": "transcribed"
+   },
+   {
+    "text": "operation",
+    "s": 52.96,
+    "e": 53.44,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 53.44,
+    "e": 53.76,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "massive",
+    "s": 53.76,
+    "e": 54.18,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "blow",
+    "s": 54.18,
+    "e": 54.6,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "to",
+    "s": 54.6,
+    "e": 54.96,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "German",
+    "s": 54.96,
+    "e": 55.26,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "fan",
+    "s": 55.26,
+    "e": 55.54,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "culture.",
+    "s": 55.54,
+    "e": 55.9,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "graphic",
+  "start": 1693,
+  "frames": 175,
+  "shots": [
+   {
+    "start": 1693,
+    "frames": 175,
+    "queries": null,
+    "punch": 87,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "All",
+    "s": 56.539,
+    "e": 56.735,
+    "timing": "transcribed"
+   },
+   {
+    "text": "six",
+    "s": 56.735,
+    "e": 57.155,
+    "timing": "estimated"
+   },
+   {
+    "text": "thousand",
+    "s": 57.155,
+    "e": 57.575,
+    "timing": "estimated"
+   },
+   {
+    "text": "away",
+    "s": 57.575,
+    "e": 57.715,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tickets",
+    "s": 57.715,
+    "e": 58.095,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 58.095,
+    "e": 58.275,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sold,",
+    "s": 58.275,
+    "e": 58.655,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 59.099,
+    "e": 59.175,
+    "timing": "estimated"
+   },
+   {
+    "text": "that",
+    "s": 59.175,
+    "e": 59.375,
+    "timing": "transcribed"
+   },
+   {
+    "text": "doesn't",
+    "s": 59.375,
+    "e": 59.715,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "tell",
+    "s": 59.715,
+    "e": 59.895,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "us",
+    "s": 59.895,
+    "e": 60.075,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "how",
+    "s": 60.075,
+    "e": 60.275,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "many",
+    "s": 60.275,
+    "e": 60.475,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Dresden",
+    "s": 60.475,
+    "e": 60.775,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fans",
+    "s": 60.775,
+    "e": 61.135,
+    "timing": "transcribed"
+   },
+   {
+    "text": "will",
+    "s": 61.135,
+    "e": 61.335,
+    "timing": "transcribed"
+   },
+   {
+    "text": "turn",
+    "s": 61.335,
+    "e": 61.555,
+    "timing": "transcribed"
+   },
+   {
+    "text": "up.",
+    "s": 61.555,
+    "e": 61.755,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 8,
+  "kind": "text",
+  "start": 1868,
+  "frames": 174,
+  "shots": [
+   {
+    "start": 1868,
+    "frames": 59,
+    "queries": [
+     "football supporters terrace"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-supporters-terrace/39711248.mp4",
+    "in": 8.9,
+    "speed": 1.0,
+    "luma": 101.6,
+    "query": "football supporters terrace",
+    "credit": {
+     "author": "Hassan Ehsan",
+     "url": "https://www.pexels.com/video/excited-soccer-fans-cheering-in-stadium-39711248/"
+    },
+    "fit": 6,
+    "why": "Blue-and-white supporters cheering in stands",
+    "judged": "vision"
+   },
+   {
+    "start": 1927,
+    "frames": 36,
+    "queries": [
+     "fabric banner rolled"
+    ],
+    "punch": 9,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/fabric-banner-rolled/28902927.mp4",
+    "in": 7.9,
+    "speed": 1.0,
+    "luma": 144.3,
+    "query": "fabric banner rolled",
+    "credit": {
+     "author": "Alex Moliski",
+     "url": "https://www.pexels.com/video/colorful-prayer-flags-fluttering-in-forest-breeze-28902927/"
+    },
+    "fit": 7,
+    "why": "Outdoor pennants hang from a line",
+    "judged": "vision"
+   },
+   {
+    "start": 1963,
+    "frames": 39,
+    "queries": [
+     "football stadium railing"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-stadium-railing/36130115.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 112.9,
+    "query": "football stadium railing",
+    "credit": {
+     "author": "azra melek",
+     "url": "https://www.pexels.com/video/empty-football-stadium-with-roof-structure-36130115/"
+    },
+    "fit": 6,
+    "why": "Pitch-side metal barrier with stadium behind",
+    "judged": "vision"
+   },
+   {
+    "start": 2002,
+    "frames": 40,
+    "queries": [
+     "football supporters scarves"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-supporters-scarves/30992041.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 78.5,
+    "query": "football supporters scarves",
+    "credit": {
+     "author": "Ememe .",
+     "url": "https://www.pexels.com/video/spanish-fans-in-vibrant-jerseys-celebrate-30992041/"
+    },
+    "fit": 6,
+    "why": "Close-up of supporters wearing scarves",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "And",
+    "s": 62.367,
+    "e": 62.48,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 62.48,
+    "e": 62.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Stuttgart",
+    "s": 62.64,
+    "e": 63.0,
+    "timing": "transcribed"
+   },
+   {
+    "text": "group",
+    "s": 63.0,
+    "e": 63.26,
+    "timing": "transcribed"
+   },
+   {
+    "text": "planned",
+    "s": 63.26,
+    "e": 63.58,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 63.58,
+    "e": 63.76,
+    "timing": "transcribed"
+   },
+   {
+    "text": "leave",
+    "s": 63.76,
+    "e": 63.9,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 63.9,
+    "e": 64.08,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pitch-side",
+    "s": 64.32,
+    "e": 64.56,
+    "timing": "transcribed"
+   },
+   {
+    "text": "banners",
+    "s": 64.56,
+    "e": 64.86,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "down",
+    "s": 64.86,
+    "e": 65.2,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "as",
+    "s": 65.533,
+    "e": 65.64,
+    "timing": "estimated"
+   },
+   {
+    "text": "well",
+    "s": 65.64,
+    "e": 65.8,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 65.8,
+    "e": 65.96,
+    "timing": "transcribed"
+   },
+   {
+    "text": "withhold",
+    "s": 65.96,
+    "e": 66.36,
+    "timing": "transcribed"
+   },
+   {
+    "text": "organized",
+    "s": 66.36,
+    "e": 66.94,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cheering.",
+    "s": 66.94,
+    "e": 67.28,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 9,
+  "kind": "end",
+  "start": 2042,
+  "frames": 388,
+  "shots": [
+   {
+    "start": 2042,
+    "frames": 74,
+    "queries": [
+     "football supporters terrace"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-supporters-terrace/39239777.mp4",
+    "in": 2.65,
+    "speed": 1.0,
+    "luma": 105.8,
+    "query": "football supporters terrace",
+    "credit": {
+     "author": "Hassan Ehsan",
+     "url": "https://www.pexels.com/video/crowd-cheering-at-sports-stadium-event-39239777/"
+    },
+    "fit": 6,
+    "why": "Packed terrace of football supporters",
+    "judged": "vision"
+   },
+   {
+    "start": 2116,
+    "frames": 36,
+    "queries": [
+     "football fans scarves"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-fans-scarves/35147211.mp4",
+    "in": 15.65,
+    "speed": 1.0,
+    "luma": 102.8,
+    "query": "football fans scarves",
+    "credit": {
+     "author": "Yunus KARA",
+     "url": "https://www.pexels.com/video/vibrant-football-fans-with-colorful-flags-35147211/"
+    },
+    "fit": 8,
+    "why": "Red-and-white supporters wave flags",
+    "judged": "vision"
+   },
+   {
+    "start": 2152,
+    "frames": 42,
+    "queries": [
+     "football crowd stands"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-crowd-stands/34519294.mp4",
+    "in": 2.4,
+    "speed": 1.0,
+    "luma": 85.8,
+    "query": "football crowd stands",
+    "credit": {
+     "author": "Yunus KARA",
+     "url": "https://www.pexels.com/video/vibrant-soccer-match-with-enthusiastic-fans-34519294/"
+    },
+    "fit": 8,
+    "why": "Red supporters wave a large flag",
+    "judged": "vision"
+   },
+   {
+    "start": 2194,
+    "frames": 30,
+    "queries": [
+     "football stadium railing"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-stadium-railing/34466875.mp4",
+    "in": 3.15,
+    "speed": 1.0,
+    "luma": 116.5,
+    "query": "football stadium railing",
+    "credit": {
+     "author": "Earth Photart",
+     "url": "https://www.pexels.com/video/lively-football-crowd-in-moroccan-stadium-34466875/"
+    },
+    "fit": 8,
+    "why": "Packed red stands full of football supporters",
+    "judged": "vision"
+   },
+   {
+    "start": 2224,
+    "frames": 39,
+    "queries": [
+     "football supporters terrace"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-supporters-terrace/34605059.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 102.0,
+    "query": "football supporters terrace",
+    "credit": {
+     "author": "Necip Duman",
+     "url": "https://www.pexels.com/video/excited-soccer-stadium-crowd-cheering-at-match-34605059/"
+    },
+    "fit": 6,
+    "why": "Yellow-and-black supporters standing in terrace",
+    "judged": "vision"
+   },
+   {
+    "start": 2263,
+    "frames": 66,
+    "queries": [
+     "football match stadium"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-match-stadium/40059252.mp4",
+    "in": 3.4,
+    "speed": 1.0,
+    "luma": 101.7,
+    "query": "football match stadium",
+    "credit": {
+     "author": "Hassan Ehsan",
+     "url": "https://www.pexels.com/video/vibrant-soccer-stadium-crowded-with-fans-40059252/"
+    },
+    "fit": 8,
+    "why": "Supporters watch from the stadium stands",
+    "judged": "vision"
+   },
+   {
+    "start": 2329,
+    "frames": 101,
+    "queries": [
+     "football away supporters"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-supporters-chanting/32337290.mp4",
+    "speed": 1.0,
+    "query": "football supporters chanting",
+    "credit": {
+     "author": "Sami  Abdullah",
+     "url": "https://www.pexels.com/video/energetic-stadium-crowd-with-vibrant-flags-32337290/"
+    },
+    "luma": 97.3,
+    "fit": 8,
+    "why": "Dense supporters waving yellow and red flags",
+    "judged": "vision",
+    "in": 3.2,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "So",
+    "s": 68.159,
+    "e": 68.331,
+    "timing": "transcribed"
+   },
+   {
+    "text": "if",
+    "s": 68.331,
+    "e": 68.451,
+    "timing": "transcribed"
+   },
+   {
+    "text": "their",
+    "s": 68.451,
+    "e": 68.651,
+    "timing": "transcribed"
+   },
+   {
+    "text": "section",
+    "s": 68.651,
+    "e": 68.971,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sounds",
+    "s": 68.971,
+    "e": 69.351,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quieter,",
+    "s": 69.351,
+    "e": 69.711,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 70.175,
+    "e": 70.271,
+    "timing": "estimated"
+   },
+   {
+    "text": "could",
+    "s": 70.271,
+    "e": 70.451,
+    "timing": "transcribed"
+   },
+   {
+    "text": "be",
+    "s": 70.451,
+    "e": 70.631,
+    "timing": "transcribed"
+   },
+   {
+    "text": "solidarity,",
+    "s": 70.631,
+    "e": 71.131,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "not",
+    "s": 71.531,
+    "e": 71.711,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "a",
+    "s": 71.711,
+    "e": 71.831,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "lack",
+    "s": 71.831,
+    "e": 71.991,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "of",
+    "s": 71.991,
+    "e": 72.151,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "passion",
+    "s": 72.151,
+    "e": 72.511,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "but",
+    "s": 73.142,
+    "e": 73.23,
+    "timing": "estimated"
+   },
+   {
+    "text": "we",
+    "s": 73.23,
+    "e": 73.37,
+    "timing": "transcribed"
+   },
+   {
+    "text": "don't",
+    "s": 73.37,
+    "e": 73.65,
+    "timing": "transcribed"
+   },
+   {
+    "text": "know",
+    "s": 73.65,
+    "e": 73.81,
+    "timing": "transcribed"
+   },
+   {
+    "text": "if",
+    "s": 73.81,
+    "e": 73.95,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 73.95,
+    "e": 74.07,
+    "timing": "transcribed"
+   },
+   {
+    "text": "group",
+    "s": 74.07,
+    "e": 74.25,
+    "timing": "transcribed"
+   },
+   {
+    "text": "followed",
+    "s": 74.25,
+    "e": 74.61,
+    "timing": "transcribed"
+   },
+   {
+    "text": "through.",
+    "s": 74.61,
+    "e": 74.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Would",
+    "s": 75.538,
+    "e": 75.669,
+    "timing": "estimated"
+   },
+   {
+    "text": "you",
+    "s": 75.669,
+    "e": 75.829,
+    "timing": "transcribed"
+   },
+   {
+    "text": "go",
+    "s": 75.829,
+    "e": 76.029,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quiet",
+    "s": 76.029,
+    "e": 76.409,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 76.409,
+    "e": 76.749,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 76.749,
+    "e": 76.869,
+    "timing": "transcribed"
+   },
+   {
+    "text": "knockout",
+    "s": 76.869,
+    "e": 77.129,
+    "timing": "transcribed"
+   },
+   {
+    "text": "match",
+    "s": 77.129,
+    "e": 77.509,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 77.509,
+    "e": 77.749,
+    "timing": "transcribed"
+   },
+   {
+    "text": "back",
+    "s": 77.749,
+    "e": 77.989,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 77.989,
+    "e": 78.169,
+    "timing": "transcribed"
+   },
+   {
+    "text": "away",
+    "s": 78.169,
+    "e": 78.349,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fans?",
+    "s": 78.349,
+    "e": 78.649,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]

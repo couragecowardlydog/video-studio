@@ -1,0 +1,1459 @@
+{
+ "audio": "/home/runner/work/video-studio/video-studio/state/runs/20261201-225415-2fa0/build/vo_edit_1b1c127e1db3.wav",
+ "onsets": [
+  0.0,
+  6.182,
+  17.559,
+  22.33,
+  32.139,
+  37.873,
+  45.58,
+  56.289,
+  62.117,
+  67.909
+ ],
+ "lines": [
+  [
+   {
+    "text": "A",
+    "s": 0.0,
+    "e": 0.24,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Stuttgart",
+    "s": 0.24,
+    "e": 0.58,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fan",
+    "s": 0.58,
+    "e": 0.92,
+    "timing": "transcribed"
+   },
+   {
+    "text": "group",
+    "s": 0.92,
+    "e": 1.18,
+    "timing": "transcribed"
+   },
+   {
+    "text": "plans",
+    "s": 1.18,
+    "e": 1.54,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 1.54,
+    "e": 1.8,
+    "timing": "transcribed"
+   },
+   {
+    "text": "go",
+    "s": 1.8,
+    "e": 2.02,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quiet",
+    "s": 2.02,
+    "e": 2.44,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 2.44,
+    "e": 2.74,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 2.74,
+    "e": 2.88,
+    "timing": "transcribed"
+   },
+   {
+    "text": "knockout",
+    "s": 2.88,
+    "e": 3.14,
+    "timing": "transcribed"
+   },
+   {
+    "text": "match...",
+    "s": 3.14,
+    "e": 3.62,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 4.233,
+    "e": 4.354,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 4.354,
+    "e": 4.494,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fans",
+    "s": 4.494,
+    "e": 4.774,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 4.774,
+    "e": 4.994,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 4.994,
+    "e": 5.094,
+    "timing": "transcribed"
+   },
+   {
+    "text": "other",
+    "s": 5.094,
+    "e": 5.254,
+    "timing": "transcribed"
+   },
+   {
+    "text": "side.",
+    "s": 5.254,
+    "e": 5.582,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "I'm",
+    "s": 6.182,
+    "e": 6.471,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Leo",
+    "s": 6.471,
+    "e": 6.631,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Brooks,",
+    "s": 6.631,
+    "e": 7.011,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 7.011,
+    "e": 7.571,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Signal",
+    "s": 7.571,
+    "e": 7.911,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 7.911,
+    "e": 8.371,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Story.",
+    "s": 8.371,
+    "e": 8.751,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Stuttgart",
+    "s": 9.396,
+    "e": 9.943,
+    "timing": "estimated"
+   },
+   {
+    "text": "face",
+    "s": 9.943,
+    "e": 10.303,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Dynamo",
+    "s": 10.303,
+    "e": 10.763,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Dresden",
+    "s": 10.763,
+    "e": 11.123,
+    "timing": "transcribed"
+   },
+   {
+    "text": "today",
+    "s": 11.123,
+    "e": 11.543,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 11.543,
+    "e": 11.843,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 11.843,
+    "e": 11.963,
+    "timing": "transcribed"
+   },
+   {
+    "text": "MHP",
+    "s": 11.963,
+    "e": 12.563,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Arena",
+    "s": 12.563,
+    "e": 12.823,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 12.823,
+    "e": 13.203,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bad",
+    "s": 13.203,
+    "e": 13.463,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cannstatt,",
+    "s": 13.463,
+    "e": 14.003,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 14.49,
+    "e": 14.643,
+    "timing": "estimated"
+   },
+   {
+    "text": "kickoff",
+    "s": 14.643,
+    "e": 15.103,
+    "timing": "estimated"
+   },
+   {
+    "text": "set",
+    "s": 15.103,
+    "e": 15.383,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 15.383,
+    "e": 15.563,
+    "timing": "transcribed"
+   },
+   {
+    "text": "six",
+    "s": 15.563,
+    "e": 15.763,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 15.763,
+    "e": 15.903,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 15.903,
+    "e": 16.023,
+    "timing": "transcribed"
+   },
+   {
+    "text": "evening",
+    "s": 16.023,
+    "e": 16.303,
+    "timing": "transcribed"
+   },
+   {
+    "text": "local",
+    "s": 16.303,
+    "e": 16.523,
+    "timing": "transcribed"
+   },
+   {
+    "text": "time.",
+    "s": 16.523,
+    "e": 16.943,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "It's",
+    "s": 17.559,
+    "e": 17.711,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 17.711,
+    "e": 17.851,
+    "timing": "transcribed"
+   },
+   {
+    "text": "German",
+    "s": 17.851,
+    "e": 18.171,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cup",
+    "s": 18.171,
+    "e": 18.391,
+    "timing": "transcribed"
+   },
+   {
+    "text": "round",
+    "s": 18.391,
+    "e": 18.651,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 18.651,
+    "e": 18.831,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sixteen,",
+    "s": 18.831,
+    "e": 19.291,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 19.767,
+    "e": 19.851,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 19.851,
+    "e": 19.991,
+    "timing": "transcribed"
+   },
+   {
+    "text": "place",
+    "s": 19.991,
+    "e": 20.231,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 20.231,
+    "e": 20.451,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 20.451,
+    "e": 20.551,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quarterfinals",
+    "s": 20.551,
+    "e": 21.091,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 21.091,
+    "e": 21.371,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 21.371,
+    "e": 21.491,
+    "timing": "transcribed"
+   },
+   {
+    "text": "line.",
+    "s": 21.491,
+    "e": 21.73,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "But",
+    "s": 22.33,
+    "e": 22.436,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Yahoo",
+    "s": 22.436,
+    "e": 22.776,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Sports",
+    "s": 22.776,
+    "e": 23.136,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 23.136,
+    "e": 23.516,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Stuttgart's",
+    "s": 23.516,
+    "e": 24.276,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Ultras",
+    "s": 24.276,
+    "e": 24.815,
+    "timing": "estimated"
+   },
+   {
+    "text": "Schwabensturm",
+    "s": 24.815,
+    "e": 25.354,
+    "timing": "estimated"
+   },
+   {
+    "text": "planned",
+    "s": 25.354,
+    "e": 25.893,
+    "timing": "estimated"
+   },
+   {
+    "text": "to",
+    "s": 25.893,
+    "e": 26.316,
+    "timing": "estimated"
+   },
+   {
+    "text": "withhold",
+    "s": 26.316,
+    "e": 26.696,
+    "timing": "transcribed"
+   },
+   {
+    "text": "organized",
+    "s": 26.696,
+    "e": 27.176,
+    "timing": "transcribed"
+   },
+   {
+    "text": "support",
+    "s": 27.176,
+    "e": 27.736,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 27.736,
+    "e": 28.076,
+    "timing": "transcribed"
+   },
+   {
+    "text": "solidarity",
+    "s": 28.076,
+    "e": 28.656,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 28.656,
+    "e": 29.136,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Dresden's",
+    "s": 29.136,
+    "e": 29.696,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Ultras",
+    "s": 29.696,
+    "e": 29.996,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Dynamo.",
+    "s": 29.996,
+    "e": 30.296,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Here's",
+    "s": 30.991,
+    "e": 31.284,
+    "timing": "estimated"
+   },
+   {
+    "text": "why.",
+    "s": 31.284,
+    "e": 31.539,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "After",
+    "s": 32.139,
+    "e": 32.405,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Dresden's",
+    "s": 32.405,
+    "e": 32.945,
+    "timing": "transcribed"
+   },
+   {
+    "text": "home",
+    "s": 32.945,
+    "e": 33.105,
+    "timing": "transcribed"
+   },
+   {
+    "text": "match",
+    "s": 33.105,
+    "e": 33.425,
+    "timing": "transcribed"
+   },
+   {
+    "text": "against",
+    "s": 33.425,
+    "e": 33.745,
+    "timing": "transcribed"
+   },
+   {
+    "text": "St.",
+    "s": 33.745,
+    "e": 34.025,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Pauli,",
+    "s": 34.245,
+    "e": 34.525,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 34.853,
+    "e": 34.945,
+    "timing": "estimated"
+   },
+   {
+    "text": "police",
+    "s": 34.945,
+    "e": 35.245,
+    "timing": "transcribed"
+   },
+   {
+    "text": "operation",
+    "s": 35.245,
+    "e": 35.905,
+    "timing": "transcribed"
+   },
+   {
+    "text": "targeted",
+    "s": 35.905,
+    "e": 36.365,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 36.365,
+    "e": 36.585,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Dresden",
+    "s": 36.585,
+    "e": 36.865,
+    "timing": "transcribed"
+   },
+   {
+    "text": "group.",
+    "s": 36.865,
+    "e": 37.205,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "About",
+    "s": 37.873,
+    "e": 38.117,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 38.117,
+    "e": 38.497,
+    "timing": "estimated"
+   },
+   {
+    "text": "thousand",
+    "s": 38.497,
+    "e": 38.877,
+    "timing": "estimated"
+   },
+   {
+    "text": "officers",
+    "s": 38.877,
+    "e": 39.257,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 39.257,
+    "e": 39.557,
+    "timing": "transcribed"
+   },
+   {
+    "text": "involved,",
+    "s": 39.557,
+    "e": 39.977,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 40.471,
+    "e": 40.597,
+    "timing": "estimated"
+   },
+   {
+    "text": "police",
+    "s": 40.597,
+    "e": 40.917,
+    "timing": "transcribed"
+   },
+   {
+    "text": "held",
+    "s": 40.917,
+    "e": 41.217,
+    "timing": "transcribed"
+   },
+   {
+    "text": "around",
+    "s": 41.217,
+    "e": 41.497,
+    "timing": "transcribed"
+   },
+   {
+    "text": "four",
+    "s": 41.497,
+    "e": 41.707,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 41.707,
+    "e": 41.917,
+    "timing": "estimated"
+   },
+   {
+    "text": "and",
+    "s": 41.917,
+    "e": 42.127,
+    "timing": "estimated"
+   },
+   {
+    "text": "fifty",
+    "s": 42.127,
+    "e": 42.337,
+    "timing": "estimated"
+   },
+   {
+    "text": "Dresden",
+    "s": 42.337,
+    "e": 42.837,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fans",
+    "s": 42.837,
+    "e": 43.197,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 43.592,
+    "e": 43.677,
+    "timing": "estimated"
+   },
+   {
+    "text": "establish",
+    "s": 43.677,
+    "e": 44.157,
+    "timing": "transcribed"
+   },
+   {
+    "text": "their",
+    "s": 44.157,
+    "e": 44.397,
+    "timing": "transcribed"
+   },
+   {
+    "text": "identities.",
+    "s": 44.397,
+    "e": 44.837,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Police",
+    "s": 45.58,
+    "e": 45.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "allege",
+    "s": 45.89,
+    "e": 46.23,
+    "timing": "transcribed"
+   },
+   {
+    "text": "members",
+    "s": 46.23,
+    "e": 46.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 46.63,
+    "e": 46.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Ultras",
+    "s": 46.87,
+    "e": 47.23,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Dynamo",
+    "s": 47.23,
+    "e": 47.55,
+    "timing": "transcribed"
+   },
+   {
+    "text": "had",
+    "s": 47.55,
+    "e": 47.99,
+    "timing": "transcribed"
+   },
+   {
+    "text": "been",
+    "s": 47.99,
+    "e": 48.11,
+    "timing": "transcribed"
+   },
+   {
+    "text": "involved",
+    "s": 48.11,
+    "e": 48.41,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 48.41,
+    "e": 48.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "violent",
+    "s": 48.63,
+    "e": 48.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "clashes",
+    "s": 48.93,
+    "e": 49.39,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 49.39,
+    "e": 49.65,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rival",
+    "s": 49.65,
+    "e": 50.09,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fan",
+    "s": 50.09,
+    "e": 50.39,
+    "timing": "transcribed"
+   },
+   {
+    "text": "groups.",
+    "s": 50.39,
+    "e": 50.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Stuttgart's",
+    "s": 51.301,
+    "e": 51.99,
+    "timing": "estimated"
+   },
+   {
+    "text": "ultras",
+    "s": 51.99,
+    "e": 52.29,
+    "timing": "transcribed"
+   },
+   {
+    "text": "called",
+    "s": 52.29,
+    "e": 52.55,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 52.55,
+    "e": 52.71,
+    "timing": "transcribed"
+   },
+   {
+    "text": "operation",
+    "s": 52.71,
+    "e": 53.19,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 53.19,
+    "e": 53.51,
+    "timing": "transcribed"
+   },
+   {
+    "text": "massive",
+    "s": 53.51,
+    "e": 53.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "blow",
+    "s": 53.93,
+    "e": 54.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 54.35,
+    "e": 54.71,
+    "timing": "transcribed"
+   },
+   {
+    "text": "German",
+    "s": 54.71,
+    "e": 55.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fan",
+    "s": 55.01,
+    "e": 55.29,
+    "timing": "transcribed"
+   },
+   {
+    "text": "culture.",
+    "s": 55.29,
+    "e": 55.65,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "All",
+    "s": 56.289,
+    "e": 56.485,
+    "timing": "transcribed"
+   },
+   {
+    "text": "six",
+    "s": 56.485,
+    "e": 56.905,
+    "timing": "estimated"
+   },
+   {
+    "text": "thousand",
+    "s": 56.905,
+    "e": 57.325,
+    "timing": "estimated"
+   },
+   {
+    "text": "away",
+    "s": 57.325,
+    "e": 57.465,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tickets",
+    "s": 57.465,
+    "e": 57.845,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 57.845,
+    "e": 58.025,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sold,",
+    "s": 58.025,
+    "e": 58.405,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 58.849,
+    "e": 58.925,
+    "timing": "estimated"
+   },
+   {
+    "text": "that",
+    "s": 58.925,
+    "e": 59.125,
+    "timing": "transcribed"
+   },
+   {
+    "text": "doesn't",
+    "s": 59.125,
+    "e": 59.465,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tell",
+    "s": 59.465,
+    "e": 59.645,
+    "timing": "transcribed"
+   },
+   {
+    "text": "us",
+    "s": 59.645,
+    "e": 59.825,
+    "timing": "transcribed"
+   },
+   {
+    "text": "how",
+    "s": 59.825,
+    "e": 60.025,
+    "timing": "transcribed"
+   },
+   {
+    "text": "many",
+    "s": 60.025,
+    "e": 60.225,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Dresden",
+    "s": 60.225,
+    "e": 60.525,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fans",
+    "s": 60.525,
+    "e": 60.885,
+    "timing": "transcribed"
+   },
+   {
+    "text": "will",
+    "s": 60.885,
+    "e": 61.085,
+    "timing": "transcribed"
+   },
+   {
+    "text": "turn",
+    "s": 61.085,
+    "e": 61.305,
+    "timing": "transcribed"
+   },
+   {
+    "text": "up.",
+    "s": 61.305,
+    "e": 61.505,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "And",
+    "s": 62.117,
+    "e": 62.23,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 62.23,
+    "e": 62.39,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Stuttgart",
+    "s": 62.39,
+    "e": 62.75,
+    "timing": "transcribed"
+   },
+   {
+    "text": "group",
+    "s": 62.75,
+    "e": 63.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "planned",
+    "s": 63.01,
+    "e": 63.33,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 63.33,
+    "e": 63.51,
+    "timing": "transcribed"
+   },
+   {
+    "text": "leave",
+    "s": 63.51,
+    "e": 63.65,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 63.65,
+    "e": 63.83,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pitch-side",
+    "s": 64.07,
+    "e": 64.31,
+    "timing": "transcribed"
+   },
+   {
+    "text": "banners",
+    "s": 64.31,
+    "e": 64.61,
+    "timing": "transcribed"
+   },
+   {
+    "text": "down",
+    "s": 64.61,
+    "e": 64.95,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 65.283,
+    "e": 65.39,
+    "timing": "estimated"
+   },
+   {
+    "text": "well",
+    "s": 65.39,
+    "e": 65.55,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 65.55,
+    "e": 65.71,
+    "timing": "transcribed"
+   },
+   {
+    "text": "withhold",
+    "s": 65.71,
+    "e": 66.11,
+    "timing": "transcribed"
+   },
+   {
+    "text": "organized",
+    "s": 66.11,
+    "e": 66.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cheering.",
+    "s": 66.69,
+    "e": 67.03,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "So",
+    "s": 67.909,
+    "e": 68.081,
+    "timing": "transcribed"
+   },
+   {
+    "text": "if",
+    "s": 68.081,
+    "e": 68.201,
+    "timing": "transcribed"
+   },
+   {
+    "text": "their",
+    "s": 68.201,
+    "e": 68.401,
+    "timing": "transcribed"
+   },
+   {
+    "text": "section",
+    "s": 68.401,
+    "e": 68.721,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sounds",
+    "s": 68.721,
+    "e": 69.101,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quieter,",
+    "s": 69.101,
+    "e": 69.461,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 69.925,
+    "e": 70.021,
+    "timing": "estimated"
+   },
+   {
+    "text": "could",
+    "s": 70.021,
+    "e": 70.201,
+    "timing": "transcribed"
+   },
+   {
+    "text": "be",
+    "s": 70.201,
+    "e": 70.381,
+    "timing": "transcribed"
+   },
+   {
+    "text": "solidarity,",
+    "s": 70.381,
+    "e": 70.881,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 71.281,
+    "e": 71.461,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 71.461,
+    "e": 71.581,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lack",
+    "s": 71.581,
+    "e": 71.741,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 71.741,
+    "e": 71.901,
+    "timing": "transcribed"
+   },
+   {
+    "text": "passion",
+    "s": 71.901,
+    "e": 72.261,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 72.892,
+    "e": 72.98,
+    "timing": "estimated"
+   },
+   {
+    "text": "we",
+    "s": 72.98,
+    "e": 73.12,
+    "timing": "transcribed"
+   },
+   {
+    "text": "don't",
+    "s": 73.12,
+    "e": 73.4,
+    "timing": "transcribed"
+   },
+   {
+    "text": "know",
+    "s": 73.4,
+    "e": 73.56,
+    "timing": "transcribed"
+   },
+   {
+    "text": "if",
+    "s": 73.56,
+    "e": 73.7,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 73.7,
+    "e": 73.82,
+    "timing": "transcribed"
+   },
+   {
+    "text": "group",
+    "s": 73.82,
+    "e": 74.0,
+    "timing": "transcribed"
+   },
+   {
+    "text": "followed",
+    "s": 74.0,
+    "e": 74.36,
+    "timing": "transcribed"
+   },
+   {
+    "text": "through.",
+    "s": 74.36,
+    "e": 74.68,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Would",
+    "s": 75.288,
+    "e": 75.419,
+    "timing": "estimated"
+   },
+   {
+    "text": "you",
+    "s": 75.419,
+    "e": 75.579,
+    "timing": "transcribed"
+   },
+   {
+    "text": "go",
+    "s": 75.579,
+    "e": 75.779,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quiet",
+    "s": 75.779,
+    "e": 76.159,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 76.159,
+    "e": 76.499,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 76.499,
+    "e": 76.619,
+    "timing": "transcribed"
+   },
+   {
+    "text": "knockout",
+    "s": 76.619,
+    "e": 76.879,
+    "timing": "transcribed"
+   },
+   {
+    "text": "match",
+    "s": 76.879,
+    "e": 77.259,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 77.259,
+    "e": 77.499,
+    "timing": "transcribed"
+   },
+   {
+    "text": "back",
+    "s": 77.499,
+    "e": 77.739,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 77.739,
+    "e": 77.919,
+    "timing": "transcribed"
+   },
+   {
+    "text": "away",
+    "s": 77.919,
+    "e": 78.099,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fans?",
+    "s": 78.099,
+    "e": 78.399,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 78.554,
+ "duration": 79.309,
+ "pauses": [
+  [
+   3.633,
+   4.233
+  ],
+  [
+   5.582,
+   6.182
+  ],
+  [
+   8.796,
+   9.396
+  ],
+  [
+   14.043,
+   14.49
+  ],
+  [
+   16.96,
+   17.56
+  ],
+  [
+   19.355,
+   19.767
+  ],
+  [
+   21.73,
+   22.33
+  ],
+  [
+   25.619,
+   25.893
+  ],
+  [
+   30.391,
+   30.991
+  ],
+  [
+   31.539,
+   32.139
+  ],
+  [
+   34.431,
+   34.853
+  ],
+  [
+   37.273,
+   37.873
+  ],
+  [
+   40.024,
+   40.471
+  ],
+  [
+   43.294,
+   43.592
+  ],
+  [
+   44.98,
+   45.58
+  ],
+  [
+   50.812,
+   51.301
+  ],
+  [
+   55.689,
+   56.289
+  ],
+  [
+   58.419,
+   58.849
+  ],
+  [
+   61.517,
+   62.117
+  ],
+  [
+   65.007,
+   65.283
+  ],
+  [
+   67.109,
+   67.909
+  ],
+  [
+   69.586,
+   69.925
+  ],
+  [
+   72.292,
+   72.892
+  ],
+  [
+   74.688,
+   75.288
+  ],
+  [
+   78.554,
+   79.309
+  ]
+ ],
+ "matched_words": 207,
+ "total_words": 219,
+ "removed": 2.05,
+ "added": 0.11
+}
