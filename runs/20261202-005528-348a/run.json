@@ -1,0 +1,1775 @@
+{
+  "run_id": "20261202-005528-348a",
+  "started": "2026-12-02T00:55:28",
+  "status": "rejected_script",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 314,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": false,
+      "value": 6.9,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "Lil Durk remained in jail while the court considered a release plan that could put his future music earnings at risk if he violated its conditions.",
+      "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+      "severity": "block",
+      "detail": "The script gives specific proposed conditions and a million-dollar backing offer, while clearly distinguishing conditional approval from actual release."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    }
+  ],
+  "notes": [
+    "showrunner risk: Do not imply Lil Durk has been released or that the proposed bond package has been finalized.",
+    "showrunner risk: Attribute the future-earnings condition to Billboard\u2019s reporting; do not say earnings have already been seized or transferred.",
+    "showrunner risk: Distinguish the bond ruling from a verdict and avoid implying guilt.",
+    "showrunner risk: Use generic courthouse and recording-studio visuals without presenting them as footage of Lil Durk or his case.",
+    "script received one bounded quality repair before the final comprehension check"
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "orchestration": "lean",
+  "render": true,
+  "seed": null,
+  "page": null,
+  "brief": {
+    "topic": "Lil Durk\u2019s conditional bond ruling",
+    "archetype": "explainer",
+    "angle": "Use the proposed pledge of Lil Durk\u2019s future music earnings to show why a judge can approve bond without anyone walking out of jail that day.",
+    "audience_value": "Viewers learn to distinguish conditional bond approval from actual release, and get a concrete example of what a court can require before someone goes home pending trial.",
+    "emotion": "curiosity",
+    "why_now": "On December 1, a judge conditionally cleared the way for Lil Durk\u2019s pretrial release, but reporting that day said he remained in custody.",
+    "headline_ids": [
+      42,
+      43,
+      44,
+      47,
+      48
+    ],
+    "suitability": 9,
+    "risks": [
+      "Do not imply Lil Durk has been released or that the proposed bond package has been finalized.",
+      "Attribute the future-earnings condition to Billboard\u2019s reporting; do not say earnings have already been seized or transferred.",
+      "Distinguish the bond ruling from a verdict and avoid implying guilt.",
+      "Use generic courthouse and recording-studio visuals without presenting them as footage of Lil Durk or his case."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 42,
+      "title": "Judge clears the way for rapper Lil Durk to be released on bond ahead of racketeering trial - Los Angeles Times",
+      "source": "Los Angeles Times",
+      "date": "Tue, 01 Dec 2026 18:53:06 GMT",
+      "topic": "lil durk"
+    },
+    {
+      "id": 43,
+      "title": "Judge Conditionally Grants Rapper Lil Durk Release Pending Trial in LA - MyNewsLA.com",
+      "source": "MyNewsLA.com",
+      "date": "Tue, 01 Dec 2026 18:43:40 GMT",
+      "topic": "lil durk"
+    },
+    {
+      "id": 44,
+      "title": "Lil Durk's Release on Bond 'Conditionally Granted,' But Judge Wants 'Draconian' House Arrest - Rolling Stone",
+      "source": "Rolling Stone",
+      "date": "Tue, 01 Dec 2026 18:38:39 GMT",
+      "topic": "lil durk"
+    },
+    {
+      "id": 47,
+      "title": "Lil Durk Approved for Jail Release \u2014 But Only if Bond Package Risks All Future Music Earnings - Billboard",
+      "source": "Billboard",
+      "date": "Tue, 01 Dec 2026 19:07:45 GMT",
+      "topic": "lil durk"
+    },
+    {
+      "id": 48,
+      "title": "Is Lil Durk getting out of jail? A judge conditionally granted bond, but he stays in custody for now - Nacionale",
+      "source": "Nacionale",
+      "date": "Tue, 01 Dec 2026 19:20:04 GMT",
+      "topic": "lil durk"
+    }
+  ],
+  "host": {
+    "name": "Maya Chen",
+    "role": "News & explainers",
+    "voice_persona": "warm",
+    "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+    "voice_id": "marin",
+    "channel": "Signal & Story",
+    "sign_on": {
+      "placement": "after_hook",
+      "line": "I'm Maya Chen, for Signal and Story."
+    }
+  },
+  "playbook": {
+    "archetype": "explainer",
+    "version": 1,
+    "slot": "champion"
+  },
+  "lean": {
+    "steps": {
+      "pick": {
+        "standard_usd": 0.02,
+        "actual_usd": 0.028612,
+        "runs": 1
+      },
+      "evidence": {
+        "standard_usd": 0.3,
+        "actual_usd": 0.274299,
+        "runs": 1
+      },
+      "spine": {
+        "standard_usd": 0.04,
+        "actual_usd": 0.039096,
+        "runs": 1
+      },
+      "script": {
+        "standard_usd": 0.15,
+        "actual_usd": 0.152241,
+        "runs": 1
+      }
+    },
+    "andon": [],
+    "acknowledged": []
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: Lil Durk\u2019s conditional bond ruling\nAngle: Use the proposed pledge of Lil Durk\u2019s future music earnings to show why a judge can approve bond without anyone walking out of jail that day.\nWhy it matters: Viewers learn to distinguish conditional bond approval from actual release, and get a concrete example of what a court can require before someone goes home pending trial.\nRecent coverage:\n- Judge clears the way for rapper Lil Durk to be released on bond ahead of racketeering trial - Los Angeles Times (Los Angeles Times)\n- Judge Conditionally Grants Rapper Lil Durk Release Pending Trial in LA - MyNewsLA.com (MyNewsLA.com)\n- Lil Durk's Release on Bond 'Conditionally Granted,' But Judge Wants 'Draconian' House Arrest - Rolling Stone (Rolling Stone)\n- Lil Durk Approved for Jail Release \u2014 But Only if Bond Package Risks All Future Music Earnings - Billboard (Billboard)\n- Is Lil Durk getting out of jail? A judge conditionally granted bond, but he stays in custody for now - Nacionale (Nacionale)\nThe finished video must answer these viewer questions; find sourced answers to the ones your desk covers:\n- what: What is it, in plain words?\n- how: How does it work?\n- why_now: Why is it in the news now?\n- scale: How big is it - money, people, size? - with every number that shows its size\n- you: What does it mean for me?\n- myth: What do most people get wrong about it? (if the facts allow)\n- next: What happens next? (if the facts allow)\n",
+    "answer": "### Story desk\nThe Dec. 1 ruling was conditional permission to pursue release, not an order that put Lil Durk out of jail that day. The judge wanted a credible financial stake\u2014potentially all future recorded royalties, publishing and merchandise rights\u2014along with strict house arrest, before approving release. Sony\u2019s reported offer of a guarantee up to $1 million was part of a proposed package, not proof that the court had set or collected that amount.\n- On Dec. 1, 2026, U.S. District Judge Michael W. Fitzgerald said Lil Durk, whose legal name is Durk Banks, could be released only if his lawyers submit a bond package that satisfies the court. (Tuesday, Dec. 1, 2026) Source: Lil Durk Approved for Jail Release \u2014 But Only if Bond Package Risks All Future Music Earnings <https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release>\n- The judge said the package must convince him that Banks would lose everything if he failed to appear, endangered potential witnesses, or endangered the community. (Tuesday, Dec. 1, 2026) Source: Lil Durk Approved for Jail Release \u2014 But Only if Bond Package Risks All Future Music Earnings <https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release>\n- The judge directed Banks\u2019s lawyers to propose forfeiture of all future recorded royalties, publishing and merchandise rights, and said he wanted a legal guarantee from Sony Music, which owns Banks\u2019s label, Alamo Records. (Tuesday, Dec. 1, 2026) Source: Lil Durk Approved for Jail Release \u2014 But Only if Bond Package Risks All Future Music Earnings <https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release>\n- The ruling did not release Banks: Billboard reported that he remained in a Los Angeles jail while his lawyers worked on the required proposal. (Tuesday, Dec. 1, 2026) Source: Lil Durk Approved for Jail Release \u2014 But Only if Bond Package Risks All Future Music Earnings <https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release>\n- The judge said that if release is granted, Banks would also face what he called \u201cdraconian\u201d house arrest. (Tuesday, Dec. 1, 2026) Source: Lil Durk Approved for Jail Release \u2014 But Only if Bond Package Risks All Future Music Earnings <https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release>\n- Banks\u2019s lawyers filed an earlier bond brief in a California court on Oct. 27, 2026, proposing future earnings from several sources as part of a package intended to make fleeing financially ruinous. (Tuesday, Oct. 27, 2026) Source: Lil Durk's Lawyers Propose 'Robust' Bond Package Including Royalties, Publishing, Mom's Home, More <https://www.complex.com/music/a/tracewilliamcowen/lil-durk-bond-package>\n- In a reported proposal, Sony Music said it was prepared to guarantee an appearance bond of up to $1 million and to allow Banks to pledge future earnings toward a bond amount set by the court; this was not the same as a court-approved $1 million bond or a payment already made. [Up to $1 million] Source: Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago <https://www.fox32chicago.com/news/lil-durks-release-jail>\n- Banks was acquitted in September of charges in a murder-for-hire case, but Billboard reported that he still faced a separate trial the following year over allegations involving his Chicago-based Only the Family label. (September; the separate trial was described as taking place the following year) Source: Lil Durk Approved for Jail Release \u2014 But Only if Bond Package Risks All Future Music Earnings <https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release>\n- Fox 32 reported that Banks remained detained on separate murder-in-aid-of-racketeering and firearms charges and had pleaded not guilty to them. Source: Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago <https://www.fox32chicago.com/news/lil-durks-release-jail>\nNot found: The exact bond amount the judge will require is not stated in the Dec. 1 Billboard report; Fox 32\u2019s up-to-$1-million figure describes Sony\u2019s proposed guarantee, not a final court-set bond.; The sources reviewed do not give a deadline for Banks\u2019s lawyers to file the revised proposal, the full terms of any house arrest, or a date when Banks might actually leave custody.; The sources reviewed do not establish whether Sony has provided the legal guarantee the judge requested or whether the court has accepted any final bond package.\n\n### Context desk\nThis is a federal pretrial-release decision in Los Angeles, not a ruling on Banks\u2019s guilt in the separate pending case. The proposed package uses future music income and other assets as financial leverage, but conditional approval alone does not put someone out of jail: the final package and release conditions still matter. The reported acquittal changed the context of the bond debate, while prosecutors\u2019 flight concerns and the unresolved charges kept release contested.\n- Lil Durk, whose legal name is Durk Banks, is seeking release from federal custody in Los Angeles while a separate federal case remains pending. (November 4, 2026) Source: Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail <https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail>\n- The judge handling the bond request is U.S. District Judge Michael W. Fitzgerald, and the decision concerns whether Banks can await trial outside custody under conditions. (November 4, 2026) Source: Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail <https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail>\n- Federal law allows a judge to impose release conditions intended to reasonably assure a defendant\u2019s court appearance and the safety of other people and the community. Source: 18 U.S. Code \u00a7 3142 - Release or detention of a defendant pending trial | U.S. Code | US Law | LII / Legal Information Institute <https://www.law.cornell.edu/uscode/text/18/3142>\n- Sony Music Entertainment offered to guarantee an appearance bond of up to $1 million, and also agreed that Banks could pledge future earnings in an amount set by the court. [Up to $1 million] (November 5, 2026) Source: Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago <https://www.fox32chicago.com/news/lil-durks-release-jail>\n- The proposed collateral includes music royalties, publishing revenue, income from Banks\u2019s name, image and likeness, touring earnings, his mother\u2019s home, and cash or property pledged by friends. (November 5, 2026) Source: Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago <https://www.fox32chicago.com/news/lil-durks-release-jail>\n- Banks\u2019s lawyers argued that putting all his future music earnings at risk would make fleeing financially costly, while prosecutors argued that he could flee and continue making money abroad. (November 4, 2026) Source: Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail <https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail>\n- At the November 4 hearing, Judge Fitzgerald weighed the recent acquittal against concerns about flight, including a reported attempt to flee to Dubai before Banks\u2019s 2024 arrest. (November 4, 2026) Source: Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail <https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail>\n- Banks was acquitted in September of charges in a murder-for-hire case, but that verdict did not free him because he remains detained on separate racketeering-murder and firearms charges to which he has pleaded not guilty. (September 2026) Source: Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago <https://www.fox32chicago.com/news/lil-durks-release-jail>\n- The murder-for-hire case grew out of an August 2022 Los Angeles shooting in which Saviay\u2019a Robinson was killed and rapper Quando Rondo was unharmed. (August 2022) Source: Lil Durk: Grammy-winning US rapper acquitted in murder-for-hire trial <https://www.bbc.com/news/articles/c1kx0jje18wo>\n- A social-media post reports that bond was conditionally granted but says Banks would remain in custody until the judge approves a finalized package; this illustrates that conditional approval is not the same as release from jail. Source: LilDurk has been conditionally granted bond but will remain in ... <https://www.instagram.com/p/Dgam1LNPOdg>\nNot found: I could not locate the text of the judge\u2019s signed conditional-bond order or independently verify its precise terms; the conditional-approval status surfaced in a social-media post, not an accessible court order.; The total bond amount, the court\u2019s valuation of the pledged future earnings and other property, and the exact financial commitments still required before release were not published in the pages I reviewed.; The exact house-arrest, monitoring, travel, and supervision conditions\u2014and the date Banks could actually leave custody\u2014were not established by the sources reviewed.; I found the court\u2019s location and role in this case, but not a sourced account of the court\u2019s age or size for this brief.\n\n### Numbers desk\nThe numbers I could verify concern a proposed package, not a confirmed release: Sony\u2019s reported guarantee was up to $1 million, while the future-earnings amount was left for the court to determine. The cited proposal put several revenue streams and other assets at risk, but the available opened reports predate the conditional-ruling headlines and do not establish the final terms or whether Durk left custody. A meaningful size comparison for the $1 million guarantee is not available in these sources.\n- In a bond proposal described by FOX 32, Lil Durk\u2019s lawyers offered future music royalties, publishing revenue, name/image/likeness income and touring earnings, alongside the home where his mother lives and cash and property pledged by friends. Source: Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago <https://www.fox32chicago.com/news/lil-durks-release-jail>\n- Sony Music Entertainment was prepared to guarantee an appearance bond of up to $1 million and to let Banks pledge future earnings toward the bond in an amount the court would determine; FOX 32 cautioned that this proposal did not mean the bond had been approved or Sony had paid $1 million. [Up to $1 million] Source: Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago <https://www.fox32chicago.com/news/lil-durks-release-jail>\n- Complex reported that the defense filed a bond brief on October 27, 2026, offering future income from multiple sources and arguing that violating release conditions could leave Banks\u2019s family \u201cdestitute indefinitely.\u201d (2026-10-27) Source: Lil Durk's Lawyers Propose 'Robust' Bond Package Including Royalties, Publishing, Mom's Home, More <https://www.complex.com/music/a/tracewilliamcowen/lil-durk-bond-package>\n- A November 6, 2026 report said the bond package included financial guarantees tied to music royalties, publishing rights, name/image/likeness and touring income, and described a $1 million appearance bond backed by Sony. [$1 million] (2026-11-06) Source: The Source |Federal Prosecutors Accuse Lil Durk Of Planning Kanye West Court Appearance And Paying Supporters Amid Bond Battle <https://thesource.com/2026/11/06/federal-prosecutors-accuse-lil-durk-of-planning-kanye-west-court-appearance-and-paying-supporters-amid-bond-battle>\n- The Source reported that Durk was seeking pretrial release while awaiting an August 2027 trial on federal charges involving alleged violent crime in aid of racketeering. (2026-11-06) Source: The Source |Federal Prosecutors Accuse Lil Durk Of Planning Kanye West Court Appearance And Paying Supporters Amid Bond Battle <https://thesource.com/2026/11/06/federal-prosecutors-accuse-lil-durk-of-planning-kanye-west-court-appearance-and-paying-supporters-amid-bond-battle>\nNot found: I could not verify the later conditional bond ruling described in the recent-coverage headlines, or establish from an opened source whether Durk remained in custody after that ruling. The FOX 32 and Complex pages I could open describe a proposal and an upcoming decision; The Source, published November 6, says the judge had not made an immediate decision. Those reports do not establish the status as of December 2.; I could not find a published exact total value for the proposed bond package, a dollar valuation or percentage for the future music earnings pledged, or the amount the court ultimately required. FOX 32 says the amount of future earnings was to be determined by the court.; I could not verify the final release conditions, the date on which any conditions were satisfied, or a date when Durk actually left custody. The reported $1 million is Sony\u2019s proposed appearance-bond guarantee, not evidence that Sony paid that amount or that it was the court\u2019s final bond total.; The opened pages did not provide a sufficiently clear publication date for FOX 32\u2019s report, so I have left its date blank.\n\n### People desk\nThe reporting I could verify describes a specific pretrial-bond proposal: Durk\u2019s lawyers offered future music-related earnings as collateral, while prosecutors argued he might flee and the judge weighed that risk against the changed circumstances after an acquittal. The pages opened do not confirm the later conditional ruling or its terms, so they cannot establish that bond approval meant Durk could leave jail that day. The documented personal stakes are Durk\u2019s liberty and the potential loss of future earnings affecting him and his family; a broader effect on viewers is not established by these sources.\n- Billboard reported that Lil Durk, whose legal name is Durk Banks, was acquitted in September of charges involving an alleged hit on Quando Rondo but still faced a separate federal racketeering-related charge and another trial. (September; the page does not state the year of the acquittal) Source: Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail <https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail>\n- At a Nov. 4 hearing, Judge Michael W. Fitzgerald was weighing whether to release Durk before the separate trial; Billboard reported that Durk had been jailed for more than two years and that the judge had not yet issued a decision. [More than two years] (Wednesday, Nov. 4; the page does not state the year) Source: Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail <https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail>\n- Durk\u2019s lawyers proposed that the bond package include his future music royalties, touring income and name, image and likeness rights; their filing argued that losing those earnings would leave him and his family penniless if he violated bond. [All future earnings described in the filing; no dollar value is given] (The page says a hearing was set for Nov. 4; it does not state the year) Source: Jay-Z, J. Cole Support Lil Durk's Bail After Murder-for-Hire Acquittal <https://www.billboard.com/pro/jay-z-j-cole-support-lil-durk-bail-murder-hire-acquittal>\n- Judge Fitzgerald said Durk\u2019s acquittal changed the calculation, but also said \u201ceven an innocent person would be tempted to flee\u201d and asked, \u201cWould he flee?\u201d (At the Nov. 4 hearing; year not stated) Source: Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail <https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail>\n- Assistant U.S. Attorney Daniel Weiner argued against release, saying Durk could flee and make new music; Weiner said, \u201cHe could accumulate more wealth.\u201d (At the hearing; date not stated) Source: Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail <https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail>\n- Jay-Z\u2019s support letter said release would let Durk support his family and continue work in his community; this is Jay-Z\u2019s stated view, not a documented finding about the effect of a release. (Date not stated) Source: Jay-Z, J. Cole Support Lil Durk's Bail After Murder-for-Hire Acquittal <https://www.billboard.com/pro/jay-z-j-cole-support-lil-durk-bail-murder-hire-acquittal>\nNot found: I could not verify from the pages opened whether the judge later conditionally approved bond, the precise conditions imposed, or whether Durk remained in custody after that decision. The opened Billboard reports describe a bond hearing and a judge taking the request under consideration; they do not establish the later ruling described in the recent-coverage headlines.; I found no published dollar valuation for the proposed future-earnings pledge in the opened pages, and no documented estimate of how much income Durk or his family would actually lose under it.; I found no sourced evidence in the opened pages that this individual bond decision changes an ordinary viewer\u2019s money, time, health or safety, or that this proposed package is typical of bond conditions for US defendants.\n\n### Counter desk\nThe non-obvious point is that the proposed music-earnings pledge is not a completed bond: it is part of a package the judge wants made legally enforceable and financially specific. The judge found the government had not met its burden to show that no release conditions could work, yet prosecutors\u2019 evidence about jail conduct and flight risk remains a counterweight, and a final package must still be approved before release. The reports consulted do not establish a final dollar amount or final conditions.\n- The judge\u2019s conditional ruling was not an order for Lil Durk to walk out of jail: his actual release depends on the court approving a complete bond package. (December 1, 2026) Source: Judge clears the way for rapper Lil Durk to be released on bond ahead of racketeering trial <https://www.latimes.com/california/story/2026-12-01/federal-judge-lil-durk-bond-ruling>\n- The judge directed the defense to submit a detailed proposal, including legally binding obligations from Sony and an account of Durk\u2019s income and net worth. (December 1, 2026) Source: Judge clears the way for rapper Lil Durk to be released on bond ahead of racketeering trial <https://www.latimes.com/california/story/2026-12-01/federal-judge-lil-durk-bond-ruling>\n- Rolling Stone reported that Durk offered future royalty rights as collateral, but the judge said release would depend on being satisfied that Durk and his family would be destitute if he fled and that house arrest would be as stringent as possible. (December 1, 2026) Source: Lil Durk's Release on Bond 'Conditionally Granted,' But Judge Wants 'Draconian' House Arrest <https://www.rollingstone.com/music/music-news/lil-durk-pre-trial-bond-conditionally-granted-1235652839>\n- The judge found that prosecutors had not proved by a preponderance of the evidence that no combination of conditions could reasonably assure Durk\u2019s appearance, but that finding did not itself approve a final bond. (December 1, 2026) Source: Lil Durk's Release on Bond 'Conditionally Granted,' But Judge Wants 'Draconian' House Arrest <https://www.rollingstone.com/music/music-news/lil-durk-pre-trial-bond-conditionally-granted-1235652839>\n- Prosecutors opposed release, citing jail incidents that included possession of and an attempt to destroy a contraband cellphone and refusal to follow guards\u2019 orders; they argued that Durk would not follow release conditions. (December 1, 2026) Source: Judge clears the way for rapper Lil Durk to be released on bond ahead of racketeering trial <https://www.latimes.com/california/story/2026-12-01/federal-judge-lil-durk-bond-ruling>\n- Prosecutors also argued that financial guarantees would not adequately address the risk of flight or danger to witnesses, while the judge\u2019s ruling acknowledged prior attempted flight and the seriousness of the pending Chicago charges. (November 2026) Source: Lil Durk offers music earnings, property as collateral in latest bid for release <https://www.youtube.com/watch?v=iiU9tSe0LNo>\n- The ruling concerns a separate racketeering-related case after Durk\u2019s acquittal on all counts in his Los Angeles murder-for-hire trial, and the pending trial was reported as scheduled for August 30, 2027. [August 30, 2027 (reported trial date)] (December 1, 2026) Source: Lil Durk's Bail Request Conditionally Granted, Judge Demands Revised Bond Package And Strict House Arrest Terms <https://www.hotnewhiphop.com/1017411-lil-durk-granted-conditional-release-hip-hop-news>\nNot found: I could not find a publicly stated dollar amount for the proposed bond or a final, approved set of bond terms in the Los Angeles Times, Rolling Stone, HotNewHipHop, or FOX 32 material consulted. The reports describe a proposal still requiring more detail and court approval.; I did not find an independent legal expert\u2019s published assessment or a detailed expert disagreement in the sources consulted; the clearest opposing views reported were the prosecutors\u2019 arguments and the judge\u2019s ruling.",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "The Dec. 1 ruling was conditional permission to pursue release, not an order that put Lil Durk out of jail that day. The judge wanted a credible financial stake\u2014potentially all future recorded royalties, publishing and merchandise rights\u2014along with strict house arrest, before approving release. Sony\u2019s reported offer of a guarantee up to $1 million was part of a proposed package, not proof that the court had set or collected that amount.\n- On Dec. 1, 2026, U.S. District Judge Michael W. Fitzgerald said Lil Durk, whose legal name is Durk Banks, could be released only if his lawyers submit a bond package that satisfies the court. (Tuesday, Dec. 1, 2026) Source: Lil Durk Approved for Jail Release \u2014 But Only if Bond Package Risks All Future Music Earnings <https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release>\n- The judge said the package must convince him that Banks would lose everything if he failed to appear, endangered potential witnesses, or endangered the community. (Tuesday, Dec. 1, 2026) Source: Lil Durk Approved for Jail Release \u2014 But Only if Bond Package Risks All Future Music Earnings <https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release>\n- The judge directed Banks\u2019s lawyers to propose forfeiture of all future recorded royalties, publishing and merchandise rights, and said he wanted a legal guarantee from Sony Music, which owns Banks\u2019s label, Alamo Records. (Tuesday, Dec. 1, 2026) Source: Lil Durk Approved for Jail Release \u2014 But Only if Bond Package Risks All Future Music Earnings <https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release>\n- The ruling did not release Banks: Billboard reported that he remained in a Los Angeles jail while his lawyers worked on the required proposal. (Tuesday, Dec. 1, 2026) Source: Lil Durk Approved for Jail Release \u2014 But Only if Bond Package Risks All Future Music Earnings <https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release>\n- The judge said that if release is granted, Banks would also face what he called \u201cdraconian\u201d house arrest. (Tuesday, Dec. 1, 2026) Source: Lil Durk Approved for Jail Release \u2014 But Only if Bond Package Risks All Future Music Earnings <https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release>\n- Banks\u2019s lawyers filed an earlier bond brief in a California court on Oct. 27, 2026, proposing future earnings from several sources as part of a package intended to make fleeing financially ruinous. (Tuesday, Oct. 27, 2026) Source: Lil Durk's Lawyers Propose 'Robust' Bond Package Including Royalties, Publishing, Mom's Home, More <https://www.complex.com/music/a/tracewilliamcowen/lil-durk-bond-package>\n- In a reported proposal, Sony Music said it was prepared to guarantee an appearance bond of up to $1 million and to allow Banks to pledge future earnings toward a bond amount set by the court; this was not the same as a court-approved $1 million bond or a payment already made. [Up to $1 million] Source: Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago <https://www.fox32chicago.com/news/lil-durks-release-jail>\n- Banks was acquitted in September of charges in a murder-for-hire case, but Billboard reported that he still faced a separate trial the following year over allegations involving his Chicago-based Only the Family label. (September; the separate trial was described as taking place the following year) Source: Lil Durk Approved for Jail Release \u2014 But Only if Bond Package Risks All Future Music Earnings <https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release>\n- Fox 32 reported that Banks remained detained on separate murder-in-aid-of-racketeering and firearms charges and had pleaded not guilty to them. Source: Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago <https://www.fox32chicago.com/news/lil-durks-release-jail>\nNot found: The exact bond amount the judge will require is not stated in the Dec. 1 Billboard report; Fox 32\u2019s up-to-$1-million figure describes Sony\u2019s proposed guarantee, not a final court-set bond.; The sources reviewed do not give a deadline for Banks\u2019s lawyers to file the revised proposal, the full terms of any house arrest, or a date when Banks might actually leave custody.; The sources reviewed do not establish whether Sony has provided the legal guarantee the judge requested or whether the court has accepted any final bond package.",
+        "findings": [
+          {
+            "claim": "On Dec. 1, 2026, U.S. District Judge Michael W. Fitzgerald said Lil Durk, whose legal name is Durk Banks, could be released only if his lawyers submit a bond package that satisfies the court.",
+            "figure": "",
+            "source_url": "https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release",
+            "date": "Tuesday, Dec. 1, 2026"
+          },
+          {
+            "claim": "The judge said the package must convince him that Banks would lose everything if he failed to appear, endangered potential witnesses, or endangered the community.",
+            "figure": "",
+            "source_url": "https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release",
+            "date": "Tuesday, Dec. 1, 2026"
+          },
+          {
+            "claim": "The judge directed Banks\u2019s lawyers to propose forfeiture of all future recorded royalties, publishing and merchandise rights, and said he wanted a legal guarantee from Sony Music, which owns Banks\u2019s label, Alamo Records.",
+            "figure": "",
+            "source_url": "https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release",
+            "date": "Tuesday, Dec. 1, 2026"
+          },
+          {
+            "claim": "The ruling did not release Banks: Billboard reported that he remained in a Los Angeles jail while his lawyers worked on the required proposal.",
+            "figure": "",
+            "source_url": "https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release",
+            "date": "Tuesday, Dec. 1, 2026"
+          },
+          {
+            "claim": "The judge said that if release is granted, Banks would also face what he called \u201cdraconian\u201d house arrest.",
+            "figure": "",
+            "source_url": "https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release",
+            "date": "Tuesday, Dec. 1, 2026"
+          },
+          {
+            "claim": "Banks\u2019s lawyers filed an earlier bond brief in a California court on Oct. 27, 2026, proposing future earnings from several sources as part of a package intended to make fleeing financially ruinous.",
+            "figure": "",
+            "source_url": "https://www.complex.com/music/a/tracewilliamcowen/lil-durk-bond-package",
+            "date": "Tuesday, Oct. 27, 2026"
+          },
+          {
+            "claim": "In a reported proposal, Sony Music said it was prepared to guarantee an appearance bond of up to $1 million and to allow Banks to pledge future earnings toward a bond amount set by the court; this was not the same as a court-approved $1 million bond or a payment already made.",
+            "figure": "Up to $1 million",
+            "source_url": "https://www.fox32chicago.com/news/lil-durks-release-jail",
+            "date": ""
+          },
+          {
+            "claim": "Banks was acquitted in September of charges in a murder-for-hire case, but Billboard reported that he still faced a separate trial the following year over allegations involving his Chicago-based Only the Family label.",
+            "figure": "",
+            "source_url": "https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release",
+            "date": "September; the separate trial was described as taking place the following year"
+          },
+          {
+            "claim": "Fox 32 reported that Banks remained detained on separate murder-in-aid-of-racketeering and firearms charges and had pleaded not guilty to them.",
+            "figure": "",
+            "source_url": "https://www.fox32chicago.com/news/lil-durks-release-jail",
+            "date": ""
+          }
+        ],
+        "unknown": [
+          "The exact bond amount the judge will require is not stated in the Dec. 1 Billboard report; Fox 32\u2019s up-to-$1-million figure describes Sony\u2019s proposed guarantee, not a final court-set bond.",
+          "The sources reviewed do not give a deadline for Banks\u2019s lawyers to file the revised proposal, the full terms of any house arrest, or a date when Banks might actually leave custody.",
+          "The sources reviewed do not establish whether Sony has provided the legal guarantee the judge requested or whether the court has accepted any final bond package."
+        ],
+        "sources": [
+          {
+            "title": "Lil Durk Approved for Jail Release \u2014 But Only if Bond Package Risks All Future Music Earnings",
+            "url": "https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release"
+          },
+          {
+            "title": "Lil Durk's Lawyers Propose 'Robust' Bond Package Including Royalties, Publishing, Mom's Home, More",
+            "url": "https://www.complex.com/music/a/tracewilliamcowen/lil-durk-bond-package"
+          },
+          {
+            "title": "Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago",
+            "url": "https://www.fox32chicago.com/news/lil-durks-release-jail"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "context",
+        "answer": "This is a federal pretrial-release decision in Los Angeles, not a ruling on Banks\u2019s guilt in the separate pending case. The proposed package uses future music income and other assets as financial leverage, but conditional approval alone does not put someone out of jail: the final package and release conditions still matter. The reported acquittal changed the context of the bond debate, while prosecutors\u2019 flight concerns and the unresolved charges kept release contested.\n- Lil Durk, whose legal name is Durk Banks, is seeking release from federal custody in Los Angeles while a separate federal case remains pending. (November 4, 2026) Source: Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail <https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail>\n- The judge handling the bond request is U.S. District Judge Michael W. Fitzgerald, and the decision concerns whether Banks can await trial outside custody under conditions. (November 4, 2026) Source: Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail <https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail>\n- Federal law allows a judge to impose release conditions intended to reasonably assure a defendant\u2019s court appearance and the safety of other people and the community. Source: 18 U.S. Code \u00a7 3142 - Release or detention of a defendant pending trial | U.S. Code | US Law | LII / Legal Information Institute <https://www.law.cornell.edu/uscode/text/18/3142>\n- Sony Music Entertainment offered to guarantee an appearance bond of up to $1 million, and also agreed that Banks could pledge future earnings in an amount set by the court. [Up to $1 million] (November 5, 2026) Source: Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago <https://www.fox32chicago.com/news/lil-durks-release-jail>\n- The proposed collateral includes music royalties, publishing revenue, income from Banks\u2019s name, image and likeness, touring earnings, his mother\u2019s home, and cash or property pledged by friends. (November 5, 2026) Source: Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago <https://www.fox32chicago.com/news/lil-durks-release-jail>\n- Banks\u2019s lawyers argued that putting all his future music earnings at risk would make fleeing financially costly, while prosecutors argued that he could flee and continue making money abroad. (November 4, 2026) Source: Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail <https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail>\n- At the November 4 hearing, Judge Fitzgerald weighed the recent acquittal against concerns about flight, including a reported attempt to flee to Dubai before Banks\u2019s 2024 arrest. (November 4, 2026) Source: Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail <https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail>\n- Banks was acquitted in September of charges in a murder-for-hire case, but that verdict did not free him because he remains detained on separate racketeering-murder and firearms charges to which he has pleaded not guilty. (September 2026) Source: Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago <https://www.fox32chicago.com/news/lil-durks-release-jail>\n- The murder-for-hire case grew out of an August 2022 Los Angeles shooting in which Saviay\u2019a Robinson was killed and rapper Quando Rondo was unharmed. (August 2022) Source: Lil Durk: Grammy-winning US rapper acquitted in murder-for-hire trial <https://www.bbc.com/news/articles/c1kx0jje18wo>\n- A social-media post reports that bond was conditionally granted but says Banks would remain in custody until the judge approves a finalized package; this illustrates that conditional approval is not the same as release from jail. Source: LilDurk has been conditionally granted bond but will remain in ... <https://www.instagram.com/p/Dgam1LNPOdg>\nNot found: I could not locate the text of the judge\u2019s signed conditional-bond order or independently verify its precise terms; the conditional-approval status surfaced in a social-media post, not an accessible court order.; The total bond amount, the court\u2019s valuation of the pledged future earnings and other property, and the exact financial commitments still required before release were not published in the pages I reviewed.; The exact house-arrest, monitoring, travel, and supervision conditions\u2014and the date Banks could actually leave custody\u2014were not established by the sources reviewed.; I found the court\u2019s location and role in this case, but not a sourced account of the court\u2019s age or size for this brief.",
+        "findings": [
+          {
+            "claim": "Lil Durk, whose legal name is Durk Banks, is seeking release from federal custody in Los Angeles while a separate federal case remains pending.",
+            "figure": "",
+            "source_url": "https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail",
+            "date": "November 4, 2026"
+          },
+          {
+            "claim": "The judge handling the bond request is U.S. District Judge Michael W. Fitzgerald, and the decision concerns whether Banks can await trial outside custody under conditions.",
+            "figure": "",
+            "source_url": "https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail",
+            "date": "November 4, 2026"
+          },
+          {
+            "claim": "Federal law allows a judge to impose release conditions intended to reasonably assure a defendant\u2019s court appearance and the safety of other people and the community.",
+            "figure": "",
+            "source_url": "https://www.law.cornell.edu/uscode/text/18/3142",
+            "date": ""
+          },
+          {
+            "claim": "Sony Music Entertainment offered to guarantee an appearance bond of up to $1 million, and also agreed that Banks could pledge future earnings in an amount set by the court.",
+            "figure": "Up to $1 million",
+            "source_url": "https://www.fox32chicago.com/news/lil-durks-release-jail",
+            "date": "November 5, 2026"
+          },
+          {
+            "claim": "The proposed collateral includes music royalties, publishing revenue, income from Banks\u2019s name, image and likeness, touring earnings, his mother\u2019s home, and cash or property pledged by friends.",
+            "figure": "",
+            "source_url": "https://www.fox32chicago.com/news/lil-durks-release-jail",
+            "date": "November 5, 2026"
+          },
+          {
+            "claim": "Banks\u2019s lawyers argued that putting all his future music earnings at risk would make fleeing financially costly, while prosecutors argued that he could flee and continue making money abroad.",
+            "figure": "",
+            "source_url": "https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail",
+            "date": "November 4, 2026"
+          },
+          {
+            "claim": "At the November 4 hearing, Judge Fitzgerald weighed the recent acquittal against concerns about flight, including a reported attempt to flee to Dubai before Banks\u2019s 2024 arrest.",
+            "figure": "",
+            "source_url": "https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail",
+            "date": "November 4, 2026"
+          },
+          {
+            "claim": "Banks was acquitted in September of charges in a murder-for-hire case, but that verdict did not free him because he remains detained on separate racketeering-murder and firearms charges to which he has pleaded not guilty.",
+            "figure": "",
+            "source_url": "https://www.fox32chicago.com/news/lil-durks-release-jail",
+            "date": "September 2026"
+          },
+          {
+            "claim": "The murder-for-hire case grew out of an August 2022 Los Angeles shooting in which Saviay\u2019a Robinson was killed and rapper Quando Rondo was unharmed.",
+            "figure": "",
+            "source_url": "https://www.bbc.com/news/articles/c1kx0jje18wo",
+            "date": "August 2022"
+          },
+          {
+            "claim": "A social-media post reports that bond was conditionally granted but says Banks would remain in custody until the judge approves a finalized package; this illustrates that conditional approval is not the same as release from jail.",
+            "figure": "",
+            "source_url": "https://www.instagram.com/p/Dgam1LNPOdg",
+            "date": ""
+          }
+        ],
+        "unknown": [
+          "I could not locate the text of the judge\u2019s signed conditional-bond order or independently verify its precise terms; the conditional-approval status surfaced in a social-media post, not an accessible court order.",
+          "The total bond amount, the court\u2019s valuation of the pledged future earnings and other property, and the exact financial commitments still required before release were not published in the pages I reviewed.",
+          "The exact house-arrest, monitoring, travel, and supervision conditions\u2014and the date Banks could actually leave custody\u2014were not established by the sources reviewed.",
+          "I found the court\u2019s location and role in this case, but not a sourced account of the court\u2019s age or size for this brief."
+        ],
+        "sources": [
+          {
+            "title": "Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail",
+            "url": "https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail"
+          },
+          {
+            "title": "18 U.S. Code \u00a7 3142 - Release or detention of a defendant pending trial | U.S. Code | US Law | LII / Legal Information Institute",
+            "url": "https://www.law.cornell.edu/uscode/text/18/3142"
+          },
+          {
+            "title": "Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago",
+            "url": "https://www.fox32chicago.com/news/lil-durks-release-jail"
+          },
+          {
+            "title": "Lil Durk: Grammy-winning US rapper acquitted in murder-for-hire trial",
+            "url": "https://www.bbc.com/news/articles/c1kx0jje18wo"
+          },
+          {
+            "title": "LilDurk has been conditionally granted bond but will remain in ...",
+            "url": "https://www.instagram.com/p/Dgam1LNPOdg"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "numbers",
+        "answer": "The numbers I could verify concern a proposed package, not a confirmed release: Sony\u2019s reported guarantee was up to $1 million, while the future-earnings amount was left for the court to determine. The cited proposal put several revenue streams and other assets at risk, but the available opened reports predate the conditional-ruling headlines and do not establish the final terms or whether Durk left custody. A meaningful size comparison for the $1 million guarantee is not available in these sources.\n- In a bond proposal described by FOX 32, Lil Durk\u2019s lawyers offered future music royalties, publishing revenue, name/image/likeness income and touring earnings, alongside the home where his mother lives and cash and property pledged by friends. Source: Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago <https://www.fox32chicago.com/news/lil-durks-release-jail>\n- Sony Music Entertainment was prepared to guarantee an appearance bond of up to $1 million and to let Banks pledge future earnings toward the bond in an amount the court would determine; FOX 32 cautioned that this proposal did not mean the bond had been approved or Sony had paid $1 million. [Up to $1 million] Source: Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago <https://www.fox32chicago.com/news/lil-durks-release-jail>\n- Complex reported that the defense filed a bond brief on October 27, 2026, offering future income from multiple sources and arguing that violating release conditions could leave Banks\u2019s family \u201cdestitute indefinitely.\u201d (2026-10-27) Source: Lil Durk's Lawyers Propose 'Robust' Bond Package Including Royalties, Publishing, Mom's Home, More <https://www.complex.com/music/a/tracewilliamcowen/lil-durk-bond-package>\n- A November 6, 2026 report said the bond package included financial guarantees tied to music royalties, publishing rights, name/image/likeness and touring income, and described a $1 million appearance bond backed by Sony. [$1 million] (2026-11-06) Source: The Source |Federal Prosecutors Accuse Lil Durk Of Planning Kanye West Court Appearance And Paying Supporters Amid Bond Battle <https://thesource.com/2026/11/06/federal-prosecutors-accuse-lil-durk-of-planning-kanye-west-court-appearance-and-paying-supporters-amid-bond-battle>\n- The Source reported that Durk was seeking pretrial release while awaiting an August 2027 trial on federal charges involving alleged violent crime in aid of racketeering. (2026-11-06) Source: The Source |Federal Prosecutors Accuse Lil Durk Of Planning Kanye West Court Appearance And Paying Supporters Amid Bond Battle <https://thesource.com/2026/11/06/federal-prosecutors-accuse-lil-durk-of-planning-kanye-west-court-appearance-and-paying-supporters-amid-bond-battle>\nNot found: I could not verify the later conditional bond ruling described in the recent-coverage headlines, or establish from an opened source whether Durk remained in custody after that ruling. The FOX 32 and Complex pages I could open describe a proposal and an upcoming decision; The Source, published November 6, says the judge had not made an immediate decision. Those reports do not establish the status as of December 2.; I could not find a published exact total value for the proposed bond package, a dollar valuation or percentage for the future music earnings pledged, or the amount the court ultimately required. FOX 32 says the amount of future earnings was to be determined by the court.; I could not verify the final release conditions, the date on which any conditions were satisfied, or a date when Durk actually left custody. The reported $1 million is Sony\u2019s proposed appearance-bond guarantee, not evidence that Sony paid that amount or that it was the court\u2019s final bond total.; The opened pages did not provide a sufficiently clear publication date for FOX 32\u2019s report, so I have left its date blank.",
+        "findings": [
+          {
+            "claim": "In a bond proposal described by FOX 32, Lil Durk\u2019s lawyers offered future music royalties, publishing revenue, name/image/likeness income and touring earnings, alongside the home where his mother lives and cash and property pledged by friends.",
+            "figure": "",
+            "source_url": "https://www.fox32chicago.com/news/lil-durks-release-jail",
+            "date": ""
+          },
+          {
+            "claim": "Sony Music Entertainment was prepared to guarantee an appearance bond of up to $1 million and to let Banks pledge future earnings toward the bond in an amount the court would determine; FOX 32 cautioned that this proposal did not mean the bond had been approved or Sony had paid $1 million.",
+            "figure": "Up to $1 million",
+            "source_url": "https://www.fox32chicago.com/news/lil-durks-release-jail",
+            "date": ""
+          },
+          {
+            "claim": "Complex reported that the defense filed a bond brief on October 27, 2026, offering future income from multiple sources and arguing that violating release conditions could leave Banks\u2019s family \u201cdestitute indefinitely.\u201d",
+            "figure": "",
+            "source_url": "https://www.complex.com/music/a/tracewilliamcowen/lil-durk-bond-package",
+            "date": "2026-10-27"
+          },
+          {
+            "claim": "A November 6, 2026 report said the bond package included financial guarantees tied to music royalties, publishing rights, name/image/likeness and touring income, and described a $1 million appearance bond backed by Sony.",
+            "figure": "$1 million",
+            "source_url": "https://thesource.com/2026/11/06/federal-prosecutors-accuse-lil-durk-of-planning-kanye-west-court-appearance-and-paying-supporters-amid-bond-battle",
+            "date": "2026-11-06"
+          },
+          {
+            "claim": "The Source reported that Durk was seeking pretrial release while awaiting an August 2027 trial on federal charges involving alleged violent crime in aid of racketeering.",
+            "figure": "",
+            "source_url": "https://thesource.com/2026/11/06/federal-prosecutors-accuse-lil-durk-of-planning-kanye-west-court-appearance-and-paying-supporters-amid-bond-battle",
+            "date": "2026-11-06"
+          }
+        ],
+        "unknown": [
+          "I could not verify the later conditional bond ruling described in the recent-coverage headlines, or establish from an opened source whether Durk remained in custody after that ruling. The FOX 32 and Complex pages I could open describe a proposal and an upcoming decision; The Source, published November 6, says the judge had not made an immediate decision. Those reports do not establish the status as of December 2.",
+          "I could not find a published exact total value for the proposed bond package, a dollar valuation or percentage for the future music earnings pledged, or the amount the court ultimately required. FOX 32 says the amount of future earnings was to be determined by the court.",
+          "I could not verify the final release conditions, the date on which any conditions were satisfied, or a date when Durk actually left custody. The reported $1 million is Sony\u2019s proposed appearance-bond guarantee, not evidence that Sony paid that amount or that it was the court\u2019s final bond total.",
+          "The opened pages did not provide a sufficiently clear publication date for FOX 32\u2019s report, so I have left its date blank."
+        ],
+        "sources": [
+          {
+            "title": "Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago",
+            "url": "https://www.fox32chicago.com/news/lil-durks-release-jail"
+          },
+          {
+            "title": "Lil Durk's Lawyers Propose 'Robust' Bond Package Including Royalties, Publishing, Mom's Home, More",
+            "url": "https://www.complex.com/music/a/tracewilliamcowen/lil-durk-bond-package"
+          },
+          {
+            "title": "The Source |Federal Prosecutors Accuse Lil Durk Of Planning Kanye West Court Appearance And Paying Supporters Amid Bond Battle",
+            "url": "https://thesource.com/2026/11/06/federal-prosecutors-accuse-lil-durk-of-planning-kanye-west-court-appearance-and-paying-supporters-amid-bond-battle"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "people",
+        "answer": "The reporting I could verify describes a specific pretrial-bond proposal: Durk\u2019s lawyers offered future music-related earnings as collateral, while prosecutors argued he might flee and the judge weighed that risk against the changed circumstances after an acquittal. The pages opened do not confirm the later conditional ruling or its terms, so they cannot establish that bond approval meant Durk could leave jail that day. The documented personal stakes are Durk\u2019s liberty and the potential loss of future earnings affecting him and his family; a broader effect on viewers is not established by these sources.\n- Billboard reported that Lil Durk, whose legal name is Durk Banks, was acquitted in September of charges involving an alleged hit on Quando Rondo but still faced a separate federal racketeering-related charge and another trial. (September; the page does not state the year of the acquittal) Source: Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail <https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail>\n- At a Nov. 4 hearing, Judge Michael W. Fitzgerald was weighing whether to release Durk before the separate trial; Billboard reported that Durk had been jailed for more than two years and that the judge had not yet issued a decision. [More than two years] (Wednesday, Nov. 4; the page does not state the year) Source: Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail <https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail>\n- Durk\u2019s lawyers proposed that the bond package include his future music royalties, touring income and name, image and likeness rights; their filing argued that losing those earnings would leave him and his family penniless if he violated bond. [All future earnings described in the filing; no dollar value is given] (The page says a hearing was set for Nov. 4; it does not state the year) Source: Jay-Z, J. Cole Support Lil Durk's Bail After Murder-for-Hire Acquittal <https://www.billboard.com/pro/jay-z-j-cole-support-lil-durk-bail-murder-hire-acquittal>\n- Judge Fitzgerald said Durk\u2019s acquittal changed the calculation, but also said \u201ceven an innocent person would be tempted to flee\u201d and asked, \u201cWould he flee?\u201d (At the Nov. 4 hearing; year not stated) Source: Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail <https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail>\n- Assistant U.S. Attorney Daniel Weiner argued against release, saying Durk could flee and make new music; Weiner said, \u201cHe could accumulate more wealth.\u201d (At the hearing; date not stated) Source: Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail <https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail>\n- Jay-Z\u2019s support letter said release would let Durk support his family and continue work in his community; this is Jay-Z\u2019s stated view, not a documented finding about the effect of a release. (Date not stated) Source: Jay-Z, J. Cole Support Lil Durk's Bail After Murder-for-Hire Acquittal <https://www.billboard.com/pro/jay-z-j-cole-support-lil-durk-bail-murder-hire-acquittal>\nNot found: I could not verify from the pages opened whether the judge later conditionally approved bond, the precise conditions imposed, or whether Durk remained in custody after that decision. The opened Billboard reports describe a bond hearing and a judge taking the request under consideration; they do not establish the later ruling described in the recent-coverage headlines.; I found no published dollar valuation for the proposed future-earnings pledge in the opened pages, and no documented estimate of how much income Durk or his family would actually lose under it.; I found no sourced evidence in the opened pages that this individual bond decision changes an ordinary viewer\u2019s money, time, health or safety, or that this proposed package is typical of bond conditions for US defendants.",
+        "findings": [
+          {
+            "claim": "Billboard reported that Lil Durk, whose legal name is Durk Banks, was acquitted in September of charges involving an alleged hit on Quando Rondo but still faced a separate federal racketeering-related charge and another trial.",
+            "figure": "",
+            "source_url": "https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail",
+            "date": "September; the page does not state the year of the acquittal"
+          },
+          {
+            "claim": "At a Nov. 4 hearing, Judge Michael W. Fitzgerald was weighing whether to release Durk before the separate trial; Billboard reported that Durk had been jailed for more than two years and that the judge had not yet issued a decision.",
+            "figure": "More than two years",
+            "source_url": "https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail",
+            "date": "Wednesday, Nov. 4; the page does not state the year"
+          },
+          {
+            "claim": "Durk\u2019s lawyers proposed that the bond package include his future music royalties, touring income and name, image and likeness rights; their filing argued that losing those earnings would leave him and his family penniless if he violated bond.",
+            "figure": "All future earnings described in the filing; no dollar value is given",
+            "source_url": "https://www.billboard.com/pro/jay-z-j-cole-support-lil-durk-bail-murder-hire-acquittal",
+            "date": "The page says a hearing was set for Nov. 4; it does not state the year"
+          },
+          {
+            "claim": "Judge Fitzgerald said Durk\u2019s acquittal changed the calculation, but also said \u201ceven an innocent person would be tempted to flee\u201d and asked, \u201cWould he flee?\u201d",
+            "figure": "",
+            "source_url": "https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail",
+            "date": "At the Nov. 4 hearing; year not stated"
+          },
+          {
+            "claim": "Assistant U.S. Attorney Daniel Weiner argued against release, saying Durk could flee and make new music; Weiner said, \u201cHe could accumulate more wealth.\u201d",
+            "figure": "",
+            "source_url": "https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail",
+            "date": "At the hearing; date not stated"
+          },
+          {
+            "claim": "Jay-Z\u2019s support letter said release would let Durk support his family and continue work in his community; this is Jay-Z\u2019s stated view, not a documented finding about the effect of a release.",
+            "figure": "",
+            "source_url": "https://www.billboard.com/pro/jay-z-j-cole-support-lil-durk-bail-murder-hire-acquittal",
+            "date": "Date not stated"
+          }
+        ],
+        "unknown": [
+          "I could not verify from the pages opened whether the judge later conditionally approved bond, the precise conditions imposed, or whether Durk remained in custody after that decision. The opened Billboard reports describe a bond hearing and a judge taking the request under consideration; they do not establish the later ruling described in the recent-coverage headlines.",
+          "I found no published dollar valuation for the proposed future-earnings pledge in the opened pages, and no documented estimate of how much income Durk or his family would actually lose under it.",
+          "I found no sourced evidence in the opened pages that this individual bond decision changes an ordinary viewer\u2019s money, time, health or safety, or that this proposed package is typical of bond conditions for US defendants."
+        ],
+        "sources": [
+          {
+            "title": "Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail",
+            "url": "https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail"
+          },
+          {
+            "title": "Jay-Z, J. Cole Support Lil Durk's Bail After Murder-for-Hire Acquittal",
+            "url": "https://www.billboard.com/pro/jay-z-j-cole-support-lil-durk-bail-murder-hire-acquittal"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "counter",
+        "answer": "The non-obvious point is that the proposed music-earnings pledge is not a completed bond: it is part of a package the judge wants made legally enforceable and financially specific. The judge found the government had not met its burden to show that no release conditions could work, yet prosecutors\u2019 evidence about jail conduct and flight risk remains a counterweight, and a final package must still be approved before release. The reports consulted do not establish a final dollar amount or final conditions.\n- The judge\u2019s conditional ruling was not an order for Lil Durk to walk out of jail: his actual release depends on the court approving a complete bond package. (December 1, 2026) Source: Judge clears the way for rapper Lil Durk to be released on bond ahead of racketeering trial <https://www.latimes.com/california/story/2026-12-01/federal-judge-lil-durk-bond-ruling>\n- The judge directed the defense to submit a detailed proposal, including legally binding obligations from Sony and an account of Durk\u2019s income and net worth. (December 1, 2026) Source: Judge clears the way for rapper Lil Durk to be released on bond ahead of racketeering trial <https://www.latimes.com/california/story/2026-12-01/federal-judge-lil-durk-bond-ruling>\n- Rolling Stone reported that Durk offered future royalty rights as collateral, but the judge said release would depend on being satisfied that Durk and his family would be destitute if he fled and that house arrest would be as stringent as possible. (December 1, 2026) Source: Lil Durk's Release on Bond 'Conditionally Granted,' But Judge Wants 'Draconian' House Arrest <https://www.rollingstone.com/music/music-news/lil-durk-pre-trial-bond-conditionally-granted-1235652839>\n- The judge found that prosecutors had not proved by a preponderance of the evidence that no combination of conditions could reasonably assure Durk\u2019s appearance, but that finding did not itself approve a final bond. (December 1, 2026) Source: Lil Durk's Release on Bond 'Conditionally Granted,' But Judge Wants 'Draconian' House Arrest <https://www.rollingstone.com/music/music-news/lil-durk-pre-trial-bond-conditionally-granted-1235652839>\n- Prosecutors opposed release, citing jail incidents that included possession of and an attempt to destroy a contraband cellphone and refusal to follow guards\u2019 orders; they argued that Durk would not follow release conditions. (December 1, 2026) Source: Judge clears the way for rapper Lil Durk to be released on bond ahead of racketeering trial <https://www.latimes.com/california/story/2026-12-01/federal-judge-lil-durk-bond-ruling>\n- Prosecutors also argued that financial guarantees would not adequately address the risk of flight or danger to witnesses, while the judge\u2019s ruling acknowledged prior attempted flight and the seriousness of the pending Chicago charges. (November 2026) Source: Lil Durk offers music earnings, property as collateral in latest bid for release <https://www.youtube.com/watch?v=iiU9tSe0LNo>\n- The ruling concerns a separate racketeering-related case after Durk\u2019s acquittal on all counts in his Los Angeles murder-for-hire trial, and the pending trial was reported as scheduled for August 30, 2027. [August 30, 2027 (reported trial date)] (December 1, 2026) Source: Lil Durk's Bail Request Conditionally Granted, Judge Demands Revised Bond Package And Strict House Arrest Terms <https://www.hotnewhiphop.com/1017411-lil-durk-granted-conditional-release-hip-hop-news>\nNot found: I could not find a publicly stated dollar amount for the proposed bond or a final, approved set of bond terms in the Los Angeles Times, Rolling Stone, HotNewHipHop, or FOX 32 material consulted. The reports describe a proposal still requiring more detail and court approval.; I did not find an independent legal expert\u2019s published assessment or a detailed expert disagreement in the sources consulted; the clearest opposing views reported were the prosecutors\u2019 arguments and the judge\u2019s ruling.",
+        "findings": [
+          {
+            "claim": "The judge\u2019s conditional ruling was not an order for Lil Durk to walk out of jail: his actual release depends on the court approving a complete bond package.",
+            "figure": "",
+            "source_url": "https://www.latimes.com/california/story/2026-12-01/federal-judge-lil-durk-bond-ruling",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The judge directed the defense to submit a detailed proposal, including legally binding obligations from Sony and an account of Durk\u2019s income and net worth.",
+            "figure": "",
+            "source_url": "https://www.latimes.com/california/story/2026-12-01/federal-judge-lil-durk-bond-ruling",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Rolling Stone reported that Durk offered future royalty rights as collateral, but the judge said release would depend on being satisfied that Durk and his family would be destitute if he fled and that house arrest would be as stringent as possible.",
+            "figure": "",
+            "source_url": "https://www.rollingstone.com/music/music-news/lil-durk-pre-trial-bond-conditionally-granted-1235652839",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The judge found that prosecutors had not proved by a preponderance of the evidence that no combination of conditions could reasonably assure Durk\u2019s appearance, but that finding did not itself approve a final bond.",
+            "figure": "",
+            "source_url": "https://www.rollingstone.com/music/music-news/lil-durk-pre-trial-bond-conditionally-granted-1235652839",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Prosecutors opposed release, citing jail incidents that included possession of and an attempt to destroy a contraband cellphone and refusal to follow guards\u2019 orders; they argued that Durk would not follow release conditions.",
+            "figure": "",
+            "source_url": "https://www.latimes.com/california/story/2026-12-01/federal-judge-lil-durk-bond-ruling",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Prosecutors also argued that financial guarantees would not adequately address the risk of flight or danger to witnesses, while the judge\u2019s ruling acknowledged prior attempted flight and the seriousness of the pending Chicago charges.",
+            "figure": "",
+            "source_url": "https://www.youtube.com/watch?v=iiU9tSe0LNo",
+            "date": "November 2026"
+          },
+          {
+            "claim": "The ruling concerns a separate racketeering-related case after Durk\u2019s acquittal on all counts in his Los Angeles murder-for-hire trial, and the pending trial was reported as scheduled for August 30, 2027.",
+            "figure": "August 30, 2027 (reported trial date)",
+            "source_url": "https://www.hotnewhiphop.com/1017411-lil-durk-granted-conditional-release-hip-hop-news",
+            "date": "December 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I could not find a publicly stated dollar amount for the proposed bond or a final, approved set of bond terms in the Los Angeles Times, Rolling Stone, HotNewHipHop, or FOX 32 material consulted. The reports describe a proposal still requiring more detail and court approval.",
+          "I did not find an independent legal expert\u2019s published assessment or a detailed expert disagreement in the sources consulted; the clearest opposing views reported were the prosecutors\u2019 arguments and the judge\u2019s ruling."
+        ],
+        "sources": [
+          {
+            "title": "Judge clears the way for rapper Lil Durk to be released on bond ahead of racketeering trial",
+            "url": "https://www.latimes.com/california/story/2026-12-01/federal-judge-lil-durk-bond-ruling"
+          },
+          {
+            "title": "Lil Durk's Release on Bond 'Conditionally Granted,' But Judge Wants 'Draconian' House Arrest",
+            "url": "https://www.rollingstone.com/music/music-news/lil-durk-pre-trial-bond-conditionally-granted-1235652839"
+          },
+          {
+            "title": "Lil Durk offers music earnings, property as collateral in latest bid for release",
+            "url": "https://www.youtube.com/watch?v=iiU9tSe0LNo"
+          },
+          {
+            "title": "Lil Durk's Bail Request Conditionally Granted, Judge Demands Revised Bond Package And Strict House Arrest Terms",
+            "url": "https://www.hotnewhiphop.com/1017411-lil-durk-granted-conditional-release-hip-hop-news"
+          }
+        ],
+        "dropped_uncited": 0
+      }
+    ],
+    "sources": [
+      {
+        "title": "Lil Durk Approved for Jail Release \u2014 But Only if Bond Package Risks All Future Music Earnings",
+        "url": "https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release"
+      },
+      {
+        "title": "Lil Durk's Lawyers Propose 'Robust' Bond Package Including Royalties, Publishing, Mom's Home, More",
+        "url": "https://www.complex.com/music/a/tracewilliamcowen/lil-durk-bond-package"
+      },
+      {
+        "title": "Lil Durk\u2019s bid for release from federal custody gets support from Jay-Z, Kim Foxx | FOX 32 Chicago",
+        "url": "https://www.fox32chicago.com/news/lil-durks-release-jail"
+      },
+      {
+        "title": "Lil Durk Bail Motion: Judge Torn About Letting Rapper Out of Jail",
+        "url": "https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail"
+      },
+      {
+        "title": "18 U.S. Code \u00a7 3142 - Release or detention of a defendant pending trial | U.S. Code | US Law | LII / Legal Information Institute",
+        "url": "https://www.law.cornell.edu/uscode/text/18/3142"
+      },
+      {
+        "title": "Lil Durk: Grammy-winning US rapper acquitted in murder-for-hire trial",
+        "url": "https://www.bbc.com/news/articles/c1kx0jje18wo"
+      },
+      {
+        "title": "LilDurk has been conditionally granted bond but will remain in ...",
+        "url": "https://www.instagram.com/p/Dgam1LNPOdg"
+      },
+      {
+        "title": "The Source |Federal Prosecutors Accuse Lil Durk Of Planning Kanye West Court Appearance And Paying Supporters Amid Bond Battle",
+        "url": "https://thesource.com/2026/11/06/federal-prosecutors-accuse-lil-durk-of-planning-kanye-west-court-appearance-and-paying-supporters-amid-bond-battle"
+      },
+      {
+        "title": "Jay-Z, J. Cole Support Lil Durk's Bail After Murder-for-Hire Acquittal",
+        "url": "https://www.billboard.com/pro/jay-z-j-cole-support-lil-durk-bail-murder-hire-acquittal"
+      },
+      {
+        "title": "Judge clears the way for rapper Lil Durk to be released on bond ahead of racketeering trial",
+        "url": "https://www.latimes.com/california/story/2026-12-01/federal-judge-lil-durk-bond-ruling"
+      },
+      {
+        "title": "Lil Durk's Release on Bond 'Conditionally Granted,' But Judge Wants 'Draconian' House Arrest",
+        "url": "https://www.rollingstone.com/music/music-news/lil-durk-pre-trial-bond-conditionally-granted-1235652839"
+      },
+      {
+        "title": "Lil Durk offers music earnings, property as collateral in latest bid for release",
+        "url": "https://www.youtube.com/watch?v=iiU9tSe0LNo"
+      },
+      {
+        "title": "Lil Durk's Bail Request Conditionally Granted, Judge Demands Revised Bond Package And Strict House Arrest Terms",
+        "url": "https://www.hotnewhiphop.com/1017411-lil-durk-granted-conditional-release-hip-hop-news"
+      }
+    ],
+    "searches": [
+      "Lil Durk bond hearing order conditional release future music earnings court filing",
+      "Lil Durk bond ruling full order hearing transcript release conditions 2026",
+      "Lil Durk bond conditionally granted $ future earnings court order amount November 2026",
+      "Lil Durk conditional bond release criticism prosecutors objections judge risk evidence",
+      "Lil Durk conditional bond ruling future music earnings judge quote December 2026",
+      "Lil Durk conditional bond ruling future music earnings court order December 2026",
+      "Lil Durk conditional bond ruling future music earnings judge November 2026 court documents",
+      "Lil Durk judge conditionally grants bond release date house arrest bond package future earnings Los Angeles Times",
+      "Lil Durk court conditional bond release future music earnings pledge exact figures court documents",
+      "Lil Durk bond conditional release court judge bond package future earnings court filing",
+      "Lil Durk bond hearing $ bond package amount house arrest trial date November 2026",
+      "Lil Durk indictment racketeering trial case Central District California court case facts October 2024",
+      "Federal Rules Criminal Procedure release detention conditions bond adequate assurance appearance safety official 18 USC 3142",
+      "Lil Durk bond ruling conditional release court Los Angeles federal judge order bond package music earnings",
+      "site:rollingstone.com Lil Durk bond draconian house arrest future music earnings conditional granted",
+      "site:latimes.com Lil Durk bond future music earnings judge conditionally granted bond",
+      "Lil Durk conditionally granted bond future music earnings judge December 2026 court filing",
+      "Lil Durk bond hearing conditionally granted November 2025 court order quote",
+      "site:billboard.com Lil Durk approved jail release bond package future music earnings",
+      "Lil Durk conditional bond ruling future music earnings amount bond November December 2026 court filing"
+    ],
+    "pages_read": [
+      "https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release",
+      "https://www.complex.com/music/a/tracewilliamcowen/lil-durk-bond-package",
+      "https://www.fox32chicago.com/news/lil-durks-release-jail",
+      "https://www.latimes.com/california/story/2026-12-01/federal-judge-lil-durk-bond-ruling",
+      "https://www.rollingstone.com/music/music-news/lil-durk-pre-trial-bond-conditionally-granted-1235652839",
+      "https://www.hotnewhiphop.com/1017411-lil-durk-granted-conditional-release-hip-hop-news",
+      "https://www.youtube.com/watch?v=iiU9tSe0LNo",
+      "https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail",
+      "https://www.billboard.com/pro/jay-z-j-cole-support-lil-durk-bail-murder-hire-acquittal",
+      "https://www.fox32chicago.com/news/lil-durks-release-jail",
+      "https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail",
+      "https://www.bbc.com/news/articles/c1kx0jje18wo",
+      "https://www.law.cornell.edu/uscode/text/18/3142",
+      "https://www.fox32chicago.com/news/lil-durks-release-jail",
+      "https://www.complex.com/music/a/tracewilliamcowen/lil-durk-bond-package",
+      "https://www.yahoo.com/entertainment/music/articles/lil-durks-lawyers-propose-bond-183718780.html",
+      "https://thesource.com/2026/11/06/federal-prosecutors-accuse-lil-durk-of-planning-kanye-west-court-appearance-and-paying-supporters-amid-bond-battle",
+      "https://www.instagram.com/p/Dgan9mNqLgo",
+      "https://www.instagram.com/p/Dgam1LNPOdg",
+      "https://www.law.cornell.edu/uscode/text/18/3142",
+      "https://www.fox32chicago.com/news/lil-durks-release-jail",
+      "https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "Federal law allows judges to set pretrial release conditions aimed at reasonably ensuring that a defendant appears in court and that other people and the community are safe.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "U.S. Code via Cornell Legal Information Institute",
+          "url": "https://www.law.cornell.edu/uscode/text/18/3142",
+          "date": "",
+          "confidence": "confirmed",
+          "id": "F1"
+        },
+        {
+          "claim": "Lil Durk, whose legal name is Durk Banks, sought release from federal custody in Los Angeles while awaiting trial.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail",
+          "date": "November 4, 2026",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "Banks was acquitted in a murder-for-hire case in September.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "FOX 32 Chicago",
+          "url": "https://www.fox32chicago.com/news/lil-durks-release-jail",
+          "date": "September 2026",
+          "confidence": "reported",
+          "id": "F3"
+        },
+        {
+          "claim": "Banks remained detained on separate murder-in-aid-of-racketeering and firearms charges.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "FOX 32 Chicago",
+          "url": "https://www.fox32chicago.com/news/lil-durks-release-jail",
+          "date": "November 5, 2026",
+          "confidence": "reported",
+          "id": "F4"
+        },
+        {
+          "claim": "Banks pleaded not guilty to the pending charges.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "FOX 32 Chicago",
+          "url": "https://www.fox32chicago.com/news/lil-durks-release-jail",
+          "date": "November 5, 2026",
+          "confidence": "reported",
+          "id": "F5"
+        },
+        {
+          "claim": "By the November 4 bond hearing, Banks had been jailed for more than two years.",
+          "figure": "More than two years",
+          "comparison": "",
+          "kind": "number",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail",
+          "date": "November 4, 2026",
+          "confidence": "reported",
+          "id": "F6"
+        },
+        {
+          "claim": "Banks\u2019s lawyers filed an earlier bond proposal on October 27 that offered future earnings from several sources as collateral.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Complex",
+          "url": "https://www.complex.com/music/a/tracewilliamcowen/lil-durk-bond-package",
+          "date": "October 27, 2026",
+          "confidence": "reported",
+          "id": "F7"
+        },
+        {
+          "claim": "The earlier proposal included music royalties, publishing revenue, name, image and likeness income, touring earnings, the home where Banks\u2019s mother lives, and cash or property pledged by friends.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "FOX 32 Chicago",
+          "url": "https://www.fox32chicago.com/news/lil-durks-release-jail",
+          "date": "November 5, 2026",
+          "confidence": "reported",
+          "id": "F8"
+        },
+        {
+          "claim": "Sony Music offered to guarantee an appearance bond of up to $1 million; the figure described Sony\u2019s proposed commitment, not a court-set bond or a payment already made.",
+          "figure": "Up to $1 million",
+          "comparison": "",
+          "kind": "number",
+          "source": "FOX 32 Chicago",
+          "url": "https://www.fox32chicago.com/news/lil-durks-release-jail",
+          "date": "November 5, 2026",
+          "confidence": "reported",
+          "id": "F9"
+        },
+        {
+          "claim": "Banks\u2019s lawyers argued that putting his future music earnings at risk would make fleeing financially ruinous.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Complex",
+          "url": "https://www.complex.com/music/a/tracewilliamcowen/lil-durk-bond-package",
+          "date": "October 27, 2026",
+          "confidence": "reported",
+          "id": "F10"
+        },
+        {
+          "claim": "Prosecutors argued that Banks could flee and continue making money abroad.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/lil-durk-bail-motion-judge-torn-rapper-jail",
+          "date": "November 4, 2026",
+          "confidence": "reported",
+          "id": "F11"
+        },
+        {
+          "claim": "On December 1, U.S. District Judge Michael W. Fitzgerald said Banks could be released only if the court approved a complete bond package.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Los Angeles Times",
+          "url": "https://www.latimes.com/california/story/2026-12-01/federal-judge-lil-durk-bond-ruling",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F12"
+        },
+        {
+          "claim": "Billboard reported that Banks remained in a Los Angeles jail on December 1 while his lawyers worked on the proposal.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F13"
+        },
+        {
+          "claim": "The judge found that prosecutors had not shown it was more likely than not that no combination of conditions could reasonably ensure Banks would appear in court.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "Rolling Stone",
+          "url": "https://www.rollingstone.com/music/music-news/lil-durk-pre-trial-bond-conditionally-granted-1235652839",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F14"
+        },
+        {
+          "claim": "Billboard reported that the judge directed Banks\u2019s lawyers to propose putting all his future royalties from recordings, publishing rights and merchandise rights at risk of forfeiture.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F15"
+        },
+        {
+          "claim": "The judge wanted the financial stakes to be high enough that Banks would lose everything if he failed to appear in court or endangered witnesses or the community.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F16"
+        },
+        {
+          "claim": "The judge asked for legally binding obligations from Sony Music.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "Los Angeles Times",
+          "url": "https://www.latimes.com/california/story/2026-12-01/federal-judge-lil-durk-bond-ruling",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F17"
+        },
+        {
+          "claim": "The judge asked the defense for a detailed account of Banks\u2019s income and net worth.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "Los Angeles Times",
+          "url": "https://www.latimes.com/california/story/2026-12-01/federal-judge-lil-durk-bond-ruling",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F18"
+        },
+        {
+          "claim": "The judge said Banks would face what he called \u201cdraconian\u201d house arrest if released.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "Billboard",
+          "url": "https://www.billboard.com/pro/lil-durk-approved-for-conditional-jail-release",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F19"
+        },
+        {
+          "claim": "Prosecutors cited alleged jail misconduct to argue that Banks would not follow release conditions.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "Los Angeles Times",
+          "url": "https://www.latimes.com/california/story/2026-12-01/federal-judge-lil-durk-bond-ruling",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F20"
+        },
+        {
+          "claim": "The trial in the separate pending case was reported as scheduled for August 30, 2027.",
+          "figure": "August 30, 2027",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "HotNewHipHop",
+          "url": "https://www.hotnewhiphop.com/1017411-lil-durk-granted-conditional-release-hip-hop-news",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F21"
+        }
+      ],
+      "answers": [
+        {
+          "id": "what",
+          "answer": "It is a federal judge\u2019s decision that Lil Durk can await trial outside jail only if the court approves his bond package, not a verdict on the pending charges.",
+          "fact_ids": [
+            "F2",
+            "F4",
+            "F5",
+            "F12"
+          ]
+        },
+        {
+          "id": "how",
+          "answer": "Billboard reported that the judge wants Banks\u2019s lawyers to propose putting future music earnings and rights at risk if he breaks key conditions, with strict house arrest if he is released.",
+          "fact_ids": [
+            "F15",
+            "F16",
+            "F19"
+          ]
+        },
+        {
+          "id": "why_now",
+          "answer": "On December 1, the judge conditionally cleared a path to release, but Billboard reported that Banks was still in jail that day.",
+          "fact_ids": [
+            "F12",
+            "F13"
+          ]
+        },
+        {
+          "id": "scale",
+          "answer": "Banks had been jailed for more than two years by the November hearing, and Sony offered a guarantee of up to $1 million\u2014not a final bond amount\u2014while Billboard reported that the judge wanted all future recording royalties, publishing rights and merchandise rights put at risk.",
+          "fact_ids": [
+            "F6",
+            "F9",
+            "F15"
+          ]
+        },
+        {
+          "id": "you",
+          "answer": "When you see that bond was conditionally approved, don\u2019t read it as confirmation that someone has left jail.",
+          "fact_ids": [
+            "F12",
+            "F13"
+          ]
+        },
+        {
+          "id": "myth",
+          "answer": "Sony\u2019s offer to guarantee up to $1 million does not mean the judge set bond at that amount or that Sony paid it.",
+          "fact_ids": [
+            "F9",
+            "F12"
+          ]
+        },
+        {
+          "id": "next",
+          "answer": "Banks\u2019s lawyers must submit a detailed package the court is willing to approve before he can leave jail, and if released he would face strict house arrest.",
+          "fact_ids": [
+            "F12",
+            "F17",
+            "F18",
+            "F19"
+          ]
+        }
+      ],
+      "connections": [
+        "F3 -> F4: The September acquittal did not end Banks\u2019s detention because separate charges were still pending.",
+        "F1 -> F15, F16, F19: The proposed financial pledge and strict house arrest show two ways the judge sought to address court appearance and safety before trial.",
+        "F10 -> F11: The defense argued that losing future earnings would deter flight, but prosecutors argued that Banks could still earn money abroad.",
+        "F14 -> F12: Finding that prosecutors had not ruled out workable conditions opened the door to release without approving a specific bond package.",
+        "F9 -> F17, F18: Sony\u2019s proposed guarantee did not settle the package; the judge still wanted binding obligations from Sony and a detailed accounting of Banks\u2019s finances.",
+        "F12 -> F13: Because release still depended on approval of a complete package, the December 1 ruling did not get Banks out of jail that day."
+      ],
+      "surprise": "The judge opened a path to release on December 1, but Billboard reported that Banks remained in jail that day while his lawyers worked on the bond proposal.",
+      "human_stake": "The earlier proposal put the home where Banks\u2019s mother lives on the list of assets that could be pledged; the reporting does not show that the court accepted the home as collateral.",
+      "viewer_relevance": "A headline saying bond was conditionally approved tells you the judge left a path to release, not that the defendant went home or that the pending case was decided.",
+      "open_questions": [
+        "What final bond amount, if any, will the court require, and how will it value the proposed earnings and other collateral?",
+        "Has Sony provided the legally binding guarantee the judge requested, and has the court accepted a final package?",
+        "Is there a deadline for the defense to submit the revised proposal?",
+        "What would the full house-arrest, monitoring, travel and supervision conditions be?",
+        "Did Banks\u2019s custody status change after the December 1 report, and when, if at all, will he be released?"
+      ],
+      "visual_world": [
+        "Generic federal courthouse exterior",
+        "Empty courtroom with a judge\u2019s bench",
+        "Unbranded legal papers in a folder",
+        "Generic jail corridor with closed doors",
+        "Recording booth with a microphone and headphones",
+        "Studio mixing console",
+        "Unbranded merchandise shirts on a packing table",
+        "Close-up of a generic royalty statement"
+      ],
+      "follow_up": [
+        {
+          "desk": "court_calendar",
+          "task": "Verify the reported August 30, 2027 trial date against the latest scheduling entry on the federal case docket before putting the exact date on screen."
+        },
+        {
+          "desk": "bond_finance",
+          "task": "Check the earlier defense bond filing and any Sony exhibit on the federal docket for a documented comparison that puts the proposed guarantee of up to $1 million in context without treating it as the bond amount."
+        }
+      ]
+    }
+  },
+  "research_rounds": 0,
+  "treatment": {
+    "logline": "After more than two years in custody, Lil Durk got a conditional bond ruling on December 1 but stayed in jail that day, and a proposed pledge of his future music earnings shows why.",
+    "central_question": "Why did a judge clear a path for Lil Durk\u2019s release without him leaving jail that day?",
+    "surprise": "The December 1 ruling made release possible, but Billboard reported that Lil Durk was still in a Los Angeles jail that day while his lawyers worked on a bond package that could put all his future recording, publishing and merchandise royalties at risk.",
+    "viewer_stakes": "When a headline says bond was conditionally approved, you can tell what the judge decided, what still has to happen before release, and why none of it decides guilt.",
+    "subscribe_promise": "Signal & Story breaks down what a court ruling changes in practice, separating proposed terms from approved conditions and confirmed outcomes.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "Open on the December 1 contradiction: Lil Durk got conditional bond but stayed in jail that day.",
+        "fact_ids": [
+          "F12",
+          "F13"
+        ],
+        "answers": [
+          "why_now"
+        ],
+        "seconds": 4.0,
+        "visual": "Generic jail corridor labeled illustrative, with a December 1 card contrasting conditional bond with same-day custody."
+      },
+      {
+        "purpose": "setup",
+        "point": "After Maya\u2019s sign-on, establish that Lil Durk, legally Durk Banks, had spent more than two years in custody by his November bond hearing in Los Angeles.",
+        "fact_ids": [
+          "F2",
+          "F6"
+        ],
+        "answers": [],
+        "seconds": 9.0,
+        "visual": "Maya on camera, then a stat card: More than two years in custody by the November hearing."
+      },
+      {
+        "purpose": "stakes",
+        "point": "Clarify that the ruling is about where Banks awaits trial, not whether he is guilty of the separate pending charges, to which he pleaded not guilty.",
+        "fact_ids": [
+          "F2",
+          "F4",
+          "F5",
+          "F12"
+        ],
+        "answers": [
+          "what"
+        ],
+        "seconds": 10.0,
+        "visual": "Illustrative empty courtroom with a two-line card: Pretrial release decision / Not a verdict."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Explain that federal judges can set conditions for release before trial to make sure, as far as reasonably possible, that a defendant comes to court and that others are safe.",
+        "fact_ids": [
+          "F1"
+        ],
+        "answers": [],
+        "seconds": 9.0,
+        "visual": "Generic legal folder opens onto two labeled tabs: Court appearance and Safety; cite 18 U.S.C. \u00a7 3142 on screen."
+      },
+      {
+        "purpose": "escalation",
+        "point": "Show why future earnings became central: the defense argued that risking them would make fleeing financially ruinous, but prosecutors said Banks could still earn money abroad.",
+        "fact_ids": [
+          "F7",
+          "F10",
+          "F11"
+        ],
+        "answers": [],
+        "seconds": 10.0,
+        "visual": "Illustrative royalty statement with opposing argument cards labeled Defense and Prosecution."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Distinguish Sony Music\u2019s offer to guarantee up to $1 million from a court-set bond amount or a payment already made.",
+        "fact_ids": [
+          "F9",
+          "F12"
+        ],
+        "answers": [
+          "myth"
+        ],
+        "seconds": 8.0,
+        "visual": "Stat card: Up to $1 million \u2014 Sony\u2019s proposed guarantee; no cash or payment imagery."
+      },
+      {
+        "purpose": "rehook",
+        "point": "Pivot on Judge Michael W. Fitzgerald\u2019s finding that prosecutors hadn\u2019t shown there was no workable way to ensure Banks returned to court, which opened a path without approving specific terms.",
+        "fact_ids": [
+          "F14",
+          "F12"
+        ],
+        "answers": [],
+        "seconds": 10.0,
+        "visual": "Illustrative court folder on a desk beside a checklist headed Terms still to be approved."
+      },
+      {
+        "purpose": "turn",
+        "point": "Attribute to Billboard the judge\u2019s request for a proposal putting all future royalties from recordings, publishing rights and merchandise rights at risk of forfeiture if Banks missed court or endangered others.",
+        "fact_ids": [
+          "F15",
+          "F16"
+        ],
+        "answers": [
+          "scale"
+        ],
+        "seconds": 12.0,
+        "visual": "Generic recording booth, royalty statement and unbranded merchandise table, each labeled illustrative; overlay Proposed pledge \u2014 not seized."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Show that Sony\u2019s offer didn\u2019t settle the package: Fitzgerald still wanted legally binding obligations from Sony and a detailed accounting of Banks\u2019s income and net worth.",
+        "fact_ids": [
+          "F9",
+          "F17",
+          "F18"
+        ],
+        "answers": [],
+        "seconds": 9.0,
+        "visual": "Illustrative checklist with separate entries for binding Sony obligations and a detailed financial disclosure."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Distinguish the financial pledge from a condition on Banks\u2019s movements: if released, he would also face strict house arrest.",
+        "fact_ids": [
+          "F1",
+          "F15",
+          "F16",
+          "F19"
+        ],
+        "answers": [
+          "how"
+        ],
+        "seconds": 6.0,
+        "visual": "Generic front door seen from inside, labeled illustrative, with a card reading Strict house arrest if released."
+      },
+      {
+        "purpose": "payoff",
+        "point": "Close the loop: Banks remained jailed on December 1 because his lawyers were still assembling a complete package for court approval, and the reporting cited here does not establish a later release.",
+        "fact_ids": [
+          "F12",
+          "F13",
+          "F17",
+          "F18",
+          "F19"
+        ],
+        "answers": [
+          "next"
+        ],
+        "seconds": 11.0,
+        "visual": "Return to the illustrative jail corridor; a three-step card separates conditional ruling, court approval of a complete package, and release."
+      },
+      {
+        "purpose": "takeaway",
+        "point": "Give viewers a headline check: treat conditional approval as permission to leave only once the conditions are met, and look for separate confirmation that the person actually left custody.",
+        "fact_ids": [
+          "F12",
+          "F13"
+        ],
+        "answers": [
+          "you"
+        ],
+        "seconds": 8.0,
+        "visual": "Headline card highlights Conditionally approved, then adds a separate field: Release confirmed?"
+      },
+      {
+        "purpose": "question",
+        "point": "Ask how viewers would rewrite a headline so nobody mistakes this bond ruling for release.",
+        "fact_ids": [
+          "F12",
+          "F13"
+        ],
+        "answers": [],
+        "seconds": 5.0,
+        "visual": "Editable headline card with a blinking cursor after Lil Durk."
+      }
+    ],
+    "runtime_reason": "At 120 seconds including the sign-on, the edit gives viewers time to distinguish Sony\u2019s proposed guarantee, the requested royalty pledge and actual release without detouring into the merits of the case.",
+    "runtime_s": 111,
+    "notes": []
+  },
+  "target_duration_s": 111,
+  "script": {
+    "title": "Why Lil Durk Stayed in Jail After Bond Ruling",
+    "description": "A judge opened a path to Lil Durk\u2019s pretrial release, but the full bond package still needs court approval. Sources: Billboard, Los Angeles Times, Rolling Stone, FOX 32 Chicago, Complex and 18 U.S.C. \u00a7 3142. Generic courthouse, jail and studio visuals are illustrative. #LilDurk #Bond #CourtNews #Explainer",
+    "narration": "Lil Durk stayed in jail on December first, even after a judge said he could go home if the court approved a release plan. I'm Maya Chen, for Signal and Story. Lil Durk, whose legal name is Durk Banks, had been in custody for more than two years by his November bond hearing. He was acquitted in a murder for hire case in September, but remained jailed on separate murder and firearms charges. He pleaded not guilty to those charges. This ruling is about where he waits for trial, not whether he's guilty. Federal law lets judges set release conditions to help ensure someone returns to court and other people are safe. Banks's lawyers argued that risking his future music earnings would make running away financially ruinous. Prosecutors countered that he could still make money abroad. The judge said prosecutors hadn't ruled out a way to make sure Lil Durk comes back to court. So he could go home before trial, but only after the judge signed off on the full release plan. And that plan could put his future music income on the line. Billboard says Judge Michael Fitzgerald asked the lawyers to propose putting all future royalties from recordings, publishing rights and merchandise rights at risk. The judge wanted Banks to risk losing those earnings if he missed court or endangered witnesses or the community. Sony Music offered to back his promise to show up in court with up to a million dollars. Fitzgerald still wanted legally binding commitments from Sony and a detailed account of Banks's income and net worth. If released, Banks would face strict house arrest. He stayed in jail on December first because the court still had to approve the package, so check for separate confirmation of release when you see a conditional bond headline. How would you rewrite this headline so nobody mistakes the ruling for release?",
+    "beats": [
+      {
+        "kind": "hook",
+        "section": "hook",
+        "vo": "Lil Durk stayed in jail on December first, even after a judge said he could go home if the court approved a release plan. I'm Maya Chen, for Signal and Story.",
+        "text": "Bond path opened. Still in jail.",
+        "kicker": "December 1",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Los Angeles Times; Billboard",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "empty prison corridor",
+          "courthouse exterior"
+        ],
+        "emphasis": [
+          "stayed in jail"
+        ],
+        "fact_ids": [
+          "F12",
+          "F13"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "context",
+        "vo": "Lil Durk, whose legal name is Durk Banks, had been in custody for more than two years by his November bond hearing.",
+        "text": "",
+        "kicker": "Time in custody",
+        "value": "More than 2 years",
+        "value_cue": "more than two years",
+        "label": "By the November 4 bond hearing",
+        "source": "Billboard",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "empty jail corridor",
+          "court building exterior"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F2",
+          "F6"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "context",
+        "vo": "He was acquitted in a murder for hire case in September, but remained jailed on separate murder and firearms charges. He pleaded not guilty to those charges.",
+        "text": "Acquitted in one case. Still held on separate charges.",
+        "kicker": "Separate cases",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "FOX 32 Chicago",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "empty courtroom",
+          "legal documents folder"
+        ],
+        "emphasis": [
+          "separate murder and firearms charges"
+        ],
+        "fact_ids": [
+          "F3",
+          "F4",
+          "F5"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "context",
+        "vo": "This ruling is about where he waits for trial, not whether he's guilty. Federal law lets judges set release conditions to help ensure someone returns to court and other people are safe.",
+        "text": "Pretrial release is not a verdict",
+        "kicker": "The distinction",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "18 U.S.C. \u00a7 3142; Los Angeles Times",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "empty courtroom judge bench",
+          "legal papers desk"
+        ],
+        "emphasis": [
+          "not whether he's guilty"
+        ],
+        "fact_ids": [
+          "F1",
+          "F12"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "evidence",
+        "vo": "Banks's lawyers argued that risking his future music earnings would make running away financially ruinous. Prosecutors countered that he could still make money abroad.",
+        "text": "Future earnings versus flight risk",
+        "kicker": "Opposing arguments",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Complex; Billboard",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "music studio microphone",
+          "financial documents close up"
+        ],
+        "emphasis": [
+          "financially ruinous"
+        ],
+        "fact_ids": [
+          "F10",
+          "F11"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "rehook",
+        "vo": "The judge said prosecutors hadn't ruled out a way to make sure Lil Durk comes back to court. So he could go home before trial, but only after the judge signed off on the full release plan.",
+        "text": "Release depends on an approved plan",
+        "kicker": "The ruling",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Rolling Stone; Los Angeles Times",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "judge bench empty courtroom",
+          "paperwork checklist desk"
+        ],
+        "emphasis": [
+          "only after the judge signed off"
+        ],
+        "fact_ids": [
+          "F14",
+          "F12"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "turn",
+        "vo": "And that plan could put his future music income on the line. Billboard says Judge Michael Fitzgerald asked the lawyers to propose putting all future royalties from recordings, publishing rights and merchandise rights at risk.",
+        "text": "Proposed pledge: future royalties at risk",
+        "kicker": "Not seized",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Billboard",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "recording studio microphone",
+          "blank shirts merchandise table",
+          "financial statement close up"
+        ],
+        "emphasis": [
+          "future music income on the line",
+          "all future royalties"
+        ],
+        "fact_ids": [
+          "F15"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "evidence",
+        "vo": "The judge wanted Banks to risk losing those earnings if he missed court or endangered witnesses or the community.",
+        "text": "Earnings at risk if conditions are broken",
+        "kicker": "How it works",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Billboard",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "legal documents close up",
+          "empty courtroom"
+        ],
+        "emphasis": [
+          "risk losing those earnings"
+        ],
+        "fact_ids": [
+          "F15",
+          "F16"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "evidence",
+        "vo": "Sony Music offered to back his promise to show up in court with up to a million dollars.",
+        "text": "",
+        "kicker": "Sony's offer",
+        "value": "Up to $1 million",
+        "value_cue": "up to a million dollars",
+        "label": "Proposed guarantee\u2014not a court-set amount or a payment",
+        "source": "FOX 32 Chicago",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "contract papers close up",
+          "financial documents desk"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F9"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "evidence",
+        "vo": "Fitzgerald still wanted legally binding commitments from Sony and a detailed account of Banks's income and net worth. If released, Banks would face strict house arrest.",
+        "text": "Financial details and strict house arrest",
+        "kicker": "Release terms",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Los Angeles Times; Billboard",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "paperwork checklist desk",
+          "front door interior"
+        ],
+        "emphasis": [
+          "strict house arrest"
+        ],
+        "fact_ids": [
+          "F17",
+          "F18",
+          "F19"
+        ]
+      },
+      {
+        "kind": "end",
+        "section": "ending",
+        "vo": "He stayed in jail on December first because the court still had to approve the package, so check for separate confirmation of release when you see a conditional bond headline. How would you rewrite this headline so nobody mistakes the ruling for release?",
+        "text": "How would you rewrite the headline?",
+        "kicker": "Headline check",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Los Angeles Times; Billboard",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "newspaper headline close up",
+          "typing on laptop"
+        ],
+        "emphasis": [
+          "separate confirmation of release"
+        ],
+        "fact_ids": [
+          "F12",
+          "F13"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 6,
+      "clarity": 5,
+      "emotional_arc": 6,
+      "value": 8,
+      "novelty": 7,
+      "factuality": 9,
+      "pacing": 7,
+      "cta": 7
+    },
+    "issues": [
+      {
+        "id": "n4",
+        "beat": 9,
+        "criterion": "clarity",
+        "severity": "major",
+        "problem": "The Sony card is accurate, but the voiceover no longer answers the dossier\u2019s myth question. A listener hears the million-dollar figure without hearing that it was neither the bond the court set nor money Sony paid.",
+        "fix": "Say: \u201cSony Music offered to guarantee up to a million dollars if Durk didn\u2019t show up. That was an offer\u2014not the price of release or a payment.\u201d"
+      },
+      {
+        "id": "n5",
+        "beat": 7,
+        "criterion": "emotional_arc",
+        "severity": "minor",
+        "problem": "The re-hook repeats that release needs approval, then teases future music income after the defense has already introduced it. The escalation is the breadth of the judge\u2019s request: all future royalties in the named categories.",
+        "fix": "Replace the first two sentences of beat 7 with: \u201cBut here\u2019s how much the judge wanted on the line: Billboard says Judge Michael Fitzgerald asked Durk\u2019s lawyers for a plan that could cost him every future royalty from his recordings, publishing and merch.\u201d"
+      }
+    ],
+    "rulings": [],
+    "unsupported_claims": [],
+    "strongest_moment": "The royalty reveal becomes concrete when the next beat explains what could trigger the loss: missing court or endangering witnesses or the community. That\u2019s where the viewer learns how the proposed pledge would work.",
+    "ship_condition": "Make the Sony distinction audible in one compact line: up to $1 million was a proposed guarantee, not a court-set bond or money already paid.",
+    "summary": "The revision names Lil Durk immediately, makes the approval gap easier to follow, and fixes the separate-cases card. The first two seconds still give us custody before the contradiction, but the story now moves more cleanly. The remaining clarity gap is the Sony number: the card gets it right, but a listener should be able to explain what the million dollars was\u2014and what it wasn\u2019t.",
+    "weighted": 6.9,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 6.3,
+      "lint": 0,
+      "unsupported": 1,
+      "scores": {
+        "hook": 5,
+        "clarity": 4,
+        "emotional_arc": 6,
+        "value": 8,
+        "novelty": 7,
+        "factuality": 8,
+        "pacing": 6,
+        "cta": 7
+      },
+      "notes": 4
+    },
+    {
+      "attempt": 2,
+      "weighted": 6.9,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 6,
+        "clarity": 5,
+        "emotional_arc": 6,
+        "value": 8,
+        "novelty": 7,
+        "factuality": 9,
+        "pacing": 7,
+        "cta": 7
+      },
+      "notes": 2,
+      "quality_repair": true
+    }
+  ],
+  "negotiation": {
+    "result": "exhausted",
+    "revisions": 0,
+    "arbitration": null,
+    "transcript": [
+      {
+        "round": 1,
+        "gain": 0,
+        "angle": "The proposed pledge of future music royalties shows why conditional bond approval did not get Lil Durk out of jail that day.",
+        "quality_repair": true,
+        "responses": [
+          {
+            "id": "fact1",
+            "decision": "accept",
+            "reason": "Changed the card to distinguish the acquittal from the separate charges that kept him in custody."
+          },
+          {
+            "id": "n1",
+            "decision": "accept",
+            "reason": "Replaced the double negative and explained the release condition at the ruling."
+          },
+          {
+            "id": "n2",
+            "decision": "accept",
+            "reason": "Opened with Lil Durk and the same-day contradiction, followed immediately by Maya\u2019s sign-on."
+          },
+          {
+            "id": "n3",
+            "decision": "accept",
+            "reason": "Changed the card so it does not suggest when the separate charges were filed."
+          },
+          {
+            "id": "n4",
+            "decision": "accept",
+            "reason": "Shortened the Sony line and put both distinctions on the sourced stat card."
+          }
+        ],
+        "rulings": []
+      }
+    ]
+  },
+  "cold_viewer": {
+    "understood": true,
+    "retell": "Lil Durk remained in jail while the court considered a release plan that could put his future music earnings at risk if he violated its conditions.",
+    "opening_promise": "The opening says Lil Durk stayed jailed despite a judge saying he could go home if the court approved a release plan.",
+    "ending_payoff": "The ending explains he was still jailed because the package awaited approval, and cautions viewers to check for confirmation before treating conditional bond as release.",
+    "confusion": "",
+    "learned": "The proposed plan could put all future recording royalties, publishing rights, and merchandise rights at risk if Banks missed court or endangered witnesses or the community.",
+    "number": "More than two years in custody by his November bond hearing.",
+    "answers": [
+      {
+        "id": "what",
+        "heard": "A conditional release plan for Lil Durk while he awaits trial on separate murder and firearms charges."
+      },
+      {
+        "id": "how",
+        "heard": "The court could release him under strict house arrest, with future music earnings at risk if he missed court or endangered witnesses or the community; Sony offered up to a million dollars, but the judge wanted binding commitments and financial details."
+      },
+      {
+        "id": "why_now",
+        "heard": "A judge said he could go home if the court approved a release plan, but approval was still pending on December first."
+      },
+      {
+        "id": "scale",
+        "heard": "He had been in custody for more than two years by his November bond hearing; Sony offered up to a million dollars."
+      },
+      {
+        "id": "you",
+        "heard": "Check for separate confirmation of release when you see a conditional bond headline."
+      },
+      {
+        "id": "myth",
+        "heard": "A ruling that permits release if conditions are approved does not mean he has actually been released."
+      },
+      {
+        "id": "next",
+        "heard": "The court still had to approve the release package, including legally binding commitments from Sony and a detailed account of Banks's income and net worth."
+      }
+    ],
+    "presenter": "Maya Chen, for Signal and Story.",
+    "worth_following": true,
+    "why": "The script gives specific proposed conditions and a million-dollar backing offer, while clearly distinguishing conditional approval from actual release.",
+    "readings": "1/1 clear",
+    "unanswered": [],
+    "unspoken_figures": {}
+  },
+  "reason": "script.critic_score=6.9",
+  "retrospective": {
+    "summary": "The script made the core distinction clear: the cold viewer understood why conditional bond approval did not mean Lil Durk had left jail. It missed the critic gate at 6.9 because the voiceover left the million-dollar offer open to misreading and the midpoint repeated the premise instead of advancing to the full scope of the proposed pledge.",
+    "blame": [
+      {
+        "agent": "writer",
+        "failure": "The narrated Sony beat did not distinguish a backing offer from a court-set bond amount or an actual payment.",
+        "severity": "major"
+      },
+      {
+        "agent": "writer",
+        "failure": "The midpoint re-hook repeated the approval requirement and the idea of pledging future income before getting to the new detail: the breadth of the judge's request.",
+        "severity": "major"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "L-d96f967d72",
+        "agent": "writer",
+        "lesson": "When a financial figure could be mistaken for a court-set amount or a payment already made, state what the figure represents and explicitly rule out those misreadings in the same voiceover beat. Do not leave the distinction to an on-screen card.",
+        "evidence": "The critic found the Sony card accurate, but the narration did not say that the offer was neither the bond amount set by the court nor money Sony had paid."
+      },
+      {
+        "id": "L-e7275c73e7",
+        "agent": "writer",
+        "lesson": "Build the midpoint re-hook around the most consequential detail the audience has not heard yet. If the setup already names a proposed condition, move straight to what makes that condition broader or stricter than expected.",
+        "evidence": "The critic noted that the re-hook repeated the need for approval and teased future music income after the defense had already introduced it; the new information was that the judge's request covered all future royalties in the named categories."
+      }
+    ]
+  },
+  "agent_versions": {
+    "cold_viewer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "cold_viewer@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "showrunner": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer@explainer": {
+      "version": 1,
+      "slot": "champion"
+    }
+  },
+  "lessons_shown": {
+    "story_editor": [
+      "L-0f25d4a775",
+      "L-82abb3a8e5",
+      "L-82ebe9cd95",
+      "L-ae2e67928b"
+    ],
+    "writer": [
+      "L-45ead50964",
+      "L-679461987b",
+      "L-e0b64d50e8",
+      "L-eaae640ba2"
+    ]
+  },
+  "eval_case": "20261202-005528-348a",
+  "finished": "2026-12-02T01:00:05",
+  "cost_usd": 0.502641,
+  "cost_by_stage": {
+    "showrunner": 0.028612,
+    "research": 0.220978,
+    "fact_desk": 0.053321,
+    "treatment": 0.039096,
+    "writing": 0.089351,
+    "script_qa": 0.000348,
+    "script_repair": 0.062542,
+    "overhead": 2e-06,
+    "retrospective": 0.008391
+  },
+  "ai_calls": 44,
+  "model_requests": 63,
+  "rework": {
+    "script_repairs": 1,
+    "voice_takes": 0,
+    "renders": 0,
+    "direction_runs": 0,
+    "follow_up_research": 0,
+    "template_builds": 0,
+    "writer_runs": 2,
+    "critic_runs": 2
+  },
+  "export_errors": [],
+  "errors": []
+}
