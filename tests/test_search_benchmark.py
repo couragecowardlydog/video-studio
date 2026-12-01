@@ -1,9 +1,22 @@
 import unittest
 
-from tools.search_benchmark.benchmark import article_status, normalize, parse_rss, summarize
+from tools.search_benchmark.benchmark import article_status, extraction_urls, normalize, parse_rss, summarize
 
 
 class SearchBenchmarkTest(unittest.TestCase):
+    def test_extraction_includes_news_and_an_aggregator_not_only_easy_reference_pages(self):
+        rows = [{"method": method, "case": case + ":1", "results": [{"url": url}]}
+                for method, case, url in [
+                    ("ddgs-bing", "news", "https://publisher.example/story"),
+                    ("google-rss", "news", "https://news.google.com/rss/articles/abc"),
+                    ("ddgs-bing", "sports", "https://sports.example/story"),
+                ]]
+        urls = extraction_urls(rows)
+        self.assertIn("https://publisher.example/story", urls)
+        self.assertIn("https://sports.example/story", urls)
+        self.assertIn("https://news.google.com/rss/articles/abc", urls)
+        self.assertEqual(len(urls), len(set(urls)))
+
     def test_rss_keeps_dates_and_publisher_instead_of_claiming_article_access(self):
         body = b"""<rss><channel><item><title>A story</title><link>https://news.google.com/rss/articles/abc</link>
         <pubDate>Tue, 01 Dec 2026 10:00:00 GMT</pubDate><source>BBC</source></item></channel></rss>"""

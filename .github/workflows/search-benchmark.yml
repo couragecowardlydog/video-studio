@@ -41,6 +41,11 @@ jobs:
         run: |
           python tools/search_benchmark/benchmark.py --environment github-actions \
             --searxng http://127.0.0.1:8888 --browser --output results/github.json
+      - name: Verify publisher feeds and readable news article URLs
+        run: |
+          python tools/search_benchmark/benchmark.py --environment github-actions \
+            --methods publisher-rss --repeats 1 --browser --source-results results/github.json \
+            --output results/github-articles.json
       - name: Record service logs and stop service
         if: always()
         run: |

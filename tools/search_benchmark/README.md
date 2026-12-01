@@ -27,8 +27,11 @@ The workflow records the downloaded image digest because the `latest` tag change
   Unsupported news backends are reported as such, not counted as successful attempts.
 - Google/Bing news RSS, including dates and aggregator links.
 - SearXNG JSON search, including upstream engine errors.
+- Follow-up publisher RSS snapshots (NASA, BBC World/Cricket, The Hindu cinema/Tamil Nadu).
+  These measure curated discovery and direct publisher links, not arbitrary-query search.
 - Trafilatura HTTP extraction and Crawl4AI browser extraction on identical URLs:
-  five fixed reference/index pages and up to five discovered links.
+  five fixed reference/index pages, one Bing-discovered URL per case, and an aggregator URL;
+  the follow-up also includes one direct article from each reachable publisher feed.
 - Counts, errors, latency, publication metadata and small samples, not full article archives.
 - JSONL checkpoints preserve measurements if a runner times out; JSON contains the final summary.
 

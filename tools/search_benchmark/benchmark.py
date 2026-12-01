@@ -30,6 +30,13 @@ PAGES = (
 )
 SEARCH_METHODS = ("ddgs-auto", "ddgs-duckduckgo", "ddgs-bing", "ddgs-yahoo",
                   "ddgs-brave", "ddgs-google", "google-rss", "bing-rss", "searxng")
+FEEDS = {
+    "NASA Artemis mission": "https://www.nasa.gov/feed/",
+    "California flooding": "https://feeds.bbci.co.uk/news/world/rss.xml",
+    "India cricket": "https://feeds.bbci.co.uk/sport/cricket/rss.xml",
+    "Tamil cinema": "https://www.thehindu.com/entertainment/movies/feeder/default.rss",
+    "Chennai weather": "https://www.thehindu.com/news/national/tamil-nadu/feeder/default.rss",
+}
 BLOCK_MARKERS = ("verify you are human", "access denied", "just a moment",
                  "enable javascript and cookies to continue", "unusual traffic",
                  "captcha", "checking your browser", "robot or human")
@@ -71,6 +78,13 @@ def search(method, query, kind, timelimit, searxng):
         call = client.news if kind == "news" else client.text
         results = [normalize(r) for r in call(query, region="in-en", backend=engine,
                                               timelimit=timelimit, max_results=5)]
+    elif method == "publisher-rss":
+        if query not in FEEDS:
+            return {"status": "unsupported", "results": [], "error": "no reference feed for this query"}
+        body, _, _ = fetch(FEEDS[query])
+        results = parse_rss(body)
+        return {"status": "ok" if results else "empty", "results": results, "feed": FEEDS[query],
+                "note": "Category feed snapshot, NOT query-filtered web search"}
     elif method in ("google-rss", "bing-rss"):
         if kind != "news":
             return {"status": "unsupported", "results": [], "error": "news-only endpoint"}
@@ -147,6 +161,26 @@ def summarize(rows):
     return summaries
 
 
+def extraction_urls(rows):
+    urls = list(PAGES)
+    for case, _, _, _ in CASES:
+        for method in ("ddgs-bing", "publisher-rss"):
+            for row in rows:
+                if row["method"] != method or row["case"] != f"{case}:1":
+                    continue
+                for result in row.get("results", []):
+                    url = result["url"]
+                    if url.startswith("https://") and url not in urls:
+                        urls.append(url)
+                        break
+                break
+    for row in rows:
+        if row["method"] == "google-rss" and row.get("results"):
+            urls.append(row["results"][0]["url"])
+            break
+    return list(dict.fromkeys(urls))
+
+
 def run(args):
     output = Path(args.output)
     output.parent.mkdir(parents=True, exist_ok=True)
@@ -172,18 +206,8 @@ def run(args):
                        lambda m=method: search(m, query, kind, timelimit, args.searxng))
                 time.sleep(args.delay)
 
-    urls = list(PAGES)
-    # Also test direct article URLs discovered by search, not just fixed index/reference pages.
-    for row in rows:
-        for result in row.get("results", []):
-            url = result["url"]
-            host = urllib.parse.urlsplit(url).hostname or ""
-            if url.startswith("https://") and host not in ("news.google.com", "www.bing.com") and url not in urls:
-                urls.append(url)
-                break
-        if len(urls) >= len(PAGES) + 5:
-            break
-    for url in urls:
+    source_rows = json.loads(Path(args.source_results).read_text())["rows"] + rows if args.source_results else rows
+    for url in extraction_urls(source_rows):
         record("trafilatura", url, lambda u=url: extract_http(u))
         if args.browser:
             record("crawl4ai", url, lambda u=url: asyncio.run(extract_browser(u)))
@@ -212,4 +236,5 @@ if __name__ == "__main__":
     parser.add_argument("--repeats", type=int, default=2)
     parser.add_argument("--delay", type=float, default=1)
     parser.add_argument("--browser", action="store_true")
+    parser.add_argument("--source-results", help="Use a previous result JSON to retest its discovered article URLs")
     run(parser.parse_args())
