@@ -12,6 +12,7 @@ import json
 import threading
 
 from ... import ai
+from ...ai.openai import cache_writes
 from ..ports import AgentResult, AgentRuntime
 from .registry_runtime import RegistryRuntime
 
@@ -108,12 +109,12 @@ class OpenAIAgentsRuntime(AgentRuntime):
         ai.registry.check_budget()
         output = type("JsonSchemaOutput", (_JsonSchemaOutput, sdk.AgentOutputSchemaBase), {})(spec.schema,
                                                                                             spec.schema_name)
-        model_settings = sdk.ModelSettings()
+        instructions, prompt, extra = _cacheable(spec, prompt, ai.registry._config().get("prompt_cache") or {})
         if settings.get("reasoning"):
             from openai.types.shared import Reasoning
-            model_settings = sdk.ModelSettings(reasoning=Reasoning(effort=settings["reasoning"]))
-        agent = sdk.Agent(name=spec.name, instructions=spec.instructions, model=settings["model"],
-                          model_settings=model_settings, output_type=output,
+            extra["reasoning"] = Reasoning(effort=settings["reasoning"])
+        agent = sdk.Agent(name=spec.name, instructions=instructions, model=settings["model"],
+                          model_settings=sdk.ModelSettings(**extra), output_type=output,
                           tools=[_function_tool(sdk, tool) for tool in spec.tools])
         try:
             result = _Loop.run(sdk.Runner.run(agent, prompt, max_turns=spec.max_turns or self.options.get("max_turns", 3)))
@@ -121,17 +122,41 @@ class OpenAIAgentsRuntime(AgentRuntime):
             # a failed run still consumed tokens: meter what the SDK saw before it gave up
             details = getattr(e, "run_data", None)
             if details is not None:
-                ai.record_usage(spec.role, "openai", settings["model"], "agent_run_failed", _usage(details.context_wrapper.usage))
+                ai.record_usage(spec.role, "openai", settings["model"], "agent_run_failed",
+                                _usage(details.context_wrapper.usage, getattr(details, "raw_responses", ())))
             raise ai.AIError(f"{spec.name}: agent run failed: {e}") from e
-        cost = ai.record_usage(spec.role, "openai", settings["model"], "agent_run", _usage(result.context_wrapper.usage))
+        cost = ai.record_usage(spec.role, "openai", settings["model"], "agent_run",
+                               _usage(result.context_wrapper.usage, result.raw_responses))
         data = result.final_output
         return AgentResult(data=data, text=json.dumps(data), cost_usd=cost)
 
 
-def _usage(u):
+def _cacheable(spec, prompt, cache):
+    """(instructions, input, ModelSettings kwargs) for one agent run.
+
+    The role brief moves into a developer message with an explicit long-lived breakpoint: GPT-6.2+ appends
+    top-level instructions after the input and bills them uncached on every call. A one-shot call caches only
+    that brief (explicit mode: its unique prompt is never re-read, so writing it would cost 1.25x for nothing);
+    a tool loop keeps the implicit breakpoint so each later turn re-reads the conversation so far. The cache key
+    is per agent: the SDK's default is a fresh key per run, which routes every run away from the cached brief."""
+    ttl = cache.get("instructions_ttl")
+    if not ttl or not isinstance(prompt, str):
+        return spec.instructions, prompt, {}
+    brief = {"type": "input_text", "text": spec.instructions, "prompt_cache_breakpoint": {"mode": "explicit", "ttl": ttl}}
+    items = [{"role": "developer", "content": [brief]},
+             {"role": "user", "content": [{"type": "input_text", "text": prompt}]}]
+    return None, items, {"prompt_cache_options": {"mode": "implicit" if spec.tools else "explicit"},
+                         "extra_args": {"prompt_cache_key": f"studio:{spec.name}"}, "preserve_raw_usage": True}
+
+
+def _usage(u, raw_responses=()):
     cached = getattr(u.input_tokens_details, "cached_tokens", 0) or 0
+    writes = {"cache_write_30m_tokens": 0, "cache_write_12h_tokens": 0}
+    for response in raw_responses:     # the SDK's aggregate drops the write lifetimes; the raw usage keeps them
+        for k, v in cache_writes((getattr(response, "raw_usage", None) or {}).get("input_tokens_details")).items():
+            writes[k] += v
     return ai.Usage(input_tokens=u.input_tokens, cached_input_tokens=cached, output_tokens=u.output_tokens,
-                    requests=u.requests)
+                    requests=u.requests, **writes)
 
 
 class OpenAITraceExporter:

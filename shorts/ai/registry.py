@@ -57,6 +57,9 @@ DEFAULTS = {
         "image": {"provider": "openai", "model": "gpt-image-2.6-flare", "size": "1024x1536", "quality": "medium"},
         "moderation": {"provider": "openai", "model": "omni-moderation-latest"},
     },
+    # Agent role briefs go in a developer message with this cache lifetime ("30m"/"12h"; empty = off):
+    # GPT-6.2 bills top-level instructions uncached on every call. 12h survives the gap between scheduled reels.
+    "prompt_cache": {"instructions_ttl": "12h"},
     # USD per 1M tokens (search_call: per call; audio_minute: per minute; audio_input/audio_output:
     # per 1M audio tokens).
     "prices": {
@@ -81,6 +84,7 @@ DEFAULTS = {
 }
 
 PROVIDERS = {"openai": OpenAIProvider, "tavily": TavilyProvider}
+CACHE_WRITE_30M, CACHE_WRITE_12H = 1.25, 2.5   # prompt-cache write rates, x uncached input (GPT-5.6+)
 AUDIO_TOKENS_PER_SECOND = 20   # rough planning figure; actual usage is always metered from the response
 _ledger_lock = threading.Lock()
 _state = {"config": None, "providers": {}, "search_calls": 0}
@@ -137,8 +141,11 @@ def _provider(name):
 def estimate_cost(provider, model, usage):
     prices = _config()["prices"]
     p = prices.get(f"{provider}:{model}", {})
-    fresh = max(usage.input_tokens - usage.cached_input_tokens, 0)
-    cost = (fresh * p.get("input", 0) + usage.cached_input_tokens * p.get("cached_input", p.get("input", 0))
+    writes = usage.cache_write_30m_tokens * CACHE_WRITE_30M + usage.cache_write_12h_tokens * CACHE_WRITE_12H
+    fresh = max(usage.input_tokens - usage.cached_input_tokens - usage.cache_write_30m_tokens
+                - usage.cache_write_12h_tokens, 0)
+    cost = ((fresh + writes) * p.get("input", 0)
+            + usage.cached_input_tokens * p.get("cached_input", p.get("input", 0))
             + usage.output_tokens * p.get("output", 0)) / 1e6
     cost += usage.characters / 4 * p.get("characters_as_input", 0) / 1e6   # ~4 chars per token
     cost += (usage.audio_input_tokens * p.get("audio_input", 0) + usage.audio_output_tokens * p.get("audio_output", 0)) / 1e6

@@ -169,5 +169,24 @@ class OpenAIParsingTest(unittest.TestCase):
         self.assertAlmostEqual(cost, (100 * 0.6 + 12 * 2.4 + 220 * 20.0 + len(script) / 4 * 0) / 1e6)
 
 
+class CacheWriteCostTest(unittest.TestCase):
+    def tearDown(self):
+        ai.configure({})
+
+    def test_cache_writes_bill_at_their_ttl_rate_instead_of_plain_input(self):
+        ai.configure({"prices": {"x:m": {"input": 2.0, "cached_input": 0.1, "output": 10.0}}})
+        usage = ai.Usage(input_tokens=10000, cached_input_tokens=2000, cache_write_30m_tokens=3000,
+                         cache_write_12h_tokens=1000, output_tokens=100)
+        expected = (4000 * 2.0 + 2000 * 0.1 + 3000 * 2.0 * 1.25 + 1000 * 2.0 * 2.5 + 100 * 10.0) / 1e6
+        self.assertAlmostEqual(registry.estimate_cost("x", "m", usage), expected)
+
+    def test_provider_reads_cache_writes_by_ttl(self):
+        usage = OpenAIProvider._usage({"usage": {"input_tokens": 3000, "output_tokens": 5, "input_tokens_details": {
+            "cached_tokens": 100, "cache_write_tokens": 2900,
+            "cache_write_tokens_details": {"ttl_12h_tokens": 1700, "ttl_30m_tokens": 1200}}}})
+        self.assertEqual((usage.cached_input_tokens, usage.cache_write_12h_tokens, usage.cache_write_30m_tokens),
+                         (100, 1700, 1200))
+
+
 if __name__ == "__main__":
     unittest.main()

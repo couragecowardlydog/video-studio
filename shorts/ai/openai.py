@@ -52,6 +52,12 @@ def pcm_to_wav(pcm, rate=PCM_RATE):
     return out.getvalue()
 
 
+def cache_writes(input_details):
+    """Prompt-cache write tokens by lifetime, from a response's usage.input_tokens_details."""
+    w = (input_details or {}).get("cache_write_tokens_details") or {}
+    return {"cache_write_30m_tokens": w.get("ttl_30m_tokens") or 0, "cache_write_12h_tokens": w.get("ttl_12h_tokens") or 0}
+
+
 def _audio_usage(u, in_key, out_key):
     """Split text and audio tokens so each is billed at its own rate."""
     i, o = u.get(in_key) or {}, u.get(out_key) or {}
@@ -109,9 +115,9 @@ class OpenAIProvider(Provider):
     @staticmethod
     def _usage(response):
         u = response.get("usage") or {}
-        return Usage(input_tokens=u.get("input_tokens", 0),
-                     cached_input_tokens=(u.get("input_tokens_details") or {}).get("cached_tokens", 0),
-                     output_tokens=u.get("output_tokens", 0))
+        details = u.get("input_tokens_details") or {}
+        return Usage(input_tokens=u.get("input_tokens", 0), cached_input_tokens=details.get("cached_tokens", 0),
+                     output_tokens=u.get("output_tokens", 0), **cache_writes(details))
 
     @staticmethod
     def _message(response):

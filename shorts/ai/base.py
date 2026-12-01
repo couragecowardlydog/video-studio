@@ -30,6 +30,8 @@ class Usage:
     audio_output_tokens: int = 0
     credits: float = 0.0            # vendor API credits (e.g. Tavily), billed at prices["<provider>:credits"]
     requests: int = 0               # model requests behind this ledger row (an agent run makes several)
+    cache_write_30m_tokens: int = 0  # prompt-cache writes (part of input_tokens), billed 1.25x input
+    cache_write_12h_tokens: int = 0  # ... and 2.5x input for the 12-hour lifetime
 
 
 @dataclass
