@@ -1,0 +1,2928 @@
+{
+  "run_id": "20261201-125941-9423",
+  "started": "2026-12-01T12:59:42",
+  "status": "delivered",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 210,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.26,
+      "threshold": 7.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "McDonald\u2019s launched a U.S. Home Alone Meal with one of four possible sock designs, tapping into the success of its earlier Grinch sock promotion.",
+      "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+      "severity": "block",
+      "detail": "The script gives a concrete worldwide sales figure and ties it to the new promotion, though its ending is mainly a viewer-preference question."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "track.duration",
+      "ok": true,
+      "value": 75.41,
+      "threshold": [
+        "youtube_shorts",
+        "instagram_reels",
+        "facebook_reels"
+      ],
+      "severity": "warn",
+      "detail": "81s: publishable on youtube_shorts, instagram_reels, facebook_reels"
+    },
+    {
+      "gate": "media.exists",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.has_video",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.has_audio",
+      "ok": true,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": "no audio stream: video would ship silent"
+    },
+    {
+      "gate": "media.audio_level",
+      "ok": true,
+      "value": -17.4,
+      "threshold": -40,
+      "severity": "block",
+      "detail": "mean volume (dB)"
+    },
+    {
+      "gate": "media.silence",
+      "ok": true,
+      "value": 0.0,
+      "threshold": 0.35,
+      "severity": "block",
+      "detail": "fraction of runtime below -45 dB"
+    },
+    {
+      "gate": "media.duration",
+      "ok": true,
+      "value": 78.0,
+      "threshold": [
+        "youtube_shorts",
+        "instagram_reels",
+        "facebook_reels"
+      ],
+      "severity": "warn",
+      "detail": "78s: publishable on youtube_shorts, instagram_reels, facebook_reels"
+    },
+    {
+      "gate": "media.resolution",
+      "ok": true,
+      "value": "1080x1920",
+      "threshold": "1080x1920",
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.black_frames",
+      "ok": true,
+      "value": 0.003,
+      "threshold": 0.05,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "media.narration_alignment",
+      "ok": true,
+      "value": 0.995,
+      "threshold": 0.85,
+      "severity": "block",
+      "detail": "share of script words found in the narration audio"
+    },
+    {
+      "gate": "footage.relevance",
+      "ok": false,
+      "value": 1,
+      "threshold": 5,
+      "severity": "warn",
+      "detail": "'paper takeout bag' fit 4: Man packing a paper takeout bag; 'fast food paper bag counter' fit 1: Kitchen worker handles fries; 'empty restaurant booths' fit 1: Empty restaurant dining room; 'empty restaurant table' fit 2: Outdoor restaurant tables under awning"
+    }
+  ],
+  "notes": [
+    "showrunner risk: Do not promise a price, specific menu items, sock designs, or local availability; the selected headlines do not establish those details.",
+    "showrunner risk: Present the rewatch connection as an editorial observation, not as McDonald\u2019s stated strategy.",
+    "showrunner risk: Use generic stock footage or cleared assets rather than unlicensed movie or ad clips; do not present generic socks as the official collectible.",
+    "open after research: Confirm the official campaign-ad URL through McDonald\u2019s press office or a link from its campaign page before publishing a viewing link or using cleared assets.",
+    "open after research: Ask McDonald\u2019s USA to confirm whether restaurants assign sock designs randomly or can honor customer requests before giving advice on choosing a pair.",
+    "open after research: Ask McDonald\u2019s USA or its campaign agency whether it can explain why it chose socks rather than toys; keep the rewatch idea editorial unless the company explicitly says otherwise.",
+    "open after research: Ask McDonald\u2019s USA whether its app or ordering site can verify restaurant participation or live sock stock before recommending either as a reliable check."
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "orchestration": "scripted",
+  "render": true,
+  "seed": null,
+  "page": null,
+  "brief": {
+    "topic": "home alone mcdonalds meal",
+    "archetype": "entertainment",
+    "angle": "The ad puts Kevin back in McDonald\u2019s, but the collectible socks are the part fans can take home and wear for their next Home Alone rewatch.",
+    "audience_value": "Viewers get the quick story behind the holiday tie-in and a fun debate: are socks a better movie collectible than a toy?",
+    "emotion": "joy",
+    "why_now": "The movie-inspired meal launches Tuesday, Dec. 1, and a new holiday ad puts Kevin McCallister alone in a McDonald\u2019s.",
+    "headline_ids": [
+      10,
+      11,
+      16,
+      17
+    ],
+    "suitability": 9,
+    "risks": [
+      "Do not promise a price, specific menu items, sock designs, or local availability; the selected headlines do not establish those details.",
+      "Present the rewatch connection as an editorial observation, not as McDonald\u2019s stated strategy.",
+      "Use generic stock footage or cleared assets rather than unlicensed movie or ad clips; do not present generic socks as the official collectible."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 10,
+      "title": "'Home Alone' Meal comes to McDonald's with collectible socks - USA Today",
+      "source": "USA Today",
+      "date": "Tue, 01 Dec 2026 05:05:00 GMT",
+      "topic": "home alone mcdonalds meal"
+    },
+    {
+      "id": 11,
+      "title": "Kevin McCallister is 'Home Alone' at McDonald's in a new holiday ad. The movie-inspired meal drops Tuesday. - Yahoo",
+      "source": "Yahoo",
+      "date": "Tue, 01 Dec 2026 04:52:57 GMT",
+      "topic": "home alone mcdonalds meal"
+    },
+    {
+      "id": 16,
+      "title": "McDonald\u2019s \u201cHome Alone\u201d Meal: Release date, collectible socks and what\u2019s included - Attractions Magazine",
+      "source": "Attractions Magazine",
+      "date": "Mon, 30 Nov 2026 13:10:00 GMT",
+      "topic": "home alone mcdonalds meal"
+    },
+    {
+      "id": 17,
+      "title": "McDonald's is offering a new 'Home Alone' holiday meal starting Dec. 1 - The Providence Journal",
+      "source": "The Providence Journal",
+      "date": "Mon, 30 Nov 2026 20:37:28 GMT",
+      "topic": "home alone mcdonalds meal"
+    }
+  ],
+  "host": {
+    "name": "Nina Reyes",
+    "role": "Culture & entertainment",
+    "voice_persona": "playful",
+    "character": "a witty culture correspondent with sharp taste and genuine warmth",
+    "voice_id": "coral",
+    "channel": "Signal & Story",
+    "sign_on": {
+      "placement": "after_hook",
+      "line": "I'm Nina Reyes, for Signal and Story."
+    }
+  },
+  "playbook": {
+    "archetype": "entertainment",
+    "version": 1,
+    "slot": "champion"
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: home alone mcdonalds meal\nAngle: The ad puts Kevin back in McDonald\u2019s, but the collectible socks are the part fans can take home and wear for their next Home Alone rewatch.\nWhy it matters: Viewers get the quick story behind the holiday tie-in and a fun debate: are socks a better movie collectible than a toy?\nRecent coverage:\n- 'Home Alone' Meal comes to McDonald's with collectible socks - USA Today (USA Today)\n- Kevin McCallister is 'Home Alone' at McDonald's in a new holiday ad. The movie-inspired meal drops Tuesday. - Yahoo (Yahoo)\n- McDonald\u2019s \u201cHome Alone\u201d Meal: Release date, collectible socks and what\u2019s included - Attractions Magazine (Attractions Magazine)\n- McDonald's is offering a new 'Home Alone' holiday meal starting Dec. 1 - The Providence Journal (The Providence Journal)\nThe finished video must answer these viewer questions; find sourced answers to the ones your desk covers:\n- what: What is it, and what happened?\n- who: Who is involved?\n- why: Why are people talking about it right now?\n- backstory: What is the background a newcomer needs?\n- scale: Which number shows how big this is (box office, views, sales)? - with every number that shows its size\n- you: What does it mean for fans - when, where, how to watch?\n- next: What happens next? (if the facts allow)\n",
+    "answer": "### Story desk\nMcDonald\u2019s announced the Home Alone tie-in on November 17, with Macaulay Culkin returning as Kevin in an ad set in an empty McDonald\u2019s. The U.S. meal launches December 1 at participating restaurants; the meal pairs menu items with one of four collectible sock designs. The company did not publish a U.S. sock quantity or a set promotion end date in the sources reviewed.\n- McDonald\u2019s announced its Home Alone holiday campaign and meal on November 17, 2026, and its official YouTube video for the meal was published that day. (November 17, 2026) Source: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal <https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html>\n- The campaign features Macaulay Culkin reprising Kevin McCallister, who finds himself alone in a McDonald\u2019s in the holiday ad. (November 17, 2026) Source: Macaulay Culkin Is Home Alone Again, This Time in McDonald\u2019s <https://www.adweek.com/creativity/macaulay-culkin-is-home-alone-again-this-time-in-mcdonalds>\n- In the United States, the Home Alone Meal becomes available December 1 at participating McDonald\u2019s restaurants nationwide, for a limited time and while supplies last. (December 1, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- Each Home Alone Meal comes with one of four limited-edition collectible sock designs inspired by the film and its characters. [4 sock designs] (November 17, 2026) Source: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal <https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html>\n- The meal is offered for breakfast, lunch and dinner, with an entr\u00e9e choice that includes a Sausage, Egg and Cheese McGriddles at breakfast or a Big Mac. (November 17, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- The lunch-and-dinner offering includes Little Nero\u2019s Pizza McShaker Fries and Lovely Cheese Pizza Dipping Sauce, linking the menu to the fictional pizza restaurant in the film. (November 16, 2026) Source: McDonald\u2019s and \u2018Home Alone\u2019 team up for Christmas 2026 <https://attractionsmagazine.com/mcdonalds-home-alone-collaboration-teaser>\n- Adweek reported that the Home Alone Meal campaign is rolling out in 47 markets globally. [47 markets] (November 17, 2026) Source: Macaulay Culkin Is Home Alone Again, This Time in McDonald\u2019s <https://www.adweek.com/creativity/macaulay-culkin-is-home-alone-again-this-time-in-mcdonalds>\n- The official YouTube video titled \u201cThe Home Alone Meal\u201d was published November 17, 2026; it displayed 2,120,103 views when accessed for this research. [2,120,103 views] (Published November 17, 2026; view count observed December 1, 2026) Source: The Home Alone Meal <https://www.youtube.com/watch?v=A4c6TvOxSko>\nNot found: The exact number of U.S. sock pairs available was not stated in the McDonald\u2019s announcement or the coverage opened.; McDonald\u2019s described the U.S. offer as limited-time and while supplies last, but I did not find a fixed end date in the official announcement or coverage opened.\n\n### Context desk\nMcDonald\u2019s is using the holiday release of Home Alone as the hook for a limited-time meal and four wearable keepsakes, with Macaulay Culkin returning as Kevin in the ad. The film\u2019s Christmas plot and its reported $477.4 million worldwide box office help explain why the title remains recognizable, while McDonald\u2019s enormous restaurant network gives the promotion broad potential distribution. The tie-in also fits the company\u2019s stated use of culturally resonant marketing and limited-time offers, and follows earlier McDonald\u2019s celebrity meals that sometimes included merchandise. The socks are the concrete collectible fans can wear; whether they beat a toy as a movie souvenir is a viewer debate, not a claim established by the sources.\n- McDonald\u2019s says the Home Alone Meal is a limited-time holiday promotion, launching at participating U.S. restaurants nationwide on December 1, 2026, while supplies last. [December 1, 2026] (November 17, 2026) Source: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal <https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html>\n- Each specialty meal comes with one of four limited-edition collectible socks, designed around characters, scenes and quotes from Home Alone. [4 sock designs] (November 17, 2026) Source: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal <https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html>\n- McDonald\u2019s describes the campaign as a way for fans to channel Kevin McCallister\u2019s playful nature during the holiday season, through themed food, socks and fan experiences. (November 17, 2026) Source: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal <https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html>\n- Macaulay Culkin reprises Kevin in the campaign; USA Today reports the ad shows him having fun alone in a McDonald\u2019s restaurant. (November 18, 2026) Source: McDonald's 'Home Alone Meal' coming soon to menu. What to know <https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007>\n- USA Today reports breakfast, lunch and dinner versions, with Sausage Egg and Cheese McGriddles or a Big Mac among the entr\u00e9e choices; McDonald\u2019s also names Little Nero\u2019s Pizza McShaker Fries as part of the promotion. (November 18, 2026) Source: McDonald's 'Home Alone Meal' coming soon to menu. What to know <https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007>\n- The meal\u2019s price is set by franchisees and can vary by restaurant, according to USA Today. (November 18, 2026) Source: McDonald's 'Home Alone Meal' coming soon to menu. What to know <https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007>\n- Home Alone is a 1990 family comedy about an eight-year-old accidentally left home alone who has to defend his house from burglars on Christmas Eve. [1990] (November 16, 1990) Source: Home Alone - Box Office Mojo <https://www.boxofficemojo.com/title/tt0099785>\n- Box Office Mojo lists Home Alone\u2019s cumulative worldwide gross at $477,383,642, including $285,761,243 domestic and $191,622,399 international. [$477,383,642 worldwide; $285,761,243 domestic; $191,622,399 international] Source: Home Alone - Box Office Mojo <https://www.boxofficemojo.com/title/tt0099785>\n- McDonald\u2019s corporate history says the McDonald brothers opened their first restaurant in San Bernardino, California, in 1940; Ray Kroc opened a restaurant for McDonald\u2019s System, Inc. in Des Plaines, Illinois, in April 1955. [1940; April 1955] Source: McDonald\u2019s History <https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html>\n- McDonald\u2019s investor overview describes a global restaurant system of more than 45,000 restaurants in more than 100 countries, serving about 72 million customers a day; the figures are stated as of December 31, 2025. [45K+ restaurants; 100+ countries; approximately 72 million customers per day] (December 31, 2025) Source: Investor Overview <https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/Investor%20Overview%20Deck_8.14.26.pdf>\n- McDonald\u2019s investor materials say its brand strategy includes culturally resonant marketing and limited-time deals; the Home Alone campaign combines a holiday film tie-in with limited-time food and collectible merchandise. (August 14, 2026) Source: Investor Overview <https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/Investor%20Overview%20Deck_8.14.26.pdf>\n- Restaurant News reported that McDonald\u2019s announced its first celebrity-branded meal since 1992 in September 2020, then had four more such collaborations over the following two and a half years, including one with a merchandise line. [5 celebrity-branded meals in the reported period] Source: A look at all the celebrity meals McDonald\u2019s has featured since 2020 <https://www.nrn.com/quick-service/a-look-at-all-the-celebrity-meals-mcdonald-s-has-featured-since-2020>\nNot found: I looked in McDonald\u2019s campaign materials and USA Today coverage for the exact number of socks produced, campaign sales, or how many meals are available; those figures were not published in the sources reviewed.; I looked in McDonald\u2019s campaign materials and USA Today coverage for the exact end date of the offer; the company says only that it lasts while supplies last.; I looked in the campaign release and USA Today coverage for a complete item-by-item list of every meal configuration and an exact price; the release names Little Nero\u2019s Pizza McShaker Fries, while USA Today says prices vary by franchisee.; I looked in the campaign materials and coverage for ad-view totals or other campaign reach figures; none were reported in the sources reviewed.; The sources reviewed identify McDonald\u2019s U.S. availability as participating restaurants nationwide, but do not state the company\u2019s headquarters location.\n\n### Numbers desk\nThe measurable hook is a four-design sock collectible attached to a meal launching at participating U.S. restaurants on Dec. 1, with no nationwide price or disclosed U.S. sock inventory. McDonald\u2019s can point to a striking precedent: its earlier Grinch promotion sold about 50 million pairs worldwide in its first few days and made the company the world\u2019s largest sock seller for nearly a week. The film behind the tie-in also has substantial box-office scale: Box Office Mojo lists about $286 million domestic and $477 million worldwide, while Forbes says its domestic live-action-comedy record lasted 27 years before it was overtaken.\n- McDonald\u2019s launched the limited-time Home Alone Meal at participating U.S. restaurants on Dec. 1, 2026, while supplies last. [Dec. 1, 2026] (Dec. 1, 2026) Source: McDonald\u2019s Home Alone Meal launches Dec. 1 with socks, pizza fries - TheStreet <https://www.thestreet.com/restaurants/mcdonalds-home-alone-meal-socks-pizza-fries>\n- Each meal comes with one pair chosen from four collectible sock designs, so the set has four designs to collect. [4 designs; 1 pair per meal] (Nov. 30, 2026) Source: 'Home Alone' McDonald's meal arrives Dec. 1 <https://www.providencejournal.com/story/entertainment/dining/restaurants/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93015176007>\n- The meal is offered across three daily meal periods: breakfast, lunch and dinner. [3 meal periods] (Nov. 30, 2026) Source: 'Home Alone' McDonald's meal arrives Dec. 1 <https://www.providencejournal.com/story/entertainment/dining/restaurants/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93015176007>\n- As a precedent for the sock giveaway, McDonald\u2019s said its 2025 Grinch promotion sold about 50 million pairs worldwide in the first few days. [About 50 million pairs worldwide] (Feb. 11, 2026 (reporting on the previous year\u2019s Grinch promotion)) Source: McDonald's (MCD) Q4 2025 earnings <https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html>\n- McDonald\u2019s said the Grinch promotion made it the world\u2019s largest sock seller for nearly a week. [Nearly 1 week] (Feb. 11, 2026) Source: McDonald's (MCD) Q4 2025 earnings <https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html>\n- McDonald\u2019s CFO said the Grinch promotion helped produce the company\u2019s highest-ever sales day at that time. (Feb. 11, 2026) Source: McDonald's (MCD) Q4 2025 earnings <https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html>\n- The Home Alone Meal has no single nationwide U.S. price in the coverage reviewed; franchisees set prices, which may vary by restaurant. [No nationwide price reported] (Nov. 30, 2026) Source: 'Home Alone' McDonald's meal arrives Dec. 1 <https://www.providencejournal.com/story/entertainment/dining/restaurants/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93015176007>\n- Box Office Mojo lists Home Alone\u2019s domestic lifetime gross at $285,761,243 and its worldwide lifetime gross at $477,383,642. [$285,761,243 domestic; $477,383,642 worldwide] (Page undated; original domestic release listed as Nov. 16, 1990) Source: Home Alone - Box Office Mojo <https://www.boxofficemojo.com/title/tt0099785>\n- Box Office Mojo lists the film\u2019s budget as $18 million; its domestic box-office gross was about 15.9 times that budget, a gross-to-budget comparison, not a profit calculation. [$18,000,000 budget; $285,761,243 domestic gross (about 15.9\u00d7 the budget)] (Page undated; original domestic release listed as Nov. 16, 1990) Source: Home Alone - Box Office Mojo <https://www.boxofficemojo.com/title/tt0099785>\n- Box Office Mojo lists Home Alone\u2019s domestic opening at $17,081,997. [$17,081,997] (Page undated; original domestic release listed as Nov. 16, 1990) Source: Home Alone - Box Office Mojo <https://www.boxofficemojo.com/title/tt0099785>\n- In 2017, Forbes reported that Home Alone\u2019s domestic gross had been the biggest single-territory total for a live-action comedy for 27 years before another film passed it. [27 years] (Oct. 16, 2017) Source: Move Over, Kevin: 'Home Alone' Loses A Box Office Record After 27 Years <https://www.forbes.com/sites/robcain/2017/10/16/move-over-kevin-home-alone-has-company-and-the-world-has-a-new-1-comedy>\n- Forbes reported that Home Alone played in theaters for about 200 days during its original run. [200 days] (Oct. 16, 2017) Source: Move Over, Kevin: 'Home Alone' Loses A Box Office Record After 27 Years <https://www.forbes.com/sites/robcain/2017/10/16/move-over-kevin-home-alone-has-company-and-the-world-has-a-new-1-comedy>\n- Forbes estimated that Home Alone\u2019s roughly $285 million domestic gross in 1990 dollars equated to $520 million in 2017 dollars. [$520 million in 2017 dollars] (Oct. 16, 2017) Source: Move Over, Kevin: 'Home Alone' Loses A Box Office Record After 27 Years <https://www.forbes.com/sites/robcain/2017/10/16/move-over-kevin-home-alone-has-company-and-the-world-has-a-new-1-comedy>\nNot found: The U.S. quantity of Home Alone socks stocked for this launch was not disclosed; TheStreet specifically reported that McDonald\u2019s had not disclosed the U.S. inventory.; No current sales total for the Home Alone Meal or its socks was reported in the coverage reviewed.; A single national meal price was not reported; the Providence Journal said franchisees set prices that may vary by restaurant.; No ad-view total was found in the official McDonald\u2019s listing or the news coverage reviewed.\n\n### People desk\nFor customers, the collectible is attached to buying a meal at a participating restaurant, and supplies are limited; the meal\u2019s price depends on the franchise, so viewers should check locally rather than expect one national price. McDonald\u2019s is repeating a format that had a striking precedent: executives said the Grinch promotion moved 50 million pairs of socks globally in its first few days. The company also offers a Los Angeles event and app promotions, but the reporting located does not document an individual customer\u2019s experience or establish whether fans prefer socks to toys.\n- Starting Dec. 1, 2026, customers at participating U.S. McDonald\u2019s restaurants can get one of four collectible Home Alone sock designs with the limited-time meal, while supplies last. [4 sock designs] (Nov. 17, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- The meal is offered for breakfast, lunch and dinner, with entree choices including a Sausage Egg and Cheese McGriddles or a Big Mac; lunch and dinner include limited-time menu items inspired by Kevin\u2019s movie cravings. (Nov. 17, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- The price is set by franchisees and may vary by restaurant, so the published coverage does not give customers one nationwide meal price. (Nov. 30, 2026) Source: 'Home Alone' McDonald's meal arrives Dec. 1 <https://www.enterprisenews.com/story/entertainment/dining/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93024337007>\n- McDonald\u2019s marketing chief Morgan Flatley described the tie-in as a way to give fans a holiday moment through \u201cnostalgic flavors, collectible keepsakes\u201d and a playful experience. (Nov. 17, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- Macaulay Culkin, who played Kevin and appears in the campaign, said the collaboration let him \u201creexperience these moments with my own kids.\u201d (Nov. 17, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- There is a recent precedent for the collectible appealing to customers: McDonald\u2019s CEO Chris Kempczinski said the previous year\u2019s Grinch promotion sold 50 million pairs of socks globally in its first few days; CFO Ian Borden said it coincided with the company\u2019s highest-ever sales day. [50 million pairs globally, in the first few days] (Feb. 11, 2026) Source: McDonald's (MCD) Q4 2025 earnings <https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html>\n- The campaign also lists a Los Angeles fan event on Dec. 4\u20135, 2026, from 5\u201310 p.m. PT, where registered attendees can complete themed challenges and receive a free Home Alone Meal. [Dec. 4\u20135, 5\u201310 p.m. PT] (Nov. 17, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- The McDonald\u2019s app promotion offers $5 off a $20 McDelivery order or a 14-day Disney+ and Hulu bundle trial redeemable with MyMcDonald\u2019s Rewards points. [$5 off a $20 order; 14-day trial] (Nov. 17, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\nNot found: I looked in the cited campaign release and news coverage for a documented individual customer\u2019s experience with the Home Alone meal or socks, but did not find a named customer case.; I did not find a named independent consumer or collectibles expert comparing socks with toys; the quotes located were from McDonald\u2019s marketing executive Morgan Flatley and campaign participant Macaulay Culkin.; I did not find a single U.S. nationwide price. The reported price is franchise-set and can vary by restaurant.\n\n### Counter desk\nThe strongest counterpoint to treating the socks as a guaranteed collectible is that designs are reportedly random, the offer is limited by stock, and the U.S. inventory is undisclosed. The promotional logic is clear: last year\u2019s Grinch socks reportedly sold about 50 million pairs worldwide, and company executives linked that campaign to a record sales day\u2014but that is precedent, not proof of demand or results for this launch. A less obvious wrinkle is that the promotion extends beyond buying a meal: McDonald\u2019s is also using a Los Angeles challenge event to turn the tie-in into an in-person experience.\n- McDonald\u2019s says the Home Alone Meal begins December 1 at participating U.S. restaurants, for a limited time and while supplies last. (Dec. 1, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- Each specialty meal comes with one of four limited-edition socks, but McDonald\u2019s has not disclosed how many pairs it stocked for the U.S. launch. [4 sock designs] (Dec. 1, 2026) Source: McDonald\u2019s Home Alone Meal launches Dec. 1 with socks, pizza fries - TheStreet <https://www.thestreet.com/restaurants/mcdonalds-home-alone-meal-socks-pizza-fries>\n- Mashable reports that the sock designs are distributed at random, so buyers cannot count on selecting a particular design with a meal. [4 sock designs] (Nov. 23, 2026) Source: McDonald\u2019s \u2018Home Alone\u2019 holiday meal: How to claim collectible socks and pizza-flavored fries | Mashable <https://mashable.com/life/mcdonalds-home-alone-meal-how-to-claim>\n- McDonald\u2019s reported selling about 50 million pairs of Grinch socks worldwide in the first few days of its previous holiday promotion. [About 50 million pairs worldwide] (Feb. 11, 2026) Source: McDonald's (MCD) Q4 2025 earnings <https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html>\n- McDonald\u2019s CFO said the previous Grinch promotion was the catalyst for the company\u2019s highest-ever sales day at that time, but that past result does not establish how the Home Alone promotion will perform. (Feb. 11, 2026) Source: McDonald's (MCD) Q4 2025 earnings <https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html>\n- McDonald\u2019s says fans can attend a Los Angeles Home Alone Challenge event and complete themed activities to receive a free Home Alone Meal. [Dec. 4\u20135, 2026; 5\u201310 p.m. PT] (Dec. 4\u20135, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- USA Today reports that franchisees set the Home Alone Meal price, so there is no single national price. (Nov. 17, 2026) Source: McDonald's 'Home Alone Meal' coming soon to menu. What to know <https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007>\nNot found: I looked for a U.S. sock inventory total and found none published; TheStreet says McDonald\u2019s did not disclose how many pairs it stocked for the launch.; I did not find published information confirming whether every participating restaurant will carry all four designs, or how quickly supplies will run out. The official announcement only says the offer is at participating restaurants and lasts while supplies last.; I did not find confirmed resale prices or evidence that resellers actually flooded the market. Mashable predicts resellers may appear; that is a forecast, not a measured outcome.; I did not find an independent expert weighing whether socks make a better movie collectible than toys, or published sales results for the Home Alone promotion as of launch day. I checked the cited official announcement and coverage from TheStreet, CNBC, Mashable and USA Today.\n\n### fact_desk_local_check\nThe official announcement establishes a nationwide launch at participating restaurants on Dec. 1, 2026, with availability limited by supplies. It also says the meal comes with one of four sock designs. The announcement does not tell fans how to confirm local participation or remaining sock stock, so viewers should not be told that a specific location or design is guaranteed.\n- McDonald\u2019s says the Home Alone Meal will be available at participating U.S. restaurants nationwide, but only while supplies last. (Starting Dec. 1, 2026) Source: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal <https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html>\n- The official announcement says each specialty meal includes one of four limited-edition collectible sock designs. [Four sock designs] (November 17, 2026) Source: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal <https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html>\nNot found: I could not find official guidance for checking whether a specific U.S. restaurant is participating or whether it still has the socks in stock before a visit. The McDonald\u2019s corporate announcement says \u201cparticipating restaurants nationwide\u201d and \u201cwhile supplies last,\u201d but does not identify a location checker, live inventory tool, or other verification method.\n\n### fact_desk_sock_rationale\nThe company\u2019s stated pitch is that the socks make the film\u2019s characters, scenes and quotes into a wearable, McDonald\u2019s-branded collectible\u2014with \u201cwalk in Kevin\u2019s footsteps\u201d as the central wordplay. The campaign also suggests wearing them for playful activities or keeping warm during a holiday feast. The sources reviewed do not establish why socks were chosen over toys or other keepsakes, so that part of the story remains unanswered.\n- McDonald\u2019s USA\u2019s campaign copy says each Home Alone Meal comes with one of four limited-edition festive socks, offered as a chance to \u201cliterally walk in Kevin\u2019s footsteps.\u201d [1 of 4 sock designs with each specialty meal] (Available starting Dec. 1, while supplies last) Source: PRESS RELEASE: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal - Indiana Daily Student <https://www.idsnews.com/article/2026/11/mcdonalds-invites-fans-112026>\n- The US campaign describes the socks as inspired by characters, scenes and quotes from Home Alone and says they bring the film\u2019s world to life \u201cin a way that\u2019s uniquely McDonald\u2019s.\u201d [4 limited-edition designs] (Available starting Dec. 1, while supplies last) Source: PRESS RELEASE: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal - Indiana Daily Student <https://www.idsnews.com/article/2026/11/mcdonalds-invites-fans-112026>\n- McDonald\u2019s campaign copy says the socks are for jumping on beds or keeping cozy during a holiday feast; this is the company\u2019s stated playful use-case, not an explanation of why socks were chosen over another collectible. (Available starting Dec. 1, while supplies last) Source: PRESS RELEASE: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal - Indiana Daily Student <https://www.idsnews.com/article/2026/11/mcdonalds-invites-fans-112026>\n- McDonald\u2019s Canada similarly frames the socks as a way to \u201cliterally walk in Kevin\u2019s footsteps\u201d and says each pair comes in a custom-designed collectible box inspired by the film. [1 of 4 sock designs with each meal] (Nov. 17, 2026) Source: cDonald\u2019s Invites Fans to Rediscover Their Inner Kevin with the Home Alone Meal <https://www.mcdonalds.com/ca/en-ca/newsroom/article/McDonald-s-Invites-Fans-to-Rediscover-Their-Inner-Kevin-with-the-Home-Alone-Meal.html>\nNot found: I looked at McDonald\u2019s USA campaign copy carried by the Indiana Daily Student and McDonald\u2019s Canada\u2019s official newsroom announcement. Neither gives a direct explanation of why the company selected socks rather than a toy or another collectible, nor did the sources provide a campaign interview or designer\u2019s rationale. \u201cWalk in Kevin\u2019s footsteps\u201d and the cozy/bed-jumping language are stated campaign framing; treating them as the actual reason for the choice would be inference.\n\n### fact_desk_watch\nFor U.S. viewers, Disney+\u2019s official listing confirms the 1990 film is available to watch, and Disney\u2019s holiday schedule also lists it airing on Freeform on December 1, 2026. I could not verify the official campaign-ad viewing link: the surfaced YouTube video is news coverage, not the McDonald\u2019s ad.\n- Disney+\u2019s official listing offers the original Home Alone to watch and identifies it as a 1990 comedy with a runtime of 1 hour 44 minutes. [1h 44m runtime] (Release year: 1990; availability checked December 1, 2026) Source: Home Alone | Watch on Disney+ <https://www.disneyplus.com/browse/entity-45e4a68f-d9df-45f7-8e81-01b4ca5524e9>\n- Disney\u2019s 2026 Freeform schedule lists Home Alone airing on December 1 and says the film is also available on Disney+. (December 1, 2026) Source: Freeform\u2019s 25 Days of Christmas 2026 Schedule | Explore Disney+ <https://www.disneyplus.com/explore/articles/freeform-25-days-of-christmas>\n- The YouTube video found about the McDonald\u2019s promotion is a CBS19 news report, not an official McDonald\u2019s campaign-ad listing. [5,095 views] (Posted November 18, 2026) Source: McDonald's teams up with Home Alone for holiday meal promotion <https://www.youtube.com/watch?v=oj1c_5Z41Ys>\nNot found: I looked for an official McDonald\u2019s-hosted viewing link for the campaign ad, but the video result I could verify was CBS19\u2019s news report rather than the ad itself. I could not verify an official ad URL from the sources found.\n\n### fact_desk_sock_choice\nMcDonald\u2019s says a Home Alone specialty meal comes with one of four collectible sock designs, and the U.S. menu and independent coverage identify the designs as Kevin, Grimace, Birdie and the Hamburglar. The socks are offered at participating U.S. locations while supplies last, with pickup or McDelivery listed on McDonald\u2019s menu page. The sources reviewed do not establish whether the design is random or selectable.\n- McDonald\u2019s said each Home Alone specialty meal includes one of four limited-edition festive collectible sock designs. [1 of 4 sock designs per specialty meal] (November 17, 2026) Source: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal <https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html>\n- McDonald\u2019s U.S. menu page names the four sock designs as Kevin, Grimace, Birdie and Hamburglar. [4 designs] Source: Home Alone Meal: Big Mac, Pizza McShaker Fries & a Drink | McDonald's <https://www.mcdonalds.com/us/en-us/meal/home-alone-big-mac-meal.html>\n- McDonald\u2019s says the meal is available at participating U.S. restaurants for a limited time while supplies last, and its menu page offers pickup or McDelivery. Source: Home Alone Meal: Big Mac, Pizza McShaker Fries & a Drink | McDonald's <https://www.mcdonalds.com/us/en-us/meal/home-alone-big-mac-meal.html>\n- Today independently reported that customers get one of four sock designs with the meal, including Kevin\u2019s scream and designs featuring Grimace, Birdie and the Hamburglar. [1 of 4 sock designs] (November 17, 2026) Source: McDonald\u2019s Launches \u2018Home Alone\u2019 Meal as Macaulay Culkin Stars in Ad Campaign <https://www.today.com/food/restaurants/mcdonalds-home-alone-meal-2026-macaulay-culkin-ads-rcna609668>\n- Attractions Magazine also reported that each meal comes with one of four collectible sock pairs, but did not say whether customers can choose a design. [1 of 4 sock pairs] (November 16, 2026) Source: McDonald\u2019s and \u2018Home Alone\u2019 team up for Christmas 2026 <https://attractionsmagazine.com/mcdonalds-home-alone-collaboration-teaser>\nNot found: I could not verify that sock designs are assigned randomly, or whether customers can request a particular pair. The McDonald\u2019s corporate announcement and U.S. menu page, plus the independent reports from Today and Attractions Magazine, specify one of four designs but do not state how the design is allocated; I did not locate official promotion terms confirming random assignment.",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "McDonald\u2019s announced the Home Alone tie-in on November 17, with Macaulay Culkin returning as Kevin in an ad set in an empty McDonald\u2019s. The U.S. meal launches December 1 at participating restaurants; the meal pairs menu items with one of four collectible sock designs. The company did not publish a U.S. sock quantity or a set promotion end date in the sources reviewed.\n- McDonald\u2019s announced its Home Alone holiday campaign and meal on November 17, 2026, and its official YouTube video for the meal was published that day. (November 17, 2026) Source: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal <https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html>\n- The campaign features Macaulay Culkin reprising Kevin McCallister, who finds himself alone in a McDonald\u2019s in the holiday ad. (November 17, 2026) Source: Macaulay Culkin Is Home Alone Again, This Time in McDonald\u2019s <https://www.adweek.com/creativity/macaulay-culkin-is-home-alone-again-this-time-in-mcdonalds>\n- In the United States, the Home Alone Meal becomes available December 1 at participating McDonald\u2019s restaurants nationwide, for a limited time and while supplies last. (December 1, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- Each Home Alone Meal comes with one of four limited-edition collectible sock designs inspired by the film and its characters. [4 sock designs] (November 17, 2026) Source: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal <https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html>\n- The meal is offered for breakfast, lunch and dinner, with an entr\u00e9e choice that includes a Sausage, Egg and Cheese McGriddles at breakfast or a Big Mac. (November 17, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- The lunch-and-dinner offering includes Little Nero\u2019s Pizza McShaker Fries and Lovely Cheese Pizza Dipping Sauce, linking the menu to the fictional pizza restaurant in the film. (November 16, 2026) Source: McDonald\u2019s and \u2018Home Alone\u2019 team up for Christmas 2026 <https://attractionsmagazine.com/mcdonalds-home-alone-collaboration-teaser>\n- Adweek reported that the Home Alone Meal campaign is rolling out in 47 markets globally. [47 markets] (November 17, 2026) Source: Macaulay Culkin Is Home Alone Again, This Time in McDonald\u2019s <https://www.adweek.com/creativity/macaulay-culkin-is-home-alone-again-this-time-in-mcdonalds>\n- The official YouTube video titled \u201cThe Home Alone Meal\u201d was published November 17, 2026; it displayed 2,120,103 views when accessed for this research. [2,120,103 views] (Published November 17, 2026; view count observed December 1, 2026) Source: The Home Alone Meal <https://www.youtube.com/watch?v=A4c6TvOxSko>\nNot found: The exact number of U.S. sock pairs available was not stated in the McDonald\u2019s announcement or the coverage opened.; McDonald\u2019s described the U.S. offer as limited-time and while supplies last, but I did not find a fixed end date in the official announcement or coverage opened.",
+        "findings": [
+          {
+            "claim": "McDonald\u2019s announced its Home Alone holiday campaign and meal on November 17, 2026, and its official YouTube video for the meal was published that day.",
+            "figure": "",
+            "source_url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html",
+            "date": "November 17, 2026"
+          },
+          {
+            "claim": "The campaign features Macaulay Culkin reprising Kevin McCallister, who finds himself alone in a McDonald\u2019s in the holiday ad.",
+            "figure": "",
+            "source_url": "https://www.adweek.com/creativity/macaulay-culkin-is-home-alone-again-this-time-in-mcdonalds",
+            "date": "November 17, 2026"
+          },
+          {
+            "claim": "In the United States, the Home Alone Meal becomes available December 1 at participating McDonald\u2019s restaurants nationwide, for a limited time and while supplies last.",
+            "figure": "",
+            "source_url": "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Each Home Alone Meal comes with one of four limited-edition collectible sock designs inspired by the film and its characters.",
+            "figure": "4 sock designs",
+            "source_url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html",
+            "date": "November 17, 2026"
+          },
+          {
+            "claim": "The meal is offered for breakfast, lunch and dinner, with an entr\u00e9e choice that includes a Sausage, Egg and Cheese McGriddles at breakfast or a Big Mac.",
+            "figure": "",
+            "source_url": "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html",
+            "date": "November 17, 2026"
+          },
+          {
+            "claim": "The lunch-and-dinner offering includes Little Nero\u2019s Pizza McShaker Fries and Lovely Cheese Pizza Dipping Sauce, linking the menu to the fictional pizza restaurant in the film.",
+            "figure": "",
+            "source_url": "https://attractionsmagazine.com/mcdonalds-home-alone-collaboration-teaser",
+            "date": "November 16, 2026"
+          },
+          {
+            "claim": "Adweek reported that the Home Alone Meal campaign is rolling out in 47 markets globally.",
+            "figure": "47 markets",
+            "source_url": "https://www.adweek.com/creativity/macaulay-culkin-is-home-alone-again-this-time-in-mcdonalds",
+            "date": "November 17, 2026"
+          },
+          {
+            "claim": "The official YouTube video titled \u201cThe Home Alone Meal\u201d was published November 17, 2026; it displayed 2,120,103 views when accessed for this research.",
+            "figure": "2,120,103 views",
+            "source_url": "https://www.youtube.com/watch?v=A4c6TvOxSko",
+            "date": "Published November 17, 2026; view count observed December 1, 2026"
+          }
+        ],
+        "unknown": [
+          "The exact number of U.S. sock pairs available was not stated in the McDonald\u2019s announcement or the coverage opened.",
+          "McDonald\u2019s described the U.S. offer as limited-time and while supplies last, but I did not find a fixed end date in the official announcement or coverage opened."
+        ],
+        "sources": [
+          {
+            "title": "McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal",
+            "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html"
+          },
+          {
+            "title": "Macaulay Culkin Is Home Alone Again, This Time in McDonald\u2019s",
+            "url": "https://www.adweek.com/creativity/macaulay-culkin-is-home-alone-again-this-time-in-mcdonalds"
+          },
+          {
+            "title": "/C O R R E C T I O N - McDonald's/",
+            "url": "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html"
+          },
+          {
+            "title": "McDonald\u2019s and \u2018Home Alone\u2019 team up for Christmas 2026",
+            "url": "https://attractionsmagazine.com/mcdonalds-home-alone-collaboration-teaser"
+          },
+          {
+            "title": "The Home Alone Meal",
+            "url": "https://www.youtube.com/watch?v=A4c6TvOxSko"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "context",
+        "answer": "McDonald\u2019s is using the holiday release of Home Alone as the hook for a limited-time meal and four wearable keepsakes, with Macaulay Culkin returning as Kevin in the ad. The film\u2019s Christmas plot and its reported $477.4 million worldwide box office help explain why the title remains recognizable, while McDonald\u2019s enormous restaurant network gives the promotion broad potential distribution. The tie-in also fits the company\u2019s stated use of culturally resonant marketing and limited-time offers, and follows earlier McDonald\u2019s celebrity meals that sometimes included merchandise. The socks are the concrete collectible fans can wear; whether they beat a toy as a movie souvenir is a viewer debate, not a claim established by the sources.\n- McDonald\u2019s says the Home Alone Meal is a limited-time holiday promotion, launching at participating U.S. restaurants nationwide on December 1, 2026, while supplies last. [December 1, 2026] (November 17, 2026) Source: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal <https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html>\n- Each specialty meal comes with one of four limited-edition collectible socks, designed around characters, scenes and quotes from Home Alone. [4 sock designs] (November 17, 2026) Source: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal <https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html>\n- McDonald\u2019s describes the campaign as a way for fans to channel Kevin McCallister\u2019s playful nature during the holiday season, through themed food, socks and fan experiences. (November 17, 2026) Source: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal <https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html>\n- Macaulay Culkin reprises Kevin in the campaign; USA Today reports the ad shows him having fun alone in a McDonald\u2019s restaurant. (November 18, 2026) Source: McDonald's 'Home Alone Meal' coming soon to menu. What to know <https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007>\n- USA Today reports breakfast, lunch and dinner versions, with Sausage Egg and Cheese McGriddles or a Big Mac among the entr\u00e9e choices; McDonald\u2019s also names Little Nero\u2019s Pizza McShaker Fries as part of the promotion. (November 18, 2026) Source: McDonald's 'Home Alone Meal' coming soon to menu. What to know <https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007>\n- The meal\u2019s price is set by franchisees and can vary by restaurant, according to USA Today. (November 18, 2026) Source: McDonald's 'Home Alone Meal' coming soon to menu. What to know <https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007>\n- Home Alone is a 1990 family comedy about an eight-year-old accidentally left home alone who has to defend his house from burglars on Christmas Eve. [1990] (November 16, 1990) Source: Home Alone - Box Office Mojo <https://www.boxofficemojo.com/title/tt0099785>\n- Box Office Mojo lists Home Alone\u2019s cumulative worldwide gross at $477,383,642, including $285,761,243 domestic and $191,622,399 international. [$477,383,642 worldwide; $285,761,243 domestic; $191,622,399 international] Source: Home Alone - Box Office Mojo <https://www.boxofficemojo.com/title/tt0099785>\n- McDonald\u2019s corporate history says the McDonald brothers opened their first restaurant in San Bernardino, California, in 1940; Ray Kroc opened a restaurant for McDonald\u2019s System, Inc. in Des Plaines, Illinois, in April 1955. [1940; April 1955] Source: McDonald\u2019s History <https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html>\n- McDonald\u2019s investor overview describes a global restaurant system of more than 45,000 restaurants in more than 100 countries, serving about 72 million customers a day; the figures are stated as of December 31, 2025. [45K+ restaurants; 100+ countries; approximately 72 million customers per day] (December 31, 2025) Source: Investor Overview <https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/Investor%20Overview%20Deck_8.14.26.pdf>\n- McDonald\u2019s investor materials say its brand strategy includes culturally resonant marketing and limited-time deals; the Home Alone campaign combines a holiday film tie-in with limited-time food and collectible merchandise. (August 14, 2026) Source: Investor Overview <https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/Investor%20Overview%20Deck_8.14.26.pdf>\n- Restaurant News reported that McDonald\u2019s announced its first celebrity-branded meal since 1992 in September 2020, then had four more such collaborations over the following two and a half years, including one with a merchandise line. [5 celebrity-branded meals in the reported period] Source: A look at all the celebrity meals McDonald\u2019s has featured since 2020 <https://www.nrn.com/quick-service/a-look-at-all-the-celebrity-meals-mcdonald-s-has-featured-since-2020>\nNot found: I looked in McDonald\u2019s campaign materials and USA Today coverage for the exact number of socks produced, campaign sales, or how many meals are available; those figures were not published in the sources reviewed.; I looked in McDonald\u2019s campaign materials and USA Today coverage for the exact end date of the offer; the company says only that it lasts while supplies last.; I looked in the campaign release and USA Today coverage for a complete item-by-item list of every meal configuration and an exact price; the release names Little Nero\u2019s Pizza McShaker Fries, while USA Today says prices vary by franchisee.; I looked in the campaign materials and coverage for ad-view totals or other campaign reach figures; none were reported in the sources reviewed.; The sources reviewed identify McDonald\u2019s U.S. availability as participating restaurants nationwide, but do not state the company\u2019s headquarters location.",
+        "findings": [
+          {
+            "claim": "McDonald\u2019s says the Home Alone Meal is a limited-time holiday promotion, launching at participating U.S. restaurants nationwide on December 1, 2026, while supplies last.",
+            "figure": "December 1, 2026",
+            "source_url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html",
+            "date": "November 17, 2026"
+          },
+          {
+            "claim": "Each specialty meal comes with one of four limited-edition collectible socks, designed around characters, scenes and quotes from Home Alone.",
+            "figure": "4 sock designs",
+            "source_url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html",
+            "date": "November 17, 2026"
+          },
+          {
+            "claim": "McDonald\u2019s describes the campaign as a way for fans to channel Kevin McCallister\u2019s playful nature during the holiday season, through themed food, socks and fan experiences.",
+            "figure": "",
+            "source_url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html",
+            "date": "November 17, 2026"
+          },
+          {
+            "claim": "Macaulay Culkin reprises Kevin in the campaign; USA Today reports the ad shows him having fun alone in a McDonald\u2019s restaurant.",
+            "figure": "",
+            "source_url": "https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007",
+            "date": "November 18, 2026"
+          },
+          {
+            "claim": "USA Today reports breakfast, lunch and dinner versions, with Sausage Egg and Cheese McGriddles or a Big Mac among the entr\u00e9e choices; McDonald\u2019s also names Little Nero\u2019s Pizza McShaker Fries as part of the promotion.",
+            "figure": "",
+            "source_url": "https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007",
+            "date": "November 18, 2026"
+          },
+          {
+            "claim": "The meal\u2019s price is set by franchisees and can vary by restaurant, according to USA Today.",
+            "figure": "",
+            "source_url": "https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007",
+            "date": "November 18, 2026"
+          },
+          {
+            "claim": "Home Alone is a 1990 family comedy about an eight-year-old accidentally left home alone who has to defend his house from burglars on Christmas Eve.",
+            "figure": "1990",
+            "source_url": "https://www.boxofficemojo.com/title/tt0099785",
+            "date": "November 16, 1990"
+          },
+          {
+            "claim": "Box Office Mojo lists Home Alone\u2019s cumulative worldwide gross at $477,383,642, including $285,761,243 domestic and $191,622,399 international.",
+            "figure": "$477,383,642 worldwide; $285,761,243 domestic; $191,622,399 international",
+            "source_url": "https://www.boxofficemojo.com/title/tt0099785",
+            "date": ""
+          },
+          {
+            "claim": "McDonald\u2019s corporate history says the McDonald brothers opened their first restaurant in San Bernardino, California, in 1940; Ray Kroc opened a restaurant for McDonald\u2019s System, Inc. in Des Plaines, Illinois, in April 1955.",
+            "figure": "1940; April 1955",
+            "source_url": "https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html",
+            "date": ""
+          },
+          {
+            "claim": "McDonald\u2019s investor overview describes a global restaurant system of more than 45,000 restaurants in more than 100 countries, serving about 72 million customers a day; the figures are stated as of December 31, 2025.",
+            "figure": "45K+ restaurants; 100+ countries; approximately 72 million customers per day",
+            "source_url": "https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/Investor%20Overview%20Deck_8.14.26.pdf",
+            "date": "December 31, 2025"
+          },
+          {
+            "claim": "McDonald\u2019s investor materials say its brand strategy includes culturally resonant marketing and limited-time deals; the Home Alone campaign combines a holiday film tie-in with limited-time food and collectible merchandise.",
+            "figure": "",
+            "source_url": "https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/Investor%20Overview%20Deck_8.14.26.pdf",
+            "date": "August 14, 2026"
+          },
+          {
+            "claim": "Restaurant News reported that McDonald\u2019s announced its first celebrity-branded meal since 1992 in September 2020, then had four more such collaborations over the following two and a half years, including one with a merchandise line.",
+            "figure": "5 celebrity-branded meals in the reported period",
+            "source_url": "https://www.nrn.com/quick-service/a-look-at-all-the-celebrity-meals-mcdonald-s-has-featured-since-2020",
+            "date": ""
+          }
+        ],
+        "unknown": [
+          "I looked in McDonald\u2019s campaign materials and USA Today coverage for the exact number of socks produced, campaign sales, or how many meals are available; those figures were not published in the sources reviewed.",
+          "I looked in McDonald\u2019s campaign materials and USA Today coverage for the exact end date of the offer; the company says only that it lasts while supplies last.",
+          "I looked in the campaign release and USA Today coverage for a complete item-by-item list of every meal configuration and an exact price; the release names Little Nero\u2019s Pizza McShaker Fries, while USA Today says prices vary by franchisee.",
+          "I looked in the campaign materials and coverage for ad-view totals or other campaign reach figures; none were reported in the sources reviewed.",
+          "The sources reviewed identify McDonald\u2019s U.S. availability as participating restaurants nationwide, but do not state the company\u2019s headquarters location."
+        ],
+        "sources": [
+          {
+            "title": "McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal",
+            "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html"
+          },
+          {
+            "title": "McDonald's 'Home Alone Meal' coming soon to menu. What to know",
+            "url": "https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007"
+          },
+          {
+            "title": "Home Alone - Box Office Mojo",
+            "url": "https://www.boxofficemojo.com/title/tt0099785"
+          },
+          {
+            "title": "McDonald\u2019s History",
+            "url": "https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html"
+          },
+          {
+            "title": "Investor Overview",
+            "url": "https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/Investor%20Overview%20Deck_8.14.26.pdf"
+          },
+          {
+            "title": "A look at all the celebrity meals McDonald\u2019s has featured since 2020",
+            "url": "https://www.nrn.com/quick-service/a-look-at-all-the-celebrity-meals-mcdonald-s-has-featured-since-2020"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "numbers",
+        "answer": "The measurable hook is a four-design sock collectible attached to a meal launching at participating U.S. restaurants on Dec. 1, with no nationwide price or disclosed U.S. sock inventory. McDonald\u2019s can point to a striking precedent: its earlier Grinch promotion sold about 50 million pairs worldwide in its first few days and made the company the world\u2019s largest sock seller for nearly a week. The film behind the tie-in also has substantial box-office scale: Box Office Mojo lists about $286 million domestic and $477 million worldwide, while Forbes says its domestic live-action-comedy record lasted 27 years before it was overtaken.\n- McDonald\u2019s launched the limited-time Home Alone Meal at participating U.S. restaurants on Dec. 1, 2026, while supplies last. [Dec. 1, 2026] (Dec. 1, 2026) Source: McDonald\u2019s Home Alone Meal launches Dec. 1 with socks, pizza fries - TheStreet <https://www.thestreet.com/restaurants/mcdonalds-home-alone-meal-socks-pizza-fries>\n- Each meal comes with one pair chosen from four collectible sock designs, so the set has four designs to collect. [4 designs; 1 pair per meal] (Nov. 30, 2026) Source: 'Home Alone' McDonald's meal arrives Dec. 1 <https://www.providencejournal.com/story/entertainment/dining/restaurants/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93015176007>\n- The meal is offered across three daily meal periods: breakfast, lunch and dinner. [3 meal periods] (Nov. 30, 2026) Source: 'Home Alone' McDonald's meal arrives Dec. 1 <https://www.providencejournal.com/story/entertainment/dining/restaurants/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93015176007>\n- As a precedent for the sock giveaway, McDonald\u2019s said its 2025 Grinch promotion sold about 50 million pairs worldwide in the first few days. [About 50 million pairs worldwide] (Feb. 11, 2026 (reporting on the previous year\u2019s Grinch promotion)) Source: McDonald's (MCD) Q4 2025 earnings <https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html>\n- McDonald\u2019s said the Grinch promotion made it the world\u2019s largest sock seller for nearly a week. [Nearly 1 week] (Feb. 11, 2026) Source: McDonald's (MCD) Q4 2025 earnings <https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html>\n- McDonald\u2019s CFO said the Grinch promotion helped produce the company\u2019s highest-ever sales day at that time. (Feb. 11, 2026) Source: McDonald's (MCD) Q4 2025 earnings <https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html>\n- The Home Alone Meal has no single nationwide U.S. price in the coverage reviewed; franchisees set prices, which may vary by restaurant. [No nationwide price reported] (Nov. 30, 2026) Source: 'Home Alone' McDonald's meal arrives Dec. 1 <https://www.providencejournal.com/story/entertainment/dining/restaurants/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93015176007>\n- Box Office Mojo lists Home Alone\u2019s domestic lifetime gross at $285,761,243 and its worldwide lifetime gross at $477,383,642. [$285,761,243 domestic; $477,383,642 worldwide] (Page undated; original domestic release listed as Nov. 16, 1990) Source: Home Alone - Box Office Mojo <https://www.boxofficemojo.com/title/tt0099785>\n- Box Office Mojo lists the film\u2019s budget as $18 million; its domestic box-office gross was about 15.9 times that budget, a gross-to-budget comparison, not a profit calculation. [$18,000,000 budget; $285,761,243 domestic gross (about 15.9\u00d7 the budget)] (Page undated; original domestic release listed as Nov. 16, 1990) Source: Home Alone - Box Office Mojo <https://www.boxofficemojo.com/title/tt0099785>\n- Box Office Mojo lists Home Alone\u2019s domestic opening at $17,081,997. [$17,081,997] (Page undated; original domestic release listed as Nov. 16, 1990) Source: Home Alone - Box Office Mojo <https://www.boxofficemojo.com/title/tt0099785>\n- In 2017, Forbes reported that Home Alone\u2019s domestic gross had been the biggest single-territory total for a live-action comedy for 27 years before another film passed it. [27 years] (Oct. 16, 2017) Source: Move Over, Kevin: 'Home Alone' Loses A Box Office Record After 27 Years <https://www.forbes.com/sites/robcain/2017/10/16/move-over-kevin-home-alone-has-company-and-the-world-has-a-new-1-comedy>\n- Forbes reported that Home Alone played in theaters for about 200 days during its original run. [200 days] (Oct. 16, 2017) Source: Move Over, Kevin: 'Home Alone' Loses A Box Office Record After 27 Years <https://www.forbes.com/sites/robcain/2017/10/16/move-over-kevin-home-alone-has-company-and-the-world-has-a-new-1-comedy>\n- Forbes estimated that Home Alone\u2019s roughly $285 million domestic gross in 1990 dollars equated to $520 million in 2017 dollars. [$520 million in 2017 dollars] (Oct. 16, 2017) Source: Move Over, Kevin: 'Home Alone' Loses A Box Office Record After 27 Years <https://www.forbes.com/sites/robcain/2017/10/16/move-over-kevin-home-alone-has-company-and-the-world-has-a-new-1-comedy>\nNot found: The U.S. quantity of Home Alone socks stocked for this launch was not disclosed; TheStreet specifically reported that McDonald\u2019s had not disclosed the U.S. inventory.; No current sales total for the Home Alone Meal or its socks was reported in the coverage reviewed.; A single national meal price was not reported; the Providence Journal said franchisees set prices that may vary by restaurant.; No ad-view total was found in the official McDonald\u2019s listing or the news coverage reviewed.",
+        "findings": [
+          {
+            "claim": "McDonald\u2019s launched the limited-time Home Alone Meal at participating U.S. restaurants on Dec. 1, 2026, while supplies last.",
+            "figure": "Dec. 1, 2026",
+            "source_url": "https://www.thestreet.com/restaurants/mcdonalds-home-alone-meal-socks-pizza-fries",
+            "date": "Dec. 1, 2026"
+          },
+          {
+            "claim": "Each meal comes with one pair chosen from four collectible sock designs, so the set has four designs to collect.",
+            "figure": "4 designs; 1 pair per meal",
+            "source_url": "https://www.providencejournal.com/story/entertainment/dining/restaurants/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93015176007",
+            "date": "Nov. 30, 2026"
+          },
+          {
+            "claim": "The meal is offered across three daily meal periods: breakfast, lunch and dinner.",
+            "figure": "3 meal periods",
+            "source_url": "https://www.providencejournal.com/story/entertainment/dining/restaurants/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93015176007",
+            "date": "Nov. 30, 2026"
+          },
+          {
+            "claim": "As a precedent for the sock giveaway, McDonald\u2019s said its 2025 Grinch promotion sold about 50 million pairs worldwide in the first few days.",
+            "figure": "About 50 million pairs worldwide",
+            "source_url": "https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html",
+            "date": "Feb. 11, 2026 (reporting on the previous year\u2019s Grinch promotion)"
+          },
+          {
+            "claim": "McDonald\u2019s said the Grinch promotion made it the world\u2019s largest sock seller for nearly a week.",
+            "figure": "Nearly 1 week",
+            "source_url": "https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html",
+            "date": "Feb. 11, 2026"
+          },
+          {
+            "claim": "McDonald\u2019s CFO said the Grinch promotion helped produce the company\u2019s highest-ever sales day at that time.",
+            "figure": "",
+            "source_url": "https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html",
+            "date": "Feb. 11, 2026"
+          },
+          {
+            "claim": "The Home Alone Meal has no single nationwide U.S. price in the coverage reviewed; franchisees set prices, which may vary by restaurant.",
+            "figure": "No nationwide price reported",
+            "source_url": "https://www.providencejournal.com/story/entertainment/dining/restaurants/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93015176007",
+            "date": "Nov. 30, 2026"
+          },
+          {
+            "claim": "Box Office Mojo lists Home Alone\u2019s domestic lifetime gross at $285,761,243 and its worldwide lifetime gross at $477,383,642.",
+            "figure": "$285,761,243 domestic; $477,383,642 worldwide",
+            "source_url": "https://www.boxofficemojo.com/title/tt0099785",
+            "date": "Page undated; original domestic release listed as Nov. 16, 1990"
+          },
+          {
+            "claim": "Box Office Mojo lists the film\u2019s budget as $18 million; its domestic box-office gross was about 15.9 times that budget, a gross-to-budget comparison, not a profit calculation.",
+            "figure": "$18,000,000 budget; $285,761,243 domestic gross (about 15.9\u00d7 the budget)",
+            "source_url": "https://www.boxofficemojo.com/title/tt0099785",
+            "date": "Page undated; original domestic release listed as Nov. 16, 1990"
+          },
+          {
+            "claim": "Box Office Mojo lists Home Alone\u2019s domestic opening at $17,081,997.",
+            "figure": "$17,081,997",
+            "source_url": "https://www.boxofficemojo.com/title/tt0099785",
+            "date": "Page undated; original domestic release listed as Nov. 16, 1990"
+          },
+          {
+            "claim": "In 2017, Forbes reported that Home Alone\u2019s domestic gross had been the biggest single-territory total for a live-action comedy for 27 years before another film passed it.",
+            "figure": "27 years",
+            "source_url": "https://www.forbes.com/sites/robcain/2017/10/16/move-over-kevin-home-alone-has-company-and-the-world-has-a-new-1-comedy",
+            "date": "Oct. 16, 2017"
+          },
+          {
+            "claim": "Forbes reported that Home Alone played in theaters for about 200 days during its original run.",
+            "figure": "200 days",
+            "source_url": "https://www.forbes.com/sites/robcain/2017/10/16/move-over-kevin-home-alone-has-company-and-the-world-has-a-new-1-comedy",
+            "date": "Oct. 16, 2017"
+          },
+          {
+            "claim": "Forbes estimated that Home Alone\u2019s roughly $285 million domestic gross in 1990 dollars equated to $520 million in 2017 dollars.",
+            "figure": "$520 million in 2017 dollars",
+            "source_url": "https://www.forbes.com/sites/robcain/2017/10/16/move-over-kevin-home-alone-has-company-and-the-world-has-a-new-1-comedy",
+            "date": "Oct. 16, 2017"
+          }
+        ],
+        "unknown": [
+          "The U.S. quantity of Home Alone socks stocked for this launch was not disclosed; TheStreet specifically reported that McDonald\u2019s had not disclosed the U.S. inventory.",
+          "No current sales total for the Home Alone Meal or its socks was reported in the coverage reviewed.",
+          "A single national meal price was not reported; the Providence Journal said franchisees set prices that may vary by restaurant.",
+          "No ad-view total was found in the official McDonald\u2019s listing or the news coverage reviewed."
+        ],
+        "sources": [
+          {
+            "title": "McDonald\u2019s Home Alone Meal launches Dec. 1 with socks, pizza fries - TheStreet",
+            "url": "https://www.thestreet.com/restaurants/mcdonalds-home-alone-meal-socks-pizza-fries"
+          },
+          {
+            "title": "'Home Alone' McDonald's meal arrives Dec. 1",
+            "url": "https://www.providencejournal.com/story/entertainment/dining/restaurants/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93015176007"
+          },
+          {
+            "title": "McDonald's (MCD) Q4 2025 earnings",
+            "url": "https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html"
+          },
+          {
+            "title": "Home Alone - Box Office Mojo",
+            "url": "https://www.boxofficemojo.com/title/tt0099785"
+          },
+          {
+            "title": "Move Over, Kevin: 'Home Alone' Loses A Box Office Record After 27 Years",
+            "url": "https://www.forbes.com/sites/robcain/2017/10/16/move-over-kevin-home-alone-has-company-and-the-world-has-a-new-1-comedy"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "people",
+        "answer": "For customers, the collectible is attached to buying a meal at a participating restaurant, and supplies are limited; the meal\u2019s price depends on the franchise, so viewers should check locally rather than expect one national price. McDonald\u2019s is repeating a format that had a striking precedent: executives said the Grinch promotion moved 50 million pairs of socks globally in its first few days. The company also offers a Los Angeles event and app promotions, but the reporting located does not document an individual customer\u2019s experience or establish whether fans prefer socks to toys.\n- Starting Dec. 1, 2026, customers at participating U.S. McDonald\u2019s restaurants can get one of four collectible Home Alone sock designs with the limited-time meal, while supplies last. [4 sock designs] (Nov. 17, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- The meal is offered for breakfast, lunch and dinner, with entree choices including a Sausage Egg and Cheese McGriddles or a Big Mac; lunch and dinner include limited-time menu items inspired by Kevin\u2019s movie cravings. (Nov. 17, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- The price is set by franchisees and may vary by restaurant, so the published coverage does not give customers one nationwide meal price. (Nov. 30, 2026) Source: 'Home Alone' McDonald's meal arrives Dec. 1 <https://www.enterprisenews.com/story/entertainment/dining/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93024337007>\n- McDonald\u2019s marketing chief Morgan Flatley described the tie-in as a way to give fans a holiday moment through \u201cnostalgic flavors, collectible keepsakes\u201d and a playful experience. (Nov. 17, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- Macaulay Culkin, who played Kevin and appears in the campaign, said the collaboration let him \u201creexperience these moments with my own kids.\u201d (Nov. 17, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- There is a recent precedent for the collectible appealing to customers: McDonald\u2019s CEO Chris Kempczinski said the previous year\u2019s Grinch promotion sold 50 million pairs of socks globally in its first few days; CFO Ian Borden said it coincided with the company\u2019s highest-ever sales day. [50 million pairs globally, in the first few days] (Feb. 11, 2026) Source: McDonald's (MCD) Q4 2025 earnings <https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html>\n- The campaign also lists a Los Angeles fan event on Dec. 4\u20135, 2026, from 5\u201310 p.m. PT, where registered attendees can complete themed challenges and receive a free Home Alone Meal. [Dec. 4\u20135, 5\u201310 p.m. PT] (Nov. 17, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- The McDonald\u2019s app promotion offers $5 off a $20 McDelivery order or a 14-day Disney+ and Hulu bundle trial redeemable with MyMcDonald\u2019s Rewards points. [$5 off a $20 order; 14-day trial] (Nov. 17, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\nNot found: I looked in the cited campaign release and news coverage for a documented individual customer\u2019s experience with the Home Alone meal or socks, but did not find a named customer case.; I did not find a named independent consumer or collectibles expert comparing socks with toys; the quotes located were from McDonald\u2019s marketing executive Morgan Flatley and campaign participant Macaulay Culkin.; I did not find a single U.S. nationwide price. The reported price is franchise-set and can vary by restaurant.",
+        "findings": [
+          {
+            "claim": "Starting Dec. 1, 2026, customers at participating U.S. McDonald\u2019s restaurants can get one of four collectible Home Alone sock designs with the limited-time meal, while supplies last.",
+            "figure": "4 sock designs",
+            "source_url": "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html",
+            "date": "Nov. 17, 2026"
+          },
+          {
+            "claim": "The meal is offered for breakfast, lunch and dinner, with entree choices including a Sausage Egg and Cheese McGriddles or a Big Mac; lunch and dinner include limited-time menu items inspired by Kevin\u2019s movie cravings.",
+            "figure": "",
+            "source_url": "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html",
+            "date": "Nov. 17, 2026"
+          },
+          {
+            "claim": "The price is set by franchisees and may vary by restaurant, so the published coverage does not give customers one nationwide meal price.",
+            "figure": "",
+            "source_url": "https://www.enterprisenews.com/story/entertainment/dining/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93024337007",
+            "date": "Nov. 30, 2026"
+          },
+          {
+            "claim": "McDonald\u2019s marketing chief Morgan Flatley described the tie-in as a way to give fans a holiday moment through \u201cnostalgic flavors, collectible keepsakes\u201d and a playful experience.",
+            "figure": "",
+            "source_url": "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html",
+            "date": "Nov. 17, 2026"
+          },
+          {
+            "claim": "Macaulay Culkin, who played Kevin and appears in the campaign, said the collaboration let him \u201creexperience these moments with my own kids.\u201d",
+            "figure": "",
+            "source_url": "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html",
+            "date": "Nov. 17, 2026"
+          },
+          {
+            "claim": "There is a recent precedent for the collectible appealing to customers: McDonald\u2019s CEO Chris Kempczinski said the previous year\u2019s Grinch promotion sold 50 million pairs of socks globally in its first few days; CFO Ian Borden said it coincided with the company\u2019s highest-ever sales day.",
+            "figure": "50 million pairs globally, in the first few days",
+            "source_url": "https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html",
+            "date": "Feb. 11, 2026"
+          },
+          {
+            "claim": "The campaign also lists a Los Angeles fan event on Dec. 4\u20135, 2026, from 5\u201310 p.m. PT, where registered attendees can complete themed challenges and receive a free Home Alone Meal.",
+            "figure": "Dec. 4\u20135, 5\u201310 p.m. PT",
+            "source_url": "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html",
+            "date": "Nov. 17, 2026"
+          },
+          {
+            "claim": "The McDonald\u2019s app promotion offers $5 off a $20 McDelivery order or a 14-day Disney+ and Hulu bundle trial redeemable with MyMcDonald\u2019s Rewards points.",
+            "figure": "$5 off a $20 order; 14-day trial",
+            "source_url": "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html",
+            "date": "Nov. 17, 2026"
+          }
+        ],
+        "unknown": [
+          "I looked in the cited campaign release and news coverage for a documented individual customer\u2019s experience with the Home Alone meal or socks, but did not find a named customer case.",
+          "I did not find a named independent consumer or collectibles expert comparing socks with toys; the quotes located were from McDonald\u2019s marketing executive Morgan Flatley and campaign participant Macaulay Culkin.",
+          "I did not find a single U.S. nationwide price. The reported price is franchise-set and can vary by restaurant."
+        ],
+        "sources": [
+          {
+            "title": "/C O R R E C T I O N - McDonald's/",
+            "url": "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html"
+          },
+          {
+            "title": "'Home Alone' McDonald's meal arrives Dec. 1",
+            "url": "https://www.enterprisenews.com/story/entertainment/dining/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93024337007"
+          },
+          {
+            "title": "McDonald's (MCD) Q4 2025 earnings",
+            "url": "https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "counter",
+        "answer": "The strongest counterpoint to treating the socks as a guaranteed collectible is that designs are reportedly random, the offer is limited by stock, and the U.S. inventory is undisclosed. The promotional logic is clear: last year\u2019s Grinch socks reportedly sold about 50 million pairs worldwide, and company executives linked that campaign to a record sales day\u2014but that is precedent, not proof of demand or results for this launch. A less obvious wrinkle is that the promotion extends beyond buying a meal: McDonald\u2019s is also using a Los Angeles challenge event to turn the tie-in into an in-person experience.\n- McDonald\u2019s says the Home Alone Meal begins December 1 at participating U.S. restaurants, for a limited time and while supplies last. (Dec. 1, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- Each specialty meal comes with one of four limited-edition socks, but McDonald\u2019s has not disclosed how many pairs it stocked for the U.S. launch. [4 sock designs] (Dec. 1, 2026) Source: McDonald\u2019s Home Alone Meal launches Dec. 1 with socks, pizza fries - TheStreet <https://www.thestreet.com/restaurants/mcdonalds-home-alone-meal-socks-pizza-fries>\n- Mashable reports that the sock designs are distributed at random, so buyers cannot count on selecting a particular design with a meal. [4 sock designs] (Nov. 23, 2026) Source: McDonald\u2019s \u2018Home Alone\u2019 holiday meal: How to claim collectible socks and pizza-flavored fries | Mashable <https://mashable.com/life/mcdonalds-home-alone-meal-how-to-claim>\n- McDonald\u2019s reported selling about 50 million pairs of Grinch socks worldwide in the first few days of its previous holiday promotion. [About 50 million pairs worldwide] (Feb. 11, 2026) Source: McDonald's (MCD) Q4 2025 earnings <https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html>\n- McDonald\u2019s CFO said the previous Grinch promotion was the catalyst for the company\u2019s highest-ever sales day at that time, but that past result does not establish how the Home Alone promotion will perform. (Feb. 11, 2026) Source: McDonald's (MCD) Q4 2025 earnings <https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html>\n- McDonald\u2019s says fans can attend a Los Angeles Home Alone Challenge event and complete themed activities to receive a free Home Alone Meal. [Dec. 4\u20135, 2026; 5\u201310 p.m. PT] (Dec. 4\u20135, 2026) Source: /C O R R E C T I O N - McDonald's/ <https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html>\n- USA Today reports that franchisees set the Home Alone Meal price, so there is no single national price. (Nov. 17, 2026) Source: McDonald's 'Home Alone Meal' coming soon to menu. What to know <https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007>\nNot found: I looked for a U.S. sock inventory total and found none published; TheStreet says McDonald\u2019s did not disclose how many pairs it stocked for the launch.; I did not find published information confirming whether every participating restaurant will carry all four designs, or how quickly supplies will run out. The official announcement only says the offer is at participating restaurants and lasts while supplies last.; I did not find confirmed resale prices or evidence that resellers actually flooded the market. Mashable predicts resellers may appear; that is a forecast, not a measured outcome.; I did not find an independent expert weighing whether socks make a better movie collectible than toys, or published sales results for the Home Alone promotion as of launch day. I checked the cited official announcement and coverage from TheStreet, CNBC, Mashable and USA Today.",
+        "findings": [
+          {
+            "claim": "McDonald\u2019s says the Home Alone Meal begins December 1 at participating U.S. restaurants, for a limited time and while supplies last.",
+            "figure": "",
+            "source_url": "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html",
+            "date": "Dec. 1, 2026"
+          },
+          {
+            "claim": "Each specialty meal comes with one of four limited-edition socks, but McDonald\u2019s has not disclosed how many pairs it stocked for the U.S. launch.",
+            "figure": "4 sock designs",
+            "source_url": "https://www.thestreet.com/restaurants/mcdonalds-home-alone-meal-socks-pizza-fries",
+            "date": "Dec. 1, 2026"
+          },
+          {
+            "claim": "Mashable reports that the sock designs are distributed at random, so buyers cannot count on selecting a particular design with a meal.",
+            "figure": "4 sock designs",
+            "source_url": "https://mashable.com/life/mcdonalds-home-alone-meal-how-to-claim",
+            "date": "Nov. 23, 2026"
+          },
+          {
+            "claim": "McDonald\u2019s reported selling about 50 million pairs of Grinch socks worldwide in the first few days of its previous holiday promotion.",
+            "figure": "About 50 million pairs worldwide",
+            "source_url": "https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html",
+            "date": "Feb. 11, 2026"
+          },
+          {
+            "claim": "McDonald\u2019s CFO said the previous Grinch promotion was the catalyst for the company\u2019s highest-ever sales day at that time, but that past result does not establish how the Home Alone promotion will perform.",
+            "figure": "",
+            "source_url": "https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html",
+            "date": "Feb. 11, 2026"
+          },
+          {
+            "claim": "McDonald\u2019s says fans can attend a Los Angeles Home Alone Challenge event and complete themed activities to receive a free Home Alone Meal.",
+            "figure": "Dec. 4\u20135, 2026; 5\u201310 p.m. PT",
+            "source_url": "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html",
+            "date": "Dec. 4\u20135, 2026"
+          },
+          {
+            "claim": "USA Today reports that franchisees set the Home Alone Meal price, so there is no single national price.",
+            "figure": "",
+            "source_url": "https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007",
+            "date": "Nov. 17, 2026"
+          }
+        ],
+        "unknown": [
+          "I looked for a U.S. sock inventory total and found none published; TheStreet says McDonald\u2019s did not disclose how many pairs it stocked for the launch.",
+          "I did not find published information confirming whether every participating restaurant will carry all four designs, or how quickly supplies will run out. The official announcement only says the offer is at participating restaurants and lasts while supplies last.",
+          "I did not find confirmed resale prices or evidence that resellers actually flooded the market. Mashable predicts resellers may appear; that is a forecast, not a measured outcome.",
+          "I did not find an independent expert weighing whether socks make a better movie collectible than toys, or published sales results for the Home Alone promotion as of launch day. I checked the cited official announcement and coverage from TheStreet, CNBC, Mashable and USA Today."
+        ],
+        "sources": [
+          {
+            "title": "/C O R R E C T I O N - McDonald's/",
+            "url": "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html"
+          },
+          {
+            "title": "McDonald\u2019s Home Alone Meal launches Dec. 1 with socks, pizza fries - TheStreet",
+            "url": "https://www.thestreet.com/restaurants/mcdonalds-home-alone-meal-socks-pizza-fries"
+          },
+          {
+            "title": "McDonald\u2019s \u2018Home Alone\u2019 holiday meal: How to claim collectible socks and pizza-flavored fries | Mashable",
+            "url": "https://mashable.com/life/mcdonalds-home-alone-meal-how-to-claim"
+          },
+          {
+            "title": "McDonald's (MCD) Q4 2025 earnings",
+            "url": "https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html"
+          },
+          {
+            "title": "McDonald's 'Home Alone Meal' coming soon to menu. What to know",
+            "url": "https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "fact_desk_local_check",
+        "answer": "The official announcement establishes a nationwide launch at participating restaurants on Dec. 1, 2026, with availability limited by supplies. It also says the meal comes with one of four sock designs. The announcement does not tell fans how to confirm local participation or remaining sock stock, so viewers should not be told that a specific location or design is guaranteed.\n- McDonald\u2019s says the Home Alone Meal will be available at participating U.S. restaurants nationwide, but only while supplies last. (Starting Dec. 1, 2026) Source: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal <https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html>\n- The official announcement says each specialty meal includes one of four limited-edition collectible sock designs. [Four sock designs] (November 17, 2026) Source: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal <https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html>\nNot found: I could not find official guidance for checking whether a specific U.S. restaurant is participating or whether it still has the socks in stock before a visit. The McDonald\u2019s corporate announcement says \u201cparticipating restaurants nationwide\u201d and \u201cwhile supplies last,\u201d but does not identify a location checker, live inventory tool, or other verification method.",
+        "findings": [
+          {
+            "claim": "McDonald\u2019s says the Home Alone Meal will be available at participating U.S. restaurants nationwide, but only while supplies last.",
+            "figure": "",
+            "source_url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html",
+            "date": "Starting Dec. 1, 2026"
+          },
+          {
+            "claim": "The official announcement says each specialty meal includes one of four limited-edition collectible sock designs.",
+            "figure": "Four sock designs",
+            "source_url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html",
+            "date": "November 17, 2026"
+          }
+        ],
+        "unknown": [
+          "I could not find official guidance for checking whether a specific U.S. restaurant is participating or whether it still has the socks in stock before a visit. The McDonald\u2019s corporate announcement says \u201cparticipating restaurants nationwide\u201d and \u201cwhile supplies last,\u201d but does not identify a location checker, live inventory tool, or other verification method."
+        ],
+        "sources": [
+          {
+            "title": "McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal",
+            "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "fact_desk_sock_rationale",
+        "answer": "The company\u2019s stated pitch is that the socks make the film\u2019s characters, scenes and quotes into a wearable, McDonald\u2019s-branded collectible\u2014with \u201cwalk in Kevin\u2019s footsteps\u201d as the central wordplay. The campaign also suggests wearing them for playful activities or keeping warm during a holiday feast. The sources reviewed do not establish why socks were chosen over toys or other keepsakes, so that part of the story remains unanswered.\n- McDonald\u2019s USA\u2019s campaign copy says each Home Alone Meal comes with one of four limited-edition festive socks, offered as a chance to \u201cliterally walk in Kevin\u2019s footsteps.\u201d [1 of 4 sock designs with each specialty meal] (Available starting Dec. 1, while supplies last) Source: PRESS RELEASE: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal - Indiana Daily Student <https://www.idsnews.com/article/2026/11/mcdonalds-invites-fans-112026>\n- The US campaign describes the socks as inspired by characters, scenes and quotes from Home Alone and says they bring the film\u2019s world to life \u201cin a way that\u2019s uniquely McDonald\u2019s.\u201d [4 limited-edition designs] (Available starting Dec. 1, while supplies last) Source: PRESS RELEASE: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal - Indiana Daily Student <https://www.idsnews.com/article/2026/11/mcdonalds-invites-fans-112026>\n- McDonald\u2019s campaign copy says the socks are for jumping on beds or keeping cozy during a holiday feast; this is the company\u2019s stated playful use-case, not an explanation of why socks were chosen over another collectible. (Available starting Dec. 1, while supplies last) Source: PRESS RELEASE: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal - Indiana Daily Student <https://www.idsnews.com/article/2026/11/mcdonalds-invites-fans-112026>\n- McDonald\u2019s Canada similarly frames the socks as a way to \u201cliterally walk in Kevin\u2019s footsteps\u201d and says each pair comes in a custom-designed collectible box inspired by the film. [1 of 4 sock designs with each meal] (Nov. 17, 2026) Source: cDonald\u2019s Invites Fans to Rediscover Their Inner Kevin with the Home Alone Meal <https://www.mcdonalds.com/ca/en-ca/newsroom/article/McDonald-s-Invites-Fans-to-Rediscover-Their-Inner-Kevin-with-the-Home-Alone-Meal.html>\nNot found: I looked at McDonald\u2019s USA campaign copy carried by the Indiana Daily Student and McDonald\u2019s Canada\u2019s official newsroom announcement. Neither gives a direct explanation of why the company selected socks rather than a toy or another collectible, nor did the sources provide a campaign interview or designer\u2019s rationale. \u201cWalk in Kevin\u2019s footsteps\u201d and the cozy/bed-jumping language are stated campaign framing; treating them as the actual reason for the choice would be inference.",
+        "findings": [
+          {
+            "claim": "McDonald\u2019s USA\u2019s campaign copy says each Home Alone Meal comes with one of four limited-edition festive socks, offered as a chance to \u201cliterally walk in Kevin\u2019s footsteps.\u201d",
+            "figure": "1 of 4 sock designs with each specialty meal",
+            "source_url": "https://www.idsnews.com/article/2026/11/mcdonalds-invites-fans-112026",
+            "date": "Available starting Dec. 1, while supplies last"
+          },
+          {
+            "claim": "The US campaign describes the socks as inspired by characters, scenes and quotes from Home Alone and says they bring the film\u2019s world to life \u201cin a way that\u2019s uniquely McDonald\u2019s.\u201d",
+            "figure": "4 limited-edition designs",
+            "source_url": "https://www.idsnews.com/article/2026/11/mcdonalds-invites-fans-112026",
+            "date": "Available starting Dec. 1, while supplies last"
+          },
+          {
+            "claim": "McDonald\u2019s campaign copy says the socks are for jumping on beds or keeping cozy during a holiday feast; this is the company\u2019s stated playful use-case, not an explanation of why socks were chosen over another collectible.",
+            "figure": "",
+            "source_url": "https://www.idsnews.com/article/2026/11/mcdonalds-invites-fans-112026",
+            "date": "Available starting Dec. 1, while supplies last"
+          },
+          {
+            "claim": "McDonald\u2019s Canada similarly frames the socks as a way to \u201cliterally walk in Kevin\u2019s footsteps\u201d and says each pair comes in a custom-designed collectible box inspired by the film.",
+            "figure": "1 of 4 sock designs with each meal",
+            "source_url": "https://www.mcdonalds.com/ca/en-ca/newsroom/article/McDonald-s-Invites-Fans-to-Rediscover-Their-Inner-Kevin-with-the-Home-Alone-Meal.html",
+            "date": "Nov. 17, 2026"
+          }
+        ],
+        "unknown": [
+          "I looked at McDonald\u2019s USA campaign copy carried by the Indiana Daily Student and McDonald\u2019s Canada\u2019s official newsroom announcement. Neither gives a direct explanation of why the company selected socks rather than a toy or another collectible, nor did the sources provide a campaign interview or designer\u2019s rationale. \u201cWalk in Kevin\u2019s footsteps\u201d and the cozy/bed-jumping language are stated campaign framing; treating them as the actual reason for the choice would be inference."
+        ],
+        "sources": [
+          {
+            "title": "PRESS RELEASE: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal - Indiana Daily Student",
+            "url": "https://www.idsnews.com/article/2026/11/mcdonalds-invites-fans-112026"
+          },
+          {
+            "title": "cDonald\u2019s Invites Fans to Rediscover Their Inner Kevin with the Home Alone Meal",
+            "url": "https://www.mcdonalds.com/ca/en-ca/newsroom/article/McDonald-s-Invites-Fans-to-Rediscover-Their-Inner-Kevin-with-the-Home-Alone-Meal.html"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "fact_desk_watch",
+        "answer": "For U.S. viewers, Disney+\u2019s official listing confirms the 1990 film is available to watch, and Disney\u2019s holiday schedule also lists it airing on Freeform on December 1, 2026. I could not verify the official campaign-ad viewing link: the surfaced YouTube video is news coverage, not the McDonald\u2019s ad.\n- Disney+\u2019s official listing offers the original Home Alone to watch and identifies it as a 1990 comedy with a runtime of 1 hour 44 minutes. [1h 44m runtime] (Release year: 1990; availability checked December 1, 2026) Source: Home Alone | Watch on Disney+ <https://www.disneyplus.com/browse/entity-45e4a68f-d9df-45f7-8e81-01b4ca5524e9>\n- Disney\u2019s 2026 Freeform schedule lists Home Alone airing on December 1 and says the film is also available on Disney+. (December 1, 2026) Source: Freeform\u2019s 25 Days of Christmas 2026 Schedule | Explore Disney+ <https://www.disneyplus.com/explore/articles/freeform-25-days-of-christmas>\n- The YouTube video found about the McDonald\u2019s promotion is a CBS19 news report, not an official McDonald\u2019s campaign-ad listing. [5,095 views] (Posted November 18, 2026) Source: McDonald's teams up with Home Alone for holiday meal promotion <https://www.youtube.com/watch?v=oj1c_5Z41Ys>\nNot found: I looked for an official McDonald\u2019s-hosted viewing link for the campaign ad, but the video result I could verify was CBS19\u2019s news report rather than the ad itself. I could not verify an official ad URL from the sources found.",
+        "findings": [
+          {
+            "claim": "Disney+\u2019s official listing offers the original Home Alone to watch and identifies it as a 1990 comedy with a runtime of 1 hour 44 minutes.",
+            "figure": "1h 44m runtime",
+            "source_url": "https://www.disneyplus.com/browse/entity-45e4a68f-d9df-45f7-8e81-01b4ca5524e9",
+            "date": "Release year: 1990; availability checked December 1, 2026"
+          },
+          {
+            "claim": "Disney\u2019s 2026 Freeform schedule lists Home Alone airing on December 1 and says the film is also available on Disney+.",
+            "figure": "",
+            "source_url": "https://www.disneyplus.com/explore/articles/freeform-25-days-of-christmas",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The YouTube video found about the McDonald\u2019s promotion is a CBS19 news report, not an official McDonald\u2019s campaign-ad listing.",
+            "figure": "5,095 views",
+            "source_url": "https://www.youtube.com/watch?v=oj1c_5Z41Ys",
+            "date": "Posted November 18, 2026"
+          }
+        ],
+        "unknown": [
+          "I looked for an official McDonald\u2019s-hosted viewing link for the campaign ad, but the video result I could verify was CBS19\u2019s news report rather than the ad itself. I could not verify an official ad URL from the sources found."
+        ],
+        "sources": [
+          {
+            "title": "Home Alone | Watch on Disney+",
+            "url": "https://www.disneyplus.com/browse/entity-45e4a68f-d9df-45f7-8e81-01b4ca5524e9"
+          },
+          {
+            "title": "Freeform\u2019s 25 Days of Christmas 2026 Schedule | Explore Disney+",
+            "url": "https://www.disneyplus.com/explore/articles/freeform-25-days-of-christmas"
+          },
+          {
+            "title": "McDonald's teams up with Home Alone for holiday meal promotion",
+            "url": "https://www.youtube.com/watch?v=oj1c_5Z41Ys"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "fact_desk_sock_choice",
+        "answer": "McDonald\u2019s says a Home Alone specialty meal comes with one of four collectible sock designs, and the U.S. menu and independent coverage identify the designs as Kevin, Grimace, Birdie and the Hamburglar. The socks are offered at participating U.S. locations while supplies last, with pickup or McDelivery listed on McDonald\u2019s menu page. The sources reviewed do not establish whether the design is random or selectable.\n- McDonald\u2019s said each Home Alone specialty meal includes one of four limited-edition festive collectible sock designs. [1 of 4 sock designs per specialty meal] (November 17, 2026) Source: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal <https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html>\n- McDonald\u2019s U.S. menu page names the four sock designs as Kevin, Grimace, Birdie and Hamburglar. [4 designs] Source: Home Alone Meal: Big Mac, Pizza McShaker Fries & a Drink | McDonald's <https://www.mcdonalds.com/us/en-us/meal/home-alone-big-mac-meal.html>\n- McDonald\u2019s says the meal is available at participating U.S. restaurants for a limited time while supplies last, and its menu page offers pickup or McDelivery. Source: Home Alone Meal: Big Mac, Pizza McShaker Fries & a Drink | McDonald's <https://www.mcdonalds.com/us/en-us/meal/home-alone-big-mac-meal.html>\n- Today independently reported that customers get one of four sock designs with the meal, including Kevin\u2019s scream and designs featuring Grimace, Birdie and the Hamburglar. [1 of 4 sock designs] (November 17, 2026) Source: McDonald\u2019s Launches \u2018Home Alone\u2019 Meal as Macaulay Culkin Stars in Ad Campaign <https://www.today.com/food/restaurants/mcdonalds-home-alone-meal-2026-macaulay-culkin-ads-rcna609668>\n- Attractions Magazine also reported that each meal comes with one of four collectible sock pairs, but did not say whether customers can choose a design. [1 of 4 sock pairs] (November 16, 2026) Source: McDonald\u2019s and \u2018Home Alone\u2019 team up for Christmas 2026 <https://attractionsmagazine.com/mcdonalds-home-alone-collaboration-teaser>\nNot found: I could not verify that sock designs are assigned randomly, or whether customers can request a particular pair. The McDonald\u2019s corporate announcement and U.S. menu page, plus the independent reports from Today and Attractions Magazine, specify one of four designs but do not state how the design is allocated; I did not locate official promotion terms confirming random assignment.",
+        "findings": [
+          {
+            "claim": "McDonald\u2019s said each Home Alone specialty meal includes one of four limited-edition festive collectible sock designs.",
+            "figure": "1 of 4 sock designs per specialty meal",
+            "source_url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html",
+            "date": "November 17, 2026"
+          },
+          {
+            "claim": "McDonald\u2019s U.S. menu page names the four sock designs as Kevin, Grimace, Birdie and Hamburglar.",
+            "figure": "4 designs",
+            "source_url": "https://www.mcdonalds.com/us/en-us/meal/home-alone-big-mac-meal.html",
+            "date": ""
+          },
+          {
+            "claim": "McDonald\u2019s says the meal is available at participating U.S. restaurants for a limited time while supplies last, and its menu page offers pickup or McDelivery.",
+            "figure": "",
+            "source_url": "https://www.mcdonalds.com/us/en-us/meal/home-alone-big-mac-meal.html",
+            "date": ""
+          },
+          {
+            "claim": "Today independently reported that customers get one of four sock designs with the meal, including Kevin\u2019s scream and designs featuring Grimace, Birdie and the Hamburglar.",
+            "figure": "1 of 4 sock designs",
+            "source_url": "https://www.today.com/food/restaurants/mcdonalds-home-alone-meal-2026-macaulay-culkin-ads-rcna609668",
+            "date": "November 17, 2026"
+          },
+          {
+            "claim": "Attractions Magazine also reported that each meal comes with one of four collectible sock pairs, but did not say whether customers can choose a design.",
+            "figure": "1 of 4 sock pairs",
+            "source_url": "https://attractionsmagazine.com/mcdonalds-home-alone-collaboration-teaser",
+            "date": "November 16, 2026"
+          }
+        ],
+        "unknown": [
+          "I could not verify that sock designs are assigned randomly, or whether customers can request a particular pair. The McDonald\u2019s corporate announcement and U.S. menu page, plus the independent reports from Today and Attractions Magazine, specify one of four designs but do not state how the design is allocated; I did not locate official promotion terms confirming random assignment."
+        ],
+        "sources": [
+          {
+            "title": "McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal",
+            "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html"
+          },
+          {
+            "title": "Home Alone Meal: Big Mac, Pizza McShaker Fries & a Drink | McDonald's",
+            "url": "https://www.mcdonalds.com/us/en-us/meal/home-alone-big-mac-meal.html"
+          },
+          {
+            "title": "McDonald\u2019s Launches \u2018Home Alone\u2019 Meal as Macaulay Culkin Stars in Ad Campaign",
+            "url": "https://www.today.com/food/restaurants/mcdonalds-home-alone-meal-2026-macaulay-culkin-ads-rcna609668"
+          },
+          {
+            "title": "McDonald\u2019s and \u2018Home Alone\u2019 team up for Christmas 2026",
+            "url": "https://attractionsmagazine.com/mcdonalds-home-alone-collaboration-teaser"
+          }
+        ],
+        "dropped_uncited": 0
+      }
+    ],
+    "sources": [
+      {
+        "title": "McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal",
+        "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html"
+      },
+      {
+        "title": "Macaulay Culkin Is Home Alone Again, This Time in McDonald\u2019s",
+        "url": "https://www.adweek.com/creativity/macaulay-culkin-is-home-alone-again-this-time-in-mcdonalds"
+      },
+      {
+        "title": "/C O R R E C T I O N - McDonald's/",
+        "url": "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html"
+      },
+      {
+        "title": "McDonald\u2019s and \u2018Home Alone\u2019 team up for Christmas 2026",
+        "url": "https://attractionsmagazine.com/mcdonalds-home-alone-collaboration-teaser"
+      },
+      {
+        "title": "The Home Alone Meal",
+        "url": "https://www.youtube.com/watch?v=A4c6TvOxSko"
+      },
+      {
+        "title": "McDonald's 'Home Alone Meal' coming soon to menu. What to know",
+        "url": "https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007"
+      },
+      {
+        "title": "Home Alone - Box Office Mojo",
+        "url": "https://www.boxofficemojo.com/title/tt0099785"
+      },
+      {
+        "title": "McDonald\u2019s History",
+        "url": "https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html"
+      },
+      {
+        "title": "Investor Overview",
+        "url": "https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/Investor%20Overview%20Deck_8.14.26.pdf"
+      },
+      {
+        "title": "A look at all the celebrity meals McDonald\u2019s has featured since 2020",
+        "url": "https://www.nrn.com/quick-service/a-look-at-all-the-celebrity-meals-mcdonald-s-has-featured-since-2020"
+      },
+      {
+        "title": "McDonald\u2019s Home Alone Meal launches Dec. 1 with socks, pizza fries - TheStreet",
+        "url": "https://www.thestreet.com/restaurants/mcdonalds-home-alone-meal-socks-pizza-fries"
+      },
+      {
+        "title": "'Home Alone' McDonald's meal arrives Dec. 1",
+        "url": "https://www.providencejournal.com/story/entertainment/dining/restaurants/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93015176007"
+      },
+      {
+        "title": "McDonald's (MCD) Q4 2025 earnings",
+        "url": "https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html"
+      },
+      {
+        "title": "Move Over, Kevin: 'Home Alone' Loses A Box Office Record After 27 Years",
+        "url": "https://www.forbes.com/sites/robcain/2017/10/16/move-over-kevin-home-alone-has-company-and-the-world-has-a-new-1-comedy"
+      },
+      {
+        "title": "'Home Alone' McDonald's meal arrives Dec. 1",
+        "url": "https://www.enterprisenews.com/story/entertainment/dining/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93024337007"
+      },
+      {
+        "title": "McDonald\u2019s \u2018Home Alone\u2019 holiday meal: How to claim collectible socks and pizza-flavored fries | Mashable",
+        "url": "https://mashable.com/life/mcdonalds-home-alone-meal-how-to-claim"
+      },
+      {
+        "title": "PRESS RELEASE: McDonald\u2019s Invites Fans to Leave Adulthood Behind with the Home Alone Meal - Indiana Daily Student",
+        "url": "https://www.idsnews.com/article/2026/11/mcdonalds-invites-fans-112026"
+      },
+      {
+        "title": "cDonald\u2019s Invites Fans to Rediscover Their Inner Kevin with the Home Alone Meal",
+        "url": "https://www.mcdonalds.com/ca/en-ca/newsroom/article/McDonald-s-Invites-Fans-to-Rediscover-Their-Inner-Kevin-with-the-Home-Alone-Meal.html"
+      },
+      {
+        "title": "Home Alone | Watch on Disney+",
+        "url": "https://www.disneyplus.com/browse/entity-45e4a68f-d9df-45f7-8e81-01b4ca5524e9"
+      },
+      {
+        "title": "Freeform\u2019s 25 Days of Christmas 2026 Schedule | Explore Disney+",
+        "url": "https://www.disneyplus.com/explore/articles/freeform-25-days-of-christmas"
+      },
+      {
+        "title": "McDonald's teams up with Home Alone for holiday meal promotion",
+        "url": "https://www.youtube.com/watch?v=oj1c_5Z41Ys"
+      },
+      {
+        "title": "Home Alone Meal: Big Mac, Pizza McShaker Fries & a Drink | McDonald's",
+        "url": "https://www.mcdonalds.com/us/en-us/meal/home-alone-big-mac-meal.html"
+      },
+      {
+        "title": "McDonald\u2019s Launches \u2018Home Alone\u2019 Meal as Macaulay Culkin Stars in Ad Campaign",
+        "url": "https://www.today.com/food/restaurants/mcdonalds-home-alone-meal-2026-macaulay-culkin-ads-rcna609668"
+      }
+    ],
+    "searches": [
+      "site:corporate.mcdonalds.com Home Alone meal socks December 1 2026",
+      "McDonald's Home Alone Kevin holiday ad official statement meal socks 2026",
+      "McDonald's Home Alone meal release date socks what included Attractions Magazine",
+      "USA Today Home Alone Meal comes to McDonald's with collectible socks",
+      "McDonald's company facts founded restaurants countries official 2025 2026",
+      "Home Alone 1990 box office official AFI history Christmas movie",
+      "McDonald's Home Alone meal socks USA Today December 2026 quote fans",
+      "McDonald's Home Alone meal collectible socks December 1 2026 price official",
+      "McDonald's Home Alone meal collectible socks release date December 1 2026 official statement",
+      "Home Alone McDonald's meal Kevin McCallister new holiday ad meal drops Tuesday socks included details",
+      "McDonald's celebrity meals collaboration collectible merchandise trend official meal history",
+      "McDonald's Home Alone meal collectible socks Dec 1 2026 official press release",
+      "Home Alone McDonald's meal collectible socks USA Today December 2026",
+      "McDonald's Home Alone holiday ad 2026 socks licensed 20th Century Studios",
+      "McDonald's Home Alone meal controversy counter evidence socks toy expert collectible value",
+      "Home Alone 1990 worldwide box office gross budget official Box Office Mojo The Numbers",
+      "Home Alone 1990 box office official source inflation adjusted worldwide gross",
+      "McDonald's Home Alone meal release date collectible socks what's included price socks designs",
+      "site:corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html Macaulay Culkin ad November 17 meal items socks",
+      "site:corporate.mcdonalds.com Home Alone meal socks Morgan Flatley December 1 2026",
+      "McDonald's Home Alone meal official campaign quote Morgan Flatley fans socks 2026",
+      "McDonald's Home Alone meal collectible socks December 1 2026 price numbers official",
+      "McDonald's Home Alone meal collectible socks December 1 2026 official McDonald's",
+      "20th Century Studios Home Alone 1990 worldwide box office AFI National Film Registry",
+      "McDonald's Home Alone socks customer review fan quote December 2026",
+      "McDonald's 2025 annual report restaurants worldwide founded 1955 official history",
+      "McDonald's Home Alone Meal Dec 1 breakfast Big Mac McGriddles Little Nero pizza fries official US 2026",
+      "McDonald's Home Alone campaign ad Macaulay Culkin reprising Kevin November 17, 2026 press release",
+      "Home Alone McDonald's meal price customer costs participating locations while supplies last Dec 1 2026",
+      "McDonald's Home Alone Meal participating restaurants nationwide limited time while supplies last app 2026 socks four designs menu items",
+      "Home Alone McDonald's meal Dec 1 2026 contents socks Kevin ad USA Today",
+      "McDonald's Home Alone meal ad actors Kevin Macaulay Culkin December 2026 commercial",
+      "site:corporate.mcdonalds.com 50 million pairs Grinch socks 2025 McDonald's",
+      "site:corporate.mcdonalds.com Home Alone Meal December 1 2026 socks US press release",
+      "McDonald's sold 50 million pairs Grinch socks worldwide 2025 source",
+      "Home Alone 1990 biggest box office comedy highest grossing live action comedy record 12 weeks number one source",
+      "McDonald's Home Alone meal price U.S. December 2026 USA Today meal price",
+      "2025 McDonald's Grinch socks sold 50 million pairs worldwide source McDonald's",
+      "site:corporate.mcdonalds.com 45,000 restaurants 72 million customers 2025 investor overview McDonald's",
+      "McDonald's Home Alone promotion pop up Los Angeles December 2026 socks experience official",
+      "McDonald's Home Alone socks supplies US inventory not disclosed TheStreet Dec 2026",
+      "Home Alone 1990 worldwide box office $476 million Box Office Mojo",
+      "McDonalds official history 1955 Des Plaines first restaurant about us",
+      "Home Alone meal McDonald's price franchisees varies official November 2026 meal conditions socks random",
+      "site:corporate.mcdonalds.com/corpmcd/our-stories \"Leave Adulthood Behind\" \"Home Alone Meal\" Nov 17 2026",
+      "Home Alone domestic box office 285 million second comedy Barbie 2023 record source Box Office Mojo",
+      "McDonald's Home Alone Meal 47 markets 36th anniversary global campaign official December 2026",
+      "site:usatoday.com Home Alone Meal McDonald's collectible socks December 1 2026",
+      "McDonald's Home Alone meal Dec 1 socks Little Nero's pizza fries sauce meal details Nov 2026 Attractions Magazine",
+      "McDonald's Home Alone meal US meal price extra value meal nationwide 2026 December",
+      "McDonald's sold 50 million pairs Grinch socks worldwide first few days 2025 official"
+    ],
+    "pages_read": [
+      "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html",
+      "https://www.yahoo.com/news/us/article/kevin-mccallister-is-home-alone-at-mcdonalds-in-a-new-ad-heres-whats-in-the-movie-inspired-holiday-meal-182354721.html",
+      "https://www.adweek.com/creativity/macaulay-culkin-is-home-alone-again-this-time-in-mcdonalds",
+      "https://www.thestreet.com/restaurants/mcdonalds-home-alone-meal-socks-pizza-fries",
+      "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html",
+      "https://www.today.com/food/restaurants/mcdonalds-home-alone-meal-2026-macaulay-culkin-ads-rcna609668",
+      "https://www.enterprisenews.com/story/entertainment/dining/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93024337007",
+      "https://www.mediapost.com/publications/article/419509/mcdonalds-unveils-home-alone-holiday-meal.html",
+      "https://www.spokesman.com/stories/2026/nov/17/mcdonalds-home-alone-meal-includes-collectible-soc",
+      "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html",
+      "https://www.thestreet.com/restaurants/mcdonalds-home-alone-meal-socks-pizza-fries",
+      "https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html",
+      "https://mashable.com/life/mcdonalds-home-alone-meal-how-to-claim",
+      "https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007",
+      "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html",
+      "https://attractionsmagazine.com/mcdonalds-home-alone-collaboration-teaser",
+      "https://www.youtube.com/watch?v=A4c6TvOxSko",
+      "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html",
+      "https://corporate.mcdonalds.com/corpmcd/our-company/who-we-are/our-history.html",
+      "https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/Investor%20Overview%20Deck_8.14.26.pdf",
+      "https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007",
+      "https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html",
+      "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html",
+      "https://corporate.mcdonalds.com/corpmcd/our-stories.html",
+      "https://www.providencejournal.com/story/entertainment/dining/restaurants/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93015176007",
+      "https://www.thestreet.com/restaurants/mcdonalds-home-alone-meal-socks-pizza-fries",
+      "https://www.boxofficemojo.com/title/tt0099785",
+      "https://www.boxofficemojo.com/title/tt0099785",
+      "https://www.nrn.com/quick-service/a-look-at-all-the-celebrity-meals-mcdonald-s-has-featured-since-2020",
+      "https://corporate.mcdonalds.com/corpmcd/our-stories.html",
+      "https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html",
+      "https://corporate.mcdonalds.com/content/dam/sites/corp/nfl/pdf/Investor%20Overview%20Deck_8.14.26.pdf",
+      "https://www.forbes.com/sites/robcain/2017/10/16/move-over-kevin-home-alone-has-company-and-the-world-has-a-new-1-comedy"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "McDonald\u2019s launches its limited-time Home Alone Meal on Tuesday, Dec. 1, 2026, at participating U.S. restaurants nationwide, while supplies last.",
+          "figure": "Dec. 1, 2026",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "McDonald\u2019s",
+          "url": "https://corporate.mcdonalds.com/corpmcd/our-stories/article/mcdonalds-home-alone-meal.html",
+          "date": "Nov. 17, 2026",
+          "confidence": "confirmed",
+          "id": "F1"
+        },
+        {
+          "claim": "Macaulay Culkin reprises Kevin McCallister in a holiday ad that puts Kevin alone in a McDonald\u2019s.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "Adweek",
+          "url": "https://www.adweek.com/creativity/macaulay-culkin-is-home-alone-again-this-time-in-mcdonalds",
+          "date": "Nov. 17, 2026",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "Each Home Alone Meal comes with one pair of limited-edition collectible socks in one of four designs.",
+          "figure": "1 pair per meal; 4 designs",
+          "comparison": "One meal comes with one pair, not the full four-design set.",
+          "kind": "number",
+          "source": "The Providence Journal",
+          "url": "https://www.providencejournal.com/story/entertainment/dining/restaurants/2026/11/30/home-alone-mcdonalds-meal-kevin-mccallister-arrives-december-1-with-nod-to-little-neros-pizza-movie/93015176007",
+          "date": "Nov. 30, 2026",
+          "confidence": "reported",
+          "id": "F3"
+        },
+        {
+          "claim": "In the original 1990 Christmas comedy, eight-year-old Kevin is accidentally left home alone and has to defend his house from burglars.",
+          "figure": "1990",
+          "comparison": "",
+          "kind": "context",
+          "source": "Box Office Mojo",
+          "url": "https://www.boxofficemojo.com/title/tt0099785",
+          "date": "Nov. 16, 1990 (original domestic release)",
+          "confidence": "reported",
+          "id": "F4"
+        },
+        {
+          "claim": "Box Office Mojo lists Home Alone\u2019s lifetime worldwide box-office gross at $477,383,642.",
+          "figure": "$477,383,642",
+          "comparison": "That includes $285,761,243 in domestic ticket sales.",
+          "kind": "number",
+          "source": "Box Office Mojo",
+          "url": "https://www.boxofficemojo.com/title/tt0099785",
+          "date": "Undated",
+          "confidence": "reported",
+          "id": "F5"
+        },
+        {
+          "claim": "Adweek reported that the Home Alone Meal campaign is rolling out in 47 markets globally.",
+          "figure": "47 markets",
+          "comparison": "",
+          "kind": "number",
+          "source": "Adweek",
+          "url": "https://www.adweek.com/creativity/macaulay-culkin-is-home-alone-again-this-time-in-mcdonalds",
+          "date": "Nov. 17, 2026",
+          "confidence": "reported",
+          "id": "F6"
+        },
+        {
+          "claim": "McDonald\u2019s said its 2025 Grinch promotion sold about 50 million pairs of socks worldwide in its first few days.",
+          "figure": "About 50 million pairs worldwide",
+          "comparison": "",
+          "kind": "number",
+          "source": "CNBC, citing McDonald\u2019s",
+          "url": "https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html",
+          "date": "Feb. 11, 2026",
+          "confidence": "reported",
+          "id": "F7"
+        },
+        {
+          "claim": "McDonald\u2019s said the Grinch promotion made it the world\u2019s largest sock seller for nearly a week.",
+          "figure": "Nearly a week",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "CNBC, citing McDonald\u2019s",
+          "url": "https://www.cnbc.com/2026/02/11/mcdonalds-mcd-q4-2025-earnings.html",
+          "date": "Feb. 11, 2026",
+          "confidence": "reported",
+          "id": "F8"
+        },
+        {
+          "claim": "McDonald\u2019s pitches the socks as a way to \u201cliterally walk in Kevin\u2019s footsteps.\u201d",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "McDonald\u2019s USA press release, via Indiana Daily Student",
+          "url": "https://www.idsnews.com/article/2026/11/mcdonalds-invites-fans-112026",
+          "date": "November 2026",
+          "confidence": "confirmed",
+          "id": "F9"
+        },
+        {
+          "claim": "Franchisees set the meal price, so it can vary by restaurant.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/food/dining/fast-food/2026/11/17/mcdonalds-home-alone-meal/92814012007",
+          "date": "Nov. 18, 2026",
+          "confidence": "reported",
+          "id": "F10"
+        },
+        {
+          "claim": "McDonald\u2019s did not disclose how many pairs of Home Alone socks it stocked for the U.S. launch.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "TheStreet",
+          "url": "https://www.thestreet.com/restaurants/mcdonalds-home-alone-meal-socks-pizza-fries",
+          "date": "Dec. 1, 2026",
+          "confidence": "reported",
+          "id": "F11"
+        },
+        {
+          "claim": "The original Home Alone is available to stream in the U.S. on Disney+.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Disney+",
+          "url": "https://www.disneyplus.com/browse/entity-45e4a68f-d9df-45f7-8e81-01b4ca5524e9",
+          "date": "Dec. 1, 2026 (availability checked)",
+          "confidence": "confirmed",
+          "id": "F12"
+        },
+        {
+          "claim": "Freeform\u2019s holiday schedule lists a Dec. 1 airing of the original Home Alone.",
+          "figure": "Dec. 1, 2026",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Disney+",
+          "url": "https://www.disneyplus.com/explore/articles/freeform-25-days-of-christmas",
+          "date": "Dec. 1, 2026",
+          "confidence": "confirmed",
+          "id": "F13"
+        },
+        {
+          "claim": "McDonald\u2019s says registered attendees who complete themed challenges at its Los Angeles fan event can receive a free Home Alone Meal.",
+          "figure": "Dec. 4\u20135, 2026; 5\u201310 p.m. PT",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "McDonald\u2019s via PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html",
+          "date": "Nov. 17, 2026",
+          "confidence": "confirmed",
+          "id": "F14"
+        },
+        {
+          "claim": "Culkin said the collaboration let him \u201creexperience these moments with my own kids.\u201d",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "McDonald\u2019s via PR Newswire",
+          "url": "https://www.prnewswire.com/news-releases/mcdonalds-invites-fans-to-leave-adulthood-behind-with-the-home-alone-meal-302941174.html",
+          "date": "Nov. 17, 2026",
+          "confidence": "confirmed",
+          "id": "F15"
+        }
+      ],
+      "answers": [
+        {
+          "id": "what",
+          "answer": "McDonald\u2019s is launching a limited-time Home Alone Meal that comes with one of four pairs of collectible socks.",
+          "fact_ids": [
+            "F1",
+            "F3"
+          ]
+        },
+        {
+          "id": "who",
+          "answer": "Macaulay Culkin plays Kevin McCallister again in McDonald\u2019s holiday ad.",
+          "fact_ids": [
+            "F2"
+          ]
+        },
+        {
+          "id": "why",
+          "answer": "The U.S. meal launches today, Dec. 1, and the holiday ad puts Kevin alone in a McDonald\u2019s.",
+          "fact_ids": [
+            "F1",
+            "F2"
+          ]
+        },
+        {
+          "id": "backstory",
+          "answer": "The ad riffs on the 1990 Christmas comedy in which eight-year-old Kevin is accidentally left home alone and has to fend off burglars.",
+          "fact_ids": [
+            "F2",
+            "F4"
+          ]
+        },
+        {
+          "id": "scale",
+          "answer": "The original film grossed about $477 million worldwide, the new campaign spans a reported 47 markets, and the previous Grinch promotion sold about 50 million pairs of socks worldwide in its first few days, according to McDonald\u2019s.",
+          "fact_ids": [
+            "F5",
+            "F6",
+            "F7"
+          ]
+        },
+        {
+          "id": "you",
+          "answer": "Fans can get a pair with the meal at participating U.S. restaurants starting Dec. 1 while supplies last, and watch the original on Disney+ or catch its Dec. 1 Freeform airing.",
+          "fact_ids": [
+            "F1",
+            "F3",
+            "F12",
+            "F13"
+          ]
+        },
+        {
+          "id": "next",
+          "answer": "On Dec. 4\u20135, registered fans who finish the challenges at McDonald\u2019s Los Angeles event can get a free Home Alone Meal.",
+          "fact_ids": [
+            "F14"
+          ]
+        }
+      ],
+      "connections": [
+        "F4 -> F2: The ad keeps the movie\u2019s premise of Kevin being left alone but moves it from his house to a fast-food restaurant.",
+        "F3 + F12 -> viewer angle: The socks are a souvenir fans could wear for a rewatch; that\u2019s an editorial observation, not McDonald\u2019s stated strategy.",
+        "F7 + F8 -> F3: The Grinch promotion shows McDonald\u2019s has sold holiday socks at scale before; it does not tell us how the Home Alone socks will sell.",
+        "F1 + F10 + F11 -> fan takeaway: A nationwide launch at participating restaurants does not guarantee stock at a particular location or a uniform price."
+      ],
+      "surprise": "McDonald\u2019s said its previous Grinch promotion made it the world\u2019s largest sock seller for nearly a week.",
+      "human_stake": "A fan making a special trip for the socks gets one pair with the meal if the restaurant participates and still has supplies; the price can vary by location.",
+      "viewer_relevance": "The meal launches today, and the original is available for a rewatch. Would you rather take home a movie souvenir you can wear or a toy you can put on a shelf?",
+      "open_questions": [
+        "Can customers choose a design? Mashable reports random assignment, but the official materials reviewed do not specify how pairs are assigned.",
+        "How many pairs were stocked in the U.S., and is there a fixed end date beyond \u2018while supplies last\u2019?",
+        "Why did McDonald\u2019s choose socks over a toy or another keepsake? The company\u2019s campaign pitch does not answer that.",
+        "Is there an official way to confirm a specific restaurant\u2019s participation and remaining sock stock before visiting?",
+        "What is the verified official viewing link for the campaign ad?"
+      ],
+      "visual_world": [
+        "An empty, unbranded fast-food dining room",
+        "A plain paper takeout bag being set on a counter",
+        "A hand turning a calendar page to December 1",
+        "Generic festive socks being unfolded, clearly labeled as illustrative",
+        "Socked feet settling onto a couch under a blanket",
+        "A hand picking up a TV remote without showing any movie footage",
+        "An unbranded toy figurine on a shelf",
+        "Holiday string lights in a living room"
+      ],
+      "follow_up": [
+        {
+          "desk": "ad_link",
+          "task": "Confirm the official campaign-ad URL through McDonald\u2019s press office or a link from its campaign page before publishing a viewing link or using cleared assets."
+        },
+        {
+          "desk": "sock_choice",
+          "task": "Ask McDonald\u2019s USA to confirm whether restaurants assign sock designs randomly or can honor customer requests before giving advice on choosing a pair."
+        },
+        {
+          "desk": "sock_rationale",
+          "task": "Ask McDonald\u2019s USA or its campaign agency whether it can explain why it chose socks rather than toys; keep the rewatch idea editorial unless the company explicitly says otherwise."
+        },
+        {
+          "desk": "local_check",
+          "task": "Ask McDonald\u2019s USA whether its app or ordering site can verify restaurant participation or live sock stock before recommending either as a reliable check."
+        }
+      ]
+    }
+  },
+  "research_rounds": 0,
+  "treatment": {
+    "logline": "Macaulay Culkin is Kevin again in McDonald\u2019s holiday ad, but the collectible socks from the Home Alone Meal launching Dec. 1 might be the part fans bring back for every rewatch.",
+    "central_question": "Kevin\u2019s back for the ad, but do the socks make a better Home Alone souvenir than a toy?",
+    "surprise": "McDonald\u2019s says its previous Grinch promotion made it the world\u2019s largest sock seller for nearly a week.",
+    "viewer_stakes": "If you\u2019re making a trip for the socks, the meal comes with one pair, not all four designs, and only at participating U.S. restaurants while supplies last.",
+    "subscribe_promise": "Signal & Story gives fans the detail the comeback headline misses: the surprising scale of McDonald\u2019s last holiday sock promotion and what you actually get with this one.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "Open on Kevin alone in a McDonald\u2019s, then cut straight to the unexpected take-home collectible: socks.",
+        "fact_ids": [
+          "F2",
+          "F3"
+        ],
+        "answers": [],
+        "seconds": 4.0,
+        "visual": "Empty, unbranded fast-food booths under a \u2018Kevin\u2019s alone again\u2019 text overlay; smash cut to generic socks landing beside a plain paper bag, labeled \u2018Illustration \u2014 not official socks.\u2019"
+      },
+      {
+        "purpose": "setup",
+        "point": "After Nina\u2019s sign-on, establish that the limited-time Home Alone Meal comes with one pair of collectible socks in one of four designs, not a four-pair set.",
+        "fact_ids": [
+          "F1",
+          "F3"
+        ],
+        "answers": [
+          "what"
+        ],
+        "seconds": 8.0,
+        "visual": "Nina on camera for the sign-on; cut to a plain takeout bag with the text \u20181 pair per meal \u2022 4 designs in all,\u2019 without depicting the designs."
+      },
+      {
+        "purpose": "stakes",
+        "point": "Give fans the practical launch terms before they make a trip: Tuesday, Dec. 1, at participating U.S. McDonald\u2019s restaurants while supplies last.",
+        "fact_ids": [
+          "F1"
+        ],
+        "answers": [
+          "why"
+        ],
+        "seconds": 8.0,
+        "visual": "Flip a calendar to Tuesday, Dec. 1; keep \u2018Participating U.S. locations \u2022 While supplies last\u2019 visible beneath it."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Explain the ad\u2019s joke for newcomers: Macaulay Culkin returns as Kevin, but the 1990 comedy\u2019s kid-left-at-home setup moves to an empty McDonald\u2019s.",
+        "fact_ids": [
+          "F2",
+          "F4"
+        ],
+        "answers": [
+          "who",
+          "backstory",
+          "why"
+        ],
+        "seconds": 7.0,
+        "visual": "Match-cut a quiet front hallway to an empty, unbranded booth, with text identifying Culkin and Kevin; no film or ad footage."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Show how far the comeback reaches: the campaign spans a reported 47 markets, and the movie it borrows from grossed nearly $477.4 million worldwide.",
+        "fact_ids": [
+          "F5",
+          "F6"
+        ],
+        "answers": [
+          "scale"
+        ],
+        "seconds": 6.0,
+        "visual": "Hold a two-column stat card: \u2018The movie: $477.4M worldwide, including $285.8M domestic \u2014 Box Office Mojo\u2019 and \u2018The campaign: 47 markets \u2014 Adweek\u2019; let the card carry the box-office figures."
+      },
+      {
+        "purpose": "rehook",
+        "point": "Pivot from movie scale to sock scale: McDonald\u2019s previous Grinch promotion sold about 50 million pairs worldwide in its first few days.",
+        "fact_ids": [
+          "F7"
+        ],
+        "answers": [
+          "scale"
+        ],
+        "seconds": 8.0,
+        "visual": "A counter races to \u2018~50 million pairs\u2019 over a pile of plain socks; label it \u20182025 Grinch promo \u2022 Worldwide \u2022 First few days\u2019 and credit CNBC, citing McDonald\u2019s."
+      },
+      {
+        "purpose": "turn",
+        "point": "Attribute the punch line aloud to McDonald\u2019s: those Grinch socks made it the world\u2019s largest sock seller for nearly a week, a result from the last promotion rather than a forecast for this one.",
+        "fact_ids": [
+          "F7",
+          "F8"
+        ],
+        "answers": [],
+        "seconds": 6.0,
+        "visual": "Pop \u2018World\u2019s largest sock seller\u2019 onto the Grinch stat card, with \u2018For nearly a week, McDonald\u2019s says\u2019 underneath."
+      },
+      {
+        "purpose": "payoff",
+        "point": "Make the editorial case for socks over a toy: these are a movie souvenir you can actually wear when you settle in for the next Home Alone rewatch.",
+        "fact_ids": [
+          "F3",
+          "F12"
+        ],
+        "answers": [],
+        "seconds": 6.0,
+        "visual": "Rack focus from an unbranded toy on a shelf to socked feet under a blanket and a hand grabbing the remote; label the generic socks as illustrative."
+      },
+      {
+        "purpose": "takeaway",
+        "point": "Complete the rewatch plan: pair the Dec. 1 meal launch with the original Home Alone on Disney+ in the U.S. or its Dec. 1 airing on Freeform.",
+        "fact_ids": [
+          "F1",
+          "F3",
+          "F12",
+          "F13"
+        ],
+        "answers": [
+          "you"
+        ],
+        "seconds": 6.0,
+        "visual": "A remote lands on the arm of the couch beside a text card: \u2018Disney+ in the U.S. \u2022 Freeform on Dec. 1\u2019; keep the TV out of frame."
+      },
+      {
+        "purpose": "takeaway",
+        "point": "Flag what\u2019s next for L.A. fans: registered attendees who complete the themed challenges at McDonald\u2019s Dec. 4\u20135 event can get a free Home Alone Meal.",
+        "fact_ids": [
+          "F14"
+        ],
+        "answers": [
+          "next"
+        ],
+        "seconds": 8.0,
+        "visual": "Calendar squares for Dec. 4\u20135 get circled beside an \u2018L.A. fan event \u2022 5\u201310 p.m. PT\u2019 card with \u2018Registration + completed challenges required.\u2019"
+      },
+      {
+        "purpose": "question",
+        "point": "Ask viewers which movie collectible they\u2019d rather take home: socks for the rewatch or a toy for the shelf.",
+        "fact_ids": [
+          "F3"
+        ],
+        "answers": [],
+        "seconds": 4.0,
+        "visual": "Split screen: illustrative socks on the couch versus an unbranded toy on the shelf, labeled \u2018Wear it\u2019 and \u2018Display it.\u2019"
+      }
+    ],
+    "runtime_reason": "At 71 seconds, there\u2019s room for Kevin\u2019s comeback, the Grinch sock-sales reveal, and the practical launch and rewatch details before the socks-versus-toy vote.",
+    "runtime_s": 71,
+    "notes": []
+  },
+  "target_duration_s": 71,
+  "script": {
+    "title": "Kevin\u2019s Back, but the Socks Might Steal the Show",
+    "description": "Kevin\u2019s back in a McDonald\u2019s holiday ad, and the Home Alone Meal comes with a collectible you can wear. Sources: McDonald\u2019s, Adweek, The Providence Journal, Box Office Mojo, CNBC, USA Today and Disney+. #HomeAlone #McDonalds #MovieFans #HolidayMovies",
+    "narration": "Kevin\u2019s alone in a McDonald\u2019s, and the souvenir you can take home is a pair of socks. I'm Nina Reyes, for Signal and Story. The Home Alone Meal launches today, December first, at participating U.S. restaurants while supplies last. You get one pair of socks with each meal, not all four designs. Prices vary by location, and stock isn't guaranteed. In Los Angeles, registered fans who finish the challenges at McDonald\u2019s event on December fourth and fifth can get a free meal. In the new ad, Macaulay Culkin plays Kevin again, the kid left home alone to fend off burglars in the original movie. Kevin\u2019s the star of the ad. But McDonald\u2019s has seen holiday socks steal the show before. Its Grinch promotion sold about fifty million pairs worldwide in the first few days. McDonald\u2019s says the Grinch promo made it the world\u2019s largest sock seller for nearly a week. So the socks aren't just a throwaway extra. A toy goes on the shelf; these can come out for every Home Alone rewatch. The original is on Disney Plus in the U.S., or you can catch it on Freeform today. I'm voting for the wearable souvenir. Would you rather have socks for the rewatch or a toy for the shelf?",
+    "beats": [
+      {
+        "kind": "hook",
+        "section": "hook",
+        "vo": "Kevin\u2019s alone in a McDonald\u2019s, and the souvenir you can take home is a pair of socks.",
+        "text": "Kevin\u2019s back. The collectible? Socks.",
+        "kicker": "Holiday comeback",
+        "value": "",
+        "value_cue": "",
+        "label": "Illustration \u2014 not official socks",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "empty fast food restaurant interior",
+          "festive socks paper bag"
+        ],
+        "emphasis": [
+          "a pair of socks"
+        ],
+        "fact_ids": [
+          "F2",
+          "F3"
+        ]
+      },
+      {
+        "kind": "title",
+        "section": "context",
+        "vo": "I'm Nina Reyes, for Signal and Story.",
+        "text": "Nina Reyes",
+        "kicker": "Signal & Story",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "holiday lights living room",
+          "fast food paper bag counter"
+        ],
+        "emphasis": [],
+        "fact_ids": []
+      },
+      {
+        "kind": "text",
+        "section": "context",
+        "vo": "The Home Alone Meal launches today, December first, at participating U.S. restaurants while supplies last.",
+        "text": "Dec. 1 \u2022 Participating U.S. locations",
+        "kicker": "While supplies last",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "McDonald\u2019s",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "calendar december first",
+          "fast food restaurant exterior"
+        ],
+        "emphasis": [
+          "while supplies last"
+        ],
+        "fact_ids": [
+          "F1"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "context",
+        "vo": "You get one pair of socks with each meal, not all four designs.",
+        "text": "",
+        "kicker": "Know before you go",
+        "value": "1 pair",
+        "value_cue": "one pair of socks",
+        "label": "Per meal \u2022 Four designs in all \u2022 Socks shown are illustrative",
+        "source": "The Providence Journal",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "folded festive socks table",
+          "paper takeout bag counter"
+        ],
+        "emphasis": [
+          "not all four designs"
+        ],
+        "fact_ids": [
+          "F3"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "context",
+        "vo": "Prices vary by location, and stock isn't guaranteed.",
+        "text": "Price and availability vary",
+        "kicker": "Before you go",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "USA Today; McDonald\u2019s",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "fast food restaurant exterior",
+          "paper takeout bag counter"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F1",
+          "F10"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "context",
+        "vo": "In Los Angeles, registered fans who finish the challenges at McDonald\u2019s event on December fourth and fifth can get a free meal.",
+        "text": "L.A. event \u2022 Dec. 4\u20135",
+        "kicker": "Registration and challenges required",
+        "value": "",
+        "value_cue": "",
+        "label": "5\u201310 p.m. PT",
+        "source": "McDonald\u2019s via PR Newswire",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "calendar december dates",
+          "holiday event entrance"
+        ],
+        "emphasis": [
+          "a free meal"
+        ],
+        "fact_ids": [
+          "F14"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "evidence",
+        "vo": "In the new ad, Macaulay Culkin plays Kevin again, the kid left home alone to fend off burglars in the original movie.",
+        "text": "Kevin\u2019s alone again",
+        "kicker": "The comeback",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Adweek; Box Office Mojo",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "empty house hallway",
+          "empty fast food restaurant booths"
+        ],
+        "emphasis": [
+          "Kevin again"
+        ],
+        "fact_ids": [
+          "F2",
+          "F4"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "rehook",
+        "vo": "Kevin\u2019s the star of the ad. But McDonald\u2019s has seen holiday socks steal the show before.",
+        "text": "A movie and campaign go global",
+        "kicker": "The bigger picture",
+        "value": "",
+        "value_cue": "",
+        "label": "Movie: $477.4M worldwide, including $285.8M domestic \u2022 Campaign: 47 markets",
+        "source": "Box Office Mojo; Adweek",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "movie theater audience",
+          "world map animation",
+          "pile of festive socks"
+        ],
+        "emphasis": [
+          "holiday socks"
+        ],
+        "fact_ids": [
+          "F2",
+          "F5",
+          "F6",
+          "F7"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "evidence",
+        "vo": "Its Grinch promotion sold about fifty million pairs worldwide in the first few days.",
+        "text": "",
+        "kicker": "2025 Grinch promo",
+        "value": "~50 million pairs",
+        "value_cue": "about fifty million pairs",
+        "label": "Worldwide \u2022 First few days \u2022 McDonald\u2019s figure",
+        "source": "CNBC, citing McDonald\u2019s",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "pile of colorful socks",
+          "folding socks close up"
+        ],
+        "emphasis": [
+          "fifty million pairs"
+        ],
+        "fact_ids": [
+          "F7"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "turn",
+        "vo": "McDonald\u2019s says the Grinch promo made it the world\u2019s largest sock seller for nearly a week.",
+        "text": "World\u2019s largest sock seller",
+        "kicker": "McDonald\u2019s says",
+        "value": "",
+        "value_cue": "",
+        "label": "Grinch promotion \u2022 Nearly a week",
+        "source": "CNBC, citing McDonald\u2019s",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "colorful socks stack",
+          "holiday socks close up"
+        ],
+        "emphasis": [
+          "world\u2019s largest sock seller"
+        ],
+        "fact_ids": [
+          "F8"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "payoff",
+        "vo": "So the socks aren't just a throwaway extra. A toy goes on the shelf; these can come out for every Home Alone rewatch.",
+        "text": "A souvenir you can wear",
+        "kicker": "The rewatch plan",
+        "value": "",
+        "value_cue": "",
+        "label": "Socks shown are illustrative",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "socked feet blanket couch",
+          "toy figurine shelf"
+        ],
+        "emphasis": [
+          "every Home Alone rewatch"
+        ],
+        "fact_ids": [
+          "F3"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "payoff",
+        "vo": "The original is on Disney Plus in the U.S., or you can catch it on Freeform today.",
+        "text": "Disney+ in the U.S. \u2022 Freeform Dec. 1",
+        "kicker": "Where to watch",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "Disney+",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "hand holding television remote",
+          "cozy couch holiday lights"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F12",
+          "F13"
+        ]
+      },
+      {
+        "kind": "end",
+        "section": "ending",
+        "vo": "I'm voting for the wearable souvenir. Would you rather have socks for the rewatch or a toy for the shelf?",
+        "text": "Socks or toy?",
+        "kicker": "Your turn",
+        "value": "",
+        "value_cue": "",
+        "label": "Socks shown are illustrative",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "Socks for the rewatch or a toy for the shelf?",
+        "cta_cue": "Would you rather have socks for the rewatch or a toy for the shelf?",
+        "turn": false,
+        "queries": [
+          "festive socks on couch",
+          "toy figurine on shelf"
+        ],
+        "emphasis": [
+          "wearable souvenir"
+        ],
+        "fact_ids": [
+          "F3"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 7,
+      "clarity": 5,
+      "emotional_arc": 7,
+      "value": 8,
+      "novelty": 8,
+      "factuality": 9,
+      "pacing": 6,
+      "cta": 9
+    },
+    "issues": [
+      {
+        "id": "n1",
+        "beat": 8,
+        "criterion": "clarity",
+        "severity": "major",
+        "problem": "Combining the scale beats got the Grinch reveal moving, but now two parts of the required scale answer live only on a card. The viewer is reading box-office and rollout figures while hearing a pivot to socks.",
+        "fix": "Say: \u201cThe original made about $477 million worldwide, and the new campaign spans 47 markets. But the wildest number is about socks.\u201d Keep the precise worldwide and domestic grosses on the sourced card, then go straight to the Grinch figure."
+      },
+      {
+        "id": "n6",
+        "beat": 5,
+        "criterion": "pacing",
+        "severity": "major",
+        "problem": "Moving the L.A. event protects the ending, but the standalone price-and-stock beat repeats the supply warning and makes viewers wait through four logistics beats before they hear how the ad brings Kevin back.",
+        "fix": "Fold price into the launch card: \u201cParticipating U.S. locations \u2022 While supplies last \u2022 Prices vary by location.\u201d Drop beat 5\u2019s voiceover, move the Culkin beat immediately after the hook and sign-on, then run the launch, one-pair detail, and L.A. aside together."
+      },
+      {
+        "id": "n7",
+        "beat": 7,
+        "criterion": "clarity",
+        "severity": "minor",
+        "problem": "The revised backstory identifies Culkin and the burglars, but it leaves the listener to connect the movie\u2019s setup to the ad\u2019s joke.",
+        "fix": "Say: \u201cIn the 1990 movie, Kevin gets left alone at home. Now Macaulay Culkin plays him again, only this time he has a whole McDonald\u2019s to himself.\u201d"
+      }
+    ],
+    "rulings": [],
+    "unsupported_claims": [],
+    "strongest_moment": "\u201cWorld\u2019s largest sock seller for nearly a week\u201d is the best laugh: it\u2019s specific, attributed, and makes the socks feel like more than a novelty before the script lands on the rewatch.",
+    "ship_condition": "Rebuild the middle as one spoken sequence: Culkin\u2019s comeback, a compact launch setup, then film and campaign scale leading straight into the Grinch sock reveal.",
+    "summary": "The revision fixes the misleading hook text and rounding, and moving L.A. out of the ending lets the rewatch and vote land together. The remaining problem is the middle: it front-loads shopping logistics, then asks the stat card to carry two pieces of scale the listener never hears.",
+    "weighted": 7.26,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 6.85,
+      "lint": 0,
+      "unsupported": 1,
+      "scores": {
+        "hook": 7,
+        "clarity": 5,
+        "emotional_arc": 6,
+        "value": 8,
+        "novelty": 8,
+        "factuality": 8,
+        "pacing": 5,
+        "cta": 9
+      },
+      "notes": 5
+    },
+    {
+      "attempt": 2,
+      "weighted": 7.26,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 7,
+        "clarity": 5,
+        "emotional_arc": 7,
+        "value": 8,
+        "novelty": 8,
+        "factuality": 9,
+        "pacing": 6,
+        "cta": 9
+      },
+      "notes": 3
+    }
+  ],
+  "negotiation": {
+    "result": "consensus",
+    "revisions": 1,
+    "arbitration": null,
+    "transcript": [
+      {
+        "round": 1,
+        "angle": "Kevin's back in the ad, but McDonald's last holiday socks were a huge hit\u2014and this pair might be the better movie souvenir for a rewatch.",
+        "gain": 0.41,
+        "fixed_hard_failures": true,
+        "responses": [
+          {
+            "id": "fact1",
+            "decision": "accept",
+            "reason": "Replaced the hook text with a supported description of the collectible."
+          },
+          {
+            "id": "n1",
+            "decision": "accept",
+            "reason": "Combined the film and campaign figures on one sourced card and moved straight to the Grinch sales figure."
+          },
+          {
+            "id": "n2",
+            "decision": "accept",
+            "reason": "Connected the sock-sales punch line to the wearable-souvenir argument."
+          },
+          {
+            "id": "n3",
+            "decision": "accept",
+            "reason": "Moved the Los Angeles event into the launch setup, leaving the rewatch and vote together at the end."
+          },
+          {
+            "id": "n4",
+            "decision": "accept",
+            "reason": "Changed the hook text and labeled the first generic sock shot as an illustration."
+          },
+          {
+            "id": "n5",
+            "decision": "accept",
+            "reason": "Kept the correct $477.4 million figure on the sourced card and removed the misleading spoken rounding."
+          }
+        ],
+        "rulings": []
+      }
+    ]
+  },
+  "cold_viewer": {
+    "understood": true,
+    "retell": "McDonald\u2019s launched a U.S. Home Alone Meal with one of four possible sock designs, tapping into the success of its earlier Grinch sock promotion.",
+    "opening_promise": "The opening introduces Kevin alone in a McDonald\u2019s and hints that the take-home souvenir is socks; the next line identifies the Home Alone Meal.",
+    "ending_payoff": "The ending returns to the socks-versus-toy idea and asks which souvenir viewers would prefer, though it doesn\u2019t give a broader takeaway beyond that choice.",
+    "confusion": "",
+    "learned": "McDonald\u2019s says its Grinch promotion made it the world\u2019s largest sock seller for nearly a week.",
+    "number": "About 50 million pairs \u2014 the number of socks the Grinch promotion sold worldwide in its first few days.",
+    "answers": [
+      {
+        "id": "what",
+        "heard": "McDonald\u2019s launched the Home Alone Meal, which includes one pair of socks in one of four designs."
+      },
+      {
+        "id": "who",
+        "heard": "McDonald\u2019s and Macaulay Culkin, who plays Kevin again in the new ad."
+      },
+      {
+        "id": "why",
+        "heard": "The meal launches today, and the script connects its socks to the success of McDonald\u2019s earlier Grinch promotion."
+      },
+      {
+        "id": "backstory",
+        "heard": "In the original Home Alone, Kevin is left home alone to fend off burglars. McDonald\u2019s previously sold about 50 million pairs of Grinch socks in the first few days."
+      },
+      {
+        "id": "scale",
+        "heard": "About 50 million pairs of Grinch-promotion socks sold worldwide in the first few days."
+      },
+      {
+        "id": "you",
+        "heard": "The meal is available today at participating U.S. restaurants while supplies last; each meal includes one pair, and prices and stock vary. In Los Angeles, registered fans who finish event challenges on December 4 and 5 can get a free meal. The original film is on Disney Plus in the U.S. or on Freeform today."
+      },
+      {
+        "id": "next",
+        "heard": "The meal is available while supplies last; the script gives no further next step."
+      }
+    ],
+    "presenter": "Nina Reyes, for Signal and Story.",
+    "worth_following": true,
+    "why": "The script gives a concrete worldwide sales figure and ties it to the new promotion, though its ending is mainly a viewer-preference question.",
+    "readings": "1/1 clear",
+    "unanswered": [],
+    "unspoken_figures": {}
+  },
+  "sound_plan": {
+    "voice_persona": "playful",
+    "direction": {
+      "character": "Nina is a witty culture correspondent sharing a delightful discovery with one viewer.",
+      "affect": "Warm, amused and genuinely curious, never cartoonish.",
+      "tone": "Conversational holiday fun with clear, grounded delivery for the practical details.",
+      "pacing": "About 165 words per minute overall; move briskly through the setup, ease back for conditions and numbers, then loosen up for the final debate.",
+      "emotional_arc": "Start with amused surprise, shift into useful clarity, build curiosity around the sock phenomenon, then finish with a personal, inviting question.",
+      "emphasis": "Use selective, conversational stress rather than punching every fact. Let the contrast between socks and toys do the work.",
+      "breath_and_pauses": "Take a quick breath after the hook and before the event details. Leave a small beat before the sock-seller reveal and let the final question land."
+    },
+    "delivery": {
+      "0": {
+        "emotion": "delighted disbelief",
+        "pace": "conversational",
+        "stress": [
+          "alone",
+          "socks"
+        ],
+        "note": "Share the socks detail like a punchline with a smile."
+      },
+      "1": {
+        "emotion": "friendly confidence",
+        "pace": "brisk",
+        "stress": [
+          "Nina Reyes"
+        ],
+        "note": "Make the introduction personal, not formal."
+      },
+      "2": {
+        "emotion": "helpful clarity",
+        "pace": "measured",
+        "stress": [
+          "today",
+          "participating"
+        ],
+        "note": "Keep the availability condition clear and easy."
+      },
+      "3": {
+        "emotion": "practical reassurance",
+        "pace": "conversational",
+        "stress": [
+          "one",
+          "not"
+        ],
+        "note": "Gently underline the distinction."
+      },
+      "4": {
+        "emotion": "matter-of-fact caution",
+        "pace": "measured",
+        "stress": [
+          "vary",
+          "guaranteed"
+        ],
+        "note": "Drop the playful lift for this quick caveat."
+      },
+      "5": {
+        "emotion": "helpful interest",
+        "pace": "measured",
+        "stress": [
+          "registered",
+          "challenges"
+        ],
+        "note": "Give the eligibility and dates room to register."
+      },
+      "6": {
+        "emotion": "warm recognition",
+        "pace": "conversational",
+        "stress": [
+          "Culkin",
+          "again"
+        ],
+        "note": "Let the nostalgia come through without doing an impression."
+      },
+      "7": {
+        "emotion": "mischievous curiosity",
+        "pace": "conversational",
+        "stress": [
+          "Kevin\u2019s",
+          "socks"
+        ],
+        "note": "Lean into the pivot with a knowing smile."
+      },
+      "8": {
+        "emotion": "impressed surprise",
+        "pace": "measured",
+        "stress": [
+          "fifty million",
+          "worldwide"
+        ],
+        "note": "Give the number a little space."
+      },
+      "9": {
+        "emotion": "quiet astonishment",
+        "pace": "measured",
+        "stress": [
+          "largest",
+          "week"
+        ],
+        "note": "Let the claim land plainly over the music cut."
+      },
+      "10": {
+        "emotion": "playful conviction",
+        "pace": "conversational",
+        "stress": [
+          "shelf",
+          "rewatch"
+        ],
+        "note": "Paint the contrast like a friendly opinion."
+      },
+      "11": {
+        "emotion": "useful warmth",
+        "pace": "brisk",
+        "stress": [
+          "Disney Plus",
+          "Freeform"
+        ],
+        "note": "Offer the viewing options lightly."
+      },
+      "12": {
+        "emotion": "inviting delight",
+        "pace": "conversational",
+        "stress": [
+          "wearable",
+          "you"
+        ],
+        "note": "Own your vote, then genuinely invite theirs."
+      }
+    },
+    "music_query": "playful holiday pop",
+    "music_gain_db": -19.0,
+    "drop_at_turn": true,
+    "max_pause": 0.5,
+    "sfx": {
+      "whoosh": "soft swoosh",
+      "hit": "light pop",
+      "riser": "playful swell",
+      "drop": "soft bass"
+    },
+    "by_kind": {},
+    "voice_id": "coral",
+    "voice_instructions": "Character: Nina is a witty culture correspondent sharing a delightful discovery with one viewer.\nAffect: Warm, amused and genuinely curious, never cartoonish.\nTone: Conversational holiday fun with clear, grounded delivery for the practical details.\nPacing: About 165 words per minute overall; move briskly through the setup, ease back for conditions and numbers, then loosen up for the final debate.\nEmotional arc: Start with amused surprise, shift into useful clarity, build curiosity around the sock phenomenon, then finish with a personal, inviting question.\nEmphasis: Use selective, conversational stress rather than punching every fact. Let the contrast between socks and toys do the work.\nBreath and pauses: Take a quick breath after the hook and before the event details. Leave a small beat before the sock-seller reveal and let the final question land.",
+    "host": {
+      "name": "Nina Reyes",
+      "role": "Culture & entertainment",
+      "voice_persona": "playful",
+      "character": "a witty culture correspondent with sharp taste and genuine warmth",
+      "voice_id": "coral",
+      "channel": "Signal & Story",
+      "sign_on": {
+        "placement": "after_hook",
+        "line": "I'm Nina Reyes, for Signal and Story."
+      }
+    }
+  },
+  "voice_track": {
+    "seconds": 75.412,
+    "beat_seconds": [
+      6.9,
+      2.83,
+      6.66,
+      4.7,
+      4.07,
+      7.62,
+      7.37,
+      5.63,
+      5.55,
+      5.16,
+      7.64,
+      5.54,
+      5.75
+    ]
+  },
+  "graphic_requests": [],
+  "template_builds": [],
+  "edit_plan": {
+    "beats": [
+      {
+        "index": 0,
+        "kind": "hook",
+        "shots": [
+          {
+            "query": "empty restaurant booths",
+            "at": ""
+          },
+          {
+            "query": "fast food counter",
+            "at": "McDonald\u2019s,"
+          },
+          {
+            "query": "paper takeout bag",
+            "at": "souvenir"
+          },
+          {
+            "query": "festive socks table",
+            "at": "a pair of socks."
+          }
+        ],
+        "montage": true,
+        "captions": false,
+        "emphasis": [
+          "a pair of socks"
+        ],
+        "pause_before": 0,
+        "ambience": "quiet restaurant ambience",
+        "graphic": {
+          "template": "none",
+          "title": "Kevin\u2019s back. The collectible? Socks.",
+          "note": "Illustration \u2014 not official socks.",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 1,
+        "kind": "title",
+        "shots": [
+          {
+            "query": "holiday lights living room",
+            "at": ""
+          },
+          {
+            "query": "paper takeout bag",
+            "at": "Signal"
+          }
+        ],
+        "montage": true,
+        "captions": false,
+        "emphasis": [],
+        "pause_before": 0,
+        "ambience": "",
+        "graphic": {
+          "template": "none",
+          "title": "Nina Reyes \u2022 Signal & Story",
+          "note": "",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 2,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "fast food meal",
+            "at": ""
+          },
+          {
+            "query": "december calendar",
+            "at": "December first,"
+          },
+          {
+            "query": "fast food restaurant exterior",
+            "at": "participating"
+          },
+          {
+            "query": "paper takeout bag",
+            "at": "while supplies last."
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "while supplies last"
+        ],
+        "pause_before": 0,
+        "ambience": "restaurant ambience",
+        "graphic": {
+          "template": "none",
+          "title": "Dec. 1 \u2022 Participating U.S. locations",
+          "note": "While supplies last \u2022 Source: McDonald\u2019s",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 3,
+        "kind": "stat",
+        "shots": [
+          {
+            "query": "folded festive socks",
+            "at": ""
+          },
+          {
+            "query": "paper takeout bag",
+            "at": "each meal,"
+          },
+          {
+            "query": "colorful socks stack",
+            "at": "not all four designs."
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "one pair of socks",
+          "not all four designs"
+        ],
+        "pause_before": 0,
+        "ambience": "",
+        "graphic": {
+          "template": "none",
+          "title": "1 pair per meal \u2022 4 designs in all",
+          "note": "Socks shown are illustrative \u2022 Source: The Providence Journal",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 4,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "restaurant menu board",
+            "at": ""
+          },
+          {
+            "query": "fast food restaurant exterior",
+            "at": "location,"
+          },
+          {
+            "query": "paper takeout bag",
+            "at": "stock"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "stock isn't guaranteed"
+        ],
+        "pause_before": 0,
+        "ambience": "restaurant ambience",
+        "graphic": {
+          "template": "none",
+          "title": "Price and availability vary",
+          "note": "Sources: USA Today; McDonald\u2019s",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 5,
+        "kind": "graphic",
+        "shots": [
+          {
+            "query": "los angeles skyline",
+            "at": ""
+          },
+          {
+            "query": "event registration desk",
+            "at": "registered"
+          },
+          {
+            "query": "event participants",
+            "at": "challenges"
+          },
+          {
+            "query": "december calendar",
+            "at": "December fourth"
+          },
+          {
+            "query": "fast food meal",
+            "at": "a free meal."
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "a free meal"
+        ],
+        "pause_before": 0,
+        "ambience": "event crowd ambience",
+        "graphic": {
+          "template": "steps",
+          "title": "Los Angeles fan event \u2022 Dec. 4\u20135",
+          "note": "5\u201310 p.m. PT \u2022 Source: McDonald\u2019s via PR Newswire",
+          "highlight": 0,
+          "route": "none",
+          "items": [
+            {
+              "label": "Register",
+              "value": 0,
+              "display": "",
+              "when": "",
+              "place": "",
+              "cue": "registered fans"
+            },
+            {
+              "label": "Finish the challenges",
+              "value": 0,
+              "display": "",
+              "when": "",
+              "place": "",
+              "cue": "finish the challenges"
+            },
+            {
+              "label": "Get a free meal",
+              "value": 0,
+              "display": "",
+              "when": "",
+              "place": "",
+              "cue": "a free meal"
+            }
+          ]
+        }
+      },
+      {
+        "index": 6,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "empty restaurant booths",
+            "at": ""
+          },
+          {
+            "query": "empty restaurant table",
+            "at": "Macaulay Culkin"
+          },
+          {
+            "query": "empty house hallway",
+            "at": "left home alone"
+          },
+          {
+            "query": "house front door",
+            "at": "burglars"
+          },
+          {
+            "query": "television remote couch",
+            "at": "original movie."
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "Kevin again"
+        ],
+        "pause_before": 0,
+        "ambience": "quiet house ambience",
+        "graphic": {
+          "template": "none",
+          "title": "Macaulay Culkin returns as Kevin",
+          "note": "Sources: Adweek; Box Office Mojo",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 7,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "empty restaurant booths",
+            "at": ""
+          },
+          {
+            "query": "fast food counter",
+            "at": "But"
+          },
+          {
+            "query": "festive socks pile",
+            "at": "holiday socks"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "holiday socks"
+        ],
+        "pause_before": 0,
+        "ambience": "",
+        "graphic": {
+          "template": "none",
+          "title": "Holiday socks have starred before",
+          "note": "Illustrative socks",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 8,
+        "kind": "graphic",
+        "shots": [
+          {
+            "query": "colorful socks pile",
+            "at": ""
+          },
+          {
+            "query": "festive socks stack",
+            "at": "about fifty million pairs"
+          },
+          {
+            "query": "folded socks table",
+            "at": "worldwide"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "fifty million pairs"
+        ],
+        "pause_before": 0,
+        "ambience": "",
+        "graphic": {
+          "template": "counter",
+          "title": "2025 Grinch promotion",
+          "note": "Worldwide \u2022 First few days \u2022 CNBC, citing McDonald\u2019s \u2022 Socks illustrative",
+          "highlight": 0,
+          "route": "none",
+          "items": [
+            {
+              "label": "pairs of socks sold worldwide in the first few days",
+              "value": 50000000,
+              "display": "about 50 million pairs",
+              "when": "",
+              "place": "",
+              "cue": "about fifty million pairs"
+            }
+          ]
+        }
+      },
+      {
+        "index": 9,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "colorful socks stack",
+            "at": ""
+          },
+          {
+            "query": "festive socks pile",
+            "at": "world\u2019s largest sock seller"
+          },
+          {
+            "query": "folded socks table",
+            "at": "nearly a week."
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "world\u2019s largest sock seller"
+        ],
+        "pause_before": 0.6,
+        "ambience": "",
+        "graphic": {
+          "template": "none",
+          "title": "World\u2019s largest sock seller",
+          "note": "For nearly a week, McDonald\u2019s says \u2022 CNBC \u2022 Socks illustrative",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 10,
+        "kind": "text",
+        "shots": [
+          {
+            "query": "festive socks couch",
+            "at": ""
+          },
+          {
+            "query": "toy figurine shelf",
+            "at": "A toy"
+          },
+          {
+            "query": "socked feet couch",
+            "at": "these"
+          },
+          {
+            "query": "television remote couch",
+            "at": "Home Alone rewatch."
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [
+          "every Home Alone rewatch"
+        ],
+        "pause_before": 0,
+        "ambience": "living room ambience",
+        "graphic": {
+          "template": "none",
+          "title": "A souvenir you can wear",
+          "note": "Socks shown are illustrative",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      },
+      {
+        "index": 11,
+        "kind": "graphic",
+        "shots": [
+          {
+            "query": "television remote couch",
+            "at": ""
+          },
+          {
+            "query": "hand holding remote",
+            "at": "Disney Plus"
+          },
+          {
+            "query": "television remote table",
+            "at": "Freeform"
+          }
+        ],
+        "montage": false,
+        "captions": true,
+        "emphasis": [],
+        "pause_before": 0,
+        "ambience": "living room ambience",
+        "graphic": {
+          "template": "two_paths",
+          "title": "Where to watch the original",
+          "note": "Source: Disney+",
+          "highlight": 0,
+          "route": "none",
+          "items": [
+            {
+              "label": "Disney+",
+              "value": 0,
+              "display": "Streaming in the U.S.",
+              "when": "",
+              "place": "",
+              "cue": "Disney Plus"
+            },
+            {
+              "label": "Freeform",
+              "value": 0,
+              "display": "Dec. 1 airing",
+              "when": "",
+              "place": "",
+              "cue": "Freeform"
+            }
+          ]
+        }
+      },
+      {
+        "index": 12,
+        "kind": "end",
+        "shots": [
+          {
+            "query": "festive socks couch",
+            "at": ""
+          },
+          {
+            "query": "socked feet couch",
+            "at": "socks"
+          },
+          {
+            "query": "toy figurine shelf",
+            "at": "or a toy"
+          }
+        ],
+        "montage": false,
+        "captions": false,
+        "emphasis": [
+          "wearable souvenir"
+        ],
+        "pause_before": 0.8,
+        "ambience": "living room ambience",
+        "graphic": {
+          "template": "none",
+          "title": "Socks for the rewatch or a toy for the shelf?",
+          "note": "Socks shown are illustrative",
+          "highlight": 0,
+          "route": "none",
+          "items": []
+        }
+      }
+    ],
+    "graphic_requests": [],
+    "thumbnail_prompt": "Vertical 9:16 image of a bright, empty fast-food booth with a plain paper takeout bag and a vivid pair of festive socks on the table, bold red and green holiday accents, high contrast, no people, no text, no logos.",
+    "style_note": "Punchy cuts and bold word-by-word captions with emphasis punch-ins. Clearly label generic socks as illustrative throughout; do not imply stock footage shows the official ad or merchandise. Keep the closing question on screen."
+  },
+  "graphics": [
+    "steps",
+    "counter",
+    "two_paths"
+  ],
+  "story_path": "/home/runner/work/video-studio/video-studio/state/runs/20261201-125941-9423/story.json",
+  "name": "kevin_s_back_but_the_socks_might",
+  "video": "/home/runner/work/video-studio/video-studio/state/runs/20261201-125941-9423/video.mp4",
+  "build_dir": "/home/runner/work/video-studio/video-studio/state/runs/20261201-125941-9423/build",
+  "render_log_tail": ": 20 candidates -> elegant-chairs-and-tables-in-restaurant-12188718 (fit 1)\n    'empty restaurant table': 22 candidates -> a-restaurant-or-other-place-to-eat-at-the-hotel-20697248 (fit 2)\n    'empty house hallway': 21 candidates -> the-foyer-of-a-home-with-hardwood-floors-and-a-chandelier-19228170 (fit 9)\n    'house front door': 20 candidates -> woman-receiving-her-deliveries-6994794 (fit 7)\n    'television remote couch': 25 candidates -> kids-eating-popcorn-while-watching-tv-6481509 (fit 6)\n    'empty restaurant booths': 20 candidates -> cozy-empty-cafe-at-night-29562989 (fit 8)\n    'fast food counter': 25 candidates -> vibrant-indoor-food-kiosk-serving-customers-41088110 (fit 6)\n    'festive socks pile': 21 candidates -> a-person-wearing-red-socks-wiggling-his-feet-near-christmas-presents-6139449 (fit 9)\n    'colorful socks stack': 28 candidates -> person-playing-with-a-toddler-7953971 (fit 8)\n    'festive socks pile': 21 candidates -> a-person-wearing-red-socks-wiggling-his-feet-near-christmas-presents-6139449 (fit 9)\n    'folded socks table': 23 candidates -> new-socks-on-flat-surface-9594362 (fit 7)\n    'festive socks couch': 23 candidates -> a-person-wearing-red-socks-wiggling-his-feet-near-christmas-presents-6139438 (fit 9)\n    'toy figurine shelf': 17 candidates -> a-display-of-figurines-in-a-glass-case-27674714 (fit 8)\n    'socked feet couch': 18 candidates -> feet-of-children-in-bed-8777920 (fit 8)\n    'television remote couch': 25 candidates -> people-watching-television-together-7927236 (fit 7)\n    'festive socks couch': 23 candidates -> a-person-wearing-red-socks-wiggling-his-feet-near-christmas-presents-6139438 (fit 9)\n    'socked feet couch': 18 candidates -> feet-moving-6381280 (fit 8)\n4/7 Rendering shots\n5/7 Graphics + captions + grain\n      0.0s / 78.0s\n      5.0s / 78.0s\n     10.0s / 78.0s\n     15.0s / 78.0s\n     20.0s / 78.0s\n     25.0s / 78.0s\n     30.0s / 78.0s\n     35.0s / 78.0s\n     40.0s / 78.0s\n     45.0s / 78.0s\n     50.0s / 78.0s\n     55.0s / 78.0s\n     60.0s / 78.0s\n     65.0s / 78.0s\n     70.0s / 78.0s\n     75.0s / 78.0s\n6/7 Sound design + mix\n    freesound 'soft swoosh': 1 sound(s)\n    freesound 'light pop': 1 sound(s)\n    freesound 'playful swell': 1 sound(s)\n    freesound 'soft bass': 1 sound(s)\n    ! sfx 'drop' skipped: Sound is silent or too quiet to normalise safely: /home/runner/work/video-studio/video-studio/media/freesound/soft-bass/137722.mp3\n    freesound 'playful holiday pop': 0 sound(s)\n    freesound 'playful holiday': 1 sound(s)\n    freesound 'quiet restaurant ambience': 1 sound(s)\n    freesound 'restaurant ambience': 1 sound(s)\n    freesound 'event crowd ambience': 1 sound(s)\n    freesound 'quiet house ambience': 1 sound(s)\n    freesound 'living room ambience': 1 sound(s)\n    narration + music + 8 ambience + 7 sfx\n    music bed: -19.0 LU vs processed VO, source 0.00\u201377.97s\n7/7 Contact sheet + credits\n\nDone: /home/runner/work/video-studio/video-studio/state/runs/20261201-125941-9423/video.mp4 (78.00s)\n\n",
+  "footage": {
+    "shots": 38,
+    "judged": 38,
+    "mean_fit": 6.87,
+    "min_fit": 1,
+    "misses": [
+      {
+        "query": "paper takeout bag",
+        "fit": 4,
+        "why": "Man packing a paper takeout bag"
+      },
+      {
+        "query": "fast food paper bag counter",
+        "fit": 1,
+        "why": "Kitchen worker handles fries"
+      },
+      {
+        "query": "empty restaurant booths",
+        "fit": 1,
+        "why": "Empty restaurant dining room"
+      },
+      {
+        "query": "empty restaurant table",
+        "fit": 2,
+        "why": "Outdoor restaurant tables under awning"
+      }
+    ]
+  },
+  "media": {
+    "exists": true,
+    "duration_s": 78.0,
+    "width": 1080,
+    "height": 1920,
+    "has_video": true,
+    "has_audio": true,
+    "audio_mean_db": -17.4,
+    "audio_max_db": -1.5,
+    "silent_ratio": 0.0,
+    "black_ratio": 0.002564102564102564,
+    "size_mb": 68.681198
+  },
+  "thumbnail": "/home/runner/work/video-studio/video-studio/state/runs/20261201-125941-9423/thumbnail.png",
+  "retrospective": {
+    "summary": "The delivered cut passed all gates, and the cold viewer could retell the one-pair offer and recall McDonald\u2019s Grinch sock-selling claim. Clarity and pacing suffered because logistics delayed the ad explanation, the narration left the callback implicit and required scale details to a competing card, and the stock footage missed key visuals.",
+    "blame": [
+      {
+        "agent": "story_editor",
+        "failure": "Delayed the ad explanation behind four logistics beats, including a repeated availability warning.",
+        "severity": "major"
+      },
+      {
+        "agent": "story_editor",
+        "failure": "Left two required scale details on a card that competed with the spoken pivot to socks.",
+        "severity": "major"
+      },
+      {
+        "agent": "writer",
+        "failure": "Supplied movie backstory without explicitly connecting it to the ad\u2019s joke.",
+        "severity": "minor"
+      },
+      {
+        "agent": "director",
+        "failure": "Footage searches did not reliably produce the specific takeout-bag and empty-restaurant visuals called for by the story.",
+        "severity": "minor"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "L-24805e2f82",
+        "agent": "story_editor",
+        "lesson": "Keep the launch date, availability, and core offer together in one short beat, then explain the ad before covering optional event logistics. State the stock caveat only once.",
+        "evidence": "The critic counted four logistics beats before the ad explanation and flagged the standalone price-and-stock line for repeating the supply warning."
+      },
+      {
+        "id": "L-c307cb7667",
+        "agent": "writer",
+        "lesson": "When an ad riffs on a familiar movie, explain the callback in one spoken line that connects the original setup to what the ad changes.",
+        "evidence": "The revised backstory named Culkin and the burglars, but the critic still had to infer how being left alone at home set up the joke about being left alone in a restaurant."
+      },
+      {
+        "id": "L-98e8192eda",
+        "agent": "story_editor",
+        "lesson": "Give every required part of a scale answer time to land: narrate it, or hold its card before the voiceover pivots. Let a card carry figures under a takeaway only when those figures are supplemental.",
+        "evidence": "Two required scale details, box office and rollout, appeared only on a card while the narration moved on to socks."
+      },
+      {
+        "id": "L-1575602307",
+        "agent": "director",
+        "lesson": "Judge stock footage by the object or action the viewer can identify in the shot, not by the search terms. If the key detail is missing, use a verified still or a simple graphic.",
+        "evidence": "The fast-food bag query returned a worker handling fries, while the empty-booth and empty-table searches returned a generic dining room and outdoor tables."
+      }
+    ]
+  },
+  "agent_versions": {
+    "cold_viewer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "cold_viewer@entertainment": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic@entertainment": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "director": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "director@entertainment": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk@entertainment": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher@entertainment": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective@entertainment": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "showrunner": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "sound": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "sound@entertainment": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor@entertainment": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer@entertainment": {
+      "version": 1,
+      "slot": "champion"
+    }
+  },
+  "lessons_shown": {
+    "director": [
+      "L-77a22a9ef9"
+    ],
+    "sound": [
+      "L-de08383e67"
+    ],
+    "story_editor": [
+      "L-05f3dc71da",
+      "L-ae2e67928b"
+    ],
+    "writer": [
+      "L-1d2dc1654c",
+      "L-c235f79f57"
+    ]
+  },
+  "eval_case": "20261201-125941-9423",
+  "finished": "2026-12-01T13:20:27",
+  "cost_usd": 0.976902,
+  "cost_by_stage": {
+    "showrunner": 0.023655,
+    "research": 0.497887,
+    "fact_desk": 0.163634,
+    "treatment": 0.036624,
+    "writing": 0.123934,
+    "script_qa": 0.000353,
+    "sound": 0.007449,
+    "voice_track": 0.033654,
+    "direction": 0.025522,
+    "render": 0.01724,
+    "thumbnail": 0.034535,
+    "overhead": 3e-06,
+    "retrospective": 0.012412
+  },
+  "ai_calls": 131,
+  "model_requests": 174,
+  "rework": {
+    "script_repairs": 0,
+    "voice_takes": 1,
+    "renders": 1,
+    "direction_runs": 1,
+    "follow_up_research": 0,
+    "template_builds": 0,
+    "writer_runs": 2,
+    "critic_runs": 2
+  },
+  "export_errors": [],
+  "errors": []
+}

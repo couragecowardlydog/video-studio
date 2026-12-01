@@ -1,0 +1,1438 @@
+{
+ "audio": "/home/runner/work/video-studio/video-studio/state/runs/20261201-125941-9423/build/vo_edit_a3c9feaf65ae.wav",
+ "onsets": [
+  0.0,
+  6.896,
+  9.724,
+  16.388,
+  21.09,
+  25.155,
+  32.772,
+  40.145,
+  45.78,
+  51.425,
+  56.588,
+  64.225,
+  69.762
+ ],
+ "lines": [
+  [
+   {
+    "text": "Kevin\u2019s",
+    "s": 0.0,
+    "e": 0.68,
+    "timing": "transcribed"
+   },
+   {
+    "text": "alone",
+    "s": 0.68,
+    "e": 1.14,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 1.14,
+    "e": 1.4,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 1.4,
+    "e": 1.5,
+    "timing": "transcribed"
+   },
+   {
+    "text": "McDonald\u2019s,",
+    "s": 1.5,
+    "e": 2.36,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 2.63,
+    "e": 2.76,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 2.76,
+    "e": 2.88,
+    "timing": "transcribed"
+   },
+   {
+    "text": "souvenir",
+    "s": 2.88,
+    "e": 3.44,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 3.44,
+    "e": 3.62,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 3.62,
+    "e": 3.82,
+    "timing": "transcribed"
+   },
+   {
+    "text": "take",
+    "s": 3.82,
+    "e": 4.12,
+    "timing": "transcribed"
+   },
+   {
+    "text": "home",
+    "s": 4.12,
+    "e": 4.52,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 4.958,
+    "e": 5.06,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 5.06,
+    "e": 5.2,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pair",
+    "s": 5.2,
+    "e": 5.5,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 5.5,
+    "e": 5.78,
+    "timing": "transcribed"
+   },
+   {
+    "text": "socks.",
+    "s": 5.78,
+    "e": 6.22,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "I'm",
+    "s": 6.896,
+    "e": 7.171,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Nina",
+    "s": 7.171,
+    "e": 7.311,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Reyes,",
+    "s": 7.311,
+    "e": 7.711,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 8.156,
+    "e": 8.271,
+    "timing": "estimated"
+   },
+   {
+    "text": "Signal",
+    "s": 8.271,
+    "e": 8.591,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 8.591,
+    "e": 8.811,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Story.",
+    "s": 8.811,
+    "e": 9.091,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "The",
+    "s": 9.724,
+    "e": 9.825,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Home",
+    "s": 9.825,
+    "e": 10.045,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Alone",
+    "s": 10.045,
+    "e": 10.265,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Meal",
+    "s": 10.265,
+    "e": 10.585,
+    "timing": "transcribed"
+   },
+   {
+    "text": "launches",
+    "s": 10.585,
+    "e": 10.945,
+    "timing": "transcribed"
+   },
+   {
+    "text": "today,",
+    "s": 10.945,
+    "e": 11.465,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 11.725,
+    "e": 11.905,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first,",
+    "s": 11.905,
+    "e": 12.705,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 12.841,
+    "e": 12.945,
+    "timing": "estimated"
+   },
+   {
+    "text": "participating",
+    "s": 12.945,
+    "e": 13.505,
+    "timing": "transcribed"
+   },
+   {
+    "text": "U.S.",
+    "s": 13.805,
+    "e": 14.025,
+    "timing": "transcribed"
+   },
+   {
+    "text": "restaurants",
+    "s": 14.145,
+    "e": 14.485,
+    "timing": "transcribed"
+   },
+   {
+    "text": "while",
+    "s": 14.485,
+    "e": 14.945,
+    "timing": "transcribed"
+   },
+   {
+    "text": "supplies",
+    "s": 14.945,
+    "e": 15.305,
+    "timing": "transcribed"
+   },
+   {
+    "text": "last.",
+    "s": 15.305,
+    "e": 15.725,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "You",
+    "s": 16.388,
+    "e": 16.512,
+    "timing": "transcribed"
+   },
+   {
+    "text": "get",
+    "s": 16.512,
+    "e": 16.712,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 16.712,
+    "e": 17.012,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pair",
+    "s": 17.012,
+    "e": 17.312,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 17.312,
+    "e": 17.512,
+    "timing": "transcribed"
+   },
+   {
+    "text": "socks",
+    "s": 17.512,
+    "e": 17.752,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 17.752,
+    "e": 17.992,
+    "timing": "transcribed"
+   },
+   {
+    "text": "each",
+    "s": 17.992,
+    "e": 18.272,
+    "timing": "transcribed"
+   },
+   {
+    "text": "meal,",
+    "s": 18.272,
+    "e": 18.692,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 19.12,
+    "e": 19.392,
+    "timing": "estimated"
+   },
+   {
+    "text": "all",
+    "s": 19.392,
+    "e": 19.672,
+    "timing": "transcribed"
+   },
+   {
+    "text": "four",
+    "s": 19.672,
+    "e": 19.912,
+    "timing": "transcribed"
+   },
+   {
+    "text": "designs.",
+    "s": 19.912,
+    "e": 20.372,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Prices",
+    "s": 21.09,
+    "e": 21.361,
+    "timing": "transcribed"
+   },
+   {
+    "text": "vary",
+    "s": 21.361,
+    "e": 21.721,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 21.721,
+    "e": 21.981,
+    "timing": "transcribed"
+   },
+   {
+    "text": "location,",
+    "s": 21.981,
+    "e": 22.481,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 23.008,
+    "e": 23.141,
+    "timing": "estimated"
+   },
+   {
+    "text": "stock",
+    "s": 23.141,
+    "e": 23.561,
+    "timing": "transcribed"
+   },
+   {
+    "text": "isn't",
+    "s": 23.561,
+    "e": 24.061,
+    "timing": "transcribed"
+   },
+   {
+    "text": "guaranteed.",
+    "s": 24.061,
+    "e": 24.541,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "In",
+    "s": 25.155,
+    "e": 25.267,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Los",
+    "s": 25.267,
+    "e": 25.447,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Angeles,",
+    "s": 25.447,
+    "e": 26.007,
+    "timing": "transcribed"
+   },
+   {
+    "text": "registered",
+    "s": 26.409,
+    "e": 26.807,
+    "timing": "estimated"
+   },
+   {
+    "text": "fans",
+    "s": 26.807,
+    "e": 27.187,
+    "timing": "transcribed"
+   },
+   {
+    "text": "who",
+    "s": 27.187,
+    "e": 27.427,
+    "timing": "transcribed"
+   },
+   {
+    "text": "finish",
+    "s": 27.427,
+    "e": 27.687,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 27.687,
+    "e": 27.907,
+    "timing": "transcribed"
+   },
+   {
+    "text": "challenges",
+    "s": 27.907,
+    "e": 28.327,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 28.327,
+    "e": 28.567,
+    "timing": "transcribed"
+   },
+   {
+    "text": "McDonald\u2019s",
+    "s": 28.567,
+    "e": 29.107,
+    "timing": "transcribed"
+   },
+   {
+    "text": "event",
+    "s": 29.107,
+    "e": 29.387,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 29.819,
+    "e": 29.947,
+    "timing": "estimated"
+   },
+   {
+    "text": "December",
+    "s": 29.947,
+    "e": 30.167,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fourth",
+    "s": 30.167,
+    "e": 30.647,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 30.647,
+    "e": 30.727,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifth",
+    "s": 30.727,
+    "e": 31.447,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 31.477,
+    "e": 31.587,
+    "timing": "estimated"
+   },
+   {
+    "text": "get",
+    "s": 31.587,
+    "e": 31.747,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 31.747,
+    "e": 31.847,
+    "timing": "transcribed"
+   },
+   {
+    "text": "free",
+    "s": 31.847,
+    "e": 31.987,
+    "timing": "transcribed"
+   },
+   {
+    "text": "meal.",
+    "s": 31.987,
+    "e": 32.267,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "In",
+    "s": 32.772,
+    "e": 32.884,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 32.884,
+    "e": 33.024,
+    "timing": "transcribed"
+   },
+   {
+    "text": "new",
+    "s": 33.024,
+    "e": 33.224,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ad,",
+    "s": 33.224,
+    "e": 33.524,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Macaulay",
+    "s": 33.853,
+    "e": 34.304,
+    "timing": "estimated"
+   },
+   {
+    "text": "Culkin",
+    "s": 34.304,
+    "e": 34.624,
+    "timing": "transcribed"
+   },
+   {
+    "text": "plays",
+    "s": 34.624,
+    "e": 34.944,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Kevin",
+    "s": 34.944,
+    "e": 35.304,
+    "timing": "transcribed"
+   },
+   {
+    "text": "again,",
+    "s": 35.304,
+    "e": 35.704,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 36.135,
+    "e": 36.224,
+    "timing": "estimated"
+   },
+   {
+    "text": "kid",
+    "s": 36.224,
+    "e": 36.424,
+    "timing": "transcribed"
+   },
+   {
+    "text": "left",
+    "s": 36.424,
+    "e": 36.684,
+    "timing": "transcribed"
+   },
+   {
+    "text": "home",
+    "s": 36.684,
+    "e": 36.964,
+    "timing": "transcribed"
+   },
+   {
+    "text": "alone",
+    "s": 36.964,
+    "e": 37.264,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 37.264,
+    "e": 37.524,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fend",
+    "s": 37.524,
+    "e": 37.764,
+    "timing": "transcribed"
+   },
+   {
+    "text": "off",
+    "s": 37.764,
+    "e": 38.064,
+    "timing": "transcribed"
+   },
+   {
+    "text": "burglars",
+    "s": 38.064,
+    "e": 38.564,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 38.564,
+    "e": 38.804,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 38.804,
+    "e": 38.924,
+    "timing": "transcribed"
+   },
+   {
+    "text": "original",
+    "s": 38.924,
+    "e": 39.244,
+    "timing": "transcribed"
+   },
+   {
+    "text": "movie.",
+    "s": 39.244,
+    "e": 39.624,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Kevin\u2019s",
+    "s": 40.145,
+    "e": 40.545,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 40.545,
+    "e": 40.665,
+    "timing": "transcribed"
+   },
+   {
+    "text": "star",
+    "s": 40.665,
+    "e": 40.965,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 40.965,
+    "e": 41.165,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 41.165,
+    "e": 41.285,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ad.",
+    "s": 41.285,
+    "e": 41.605,
+    "timing": "transcribed"
+   },
+   {
+    "text": "But",
+    "s": 42.053,
+    "e": 42.266,
+    "timing": "estimated"
+   },
+   {
+    "text": "McDonald\u2019s",
+    "s": 42.266,
+    "e": 42.906,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 42.906,
+    "e": 42.986,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seen",
+    "s": 42.986,
+    "e": 43.286,
+    "timing": "transcribed"
+   },
+   {
+    "text": "holiday",
+    "s": 43.286,
+    "e": 43.746,
+    "timing": "transcribed"
+   },
+   {
+    "text": "socks",
+    "s": 43.746,
+    "e": 44.126,
+    "timing": "transcribed"
+   },
+   {
+    "text": "steal",
+    "s": 44.126,
+    "e": 44.486,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 44.486,
+    "e": 44.666,
+    "timing": "transcribed"
+   },
+   {
+    "text": "show",
+    "s": 44.666,
+    "e": 44.846,
+    "timing": "transcribed"
+   },
+   {
+    "text": "before.",
+    "s": 44.846,
+    "e": 45.206,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Its",
+    "s": 45.78,
+    "e": 45.963,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Grinch",
+    "s": 45.963,
+    "e": 46.323,
+    "timing": "transcribed"
+   },
+   {
+    "text": "promotion",
+    "s": 46.323,
+    "e": 46.663,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sold",
+    "s": 46.663,
+    "e": 47.163,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 47.163,
+    "e": 47.423,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifty",
+    "s": 47.423,
+    "e": 47.773,
+    "timing": "estimated"
+   },
+   {
+    "text": "million",
+    "s": 47.773,
+    "e": 48.263,
+    "timing": "estimated"
+   },
+   {
+    "text": "pairs",
+    "s": 48.263,
+    "e": 48.703,
+    "timing": "transcribed"
+   },
+   {
+    "text": "worldwide",
+    "s": 48.703,
+    "e": 49.283,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 49.707,
+    "e": 49.783,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 49.783,
+    "e": 49.923,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first",
+    "s": 49.923,
+    "e": 50.103,
+    "timing": "transcribed"
+   },
+   {
+    "text": "few",
+    "s": 50.103,
+    "e": 50.383,
+    "timing": "transcribed"
+   },
+   {
+    "text": "days.",
+    "s": 50.383,
+    "e": 50.703,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "McDonald\u2019s",
+    "s": 51.425,
+    "e": 52.028,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 52.028,
+    "e": 52.168,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 52.168,
+    "e": 52.368,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Grinch",
+    "s": 52.368,
+    "e": 52.668,
+    "timing": "transcribed"
+   },
+   {
+    "text": "promo",
+    "s": 52.668,
+    "e": 52.928,
+    "timing": "transcribed"
+   },
+   {
+    "text": "made",
+    "s": 52.928,
+    "e": 53.288,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 53.288,
+    "e": 53.448,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 53.448,
+    "e": 53.528,
+    "timing": "transcribed"
+   },
+   {
+    "text": "world\u2019s",
+    "s": 53.528,
+    "e": 54.448,
+    "timing": "transcribed"
+   },
+   {
+    "text": "largest",
+    "s": 54.448,
+    "e": 54.468,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sock",
+    "s": 54.468,
+    "e": 54.768,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seller",
+    "s": 54.768,
+    "e": 55.108,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 55.108,
+    "e": 55.348,
+    "timing": "transcribed"
+   },
+   {
+    "text": "nearly",
+    "s": 55.348,
+    "e": 55.568,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 55.568,
+    "e": 55.768,
+    "timing": "transcribed"
+   },
+   {
+    "text": "week.",
+    "s": 55.768,
+    "e": 56.028,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "So",
+    "s": 56.588,
+    "e": 56.808,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 56.808,
+    "e": 57.028,
+    "timing": "transcribed"
+   },
+   {
+    "text": "socks",
+    "s": 57.028,
+    "e": 57.268,
+    "timing": "transcribed"
+   },
+   {
+    "text": "aren't",
+    "s": 57.268,
+    "e": 57.588,
+    "timing": "transcribed"
+   },
+   {
+    "text": "just",
+    "s": 57.588,
+    "e": 57.788,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 57.788,
+    "e": 57.928,
+    "timing": "transcribed"
+   },
+   {
+    "text": "throwaway",
+    "s": 57.928,
+    "e": 58.328,
+    "timing": "transcribed"
+   },
+   {
+    "text": "extra.",
+    "s": 58.328,
+    "e": 58.768,
+    "timing": "transcribed"
+   },
+   {
+    "text": "A",
+    "s": 59.321,
+    "e": 59.424,
+    "timing": "estimated"
+   },
+   {
+    "text": "toy",
+    "s": 59.424,
+    "e": 59.704,
+    "timing": "transcribed"
+   },
+   {
+    "text": "goes",
+    "s": 59.704,
+    "e": 59.984,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 59.984,
+    "e": 60.164,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 60.164,
+    "e": 60.284,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shelf;",
+    "s": 60.284,
+    "e": 60.504,
+    "timing": "transcribed"
+   },
+   {
+    "text": "these",
+    "s": 61.08,
+    "e": 61.344,
+    "timing": "estimated"
+   },
+   {
+    "text": "can",
+    "s": 61.344,
+    "e": 61.584,
+    "timing": "transcribed"
+   },
+   {
+    "text": "come",
+    "s": 61.584,
+    "e": 61.784,
+    "timing": "transcribed"
+   },
+   {
+    "text": "out",
+    "s": 61.784,
+    "e": 61.944,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 61.944,
+    "e": 62.164,
+    "timing": "transcribed"
+   },
+   {
+    "text": "every",
+    "s": 62.164,
+    "e": 62.584,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Home",
+    "s": 62.584,
+    "e": 62.824,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Alone",
+    "s": 62.824,
+    "e": 63.044,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rewatch.",
+    "s": 63.044,
+    "e": 63.524,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "The",
+    "s": 64.225,
+    "e": 64.34,
+    "timing": "transcribed"
+   },
+   {
+    "text": "original",
+    "s": 64.34,
+    "e": 64.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 64.64,
+    "e": 64.98,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 64.98,
+    "e": 65.16,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Disney",
+    "s": 65.16,
+    "e": 65.46,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Plus",
+    "s": 65.46,
+    "e": 65.7,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 65.7,
+    "e": 65.94,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 65.94,
+    "e": 66.08,
+    "timing": "transcribed"
+   },
+   {
+    "text": "U.S.,",
+    "s": 66.08,
+    "e": 66.891,
+    "timing": "estimated"
+   },
+   {
+    "text": "or",
+    "s": 66.891,
+    "e": 67.04,
+    "timing": "estimated"
+   },
+   {
+    "text": "you",
+    "s": 67.04,
+    "e": 67.24,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 67.24,
+    "e": 67.36,
+    "timing": "transcribed"
+   },
+   {
+    "text": "catch",
+    "s": 67.36,
+    "e": 67.6,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 67.6,
+    "e": 67.78,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 67.78,
+    "e": 67.98,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Freeform",
+    "s": 67.98,
+    "e": 68.42,
+    "timing": "transcribed"
+   },
+   {
+    "text": "today.",
+    "s": 68.42,
+    "e": 68.82,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "I'm",
+    "s": 69.762,
+    "e": 70.042,
+    "timing": "transcribed"
+   },
+   {
+    "text": "voting",
+    "s": 70.042,
+    "e": 70.242,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 70.242,
+    "e": 70.542,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 70.542,
+    "e": 70.682,
+    "timing": "transcribed"
+   },
+   {
+    "text": "wearable",
+    "s": 70.682,
+    "e": 70.962,
+    "timing": "transcribed"
+   },
+   {
+    "text": "souvenir.",
+    "s": 70.962,
+    "e": 71.662,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Would",
+    "s": 72.113,
+    "e": 72.224,
+    "timing": "estimated"
+   },
+   {
+    "text": "you",
+    "s": 72.224,
+    "e": 72.344,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rather",
+    "s": 72.344,
+    "e": 72.544,
+    "timing": "transcribed"
+   },
+   {
+    "text": "have",
+    "s": 72.544,
+    "e": 72.804,
+    "timing": "transcribed"
+   },
+   {
+    "text": "socks",
+    "s": 72.804,
+    "e": 73.064,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 73.064,
+    "e": 73.304,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 73.304,
+    "e": 73.404,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rewatch",
+    "s": 73.404,
+    "e": 73.764,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 74.361,
+    "e": 74.464,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 74.464,
+    "e": 74.624,
+    "timing": "transcribed"
+   },
+   {
+    "text": "toy",
+    "s": 74.624,
+    "e": 74.804,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 74.804,
+    "e": 75.004,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 75.004,
+    "e": 75.124,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shelf?",
+    "s": 75.124,
+    "e": 75.324,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 75.512,
+ "duration": 75.844,
+ "pauses": [
+  [
+   2.245,
+   2.63
+  ],
+  [
+   4.59,
+   4.958
+  ],
+  [
+   6.396,
+   6.896
+  ],
+  [
+   7.876,
+   8.156
+  ],
+  [
+   9.223,
+   9.723
+  ],
+  [
+   12.48,
+   12.841
+  ],
+  [
+   15.888,
+   16.388
+  ],
+  [
+   18.696,
+   19.12
+  ],
+  [
+   20.59,
+   21.09
+  ],
+  [
+   22.606,
+   23.008
+  ],
+  [
+   24.655,
+   25.155
+  ],
+  [
+   26.096,
+   26.409
+  ],
+  [
+   29.498,
+   29.819
+  ],
+  [
+   31.06,
+   31.477
+  ],
+  [
+   32.272,
+   32.772
+  ],
+  [
+   33.599,
+   33.853
+  ],
+  [
+   35.801,
+   36.135
+  ],
+  [
+   39.645,
+   40.145
+  ],
+  [
+   41.553,
+   42.053
+  ],
+  [
+   45.28,
+   45.78
+  ],
+  [
+   49.414,
+   49.707
+  ],
+  [
+   50.825,
+   51.425
+  ],
+  [
+   56.088,
+   56.588
+  ],
+  [
+   58.821,
+   59.321
+  ],
+  [
+   60.658,
+   61.08
+  ],
+  [
+   63.725,
+   64.225
+  ],
+  [
+   66.519,
+   66.891
+  ],
+  [
+   68.962,
+   69.762
+  ],
+  [
+   71.613,
+   72.113
+  ],
+  [
+   73.938,
+   74.361
+  ],
+  [
+   75.512,
+   75.844
+  ]
+ ],
+ "matched_words": 209,
+ "total_words": 210,
+ "removed": 4.26,
+ "added": 0
+}

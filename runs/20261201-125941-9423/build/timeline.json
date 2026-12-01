@@ -1,0 +1,2228 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 211,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 26,
+    "queries": [
+     "empty restaurant booths"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/empty-restaurant-booths/31631562.mp4",
+    "in": 10.417,
+    "speed": 1.0,
+    "luma": 67.4,
+    "query": "empty restaurant booths",
+    "credit": {
+     "author": "gusat silviu",
+     "url": "https://www.pexels.com/video/cozy-modern-restaurant-interior-at-night-31631562/"
+    },
+    "fit": 7,
+    "why": "Empty restaurant booths and tables",
+    "judged": "vision",
+    "motion": "loop"
+   },
+   {
+    "start": 26,
+    "frames": 27,
+    "queries": [
+     "fast food counter"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/fast-food-counter/38275421.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 99.7,
+    "query": "fast food counter",
+    "credit": {
+     "author": "LayG Traveller",
+     "url": "https://www.pexels.com/video/changi-airport-food-court-dining-experience-38275421/"
+    },
+    "fit": 6,
+    "why": "Fast-food counter beneath menu boards",
+    "judged": "vision"
+   },
+   {
+    "start": 53,
+    "frames": 26,
+    "queries": [
+     "paper takeout bag"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/paper-takeout-bag/6613033.mp4",
+    "in": 18.4,
+    "speed": 1.0,
+    "luma": 83.7,
+    "query": "paper takeout bag",
+    "credit": {
+     "author": "Mikhail Nilov",
+     "url": "https://www.pexels.com/video/packing-food-delivery-6613033/"
+    },
+    "fit": 8,
+    "why": "Socks visible beside a paper bag",
+    "judged": "vision"
+   },
+   {
+    "start": 79,
+    "frames": 27,
+    "queries": [
+     "festive socks table"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/festive-socks-table/6139446.mp4",
+    "in": 18.4,
+    "speed": 1.0,
+    "luma": 86.3,
+    "query": "festive socks table",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/a-person-wearing-red-socks-wiggling-his-feet-near-christmas-presents-6139446/"
+    },
+    "fit": 8,
+    "why": "Red holiday socks displayed near a tree",
+    "judged": "vision"
+   },
+   {
+    "start": 106,
+    "frames": 26,
+    "queries": [
+     "empty restaurant booths"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/empty-restaurant-booths/29562989.mp4",
+    "in": 5.15,
+    "speed": 1.0,
+    "luma": 92.8,
+    "query": "empty restaurant booths",
+    "credit": {
+     "author": "LayG Traveller",
+     "url": "https://www.pexels.com/video/cozy-empty-cafe-at-night-29562989/"
+    },
+    "fit": 7,
+    "why": "Empty restaurant booths and tables",
+    "judged": "vision"
+   },
+   {
+    "start": 132,
+    "frames": 26,
+    "queries": [
+     "fast food counter"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/fast-food-counter/40640493.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 98.2,
+    "query": "fast food counter",
+    "credit": {
+     "author": "LayG Traveller",
+     "url": "https://www.pexels.com/video/fast-food-takeaway-counter-in-dali-china-40640493/"
+    },
+    "fit": 7,
+    "why": "Customer ordering at a fast-food counter",
+    "judged": "vision"
+   },
+   {
+    "start": 158,
+    "frames": 27,
+    "queries": [
+     "paper takeout bag"
+    ],
+    "punch": 0,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/paper-takeout-bag/6683941.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 119.0,
+    "query": "paper takeout bag",
+    "credit": {
+     "author": "Kampus Production",
+     "url": "https://www.pexels.com/video/a-man-getting-his-takeout-order-at-a-cafe-6683941/"
+    },
+    "fit": 7,
+    "why": "Customer ordering at a fast-food counter",
+    "judged": "vision"
+   },
+   {
+    "start": 185,
+    "frames": 26,
+    "queries": [
+     "festive socks table"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/festive-socks-table/6139449.mp4",
+    "in": 4.15,
+    "speed": 1.0,
+    "luma": 109.1,
+    "query": "festive socks table",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/a-person-wearing-red-socks-wiggling-his-feet-near-christmas-presents-6139449/"
+    },
+    "fit": 9,
+    "why": "Close-up of Santa-themed socks",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Kevin\u2019s",
+    "s": 0.25,
+    "e": 0.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "alone",
+    "s": 0.93,
+    "e": 1.39,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 1.39,
+    "e": 1.65,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 1.65,
+    "e": 1.75,
+    "timing": "transcribed"
+   },
+   {
+    "text": "McDonald\u2019s,",
+    "s": 1.75,
+    "e": 2.61,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 2.88,
+    "e": 3.01,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 3.01,
+    "e": 3.13,
+    "timing": "transcribed"
+   },
+   {
+    "text": "souvenir",
+    "s": 3.13,
+    "e": 3.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 3.69,
+    "e": 3.87,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 3.87,
+    "e": 4.07,
+    "timing": "transcribed"
+   },
+   {
+    "text": "take",
+    "s": 4.07,
+    "e": 4.37,
+    "timing": "transcribed"
+   },
+   {
+    "text": "home",
+    "s": 4.37,
+    "e": 4.77,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 5.208,
+    "e": 5.31,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 5.31,
+    "e": 5.45,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "pair",
+    "s": 5.45,
+    "e": 5.75,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "of",
+    "s": 5.75,
+    "e": 6.03,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "socks.",
+    "s": 6.03,
+    "e": 6.47,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "title",
+  "start": 211,
+  "frames": 85,
+  "shots": [
+   {
+    "start": 211,
+    "frames": 28,
+    "queries": [
+     "holiday lights living room"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/holiday-lights-living-room/6273850.mp4",
+    "in": 5.65,
+    "speed": 1.0,
+    "luma": 100.0,
+    "query": "holiday lights living room",
+    "credit": {
+     "author": "ROMAN ODINTSOV",
+     "url": "https://www.pexels.com/video/couple-decorating-a-christmas-tree-6273850/"
+    },
+    "fit": 8,
+    "why": "People decorating a Christmas tree together",
+    "judged": "vision"
+   },
+   {
+    "start": 239,
+    "frames": 29,
+    "queries": [
+     "paper takeout bag"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/paper-takeout-bag/13441376.mp4",
+    "in": 9.15,
+    "speed": 1.0,
+    "luma": 97.1,
+    "query": "paper takeout bag",
+    "credit": {
+     "author": "Mizuno K",
+     "url": "https://www.pexels.com/video/a-couple-unpacking-food-delivery-paper-bags-13441376/"
+    },
+    "fit": 1,
+    "why": "Woman handling a paper takeout bag",
+    "judged": "vision"
+   },
+   {
+    "start": 268,
+    "frames": 28,
+    "queries": [
+     "fast food paper bag counter"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/fast-food-paper-bag-counter/7490206.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 62.0,
+    "query": "fast food paper bag counter",
+    "credit": {
+     "author": "Engin Akyurt",
+     "url": "https://www.pexels.com/video/a-person-putting-french-fries-on-a-brown-paper-bag-7490206/"
+    },
+    "fit": 1,
+    "why": "Kitchen worker handles fries",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "I'm",
+    "s": 7.146,
+    "e": 7.421,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Nina",
+    "s": 7.421,
+    "e": 7.561,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Reyes,",
+    "s": 7.561,
+    "e": 7.961,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 8.406,
+    "e": 8.521,
+    "timing": "estimated"
+   },
+   {
+    "text": "Signal",
+    "s": 8.521,
+    "e": 8.841,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 8.841,
+    "e": 9.061,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Story.",
+    "s": 9.061,
+    "e": 9.341,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "text",
+  "start": 296,
+  "frames": 200,
+  "shots": [
+   {
+    "start": 296,
+    "frames": 60,
+    "queries": [
+     "fast food meal"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/fast-food-meal/4731061.mp4",
+    "in": 7.65,
+    "speed": 1.0,
+    "luma": 128.1,
+    "query": "fast food meal",
+    "credit": {
+     "author": "Artem Podrez",
+     "url": "https://www.pexels.com/video/persona-eating-a-fast-food-meal-4731061/"
+    },
+    "fit": 9,
+    "why": "Close-up burger and fries",
+    "judged": "vision"
+   },
+   {
+    "start": 356,
+    "frames": 37,
+    "queries": [
+     "december calendar"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/december-calendar/9057559.mp4",
+    "in": 5.9,
+    "speed": 1.0,
+    "luma": 154.5,
+    "query": "december calendar",
+    "credit": {
+     "author": "SHVETS production",
+     "url": "https://www.pexels.com/video/a-person-marking-on-calendar-9057559/"
+    },
+    "fit": 5,
+    "why": "Hand circling a calendar date",
+    "judged": "vision"
+   },
+   {
+    "start": 393,
+    "frames": 46,
+    "queries": [
+     "fast food restaurant exterior"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/fast-food-restaurant-exterior/30166585.mp4",
+    "in": 1.15,
+    "speed": 1.0,
+    "luma": 67.5,
+    "query": "fast food restaurant exterior",
+    "credit": {
+     "author": "Evgenij Mikhailov",
+     "url": "https://www.pexels.com/video/modern-mcdonald-s-restaurant-at-night-30166585/"
+    },
+    "fit": 9,
+    "why": "McDonald's restaurant exterior with entrance",
+    "judged": "vision"
+   },
+   {
+    "start": 439,
+    "frames": 57,
+    "queries": [
+     "paper takeout bag"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/paper-takeout-bag/6137838.mp4",
+    "in": 3.15,
+    "speed": 1.0,
+    "luma": 93.4,
+    "query": "paper takeout bag",
+    "credit": {
+     "author": "William  Fortunato",
+     "url": "https://www.pexels.com/video/friends-having-a-snack-on-the-table-6137838/"
+    },
+    "fit": 8,
+    "why": "People sharing food beside takeout bags",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 9.974,
+    "e": 10.075,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Home",
+    "s": 10.075,
+    "e": 10.295,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Alone",
+    "s": 10.295,
+    "e": 10.515,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Meal",
+    "s": 10.515,
+    "e": 10.835,
+    "timing": "transcribed"
+   },
+   {
+    "text": "launches",
+    "s": 10.835,
+    "e": 11.195,
+    "timing": "transcribed"
+   },
+   {
+    "text": "today,",
+    "s": 11.195,
+    "e": 11.715,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 11.975,
+    "e": 12.155,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first,",
+    "s": 12.155,
+    "e": 12.955,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 13.091,
+    "e": 13.195,
+    "timing": "estimated"
+   },
+   {
+    "text": "participating",
+    "s": 13.195,
+    "e": 13.755,
+    "timing": "transcribed"
+   },
+   {
+    "text": "U.S.",
+    "s": 14.055,
+    "e": 14.275,
+    "timing": "transcribed"
+   },
+   {
+    "text": "restaurants",
+    "s": 14.395,
+    "e": 14.735,
+    "timing": "transcribed"
+   },
+   {
+    "text": "while",
+    "s": 14.735,
+    "e": 15.195,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "supplies",
+    "s": 15.195,
+    "e": 15.555,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "last.",
+    "s": 15.555,
+    "e": 15.975,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "stat",
+  "start": 496,
+  "frames": 141,
+  "shots": [
+   {
+    "start": 496,
+    "frames": 48,
+    "queries": [
+     "folded festive socks"
+    ],
+    "punch": 12,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/folded-festive-socks/6533939.mp4",
+    "in": 4.9,
+    "speed": 1.0,
+    "luma": 132.5,
+    "query": "folded festive socks",
+    "credit": {
+     "author": "Thirdman",
+     "url": "https://www.pexels.com/video/christmas-socks-on-a-box-6533939/"
+    },
+    "fit": 9,
+    "why": "Hand holds folded festive sock beside tree",
+    "judged": "vision"
+   },
+   {
+    "start": 544,
+    "frames": 34,
+    "queries": [
+     "paper takeout bag"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/paper-takeout-bag/6613748.mp4",
+    "in": 4.15,
+    "speed": 1.0,
+    "luma": 155.7,
+    "query": "paper takeout bag",
+    "credit": {
+     "author": "Mikhail Nilov",
+     "url": "https://www.pexels.com/video/person-unpacking-takeaway-food-6613748/"
+    },
+    "fit": 4,
+    "why": "Man packing a paper takeout bag",
+    "judged": "vision"
+   },
+   {
+    "start": 578,
+    "frames": 59,
+    "queries": [
+     "colorful socks stack"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/colorful-socks-stack/7953971.mp4",
+    "in": 9.9,
+    "speed": 1.0,
+    "luma": 131.2,
+    "query": "colorful socks stack",
+    "credit": {
+     "author": "kaboompics",
+     "url": "https://www.pexels.com/video/person-playing-with-a-toddler-7953971/"
+    },
+    "fit": 9,
+    "why": "Bright rainbow socks shown close-up",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "You",
+    "s": 16.638,
+    "e": 16.762,
+    "timing": "transcribed"
+   },
+   {
+    "text": "get",
+    "s": 16.762,
+    "e": 16.962,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 16.962,
+    "e": 17.262,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "pair",
+    "s": 17.262,
+    "e": 17.562,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "of",
+    "s": 17.562,
+    "e": 17.762,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "socks",
+    "s": 17.762,
+    "e": 18.002,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "with",
+    "s": 18.002,
+    "e": 18.242,
+    "timing": "transcribed"
+   },
+   {
+    "text": "each",
+    "s": 18.242,
+    "e": 18.522,
+    "timing": "transcribed"
+   },
+   {
+    "text": "meal,",
+    "s": 18.522,
+    "e": 18.942,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 19.37,
+    "e": 19.642,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "all",
+    "s": 19.642,
+    "e": 19.922,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "four",
+    "s": 19.922,
+    "e": 20.162,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "designs.",
+    "s": 20.162,
+    "e": 20.622,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "text",
+  "start": 637,
+  "frames": 122,
+  "shots": [
+   {
+    "start": 637,
+    "frames": 27,
+    "queries": [
+     "restaurant menu board"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/restaurant-menu-board/5920134.mp4",
+    "in": 15.9,
+    "speed": 1.0,
+    "luma": 123.3,
+    "query": "restaurant menu board",
+    "credit": {
+     "author": "Kampus Production",
+     "url": "https://www.pexels.com/video/waiter-updating-the-menu-board-of-a-cafe-5920134/"
+    },
+    "fit": 8,
+    "why": "Worker points to chalkboard menu prices",
+    "judged": "vision"
+   },
+   {
+    "start": 664,
+    "frames": 95,
+    "queries": [
+     "fast food restaurant exterior"
+    ],
+    "punch": 37,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/fast-food-restaurant-exterior/32062224.mp4",
+    "in": 7.65,
+    "speed": 1.0,
+    "luma": 113.6,
+    "query": "fast food restaurant exterior",
+    "credit": {
+     "author": "Ronie Aristosa",
+     "url": "https://www.pexels.com/video/urban-street-view-with-mcdonald-s-sign-32062224/"
+    },
+    "fit": 8,
+    "why": "McDonald's sign above roadside location",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Prices",
+    "s": 21.34,
+    "e": 21.611,
+    "timing": "transcribed"
+   },
+   {
+    "text": "vary",
+    "s": 21.611,
+    "e": 21.971,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 21.971,
+    "e": 22.231,
+    "timing": "transcribed"
+   },
+   {
+    "text": "location,",
+    "s": 22.231,
+    "e": 22.731,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 23.258,
+    "e": 23.391,
+    "timing": "estimated"
+   },
+   {
+    "text": "stock",
+    "s": 23.391,
+    "e": 23.811,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "isn't",
+    "s": 23.811,
+    "e": 24.311,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "guaranteed.",
+    "s": 24.311,
+    "e": 24.791,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "graphic",
+  "start": 759,
+  "frames": 229,
+  "shots": [
+   {
+    "start": 759,
+    "frames": 229,
+    "queries": null,
+    "punch": 200,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "In",
+    "s": 25.405,
+    "e": 25.517,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Los",
+    "s": 25.517,
+    "e": 25.697,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Angeles,",
+    "s": 25.697,
+    "e": 26.257,
+    "timing": "transcribed"
+   },
+   {
+    "text": "registered",
+    "s": 26.659,
+    "e": 27.057,
+    "timing": "estimated"
+   },
+   {
+    "text": "fans",
+    "s": 27.057,
+    "e": 27.437,
+    "timing": "transcribed"
+   },
+   {
+    "text": "who",
+    "s": 27.437,
+    "e": 27.677,
+    "timing": "transcribed"
+   },
+   {
+    "text": "finish",
+    "s": 27.677,
+    "e": 27.937,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 27.937,
+    "e": 28.157,
+    "timing": "transcribed"
+   },
+   {
+    "text": "challenges",
+    "s": 28.157,
+    "e": 28.577,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 28.577,
+    "e": 28.817,
+    "timing": "transcribed"
+   },
+   {
+    "text": "McDonald\u2019s",
+    "s": 28.817,
+    "e": 29.357,
+    "timing": "transcribed"
+   },
+   {
+    "text": "event",
+    "s": 29.357,
+    "e": 29.637,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 30.069,
+    "e": 30.197,
+    "timing": "estimated"
+   },
+   {
+    "text": "December",
+    "s": 30.197,
+    "e": 30.417,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fourth",
+    "s": 30.417,
+    "e": 30.897,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 30.897,
+    "e": 30.977,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifth",
+    "s": 30.977,
+    "e": 31.697,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 31.727,
+    "e": 31.837,
+    "timing": "estimated"
+   },
+   {
+    "text": "get",
+    "s": 31.837,
+    "e": 31.997,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 31.997,
+    "e": 32.097,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "free",
+    "s": 32.097,
+    "e": 32.236999999999995,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "meal.",
+    "s": 32.236999999999995,
+    "e": 32.517,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "text",
+  "start": 988,
+  "frames": 221,
+  "shots": [
+   {
+    "start": 988,
+    "frames": 32,
+    "queries": [
+     "empty restaurant booths"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/empty-restaurant-booths/12188718.mp4",
+    "in": 5.15,
+    "speed": 1.0,
+    "luma": 93.0,
+    "query": "empty restaurant booths",
+    "credit": {
+     "author": "utopia 36",
+     "url": "https://www.pexels.com/video/elegant-chairs-and-tables-in-restaurant-12188718/"
+    },
+    "fit": 1,
+    "why": "Empty restaurant dining room",
+    "judged": "vision"
+   },
+   {
+    "start": 1020,
+    "frames": 77,
+    "queries": [
+     "empty restaurant table"
+    ],
+    "punch": 35,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/empty-restaurant-table/12153352.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 79.3,
+    "query": "empty restaurant table",
+    "credit": {
+     "author": "Glenn Langhorst",
+     "url": "https://www.pexels.com/video/empty-tables-in-restaurant-12153352/"
+    },
+    "fit": 2,
+    "why": "Outdoor restaurant tables under awning",
+    "judged": "vision"
+   },
+   {
+    "start": 1097,
+    "frames": 49,
+    "queries": [
+     "empty house hallway"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/empty-house-hallway/40345308.mp4",
+    "in": 4.4,
+    "speed": 1.0,
+    "luma": 135.8,
+    "query": "empty house hallway",
+    "credit": {
+     "author": "Erik Mclean",
+     "url": "https://www.pexels.com/video/nostalgic-vintage-hallway-with-brick-wall-40345308/"
+    },
+    "fit": 9,
+    "why": "Home hallway lined with framed pictures",
+    "judged": "vision"
+   },
+   {
+    "start": 1146,
+    "frames": 26,
+    "queries": [
+     "house front door"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/house-front-door/6994794.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 137.2,
+    "query": "house front door",
+    "credit": {
+     "author": "Kindel Media",
+     "url": "https://www.pexels.com/video/woman-receiving-her-deliveries-6994794/"
+    },
+    "fit": 7,
+    "why": "People meet at a decorated front door",
+    "judged": "vision"
+   },
+   {
+    "start": 1172,
+    "frames": 37,
+    "queries": [
+     "television remote couch"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/television-remote-couch/7927236.mp4",
+    "in": 5.15,
+    "speed": 1.0,
+    "luma": 158.3,
+    "query": "television remote couch",
+    "credit": {
+     "author": "Kampus Production",
+     "url": "https://www.pexels.com/video/people-watching-television-together-7927236/"
+    },
+    "fit": 6,
+    "why": "Couple watching TV, colorful socks visible",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "In",
+    "s": 33.022,
+    "e": 33.134,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 33.134,
+    "e": 33.274,
+    "timing": "transcribed"
+   },
+   {
+    "text": "new",
+    "s": 33.274,
+    "e": 33.474,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ad,",
+    "s": 33.474,
+    "e": 33.774,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Macaulay",
+    "s": 34.103,
+    "e": 34.554,
+    "timing": "estimated"
+   },
+   {
+    "text": "Culkin",
+    "s": 34.554,
+    "e": 34.874,
+    "timing": "transcribed"
+   },
+   {
+    "text": "plays",
+    "s": 34.874,
+    "e": 35.194,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Kevin",
+    "s": 35.194,
+    "e": 35.554,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "again,",
+    "s": 35.554,
+    "e": 35.954,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "the",
+    "s": 36.385,
+    "e": 36.474,
+    "timing": "estimated"
+   },
+   {
+    "text": "kid",
+    "s": 36.474,
+    "e": 36.674,
+    "timing": "transcribed"
+   },
+   {
+    "text": "left",
+    "s": 36.674,
+    "e": 36.934,
+    "timing": "transcribed"
+   },
+   {
+    "text": "home",
+    "s": 36.934,
+    "e": 37.214,
+    "timing": "transcribed"
+   },
+   {
+    "text": "alone",
+    "s": 37.214,
+    "e": 37.514,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 37.514,
+    "e": 37.774,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fend",
+    "s": 37.774,
+    "e": 38.014,
+    "timing": "transcribed"
+   },
+   {
+    "text": "off",
+    "s": 38.014,
+    "e": 38.314,
+    "timing": "transcribed"
+   },
+   {
+    "text": "burglars",
+    "s": 38.314,
+    "e": 38.814,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 38.814,
+    "e": 39.054,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 39.054,
+    "e": 39.174,
+    "timing": "transcribed"
+   },
+   {
+    "text": "original",
+    "s": 39.174,
+    "e": 39.494,
+    "timing": "transcribed"
+   },
+   {
+    "text": "movie.",
+    "s": 39.494,
+    "e": 39.874,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "text",
+  "start": 1209,
+  "frames": 169,
+  "shots": [
+   {
+    "start": 1209,
+    "frames": 57,
+    "queries": [
+     "empty restaurant booths"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/empty-restaurant-booths/38912644.mp4",
+    "in": 4.4,
+    "speed": 1.0,
+    "luma": 128.9,
+    "query": "empty restaurant booths",
+    "credit": {
+     "author": "Margo Evardson",
+     "url": "https://www.pexels.com/video/relaxing-seaside-cafe-window-view-38912644/"
+    },
+    "fit": 7,
+    "why": "Empty booth and table beside windows",
+    "judged": "vision"
+   },
+   {
+    "start": 1266,
+    "frames": 37,
+    "queries": [
+     "fast food counter"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/fast-food-counter/41088110.mp4",
+    "in": 9.4,
+    "speed": 1.0,
+    "luma": 116.0,
+    "query": "fast food counter",
+    "credit": {
+     "author": "DuaEnam KosongLima",
+     "url": "https://www.pexels.com/video/vibrant-indoor-food-kiosk-serving-customers-41088110/"
+    },
+    "fit": 6,
+    "why": "Fast-food counter with menu boards",
+    "judged": "vision"
+   },
+   {
+    "start": 1303,
+    "frames": 75,
+    "queries": [
+     "festive socks pile"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/festive-socks-pile/6139438.mp4",
+    "in": 6.15,
+    "speed": 1.0,
+    "luma": 85.1,
+    "query": "festive socks pile",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/a-person-wearing-red-socks-wiggling-his-feet-near-christmas-presents-6139438/"
+    },
+    "fit": 9,
+    "why": "Close view of matching Christmas socks",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Kevin\u2019s",
+    "s": 40.395,
+    "e": 40.795,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 40.795,
+    "e": 40.915,
+    "timing": "transcribed"
+   },
+   {
+    "text": "star",
+    "s": 40.915,
+    "e": 41.215,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 41.215,
+    "e": 41.415,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 41.415,
+    "e": 41.535,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ad.",
+    "s": 41.535,
+    "e": 41.855,
+    "timing": "transcribed"
+   },
+   {
+    "text": "But",
+    "s": 42.303,
+    "e": 42.516,
+    "timing": "estimated"
+   },
+   {
+    "text": "McDonald\u2019s",
+    "s": 42.516,
+    "e": 43.156,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 43.156,
+    "e": 43.236,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seen",
+    "s": 43.236,
+    "e": 43.536,
+    "timing": "transcribed"
+   },
+   {
+    "text": "holiday",
+    "s": 43.536,
+    "e": 43.996,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "socks",
+    "s": 43.996,
+    "e": 44.376,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "steal",
+    "s": 44.376,
+    "e": 44.736,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 44.736,
+    "e": 44.916,
+    "timing": "transcribed"
+   },
+   {
+    "text": "show",
+    "s": 44.916,
+    "e": 45.096,
+    "timing": "transcribed"
+   },
+   {
+    "text": "before.",
+    "s": 45.096,
+    "e": 45.456,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 8,
+  "kind": "graphic",
+  "start": 1378,
+  "frames": 169,
+  "shots": [
+   {
+    "start": 1378,
+    "frames": 169,
+    "queries": null,
+    "punch": 51,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Its",
+    "s": 46.03,
+    "e": 46.213,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Grinch",
+    "s": 46.213,
+    "e": 46.573,
+    "timing": "transcribed"
+   },
+   {
+    "text": "promotion",
+    "s": 46.573,
+    "e": 46.913,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sold",
+    "s": 46.913,
+    "e": 47.413,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 47.413,
+    "e": 47.673,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fifty",
+    "s": 47.673,
+    "e": 48.023,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "million",
+    "s": 48.023,
+    "e": 48.513,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "pairs",
+    "s": 48.513,
+    "e": 48.953,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "worldwide",
+    "s": 48.953,
+    "e": 49.533,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 49.957,
+    "e": 50.033,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 50.033,
+    "e": 50.173,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first",
+    "s": 50.173,
+    "e": 50.353,
+    "timing": "transcribed"
+   },
+   {
+    "text": "few",
+    "s": 50.353,
+    "e": 50.633,
+    "timing": "transcribed"
+   },
+   {
+    "text": "days.",
+    "s": 50.633,
+    "e": 50.953,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 9,
+  "kind": "text",
+  "start": 1547,
+  "frames": 155,
+  "shots": [
+   {
+    "start": 1547,
+    "frames": 63,
+    "queries": [
+     "colorful socks stack"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/colorful-socks-stack/8921948.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 104.6,
+    "query": "colorful socks stack",
+    "credit": {
+     "author": "SHVETS production",
+     "url": "https://www.pexels.com/video/close-up-footage-of-people-wearing-rainbow-socks-8921948/"
+    },
+    "fit": 8,
+    "why": "Multiple colorful striped socks displayed",
+    "judged": "vision"
+   },
+   {
+    "start": 1610,
+    "frames": 55,
+    "queries": [
+     "festive socks pile"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/festive-socks-pile/6139438.mp4",
+    "in": 10.65,
+    "speed": 1.0,
+    "luma": 85.6,
+    "query": "festive socks pile",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/a-person-wearing-red-socks-wiggling-his-feet-near-christmas-presents-6139438/"
+    },
+    "fit": 9,
+    "why": "Red Christmas socks with pom-pom details",
+    "judged": "vision"
+   },
+   {
+    "start": 1665,
+    "frames": 37,
+    "queries": [
+     "folded socks table"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/folded-socks-table/9594362.mp4",
+    "in": 1.15,
+    "speed": 1.0,
+    "luma": 180.2,
+    "query": "folded socks table",
+    "credit": {
+     "author": "Ron Lach",
+     "url": "https://www.pexels.com/video/new-socks-on-flat-surface-9594362/"
+    },
+    "fit": 7,
+    "why": "Small socks arranged on a table",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "McDonald\u2019s",
+    "s": 51.675,
+    "e": 52.278,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 52.278,
+    "e": 52.418,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 52.418,
+    "e": 52.618,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Grinch",
+    "s": 52.618,
+    "e": 52.918,
+    "timing": "transcribed"
+   },
+   {
+    "text": "promo",
+    "s": 52.918,
+    "e": 53.178,
+    "timing": "transcribed"
+   },
+   {
+    "text": "made",
+    "s": 53.178,
+    "e": 53.538,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 53.538,
+    "e": 53.698,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 53.698,
+    "e": 53.778,
+    "timing": "transcribed"
+   },
+   {
+    "text": "world\u2019s",
+    "s": 53.778,
+    "e": 54.698,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "largest",
+    "s": 54.698,
+    "e": 54.718,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "sock",
+    "s": 54.718,
+    "e": 55.018,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "seller",
+    "s": 55.018,
+    "e": 55.358,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "for",
+    "s": 55.358,
+    "e": 55.598,
+    "timing": "transcribed"
+   },
+   {
+    "text": "nearly",
+    "s": 55.598,
+    "e": 55.818,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 55.818,
+    "e": 56.018,
+    "timing": "transcribed"
+   },
+   {
+    "text": "week.",
+    "s": 56.018,
+    "e": 56.278,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 10,
+  "kind": "text",
+  "start": 1702,
+  "frames": 229,
+  "shots": [
+   {
+    "start": 1702,
+    "frames": 82,
+    "queries": [
+     "festive socks couch"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/festive-socks-couch/10602955.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 129.2,
+    "query": "festive socks couch",
+    "credit": {
+     "author": "Anna Shvets",
+     "url": "https://www.pexels.com/video/women-wearing-christmas-socks-lying-on-bed-10602955/"
+    },
+    "fit": 8,
+    "why": "Person displays striped socks beside Christmas tree",
+    "judged": "vision"
+   },
+   {
+    "start": 1784,
+    "frames": 53,
+    "queries": [
+     "toy figurine shelf"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/toy-figurine-shelf/27674714.mp4",
+    "in": 1.9,
+    "speed": 1.0,
+    "luma": 94.1,
+    "query": "toy figurine shelf",
+    "credit": {
+     "author": "LayG Traveller",
+     "url": "https://www.pexels.com/video/a-display-of-figurines-in-a-glass-case-27674714/"
+    },
+    "fit": 8,
+    "why": "Collectible figures displayed on shelves",
+    "judged": "vision"
+   },
+   {
+    "start": 1837,
+    "frames": 45,
+    "queries": [
+     "socked feet couch"
+    ],
+    "punch": 34,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/socked-feet-couch/8777920.mp4",
+    "in": 4.65,
+    "speed": 1.0,
+    "luma": 164.6,
+    "query": "socked feet couch",
+    "credit": {
+     "author": "Kampus Production",
+     "url": "https://www.pexels.com/video/feet-of-children-in-bed-8777920/"
+    },
+    "fit": 8,
+    "why": "Close-up of socked feet lounging",
+    "judged": "vision"
+   },
+   {
+    "start": 1882,
+    "frames": 49,
+    "queries": [
+     "television remote couch"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/television-remote-couch/6481509.mp4",
+    "in": 2.9,
+    "speed": 1.0,
+    "luma": 99.4,
+    "query": "television remote couch",
+    "credit": {
+     "author": "Kampus Production",
+     "url": "https://www.pexels.com/video/kids-eating-popcorn-while-watching-tv-6481509/"
+    },
+    "fit": 6,
+    "why": "Group watches television with snacks",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "So",
+    "s": 56.838,
+    "e": 57.058,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 57.058,
+    "e": 57.278,
+    "timing": "transcribed"
+   },
+   {
+    "text": "socks",
+    "s": 57.278,
+    "e": 57.518,
+    "timing": "transcribed"
+   },
+   {
+    "text": "aren't",
+    "s": 57.518,
+    "e": 57.838,
+    "timing": "transcribed"
+   },
+   {
+    "text": "just",
+    "s": 57.838,
+    "e": 58.038,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 58.038,
+    "e": 58.178,
+    "timing": "transcribed"
+   },
+   {
+    "text": "throwaway",
+    "s": 58.178,
+    "e": 58.578,
+    "timing": "transcribed"
+   },
+   {
+    "text": "extra.",
+    "s": 58.578,
+    "e": 59.018,
+    "timing": "transcribed"
+   },
+   {
+    "text": "A",
+    "s": 59.571,
+    "e": 59.674,
+    "timing": "estimated"
+   },
+   {
+    "text": "toy",
+    "s": 59.674,
+    "e": 59.954,
+    "timing": "transcribed"
+   },
+   {
+    "text": "goes",
+    "s": 59.954,
+    "e": 60.234,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 60.234,
+    "e": 60.414,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 60.414,
+    "e": 60.534,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shelf;",
+    "s": 60.534,
+    "e": 60.754,
+    "timing": "transcribed"
+   },
+   {
+    "text": "these",
+    "s": 61.33,
+    "e": 61.594,
+    "timing": "estimated"
+   },
+   {
+    "text": "can",
+    "s": 61.594,
+    "e": 61.834,
+    "timing": "transcribed"
+   },
+   {
+    "text": "come",
+    "s": 61.834,
+    "e": 62.034,
+    "timing": "transcribed"
+   },
+   {
+    "text": "out",
+    "s": 62.034,
+    "e": 62.194,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 62.194,
+    "e": 62.414,
+    "timing": "transcribed"
+   },
+   {
+    "text": "every",
+    "s": 62.414,
+    "e": 62.834,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "Home",
+    "s": 62.834,
+    "e": 63.074,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Alone",
+    "s": 63.074,
+    "e": 63.294,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "rewatch.",
+    "s": 63.294,
+    "e": 63.774,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 11,
+  "kind": "graphic",
+  "start": 1931,
+  "frames": 166,
+  "shots": [
+   {
+    "start": 1931,
+    "frames": 166,
+    "queries": null,
+    "punch": null,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 64.475,
+    "e": 64.59,
+    "timing": "transcribed"
+   },
+   {
+    "text": "original",
+    "s": 64.59,
+    "e": 64.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 64.89,
+    "e": 65.23,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 65.23,
+    "e": 65.41,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Disney",
+    "s": 65.41,
+    "e": 65.71,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Plus",
+    "s": 65.71,
+    "e": 65.95,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 65.95,
+    "e": 66.19,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 66.19,
+    "e": 66.33,
+    "timing": "transcribed"
+   },
+   {
+    "text": "U.S.,",
+    "s": 66.33,
+    "e": 67.141,
+    "timing": "estimated"
+   },
+   {
+    "text": "or",
+    "s": 67.141,
+    "e": 67.29,
+    "timing": "estimated"
+   },
+   {
+    "text": "you",
+    "s": 67.29,
+    "e": 67.49,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 67.49,
+    "e": 67.61,
+    "timing": "transcribed"
+   },
+   {
+    "text": "catch",
+    "s": 67.61,
+    "e": 67.85,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 67.85,
+    "e": 68.03,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 68.03,
+    "e": 68.23,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Freeform",
+    "s": 68.23,
+    "e": 68.67,
+    "timing": "transcribed"
+   },
+   {
+    "text": "today.",
+    "s": 68.67,
+    "e": 69.07,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 12,
+  "kind": "end",
+  "start": 2097,
+  "frames": 242,
+  "shots": [
+   {
+    "start": 2097,
+    "frames": 92,
+    "queries": [
+     "festive socks couch"
+    ],
+    "punch": 30,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/festive-socks-couch/6534347.mp4",
+    "in": 23.9,
+    "speed": 1.0,
+    "luma": 103.0,
+    "query": "festive socks couch",
+    "credit": {
+     "author": "Thirdman",
+     "url": "https://www.pexels.com/video/man-lighting-candles-6534347/"
+    },
+    "fit": 7,
+    "why": "Man wears red socks while seated",
+    "judged": "vision"
+   },
+   {
+    "start": 2189,
+    "frames": 46,
+    "queries": [
+     "socked feet couch"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/socked-feet-couch/6381280.mp4",
+    "in": 2.9,
+    "speed": 1.0,
+    "luma": 72.7,
+    "query": "socked feet couch",
+    "credit": {
+     "author": "Liza Summer",
+     "url": "https://www.pexels.com/video/feet-moving-6381280/"
+    },
+    "fit": 8,
+    "why": "Socked feet beside a couch",
+    "judged": "vision"
+   },
+   {
+    "start": 2235,
+    "frames": 104,
+    "queries": [
+     "toy figurine shelf"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/empty-restaurant-booths/31631562.mp4",
+    "speed": 1.0,
+    "query": "empty restaurant booths",
+    "credit": {
+     "author": "gusat silviu",
+     "url": "https://www.pexels.com/video/cozy-modern-restaurant-interior-at-night-31631562/"
+    },
+    "luma": 67.4,
+    "fit": 7,
+    "why": "Empty restaurant booths and tables",
+    "judged": "vision",
+    "in": 6.95,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "I'm",
+    "s": 70.012,
+    "e": 70.292,
+    "timing": "transcribed"
+   },
+   {
+    "text": "voting",
+    "s": 70.292,
+    "e": 70.492,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 70.492,
+    "e": 70.792,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 70.792,
+    "e": 70.932,
+    "timing": "transcribed"
+   },
+   {
+    "text": "wearable",
+    "s": 70.932,
+    "e": 71.212,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "souvenir.",
+    "s": 71.212,
+    "e": 71.912,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Would",
+    "s": 72.363,
+    "e": 72.474,
+    "timing": "estimated"
+   },
+   {
+    "text": "you",
+    "s": 72.474,
+    "e": 72.594,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rather",
+    "s": 72.594,
+    "e": 72.794,
+    "timing": "transcribed"
+   },
+   {
+    "text": "have",
+    "s": 72.794,
+    "e": 73.054,
+    "timing": "transcribed"
+   },
+   {
+    "text": "socks",
+    "s": 73.054,
+    "e": 73.314,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 73.314,
+    "e": 73.554,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 73.554,
+    "e": 73.654,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rewatch",
+    "s": 73.654,
+    "e": 74.014,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 74.611,
+    "e": 74.714,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 74.714,
+    "e": 74.874,
+    "timing": "transcribed"
+   },
+   {
+    "text": "toy",
+    "s": 74.874,
+    "e": 75.054,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 75.054,
+    "e": 75.254,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 75.254,
+    "e": 75.374,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shelf?",
+    "s": 75.374,
+    "e": 75.574,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]
