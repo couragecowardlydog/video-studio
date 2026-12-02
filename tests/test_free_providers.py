@@ -90,6 +90,28 @@ class SearxngProviderTest(unittest.TestCase):
         self.assertEqual(sorted(out.failed), ["https://tiny.test", "https://wall.test"])
         self.assertEqual(out.usage.credits, 0)
 
+    def test_wikimedia_pages_are_fetched_with_an_identifying_user_agent(self):
+        from shorts.ai import searxng
+        sent = []
+
+        class Reply(io.BytesIO):
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *_):
+                return False
+
+        def urlopen(req, timeout):
+            sent.append((req.full_url, req.get_header("User-agent")))
+            return Reply(b"ok")
+
+        with patch.object(searxng.urllib.request, "urlopen", urlopen):
+            self.p._get("https://en.wikipedia.org/wiki/Earthquake")
+            self.p._get("https://bbc.com/a")
+        self.assertEqual(sent[0][1], searxng.BOT_USER_AGENT)        # Wikimedia's robot policy: identify the client
+        self.assertIn("github.com", searxng.BOT_USER_AGENT)
+        self.assertEqual(sent[1][1], searxng.USER_AGENT)
+
 
 class KokoroProviderTest(unittest.TestCase):
     def test_speak_returns_wav_and_maps_speed(self):
@@ -130,6 +152,27 @@ class FreeConfigTest(unittest.TestCase):
         finally:
             ai.configure()
             plugins.configure()
+
+    def test_free_lean_runs_keep_full_research_and_revisions(self):
+        """Lean's limits save paid tokens; local tokens are free, so the free profile restores full depth."""
+        from shorts.studio import plugins
+        try:
+            with open(registry._path("tools/free_stack/studio.free.json")) as f:
+                cfg = plugins.configure(json.load(f))
+            with plugins.overlay(cfg["lean"]["overrides"]) as lean:
+                full = plugins.DEFAULTS
+                self.assertGreaterEqual(lean["max_revisions"], full["max_revisions"])
+                self.assertGreaterEqual(lean["research_follow_ups"], full["research_follow_ups"])
+                for key in ("searches_per_desk", "max_turns"):
+                    self.assertGreaterEqual(lean["researcher"][key], full["researcher"][key], key)
+                self.assertTrue(lean["researcher"]["fact_desk_dispatch"])
+                self.assertEqual(lean["min_critic_score"], full["min_critic_score"])   # quality bar unchanged
+        finally:
+            plugins.configure()
+        with open(registry._path("ai.free.json")) as f:
+            roles = json.load(f)["roles"]
+        searches = lean["researcher"]["searches_per_desk"] * lean["researcher"]["parallel_desks"]
+        self.assertGreater(roles["search"]["max_calls_per_run"], searches)      # follow-ups still have budget
 
     def test_free_config_uses_no_paid_provider(self):
         with open(registry._path("ai.free.json")) as f:

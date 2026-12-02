@@ -17,6 +17,9 @@
   "lean": {
     "approve_script": false,
     "overrides": {
+      "max_revisions": 2,
+      "research_follow_ups": 3,
+      "researcher": {"searches_per_desk": 10, "max_turns": 24, "fact_desk_dispatch": true},
       "learning": {"retrospective": true},
       "agent_tools": {"enabled": true}
     }

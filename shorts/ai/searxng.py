@@ -23,6 +23,9 @@ TIME_RANGES = {"d": "day", "day": "day", "w": "week", "week": "week", "m": "mont
 # social/video pages have no readable article text: they only take result slots from real sources
 SKIP_DOMAINS = ("facebook.com", "youtube.com", "instagram.com", "tiktok.com", "x.com", "twitter.com", "msn.com")
 USER_AGENT = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130.0 Safari/537.36"
+# Wikimedia rate-limits generic browser agents from scripts; its robot policy asks clients to identify themselves.
+BOT_USER_AGENT = "video-studio-research/1.0 (+https://github.com/couragecowardlydog/video-studio)"
+BOT_DOMAINS = ("wikipedia.org", "wikimedia.org", "wikidata.org", "wiktionary.org")
 
 
 def _host(url):
@@ -51,7 +54,8 @@ class SearxngProvider(Provider):
         self.skip_domains = tuple(options.get("skip_domains", SKIP_DOMAINS))
 
     def _get(self, url):
-        req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT, "Accept-Language": "en"})
+        agent = BOT_USER_AGENT if _on(url, BOT_DOMAINS) else USER_AGENT
+        req = urllib.request.Request(url, headers={"User-Agent": agent, "Accept-Language": "en"})
         with urllib.request.urlopen(req, timeout=self.timeout) as r:
             body = r.read(MAX_BYTES + 1)
         if len(body) > MAX_BYTES:
