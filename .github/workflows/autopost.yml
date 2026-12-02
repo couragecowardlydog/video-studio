@@ -188,7 +188,14 @@ jobs:
         if: always()
         env:
           PASS_STATUS: ${{ job.status }}
-          REDACTION_SECRETS: ${{ toJSON(secrets) }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
+          FREESOUND_CLIENT_ID: ${{ secrets.FREESOUND_CLIENT_ID }}
+          SHUTTERSTOCK_API_KEY: ${{ secrets.SHUTTERSTOCK_API_KEY }}
+          SHUTTERSTOCK_CLIENT_ID: ${{ secrets.SHUTTERSTOCK_CLIENT_ID }}
+          META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
         run: |
           python -m shorts.studio.feedback publish --state state --since "$PASS_START" \
             --log build/pipeline.log --output "state/feedback/${{ github.run_id }}-${{ github.run_attempt }}.json" \

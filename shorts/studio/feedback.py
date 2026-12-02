@@ -32,9 +32,6 @@ Reports-only mode: this workflow does not invoke an LLM or modify production cod
 
 def redact(text):
     """Keep known credentials and common credential-shaped strings out of published evidence."""
-    for value in json.loads(os.environ.get("REDACTION_SECRETS", "{}")).values():
-        if isinstance(value, str) and value:
-            text = text.replace(value, "[REDACTED]")
     for key, value in os.environ.items():
         if value and len(value) >= 8 and any(part in key.upper() for part in ("TOKEN", "KEY", "SECRET", "PASSWORD")):
             text = text.replace(value, "[REDACTED]")

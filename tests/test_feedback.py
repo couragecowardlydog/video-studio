@@ -48,7 +48,7 @@ class FeedbackTest(unittest.TestCase):
                                   output=str(self.root / "feedback" / "123.json"),
                                   markdown=str(self.root / "feedback.md"))
         with mock.patch.dict(os.environ, {"GITHUB_RUN_ID": "123", "PASS_STATUS": "failure",
-                                          "REDACTION_SECRETS": '{"PEXELS_API_KEY":"opaque-private-value"}'}):
+                                          "PEXELS_API_KEY": "opaque-private-value"}):
             feedback.publish(args)
         record = json.loads(Path(args.output).read_text())
         self.assertEqual(record["runs"], [])

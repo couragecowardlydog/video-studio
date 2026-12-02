@@ -35,7 +35,6 @@ jobs:
         id: feedback
         env:
           REPORT_DATE: ${{ inputs.date }}
-          REDACTION_SECRETS: ${{ toJSON(secrets) }}
         run: |
           args=(--state state --output build/daily-feedback)
           if [ -n "$REPORT_DATE" ]; then args+=(--date "$REPORT_DATE"); fi
