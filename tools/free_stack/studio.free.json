@@ -1,0 +1,24 @@
+{
+  "runs_dir": "build/free-stack/runs",
+  "memory": "build/free-stack/runs/memory.jsonl",
+  "evolution_dir": "build/free-stack/evolution",
+  "options": {"jsonl": {"path": "build/free-stack/metrics.jsonl"}},
+  "orchestration": "lean",
+  "thumbnail": false,
+  "voices": {
+    "kokoro": {
+      "authoritative": "am_michael",
+      "warm": "af_heart",
+      "storyteller": "bf_emma",
+      "energetic": "am_fenrir",
+      "playful": "af_bella"
+    }
+  },
+  "lean": {
+    "approve_script": false,
+    "overrides": {
+      "learning": {"retrospective": true},
+      "agent_tools": {"enabled": true}
+    }
+  }
+}

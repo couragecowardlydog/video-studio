@@ -122,7 +122,7 @@ class FreeConfigTest(unittest.TestCase):
         try:
             with open(registry._path("ai.free.json")) as f:
                 ai.configure(json.load(f))
-            with open(registry._path("tools/free_stack/studio.json")) as f:
+            with open(registry._path("tools/free_stack/studio.free.json")) as f:
                 plugins.configure(json.load(f))
             for archetype in hosts.PLAYBOOK_HOSTS:
                 with self.subTest(archetype=archetype):

@@ -58,7 +58,7 @@ Do not supply Facebook credentials.
 
 ```sh
 export AI_CONFIG=ai.free.json
-export STUDIO_CONFIG=tools/free_stack/studio.json
+export STUDIO_CONFIG=tools/free_stack/studio.free.json
 export OPENAI_AGENTS_DISABLE_TRACING=1
 python -m shorts.studio check --no-publish
 python -m shorts.studio run --mode lean --archetype explainer \
