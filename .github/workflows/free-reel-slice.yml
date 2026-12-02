@@ -137,6 +137,7 @@ jobs:
         env:
           LLM: ${{ inputs.llm_model }}
         run: |
+          mkdir -p build/free-stack
           python - <<'PY'
           import json, os
           c = json.load(open("ai.free.json"))
