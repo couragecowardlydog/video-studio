@@ -1,0 +1,2544 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 402,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 140,
+    "queries": [
+     "oil tanker at sea"
+    ],
+    "punch": 57,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/oil-tanker-at-sea/4911815.mp4",
+    "in": 21.633,
+    "speed": 1.0,
+    "luma": 123.9,
+    "query": "oil tanker at sea",
+    "credit": {
+     "author": "Esteban M",
+     "url": "https://www.pexels.com/video/an-oil-tanker-in-the-sea-4911815/"
+    },
+    "fit": 8,
+    "why": "Large tanker sailing at sunset",
+    "judged": "vision",
+    "motion": "loop"
+   },
+   {
+    "start": 140,
+    "frames": 196,
+    "queries": [
+     "bottled gas cargo"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/bottled-gas-cargo/41329483.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 89.6,
+    "query": "bottled gas cargo",
+    "credit": {
+     "author": "Nathan Luzardo",
+     "url": "https://www.pexels.com/video/tugboat-assisting-large-lpg-tanker-in-canal-41329483/"
+    },
+    "fit": 7,
+    "why": "Commercial tanker ship at harbor",
+    "judged": "vision"
+   },
+   {
+    "start": 336,
+    "frames": 66,
+    "queries": [
+     "crude oil tanker"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/crude-oil-tanker/9654558.mp4",
+    "in": 4.15,
+    "speed": 1.0,
+    "luma": 110.0,
+    "query": "crude oil tanker",
+    "credit": {
+     "author": "Zahid Nisar",
+     "url": "https://www.pexels.com/video/an-oil-tanker-traveling-across-the-sea-9654558/"
+    },
+    "fit": 8,
+    "why": "View from tanker deck across open sea",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 0.25,
+    "e": 0.41000000000000003,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Wall",
+    "s": 0.41000000000000003,
+    "e": 0.6699999999999999,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Street",
+    "s": 0.6699999999999999,
+    "e": 0.97,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Journal",
+    "s": 0.97,
+    "e": 1.43,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reports",
+    "s": 1.43,
+    "e": 1.95,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 1.95,
+    "e": 2.23,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "than",
+    "s": 2.23,
+    "e": 2.43,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "one",
+    "s": 2.43,
+    "e": 2.584,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "hundred",
+    "s": 2.584,
+    "e": 2.942,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "eighty",
+    "s": 2.942,
+    "e": 3.25,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "Iranian",
+    "s": 3.25,
+    "e": 3.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cargoes",
+    "s": 3.89,
+    "e": 4.51,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 4.51,
+    "e": 4.77,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bottled",
+    "s": 4.77,
+    "e": 5.07,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gas,",
+    "s": 5.07,
+    "e": 5.53,
+    "timing": "transcribed"
+   },
+   {
+    "text": "refined",
+    "s": 5.914,
+    "e": 6.25,
+    "timing": "estimated"
+   },
+   {
+    "text": "products",
+    "s": 6.25,
+    "e": 6.77,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 6.77,
+    "e": 6.99,
+    "timing": "transcribed"
+   },
+   {
+    "text": "other",
+    "s": 6.99,
+    "e": 7.27,
+    "timing": "transcribed"
+   },
+   {
+    "text": "energy",
+    "s": 7.27,
+    "e": 7.65,
+    "timing": "transcribed"
+   },
+   {
+    "text": "goods",
+    "s": 7.65,
+    "e": 7.99,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 7.99,
+    "e": 8.37,
+    "timing": "transcribed"
+   },
+   {
+    "text": "exported",
+    "s": 8.37,
+    "e": 8.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "during",
+    "s": 8.89,
+    "e": 9.23,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 9.23,
+    "e": 9.41,
+    "timing": "transcribed"
+   },
+   {
+    "text": "U.S.",
+    "s": 9.55,
+    "e": 9.77,
+    "timing": "transcribed"
+   },
+   {
+    "text": "blockade\u2014even",
+    "s": 10.796,
+    "e": 11.056,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 11.056,
+    "e": 11.296,
+    "timing": "transcribed"
+   },
+   {
+    "text": "large",
+    "s": 11.296,
+    "e": 11.636,
+    "timing": "transcribed"
+   },
+   {
+    "text": "crude",
+    "s": 11.636,
+    "e": 11.916,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tankers",
+    "s": 11.916,
+    "e": 12.376,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 12.376,
+    "e": 12.536,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stopped.",
+    "s": 12.536,
+    "e": 12.936,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "graphic",
+  "start": 402,
+  "frames": 348,
+  "shots": [
+   {
+    "start": 402,
+    "frames": 348,
+    "queries": null,
+    "punch": 234,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "I'm",
+    "s": 13.486,
+    "e": 13.722,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Maya",
+    "s": 13.722,
+    "e": 13.942,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chen,",
+    "s": 13.942,
+    "e": 14.222,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 14.222,
+    "e": 14.682,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Signal",
+    "s": 14.682,
+    "e": 15.002,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 15.002,
+    "e": 15.202,
+    "timing": "estimated"
+   },
+   {
+    "text": "Story.",
+    "s": 15.202,
+    "e": 15.482,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Here\u2019s",
+    "s": 16.130000000000003,
+    "e": 16.434,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 16.434,
+    "e": 16.554,
+    "timing": "transcribed"
+   },
+   {
+    "text": "key:",
+    "s": 16.554,
+    "e": 16.774,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 17.363,
+    "e": 17.445,
+    "timing": "estimated"
+   },
+   {
+    "text": "blockade",
+    "s": 17.445,
+    "e": 17.825,
+    "timing": "transcribed"
+   },
+   {
+    "text": "targets",
+    "s": 17.825,
+    "e": 18.285,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ships",
+    "s": 18.285,
+    "e": 18.645,
+    "timing": "transcribed"
+   },
+   {
+    "text": "entering",
+    "s": 18.645,
+    "e": 19.165,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 19.165,
+    "e": 19.385,
+    "timing": "transcribed"
+   },
+   {
+    "text": "leaving",
+    "s": 19.385,
+    "e": 19.765,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Iranian",
+    "s": 19.765,
+    "e": 20.265,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ports,",
+    "s": 20.265,
+    "e": 20.645,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 21.229,
+    "e": 21.405,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "every",
+    "s": 21.405,
+    "e": 21.725,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "ship",
+    "s": 21.725,
+    "e": 21.925,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "crossing",
+    "s": 21.925,
+    "e": 22.305,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Hormuz,",
+    "s": 22.305,
+    "e": 22.805,
+    "timing": "transcribed"
+   },
+   {
+    "text": "between",
+    "s": 23.232,
+    "e": 23.445,
+    "timing": "estimated"
+   },
+   {
+    "text": "Iran",
+    "s": 23.445,
+    "e": 23.865,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 23.865,
+    "e": 24.105,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Oman.",
+    "s": 24.105,
+    "e": 24.405,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "graphic",
+  "start": 750,
+  "frames": 249,
+  "shots": [
+   {
+    "start": 750,
+    "frames": 249,
+    "queries": null,
+    "punch": 23,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Hormuz",
+    "s": 25.099,
+    "e": 25.484,
+    "timing": "transcribed"
+   },
+   {
+    "text": "carried",
+    "s": 25.484,
+    "e": 25.804,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 25.804,
+    "e": 26.153,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "point",
+    "s": 26.153,
+    "e": 26.444,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "nine",
+    "s": 26.444,
+    "e": 26.677,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "million",
+    "s": 26.677,
+    "e": 27.084,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "barrels",
+    "s": 27.084,
+    "e": 27.444,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "a",
+    "s": 27.444,
+    "e": 27.644,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "day",
+    "s": 27.644,
+    "e": 27.804,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "in",
+    "s": 27.804,
+    "e": 28.004,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 28.004,
+    "e": 28.124,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first",
+    "s": 28.124,
+    "e": 28.384,
+    "timing": "transcribed"
+   },
+   {
+    "text": "half",
+    "s": 28.384,
+    "e": 28.664,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 28.664,
+    "e": 28.824,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 28.824,
+    "e": 30.169,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-five\u2014about",
+    "s": 30.169,
+    "e": 30.403,
+    "timing": "estimated"
+   },
+   {
+    "text": "one-fifth",
+    "s": 30.783,
+    "e": 30.983,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 30.983,
+    "e": 31.283,
+    "timing": "transcribed"
+   },
+   {
+    "text": "global",
+    "s": 31.283,
+    "e": 31.623,
+    "timing": "transcribed"
+   },
+   {
+    "text": "petroleum-liquids",
+    "s": 32.123000000000005,
+    "e": 32.463,
+    "timing": "transcribed"
+   },
+   {
+    "text": "use.",
+    "s": 32.463,
+    "e": 32.743,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "graphic",
+  "start": 999,
+  "frames": 174,
+  "shots": [
+   {
+    "start": 999,
+    "frames": 174,
+    "queries": null,
+    "punch": 80,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "In",
+    "s": 33.395,
+    "e": 33.498,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 33.498,
+    "e": 34.168,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-four,",
+    "s": 34.168,
+    "e": 34.838,
+    "timing": "estimated"
+   },
+   {
+    "text": "imports",
+    "s": 34.838,
+    "e": 35.158,
+    "timing": "transcribed"
+   },
+   {
+    "text": "through",
+    "s": 35.158,
+    "e": 35.458,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 35.458,
+    "e": 35.598,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 35.598,
+    "e": 35.758,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 35.758,
+    "e": 35.998,
+    "timing": "transcribed"
+   },
+   {
+    "text": "two",
+    "s": 35.998,
+    "e": 36.338,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "percent",
+    "s": 36.338,
+    "e": 36.798,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "of",
+    "s": 36.798,
+    "e": 37.118,
+    "timing": "transcribed"
+   },
+   {
+    "text": "U.S.",
+    "s": 37.298,
+    "e": 37.458,
+    "timing": "transcribed"
+   },
+   {
+    "text": "petroleum-liquids",
+    "s": 37.818,
+    "e": 38.278,
+    "timing": "transcribed"
+   },
+   {
+    "text": "use.",
+    "s": 38.278,
+    "e": 38.558,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "graphic",
+  "start": 1173,
+  "frames": 174,
+  "shots": [
+   {
+    "start": 1173,
+    "frames": 174,
+    "queries": null,
+    "punch": null,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 39.21,
+    "e": 39.331,
+    "timing": "transcribed"
+   },
+   {
+    "text": "UN",
+    "s": 39.331,
+    "e": 39.651,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reported",
+    "s": 39.651,
+    "e": 40.091,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Strait",
+    "s": 40.091,
+    "e": 40.491,
+    "timing": "transcribed"
+   },
+   {
+    "text": "transits",
+    "s": 40.491,
+    "e": 40.991,
+    "timing": "transcribed"
+   },
+   {
+    "text": "remained",
+    "s": 40.991,
+    "e": 41.311,
+    "timing": "transcribed"
+   },
+   {
+    "text": "around",
+    "s": 41.311,
+    "e": 41.651,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sixty-five",
+    "s": 41.651,
+    "e": 42.191,
+    "timing": "transcribed"
+   },
+   {
+    "text": "percent",
+    "s": 42.191,
+    "e": 42.731,
+    "timing": "transcribed"
+   },
+   {
+    "text": "below",
+    "s": 42.731,
+    "e": 43.071,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pre-conflict",
+    "s": 43.511,
+    "e": 43.951,
+    "timing": "transcribed"
+   },
+   {
+    "text": "levels.",
+    "s": 43.951,
+    "e": 44.351,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "graphic",
+  "start": 1347,
+  "frames": 369,
+  "shots": [
+   {
+    "start": 1347,
+    "frames": 369,
+    "queries": null,
+    "punch": null,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "After",
+    "s": 45.006,
+    "e": 45.233,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 45.233,
+    "e": 45.393,
+    "timing": "transcribed"
+   },
+   {
+    "text": "April",
+    "s": 45.393,
+    "e": 45.633,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seventh",
+    "s": 45.633,
+    "e": 45.933,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ceasefire,",
+    "s": 45.933,
+    "e": 46.373,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Iran",
+    "s": 47.077,
+    "e": 47.373,
+    "timing": "estimated"
+   },
+   {
+    "text": "kept",
+    "s": 47.373,
+    "e": 47.613,
+    "timing": "transcribed"
+   },
+   {
+    "text": "trying",
+    "s": 47.613,
+    "e": 47.913,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 47.913,
+    "e": 48.073,
+    "timing": "transcribed"
+   },
+   {
+    "text": "route",
+    "s": 48.073,
+    "e": 48.253,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ships",
+    "s": 48.253,
+    "e": 48.553,
+    "timing": "transcribed"
+   },
+   {
+    "text": "through",
+    "s": 48.553,
+    "e": 48.813,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 48.813,
+    "e": 48.973,
+    "timing": "transcribed"
+   },
+   {
+    "text": "territorial",
+    "s": 48.973,
+    "e": 49.433,
+    "timing": "transcribed"
+   },
+   {
+    "text": "waters",
+    "s": 49.433,
+    "e": 49.933,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 50.436,
+    "e": 50.513,
+    "timing": "estimated"
+   },
+   {
+    "text": "attacked",
+    "s": 50.513,
+    "e": 50.893,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ships",
+    "s": 50.893,
+    "e": 51.273,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 51.273,
+    "e": 51.493,
+    "timing": "transcribed"
+   },
+   {
+    "text": "didn\u2019t",
+    "s": 51.493,
+    "e": 51.733,
+    "timing": "transcribed"
+   },
+   {
+    "text": "comply.",
+    "s": 51.733,
+    "e": 52.133,
+    "timing": "transcribed"
+   },
+   {
+    "text": "The",
+    "s": 52.133,
+    "e": 52.844,
+    "timing": "transcribed"
+   },
+   {
+    "text": "U.S.",
+    "s": 53.024,
+    "e": 53.184,
+    "timing": "transcribed"
+   },
+   {
+    "text": "responded",
+    "s": 53.544,
+    "e": 53.604,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 53.604,
+    "e": 53.864,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 53.864,
+    "e": 53.984,
+    "timing": "transcribed"
+   },
+   {
+    "text": "blockade",
+    "s": 53.984,
+    "e": 54.344,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 54.344,
+    "e": 54.544,
+    "timing": "transcribed"
+   },
+   {
+    "text": "traffic",
+    "s": 54.544,
+    "e": 54.904,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 54.904,
+    "e": 55.304,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 55.304,
+    "e": 55.504,
+    "timing": "transcribed"
+   },
+   {
+    "text": "from",
+    "s": 55.504,
+    "e": 55.804,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Iranian",
+    "s": 55.804,
+    "e": 56.184,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ports.",
+    "s": 56.184,
+    "e": 56.584,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "stat",
+  "start": 1716,
+  "frames": 137,
+  "shots": [
+   {
+    "start": 1716,
+    "frames": 75,
+    "queries": [
+     "cargo ship at port",
+     "gas tanker ship",
+     "oil refinery pipes"
+    ],
+    "punch": 74,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cargo-ship-at-port/15148911.mp4",
+    "in": 2.65,
+    "speed": 1.0,
+    "luma": 118.1,
+    "query": "cargo ship at port",
+    "credit": {
+     "author": "Stephen Pierce",
+     "url": "https://www.pexels.com/video/drone-video-of-cargo-ships-on-a-river-15148911/"
+    },
+    "fit": 9,
+    "why": "Large tanker sailing through water",
+    "judged": "vision"
+   },
+   {
+    "start": 1791,
+    "frames": 62,
+    "queries": [
+     "cargo ship at port",
+     "gas tanker ship",
+     "oil refinery pipes"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cargo-ship-at-port/10453292.mp4",
+    "in": 6.15,
+    "speed": 1.0,
+    "luma": 134.1,
+    "query": "cargo ship at port",
+    "credit": {
+     "author": "Glenn Langhorst",
+     "url": "https://www.pexels.com/video/view-of-ships-in-harbor-10453292/"
+    },
+    "fit": 9,
+    "why": "Oil tanker docked at port",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 57.305,
+    "e": 57.41,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Journal",
+    "s": 57.41,
+    "e": 57.67,
+    "timing": "transcribed"
+   },
+   {
+    "text": "estimated",
+    "s": 57.67,
+    "e": 58.25,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 58.25,
+    "e": 58.43,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reported",
+    "s": 58.43,
+    "e": 58.83,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cargoes",
+    "s": 58.83,
+    "e": 59.31,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 59.31,
+    "e": 59.51,
+    "timing": "transcribed"
+   },
+   {
+    "text": "worth",
+    "s": 59.51,
+    "e": 59.69,
+    "timing": "transcribed"
+   },
+   {
+    "text": "about",
+    "s": 59.69,
+    "e": 59.97,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "one",
+    "s": 59.97,
+    "e": 60.107,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "billion",
+    "s": 60.107,
+    "e": 60.425,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "dollars.",
+    "s": 60.425,
+    "e": 60.79,
+    "timing": "estimated",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "graphic",
+  "start": 1853,
+  "frames": 201,
+  "shots": [
+   {
+    "start": 1853,
+    "frames": 201,
+    "queries": null,
+    "punch": null,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Some",
+    "s": 61.853,
+    "e": 62.098,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cargoes",
+    "s": 62.098,
+    "e": 62.558,
+    "timing": "transcribed"
+   },
+   {
+    "text": "transferred",
+    "s": 62.558,
+    "e": 62.978,
+    "timing": "transcribed"
+   },
+   {
+    "text": "between",
+    "s": 62.978,
+    "e": 63.318,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ships,",
+    "s": 63.318,
+    "e": 63.678,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 64.174,
+    "e": 64.258,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 64.258,
+    "e": 64.358,
+    "timing": "transcribed"
+   },
+   {
+    "text": "U.S.",
+    "s": 64.518,
+    "e": 64.738,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 64.738,
+    "e": 64.918,
+    "timing": "transcribed"
+   },
+   {
+    "text": "receiving",
+    "s": 64.918,
+    "e": 65.378,
+    "timing": "transcribed"
+   },
+   {
+    "text": "vessels",
+    "s": 65.378,
+    "e": 65.738,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 65.738,
+    "e": 66.058,
+    "timing": "transcribed"
+   },
+   {
+    "text": "be",
+    "s": 66.058,
+    "e": 66.258,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stopped",
+    "s": 66.258,
+    "e": 66.538,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 66.538,
+    "e": 66.758,
+    "timing": "transcribed"
+   },
+   {
+    "text": "evading",
+    "s": 66.758,
+    "e": 67.098,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 67.098,
+    "e": 67.358,
+    "timing": "transcribed"
+   },
+   {
+    "text": "blockade.",
+    "s": 67.358,
+    "e": 67.738,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 8,
+  "kind": "text",
+  "start": 2054,
+  "frames": 233,
+  "shots": [
+   {
+    "start": 2054,
+    "frames": 115,
+    "queries": [
+     "oil barrels warehouse"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/oil-barrels-warehouse/38683852.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 129.0,
+    "query": "oil barrels warehouse",
+    "credit": {
+     "author": "Durga mani Iyer",
+     "url": "https://www.pexels.com/video/aerial-view-of-industrial-oil-refinery-38683852/"
+    },
+    "fit": 7,
+    "why": "Aerial view of an industrial refinery",
+    "judged": "vision"
+   },
+   {
+    "start": 2169,
+    "frames": 55,
+    "queries": [
+     "cargo ship at port"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cargo-ship-at-port/3289608.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 130.8,
+    "query": "cargo ship at port",
+    "credit": {
+     "author": "Isaac Orcino",
+     "url": "https://www.pexels.com/video/a-cargo-ships-with-containers-entering-the-harbor-3289608/"
+    },
+    "fit": 8,
+    "why": "Dark tanker moving across water",
+    "judged": "vision"
+   },
+   {
+    "start": 2224,
+    "frames": 63,
+    "queries": [
+     "blank data screen"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/blank-data-screen/6279151.mp4",
+    "in": 1.65,
+    "speed": 1.0,
+    "luma": 99.2,
+    "query": "blank data screen",
+    "credit": {
+     "author": "Artem Podrez",
+     "url": "https://www.pexels.com/video/laptop-screen-mockup-6279151/"
+    },
+    "fit": 8,
+    "why": "Laptop displays a blank white screen",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "But",
+    "s": 68.567,
+    "e": 68.688,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cargo",
+    "s": 68.688,
+    "e": 68.988,
+    "timing": "transcribed"
+   },
+   {
+    "text": "counts",
+    "s": 68.988,
+    "e": 69.308,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 69.308,
+    "e": 69.488,
+    "timing": "transcribed"
+   },
+   {
+    "text": "estimated",
+    "s": 69.488,
+    "e": 69.888,
+    "timing": "transcribed"
+   },
+   {
+    "text": "value",
+    "s": 69.888,
+    "e": 70.308,
+    "timing": "transcribed"
+   },
+   {
+    "text": "don\u2019t",
+    "s": 70.308,
+    "e": 70.648,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tell",
+    "s": 70.648,
+    "e": 70.848,
+    "timing": "transcribed"
+   },
+   {
+    "text": "us",
+    "s": 70.848,
+    "e": 71.008,
+    "timing": "transcribed"
+   },
+   {
+    "text": "how",
+    "s": 71.008,
+    "e": 71.208,
+    "timing": "transcribed"
+   },
+   {
+    "text": "many",
+    "s": 71.208,
+    "e": 71.388,
+    "timing": "transcribed"
+   },
+   {
+    "text": "barrels",
+    "s": 71.388,
+    "e": 71.668,
+    "timing": "transcribed"
+   },
+   {
+    "text": "are",
+    "s": 71.668,
+    "e": 71.888,
+    "timing": "transcribed"
+   },
+   {
+    "text": "getting",
+    "s": 71.888,
+    "e": 72.068,
+    "timing": "transcribed"
+   },
+   {
+    "text": "through",
+    "s": 72.068,
+    "e": 72.408,
+    "timing": "transcribed"
+   },
+   {
+    "text": "each",
+    "s": 72.408,
+    "e": 72.688,
+    "timing": "transcribed"
+   },
+   {
+    "text": "day;",
+    "s": 72.688,
+    "e": 72.988,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 73.541,
+    "e": 73.619,
+    "timing": "estimated"
+   },
+   {
+    "text": "reports",
+    "s": 73.619,
+    "e": 73.959,
+    "timing": "transcribed"
+   },
+   {
+    "text": "give",
+    "s": 73.959,
+    "e": 74.219,
+    "timing": "transcribed"
+   },
+   {
+    "text": "no",
+    "s": 74.219,
+    "e": 74.579,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "verified",
+    "s": 74.579,
+    "e": 75.059,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "daily",
+    "s": 75.059,
+    "e": 75.399,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "figure.",
+    "s": 75.399,
+    "e": 75.759,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 9,
+  "kind": "stat",
+  "start": 2287,
+  "frames": 271,
+  "shots": [
+   {
+    "start": 2287,
+    "frames": 149,
+    "queries": [
+     "Pentagon budget documents",
+     "government spending papers",
+     "military equipment warehouse"
+    ],
+    "punch": 58,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/pentagon-budget-documents/7247861.mp4",
+    "in": 4.9,
+    "speed": 1.0,
+    "luma": 132.1,
+    "query": "Pentagon budget documents",
+    "credit": {
+     "author": "Leeloo The First",
+     "url": "https://www.pexels.com/video/calculating-and-taking-notes-7247861/"
+    },
+    "fit": 6,
+    "why": "Hands calculate figures on paperwork",
+    "judged": "vision"
+   },
+   {
+    "start": 2436,
+    "frames": 122,
+    "queries": [
+     "Pentagon budget documents",
+     "government spending papers",
+     "military equipment warehouse"
+    ],
+    "punch": 17,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/government-spending-papers/6962511.mp4",
+    "in": 7.15,
+    "speed": 1.0,
+    "luma": 143.8,
+    "query": "government spending papers",
+    "credit": {
+     "author": "Eva Bronzini",
+     "url": "https://www.pexels.com/video/a-brown-papers-with-printed-text-6962511/"
+    },
+    "fit": 5,
+    "why": "Business and budget document covers",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "CNBC",
+    "s": 76.325,
+    "e": 76.711,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reports",
+    "s": 76.711,
+    "e": 77.311,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 77.311,
+    "e": 77.511,
+    "timing": "transcribed"
+   },
+   {
+    "text": "war",
+    "s": 77.511,
+    "e": 77.751,
+    "timing": "transcribed"
+   },
+   {
+    "text": "had",
+    "s": 77.751,
+    "e": 77.931,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cost",
+    "s": 77.931,
+    "e": 78.211,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 78.211,
+    "e": 78.431,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "than",
+    "s": 78.431,
+    "e": 78.591,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "forty-seven",
+    "s": 78.591,
+    "e": 79.111,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "billion",
+    "s": 79.111,
+    "e": 79.441,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "dollars",
+    "s": 79.441,
+    "e": 79.771,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "through",
+    "s": 79.771,
+    "e": 80.391,
+    "timing": "transcribed"
+   },
+   {
+    "text": "late",
+    "s": 80.391,
+    "e": 80.611,
+    "timing": "transcribed"
+   },
+   {
+    "text": "October,",
+    "s": 80.611,
+    "e": 81.091,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 81.696,
+    "e": 81.791,
+    "timing": "estimated"
+   },
+   {
+    "text": "more",
+    "s": 81.791,
+    "e": 82.011,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "than",
+    "s": 82.011,
+    "e": 82.211,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "twenty-nine",
+    "s": 82.211,
+    "e": 82.761,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "billion",
+    "s": 82.761,
+    "e": 83.111,
+    "timing": "estimated",
+    "em": true
+   },
+   {
+    "text": "more",
+    "s": 83.111,
+    "e": 83.511,
+    "timing": "transcribed"
+   },
+   {
+    "text": "projected",
+    "s": 83.511,
+    "e": 83.891,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 83.891,
+    "e": 84.191,
+    "timing": "transcribed"
+   },
+   {
+    "text": "munitions.",
+    "s": 84.191,
+    "e": 84.551,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 10,
+  "kind": "graphic",
+  "start": 2558,
+  "frames": 464,
+  "shots": [
+   {
+    "start": 2558,
+    "frames": 464,
+    "queries": null,
+    "punch": 129,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "That",
+    "s": 85.35,
+    "e": 85.569,
+    "timing": "transcribed"
+   },
+   {
+    "text": "price",
+    "s": 85.569,
+    "e": 85.849,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tag",
+    "s": 85.849,
+    "e": 86.109,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 86.109,
+    "e": 86.289,
+    "timing": "transcribed"
+   },
+   {
+    "text": "part",
+    "s": 86.289,
+    "e": 86.469,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 86.469,
+    "e": 86.609,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 86.609,
+    "e": 86.709,
+    "timing": "transcribed"
+   },
+   {
+    "text": "funding",
+    "s": 86.709,
+    "e": 86.949,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fight:",
+    "s": 86.949,
+    "e": 87.289,
+    "timing": "transcribed"
+   },
+   {
+    "text": "three",
+    "s": 87.859,
+    "e": 88.158,
+    "timing": "estimated"
+   },
+   {
+    "text": "Democratic",
+    "s": 88.158,
+    "e": 88.618,
+    "timing": "transcribed"
+   },
+   {
+    "text": "senators",
+    "s": 88.618,
+    "e": 88.978,
+    "timing": "transcribed"
+   },
+   {
+    "text": "proposed",
+    "s": 88.978,
+    "e": 89.598,
+    "timing": "transcribed"
+   },
+   {
+    "text": "blocking",
+    "s": 89.598,
+    "e": 90.078,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "Pentagon",
+    "s": 90.078,
+    "e": 90.478,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "funds",
+    "s": 90.478,
+    "e": 90.818,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "for",
+    "s": 90.818,
+    "e": 91.078,
+    "timing": "transcribed"
+   },
+   {
+    "text": "offensive",
+    "s": 91.078,
+    "e": 91.398,
+    "timing": "transcribed"
+   },
+   {
+    "text": "operations",
+    "s": 91.398,
+    "e": 92.058,
+    "timing": "transcribed"
+   },
+   {
+    "text": "against",
+    "s": 92.058,
+    "e": 92.358,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Iran",
+    "s": 92.358,
+    "e": 92.738,
+    "timing": "transcribed"
+   },
+   {
+    "text": "without",
+    "s": 93.17,
+    "e": 93.458,
+    "timing": "estimated"
+   },
+   {
+    "text": "congressional",
+    "s": 93.458,
+    "e": 93.878,
+    "timing": "transcribed"
+   },
+   {
+    "text": "authorization.",
+    "s": 93.878,
+    "e": 94.478,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Their",
+    "s": 95.242,
+    "e": 95.382,
+    "timing": "transcribed"
+   },
+   {
+    "text": "proposal",
+    "s": 95.382,
+    "e": 95.782,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 95.782,
+    "e": 96.042,
+    "timing": "transcribed"
+   },
+   {
+    "text": "still",
+    "s": 96.042,
+    "e": 96.342,
+    "timing": "transcribed"
+   },
+   {
+    "text": "allow",
+    "s": 96.342,
+    "e": 96.662,
+    "timing": "transcribed"
+   },
+   {
+    "text": "blockade",
+    "s": 96.662,
+    "e": 97.082,
+    "timing": "transcribed"
+   },
+   {
+    "text": "enforcement",
+    "s": 97.082,
+    "e": 97.562,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 97.562,
+    "e": 97.922,
+    "timing": "transcribed"
+   },
+   {
+    "text": "defense",
+    "s": 97.922,
+    "e": 98.222,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 98.222,
+    "e": 98.482,
+    "timing": "transcribed"
+   },
+   {
+    "text": "U.S.",
+    "s": 98.562,
+    "e": 98.722,
+    "timing": "transcribed"
+   },
+   {
+    "text": "personnel",
+    "s": 98.762,
+    "e": 99.142,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 99.142,
+    "e": 99.382,
+    "timing": "transcribed"
+   },
+   {
+    "text": "facilities",
+    "s": 99.382,
+    "e": 99.842,
+    "timing": "transcribed"
+   },
+   {
+    "text": "abroad.",
+    "s": 99.842,
+    "e": 100.202,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 11,
+  "kind": "graphic",
+  "start": 3022,
+  "frames": 312,
+  "shots": [
+   {
+    "start": 3022,
+    "frames": 312,
+    "queries": null,
+    "punch": 119,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "They",
+    "s": 100.846,
+    "e": 100.947,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sought",
+    "s": 100.947,
+    "e": 101.147,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 101.147,
+    "e": 101.327,
+    "timing": "transcribed"
+   },
+   {
+    "text": "attach",
+    "s": 101.327,
+    "e": 101.627,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 101.627,
+    "e": 101.807,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 101.807,
+    "e": 101.947,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 101.947,
+    "e": 102.087,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stopgap",
+    "s": 102.087,
+    "e": 102.487,
+    "timing": "transcribed"
+   },
+   {
+    "text": "bill",
+    "s": 102.487,
+    "e": 102.787,
+    "timing": "transcribed"
+   },
+   {
+    "text": "before",
+    "s": 102.787,
+    "e": 103.167,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 103.167,
+    "e": 103.467,
+    "timing": "transcribed"
+   },
+   {
+    "text": "eleventh,",
+    "s": 103.467,
+    "e": 104.534,
+    "timing": "estimated"
+   },
+   {
+    "text": "but",
+    "s": 104.535,
+    "e": 104.613,
+    "timing": "estimated"
+   },
+   {
+    "text": "it",
+    "s": 104.613,
+    "e": 104.733,
+    "timing": "transcribed"
+   },
+   {
+    "text": "isn\u2019t",
+    "s": 104.733,
+    "e": 105.033,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "enacted",
+    "s": 105.033,
+    "e": 105.433,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "policy.",
+    "s": 105.433,
+    "e": 105.893,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "On",
+    "s": 106.491,
+    "e": 106.631,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 106.631,
+    "e": 106.911,
+    "timing": "transcribed"
+   },
+   {
+    "text": "first,",
+    "s": 106.911,
+    "e": 107.271,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Trump",
+    "s": 107.744,
+    "e": 107.951,
+    "timing": "estimated"
+   },
+   {
+    "text": "said",
+    "s": 107.951,
+    "e": 108.191,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 108.191,
+    "e": 108.351,
+    "timing": "transcribed"
+   },
+   {
+    "text": "U.S.",
+    "s": 108.491,
+    "e": 108.671,
+    "timing": "transcribed"
+   },
+   {
+    "text": "wasn\u2019t",
+    "s": 108.671,
+    "e": 109.031,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seeking",
+    "s": 109.031,
+    "e": 109.291,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 109.291,
+    "e": 109.511,
+    "timing": "transcribed"
+   },
+   {
+    "text": "agreement",
+    "s": 109.511,
+    "e": 109.751,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 109.751,
+    "e": 110.031,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Iran.",
+    "s": 110.031,
+    "e": 110.331,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 12,
+  "kind": "end",
+  "start": 3334,
+  "frames": 617,
+  "shots": [
+   {
+    "start": 3334,
+    "frames": 275,
+    "queries": [
+     "cargo ship at sea"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/cargo-ship-at-sea/11395713.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 148.3,
+    "query": "cargo ship at sea",
+    "credit": {
+     "author": "Glenn Langhorst",
+     "url": "https://www.pexels.com/video/ship-sailing-on-sea-11395713/"
+    },
+    "fit": 8,
+    "why": "Tanker sailing across open water",
+    "judged": "vision"
+   },
+   {
+    "start": 3609,
+    "frames": 44,
+    "queries": [
+     "oil tanker waterway"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/oil-tanker-waterway/37231590.mp4",
+    "in": 18.4,
+    "speed": 1.0,
+    "luma": 137.4,
+    "query": "oil tanker waterway",
+    "credit": {
+     "author": "David Pickup |  Advertising & Marketing  \ud83c\uddec\ud83c\udde7",
+     "url": "https://www.pexels.com/video/aerial-view-of-cargo-ships-in-busy-sea-37231590/"
+    },
+    "fit": 9,
+    "why": "Many ships gathered in busy waters",
+    "judged": "vision"
+   },
+   {
+    "start": 3653,
+    "frames": 298,
+    "queries": [
+     "Senate chamber empty"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/oil-tanker-at-sea/4911815.mp4",
+    "speed": 1.0,
+    "query": "oil tanker at sea",
+    "credit": {
+     "author": "Esteban M",
+     "url": "https://www.pexels.com/video/an-oil-tanker-in-the-sea-4911815/"
+    },
+    "luma": 123.9,
+    "fit": 8,
+    "why": "Large tanker sailing at sunset",
+    "judged": "vision",
+    "in": 11.7,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 111.249,
+    "e": 111.39,
+    "timing": "transcribed"
+   },
+   {
+    "text": "takeaway:",
+    "s": 111.39,
+    "e": 111.71,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 112.237,
+    "e": 112.33,
+    "timing": "estimated"
+   },
+   {
+    "text": "blockade",
+    "s": 112.33,
+    "e": 112.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pressures",
+    "s": 112.63,
+    "e": 113.09,
+    "timing": "transcribed"
+   },
+   {
+    "text": "traffic",
+    "s": 113.09,
+    "e": 113.49,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 113.49,
+    "e": 113.75,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Iranian",
+    "s": 113.75,
+    "e": 114.05,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ports,",
+    "s": 114.05,
+    "e": 114.45,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 114.941,
+    "e": 115.13,
+    "timing": "estimated"
+   },
+   {
+    "text": "every",
+    "s": 115.13,
+    "e": 115.49,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ship",
+    "s": 115.49,
+    "e": 115.67,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 115.67,
+    "e": 115.85,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Hormuz,",
+    "s": 115.85,
+    "e": 116.25,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 116.795,
+    "e": 116.95,
+    "timing": "estimated"
+   },
+   {
+    "text": "cargo",
+    "s": 116.95,
+    "e": 117.21,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reports",
+    "s": 117.21,
+    "e": 117.63,
+    "timing": "transcribed"
+   },
+   {
+    "text": "don\u2019t",
+    "s": 117.63,
+    "e": 117.95,
+    "timing": "transcribed"
+   },
+   {
+    "text": "prove",
+    "s": 117.95,
+    "e": 118.19,
+    "timing": "transcribed"
+   },
+   {
+    "text": "how",
+    "s": 118.19,
+    "e": 118.43,
+    "timing": "transcribed"
+   },
+   {
+    "text": "much",
+    "s": 118.43,
+    "e": 118.57,
+    "timing": "transcribed"
+   },
+   {
+    "text": "oil",
+    "s": 118.57,
+    "e": 118.83,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gets",
+    "s": 118.83,
+    "e": 119.05,
+    "timing": "transcribed"
+   },
+   {
+    "text": "through.",
+    "s": 119.05,
+    "e": 119.37,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Watch",
+    "s": 119.953,
+    "e": 120.173,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 120.173,
+    "e": 120.413,
+    "timing": "transcribed"
+   },
+   {
+    "text": "verified",
+    "s": 120.413,
+    "e": 120.793,
+    "timing": "transcribed"
+   },
+   {
+    "text": "daily",
+    "s": 120.793,
+    "e": 121.133,
+    "timing": "transcribed"
+   },
+   {
+    "text": "volumes",
+    "s": 121.133,
+    "e": 121.553,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 121.553,
+    "e": 121.853,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Congress\u2019s",
+    "s": 121.853,
+    "e": 122.393,
+    "timing": "transcribed"
+   },
+   {
+    "text": "final",
+    "s": 122.393,
+    "e": 122.673,
+    "timing": "transcribed"
+   },
+   {
+    "text": "funding",
+    "s": 122.673,
+    "e": 123.033,
+    "timing": "transcribed"
+   },
+   {
+    "text": "decision.",
+    "s": 123.033,
+    "e": 123.353,
+    "timing": "transcribed"
+   },
+   {
+    "text": "What",
+    "s": 124.035,
+    "e": 124.238,
+    "timing": "estimated"
+   },
+   {
+    "text": "would",
+    "s": 124.238,
+    "e": 124.398,
+    "timing": "transcribed"
+   },
+   {
+    "text": "change",
+    "s": 124.398,
+    "e": 124.638,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 124.638,
+    "e": 124.818,
+    "timing": "transcribed"
+   },
+   {
+    "text": "view",
+    "s": 124.818,
+    "e": 124.978,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more:",
+    "s": 124.978,
+    "e": 125.278,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 125.278,
+    "e": 125.935,
+    "timing": "transcribed"
+   },
+   {
+    "text": "verified",
+    "s": 125.935,
+    "e": 126.355,
+    "timing": "transcribed"
+   },
+   {
+    "text": "daily",
+    "s": 126.355,
+    "e": 126.695,
+    "timing": "transcribed"
+   },
+   {
+    "text": "oil",
+    "s": 126.695,
+    "e": 127.035,
+    "timing": "transcribed"
+   },
+   {
+    "text": "volume,",
+    "s": 127.035,
+    "e": 127.455,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 127.836,
+    "e": 127.935,
+    "timing": "estimated"
+   },
+   {
+    "text": "Congress\u2019s",
+    "s": 127.935,
+    "e": 128.515,
+    "timing": "transcribed"
+   },
+   {
+    "text": "final",
+    "s": 128.515,
+    "e": 128.775,
+    "timing": "transcribed"
+   },
+   {
+    "text": "funding",
+    "s": 128.775,
+    "e": 129.135,
+    "timing": "transcribed"
+   },
+   {
+    "text": "vote?",
+    "s": 129.135,
+    "e": 129.415,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]

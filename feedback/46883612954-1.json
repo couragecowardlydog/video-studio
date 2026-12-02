@@ -1,0 +1,325 @@
+{
+  "at": "2026-12-02T13:24:59.482635+00:00",
+  "workflow_run_id": "46883612954",
+  "status": "success",
+  "url": "https://github.com/couragecowardlydog/video-studio/actions/runs/46883612954",
+  "log_excerpt": "uw6r/calm-bed/manifest.json' mode='r' encoding='UTF-8'>\n  cached = [i for i in json.load(open(manifest)) if os.path.exists(i[\"path\"])]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n    music: nothing >= 90s for 'calm documentary bed'; looping a shorter track\n    ! music bed skipped (narration only): Freesound unreachable (HTTP Error 403: Forbidden) and nothing cached for 'calm'\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 403: 'Forbidden'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp698ku94r/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 302: 'redirect'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp5mm3coma/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpcriiy677/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpi5crtn3o/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpf0qwq__h/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpk082g408/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpks9ot5bx/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmppxzaer0c/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpaxutiwah/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpaf9nby3k/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp0d_bq14z/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp5uk9m58p/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:1421: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjwqcw7xu/evolution/proposals/graphic_weather_radar.md' mode='r' encoding='UTF-8'>\n  text = open(path).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:691: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpwiuzwjwf/runs/20261202-183754-786d/report.md' mode='r' encoding='UTF-8'>\n  report = open(os.path.join(memory.run_dir(m[\"run_id\"]), \"report.md\")).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n----------------------------------------------------------------------\nRan 369 tests in 12.710s\n\nOK\nok    openai     ok\nok    tavily     ok\nok    pexels     ok\nok    freesound  ok\nok    facebook   Signal & Story\nok    ffmpeg     \nok    ffprobe    \nok    fonts      LiberationSans-Bold.ttf\nready\nautopost: 3/27 posted today; making a reel\nStudio run 20261202-183757-2792 [lean]  (trace: state/runs/20261202-183757-2792/trace.jsonl)\n1/11 Pick the story (showrunner)\n    U.S.\u2013Iran blockade and oil flows through the Strait of Hormuz -> explainer (concern), suitability 6/10\n    host Maya Chen \u2014 News & explainers (warm); playbook explainer v1 (champion)\n2/11 Evidence pack (researchers + fact desk)\n    5 desks (researcher agents), 25 searches, 32 pages read, 16 cited sources\n    27 facts (15 with figures); answers 7/7 viewer questions\n3/11 Story spine (treatment) (story editor)\n    Reports of Iranian energy cargoes getting through a U.S. blockade expose the difference between pressuring traffic to Iranian ports and sealing the Strait of Hormuz, just as Congress debates war funding.\n    12 beats, ~102s (~217-293 words); 102s: publishable on youtube_shorts, instagram_reels; outside the upload window for facebook_reels (max 90s) (publish manually or trim in a later edit)\n4/11 Script, verified (writer + critic + cold viewer)\n    draft 1: 7.47/10, 0 lint, 0 unsupported, 332 words\n6/11 Voice direction (sound designer)\n7/11 Voice track (narrator)\n    129.1s of narration (treatment estimated 102s); 135s: publishable on youtube_shorts, instagram_reels; outside the upload window for facebook_reels (max 90s) (publish manually or trim in a later edit)\n8/11 Picture edit (director)\n    graphics: map, counter, counter, counter, steps, steps, two_paths, timeline\n9/11 Assemble and render (renderer)\n    state/runs/20261202-183757-2792/story.json\n10/11 Media QA and thumbnail (qa gates)\n    PASS  media.exists                 None\n    PASS  media.has_video              None\n    PASS  media.has_audio              None\n    PASS  media.audio_level            -17.0\n    PASS  media.silence                0.0\n    FAIL  media.duration               131.73\n    PASS  media.resolution             1080x1920\n    PASS  media.black_frames           0.003\n    PASS  media.narration_alignment    0.985\n    PASS  footage.relevance            5\n11/11 Publish (publicist + Facebook)\n    published: https://www.facebook.com/785181401354679/videos/2598393240666404\n  retrospective: 2 lesson(s) for writer\n\nDELIVERED  cost $0.3628  \nreport: state/runs/20261202-183757-2792/report.md\n{\"insights\": {\"snapshots\": 0, \"errors\": [], \"matured\": [], \"reviews\": 0}, \"action\": \"ran\", \"run_id\": \"20261202-183757-2792\", \"status\": \"delivered\", \"posted\": \"published\", \"cost_usd\": 0.362774}\n",
+  "runs": [
+    {
+      "run_id": "20261202-183757-2792",
+      "started": "2026-12-02T18:37:58",
+      "finished": "2026-12-02T18:54:59",
+      "status": "delivered",
+      "reason": null,
+      "cost_usd": 0.362774,
+      "critic": {
+        "weighted": 6.98,
+        "scores": {
+          "hook": 8,
+          "clarity": 6,
+          "emotional_arc": 6,
+          "value": 7,
+          "novelty": 8,
+          "factuality": 8,
+          "pacing": 5,
+          "cta": 7
+        },
+        "issues": [
+          {
+            "id": "n1",
+            "beat": 4,
+            "criterion": "pacing",
+            "severity": "major",
+            "problem": "The 65% transit decline adds another scale figure, but its relevance to the reported cargoes or the blockade\u2019s port-focused scope is not explained. It interrupts the mechanism before the script returns to the ceasefire and blockade chronology.",
+            "fix": "Cut the line, or connect it explicitly: \u201cEven so, Strait transits remained about 65% below pre-conflict levels, the UN reported\u2014showing that traffic through Hormuz is still heavily disrupted.\u201d"
+          },
+          {
+            "id": "n2",
+            "beat": 3,
+            "criterion": "value",
+            "severity": "minor",
+            "problem": "The 2% U.S. import figure gives viewers a useful scale comparison, but the narration stops short of saying what that means for them. The earlier fuel-cost context is gone, so the personal stake feels incomplete.",
+            "fix": "Add a careful implication: \u201cThat\u2019s a small direct share for U.S. consumption, though wider energy disruptions\u2014not this blockade alone\u2014have been linked to higher fuel costs.\u201d"
+          }
+        ],
+        "unsupported_claims": [],
+        "lint": [],
+        "strongest_moment": "The hook\u2019s contrast between more than 180 reported energy-product cargoes and stopped large crude tankers opens a clear, surprising question that the later daily-volume caveat answers.",
+        "ship_condition": "Cut or clearly connect the 65% transit statistic, and restore a concise, carefully scoped line explaining what the U.S. import share does\u2014and does not\u2014mean for viewers\u2019 fuel costs."
+      },
+      "gates": [
+        {
+          "gate": "script.lint",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.words",
+          "ok": true,
+          "value": 338,
+          "threshold": null,
+          "severity": "warn",
+          "detail": "no length limit: the story sets its own length"
+        },
+        {
+          "gate": "script.critic_score",
+          "ok": true,
+          "value": 6.98,
+          "threshold": 5.0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.blockers",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.factuality",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.cold_viewer",
+          "ok": true,
+          "value": "The U.S. blockade targets traffic to and from Iranian ports, yet reports say more than 180 cargoes of Iranian energy goods were exported during it, while the reports do not establish how much oil got through each day.",
+          "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+          "severity": "block",
+          "detail": "The script gives concrete trade, energy-use, and cost figures and explains the key distinction between cargo reports and verified daily oil volumes."
+        },
+        {
+          "gate": "script.moderation",
+          "ok": true,
+          "value": [],
+          "threshold": [],
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "track.duration",
+          "ok": false,
+          "value": 129.06,
+          "threshold": [
+            "youtube_shorts",
+            "instagram_reels"
+          ],
+          "severity": "warn",
+          "detail": "135s: publishable on youtube_shorts, instagram_reels; outside the upload window for facebook_reels (max 90s) (publish manually or trim in a later edit)"
+        },
+        {
+          "gate": "media.exists",
+          "ok": true,
+          "value": null,
+          "threshold": null,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "media.has_video",
+          "ok": true,
+          "value": null,
+          "threshold": null,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "media.has_audio",
+          "ok": true,
+          "value": null,
+          "threshold": null,
+          "severity": "block",
+          "detail": "no audio stream: video would ship silent"
+        },
+        {
+          "gate": "media.audio_level",
+          "ok": true,
+          "value": -17.0,
+          "threshold": -40,
+          "severity": "block",
+          "detail": "mean volume (dB)"
+        },
+        {
+          "gate": "media.silence",
+          "ok": true,
+          "value": 0.0,
+          "threshold": 0.35,
+          "severity": "block",
+          "detail": "fraction of runtime below -45 dB"
+        },
+        {
+          "gate": "media.duration",
+          "ok": false,
+          "value": 131.73,
+          "threshold": [
+            "youtube_shorts",
+            "instagram_reels"
+          ],
+          "severity": "warn",
+          "detail": "132s: publishable on youtube_shorts, instagram_reels; outside the upload window for facebook_reels (max 90s) (publish manually or trim in a later edit)"
+        },
+        {
+          "gate": "media.resolution",
+          "ok": true,
+          "value": "1080x1920",
+          "threshold": "1080x1920",
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "media.black_frames",
+          "ok": true,
+          "value": 0.003,
+          "threshold": 0.05,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "media.narration_alignment",
+          "ok": true,
+          "value": 0.985,
+          "threshold": 0.85,
+          "severity": "block",
+          "detail": "share of script words found in the narration audio"
+        },
+        {
+          "gate": "footage.relevance",
+          "ok": true,
+          "value": 5,
+          "threshold": 5,
+          "severity": "warn",
+          "detail": ""
+        }
+      ],
+      "writing_attempts": [
+        {
+          "attempt": 1,
+          "weighted": 7.47,
+          "lint": 0,
+          "unsupported": 0,
+          "scores": {
+            "hook": 8,
+            "clarity": 7,
+            "emotional_arc": 7,
+            "value": 8,
+            "novelty": 8,
+            "factuality": 8,
+            "pacing": 6,
+            "cta": 6
+          },
+          "notes": 4
+        },
+        {
+          "attempt": 2,
+          "weighted": 6.98,
+          "lint": 0,
+          "unsupported": 0,
+          "scores": {
+            "hook": 8,
+            "clarity": 6,
+            "emotional_arc": 6,
+            "value": 7,
+            "novelty": 8,
+            "factuality": 8,
+            "pacing": 5,
+            "cta": 7
+          },
+          "notes": 2,
+          "quality_repair": true
+        }
+      ],
+      "cold_viewer": {
+        "understood": true,
+        "retell": "The U.S. blockade targets traffic to and from Iranian ports, yet reports say more than 180 cargoes of Iranian energy goods were exported during it, while the reports do not establish how much oil got through each day.",
+        "opening_promise": "The opening establishes the story as Iranian energy exports continuing during the U.S. blockade, despite large crude tankers being stopped.",
+        "ending_payoff": "The ending restates that the blockade is about traffic to Iranian ports\u2014not every ship in Hormuz\u2014and that cargo reports do not prove daily oil volumes; it points to verified volumes and Congress\u2019s funding decision as the next things to watch.",
+        "confusion": "",
+        "learned": "The Journal\u2019s reported cargoes were estimated to be worth about $1 billion, but the script says that estimate does not show how many barrels got through each day.",
+        "number": "More than 180 reported cargoes of Iranian energy goods exported during the blockade.",
+        "answers": [
+          {
+            "id": "what",
+            "heard": "A U.S. blockade of ships entering or leaving Iranian ports, alongside reports of Iranian energy cargoes being exported during it."
+          },
+          {
+            "id": "how",
+            "heard": "It targets traffic to and from Iranian ports, not every ship crossing the Strait of Hormuz. Some cargoes transferred between ships, and the U.S. says receiving vessels could be stopped as evading the blockade."
+          },
+          {
+            "id": "why_now",
+            "heard": "After the April 7 ceasefire, Iran tried to route ships through its territorial waters and attacked ships that did not comply; the U.S. responded with a blockade. The script also describes a congressional funding proposal and Trump\u2019s December 1 statement."
+          },
+          {
+            "id": "scale",
+            "heard": "More than 180 reported cargoes, estimated by the Journal to be worth about $1 billion. The script gives no verified daily volume of oil getting through."
+          },
+          {
+            "id": "you",
+            "heard": "Hormuz carried about one-fifth of global petroleum-liquids use in the first half of 2025; imports through it were about 2% of U.S. petroleum-liquids use in 2024."
+          },
+          {
+            "id": "myth",
+            "heard": "The blockade does not cover every ship crossing Hormuz, and reported cargo counts or value do not prove how much oil gets through each day."
+          },
+          {
+            "id": "next",
+            "heard": "Watch for verified daily oil volumes and Congress\u2019s final funding decision. The proposal sought attachment to a stopgap bill before December 11, but was not enacted policy."
+          }
+        ],
+        "presenter": "Maya Chen, for Signal and Story.",
+        "worth_following": true,
+        "why": "The script gives concrete trade, energy-use, and cost figures and explains the key distinction between cargo reports and verified daily oil volumes.",
+        "readings": "1/1 clear",
+        "unanswered": [],
+        "unspoken_figures": {}
+      },
+      "retrospective": {
+        "summary": "The video\u2019s quality was decided by a strong, understandable explanation of the blockade\u2019s limits and the uncertainty around reported cargoes. Its weaker pacing came from figures that interrupted the mechanism or lacked a clear audience payoff.",
+        "blame": [
+          {
+            "agent": "writer",
+            "failure": "The 65% transit decline was not tied clearly to the blockade\u2019s scope or the reported cargoes, disrupting the explanation\u2019s flow.",
+            "severity": "minor"
+          },
+          {
+            "agent": "writer",
+            "failure": "The U.S. import comparison did not complete the audience-facing point, and the fuel-cost context that could have supported it was absent.",
+            "severity": "minor"
+          }
+        ],
+        "lessons": [
+          {
+            "id": "L-37ccd7ca0c",
+            "agent": "writer",
+            "lesson": "In an explainer, keep scale figures only when their connection to the central mechanism is explicit; explain what a transit statistic measures and how it relates to the reported activity before inserting it.",
+            "evidence": "The critic found that the 65% transit decline\u2019s relevance to the cargoes or the blockade\u2019s port-focused scope was unexplained, interrupting the mechanism before the chronology resumed."
+          },
+          {
+            "id": "L-f5241f3ae3",
+            "agent": "writer",
+            "lesson": "When using a comparison to establish audience stakes, state what it means for viewers and preserve the supporting context that makes that implication understandable.",
+            "evidence": "The critic found that the 2% U.S. import figure gave useful scale but the script did not explain what it meant for viewers; the earlier fuel-cost context was gone, leaving the personal stake incomplete."
+          }
+        ]
+      },
+      "errors": [],
+      "notes": [
+        "showrunner risk: Do not imply the blockade has stopped all shipping or that the reported oil flows are quantified; the headlines only say oil is slipping or trickling through.",
+        "showrunner risk: Keep the Senate funding move distinct from enacted policy; the headline says lawmakers are moving to curb funds.",
+        "showrunner risk: Attribute the statement about not seeking an agreement to Trump, and avoid presenting it as a settled description of all U.S. policy.",
+        "showrunner risk: Conflict reporting is fast-moving; avoid adding operational details, casualty claims, or economic consequences not stated in the selected headlines.",
+        "script received one bounded quality repair before the final comprehension check",
+        "beat 6: graphic dropped (numbers [1.0] are not in the vo or the dossier); kept stat",
+        "beat 9: graphic dropped (numbers [47.0] are not in the vo or the dossier); kept stat"
+      ]
+    }
+  ]
+}
