@@ -1,0 +1,2280 @@
+{
+ "audio": "/home/runner/work/video-studio/video-studio/state/runs/20261202-170609-3ef6/build/vo_edit_cf934e38b6a0.wav",
+ "onsets": [
+  0.0,
+  8.626,
+  18.807,
+  26.269,
+  42.088,
+  59.843,
+  73.14,
+  83.319,
+  88.774,
+  106.354,
+  111.595,
+  117.52,
+  123.323
+ ],
+ "lines": [
+  [
+   {
+    "text": "More",
+    "s": 0.0,
+    "e": 0.24,
+    "timing": "transcribed"
+   },
+   {
+    "text": "than",
+    "s": 0.24,
+    "e": 0.54,
+    "timing": "transcribed"
+   },
+   {
+    "text": "eight",
+    "s": 0.54,
+    "e": 1.05,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 1.05,
+    "e": 1.56,
+    "timing": "estimated"
+   },
+   {
+    "text": "seventy-nine",
+    "s": 1.56,
+    "e": 2.07,
+    "timing": "estimated"
+   },
+   {
+    "text": "thousand",
+    "s": 2.07,
+    "e": 2.58,
+    "timing": "estimated"
+   },
+   {
+    "text": "AI",
+    "s": 2.58,
+    "e": 2.96,
+    "timing": "transcribed"
+   },
+   {
+    "text": "chips",
+    "s": 2.96,
+    "e": 3.34,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 3.34,
+    "e": 3.94,
+    "timing": "transcribed"
+   },
+   {
+    "text": "approved",
+    "s": 3.94,
+    "e": 4.36,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 4.36,
+    "e": 4.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sale",
+    "s": 4.64,
+    "e": 4.9,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 4.9,
+    "e": 5.14,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chinese",
+    "s": 5.14,
+    "e": 5.52,
+    "timing": "transcribed"
+   },
+   {
+    "text": "companies\u2014but",
+    "s": 6.499,
+    "e": 6.58,
+    "timing": "estimated"
+   },
+   {
+    "text": "that",
+    "s": 6.58,
+    "e": 6.78,
+    "timing": "transcribed"
+   },
+   {
+    "text": "does",
+    "s": 6.78,
+    "e": 6.92,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 6.92,
+    "e": 7.2,
+    "timing": "transcribed"
+   },
+   {
+    "text": "mean",
+    "s": 7.2,
+    "e": 7.42,
+    "timing": "transcribed"
+   },
+   {
+    "text": "they",
+    "s": 7.42,
+    "e": 7.66,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shipped.",
+    "s": 7.66,
+    "e": 7.98,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "I'm",
+    "s": 8.626,
+    "e": 8.86,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Maya",
+    "s": 8.86,
+    "e": 9.06,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chen,",
+    "s": 9.06,
+    "e": 9.3,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 9.3,
+    "e": 9.72,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Signal",
+    "s": 9.72,
+    "e": 10.02,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 10.02,
+    "e": 10.26,
+    "timing": "estimated"
+   },
+   {
+    "text": "Story.",
+    "s": 10.26,
+    "e": 10.58,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Nvidia",
+    "s": 11.266,
+    "e": 11.52,
+    "timing": "estimated"
+   },
+   {
+    "text": "makes",
+    "s": 11.52,
+    "e": 11.98,
+    "timing": "transcribed"
+   },
+   {
+    "text": "processors",
+    "s": 11.98,
+    "e": 12.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "used",
+    "s": 12.64,
+    "e": 13.12,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 13.12,
+    "e": 13.36,
+    "timing": "transcribed"
+   },
+   {
+    "text": "modern",
+    "s": 13.36,
+    "e": 13.58,
+    "timing": "transcribed"
+   },
+   {
+    "text": "AI,",
+    "s": 13.58,
+    "e": 13.98,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 14.526,
+    "e": 14.64,
+    "timing": "estimated"
+   },
+   {
+    "text": "U.S.",
+    "s": 14.9,
+    "e": 15.08,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rules",
+    "s": 15.08,
+    "e": 15.4,
+    "timing": "transcribed"
+   },
+   {
+    "text": "restrict",
+    "s": 15.4,
+    "e": 15.88,
+    "timing": "transcribed"
+   },
+   {
+    "text": "some",
+    "s": 15.88,
+    "e": 16.28,
+    "timing": "transcribed"
+   },
+   {
+    "text": "advanced",
+    "s": 16.28,
+    "e": 16.72,
+    "timing": "transcribed"
+   },
+   {
+    "text": "chips",
+    "s": 16.72,
+    "e": 17.14,
+    "timing": "transcribed"
+   },
+   {
+    "text": "going",
+    "s": 17.14,
+    "e": 17.6,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 17.6,
+    "e": 17.82,
+    "timing": "transcribed"
+   },
+   {
+    "text": "China.",
+    "s": 17.82,
+    "e": 18.12,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Commerce",
+    "s": 18.807,
+    "e": 19.108,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 19.108,
+    "e": 19.348,
+    "timing": "transcribed"
+   },
+   {
+    "text": "authorize",
+    "s": 19.348,
+    "e": 19.828,
+    "timing": "transcribed"
+   },
+   {
+    "text": "particular",
+    "s": 19.828,
+    "e": 20.388,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sales,",
+    "s": 20.388,
+    "e": 20.908,
+    "timing": "transcribed"
+   },
+   {
+    "text": "so",
+    "s": 21.268,
+    "e": 21.448,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 21.448,
+    "e": 21.608,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 21.608,
+    "e": 21.728,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 21.728,
+    "e": 21.888,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fight",
+    "s": 21.888,
+    "e": 22.068,
+    "timing": "transcribed"
+   },
+   {
+    "text": "over",
+    "s": 22.068,
+    "e": 22.368,
+    "timing": "transcribed"
+   },
+   {
+    "text": "market",
+    "s": 22.368,
+    "e": 22.688,
+    "timing": "transcribed"
+   },
+   {
+    "text": "access",
+    "s": 22.688,
+    "e": 23.128,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 23.128,
+    "e": 23.728,
+    "timing": "transcribed"
+   },
+   {
+    "text": "whether",
+    "s": 23.728,
+    "e": 23.948,
+    "timing": "transcribed"
+   },
+   {
+    "text": "controls",
+    "s": 23.948,
+    "e": 24.468,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 24.468,
+    "e": 24.708,
+    "timing": "transcribed"
+   },
+   {
+    "text": "prevent",
+    "s": 24.708,
+    "e": 25.088,
+    "timing": "transcribed"
+   },
+   {
+    "text": "diversion.",
+    "s": 25.088,
+    "e": 25.528,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Why",
+    "s": 26.269,
+    "e": 26.482,
+    "timing": "transcribed"
+   },
+   {
+    "text": "now:",
+    "s": 26.482,
+    "e": 26.782,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Jensen",
+    "s": 27.206,
+    "e": 27.522,
+    "timing": "estimated"
+   },
+   {
+    "text": "Huang",
+    "s": 27.522,
+    "e": 27.862,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 27.862,
+    "e": 28.082,
+    "timing": "transcribed"
+   },
+   {
+    "text": "just",
+    "s": 28.082,
+    "e": 28.302,
+    "timing": "transcribed"
+   },
+   {
+    "text": "faced",
+    "s": 28.302,
+    "e": 28.582,
+    "timing": "transcribed"
+   },
+   {
+    "text": "nearly",
+    "s": 28.582,
+    "e": 28.942,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twelve",
+    "s": 28.942,
+    "e": 29.262,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hours",
+    "s": 29.262,
+    "e": 29.562,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 29.562,
+    "e": 29.742,
+    "timing": "transcribed"
+   },
+   {
+    "text": "questioning,",
+    "s": 29.742,
+    "e": 30.122,
+    "timing": "transcribed"
+   },
+   {
+    "text": "under",
+    "s": 30.522,
+    "e": 30.762,
+    "timing": "transcribed"
+   },
+   {
+    "text": "oath,",
+    "s": 30.762,
+    "e": 31.082,
+    "timing": "transcribed"
+   },
+   {
+    "text": "behind",
+    "s": 31.442,
+    "e": 31.742,
+    "timing": "transcribed"
+   },
+   {
+    "text": "closed",
+    "s": 31.742,
+    "e": 32.102,
+    "timing": "transcribed"
+   },
+   {
+    "text": "doors.",
+    "s": 32.102,
+    "e": 32.522,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Republican",
+    "s": 33.122,
+    "e": 33.522,
+    "timing": "transcribed"
+   },
+   {
+    "text": "committee",
+    "s": 33.522,
+    "e": 33.862,
+    "timing": "transcribed"
+   },
+   {
+    "text": "leaders",
+    "s": 33.862,
+    "e": 34.242,
+    "timing": "transcribed"
+   },
+   {
+    "text": "called",
+    "s": 34.242,
+    "e": 34.482,
+    "timing": "transcribed"
+   },
+   {
+    "text": "his",
+    "s": 34.482,
+    "e": 34.642,
+    "timing": "transcribed"
+   },
+   {
+    "text": "answers",
+    "s": 34.642,
+    "e": 34.982,
+    "timing": "transcribed"
+   },
+   {
+    "text": "evasive,",
+    "s": 34.982,
+    "e": 35.642,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 36.137,
+    "e": 36.242,
+    "timing": "estimated"
+   },
+   {
+    "text": "some",
+    "s": 36.242,
+    "e": 36.482,
+    "timing": "transcribed"
+   },
+   {
+    "text": "House",
+    "s": 36.482,
+    "e": 36.722,
+    "timing": "transcribed"
+   },
+   {
+    "text": "lawmakers",
+    "s": 36.722,
+    "e": 37.142,
+    "timing": "transcribed"
+   },
+   {
+    "text": "called",
+    "s": 37.142,
+    "e": 37.582,
+    "timing": "transcribed"
+   },
+   {
+    "text": "his",
+    "s": 37.582,
+    "e": 37.782,
+    "timing": "transcribed"
+   },
+   {
+    "text": "conduct",
+    "s": 37.782,
+    "e": 38.182,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cwillful",
+    "s": 38.182,
+    "e": 38.502,
+    "timing": "transcribed"
+   },
+   {
+    "text": "blindness\u201d\u2014a",
+    "s": 39.738,
+    "e": 39.822,
+    "timing": "estimated"
+   },
+   {
+    "text": "criticism,",
+    "s": 39.822,
+    "e": 40.222,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 40.707,
+    "e": 40.902,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 40.902,
+    "e": 41.042,
+    "timing": "transcribed"
+   },
+   {
+    "text": "finding.",
+    "s": 41.042,
+    "e": 41.322,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Huang",
+    "s": 42.088,
+    "e": 42.289,
+    "timing": "transcribed"
+   },
+   {
+    "text": "said",
+    "s": 42.289,
+    "e": 42.589,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he",
+    "s": 42.589,
+    "e": 42.749,
+    "timing": "transcribed"
+   },
+   {
+    "text": "didn't",
+    "s": 42.749,
+    "e": 43.049,
+    "timing": "transcribed"
+   },
+   {
+    "text": "believe",
+    "s": 43.049,
+    "e": 43.289,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he",
+    "s": 43.289,
+    "e": 43.529,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gave",
+    "s": 43.529,
+    "e": 43.689,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sensitive",
+    "s": 43.689,
+    "e": 44.129,
+    "timing": "transcribed"
+   },
+   {
+    "text": "information",
+    "s": 44.129,
+    "e": 44.569,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 44.569,
+    "e": 44.949,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 44.949,
+    "e": 45.049,
+    "timing": "transcribed"
+   },
+   {
+    "text": "alleged",
+    "s": 45.049,
+    "e": 45.369,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chinese",
+    "s": 45.369,
+    "e": 45.869,
+    "timing": "transcribed"
+   },
+   {
+    "text": "spy;",
+    "s": 45.869,
+    "e": 46.169,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that's",
+    "s": 46.8,
+    "e": 47.129,
+    "timing": "estimated"
+   },
+   {
+    "text": "his",
+    "s": 47.129,
+    "e": 47.209,
+    "timing": "transcribed"
+   },
+   {
+    "text": "account,",
+    "s": 47.209,
+    "e": 47.569,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 47.989,
+    "e": 48.249,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 48.249,
+    "e": 48.409,
+    "timing": "transcribed"
+   },
+   {
+    "text": "established",
+    "s": 48.409,
+    "e": 48.829,
+    "timing": "transcribed"
+   },
+   {
+    "text": "finding.",
+    "s": 48.829,
+    "e": 49.269,
+    "timing": "transcribed"
+   },
+   {
+    "text": "The",
+    "s": 49.845,
+    "e": 49.929,
+    "timing": "estimated"
+   },
+   {
+    "text": "White",
+    "s": 49.929,
+    "e": 50.089,
+    "timing": "transcribed"
+   },
+   {
+    "text": "House",
+    "s": 50.089,
+    "e": 50.349,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 50.349,
+    "e": 50.609,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Commerce",
+    "s": 50.609,
+    "e": 51.009,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Secretary",
+    "s": 51.009,
+    "e": 51.429,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Howard",
+    "s": 51.429,
+    "e": 51.929,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Lutnick",
+    "s": 51.929,
+    "e": 52.349,
+    "timing": "transcribed"
+   },
+   {
+    "text": "will",
+    "s": 52.72,
+    "e": 52.809,
+    "timing": "estimated"
+   },
+   {
+    "text": "testify",
+    "s": 52.809,
+    "e": 53.269,
+    "timing": "transcribed"
+   },
+   {
+    "text": "after",
+    "s": 53.269,
+    "e": 53.629,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 53.629,
+    "e": 53.809,
+    "timing": "transcribed"
+   },
+   {
+    "text": "subpoena",
+    "s": 53.809,
+    "e": 54.029,
+    "timing": "transcribed"
+   },
+   {
+    "text": "threat,",
+    "s": 54.029,
+    "e": 54.389,
+    "timing": "transcribed"
+   },
+   {
+    "text": "though",
+    "s": 54.912,
+    "e": 55.069,
+    "timing": "estimated"
+   },
+   {
+    "text": "another",
+    "s": 55.429,
+    "e": 55.449,
+    "timing": "transcribed"
+   },
+   {
+    "text": "report",
+    "s": 55.449,
+    "e": 55.869,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 55.869,
+    "e": 56.129,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he",
+    "s": 56.129,
+    "e": 56.309,
+    "timing": "transcribed"
+   },
+   {
+    "text": "withdrew",
+    "s": 56.309,
+    "e": 56.689,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 57.163,
+    "e": 57.229,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 57.229,
+    "e": 57.349,
+    "timing": "transcribed"
+   },
+   {
+    "text": "different",
+    "s": 57.349,
+    "e": 57.649,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Commerce",
+    "s": 57.649,
+    "e": 58.009,
+    "timing": "transcribed"
+   },
+   {
+    "text": "official",
+    "s": 58.009,
+    "e": 58.389,
+    "timing": "transcribed"
+   },
+   {
+    "text": "was",
+    "s": 58.389,
+    "e": 58.549,
+    "timing": "transcribed"
+   },
+   {
+    "text": "called",
+    "s": 58.549,
+    "e": 58.789,
+    "timing": "transcribed"
+   },
+   {
+    "text": "instead.",
+    "s": 58.789,
+    "e": 59.189,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "By",
+    "s": 59.843,
+    "e": 59.944,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 59.944,
+    "e": 60.084,
+    "timing": "transcribed"
+   },
+   {
+    "text": "numbers:",
+    "s": 60.084,
+    "e": 60.444,
+    "timing": "transcribed"
+   },
+   {
+    "text": "CNBC,",
+    "s": 60.824,
+    "e": 61.084,
+    "timing": "transcribed"
+   },
+   {
+    "text": "citing",
+    "s": 61.444,
+    "e": 61.704,
+    "timing": "transcribed"
+   },
+   {
+    "text": "House",
+    "s": 61.704,
+    "e": 61.984,
+    "timing": "transcribed"
+   },
+   {
+    "text": "committee",
+    "s": 61.984,
+    "e": 62.224,
+    "timing": "transcribed"
+   },
+   {
+    "text": "documents,",
+    "s": 62.224,
+    "e": 62.784,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 63.142,
+    "e": 63.324,
+    "timing": "estimated"
+   },
+   {
+    "text": "Commerce",
+    "s": 63.324,
+    "e": 63.704,
+    "timing": "transcribed"
+   },
+   {
+    "text": "had",
+    "s": 63.704,
+    "e": 63.924,
+    "timing": "transcribed"
+   },
+   {
+    "text": "approved",
+    "s": 63.924,
+    "e": 64.304,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 64.304,
+    "e": 64.524,
+    "timing": "transcribed"
+   },
+   {
+    "text": "than",
+    "s": 64.524,
+    "e": 64.684,
+    "timing": "transcribed"
+   },
+   {
+    "text": "eight",
+    "s": 64.684,
+    "e": 65.114,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 65.114,
+    "e": 65.544,
+    "timing": "estimated"
+   },
+   {
+    "text": "seventy-nine",
+    "s": 65.544,
+    "e": 65.974,
+    "timing": "estimated"
+   },
+   {
+    "text": "thousand",
+    "s": 65.974,
+    "e": 66.404,
+    "timing": "estimated"
+   },
+   {
+    "text": "chips",
+    "s": 66.404,
+    "e": 66.624,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 66.624,
+    "e": 66.924,
+    "timing": "transcribed"
+   },
+   {
+    "text": "May,",
+    "s": 66.924,
+    "e": 67.204,
+    "timing": "transcribed"
+   },
+   {
+    "text": "against",
+    "s": 67.704,
+    "e": 67.964,
+    "timing": "transcribed"
+   },
+   {
+    "text": "three",
+    "s": 67.964,
+    "e": 68.254,
+    "timing": "estimated"
+   },
+   {
+    "text": "point",
+    "s": 68.254,
+    "e": 68.545,
+    "timing": "estimated"
+   },
+   {
+    "text": "four",
+    "s": 68.545,
+    "e": 68.777,
+    "timing": "estimated"
+   },
+   {
+    "text": "million",
+    "s": 68.777,
+    "e": 69.184,
+    "timing": "estimated"
+   },
+   {
+    "text": "requested",
+    "s": 69.184,
+    "e": 69.784,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 69.784,
+    "e": 70.064,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Nvidia",
+    "s": 70.064,
+    "e": 70.344,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 70.344,
+    "e": 70.644,
+    "timing": "transcribed"
+   },
+   {
+    "text": "AMD\u2014about",
+    "s": 71.581,
+    "e": 71.804,
+    "timing": "estimated"
+   },
+   {
+    "text": "one",
+    "s": 71.804,
+    "e": 72.064,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 72.064,
+    "e": 72.204,
+    "timing": "transcribed"
+   },
+   {
+    "text": "four.",
+    "s": 72.204,
+    "e": 72.484,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Some",
+    "s": 73.14,
+    "e": 73.684,
+    "timing": "transcribed"
+   },
+   {
+    "text": "approved",
+    "s": 73.684,
+    "e": 74.024,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sales",
+    "s": 74.024,
+    "e": 74.304,
+    "timing": "transcribed"
+   },
+   {
+    "text": "involved",
+    "s": 74.304,
+    "e": 74.724,
+    "timing": "transcribed"
+   },
+   {
+    "text": "companies",
+    "s": 74.724,
+    "e": 75.224,
+    "timing": "transcribed"
+   },
+   {
+    "text": "designated",
+    "s": 75.224,
+    "e": 75.724,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 75.724,
+    "e": 76.004,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 76.004,
+    "e": 76.144,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Defense",
+    "s": 76.144,
+    "e": 76.404,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Department",
+    "s": 76.404,
+    "e": 76.764,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 76.764,
+    "e": 77.144,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Chinese",
+    "s": 77.144,
+    "e": 77.564,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Military",
+    "s": 77.564,
+    "e": 77.944,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Companies.",
+    "s": 77.944,
+    "e": 78.524,
+    "timing": "transcribed"
+   },
+   {
+    "text": "That",
+    "s": 79.073,
+    "e": 79.284,
+    "timing": "estimated"
+   },
+   {
+    "text": "explains",
+    "s": 79.284,
+    "e": 79.684,
+    "timing": "transcribed"
+   },
+   {
+    "text": "scrutiny;",
+    "s": 79.684,
+    "e": 80.064,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 80.606,
+    "e": 80.704,
+    "timing": "estimated"
+   },
+   {
+    "text": "doesn't",
+    "s": 80.704,
+    "e": 80.984,
+    "timing": "transcribed"
+   },
+   {
+    "text": "prove",
+    "s": 80.984,
+    "e": 81.224,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shipment",
+    "s": 81.224,
+    "e": 81.564,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 81.564,
+    "e": 81.884,
+    "timing": "transcribed"
+   },
+   {
+    "text": "military",
+    "s": 81.884,
+    "e": 82.224,
+    "timing": "transcribed"
+   },
+   {
+    "text": "use.",
+    "s": 82.224,
+    "e": 82.584,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Nvidia",
+    "s": 83.319,
+    "e": 83.584,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reported",
+    "s": 83.584,
+    "e": 84.104,
+    "timing": "transcribed"
+   },
+   {
+    "text": "two",
+    "s": 84.104,
+    "e": 84.24,
+    "timing": "estimated"
+   },
+   {
+    "text": "hundred",
+    "s": 84.24,
+    "e": 84.559,
+    "timing": "estimated"
+   },
+   {
+    "text": "fifteen",
+    "s": 84.559,
+    "e": 84.877,
+    "timing": "estimated"
+   },
+   {
+    "text": "point",
+    "s": 84.877,
+    "e": 85.105,
+    "timing": "estimated"
+   },
+   {
+    "text": "nine",
+    "s": 85.105,
+    "e": 85.287,
+    "timing": "estimated"
+   },
+   {
+    "text": "billion",
+    "s": 85.287,
+    "e": 85.605,
+    "timing": "estimated"
+   },
+   {
+    "text": "dollars",
+    "s": 85.605,
+    "e": 85.924,
+    "timing": "estimated"
+   },
+   {
+    "text": "in",
+    "s": 85.924,
+    "e": 86.484,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fiscal",
+    "s": 86.484,
+    "e": 86.764,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 86.764,
+    "e": 87.234,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-six",
+    "s": 87.234,
+    "e": 87.704,
+    "timing": "estimated"
+   },
+   {
+    "text": "revenue.",
+    "s": 87.704,
+    "e": 88.174,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Why",
+    "s": 88.774,
+    "e": 88.948,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 88.948,
+    "e": 89.088,
+    "timing": "transcribed"
+   },
+   {
+    "text": "matters:",
+    "s": 89.088,
+    "e": 89.388,
+    "timing": "transcribed"
+   },
+   {
+    "text": "advanced",
+    "s": 89.923,
+    "e": 90.188,
+    "timing": "estimated"
+   },
+   {
+    "text": "chips",
+    "s": 90.188,
+    "e": 90.488,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 90.488,
+    "e": 90.728,
+    "timing": "transcribed"
+   },
+   {
+    "text": "help",
+    "s": 90.728,
+    "e": 90.888,
+    "timing": "transcribed"
+   },
+   {
+    "text": "train",
+    "s": 90.888,
+    "e": 91.168,
+    "timing": "transcribed"
+   },
+   {
+    "text": "powerful",
+    "s": 91.168,
+    "e": 91.608,
+    "timing": "transcribed"
+   },
+   {
+    "text": "AI,",
+    "s": 91.608,
+    "e": 91.988,
+    "timing": "transcribed"
+   },
+   {
+    "text": "while",
+    "s": 92.446,
+    "e": 92.568,
+    "timing": "estimated"
+   },
+   {
+    "text": "Huang",
+    "s": 92.568,
+    "e": 92.848,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 92.848,
+    "e": 93.008,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Nvidia",
+    "s": 93.008,
+    "e": 93.348,
+    "timing": "transcribed"
+   },
+   {
+    "text": "argue",
+    "s": 93.348,
+    "e": 93.708,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tight",
+    "s": 93.708,
+    "e": 94.028,
+    "timing": "transcribed"
+   },
+   {
+    "text": "restrictions",
+    "s": 94.028,
+    "e": 94.568,
+    "timing": "transcribed"
+   },
+   {
+    "text": "could",
+    "s": 94.568,
+    "e": 94.888,
+    "timing": "estimated"
+   },
+   {
+    "text": "push",
+    "s": 94.888,
+    "e": 95.108,
+    "timing": "transcribed"
+   },
+   {
+    "text": "China",
+    "s": 95.108,
+    "e": 95.468,
+    "timing": "transcribed"
+   },
+   {
+    "text": "toward",
+    "s": 95.468,
+    "e": 95.748,
+    "timing": "transcribed"
+   },
+   {
+    "text": "domestic",
+    "s": 95.748,
+    "e": 96.188,
+    "timing": "transcribed"
+   },
+   {
+    "text": "alternatives.",
+    "s": 96.188,
+    "e": 96.848,
+    "timing": "transcribed"
+   },
+   {
+    "text": "The",
+    "s": 97.513,
+    "e": 97.588,
+    "timing": "estimated"
+   },
+   {
+    "text": "sources",
+    "s": 97.588,
+    "e": 97.788,
+    "timing": "transcribed"
+   },
+   {
+    "text": "don't",
+    "s": 97.788,
+    "e": 98.268,
+    "timing": "transcribed"
+   },
+   {
+    "text": "quantify",
+    "s": 98.268,
+    "e": 98.768,
+    "timing": "transcribed"
+   },
+   {
+    "text": "direct",
+    "s": 98.768,
+    "e": 99.128,
+    "timing": "transcribed"
+   },
+   {
+    "text": "effects",
+    "s": 99.128,
+    "e": 99.468,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 99.468,
+    "e": 99.668,
+    "timing": "transcribed"
+   },
+   {
+    "text": "your",
+    "s": 99.668,
+    "e": 99.808,
+    "timing": "transcribed"
+   },
+   {
+    "text": "prices,",
+    "s": 99.808,
+    "e": 100.208,
+    "timing": "transcribed"
+   },
+   {
+    "text": "jobs,",
+    "s": 100.448,
+    "e": 100.748,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 101.028,
+    "e": 101.068,
+    "timing": "transcribed"
+   },
+   {
+    "text": "access",
+    "s": 101.068,
+    "e": 101.468,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 101.468,
+    "e": 101.668,
+    "timing": "transcribed"
+   },
+   {
+    "text": "AI.",
+    "s": 101.668,
+    "e": 101.968,
+    "timing": "transcribed"
+   },
+   {
+    "text": "The",
+    "s": 102.608,
+    "e": 102.688,
+    "timing": "transcribed"
+   },
+   {
+    "text": "debate",
+    "s": 102.688,
+    "e": 102.908,
+    "timing": "transcribed"
+   },
+   {
+    "text": "weighs",
+    "s": 102.908,
+    "e": 103.168,
+    "timing": "transcribed"
+   },
+   {
+    "text": "company",
+    "s": 103.168,
+    "e": 103.588,
+    "timing": "transcribed"
+   },
+   {
+    "text": "market",
+    "s": 103.588,
+    "e": 103.848,
+    "timing": "transcribed"
+   },
+   {
+    "text": "access",
+    "s": 103.848,
+    "e": 104.308,
+    "timing": "transcribed"
+   },
+   {
+    "text": "against",
+    "s": 104.308,
+    "e": 104.648,
+    "timing": "transcribed"
+   },
+   {
+    "text": "security",
+    "s": 104.648,
+    "e": 105.108,
+    "timing": "transcribed"
+   },
+   {
+    "text": "concerns.",
+    "s": 105.108,
+    "e": 105.668,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Elsewhere,",
+    "s": 106.354,
+    "e": 106.828,
+    "timing": "transcribed"
+   },
+   {
+    "text": "US",
+    "s": 106.828,
+    "e": 107.164,
+    "timing": "estimated"
+   },
+   {
+    "text": "News",
+    "s": 107.164,
+    "e": 107.688,
+    "timing": "estimated"
+   },
+   {
+    "text": "Money's",
+    "s": 107.688,
+    "e": 108.068,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Morning",
+    "s": 108.068,
+    "e": 108.308,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bid",
+    "s": 108.308,
+    "e": 108.588,
+    "timing": "transcribed"
+   },
+   {
+    "text": "headline",
+    "s": 108.588,
+    "e": 108.968,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 108.968,
+    "e": 109.348,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cIn",
+    "s": 109.757,
+    "e": 109.888,
+    "timing": "estimated"
+   },
+   {
+    "text": "Memory",
+    "s": 109.888,
+    "e": 110.088,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 110.088,
+    "e": 110.428,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 110.428,
+    "e": 110.588,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Oracle.\u201d",
+    "s": 110.588,
+    "e": 110.848,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "The",
+    "s": 111.595,
+    "e": 111.648,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Devil's",
+    "s": 111.648,
+    "e": 112.048,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Lake",
+    "s": 112.048,
+    "e": 112.168,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Daily",
+    "s": 112.168,
+    "e": 112.488,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Journal",
+    "s": 112.488,
+    "e": 112.708,
+    "timing": "transcribed"
+   },
+   {
+    "text": "says",
+    "s": 112.708,
+    "e": 113.028,
+    "timing": "transcribed"
+   },
+   {
+    "text": "inflation,",
+    "s": 113.028,
+    "e": 113.648,
+    "timing": "transcribed"
+   },
+   {
+    "text": "economic",
+    "s": 113.988,
+    "e": 114.288,
+    "timing": "transcribed"
+   },
+   {
+    "text": "growth",
+    "s": 114.288,
+    "e": 114.628,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 114.808,
+    "e": 114.908,
+    "timing": "transcribed"
+   },
+   {
+    "text": "consumer",
+    "s": 114.908,
+    "e": 115.288,
+    "timing": "transcribed"
+   },
+   {
+    "text": "mood",
+    "s": 115.288,
+    "e": 115.648,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 115.648,
+    "e": 115.928,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 115.928,
+    "e": 116.048,
+    "timing": "transcribed"
+   },
+   {
+    "text": "focus",
+    "s": 116.048,
+    "e": 116.288,
+    "timing": "transcribed"
+   },
+   {
+    "text": "last",
+    "s": 116.288,
+    "e": 116.548,
+    "timing": "transcribed"
+   },
+   {
+    "text": "week.",
+    "s": 116.548,
+    "e": 116.848,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "And",
+    "s": 117.52,
+    "e": 117.628,
+    "timing": "transcribed"
+   },
+   {
+    "text": "finally,",
+    "s": 117.628,
+    "e": 118.048,
+    "timing": "transcribed"
+   },
+   {
+    "text": "DW",
+    "s": 118.461,
+    "e": 118.668,
+    "timing": "estimated"
+   },
+   {
+    "text": "reports",
+    "s": 118.668,
+    "e": 119.248,
+    "timing": "transcribed"
+   },
+   {
+    "text": "France",
+    "s": 119.248,
+    "e": 119.648,
+    "timing": "transcribed"
+   },
+   {
+    "text": "issued",
+    "s": 119.648,
+    "e": 119.968,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 119.968,
+    "e": 120.108,
+    "timing": "transcribed"
+   },
+   {
+    "text": "warning",
+    "s": 120.108,
+    "e": 120.368,
+    "timing": "transcribed"
+   },
+   {
+    "text": "over",
+    "s": 120.368,
+    "e": 120.748,
+    "timing": "transcribed"
+   },
+   {
+    "text": "thousands",
+    "s": 120.748,
+    "e": 121.148,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 121.148,
+    "e": 121.428,
+    "timing": "transcribed"
+   },
+   {
+    "text": "substandard",
+    "s": 121.428,
+    "e": 121.928,
+    "timing": "transcribed"
+   },
+   {
+    "text": "condoms.",
+    "s": 121.928,
+    "e": 122.308,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Bottom",
+    "s": 123.323,
+    "e": 123.472,
+    "timing": "transcribed"
+   },
+   {
+    "text": "line,",
+    "s": 123.472,
+    "e": 123.832,
+    "timing": "transcribed"
+   },
+   {
+    "text": "approval",
+    "s": 124.012,
+    "e": 124.272,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 124.272,
+    "e": 124.552,
+    "timing": "transcribed"
+   },
+   {
+    "text": "permission,",
+    "s": 124.552,
+    "e": 124.972,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 125.352,
+    "e": 125.492,
+    "timing": "transcribed"
+   },
+   {
+    "text": "proof",
+    "s": 125.492,
+    "e": 125.732,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 125.732,
+    "e": 125.892,
+    "timing": "transcribed"
+   },
+   {
+    "text": "delivery.",
+    "s": 125.892,
+    "e": 126.312,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Huang",
+    "s": 126.973,
+    "e": 127.132,
+    "timing": "estimated"
+   },
+   {
+    "text": "is",
+    "s": 127.132,
+    "e": 127.292,
+    "timing": "transcribed"
+   },
+   {
+    "text": "listed",
+    "s": 127.292,
+    "e": 127.532,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 127.532,
+    "e": 127.752,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 127.752,
+    "e": 127.892,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Senate",
+    "s": 127.892,
+    "e": 128.012,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hearing",
+    "s": 128.012,
+    "e": 128.272,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 128.272,
+    "e": 128.512,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 128.512,
+    "e": 128.752,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tenth,",
+    "s": 128.752,
+    "e": 129.072,
+    "timing": "transcribed"
+   },
+   {
+    "text": "while",
+    "s": 129.58,
+    "e": 129.732,
+    "timing": "estimated"
+   },
+   {
+    "text": "Lutnick's",
+    "s": 129.732,
+    "e": 130.192,
+    "timing": "transcribed"
+   },
+   {
+    "text": "appearance",
+    "s": 130.192,
+    "e": 130.412,
+    "timing": "transcribed"
+   },
+   {
+    "text": "remains",
+    "s": 130.412,
+    "e": 130.892,
+    "timing": "transcribed"
+   },
+   {
+    "text": "unsettled.",
+    "s": 130.892,
+    "e": 131.412,
+    "timing": "transcribed"
+   },
+   {
+    "text": "What",
+    "s": 131.952,
+    "e": 132.152,
+    "timing": "transcribed"
+   },
+   {
+    "text": "records",
+    "s": 132.152,
+    "e": 132.452,
+    "timing": "transcribed"
+   },
+   {
+    "text": "will",
+    "s": 132.452,
+    "e": 132.672,
+    "timing": "transcribed"
+   },
+   {
+    "text": "show",
+    "s": 132.672,
+    "e": 132.872,
+    "timing": "transcribed"
+   },
+   {
+    "text": "whether",
+    "s": 132.872,
+    "e": 133.112,
+    "timing": "transcribed"
+   },
+   {
+    "text": "approvals",
+    "s": 133.112,
+    "e": 133.532,
+    "timing": "transcribed"
+   },
+   {
+    "text": "became",
+    "s": 133.532,
+    "e": 133.912,
+    "timing": "transcribed"
+   },
+   {
+    "text": "shipments?",
+    "s": 133.912,
+    "e": 134.192,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 134.742,
+ "duration": 134.742,
+ "pauses": [
+  [
+   6.139,
+   6.499
+  ],
+  [
+   8.079,
+   8.626
+  ],
+  [
+   10.679,
+   11.266
+  ],
+  [
+   14.187,
+   14.526
+  ],
+  [
+   18.207,
+   18.807
+  ],
+  [
+   25.669,
+   26.269
+  ],
+  [
+   26.878,
+   27.206
+  ],
+  [
+   31.108,
+   31.453
+  ],
+  [
+   32.569,
+   33.118
+  ],
+  [
+   35.782,
+   36.137
+  ],
+  [
+   39.255,
+   39.738
+  ],
+  [
+   40.449,
+   40.707
+  ],
+  [
+   41.488,
+   42.088
+  ],
+  [
+   46.255,
+   46.8
+  ],
+  [
+   47.668,
+   48.007
+  ],
+  [
+   49.367,
+   49.845
+  ],
+  [
+   52.423,
+   52.72
+  ],
+  [
+   54.413,
+   54.912
+  ],
+  [
+   56.868,
+   57.163
+  ],
+  [
+   59.243,
+   59.843
+  ],
+  [
+   62.878,
+   63.142
+  ],
+  [
+   67.255,
+   67.689
+  ],
+  [
+   71.165,
+   71.581
+  ],
+  [
+   72.525,
+   73.14
+  ],
+  [
+   78.637,
+   79.073
+  ],
+  [
+   80.234,
+   80.606
+  ],
+  [
+   82.746,
+   83.319
+  ],
+  [
+   88.174,
+   88.774
+  ],
+  [
+   89.566,
+   89.923
+  ],
+  [
+   92.092,
+   92.446
+  ],
+  [
+   96.932,
+   97.513
+  ],
+  [
+   102.082,
+   102.607
+  ],
+  [
+   105.779,
+   106.354
+  ],
+  [
+   106.876,
+   107.164
+  ],
+  [
+   109.435,
+   109.757
+  ],
+  [
+   110.992,
+   111.595
+  ],
+  [
+   116.904,
+   117.52
+  ],
+  [
+   118.144,
+   118.461
+  ],
+  [
+   122.523,
+   123.323
+  ],
+  [
+   126.369,
+   126.973
+  ],
+  [
+   129.209,
+   129.58
+  ],
+  [
+   131.404,
+   131.967
+  ]
+ ],
+ "matched_words": 330,
+ "total_words": 343,
+ "removed": 0.69,
+ "added": 0.28
+}

@@ -1,0 +1,278 @@
+{
+  "at": "2026-12-02T11:40:32.109462+00:00",
+  "workflow_run_id": "46872548505",
+  "status": "failure",
+  "url": "https://github.com/couragecowardlydog/video-studio/actions/runs/46872548505",
+  "log_excerpt": "ject allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:59: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmphkeed063/calm-bed/manifest.json' mode='w' encoding='UTF-8'>\n  json.dump(items + [i for i in cached if i[\"id\"] not in seen], open(manifest, \"w\"), indent=1)\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:44: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpuw_mx6mu/calm-bed/manifest.json' mode='r' encoding='UTF-8'>\n  cached = [i for i in json.load(open(manifest)) if os.path.exists(i[\"path\"])]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n    music: nothing >= 90s for 'calm documentary bed'; looping a shorter track\n    ! music bed skipped (narration only): Freesound unreachable (HTTP Error 403: Forbidden) and nothing cached for 'calm'\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 403: 'Forbidden'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpd4b75myw/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 302: 'redirect'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpj_8x7zu9/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpqznnbyw9/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpzna3wbo9/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpyagoloqd/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp0gv7dlzf/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp528xifra/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpzmvt112x/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpeorhn2av/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp9l9euoeu/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7hjvufbx/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpdo9vjfiu/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:1421: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpwkg6vh5x/evolution/proposals/graphic_weather_radar.md' mode='r' encoding='UTF-8'>\n  text = open(path).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:691: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp9zq36xhu/runs/20261202-170607-20a1/report.md' mode='r' encoding='UTF-8'>\n  report = open(os.path.join(memory.run_dir(m[\"run_id\"]), \"report.md\")).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n----------------------------------------------------------------------\nRan 369 tests in 13.494s\n\nOK\nok    openai     ok\nok    tavily     ok\nok    pexels     ok\nok    freesound  ok\nok    facebook   Signal & Story\nok    ffmpeg     \nok    ffprobe    \nok    fonts      LiberationSans-Bold.ttf\nready\nautopost: Morning Briefing (us-morning); making a reel\nStudio run 20261202-170609-3ef6 [lean]  (trace: state/runs/20261202-170609-3ef6/trace.jsonl)\n1/11 Pick the story (showrunner)\n    Jensen Huang\u2019s congressional testimony and the U.S. chip-sales debate -> explainer (curiosity), suitability 7/10\n    host Maya Chen \u2014 News & explainers (warm); playbook explainer v1 (champion)\n2/11 Evidence pack (researchers + fact desk)\n    5 desks (researcher agents), 23 searches, 53 pages read, 29 cited sources\n    35 facts (16 with figures); answers 7/7 viewer questions\n3/11 Story spine (treatment) (story editor)\n    As Jensen Huang faces congressional scrutiny over U.S. chip sales to China, a striking approval count reveals why the debate is about both market access and national security\u2014and why permission is not proof of shipment.\n    12 beats, ~90s (~191-259 words); 90s: publishable on youtube_shorts, instagram_reels, facebook_reels\n4/11 Script, verified (writer + critic + cold viewer)\n    draft 1: 6.77/10, 0 lint, 0 unsupported, 343 words\n6/11 Voice direction (sound designer)\n7/11 Voice track (narrator)\n    134.7s of narration (treatment estimated 90s); 141s: publishable on youtube_shorts, instagram_reels; outside the upload window for facebook_reels (max 90s) (publish manually or trim in a later edit)\n8/11 Picture edit (director)\n    graphics: counter, counter, two_paths\n9/11 Assemble and render (renderer)\n    state/runs/20261202-170609-3ef6/story.json\n  retrospective: 4 lesson(s) for writer\n\nFAILED_RENDER  cost $0.3862  renderer failed: Beat 4: emphasis 'a criticism, not a finding' not found in the VO line\nreport: state/runs/20261202-170609-3ef6/report.md\n{\"insights\": {\"snapshots\": 0, \"errors\": [], \"matured\": [], \"reviews\": 0}, \"action\": \"ran\", \"run_id\": \"20261202-170609-3ef6\", \"status\": \"failed_render\", \"posted\": null, \"cost_usd\": 0.386206, \"edition\": {\"slug\": \"us-morning\", \"date\": \"2026-12-02\"}}\n",
+  "runs": [
+    {
+      "run_id": "20261202-170609-3ef6",
+      "started": "2026-12-02T17:06:10",
+      "finished": "2026-12-02T17:10:31",
+      "status": "failed_render",
+      "reason": "renderer failed: Beat 4: emphasis 'a criticism, not a finding' not found in the VO line",
+      "cost_usd": 0.386206,
+      "critic": {
+        "weighted": 6.77,
+        "scores": {
+          "hook": 8,
+          "clarity": 6,
+          "emotional_arc": 6,
+          "value": 7,
+          "novelty": 7,
+          "factuality": 8,
+          "pacing": 4,
+          "cta": 6
+        },
+        "issues": [
+          {
+            "id": "n1",
+            "beat": 10,
+            "criterion": "pacing",
+            "severity": "major",
+            "problem": "The three unrelated quick hits break the chip story after its payoff, and the Oracle headline is too cryptic to tell viewers what happened. This feels like padding rather than a purposeful morning rundown.",
+            "fix": "Cut the three quick hits from this explainer, or give them a clearly separate, very brief briefing transition and keep only headlines that add useful information."
+          },
+          {
+            "id": "n2",
+            "beat": 5,
+            "criterion": "clarity",
+            "severity": "major",
+            "problem": "The Lutnick sentence puts conflicting reports together without making the chronology or current status easy to follow on one listen; it also pulls focus from the chip-approval question.",
+            "fix": "Say: \u201cThe White House says Lutnick will testify after a subpoena threat; a later report says he withdrew and another Commerce official was called instead. His appearance remains unsettled.\u201d"
+          },
+          {
+            "id": "n3",
+            "beat": 8,
+            "criterion": "pacing",
+            "severity": "minor",
+            "problem": "The $215.9 billion revenue figure arrives without explaining how it connects to the China-sales debate, so it lands as an isolated statistic.",
+            "fix": "Either cut the figure or connect it explicitly: \u201cNvidia reported $215.9 billion in fiscal 2026 revenue, putting the China-sales dispute in the context of a major U.S. business\u2014not a quantified household price impact.\u201d"
+          },
+          {
+            "id": "n4",
+            "beat": 13,
+            "criterion": "cta",
+            "severity": "minor",
+            "problem": "The closing question is relevant but abstract; it asks about records rather than inviting viewers to weigh in on the unresolved issue.",
+            "fix": "Ask: \u201cWhat would convince you the controls are working: shipment records, or proof of who ultimately used the chips?\u201d"
+          }
+        ],
+        "unsupported_claims": [],
+        "lint": [],
+        "strongest_moment": "The opening contrast\u2014879,000-plus approvals do not prove shipment\u2014names the central misconception immediately and is reinforced later by the designated-company detail without alleging military use.",
+        "ship_condition": "Cut or substantially compress the unrelated quick-hit headlines and use the recovered time to make the conflicting Lutnick reports clear."
+      },
+      "gates": [
+        {
+          "gate": "script.lint",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.words",
+          "ok": true,
+          "value": 343,
+          "threshold": null,
+          "severity": "warn",
+          "detail": "no length limit: the story sets its own length"
+        },
+        {
+          "gate": "script.critic_score",
+          "ok": true,
+          "value": 6.77,
+          "threshold": 5.0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.blockers",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.factuality",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.cold_viewer",
+          "ok": true,
+          "value": "U.S. officials approved more than 879,000 AI-chip sales to Chinese companies, prompting scrutiny of whether export controls can prevent diversion, but approval does not prove the chips shipped or were used militarily.",
+          "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+          "severity": "block",
+          "detail": "The script supplies a concrete approval-versus-request comparison and clarifies that approvals do not establish delivery or military use."
+        },
+        {
+          "gate": "script.moderation",
+          "ok": true,
+          "value": [],
+          "threshold": [],
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "track.duration",
+          "ok": false,
+          "value": 134.74,
+          "threshold": [
+            "youtube_shorts",
+            "instagram_reels"
+          ],
+          "severity": "warn",
+          "detail": "141s: publishable on youtube_shorts, instagram_reels; outside the upload window for facebook_reels (max 90s) (publish manually or trim in a later edit)"
+        },
+        {
+          "gate": "render.ok",
+          "ok": false,
+          "value": null,
+          "threshold": null,
+          "severity": "block",
+          "detail": "7.52s  And finally, DW reports France issued a warning over thousands of substandard condoms.\n    123.32s  Bottom line, approval is permission, not proof of delivery. Huang is listed for a Senate hearing on December tenth, while Lutnick's appearance remains unsettled. What records will show whether approvals became shipments?\n\nBeat 4: emphasis 'a criticism, not a finding' not found in the VO line\n"
+        }
+      ],
+      "writing_attempts": [
+        {
+          "attempt": 1,
+          "weighted": 6.77,
+          "lint": 0,
+          "unsupported": 0,
+          "scores": {
+            "hook": 8,
+            "clarity": 6,
+            "emotional_arc": 6,
+            "value": 7,
+            "novelty": 7,
+            "factuality": 8,
+            "pacing": 4,
+            "cta": 6
+          },
+          "notes": 4
+        }
+      ],
+      "cold_viewer": {
+        "understood": true,
+        "retell": "U.S. officials approved more than 879,000 AI-chip sales to Chinese companies, prompting scrutiny of whether export controls can prevent diversion, but approval does not prove the chips shipped or were used militarily.",
+        "opening_promise": "The opening clearly identifies the scale\u2014more than 879,000 chips\u2014and immediately cautions that approval does not mean delivery.",
+        "ending_payoff": "The ending reinforces that approval is not proof of shipment and points to Huang\u2019s listed December 10 Senate hearing and the unresolved question of what records show about deliveries.",
+        "confusion": "",
+        "learned": "Commerce had approved more than 879,000 chips by May, compared with 3.4 million requested by Nvidia and AMD\u2014about one in four.",
+        "number": "More than 879,000 chips approved by May.",
+        "answers": [
+          {
+            "id": "what",
+            "heard": "U.S. officials approved sales of advanced AI processors made by Nvidia to Chinese companies."
+          },
+          {
+            "id": "how",
+            "heard": "Commerce can authorize particular sales; approval permits a sale but does not establish that chips shipped. The script says the debate concerns market access and preventing diversion."
+          },
+          {
+            "id": "why_now",
+            "heard": "Jensen Huang recently faced nearly twelve hours of closed-door questioning under oath, and the script says he is listed for a Senate hearing on December 10."
+          },
+          {
+            "id": "scale",
+            "heard": "Commerce had approved more than 879,000 chips by May, against 3.4 million requested by Nvidia and AMD\u2014about one in four. Nvidia reported $215.9 billion in fiscal 2026 revenue."
+          },
+          {
+            "id": "you",
+            "heard": "The sources do not quantify direct effects on viewers\u2019 prices, jobs, or access to AI."
+          },
+          {
+            "id": "myth",
+            "heard": "Approval does not prove delivery, and scrutiny involving designated Chinese Military Companies does not prove shipment or military use."
+          },
+          {
+            "id": "next",
+            "heard": "Huang is listed for a Senate hearing on December 10; Lutnick\u2019s appearance remains unsettled, and the script asks what records will show whether approvals became shipments."
+          }
+        ],
+        "presenter": "Maya Chen, for Signal and Story.",
+        "worth_following": true,
+        "why": "The script supplies a concrete approval-versus-request comparison and clarifies that approvals do not establish delivery or military use.",
+        "readings": "1/1 clear",
+        "unanswered": [],
+        "unspoken_figures": {}
+      },
+      "retrospective": {
+        "summary": "The script gave the chip-approval debate a clear, concrete center: the cold viewer understood the approval-versus-delivery distinction and the scale of approvals against requests. But unrelated headlines diluted the story, and a required emphasis phrase was absent from the VO, so rendering failed and no video was delivered.",
+        "blame": [
+          {
+            "agent": "writer",
+            "failure": "The Beat 4 VO omitted the required emphasis phrase, causing the render to fail.",
+            "severity": "blocker"
+          },
+          {
+            "agent": "writer",
+            "failure": "Three unrelated quick hits after the payoff diluted the chip story and read as padding.",
+            "severity": "major"
+          },
+          {
+            "agent": "writer",
+            "failure": "The Lutnick sentence combined conflicting reports without making the chronology or current status easy to follow on one listen.",
+            "severity": "major"
+          },
+          {
+            "agent": "writer",
+            "failure": "The $215.9 billion revenue statistic was not connected to the China-sales debate.",
+            "severity": "minor"
+          },
+          {
+            "agent": "writer",
+            "failure": "The closing question focused on records rather than inviting viewers to weigh in on the unresolved issue.",
+            "severity": "minor"
+          }
+        ],
+        "lessons": [
+          {
+            "id": "L-305a6758ff",
+            "agent": "writer",
+            "lesson": "After the main story\u2019s payoff, keep extra headlines only if they advance its angle or form a clearly purposeful rundown; otherwise cut them. Here, three unrelated quick hits followed the chip story and the critic found they felt like padding.",
+            "evidence": "The critic said the three unrelated quick hits broke the chip story after its payoff and made the video feel padded."
+          },
+          {
+            "id": "L-2c6edd710b",
+            "agent": "writer",
+            "lesson": "When a render requires a specific emphasis phrase in a beat, verify that the exact phrase appears in that beat\u2019s spoken line before handoff. Here, the render failed because Beat 4 did not contain the required phrase \u201ca criticism, not a finding.\u201d",
+            "evidence": "The renderer reported that the required emphasis was not found in the Beat 4 VO line."
+          },
+          {
+            "id": "L-1ba5b9721b",
+            "agent": "writer",
+            "lesson": "Connect a large company revenue figure directly to the story\u2019s central question, or omit it if the connection cannot be made clear. Here, Nvidia\u2019s $215.9 billion revenue figure landed as an isolated statistic.",
+            "evidence": "The critic noted that the revenue figure arrived without explaining how it connected to the China-sales debate."
+          },
+          {
+            "id": "L-cb153d885b",
+            "agent": "writer",
+            "lesson": "Make the closing question ask viewers to weigh in on the unresolved choice or trade-off, rather than on abstract records. Here, the question about what records will show did not invite a direct judgment on the debate.",
+            "evidence": "The critic found the closing question relevant but abstract, and suggested inviting viewers to weigh in on the unresolved issue."
+          }
+        ]
+      },
+      "errors": [
+        {
+          "span": "stage.render",
+          "error": "ewhere, US News Money's Morning Bid headline is \u201cIn Memory of the Oracle.\u201d\n    111.59s  The Devil's Lake Daily Journal says inflation, economic growth and consumer mood were in focus last week.\n    117.52s  And finally, DW reports France issued a warning over thousands of substandard condoms.\n    123.32s  Bottom line, approval is permission, not proof of delivery. Huang is listed for a Senate hearing on December tenth, while Lutnick's appearance remains unsettled. What records will show whether approvals became shipments?\n\nBeat 4: emphasis 'a criticism, not a finding' not found in the VO line\n"
+        }
+      ],
+      "notes": [
+        "showrunner risk: Distinguish Huang\u2019s stated belief and lawmakers\u2019 criticism from independently established facts.",
+        "showrunner risk: Do not imply that Huang gave sensitive information to a spy; the headline describes an alleged spy and Huang\u2019s denial of doing so.",
+        "showrunner risk: The supplied headlines do not establish the details or outcome of the testimony, so avoid claims beyond their wording.",
+        "beat 5: graphic dropped (item 2 cue 'about one in four' is not spoken in the beat); kept stat",
+        "beat 7: graphic dropped (numbers [215.9] are not in the vo or the dossier); kept stat"
+      ]
+    }
+  ]
+}
