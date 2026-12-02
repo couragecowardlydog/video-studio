@@ -1,0 +1,2159 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 210,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 26,
+    "queries": [
+     "golf bag clubs"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-bag-clubs/19320484.mp4",
+    "in": 6.2,
+    "speed": 1.0,
+    "luma": 147.2,
+    "query": "golf bag clubs",
+    "credit": {
+     "author": "CESAR CASANOVA",
+     "url": "https://www.pexels.com/video/jugando-a-golf-bolsa-palos-19320484/"
+    },
+    "fit": 6,
+    "why": "Golf bag and clubs on course",
+    "judged": "vision",
+    "motion": "loop"
+   },
+   {
+    "start": 26,
+    "frames": 26,
+    "queries": [
+     "golf course fairway"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-course-fairway/14997596.mp4",
+    "in": 8.4,
+    "speed": 1.0,
+    "luma": 118.3,
+    "query": "golf course fairway",
+    "credit": {
+     "author": "Jaxon Matthew Willis",
+     "url": "https://www.pexels.com/video/drone-footage-of-golfers-playing-at-a-sports-complex-14997596/"
+    },
+    "fit": 6,
+    "why": "Two golfers standing on course",
+    "judged": "vision"
+   },
+   {
+    "start": 52,
+    "frames": 27,
+    "queries": [
+     "golf calendar blank"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-calendar-blank/13511897.mp4",
+    "in": 6.65,
+    "speed": 1.0,
+    "luma": 152.3,
+    "query": "golf calendar blank",
+    "credit": {
+     "author": "thiago japyassu",
+     "url": "https://www.pexels.com/video/close-up-view-of-daily-planner-13511897/"
+    },
+    "fit": 7,
+    "why": "Close-up of blank calendar pages",
+    "judged": "vision"
+   },
+   {
+    "start": 79,
+    "frames": 26,
+    "queries": [
+     "empty calendar page"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/empty-calendar-page/7744312.mp4",
+    "in": 2.9,
+    "speed": 1.0,
+    "luma": 119.1,
+    "query": "empty calendar page",
+    "credit": {
+     "author": "MART  PRODUCTION",
+     "url": "https://www.pexels.com/video/a-weekly-schedule-mockup-7744312/"
+    },
+    "fit": 9,
+    "why": "Blank schedule sheet on a clipboard",
+    "judged": "vision"
+   },
+   {
+    "start": 105,
+    "frames": 26,
+    "queries": [
+     "golf bag clubs"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-bag-clubs/6255022.mp4",
+    "in": 2.4,
+    "speed": 1.0,
+    "luma": 93.4,
+    "query": "golf bag clubs",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/a-couple-riding-a-golf-cart-6255022/"
+    },
+    "fit": 5,
+    "why": "Golf cart and players on course",
+    "judged": "vision"
+   },
+   {
+    "start": 131,
+    "frames": 27,
+    "queries": [
+     "golf course fairway"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-course-fairway/37140848.mp4",
+    "in": 2.4,
+    "speed": 1.0,
+    "luma": 155.0,
+    "query": "golf course fairway",
+    "credit": {
+     "author": "Gentayangan",
+     "url": "https://www.pexels.com/video/golf-player-perfects-swing-on-scenic-course-37140848/"
+    },
+    "fit": 8,
+    "why": "Golfer preparing a shot on course",
+    "judged": "vision"
+   },
+   {
+    "start": 158,
+    "frames": 26,
+    "queries": [
+     "golf calendar blank"
+    ],
+    "punch": 5,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-calendar-blank/7356018.mp4",
+    "in": 7.4,
+    "speed": 1.0,
+    "luma": 156.6,
+    "query": "golf calendar blank",
+    "credit": {
+     "author": "Monstera Production",
+     "url": "https://www.pexels.com/video/hand-holding-pencil-pointing-at-calendar-7356018/"
+    },
+    "fit": 6,
+    "why": "Hand marking a calendar",
+    "judged": "vision"
+   },
+   {
+    "start": 184,
+    "frames": 26,
+    "queries": [
+     "empty calendar page"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/empty-calendar-page/7744341.mp4",
+    "in": 6.65,
+    "speed": 1.0,
+    "luma": 107.1,
+    "query": "empty calendar page",
+    "credit": {
+     "author": "MART  PRODUCTION",
+     "url": "https://www.pexels.com/video/a-person-tearing-a-piace-of-weekly-planner-from-a-surface-7744341/"
+    },
+    "fit": 9,
+    "why": "Blank schedule page centered on green",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Tiger",
+    "s": 0.25,
+    "e": 0.5900000000000001,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Woods",
+    "s": 0.5900000000000001,
+    "e": 1.03,
+    "timing": "transcribed"
+   },
+   {
+    "text": "wants",
+    "s": 1.407,
+    "e": 1.61,
+    "timing": "estimated"
+   },
+   {
+    "text": "to",
+    "s": 1.61,
+    "e": 1.83,
+    "timing": "transcribed"
+   },
+   {
+    "text": "play",
+    "s": 1.83,
+    "e": 2.05,
+    "timing": "transcribed"
+   },
+   {
+    "text": "both",
+    "s": 2.05,
+    "e": 2.41,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tours",
+    "s": 2.41,
+    "e": 2.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 2.89,
+    "e": 3.27,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 3.27,
+    "e": 4.809,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-seven\u2014but",
+    "s": 4.81,
+    "e": 5.072,
+    "timing": "estimated"
+   },
+   {
+    "text": "he",
+    "s": 5.072,
+    "e": 5.252,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 5.252,
+    "e": 5.472,
+    "timing": "transcribed"
+   },
+   {
+    "text": "no",
+    "s": 5.472,
+    "e": 5.772,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "schedule",
+    "s": 5.772,
+    "e": 6.212,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "yet.",
+    "s": 6.212,
+    "e": 6.612,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "graphic",
+  "start": 210,
+  "frames": 398,
+  "shots": [
+   {
+    "start": 210,
+    "frames": 398,
+    "queries": null,
+    "punch": null,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "I'm",
+    "s": 7.098,
+    "e": 7.376,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Leo",
+    "s": 7.376,
+    "e": 7.556,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Brooks,",
+    "s": 7.556,
+    "e": 7.936,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 8.321,
+    "e": 8.436,
+    "timing": "estimated"
+   },
+   {
+    "text": "Signal",
+    "s": 8.436,
+    "e": 8.816,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 8.816,
+    "e": 9.096,
+    "timing": "estimated"
+   },
+   {
+    "text": "Story.",
+    "s": 9.096,
+    "e": 9.396,
+    "timing": "transcribed"
+   },
+   {
+    "text": "His",
+    "s": 9.922,
+    "e": 10.062,
+    "timing": "estimated"
+   },
+   {
+    "text": "next",
+    "s": 10.062,
+    "e": 10.382,
+    "timing": "transcribed"
+   },
+   {
+    "text": "test",
+    "s": 10.382,
+    "e": 10.742,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 10.742,
+    "e": 11.082,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 11.082,
+    "e": 11.242,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Hero",
+    "s": 11.242,
+    "e": 11.562,
+    "timing": "transcribed"
+   },
+   {
+    "text": "World",
+    "s": 11.562,
+    "e": 11.882,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Challenge,",
+    "s": 11.882,
+    "e": 12.362,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 12.902,
+    "e": 13.022,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty-player",
+    "s": 13.382,
+    "e": 13.642,
+    "timing": "transcribed"
+   },
+   {
+    "text": "event",
+    "s": 13.642,
+    "e": 14.082,
+    "timing": "transcribed"
+   },
+   {
+    "text": "scheduled",
+    "s": 14.082,
+    "e": 14.782,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 14.782,
+    "e": 15.222,
+    "timing": "transcribed"
+   },
+   {
+    "text": "third",
+    "s": 15.222,
+    "e": 15.821,
+    "timing": "estimated"
+   },
+   {
+    "text": "through",
+    "s": 15.821,
+    "e": 16.421,
+    "timing": "estimated"
+   },
+   {
+    "text": "sixth,",
+    "s": 16.421,
+    "e": 17.02,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty",
+    "s": 17.02,
+    "e": 17.62,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-six,",
+    "s": 17.62,
+    "e": 18.219,
+    "timing": "estimated"
+   },
+   {
+    "text": "at",
+    "s": 18.219,
+    "e": 18.362,
+    "timing": "estimated"
+   },
+   {
+    "text": "Albany",
+    "s": 18.362,
+    "e": 18.762,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 18.762,
+    "e": 19.242,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 19.242,
+    "e": 19.362,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bahamas.",
+    "s": 19.362,
+    "e": 19.682,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "graphic",
+  "start": 608,
+  "frames": 304,
+  "shots": [
+   {
+    "start": 608,
+    "frames": 304,
+    "queries": null,
+    "punch": 219,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Woods",
+    "s": 20.355,
+    "e": 20.646,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hasn't",
+    "s": 20.646,
+    "e": 20.986,
+    "timing": "transcribed"
+   },
+   {
+    "text": "played",
+    "s": 20.986,
+    "e": 21.206,
+    "timing": "transcribed"
+   },
+   {
+    "text": "competitively",
+    "s": 21.206,
+    "e": 21.946,
+    "timing": "transcribed"
+   },
+   {
+    "text": "since",
+    "s": 21.946,
+    "e": 22.186,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 22.186,
+    "e": 22.366,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 22.366,
+    "e": 22.696,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-four",
+    "s": 22.696,
+    "e": 23.026,
+    "timing": "estimated"
+   },
+   {
+    "text": "Open,",
+    "s": 23.026,
+    "e": 23.566,
+    "timing": "transcribed"
+   },
+   {
+    "text": "where",
+    "s": 23.975,
+    "e": 24.106,
+    "timing": "estimated"
+   },
+   {
+    "text": "he",
+    "s": 24.106,
+    "e": 24.286,
+    "timing": "transcribed"
+   },
+   {
+    "text": "missed",
+    "s": 24.286,
+    "e": 24.506,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 24.506,
+    "e": 24.726,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cut",
+    "s": 24.726,
+    "e": 24.926,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 25.27,
+    "e": 25.386,
+    "timing": "estimated"
+   },
+   {
+    "text": "fourteen",
+    "s": 25.386,
+    "e": 25.926,
+    "timing": "transcribed"
+   },
+   {
+    "text": "over",
+    "s": 25.926,
+    "e": 26.266,
+    "timing": "transcribed"
+   },
+   {
+    "text": "par",
+    "s": 26.266,
+    "e": 26.506,
+    "timing": "transcribed"
+   },
+   {
+    "text": "after",
+    "s": 26.506,
+    "e": 26.966,
+    "timing": "transcribed"
+   },
+   {
+    "text": "two",
+    "s": 26.966,
+    "e": 27.226,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rounds.",
+    "s": 27.226,
+    "e": 27.586,
+    "timing": "transcribed"
+   },
+   {
+    "text": "More",
+    "s": 27.586,
+    "e": 28.359,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "than",
+    "s": 28.359,
+    "e": 28.559,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "two",
+    "s": 28.559,
+    "e": 28.899,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "years",
+    "s": 28.899,
+    "e": 29.259,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "have",
+    "s": 29.259,
+    "e": 29.579,
+    "timing": "transcribed"
+   },
+   {
+    "text": "passed.",
+    "s": 29.579,
+    "e": 29.999,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "graphic",
+  "start": 912,
+  "frames": 325,
+  "shots": [
+   {
+    "start": 912,
+    "frames": 325,
+    "queries": null,
+    "punch": 31,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 30.491,
+    "e": 30.611,
+    "timing": "transcribed"
+   },
+   {
+    "text": "field",
+    "s": 30.611,
+    "e": 31.011,
+    "timing": "transcribed"
+   },
+   {
+    "text": "includes",
+    "s": 31.011,
+    "e": 31.471,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seven",
+    "s": 31.471,
+    "e": 31.931,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "of",
+    "s": 31.931,
+    "e": 32.071,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "the",
+    "s": 32.071,
+    "e": 32.191,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "world's",
+    "s": 32.191,
+    "e": 32.591,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "top",
+    "s": 32.591,
+    "e": 32.751,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "ten,",
+    "s": 32.751,
+    "e": 33.131,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "including",
+    "s": 33.571,
+    "e": 33.951,
+    "timing": "transcribed"
+   },
+   {
+    "text": "world",
+    "s": 33.951,
+    "e": 34.311,
+    "timing": "transcribed"
+   },
+   {
+    "text": "number",
+    "s": 34.311,
+    "e": 34.591,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 34.591,
+    "e": 34.951,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Scottie",
+    "s": 34.951,
+    "e": 35.351,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Scheffler",
+    "s": 35.351,
+    "e": 35.751,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 36.167,
+    "e": 36.271,
+    "timing": "estimated"
+   },
+   {
+    "text": "defending",
+    "s": 36.271,
+    "e": 36.631,
+    "timing": "transcribed"
+   },
+   {
+    "text": "champion",
+    "s": 36.631,
+    "e": 37.211,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Hideki",
+    "s": 37.211,
+    "e": 37.691,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Matsuyama;",
+    "s": 37.691,
+    "e": 38.271,
+    "timing": "transcribed"
+   },
+   {
+    "text": "four",
+    "s": 38.781,
+    "e": 39.097,
+    "timing": "estimated"
+   },
+   {
+    "text": "former",
+    "s": 39.097,
+    "e": 39.497,
+    "timing": "transcribed"
+   },
+   {
+    "text": "champions",
+    "s": 39.497,
+    "e": 40.037,
+    "timing": "transcribed"
+   },
+   {
+    "text": "are",
+    "s": 40.037,
+    "e": 40.357,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 40.357,
+    "e": 40.477,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it,",
+    "s": 40.477,
+    "e": 40.617,
+    "timing": "transcribed"
+   },
+   {
+    "text": "too.",
+    "s": 40.617,
+    "e": 40.877,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "graphic",
+  "start": 1237,
+  "frames": 236,
+  "shots": [
+   {
+    "start": 1237,
+    "frames": 236,
+    "queries": null,
+    "punch": 141,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "But",
+    "s": 41.335,
+    "e": 41.526,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 41.526,
+    "e": 41.686,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Hero",
+    "s": 41.686,
+    "e": 41.926,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 41.926,
+    "e": 42.166,
+    "timing": "transcribed"
+   },
+   {
+    "text": "unofficial",
+    "s": 42.166,
+    "e": 42.666,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 42.666,
+    "e": 43.026,
+    "timing": "transcribed"
+   },
+   {
+    "text": "awards",
+    "s": 43.026,
+    "e": 43.346,
+    "timing": "transcribed"
+   },
+   {
+    "text": "no",
+    "s": 43.346,
+    "e": 43.666,
+    "timing": "transcribed"
+   },
+   {
+    "text": "FedExCup",
+    "s": 43.666,
+    "e": 44.306,
+    "timing": "estimated"
+   },
+   {
+    "text": "points.",
+    "s": 44.306,
+    "e": 44.666,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Woods",
+    "s": 45.192,
+    "e": 45.442,
+    "timing": "estimated"
+   },
+   {
+    "text": "calls",
+    "s": 45.442,
+    "e": 45.742,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 45.742,
+    "e": 45.962,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 45.962,
+    "e": 46.122,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "stepping",
+    "s": 46.122,
+    "e": 46.482,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "stone",
+    "s": 46.482,
+    "e": 46.802,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "to",
+    "s": 46.802,
+    "e": 47.182,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gauge",
+    "s": 47.182,
+    "e": 47.422,
+    "timing": "transcribed"
+   },
+   {
+    "text": "where",
+    "s": 47.422,
+    "e": 47.642,
+    "timing": "transcribed"
+   },
+   {
+    "text": "his",
+    "s": 47.642,
+    "e": 47.842,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 47.842,
+    "e": 48.042,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stands.",
+    "s": 48.042,
+    "e": 48.522,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "text",
+  "start": 1473,
+  "frames": 369,
+  "shots": [
+   {
+    "start": 1473,
+    "frames": 26,
+    "queries": [
+     "golf course fairway"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-course-fairway/13263706.mp4",
+    "in": 2.65,
+    "speed": 1.0,
+    "luma": 116.6,
+    "query": "golf course fairway",
+    "credit": {
+     "author": "Edy Velasquez",
+     "url": "https://www.pexels.com/video/golf-course-in-birds-eye-view-13263706/"
+    },
+    "fit": 7,
+    "why": "Ground-level view along a golf fairway",
+    "judged": "vision"
+   },
+   {
+    "start": 1499,
+    "frames": 27,
+    "queries": [
+     "senior golf tournament"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/senior-golf-tournament/34883765.mp4",
+    "in": 9.9,
+    "speed": 1.0,
+    "luma": 130.9,
+    "query": "senior golf tournament",
+    "credit": {
+     "author": "Gentayangan",
+     "url": "https://www.pexels.com/video/close-up-golf-putt-on-vibrant-green-course-34883765/"
+    },
+    "fit": 6,
+    "why": "Players near a putting green and flag",
+    "judged": "vision"
+   },
+   {
+    "start": 1526,
+    "frames": 26,
+    "queries": [
+     "golf calendar blank"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-calendar-blank/6177471.mp4",
+    "in": 17.9,
+    "speed": 1.0,
+    "luma": 93.5,
+    "query": "golf calendar blank",
+    "credit": {
+     "author": "KATRIN  BOLOVTSOVA",
+     "url": "https://www.pexels.com/video/handwriting-2021-on-blank-paper-6177471/"
+    },
+    "fit": 7,
+    "why": "Hand writes on a dated clipboard",
+    "judged": "vision"
+   },
+   {
+    "start": 1552,
+    "frames": 26,
+    "queries": [
+     "empty calendar page"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/empty-calendar-page/5363071.mp4",
+    "in": 7.9,
+    "speed": 1.0,
+    "luma": 170.6,
+    "query": "empty calendar page",
+    "credit": {
+     "author": "Boris Pavlikovsky",
+     "url": "https://www.pexels.com/video/flatlay-calendar-with-dried-leaf-5363071/"
+    },
+    "fit": 8,
+    "why": "October calendar page with blank dates",
+    "judged": "vision"
+   },
+   {
+    "start": 1578,
+    "frames": 27,
+    "queries": [
+     "golf course fairway"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-course-fairway/27768771.mp4",
+    "in": 2.65,
+    "speed": 1.0,
+    "luma": 122.2,
+    "query": "golf course fairway",
+    "credit": {
+     "author": "Gentayangan",
+     "url": "https://www.pexels.com/video/a-golf-course-with-trees-and-grass-27768771/"
+    },
+    "fit": 7,
+    "why": "Tree-lined golf course fairway",
+    "judged": "vision"
+   },
+   {
+    "start": 1605,
+    "frames": 26,
+    "queries": [
+     "senior golf tournament"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/senior-golf-tournament/28686848.mp4",
+    "in": 20.9,
+    "speed": 1.0,
+    "luma": 118.1,
+    "query": "senior golf tournament",
+    "credit": {
+     "author": "Gentayangan",
+     "url": "https://www.pexels.com/video/golf-player-swinging-on-sunny-golf-course-28686848/"
+    },
+    "fit": 5,
+    "why": "Golfer prepares a shot",
+    "judged": "vision"
+   },
+   {
+    "start": 1631,
+    "frames": 26,
+    "queries": [
+     "golf calendar blank"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-calendar-blank/13511897.mp4",
+    "in": 1.9,
+    "speed": 1.0,
+    "luma": 127.8,
+    "query": "golf calendar blank",
+    "credit": {
+     "author": "thiago japyassu",
+     "url": "https://www.pexels.com/video/close-up-view-of-daily-planner-13511897/"
+    },
+    "fit": 8,
+    "why": "Close-up of a blank planner page",
+    "judged": "vision"
+   },
+   {
+    "start": 1657,
+    "frames": 27,
+    "queries": [
+     "empty calendar page"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/empty-calendar-page/4378032.mp4",
+    "in": 2.4,
+    "speed": 1.0,
+    "luma": 172.5,
+    "query": "empty calendar page",
+    "credit": {
+     "author": "Ketut Subiyanto",
+     "url": "https://www.pexels.com/video/calendar-hanged-on-a-wall-4378032/"
+    },
+    "fit": 8,
+    "why": "Minimal wall calendar with dates",
+    "judged": "vision"
+   },
+   {
+    "start": 1684,
+    "frames": 26,
+    "queries": [
+     "golf course fairway"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-course-fairway/12944872.mp4",
+    "in": 29.4,
+    "speed": 1.0,
+    "luma": 57.4,
+    "query": "golf course fairway",
+    "credit": {
+     "author": "Steven Van Elk",
+     "url": "https://www.pexels.com/video/drone-view-of-a-golf-course-in-baraboo-wisconsin-12944872/"
+    },
+    "fit": 7,
+    "why": "Aerial view of golf course fairways",
+    "judged": "vision"
+   },
+   {
+    "start": 1710,
+    "frames": 27,
+    "queries": [
+     "senior golf tournament"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/senior-golf-tournament/40835750.mp4",
+    "in": 7.65,
+    "speed": 1.0,
+    "luma": 139.3,
+    "query": "senior golf tournament",
+    "credit": {
+     "author": "Gentayangan",
+     "url": "https://www.pexels.com/video/senior-man-putt-on-golf-course-green-40835750/"
+    },
+    "fit": 5,
+    "why": "Golfer putts with others nearby",
+    "judged": "vision"
+   },
+   {
+    "start": 1737,
+    "frames": 26,
+    "queries": [
+     "golf calendar blank"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-calendar-blank/7356018.mp4",
+    "in": 18.9,
+    "speed": 1.0,
+    "luma": 159.1,
+    "query": "golf calendar blank",
+    "credit": {
+     "author": "Monstera Production",
+     "url": "https://www.pexels.com/video/hand-holding-pencil-pointing-at-calendar-7356018/"
+    },
+    "fit": 7,
+    "why": "Hand marks a calendar grid",
+    "judged": "vision"
+   },
+   {
+    "start": 1763,
+    "frames": 26,
+    "queries": [
+     "empty calendar page"
+    ],
+    "punch": 11,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/empty-calendar-page/19798272.mp4",
+    "in": 10.9,
+    "speed": 1.0,
+    "luma": 150.1,
+    "query": "empty calendar page",
+    "credit": {
+     "author": "Ali  Alc\u00e1ntara",
+     "url": "https://www.pexels.com/video/a-2024-planner-on-a-desk-19798272/"
+    },
+    "fit": 8,
+    "why": "Open dated planner calendar on desk",
+    "judged": "vision"
+   },
+   {
+    "start": 1789,
+    "frames": 27,
+    "queries": [
+     "golf course fairway"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-course-fairway/13263706.mp4",
+    "in": 8.4,
+    "speed": 1.0,
+    "luma": 121.9,
+    "query": "golf course fairway",
+    "credit": {
+     "author": "Edy Velasquez",
+     "url": "https://www.pexels.com/video/golf-course-in-birds-eye-view-13263706/"
+    },
+    "fit": 7,
+    "why": "Ground-level view along a golf fairway",
+    "judged": "vision"
+   },
+   {
+    "start": 1816,
+    "frames": 26,
+    "queries": [
+     "senior golf tournament"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/senior-golf-tournament/37658058.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 151.1,
+    "query": "senior golf tournament",
+    "credit": {
+     "author": "Gentayangan",
+     "url": "https://www.pexels.com/video/golfer-preparing-a-drive-on-lush-green-course-37658058/"
+    },
+    "fit": 5,
+    "why": "Golfer swings on fairway",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "At",
+    "s": 49.206,
+    "e": 49.226,
+    "timing": "estimated"
+   },
+   {
+    "text": "fifty,",
+    "s": 49.226,
+    "e": 49.713,
+    "timing": "estimated"
+   },
+   {
+    "text": "he's",
+    "s": 50.013,
+    "e": 50.193,
+    "timing": "transcribed"
+   },
+   {
+    "text": "eligible",
+    "s": 50.193,
+    "e": 50.473,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 50.473,
+    "e": 50.793,
+    "timing": "transcribed"
+   },
+   {
+    "text": "PGA",
+    "s": 50.793,
+    "e": 51.273,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tour",
+    "s": 51.273,
+    "e": 51.513,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Champions,",
+    "s": 51.513,
+    "e": 52.073,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 52.429,
+    "e": 52.533,
+    "timing": "estimated"
+   },
+   {
+    "text": "senior",
+    "s": 52.533,
+    "e": 52.813,
+    "timing": "transcribed"
+   },
+   {
+    "text": "circuit.",
+    "s": 52.813,
+    "e": 53.213,
+    "timing": "transcribed"
+   },
+   {
+    "text": "So",
+    "s": 53.729,
+    "e": 53.933,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 54.013,
+    "e": 54.153,
+    "timing": "transcribed"
+   },
+   {
+    "text": "second",
+    "s": 54.153,
+    "e": 54.473,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tour",
+    "s": 54.473,
+    "e": 54.733,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 54.733,
+    "e": 54.893,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 54.893,
+    "e": 54.993,
+    "timing": "transcribed"
+   },
+   {
+    "text": "option:",
+    "s": 54.993,
+    "e": 55.273,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he",
+    "s": 55.787,
+    "e": 55.893,
+    "timing": "estimated"
+   },
+   {
+    "text": "said",
+    "s": 55.893,
+    "e": 56.093,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he'd",
+    "s": 56.093,
+    "e": 56.353,
+    "timing": "transcribed"
+   },
+   {
+    "text": "like",
+    "s": 56.353,
+    "e": 56.493,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 56.493,
+    "e": 56.633,
+    "timing": "transcribed"
+   },
+   {
+    "text": "play",
+    "s": 56.633,
+    "e": 56.853,
+    "timing": "transcribed"
+   },
+   {
+    "text": "both",
+    "s": 56.853,
+    "e": 57.153,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tours",
+    "s": 57.153,
+    "e": 57.533,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 57.533,
+    "e": 57.733,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 57.733,
+    "e": 58.409,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-seven,",
+    "s": 58.409,
+    "e": 59.085,
+    "timing": "estimated"
+   },
+   {
+    "text": "but",
+    "s": 59.085,
+    "e": 59.173,
+    "timing": "estimated"
+   },
+   {
+    "text": "doesn't",
+    "s": 59.173,
+    "e": 59.553,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "know",
+    "s": 59.553,
+    "e": 59.793,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "what",
+    "s": 59.793,
+    "e": 59.993,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "the",
+    "s": 59.993,
+    "e": 60.153,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "schedule",
+    "s": 60.153,
+    "e": 60.413,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "looks",
+    "s": 60.413,
+    "e": 60.713,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "like.",
+    "s": 60.713,
+    "e": 61.013,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "text",
+  "start": 1842,
+  "frames": 257,
+  "shots": [
+   {
+    "start": 1842,
+    "frames": 131,
+    "queries": [
+     "golf tournament course"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-tournament-course/17549163.mp4",
+    "in": 11.15,
+    "speed": 1.0,
+    "luma": 101.1,
+    "query": "golf tournament course",
+    "credit": {
+     "author": "Elena Veter",
+     "url": "https://www.pexels.com/video/17549163/"
+    },
+    "fit": 7,
+    "why": "Aerial view of course fairways and bunkers",
+    "judged": "vision"
+   },
+   {
+    "start": 1973,
+    "frames": 78,
+    "queries": [
+     "golf event venue"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-event-venue/36243909.mp4",
+    "in": 0.9,
+    "speed": 1.0,
+    "luma": 132.1,
+    "query": "golf event venue",
+    "credit": {
+     "author": "Ignacio Pereira",
+     "url": "https://www.pexels.com/video/man-putting-on-golf-course-in-sunny-weather-36243909/"
+    },
+    "fit": 8,
+    "why": "Golfer putting on a green",
+    "judged": "vision"
+   },
+   {
+    "start": 2051,
+    "frames": 48,
+    "queries": [
+     "blank tournament calendar"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/blank-tournament-calendar/35332817.mp4",
+    "in": 4.15,
+    "speed": 1.0,
+    "luma": 156.2,
+    "query": "blank tournament calendar",
+    "credit": {
+     "author": "Cis14_04 09",
+     "url": "https://www.pexels.com/video/flipping-calendar-pages-in-motion-35332817/"
+    },
+    "fit": 7,
+    "why": "Calendar pages being turned",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "He",
+    "s": 61.491,
+    "e": 61.614,
+    "timing": "transcribed"
+   },
+   {
+    "text": "also",
+    "s": 61.614,
+    "e": 61.854,
+    "timing": "transcribed"
+   },
+   {
+    "text": "said",
+    "s": 61.854,
+    "e": 62.154,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he's",
+    "s": 62.154,
+    "e": 62.414,
+    "timing": "transcribed"
+   },
+   {
+    "text": "exempt",
+    "s": 62.414,
+    "e": 62.754,
+    "timing": "transcribed"
+   },
+   {
+    "text": "into",
+    "s": 62.754,
+    "e": 63.154,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 63.154,
+    "e": 63.274,
+    "timing": "transcribed"
+   },
+   {
+    "text": "least",
+    "s": 63.274,
+    "e": 63.554,
+    "timing": "transcribed"
+   },
+   {
+    "text": "three",
+    "s": 63.554,
+    "e": 63.994,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 63.994,
+    "e": 64.134,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 64.134,
+    "e": 64.254,
+    "timing": "transcribed"
+   },
+   {
+    "text": "four",
+    "s": 64.254,
+    "e": 64.494,
+    "timing": "transcribed"
+   },
+   {
+    "text": "majors",
+    "s": 64.494,
+    "e": 64.794,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 65.345,
+    "e": 65.454,
+    "timing": "estimated"
+   },
+   {
+    "text": "could",
+    "s": 65.454,
+    "e": 65.594,
+    "timing": "transcribed"
+   },
+   {
+    "text": "play",
+    "s": 65.594,
+    "e": 65.874,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Signature",
+    "s": 65.874,
+    "e": 66.234,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Events.",
+    "s": 66.234,
+    "e": 66.714,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Those",
+    "s": 67.254,
+    "e": 67.494,
+    "timing": "transcribed"
+   },
+   {
+    "text": "are",
+    "s": 67.494,
+    "e": 67.674,
+    "timing": "transcribed"
+   },
+   {
+    "text": "options,",
+    "s": 67.674,
+    "e": 68.134,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 68.454,
+    "e": 68.734,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "announced",
+    "s": 68.734,
+    "e": 69.094,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "entries.",
+    "s": 69.094,
+    "e": 69.454,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "graphic",
+  "start": 2099,
+  "frames": 334,
+  "shots": [
+   {
+    "start": 2099,
+    "frames": 334,
+    "queries": null,
+    "punch": 77,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "So",
+    "s": 70.072,
+    "e": 70.257,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 70.297,
+    "e": 70.437,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 70.437,
+    "e": 70.597,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 70.597,
+    "e": 70.717,
+    "timing": "transcribed"
+   },
+   {
+    "text": "immediate",
+    "s": 70.717,
+    "e": 71.117,
+    "timing": "transcribed"
+   },
+   {
+    "text": "competition",
+    "s": 71.117,
+    "e": 71.657,
+    "timing": "transcribed"
+   },
+   {
+    "text": "test,",
+    "s": 71.657,
+    "e": 72.137,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 72.568,
+    "e": 72.817,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "proof",
+    "s": 72.817,
+    "e": 73.097,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "of",
+    "s": 73.097,
+    "e": 73.277,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "a",
+    "s": 73.277,
+    "e": 73.397,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "sustained",
+    "s": 73.397,
+    "e": 73.757,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "comeback.",
+    "s": 73.757,
+    "e": 74.237,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "As",
+    "s": 74.849,
+    "e": 74.986,
+    "timing": "estimated"
+   },
+   {
+    "text": "of",
+    "s": 74.986,
+    "e": 75.146,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 75.146,
+    "e": 75.406,
+    "timing": "transcribed"
+   },
+   {
+    "text": "second,",
+    "s": 75.406,
+    "e": 75.726,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 76.241,
+    "e": 76.386,
+    "timing": "estimated"
+   },
+   {
+    "text": "Hero",
+    "s": 76.386,
+    "e": 76.666,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hadn't",
+    "s": 76.666,
+    "e": 77.046,
+    "timing": "transcribed"
+   },
+   {
+    "text": "begun,",
+    "s": 77.046,
+    "e": 77.366,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 77.866,
+    "e": 78.006,
+    "timing": "transcribed"
+   },
+   {
+    "text": "no",
+    "s": 78.006,
+    "e": 78.286,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 78.286,
+    "e": 78.746,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-seven",
+    "s": 78.746,
+    "e": 79.206,
+    "timing": "estimated"
+   },
+   {
+    "text": "starts",
+    "s": 79.206,
+    "e": 79.566,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 79.566,
+    "e": 79.886,
+    "timing": "transcribed"
+   },
+   {
+    "text": "confirmed.",
+    "s": 79.886,
+    "e": 80.306,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 8,
+  "kind": "end",
+  "start": 2433,
+  "frames": 342,
+  "shots": [
+   {
+    "start": 2433,
+    "frames": 77,
+    "queries": [
+     "golf putting green"
+    ],
+    "punch": 39,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-putting-green/28961434.mp4",
+    "in": 1.9,
+    "speed": 1.0,
+    "luma": 143.7,
+    "query": "golf putting green",
+    "credit": {
+     "author": "Gentayangan",
+     "url": "https://www.pexels.com/video/golfers-practicing-putting-on-a-sunny-day-28961434/"
+    },
+    "fit": 7,
+    "why": "Golfer putting toward a flag",
+    "judged": "vision"
+   },
+   {
+    "start": 2510,
+    "frames": 130,
+    "queries": [
+     "golf course sunset"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-course-sunset/6256816.mp4",
+    "in": 2.9,
+    "speed": 1.0,
+    "luma": 118.7,
+    "query": "golf course sunset",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/golf-player-walking-in-the-meadow-6256816/"
+    },
+    "fit": 7,
+    "why": "Golfer standing on course at sunset",
+    "judged": "vision"
+   },
+   {
+    "start": 2640,
+    "frames": 135,
+    "queries": [
+     "golf calendar blank"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/golf-bag-clubs/19320484.mp4",
+    "speed": 1.0,
+    "query": "golf bag clubs",
+    "credit": {
+     "author": "CESAR CASANOVA",
+     "url": "https://www.pexels.com/video/jugando-a-golf-bolsa-palos-19320484/"
+    },
+    "luma": 147.2,
+    "fit": 6,
+    "why": "Golf bag and clubs on course",
+    "judged": "vision",
+    "in": 1.7,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Treat",
+    "s": 81.216,
+    "e": 81.426,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 81.426,
+    "e": 81.606,
+    "timing": "transcribed"
+   },
+   {
+    "text": "two-tour",
+    "s": 81.846,
+    "e": 82.126,
+    "timing": "transcribed"
+   },
+   {
+    "text": "plan",
+    "s": 82.126,
+    "e": 82.446,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 82.446,
+    "e": 82.766,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "an",
+    "s": 82.766,
+    "e": 82.866,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "ambition.",
+    "s": 82.866,
+    "e": 83.206,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "What",
+    "s": 83.756,
+    "e": 83.996,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 83.996,
+    "e": 84.156,
+    "timing": "transcribed"
+   },
+   {
+    "text": "make",
+    "s": 84.156,
+    "e": 84.356,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 84.356,
+    "e": 84.596,
+    "timing": "transcribed"
+   },
+   {
+    "text": "feel",
+    "s": 84.596,
+    "e": 84.816,
+    "timing": "transcribed"
+   },
+   {
+    "text": "like",
+    "s": 84.816,
+    "e": 85.056,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 85.056,
+    "e": 85.196,
+    "timing": "transcribed"
+   },
+   {
+    "text": "real",
+    "s": 85.196,
+    "e": 85.396,
+    "timing": "transcribed"
+   },
+   {
+    "text": "comeback",
+    "s": 85.396,
+    "e": 85.796,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 85.796,
+    "e": 86.076,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you:",
+    "s": 86.076,
+    "e": 86.336,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 86.769,
+    "e": 86.881,
+    "timing": "estimated"
+   },
+   {
+    "text": "Hero",
+    "s": 86.881,
+    "e": 87.161,
+    "timing": "transcribed"
+   },
+   {
+    "text": "result,",
+    "s": 87.161,
+    "e": 87.521,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 87.975,
+    "e": 88.101,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 88.101,
+    "e": 88.221,
+    "timing": "transcribed"
+   },
+   {
+    "text": "confirmed",
+    "s": 88.221,
+    "e": 88.661,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 88.661,
+    "e": 89.151,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-seven",
+    "s": 89.151,
+    "e": 89.641,
+    "timing": "estimated"
+   },
+   {
+    "text": "start?",
+    "s": 89.641,
+    "e": 89.981,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]

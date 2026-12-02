@@ -1,0 +1,1604 @@
+{
+ "audio": "/home/runner/work/video-studio/video-studio/state/runs/20261202-153508-6bd8/build/vo_edit_c7ac02ca9e69.wav",
+ "onsets": [
+  0.0,
+  6.848,
+  20.105,
+  30.241,
+  41.085,
+  48.956,
+  61.241,
+  69.822,
+  80.966
+ ],
+ "lines": [
+  [
+   {
+    "text": "Tiger",
+    "s": 0.0,
+    "e": 0.34,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Woods",
+    "s": 0.34,
+    "e": 0.78,
+    "timing": "transcribed"
+   },
+   {
+    "text": "wants",
+    "s": 1.157,
+    "e": 1.36,
+    "timing": "estimated"
+   },
+   {
+    "text": "to",
+    "s": 1.36,
+    "e": 1.58,
+    "timing": "transcribed"
+   },
+   {
+    "text": "play",
+    "s": 1.58,
+    "e": 1.8,
+    "timing": "transcribed"
+   },
+   {
+    "text": "both",
+    "s": 1.8,
+    "e": 2.16,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tours",
+    "s": 2.16,
+    "e": 2.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 2.64,
+    "e": 3.02,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 3.02,
+    "e": 4.559,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-seven\u2014but",
+    "s": 4.56,
+    "e": 4.822,
+    "timing": "estimated"
+   },
+   {
+    "text": "he",
+    "s": 4.822,
+    "e": 5.002,
+    "timing": "transcribed"
+   },
+   {
+    "text": "has",
+    "s": 5.002,
+    "e": 5.222,
+    "timing": "transcribed"
+   },
+   {
+    "text": "no",
+    "s": 5.222,
+    "e": 5.522,
+    "timing": "transcribed"
+   },
+   {
+    "text": "schedule",
+    "s": 5.522,
+    "e": 5.962,
+    "timing": "transcribed"
+   },
+   {
+    "text": "yet.",
+    "s": 5.962,
+    "e": 6.362,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "I'm",
+    "s": 6.848,
+    "e": 7.126,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Leo",
+    "s": 7.126,
+    "e": 7.306,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Brooks,",
+    "s": 7.306,
+    "e": 7.686,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 8.071,
+    "e": 8.186,
+    "timing": "estimated"
+   },
+   {
+    "text": "Signal",
+    "s": 8.186,
+    "e": 8.566,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 8.566,
+    "e": 8.846,
+    "timing": "estimated"
+   },
+   {
+    "text": "Story.",
+    "s": 8.846,
+    "e": 9.146,
+    "timing": "transcribed"
+   },
+   {
+    "text": "His",
+    "s": 9.672,
+    "e": 9.812,
+    "timing": "estimated"
+   },
+   {
+    "text": "next",
+    "s": 9.812,
+    "e": 10.132,
+    "timing": "transcribed"
+   },
+   {
+    "text": "test",
+    "s": 10.132,
+    "e": 10.492,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 10.492,
+    "e": 10.832,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 10.832,
+    "e": 10.992,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Hero",
+    "s": 10.992,
+    "e": 11.312,
+    "timing": "transcribed"
+   },
+   {
+    "text": "World",
+    "s": 11.312,
+    "e": 11.632,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Challenge,",
+    "s": 11.632,
+    "e": 12.112,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 12.652,
+    "e": 12.772,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty-player",
+    "s": 13.132,
+    "e": 13.392,
+    "timing": "transcribed"
+   },
+   {
+    "text": "event",
+    "s": 13.392,
+    "e": 13.832,
+    "timing": "transcribed"
+   },
+   {
+    "text": "scheduled",
+    "s": 13.832,
+    "e": 14.532,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 14.532,
+    "e": 14.972,
+    "timing": "transcribed"
+   },
+   {
+    "text": "third",
+    "s": 14.972,
+    "e": 15.571,
+    "timing": "estimated"
+   },
+   {
+    "text": "through",
+    "s": 15.571,
+    "e": 16.171,
+    "timing": "estimated"
+   },
+   {
+    "text": "sixth,",
+    "s": 16.171,
+    "e": 16.77,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty",
+    "s": 16.77,
+    "e": 17.37,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-six,",
+    "s": 17.37,
+    "e": 17.969,
+    "timing": "estimated"
+   },
+   {
+    "text": "at",
+    "s": 17.969,
+    "e": 18.112,
+    "timing": "estimated"
+   },
+   {
+    "text": "Albany",
+    "s": 18.112,
+    "e": 18.512,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 18.512,
+    "e": 18.992,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 18.992,
+    "e": 19.112,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Bahamas.",
+    "s": 19.112,
+    "e": 19.432,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Woods",
+    "s": 20.105,
+    "e": 20.396,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hasn't",
+    "s": 20.396,
+    "e": 20.736,
+    "timing": "transcribed"
+   },
+   {
+    "text": "played",
+    "s": 20.736,
+    "e": 20.956,
+    "timing": "transcribed"
+   },
+   {
+    "text": "competitively",
+    "s": 20.956,
+    "e": 21.696,
+    "timing": "transcribed"
+   },
+   {
+    "text": "since",
+    "s": 21.696,
+    "e": 21.936,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 21.936,
+    "e": 22.116,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 22.116,
+    "e": 22.446,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-four",
+    "s": 22.446,
+    "e": 22.776,
+    "timing": "estimated"
+   },
+   {
+    "text": "Open,",
+    "s": 22.776,
+    "e": 23.316,
+    "timing": "transcribed"
+   },
+   {
+    "text": "where",
+    "s": 23.725,
+    "e": 23.856,
+    "timing": "estimated"
+   },
+   {
+    "text": "he",
+    "s": 23.856,
+    "e": 24.036,
+    "timing": "transcribed"
+   },
+   {
+    "text": "missed",
+    "s": 24.036,
+    "e": 24.256,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 24.256,
+    "e": 24.476,
+    "timing": "transcribed"
+   },
+   {
+    "text": "cut",
+    "s": 24.476,
+    "e": 24.676,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 25.02,
+    "e": 25.136,
+    "timing": "estimated"
+   },
+   {
+    "text": "fourteen",
+    "s": 25.136,
+    "e": 25.676,
+    "timing": "transcribed"
+   },
+   {
+    "text": "over",
+    "s": 25.676,
+    "e": 26.016,
+    "timing": "transcribed"
+   },
+   {
+    "text": "par",
+    "s": 26.016,
+    "e": 26.256,
+    "timing": "transcribed"
+   },
+   {
+    "text": "after",
+    "s": 26.256,
+    "e": 26.716,
+    "timing": "transcribed"
+   },
+   {
+    "text": "two",
+    "s": 26.716,
+    "e": 26.976,
+    "timing": "transcribed"
+   },
+   {
+    "text": "rounds.",
+    "s": 26.976,
+    "e": 27.336,
+    "timing": "transcribed"
+   },
+   {
+    "text": "More",
+    "s": 27.336,
+    "e": 28.109,
+    "timing": "transcribed"
+   },
+   {
+    "text": "than",
+    "s": 28.109,
+    "e": 28.309,
+    "timing": "transcribed"
+   },
+   {
+    "text": "two",
+    "s": 28.309,
+    "e": 28.649,
+    "timing": "transcribed"
+   },
+   {
+    "text": "years",
+    "s": 28.649,
+    "e": 29.009,
+    "timing": "transcribed"
+   },
+   {
+    "text": "have",
+    "s": 29.009,
+    "e": 29.329,
+    "timing": "transcribed"
+   },
+   {
+    "text": "passed.",
+    "s": 29.329,
+    "e": 29.749,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "The",
+    "s": 30.241,
+    "e": 30.361,
+    "timing": "transcribed"
+   },
+   {
+    "text": "field",
+    "s": 30.361,
+    "e": 30.761,
+    "timing": "transcribed"
+   },
+   {
+    "text": "includes",
+    "s": 30.761,
+    "e": 31.221,
+    "timing": "transcribed"
+   },
+   {
+    "text": "seven",
+    "s": 31.221,
+    "e": 31.681,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 31.681,
+    "e": 31.821,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 31.821,
+    "e": 31.941,
+    "timing": "transcribed"
+   },
+   {
+    "text": "world's",
+    "s": 31.941,
+    "e": 32.341,
+    "timing": "transcribed"
+   },
+   {
+    "text": "top",
+    "s": 32.341,
+    "e": 32.501,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ten,",
+    "s": 32.501,
+    "e": 32.881,
+    "timing": "transcribed"
+   },
+   {
+    "text": "including",
+    "s": 33.321,
+    "e": 33.701,
+    "timing": "transcribed"
+   },
+   {
+    "text": "world",
+    "s": 33.701,
+    "e": 34.061,
+    "timing": "transcribed"
+   },
+   {
+    "text": "number",
+    "s": 34.061,
+    "e": 34.341,
+    "timing": "transcribed"
+   },
+   {
+    "text": "one",
+    "s": 34.341,
+    "e": 34.701,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Scottie",
+    "s": 34.701,
+    "e": 35.101,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Scheffler",
+    "s": 35.101,
+    "e": 35.501,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 35.917,
+    "e": 36.021,
+    "timing": "estimated"
+   },
+   {
+    "text": "defending",
+    "s": 36.021,
+    "e": 36.381,
+    "timing": "transcribed"
+   },
+   {
+    "text": "champion",
+    "s": 36.381,
+    "e": 36.961,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Hideki",
+    "s": 36.961,
+    "e": 37.441,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Matsuyama;",
+    "s": 37.441,
+    "e": 38.021,
+    "timing": "transcribed"
+   },
+   {
+    "text": "four",
+    "s": 38.531,
+    "e": 38.847,
+    "timing": "estimated"
+   },
+   {
+    "text": "former",
+    "s": 38.847,
+    "e": 39.247,
+    "timing": "transcribed"
+   },
+   {
+    "text": "champions",
+    "s": 39.247,
+    "e": 39.787,
+    "timing": "transcribed"
+   },
+   {
+    "text": "are",
+    "s": 39.787,
+    "e": 40.107,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 40.107,
+    "e": 40.227,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it,",
+    "s": 40.227,
+    "e": 40.367,
+    "timing": "transcribed"
+   },
+   {
+    "text": "too.",
+    "s": 40.367,
+    "e": 40.627,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "But",
+    "s": 41.085,
+    "e": 41.276,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 41.276,
+    "e": 41.436,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Hero",
+    "s": 41.436,
+    "e": 41.676,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 41.676,
+    "e": 41.916,
+    "timing": "transcribed"
+   },
+   {
+    "text": "unofficial",
+    "s": 41.916,
+    "e": 42.416,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 42.416,
+    "e": 42.776,
+    "timing": "transcribed"
+   },
+   {
+    "text": "awards",
+    "s": 42.776,
+    "e": 43.096,
+    "timing": "transcribed"
+   },
+   {
+    "text": "no",
+    "s": 43.096,
+    "e": 43.416,
+    "timing": "transcribed"
+   },
+   {
+    "text": "FedExCup",
+    "s": 43.416,
+    "e": 44.056,
+    "timing": "estimated"
+   },
+   {
+    "text": "points.",
+    "s": 44.056,
+    "e": 44.416,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Woods",
+    "s": 44.942,
+    "e": 45.192,
+    "timing": "estimated"
+   },
+   {
+    "text": "calls",
+    "s": 45.192,
+    "e": 45.492,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 45.492,
+    "e": 45.712,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 45.712,
+    "e": 45.872,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stepping",
+    "s": 45.872,
+    "e": 46.232,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stone",
+    "s": 46.232,
+    "e": 46.552,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 46.552,
+    "e": 46.932,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gauge",
+    "s": 46.932,
+    "e": 47.172,
+    "timing": "transcribed"
+   },
+   {
+    "text": "where",
+    "s": 47.172,
+    "e": 47.392,
+    "timing": "transcribed"
+   },
+   {
+    "text": "his",
+    "s": 47.392,
+    "e": 47.592,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 47.592,
+    "e": 47.792,
+    "timing": "transcribed"
+   },
+   {
+    "text": "stands.",
+    "s": 47.792,
+    "e": 48.272,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "At",
+    "s": 48.956,
+    "e": 48.976,
+    "timing": "estimated"
+   },
+   {
+    "text": "fifty,",
+    "s": 48.976,
+    "e": 49.463,
+    "timing": "estimated"
+   },
+   {
+    "text": "he's",
+    "s": 49.763,
+    "e": 49.943,
+    "timing": "transcribed"
+   },
+   {
+    "text": "eligible",
+    "s": 49.943,
+    "e": 50.223,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 50.223,
+    "e": 50.543,
+    "timing": "transcribed"
+   },
+   {
+    "text": "PGA",
+    "s": 50.543,
+    "e": 51.023,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Tour",
+    "s": 51.023,
+    "e": 51.263,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Champions,",
+    "s": 51.263,
+    "e": 51.823,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 52.179,
+    "e": 52.283,
+    "timing": "estimated"
+   },
+   {
+    "text": "senior",
+    "s": 52.283,
+    "e": 52.563,
+    "timing": "transcribed"
+   },
+   {
+    "text": "circuit.",
+    "s": 52.563,
+    "e": 52.963,
+    "timing": "transcribed"
+   },
+   {
+    "text": "So",
+    "s": 53.479,
+    "e": 53.683,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 53.763,
+    "e": 53.903,
+    "timing": "transcribed"
+   },
+   {
+    "text": "second",
+    "s": 53.903,
+    "e": 54.223,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tour",
+    "s": 54.223,
+    "e": 54.483,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 54.483,
+    "e": 54.643,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 54.643,
+    "e": 54.743,
+    "timing": "transcribed"
+   },
+   {
+    "text": "option:",
+    "s": 54.743,
+    "e": 55.023,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he",
+    "s": 55.537,
+    "e": 55.643,
+    "timing": "estimated"
+   },
+   {
+    "text": "said",
+    "s": 55.643,
+    "e": 55.843,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he'd",
+    "s": 55.843,
+    "e": 56.103,
+    "timing": "transcribed"
+   },
+   {
+    "text": "like",
+    "s": 56.103,
+    "e": 56.243,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 56.243,
+    "e": 56.383,
+    "timing": "transcribed"
+   },
+   {
+    "text": "play",
+    "s": 56.383,
+    "e": 56.603,
+    "timing": "transcribed"
+   },
+   {
+    "text": "both",
+    "s": 56.603,
+    "e": 56.903,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tours",
+    "s": 56.903,
+    "e": 57.283,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 57.283,
+    "e": 57.483,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 57.483,
+    "e": 58.159,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-seven,",
+    "s": 58.159,
+    "e": 58.835,
+    "timing": "estimated"
+   },
+   {
+    "text": "but",
+    "s": 58.835,
+    "e": 58.923,
+    "timing": "estimated"
+   },
+   {
+    "text": "doesn't",
+    "s": 58.923,
+    "e": 59.303,
+    "timing": "transcribed"
+   },
+   {
+    "text": "know",
+    "s": 59.303,
+    "e": 59.543,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 59.543,
+    "e": 59.743,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 59.743,
+    "e": 59.903,
+    "timing": "transcribed"
+   },
+   {
+    "text": "schedule",
+    "s": 59.903,
+    "e": 60.163,
+    "timing": "transcribed"
+   },
+   {
+    "text": "looks",
+    "s": 60.163,
+    "e": 60.463,
+    "timing": "transcribed"
+   },
+   {
+    "text": "like.",
+    "s": 60.463,
+    "e": 60.763,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "He",
+    "s": 61.241,
+    "e": 61.364,
+    "timing": "transcribed"
+   },
+   {
+    "text": "also",
+    "s": 61.364,
+    "e": 61.604,
+    "timing": "transcribed"
+   },
+   {
+    "text": "said",
+    "s": 61.604,
+    "e": 61.904,
+    "timing": "transcribed"
+   },
+   {
+    "text": "he's",
+    "s": 61.904,
+    "e": 62.164,
+    "timing": "transcribed"
+   },
+   {
+    "text": "exempt",
+    "s": 62.164,
+    "e": 62.504,
+    "timing": "transcribed"
+   },
+   {
+    "text": "into",
+    "s": 62.504,
+    "e": 62.904,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 62.904,
+    "e": 63.024,
+    "timing": "transcribed"
+   },
+   {
+    "text": "least",
+    "s": 63.024,
+    "e": 63.304,
+    "timing": "transcribed"
+   },
+   {
+    "text": "three",
+    "s": 63.304,
+    "e": 63.744,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 63.744,
+    "e": 63.884,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 63.884,
+    "e": 64.004,
+    "timing": "transcribed"
+   },
+   {
+    "text": "four",
+    "s": 64.004,
+    "e": 64.244,
+    "timing": "transcribed"
+   },
+   {
+    "text": "majors",
+    "s": 64.244,
+    "e": 64.544,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 65.095,
+    "e": 65.204,
+    "timing": "estimated"
+   },
+   {
+    "text": "could",
+    "s": 65.204,
+    "e": 65.344,
+    "timing": "transcribed"
+   },
+   {
+    "text": "play",
+    "s": 65.344,
+    "e": 65.624,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Signature",
+    "s": 65.624,
+    "e": 65.984,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Events.",
+    "s": 65.984,
+    "e": 66.464,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Those",
+    "s": 67.004,
+    "e": 67.244,
+    "timing": "transcribed"
+   },
+   {
+    "text": "are",
+    "s": 67.244,
+    "e": 67.424,
+    "timing": "transcribed"
+   },
+   {
+    "text": "options,",
+    "s": 67.424,
+    "e": 67.884,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 68.204,
+    "e": 68.484,
+    "timing": "transcribed"
+   },
+   {
+    "text": "announced",
+    "s": 68.484,
+    "e": 68.844,
+    "timing": "transcribed"
+   },
+   {
+    "text": "entries.",
+    "s": 68.844,
+    "e": 69.204,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "So",
+    "s": 69.822,
+    "e": 70.007,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 70.047,
+    "e": 70.187,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 70.187,
+    "e": 70.347,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 70.347,
+    "e": 70.467,
+    "timing": "transcribed"
+   },
+   {
+    "text": "immediate",
+    "s": 70.467,
+    "e": 70.867,
+    "timing": "transcribed"
+   },
+   {
+    "text": "competition",
+    "s": 70.867,
+    "e": 71.407,
+    "timing": "transcribed"
+   },
+   {
+    "text": "test,",
+    "s": 71.407,
+    "e": 71.887,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 72.318,
+    "e": 72.567,
+    "timing": "estimated"
+   },
+   {
+    "text": "proof",
+    "s": 72.567,
+    "e": 72.847,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 72.847,
+    "e": 73.027,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 73.027,
+    "e": 73.147,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sustained",
+    "s": 73.147,
+    "e": 73.507,
+    "timing": "transcribed"
+   },
+   {
+    "text": "comeback.",
+    "s": 73.507,
+    "e": 73.987,
+    "timing": "transcribed"
+   },
+   {
+    "text": "As",
+    "s": 74.599,
+    "e": 74.736,
+    "timing": "estimated"
+   },
+   {
+    "text": "of",
+    "s": 74.736,
+    "e": 74.896,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 74.896,
+    "e": 75.156,
+    "timing": "transcribed"
+   },
+   {
+    "text": "second,",
+    "s": 75.156,
+    "e": 75.476,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 75.991,
+    "e": 76.136,
+    "timing": "estimated"
+   },
+   {
+    "text": "Hero",
+    "s": 76.136,
+    "e": 76.416,
+    "timing": "transcribed"
+   },
+   {
+    "text": "hadn't",
+    "s": 76.416,
+    "e": 76.796,
+    "timing": "transcribed"
+   },
+   {
+    "text": "begun,",
+    "s": 76.796,
+    "e": 77.116,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 77.616,
+    "e": 77.756,
+    "timing": "transcribed"
+   },
+   {
+    "text": "no",
+    "s": 77.756,
+    "e": 78.036,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 78.036,
+    "e": 78.496,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-seven",
+    "s": 78.496,
+    "e": 78.956,
+    "timing": "estimated"
+   },
+   {
+    "text": "starts",
+    "s": 78.956,
+    "e": 79.316,
+    "timing": "transcribed"
+   },
+   {
+    "text": "were",
+    "s": 79.316,
+    "e": 79.636,
+    "timing": "transcribed"
+   },
+   {
+    "text": "confirmed.",
+    "s": 79.636,
+    "e": 80.056,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Treat",
+    "s": 80.966,
+    "e": 81.176,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 81.176,
+    "e": 81.356,
+    "timing": "transcribed"
+   },
+   {
+    "text": "two-tour",
+    "s": 81.596,
+    "e": 81.876,
+    "timing": "transcribed"
+   },
+   {
+    "text": "plan",
+    "s": 81.876,
+    "e": 82.196,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 82.196,
+    "e": 82.516,
+    "timing": "transcribed"
+   },
+   {
+    "text": "an",
+    "s": 82.516,
+    "e": 82.616,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ambition.",
+    "s": 82.616,
+    "e": 82.956,
+    "timing": "transcribed"
+   },
+   {
+    "text": "What",
+    "s": 83.506,
+    "e": 83.746,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 83.746,
+    "e": 83.906,
+    "timing": "transcribed"
+   },
+   {
+    "text": "make",
+    "s": 83.906,
+    "e": 84.106,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 84.106,
+    "e": 84.346,
+    "timing": "transcribed"
+   },
+   {
+    "text": "feel",
+    "s": 84.346,
+    "e": 84.566,
+    "timing": "transcribed"
+   },
+   {
+    "text": "like",
+    "s": 84.566,
+    "e": 84.806,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 84.806,
+    "e": 84.946,
+    "timing": "transcribed"
+   },
+   {
+    "text": "real",
+    "s": 84.946,
+    "e": 85.146,
+    "timing": "transcribed"
+   },
+   {
+    "text": "comeback",
+    "s": 85.146,
+    "e": 85.546,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 85.546,
+    "e": 85.826,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you:",
+    "s": 85.826,
+    "e": 86.086,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 86.519,
+    "e": 86.631,
+    "timing": "estimated"
+   },
+   {
+    "text": "Hero",
+    "s": 86.631,
+    "e": 86.911,
+    "timing": "transcribed"
+   },
+   {
+    "text": "result,",
+    "s": 86.911,
+    "e": 87.271,
+    "timing": "transcribed"
+   },
+   {
+    "text": "or",
+    "s": 87.725,
+    "e": 87.851,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 87.851,
+    "e": 87.971,
+    "timing": "transcribed"
+   },
+   {
+    "text": "confirmed",
+    "s": 87.971,
+    "e": 88.411,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty",
+    "s": 88.411,
+    "e": 88.901,
+    "timing": "estimated"
+   },
+   {
+    "text": "twenty-seven",
+    "s": 88.901,
+    "e": 89.391,
+    "timing": "estimated"
+   },
+   {
+    "text": "start?",
+    "s": 89.391,
+    "e": 89.731,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 90.051,
+ "duration": 90.051,
+ "pauses": [
+  [
+   0.829,
+   1.157
+  ],
+  [
+   4.11,
+   4.56
+  ],
+  [
+   6.398,
+   6.848
+  ],
+  [
+   7.795,
+   8.071
+  ],
+  [
+   9.222,
+   9.672
+  ],
+  [
+   12.232,
+   12.648
+  ],
+  [
+   16.236,
+   16.594
+  ],
+  [
+   17.63,
+   17.969
+  ],
+  [
+   19.655,
+   20.105
+  ],
+  [
+   23.357,
+   23.725
+  ],
+  [
+   24.731,
+   25.02
+  ],
+  [
+   27.439,
+   27.889
+  ],
+  [
+   29.79,
+   30.24
+  ],
+  [
+   32.899,
+   33.318
+  ],
+  [
+   35.555,
+   35.917
+  ],
+  [
+   38.081,
+   38.531
+  ],
+  [
+   40.635,
+   41.085
+  ],
+  [
+   44.492,
+   44.942
+  ],
+  [
+   48.356,
+   48.956
+  ],
+  [
+   51.902,
+   52.179
+  ],
+  [
+   53.036,
+   53.479
+  ],
+  [
+   55.089,
+   55.537
+  ],
+  [
+   58.444,
+   58.835
+  ],
+  [
+   60.791,
+   61.241
+  ],
+  [
+   64.752,
+   65.095
+  ],
+  [
+   66.574,
+   67.024
+  ],
+  [
+   69.372,
+   69.822
+  ],
+  [
+   71.969,
+   72.318
+  ],
+  [
+   74.149,
+   74.599
+  ],
+  [
+   75.721,
+   75.991
+  ],
+  [
+   77.219,
+   77.602
+  ],
+  [
+   80.153,
+   80.966
+  ],
+  [
+   83.066,
+   83.516
+  ],
+  [
+   86.069,
+   86.519
+  ],
+  [
+   87.392,
+   87.725
+  ]
+ ],
+ "matched_words": 220,
+ "total_words": 237,
+ "removed": 3.78,
+ "added": 0.03
+}

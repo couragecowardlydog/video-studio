@@ -1,0 +1,294 @@
+{
+  "at": "2026-12-02T10:20:41.040163+00:00",
+  "workflow_run_id": "46857338937",
+  "status": "success",
+  "url": "https://github.com/couragecowardlydog/video-studio/actions/runs/46857338937",
+  "log_excerpt": "ject allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:44: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpa9jmtyxx/calm-bed/manifest.json' mode='r' encoding='UTF-8'>\n  cached = [i for i in json.load(open(manifest)) if os.path.exists(i[\"path\"])]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n    music: nothing >= 90s for 'calm documentary bed'; looping a shorter track\n    ! music bed skipped (narration only): Freesound unreachable (HTTP Error 403: Forbidden) and nothing cached for 'calm'\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 403: 'Forbidden'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjjau29s0/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 302: 'redirect'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp8s87dt55/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4hyt7xio/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp0oh8cbgw/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp49sv5k6d/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp07qqv83e/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpbrl9s0_h/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp842_cuho/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpao4s7_q0/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmph7v3lwuj/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpiefp8xiw/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpn4d086gu/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:1421: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7vt0nh0q/evolution/proposals/graphic_weather_radar.md' mode='r' encoding='UTF-8'>\n  text = open(path).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:691: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpmw9k890p/runs/20261202-153505-2a53/report.md' mode='r' encoding='UTF-8'>\n  report = open(os.path.join(memory.run_dir(m[\"run_id\"]), \"report.md\")).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n----------------------------------------------------------------------\nRan 369 tests in 16.519s\n\nOK\nok    openai     ok\nok    tavily     ok\nok    pexels     ok\nok    freesound  ok\nok    facebook   Signal & Story\nok    ffmpeg     \nok    ffprobe    \nok    fonts      LiberationSans-Bold.ttf\nready\nautopost: 2/27 posted today; making a reel\nStudio run 20261202-153508-6bd8 [lean]  (trace: state/runs/20261202-153508-6bd8/trace.jsonl)\n1/11 Pick the story (showrunner)\n    Tiger Woods\u2019s measured return to golf -> sport (pride), suitability 8/10\n    host Leo Brooks \u2014 Sport (energetic); playbook sport v1 (champion)\n2/11 Evidence pack (researchers + fact desk)\n    5 desks (researcher agents), 22 searches, 24 pages read, 17 cited sources\n    18 facts (13 with figures); answers 7/7 viewer questions\n3/11 Story spine (treatment) (story editor)\n    As Tiger Woods prepares for a first competitive appearance in more than two years, his wish to play both tours in 2027 offers fans a comeback to watch\u2014but not a confirmed season.\n    10 beats, ~80s (~198-268 words); 80s: publishable on youtube_shorts, instagram_reels, facebook_reels\n4/11 Script, verified (writer + critic + cold viewer)\n    draft 1: 7.44/10, 0 lint, 0 unsupported, 237 words\n6/11 Voice direction (sound designer)\n7/11 Voice track (narrator)\n    89.9s of narration (treatment estimated 80s); 96s: publishable on youtube_shorts, instagram_reels; outside the upload window for facebook_reels (max 90s) (publish manually or trim in a later edit)\n8/11 Picture edit (director)\n    graphics: counter, timeline, compare, two_paths, timeline\n9/11 Assemble and render (renderer)\n    state/runs/20261202-153508-6bd8/story.json\n10/11 Media QA and thumbnail (qa gates)\n    PASS  media.exists                 None\n    PASS  media.has_video              None\n    PASS  media.has_audio              None\n    PASS  media.audio_level            -18.1\n    PASS  media.silence                0.0\n    FAIL  media.duration               92.53\n    PASS  media.resolution             1080x1920\n    PASS  media.black_frames           0.019\n    PASS  media.narration_alignment    0.928\n    PASS  footage.relevance            5\n11/11 Publish (publicist + Facebook)\n    published: https://www.facebook.com/785181401354679/videos/4736316186656957\n  retrospective: 1 lesson(s) for writer\n\nDELIVERED  cost $0.3084  \nreport: state/runs/20261202-153508-6bd8/report.md\n{\"insights\": {\"snapshots\": 0, \"errors\": [], \"matured\": [], \"reviews\": 0}, \"action\": \"ran\", \"run_id\": \"20261202-153508-6bd8\", \"status\": \"delivered\", \"posted\": \"published\", \"cost_usd\": 0.308373}\n",
+  "runs": [
+    {
+      "run_id": "20261202-153508-6bd8",
+      "started": "2026-12-02T15:35:09",
+      "finished": "2026-12-02T15:50:40",
+      "status": "delivered",
+      "reason": null,
+      "cost_usd": 0.308373,
+      "critic": {
+        "weighted": 7.44,
+        "scores": {
+          "hook": 7,
+          "clarity": 8,
+          "emotional_arc": 6,
+          "value": 8,
+          "novelty": 7,
+          "factuality": 9,
+          "pacing": 7,
+          "cta": 7
+        },
+        "issues": [
+          {
+            "id": "n1",
+            "beat": 3,
+            "criterion": "emotional_arc",
+            "severity": "major",
+            "problem": "The field-stat passage adds impressive names and numbers, but doesn\u2019t connect them to Woods\u2019s personal test; the story briefly becomes a tournament preview.",
+            "fix": "Cut the former-champions detail and bridge the elite field to the test: \u201cThat\u2019s the stage for his first competition in more than two years: seven of the world\u2019s top ten, including Scheffler and defending champion Matsuyama.\u201d"
+          },
+          {
+            "id": "n2",
+            "beat": 5,
+            "criterion": "hook",
+            "severity": "minor",
+            "problem": "The first line is clear and accurate, but \u201cwants to play both tours\u201d is less immediately arresting than the concrete contrast between a comeback test and an unbooked 2027 season.",
+            "fix": "Try: \u201cTiger Woods is set to compete for the first time in more than two years\u2014but his two-tour 2027 plan still has no dates.\u201d"
+          }
+        ],
+        "unsupported_claims": [],
+        "lint": [],
+        "strongest_moment": "\u201cBut the Hero is unofficial and awards no FedExCup points. Woods calls it a stepping stone to gauge where his game stands.\u201d It gives the return a useful, counterintuitive frame without pretending the event proves a full comeback.",
+        "ship_condition": "Tie the elite-field stat directly to the significance of Woods\u2019s first competition in over two years, or trim it; otherwise the script is ready."
+      },
+      "gates": [
+        {
+          "gate": "script.lint",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.words",
+          "ok": true,
+          "value": 237,
+          "threshold": null,
+          "severity": "warn",
+          "detail": "no length limit: the story sets its own length"
+        },
+        {
+          "gate": "script.critic_score",
+          "ok": true,
+          "value": 7.44,
+          "threshold": 5.0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.blockers",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.factuality",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.cold_viewer",
+          "ok": true,
+          "value": "Tiger Woods plans to try to play both the PGA Tour and senior circuit in 2027, but has no schedule or confirmed starts; the upcoming Hero World Challenge is a test of where his game stands after more than two years away from competition.",
+          "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+          "severity": "block",
+          "detail": "The script gives concrete context about Woods\u2019s long absence, the event\u2019s format and role, and his unconfirmed 2027 options, beyond a generic comeback headline."
+        },
+        {
+          "gate": "script.moderation",
+          "ok": true,
+          "value": [],
+          "threshold": [],
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "track.duration",
+          "ok": false,
+          "value": 89.9,
+          "threshold": [
+            "youtube_shorts",
+            "instagram_reels"
+          ],
+          "severity": "warn",
+          "detail": "96s: publishable on youtube_shorts, instagram_reels; outside the upload window for facebook_reels (max 90s) (publish manually or trim in a later edit)"
+        },
+        {
+          "gate": "media.exists",
+          "ok": true,
+          "value": null,
+          "threshold": null,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "media.has_video",
+          "ok": true,
+          "value": null,
+          "threshold": null,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "media.has_audio",
+          "ok": true,
+          "value": null,
+          "threshold": null,
+          "severity": "block",
+          "detail": "no audio stream: video would ship silent"
+        },
+        {
+          "gate": "media.audio_level",
+          "ok": true,
+          "value": -18.1,
+          "threshold": -40,
+          "severity": "block",
+          "detail": "mean volume (dB)"
+        },
+        {
+          "gate": "media.silence",
+          "ok": true,
+          "value": 0.0,
+          "threshold": 0.35,
+          "severity": "block",
+          "detail": "fraction of runtime below -45 dB"
+        },
+        {
+          "gate": "media.duration",
+          "ok": false,
+          "value": 92.53,
+          "threshold": [
+            "youtube_shorts",
+            "instagram_reels"
+          ],
+          "severity": "warn",
+          "detail": "93s: publishable on youtube_shorts, instagram_reels; outside the upload window for facebook_reels (max 90s) (publish manually or trim in a later edit)"
+        },
+        {
+          "gate": "media.resolution",
+          "ok": true,
+          "value": "1080x1920",
+          "threshold": "1080x1920",
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "media.black_frames",
+          "ok": true,
+          "value": 0.019,
+          "threshold": 0.05,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "media.narration_alignment",
+          "ok": true,
+          "value": 0.928,
+          "threshold": 0.85,
+          "severity": "block",
+          "detail": "share of script words found in the narration audio"
+        },
+        {
+          "gate": "footage.relevance",
+          "ok": true,
+          "value": 5,
+          "threshold": 5,
+          "severity": "warn",
+          "detail": ""
+        }
+      ],
+      "writing_attempts": [
+        {
+          "attempt": 1,
+          "weighted": 7.44,
+          "lint": 0,
+          "unsupported": 0,
+          "scores": {
+            "hook": 7,
+            "clarity": 8,
+            "emotional_arc": 6,
+            "value": 8,
+            "novelty": 7,
+            "factuality": 9,
+            "pacing": 7,
+            "cta": 7
+          },
+          "notes": 2
+        }
+      ],
+      "cold_viewer": {
+        "understood": true,
+        "retell": "Tiger Woods plans to try to play both the PGA Tour and senior circuit in 2027, but has no schedule or confirmed starts; the upcoming Hero World Challenge is a test of where his game stands after more than two years away from competition.",
+        "opening_promise": "The opening clearly names Woods, his aim to play both tours in 2027, and the uncertainty: he has no schedule yet.",
+        "ending_payoff": "The ending reinforces that the two-tour plan is only an ambition and asks whether a Hero result or a confirmed 2027 start would make it feel like a comeback.",
+        "confusion": "",
+        "learned": "The Hero World Challenge is unofficial and awards no FedExCup points; Woods describes it as a stepping stone to gauge his game.",
+        "number": "Twenty-player field.",
+        "answers": [
+          {
+            "id": "what",
+            "heard": "Woods is set to test his game at the Hero World Challenge, his first competitive event since the 2024 Open, and hopes to play both tours in 2027."
+          },
+          {
+            "id": "who",
+            "heard": "Tiger Woods; the script describes his plan to play the PGA Tour and PGA Tour Champions, but names no direct opponent for his two-tour ambition."
+          },
+          {
+            "id": "stakes",
+            "heard": "Whether Woods can make a sustained return to competition; the script says this event is a test, not proof of a comeback."
+          },
+          {
+            "id": "why",
+            "heard": "The Hero is a stepping stone for Woods to gauge his game. At 50, he is eligible for the senior circuit and says he would like to play both tours, but has no schedule."
+          },
+          {
+            "id": "scale",
+            "heard": "The Hero World Challenge has a 20-player field."
+          },
+          {
+            "id": "next",
+            "heard": "The Hero World Challenge is scheduled for December 3\u20136, 2026; no 2027 starts have been confirmed."
+          },
+          {
+            "id": "where",
+            "heard": "The Hero World Challenge is scheduled at Albany in the Bahamas, December 3\u20136, 2026."
+          }
+        ],
+        "presenter": "Leo Brooks, for Signal and Story.",
+        "worth_following": true,
+        "why": "The script gives concrete context about Woods\u2019s long absence, the event\u2019s format and role, and his unconfirmed 2027 options, beyond a generic comeback headline.",
+        "readings": "1/1 clear",
+        "unanswered": [],
+        "unspoken_figures": {}
+      },
+      "retrospective": {
+        "summary": "The video\u2019s quality came from clearly separating Woods\u2019s immediate competition test from his unconfirmed 2027 ambitions, which left the cold viewer with an accurate, useful retell. Its main weakness was that the field-stat passage briefly turned the comeback story into a tournament preview, while the hook could have made the contrast between a test now and no booked season more arresting.",
+        "blame": [
+          {
+            "agent": "writer",
+            "failure": "The field-stat passage was not connected to Woods\u2019s personal test and briefly shifted the story into a tournament preview; the hook also missed a more immediate contrast between the upcoming test and an unbooked 2027 season.",
+            "severity": "minor"
+          }
+        ],
+        "lessons": [
+          {
+            "id": "L-09868f478e",
+            "agent": "writer",
+            "lesson": "For a sports-comeback story, make the opening contrast the concrete test ahead versus what remains unconfirmed; keep field rankings only when they clarify that test or the subject\u2019s stakes.",
+            "evidence": "The critic found the opening\u2019s \u201cwants to play both tours\u201d less arresting than the contrast with an unbooked 2027 season, and said the field-stat passage briefly became a tournament preview rather than connecting to Woods\u2019s personal test."
+          }
+        ]
+      },
+      "errors": [],
+      "notes": [
+        "showrunner risk: Treat the 2027 schedule as an intention or outline, not a confirmed slate of events.",
+        "showrunner risk: Do not infer his health, competitive readiness, or likely results beyond what the headlines report.",
+        "showrunner risk: Use golf imagery that does not imply footage of specific events or claims not supported by the headlines.",
+        "beat 5: graphic dropped (numbers [1.0] are not in the vo or the dossier); kept text",
+        "beat 6: graphic dropped (item 1 needs a positive numeric value); kept text"
+      ]
+    }
+  ]
+}
