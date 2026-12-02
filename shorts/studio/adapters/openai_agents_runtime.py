@@ -99,21 +99,32 @@ class OpenAIAgentsRuntime(AgentRuntime):
         self.fallback = RegistryRuntime(options)
 
     def can_use_tools(self, role):
-        return ai.role_settings(role)["provider"] == "openai"
+        return ai.role_settings(role)["provider"] in TOOL_PROVIDERS
 
     def run(self, spec, prompt):
         settings = ai.role_settings(spec.role)
-        if settings["provider"] != "openai":
+        provider = settings["provider"]
+        # A local model answers tool-less turns through its native schema-constrained endpoint (registry).
+        if provider not in TOOL_PROVIDERS or (provider != "openai" and not spec.tools):
             return self.fallback.run(spec, prompt)
         sdk = _sdk()
         ai.registry.check_budget()
         output = type("JsonSchemaOutput", (_JsonSchemaOutput, sdk.AgentOutputSchemaBase), {})(spec.schema,
                                                                                             spec.schema_name)
-        instructions, prompt, extra = _cacheable(spec, prompt, ai.registry._config().get("prompt_cache") or {})
-        if settings.get("reasoning"):
-            from openai.types.shared import Reasoning
-            extra["reasoning"] = Reasoning(effort=settings["reasoning"])
-        agent = sdk.Agent(name=spec.name, instructions=instructions, model=settings["model"],
+        model, extra = _model(settings)
+        instructions = spec.instructions
+        if provider != "openai":
+            # Ollama constrains the whole reply when a response format is set, which blocks tool calls:
+            # the tool loop runs as plain text and the final answer is parsed afterwards.
+            output = None
+            instructions += ("\n\nWhen you are done with tools, reply with only a JSON object that matches this "
+                             f"JSON schema:\n{json.dumps(spec.schema)}")
+        else:
+            instructions, prompt, extra = _cacheable(spec, prompt, ai.registry._config().get("prompt_cache") or {})
+            if settings.get("reasoning"):
+                from openai.types.shared import Reasoning
+                extra["reasoning"] = Reasoning(effort=settings["reasoning"])
+        agent = sdk.Agent(name=spec.name, instructions=instructions, model=model,
                           model_settings=sdk.ModelSettings(**extra), output_type=output,
                           tools=[_function_tool(sdk, tool) for tool in spec.tools])
         try:
@@ -122,13 +133,46 @@ class OpenAIAgentsRuntime(AgentRuntime):
             # a failed run still consumed tokens: meter what the SDK saw before it gave up
             details = getattr(e, "run_data", None)
             if details is not None:
-                ai.record_usage(spec.role, "openai", settings["model"], "agent_run_failed",
+                ai.record_usage(spec.role, provider, settings["model"], "agent_run_failed",
                                 _usage(details.context_wrapper.usage, getattr(details, "raw_responses", ())))
             raise ai.AIError(f"{spec.name}: agent run failed: {e}") from e
-        cost = ai.record_usage(spec.role, "openai", settings["model"], "agent_run",
+        cost = ai.record_usage(spec.role, provider, settings["model"], "agent_run",
                                _usage(result.context_wrapper.usage, result.raw_responses))
-        data = result.final_output
+        data = result.final_output if provider == "openai" else _local_json(spec, spec.schema, result.final_output)
         return AgentResult(data=data, text=json.dumps(data), cost_usd=cost)
+
+
+TOOL_PROVIDERS = {"openai", "ollama"}
+_clients = {}
+
+
+def _local_json(spec, schema, text):
+    """Parse the tool loop's answer; never manufacture a replacement for missing research."""
+    text = (text or "").rsplit("</think>", 1)[-1].strip()
+    start, end = text.find("{"), text.rfind("}")
+    try:
+        data = json.loads(text[start:end + 1]) if start >= 0 else None
+    except json.JSONDecodeError:
+        data = None
+    if isinstance(data, dict) and all(k in data for k in schema.get("required", [])):
+        return data
+    raise ai.AIError(f"{spec.name}: local agent returned invalid or incomplete JSON for '{spec.schema_name}'")
+
+
+def _model(settings):
+    """(SDK model, ModelSettings kwargs) for a role: an OpenAI model name, or a local Ollama model reached
+    over its OpenAI-compatible chat endpoint (the Responses-only settings do not apply there)."""
+    if settings["provider"] != "ollama":
+        return settings["model"], {}
+    from agents import OpenAIChatCompletionsModel
+    from openai import AsyncOpenAI
+    options = ai.registry._config()["providers"].get("ollama", {})
+    base = options.get("base_url", "http://localhost:11434").rstrip("/") + "/v1"
+    if base not in _clients:
+        _clients[base] = AsyncOpenAI(base_url=base, api_key="ollama", timeout=options.get("timeout", 1800),
+                                     max_retries=0)
+    extra = {"extra_body": {"reasoning_effort": "none"}} if not options.get("think") else {}
+    return OpenAIChatCompletionsModel(model=settings["model"], openai_client=_clients[base]), extra
 
 
 def _cacheable(spec, prompt, cache):

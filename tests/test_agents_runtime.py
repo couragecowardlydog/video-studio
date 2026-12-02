@@ -43,5 +43,43 @@ class PromptCacheTest(unittest.TestCase):
                          (1700, 1700, 800))
 
 
+class LocalModelTest(unittest.TestCase):
+    """Roles on a local Ollama model still run as SDK agents (so researchers keep their tools), over the
+    OpenAI-compatible chat endpoint, without OpenAI-only prompt-cache or reasoning settings."""
+
+    def setUp(self):
+        from shorts import ai
+        ai.configure({"providers": {"ollama": {"base_url": "http://runner:11434"}},
+                      "roles": {"judge": {"provider": "ollama", "model": "qwen3:4b"}}})
+        self.addCleanup(ai.configure)
+
+    def test_ollama_roles_can_use_tools(self):
+        self.assertTrue(rt.OpenAIAgentsRuntime().can_use_tools("judge"))
+
+    def test_ollama_model_uses_the_chat_endpoint_on_the_local_server(self):
+        from shorts import ai
+        model, extra = rt._model(ai.role_settings("judge"))
+        self.assertEqual(type(model).__name__, "OpenAIChatCompletionsModel")
+        self.assertEqual(str(model._client.base_url), "http://runner:11434/v1/")
+        self.assertNotIn("prompt_cache_options", extra)
+
+    def test_final_answer_json_is_parsed_from_plain_or_fenced_text(self):
+        schema = {"type": "object", "required": ["answer"], "properties": {"answer": {"type": "string"}}}
+        self.assertEqual(rt._local_json(spec(), schema, 'Done.\n```json\n{"answer": "545,567"}\n```'),
+                         {"answer": "545,567"})
+
+    def test_reasoning_examples_are_not_mixed_with_the_final_answer(self):
+        schema = {"type": "object", "required": ["answer"]}
+        text = 'Consider {"answer": "example"}. </think>\n{"answer": "545,567"}'
+        self.assertEqual(rt._local_json(spec(), schema, text), {"answer": "545,567"})
+
+    def test_empty_invalid_or_incomplete_answers_fail_instead_of_inventing_research(self):
+        from shorts import ai
+        schema = {"type": "object", "required": ["answer", "source"], "properties": {}}
+        for text in ("", "I could not find evidence.", '{"answer": "545,567"}', '{"broken":'):
+            with self.subTest(text=text), self.assertRaises(ai.AIError):
+                rt._local_json(spec(), schema, text)
+
+
 if __name__ == "__main__":
     unittest.main()

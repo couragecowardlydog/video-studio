@@ -62,5 +62,43 @@ class ConnectionsTest(unittest.TestCase):
         self.assertFalse([k for k, v in KEYS.items() if "SECRET" in v and v in str(results)])
 
 
+class FreeStackConnectionsTest(unittest.TestCase):
+    """With ai.free.json the run depends on the local model server and the search container instead of Tavily."""
+
+    def setUp(self):
+        from shorts import ai
+        ai.configure({"providers": {"ollama": {"base_url": "http://ollama.test"}, "searxng": {"base_url": "http://searx.test"}},
+                      "roles": {"fast": {"provider": "ollama", "model": "qwen3:4b"},
+                                "embed": {"provider": "ollama", "model": "nomic-embed-text"},
+                                "search": {"provider": "searxng", "model": "basic"},
+                                "search_hosted": {"provider": "searxng", "model": "basic"},
+                                "speech": {"provider": "kokoro", "model": "kokoro-v1.0"}}})
+        self.addCleanup(ai.configure)
+
+    def check(self, models):
+        from shorts.studio import connections
+
+        def get(url, headers=None):
+            return {"models": [{"name": m} for m in models]} if "ollama" in url else {"results": [{"url": "u"}]}
+        with mock.patch.dict("os.environ", KEYS, clear=True), mock.patch.object(connections, "_get", get), \
+                mock.patch.object(connections, "_local", return_value=[]), \
+                mock.patch.object(connections, "_importable", return_value=True), \
+                mock.patch("shorts.ai.kokoro.KokoroProvider._engine", return_value=object()):
+            return {r["name"]: r for r in connections.check(publish=False)}
+
+    def test_local_services_are_checked_and_tavily_is_not(self):
+        from shorts.studio import connections
+        results = self.check(["qwen3:4b", "nomic-embed-text:latest"])
+        self.assertTrue({"ollama", "searxng", "kokoro"} <= set(results))
+        self.assertNotIn("tavily", results)
+        self.assertTrue(connections.ready(results.values()))
+
+    def test_a_model_that_is_not_pulled_stops_the_run(self):
+        from shorts.studio import connections
+        results = self.check(["qwen3:4b"])
+        self.assertFalse(connections.ready(results.values()))
+        self.assertIn("nomic-embed-text", results["ollama"]["detail"])
+
+
 if __name__ == "__main__":
     unittest.main()

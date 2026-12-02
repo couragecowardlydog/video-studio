@@ -1,0 +1,84 @@
+name: Free pipeline feasibility (isolated)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  components:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        probe: [search, llm, tts, embed, vision]
+    env:
+      OPENAI_AGENTS_DISABLE_TRACING: "1"
+      PYTHONUNBUFFERED: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-free.txt
+      - name: Dependencies
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak-ng >/dev/null
+          pip install -q -r requirements-free.txt
+      - name: Record actual runner resources
+        run: |
+          mkdir -p results
+          lscpu > results/cpu.txt
+          free -h > results/memory.txt
+      - name: Start SearXNG
+        if: matrix.probe == 'search'
+        run: |
+          docker run -d --name free-search -p 127.0.0.1:8080:8080 \
+            -v "$PWD/tools/search_benchmark/searxng.yml:/etc/searxng/settings.yml:ro" \
+            searxng/searxng:latest
+          for i in $(seq 1 30); do
+            if curl -fsS http://localhost:8080/healthz; then exit 0; fi
+            sleep 2
+          done
+          exit 1
+      - name: Start CPU model server
+        if: contains(fromJSON('["llm", "embed", "vision"]'), matrix.probe)
+        env:
+          PROBE: ${{ matrix.probe }}
+        run: |
+          docker run -d --name free-model -p 127.0.0.1:11434:11434 \
+            -e OLLAMA_NUM_PARALLEL=1 -e OLLAMA_CONTEXT_LENGTH=16384 ollama/ollama:latest
+          for i in $(seq 1 30); do
+            if curl -fsS http://localhost:11434/api/version; then break; fi
+            sleep 2
+          done
+          case "$PROBE" in
+            llm) model=qwen3:4b ;;
+            embed) model=nomic-embed-text ;;
+            vision) model=qwen2.5vl:3b ;;
+          esac
+          docker exec free-model ollama pull "$model"
+          docker inspect free-model --format '{{.Image}}' > results/model-image.txt
+      - name: Test component (no paid API keys or publishing credentials)
+        env:
+          PROBE: ${{ matrix.probe }}
+        run: |
+          set -o pipefail
+          python tools/free_stack/probe.py "$PROBE" | tee "results/$PROBE.jsonl"
+      - name: Service logs
+        if: always()
+        run: |
+          docker logs free-model > results/model.log 2>&1 || true
+          docker logs free-search > results/search.log 2>&1 || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: free-${{ matrix.probe }}
+          path: results/
+          retention-days: 7

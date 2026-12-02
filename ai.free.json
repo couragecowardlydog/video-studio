@@ -1,0 +1,29 @@
+{
+  "daily_budget_usd": 0.05,
+  "ledger": "build/free-stack/ai_usage.jsonl",
+  "search_cache": "build/free-stack/search_cache",
+  "providers": {
+    "openai": {"api_key_env": "OPENAI_API_KEY", "timeout": 120, "retries": 2},
+    "ollama": {"base_url": "http://localhost:11434", "timeout": 1800, "num_ctx": 16384, "keep_alive": "120m"},
+    "searxng": {"base_url": "http://localhost:8080", "timeout": 20, "max_results": 6},
+    "kokoro": {"model_dir": "~/.cache/kokoro", "voice": "am_michael", "lang": "en-us"}
+  },
+  "prompt_cache": {"instructions_ttl": ""},
+  "roles": {
+    "fast":      {"provider": "ollama", "model": "qwen3:4b"},
+    "smart":     {"provider": "ollama", "model": "qwen3:4b"},
+    "embed":     {"provider": "ollama", "model": "nomic-embed-text"},
+    "speech":    {"provider": "kokoro", "model": "kokoro-v1.0"},
+    "search":    {"provider": "searxng", "model": "basic", "max_calls_per_run": 60, "cache_hours": 12},
+    "search_hosted": {"provider": "searxng", "model": "basic", "max_calls_per_run": 6, "cache_hours": 12},
+    "research":  {"provider": "ollama", "model": "qwen3:4b"},
+    "creative":  {"provider": "ollama", "model": "qwen3:4b"},
+    "judge":     {"provider": "ollama", "model": "qwen3:4b"},
+    "editorial": {"provider": "ollama", "model": "qwen3:4b"},
+    "craft":     {"provider": "ollama", "model": "qwen3:4b"},
+    "vision":    {"provider": "ollama", "model": "qwen2.5vl:3b"},
+    "code":      {"provider": "ollama", "model": "qwen3:4b"},
+    "image":     {"provider": "disabled", "model": "none"},
+    "moderation": {"provider": "openai", "model": "omni-moderation-latest"}
+  }
+}

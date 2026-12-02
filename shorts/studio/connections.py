@@ -18,13 +18,64 @@ def _get(url, headers=None):
         return json.load(r)
 
 
+def _importable(module):
+    import importlib.util
+    return importlib.util.find_spec(module) is not None
+
+
+def _ollama(base, models):
+    """The local model server answers and every model the roles name is pulled."""
+    pulled = {m["name"] for m in _get(f"{base}/api/tags").get("models") or []}
+    missing = sorted(m for m in models if m not in pulled and f"{m}:latest" not in pulled)
+    if missing:
+        raise RuntimeError(f"models not pulled: {', '.join(missing)} (ollama pull ...)")
+    return f"{len(models)} model(s) ready"
+
+
+def _searxng(base):
+    if not _importable("trafilatura"):
+        raise RuntimeError("trafilatura not installed (pip install -r requirements-free.txt)")
+    hits = _get(f"{base}/search?" + urllib.parse.urlencode({"q": "weather", "format": "json"})).get("results") or []
+    if not hits:
+        raise RuntimeError("search returned no results (all upstream engines blocked?)")
+    return f"{len(hits)} results"
+
+
+def _kokoro():
+    if not _importable("kokoro_onnx"):
+        raise RuntimeError("kokoro-onnx not installed (pip install kokoro-onnx)")
+    from .. import ai
+    ai.registry._provider("kokoro")._engine()
+    return "model loaded"
+
+
+def _ai_probes():
+    """Probes for the AI providers the configured roles use (OpenAI always: moderation is free there)."""
+    from .. import ai
+    cfg = ai.registry._config()
+    roles = {r: ai.role_settings(r) for r in cfg["roles"]}
+    used = {s["provider"] for r, s in roles.items() if r != "image"}
+    out = [("openai", True, ("OPENAI_API_KEY",),
+            lambda k: (_get("https://api.openai.com/v1/models", {"Authorization": f"Bearer {k[0]}"}), "")[1])]
+    if "tavily" in used:
+        out.append(("tavily", False, ("TAVILY_API_KEY",),
+                    lambda k: (_get("https://api.tavily.com/usage", {"Authorization": f"Bearer {k[0]}"}), "")[1]))
+    if "ollama" in used:
+        base = cfg["providers"].get("ollama", {}).get("base_url", "http://localhost:11434").rstrip("/")
+        models = sorted({s["model"] for s in roles.values() if s["provider"] == "ollama"})
+        out.append(("ollama", True, (), lambda k, base=base, models=models: _ollama(base, models)))
+    if "searxng" in used:
+        base = cfg["providers"].get("searxng", {}).get("base_url", "http://localhost:8080").rstrip("/")
+        out.append(("searxng", True, (), lambda k, base=base: _searxng(base)))
+    if "kokoro" in used:
+        out.append(("kokoro", True, (), lambda k: _kokoro()))
+    return out
+
+
 def _probes(publish):
     fb = plugins.config()["publish"]
     from .adapters.facebook_reels import _graph
-    out = [("openai", True, ("OPENAI_API_KEY",),
-            lambda k: (_get("https://api.openai.com/v1/models", {"Authorization": f"Bearer {k[0]}"}), "")[1]),
-           ("tavily", False, ("TAVILY_API_KEY",),
-            lambda k: (_get("https://api.tavily.com/usage", {"Authorization": f"Bearer {k[0]}"}), "")[1]),
+    out = _ai_probes() + [
            ("pexels", True, ("PEXELS_API_KEY",),
             lambda k: (_get("https://api.pexels.com/videos/search?query=city&per_page=1",
                             {"Authorization": k[0]}), "")[1]),

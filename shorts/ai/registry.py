@@ -18,7 +18,10 @@ import threading
 from .. import telemetry
 from ..core import ROOT
 from .base import AIError, BudgetExceeded, ExtractResult, Page, Provider, SearchResult, Source, Usage
+from .kokoro import KokoroProvider
+from .ollama import OllamaProvider
 from .openai import OpenAIProvider
+from .searxng import SearxngProvider
 from .tavily import TavilyProvider
 
 DEFAULTS = {
@@ -83,7 +86,9 @@ DEFAULTS = {
     },
 }
 
-PROVIDERS = {"openai": OpenAIProvider, "tavily": TavilyProvider}
+PROVIDERS = {"openai": OpenAIProvider, "tavily": TavilyProvider, "ollama": OllamaProvider,
+             "searxng": SearxngProvider, "kokoro": KokoroProvider}
+FREE_PROVIDERS = {"ollama", "searxng", "kokoro"}   # run on our own machine (the CI runner): nothing is billed
 CACHE_WRITE_30M, CACHE_WRITE_12H = 1.25, 2.5   # prompt-cache write rates, x uncached input (GPT-5.6+)
 AUDIO_TOKENS_PER_SECOND = 20   # rough planning figure; actual usage is always metered from the response
 _ledger_lock = threading.Lock()
@@ -159,6 +164,8 @@ def estimate_cost(provider, model, usage):
 def speech_cost_per_minute(fallback=0.03):
     """Estimated USD per narrated minute for the configured speech role (budget pre-checks)."""
     s = role_settings("speech")
+    if s["provider"] in FREE_PROVIDERS:
+        return 0.0
     p = _config()["prices"].get(f"{s['provider']}:{s['model']}", {})
     if p.get("audio_minute"):
         return p["audio_minute"]

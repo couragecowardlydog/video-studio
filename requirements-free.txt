@@ -1,0 +1,4 @@
+-r requirements.txt
+# Zero-cost stack (ai.free.json): page reading for SearXNG results, and Kokoro TTS on CPU.
+trafilatura>=2.0
+kokoro-onnx>=0.4
