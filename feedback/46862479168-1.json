@@ -1,0 +1,236 @@
+{
+  "at": "2026-12-02T10:38:56.316601+00:00",
+  "workflow_run_id": "46862479168",
+  "status": "failure",
+  "url": "https://github.com/couragecowardlydog/video-studio/actions/runs/46862479168",
+  "log_excerpt": "freesound.py:44: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpnbii12ef/calm-bed/manifest.json' mode='r' encoding='UTF-8'>\n  cached = [i for i in json.load(open(manifest)) if os.path.exists(i[\"path\"])]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:32: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpnbii12ef/calm-bed/2.mp3.part'>\n  open(path + \".part\", \"wb\").write(data)\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:59: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpnbii12ef/calm-bed/manifest.json' mode='w' encoding='UTF-8'>\n  json.dump(items + [i for i in cached if i[\"id\"] not in seen], open(manifest, \"w\"), indent=1)\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:44: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp3tyo_d3i/calm-bed/manifest.json' mode='r' encoding='UTF-8'>\n  cached = [i for i in json.load(open(manifest)) if os.path.exists(i[\"path\"])]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n    music: nothing >= 90s for 'calm documentary bed'; looping a shorter track\n    ! music bed skipped (narration only): Freesound unreachable (HTTP Error 403: Forbidden) and nothing cached for 'calm'\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 403: 'Forbidden'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpgbueweto/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 302: 'redirect'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmptm4zhg_1/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpbdt1vehz/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmps2mu96lm/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpcaee9sge/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpo0b4vl3b/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpauoelwx2/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpqd83h7ru/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpsnwaxse8/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpge9zl072/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp1mclabyl/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpkyvgh78p/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:1421: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmparyvaiih/evolution/proposals/graphic_weather_radar.md' mode='r' encoding='UTF-8'>\n  text = open(path).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:691: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpntz9en02/runs/20261202-160521-1cc8/report.md' mode='r' encoding='UTF-8'>\n  report = open(os.path.join(memory.run_dir(m[\"run_id\"]), \"report.md\")).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n----------------------------------------------------------------------\nRan 369 tests in 16.127s\n\nOK\nok    openai     ok\nok    tavily     ok\nok    pexels     ok\nok    freesound  ok\nok    facebook   Signal & Story\nok    ffmpeg     \nok    ffprobe    \nok    fonts      LiberationSans-Bold.ttf\nready\nautopost: 3/27 posted today; making a reel\nStudio run 20261202-160525-4f57 [lean]  (trace: state/runs/20261202-160525-4f57/trace.jsonl)\n1/11 Pick the story (showrunner)\n    Mega Millions jackpot rises to $734 million for Friday\u2019s drawing -> breaking_news (curiosity), suitability 7/10\n    host Maya Chen \u2014 News & explainers (warm); playbook breaking_news v1 (champion)\n2/11 Evidence pack (researchers + fact desk)\n    5 desks (researcher agents), 19 searches, 19 pages read, 11 cited sources\n    16 facts (14 with figures); answers 7/7 viewer questions\n3/11 Story spine (treatment) (story editor)\n    After no ticket matched all six numbers Tuesday, Mega Millions rolled over its jackpot to an estimated $734 million for Friday\u2014$34 million above Tuesday\u2019s estimate, with the next drawing still ahead.\n    10 beats, ~72s (~163-221 words); 72s: publishable on youtube_shorts, instagram_reels, facebook_reels\n4/11 Script, verified (writer + critic + cold viewer)\n    draft 1: 7.45/10, 4 lint, 0 unsupported, 247 words\n  retrospective: 2 lesson(s) for executive_producer, writer\n\nREJECTED_SCRIPT  cost $0.2351  script.lint=2\nreport: state/runs/20261202-160525-4f57/report.md\n{\"insights\": {\"snapshots\": 0, \"errors\": [], \"matured\": [], \"reviews\": 0}, \"action\": \"ran\", \"run_id\": \"20261202-160525-4f57\", \"status\": \"rejected_script\", \"posted\": null, \"cost_usd\": 0.235135}\n",
+  "runs": [
+    {
+      "run_id": "20261202-160525-4f57",
+      "started": "2026-12-02T16:05:26",
+      "finished": "2026-12-02T16:08:55",
+      "status": "rejected_script",
+      "reason": "script.lint=2",
+      "cost_usd": 0.235135,
+      "critic": {
+        "weighted": 7.54,
+        "scores": {
+          "hook": 8,
+          "clarity": 7,
+          "emotional_arc": 6,
+          "value": 8,
+          "novelty": 7,
+          "factuality": 9,
+          "pacing": 6,
+          "cta": 7
+        },
+        "issues": [
+          {
+            "id": "n1",
+            "beat": 8,
+            "criterion": "pacing",
+            "severity": "major",
+            "problem": "The game-location line is accurate but still interrupts the story after the prize results and before the annuity reveal; viewers don\u2019t need the geography to understand this update.",
+            "fix": "Cut \u201cMega Millions tickets are sold in forty-five states, Washington, D.C., and the U.S. Virgin Islands, with drawings held in Atlanta.\u201d Move directly from the New York and California prizes to \u201cAnd that seven-hundred-thirty-four-million-dollar headline is an estimated annuity\u2026\u201d"
+          },
+          {
+            "id": "n2",
+            "beat": 9,
+            "criterion": "pacing",
+            "severity": "minor",
+            "problem": "The cash-option distinction, ticket price, and drawing schedule arrive in a dense run of detail after the prize-results section, making the ending feel like a list rather than a build.",
+            "fix": "Keep the annuity-versus-cash distinction as the turn, then move straight to Friday\u2019s drawing time and the specific closing question. Leave \u201cA ticket costs five dollars\u201d as an on-screen card."
+          }
+        ],
+        "unsupported_claims": [],
+        "lint": [
+          "beat 0: write numbers as words in vo ('$734 million is Mega Millions\u2019 estimate ...')",
+          "beat 6: emphasis 'two million dollars' is not spoken verbatim in vo"
+        ],
+        "strongest_moment": "The contrast between the unwon jackpot and 471,714 winning tickets, followed by the $16.7 million in prizes, gives the update a useful surprise beyond the headline amount.",
+        "ship_condition": "Cut the geography-and-drawing-location line; it still interrupts the progression from Tuesday\u2019s prize results to the annuity-versus-cash reveal."
+      },
+      "gates": [
+        {
+          "gate": "script.lint",
+          "ok": false,
+          "value": 2,
+          "threshold": 0,
+          "severity": "block",
+          "detail": "beat 0: write numbers as words in vo ('$734 million is Mega Millions\u2019 estimate ...'); beat 6: emphasis 'two million dollars' is not spoken verbatim in vo"
+        },
+        {
+          "gate": "script.words",
+          "ok": true,
+          "value": 224,
+          "threshold": null,
+          "severity": "warn",
+          "detail": "no length limit: the story sets its own length"
+        },
+        {
+          "gate": "script.critic_score",
+          "ok": true,
+          "value": 7.54,
+          "threshold": 5.0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.blockers",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.factuality",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.cold_viewer",
+          "ok": true,
+          "value": "Tuesday\u2019s Mega Millions drawing had no jackpot winner, raising Friday\u2019s estimated jackpot to $734 million, while it also produced 471,714 winning tickets across smaller prize tiers.",
+          "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+          "severity": "block",
+          "detail": "The script gives concrete figures beyond a generic jackpot headline, including the number of winning tickets, total nationwide winnings, and the cash-option estimate."
+        },
+        {
+          "gate": "script.moderation",
+          "ok": true,
+          "value": [],
+          "threshold": [],
+          "severity": "block",
+          "detail": ""
+        }
+      ],
+      "writing_attempts": [
+        {
+          "attempt": 1,
+          "weighted": 7.45,
+          "lint": 4,
+          "unsupported": 0,
+          "scores": {
+            "hook": 8,
+            "clarity": 7,
+            "emotional_arc": 6,
+            "value": 8,
+            "novelty": 7,
+            "factuality": 9,
+            "pacing": 5,
+            "cta": 7
+          },
+          "notes": 2
+        },
+        {
+          "attempt": 2,
+          "weighted": 7.54,
+          "lint": 2,
+          "unsupported": 0,
+          "scores": {
+            "hook": 8,
+            "clarity": 7,
+            "emotional_arc": 6,
+            "value": 8,
+            "novelty": 7,
+            "factuality": 9,
+            "pacing": 6,
+            "cta": 7
+          },
+          "notes": 2,
+          "quality_repair": true
+        }
+      ],
+      "cold_viewer": {
+        "understood": true,
+        "retell": "Tuesday\u2019s Mega Millions drawing had no jackpot winner, raising Friday\u2019s estimated jackpot to $734 million, while it also produced 471,714 winning tickets across smaller prize tiers.",
+        "opening_promise": "The opening identifies Friday\u2019s $734 million estimate and says it is $34 million above Tuesday\u2019s figure.",
+        "ending_payoff": "The ending clarifies that $734 million is an estimate, not Friday\u2019s result, and contrasts it with Tuesday\u2019s 471,714 winning tickets.",
+        "confusion": "",
+        "learned": "Tuesday\u2019s drawing produced more than $16.7 million in nationwide winnings across 471,714 winning tickets; the two tickets matching five white balls won $5 million in New York and $2 million in California.",
+        "number": "471,714 winning tickets across prize tiers from Tuesday\u2019s drawing.",
+        "answers": [
+          {
+            "id": "what",
+            "heard": "No ticket matched all six numbers in Tuesday\u2019s Mega Millions drawing, so the jackpot rolled over and Friday\u2019s estimate rose to $734 million."
+          },
+          {
+            "id": "where",
+            "heard": "Mega Millions tickets are sold in 45 states, Washington, D.C., and the U.S. Virgin Islands; drawings are held in Atlanta."
+          },
+          {
+            "id": "why",
+            "heard": "No ticket matched all six numbers in Tuesday\u2019s drawing, causing the jackpot to roll over."
+          },
+          {
+            "id": "who",
+            "heard": "Ticket holders nationwide: 471,714 winning tickets across prize tiers. Two tickets matched the five white balls but missed the Mega Ball\u2014one in New York won $5 million and one in California won $2 million."
+          },
+          {
+            "id": "you",
+            "heard": "A ticket costs $5. The script does not say whether you should buy one or take any other action."
+          },
+          {
+            "id": "next",
+            "heard": "Friday\u2019s drawing is scheduled for 11 p.m. Eastern Time. Its result and whether anyone wins are still unknown."
+          },
+          {
+            "id": "when",
+            "heard": "The no-jackpot drawing was Tuesday, December 1; the next drawing is scheduled for Friday, December 4."
+          }
+        ],
+        "presenter": "Maya Chen, for Signal and Story.",
+        "worth_following": true,
+        "why": "The script gives concrete figures beyond a generic jackpot headline, including the number of winning tickets, total nationwide winnings, and the cash-option estimate.",
+        "readings": "1/1 clear",
+        "unanswered": [],
+        "unspoken_figures": {}
+      },
+      "retrospective": {
+        "summary": "The script had a strong, concrete update that the cold viewer understood, but it was rejected because it failed the required lint gate. The geography aside and late cluster of logistics also weakened the pacing, turning the ending into a list.",
+        "blame": [
+          {
+            "agent": "writer",
+            "failure": "The script failed the required lint check (script.lint=2), despite the house rule that every claim be sourced and the script pass lint before recording.",
+            "severity": "blocker"
+          },
+          {
+            "agent": "writer",
+            "failure": "The game-location line interrupted the prize story, and the late cash-option, ticket-price, and drawing-schedule details made the ending feel like a list.",
+            "severity": "minor"
+          },
+          {
+            "agent": "executive_producer",
+            "failure": "The rejected script reached the run outcome without a recorded producer decision or a successful lint check.",
+            "severity": "major"
+          }
+        ],
+        "lessons": [
+          {
+            "id": "L-093fcfbffb",
+            "agent": "writer",
+            "lesson": "After the main prize results, keep only details that advance the update; move or cut game-location geography, and break late cash, ticket-price, and drawing-time facts into a purposeful progression rather than a list.",
+            "evidence": "The critic said the accurate location line interrupted the story before the annuity reveal, and that the cash option, ticket price, and schedule arrived in a dense run that made the ending feel like a list."
+          },
+          {
+            "id": "L-e50f8ad03b",
+            "agent": "executive_producer",
+            "lesson": "Before accepting a script, verify that it passes every required lint gate; do not proceed with a draft that the gate rejects.",
+            "evidence": "The run ended as rejected_script because script.lint=2, and that was the only failed quality gate."
+          }
+        ]
+      },
+      "errors": [],
+      "notes": [
+        "showrunner risk: Do not claim whether Tuesday\u2019s drawing had a winner; the selected headlines don\u2019t establish that.",
+        "showrunner risk: Keep the $700 million and $734 million figures tied to their respective reports and drawings; don\u2019t imply they are the same estimate at the same moment.",
+        "showrunner risk: Avoid cash-value, odds, tax, or ticket-checking advice not supported by these headlines.",
+        "script received one bounded quality repair before the final comprehension check"
+      ]
+    }
+  ]
+}
