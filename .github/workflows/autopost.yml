@@ -1,6 +1,7 @@
 # Unattended reels: every 30 minutes one pass of `python -m shorts.studio autopost`.
 # GitHub's cron never fired for this repo, so each publishing pass also starts the next one ~30 minutes after it
-# began (workflow_dispatch; at most one waiting). The cron stays as a backup; one manual publish run starts the chain.
+# began (workflow_dispatch; at most one waiting), even after a rejected reel; only a failed test or connection
+# check ends the chain. The cron stays as a backup; one manual publish run starts the chain.
 # Stages, cheapest first, so a broken build or a bad key stops before any AI spend:
 #   tests (free) -> check connections (free) -> learn from posted reels -> make + post one reel if due.
 # Each pass reads posted reels' analytics back (and lets the analyst learn from matured ones), then makes and
@@ -116,6 +117,7 @@ jobs:
           key: whisper-${{ runner.os }}-v1
 
       - name: Tests (free; a broken build never spends AI credits)
+        id: tests
         run: |
           mkdir -p build
           set -o pipefail
@@ -140,6 +142,7 @@ jobs:
           python -c 'import json, os; c = json.load(open("ai.json")); c.update(daily_budget_usd=float(os.environ["BUDGET"]), ledger="state/build/ai_usage.jsonl"); json.dump(c, open("ai.ci.json", "w"), indent=1)'
 
       - name: Check connections (one free call per integration; a bad key stops here, before any spend)
+        id: check
         env:
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
           TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
@@ -251,8 +254,9 @@ jobs:
           if-no-files-found: ignore
           retention-days: 7
 
+      # A rejected or failed reel must not end the day's chain; only a broken build or a bad key stops it.
       - name: Next pass (~30 minutes after this one began)
-        if: ${{ success() && !inputs.checks_only && vars.AUTOPOST_PAUSED != 'true' && (github.event_name == 'schedule' || (inputs.publish && inputs.chain)) }}
+        if: ${{ !cancelled() && steps.tests.outcome == 'success' && steps.check.outcome == 'success' && !inputs.checks_only && vars.AUTOPOST_PAUSED != 'true' && (github.event_name == 'schedule' || (inputs.publish && inputs.chain)) }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
