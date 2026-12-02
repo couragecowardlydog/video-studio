@@ -63,6 +63,14 @@ class LocalModelTest(unittest.TestCase):
         self.assertEqual(str(model._client.base_url), "http://runner:11434/v1/")
         self.assertNotIn("prompt_cache_options", extra)
 
+    def test_a_crashed_local_model_runner_is_retried_not_fatal(self):
+        # Ollama answers 500 when its runner dies (e.g. memory) and reloads it on the next request
+        from shorts import ai
+        rt._clients.clear()
+        self.addCleanup(rt._clients.clear)
+        model, _ = rt._model(ai.role_settings("judge"))
+        self.assertEqual(model._client.max_retries, 1)
+
     def test_final_answer_json_is_parsed_from_plain_or_fenced_text(self):
         schema = {"type": "object", "required": ["answer"], "properties": {"answer": {"type": "string"}}}
         self.assertEqual(rt._local_json(spec(), schema, 'Done.\n```json\n{"answer": "545,567"}\n```'),

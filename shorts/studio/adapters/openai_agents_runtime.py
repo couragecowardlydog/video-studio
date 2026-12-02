@@ -179,7 +179,7 @@ def _model(settings):
     base = options.get("base_url", "http://localhost:11434").rstrip("/") + "/v1"
     if base not in _clients:
         _clients[base] = AsyncOpenAI(base_url=base, api_key="ollama", timeout=options.get("timeout", 1800),
-                                     max_retries=0)
+                                     max_retries=options.get("retries", 1))
     extra = {"extra_body": {"reasoning_effort": "none"}} if not options.get("think") else {}
     return OpenAIChatCompletionsModel(model=settings["model"], openai_client=_clients[base]), extra
 
