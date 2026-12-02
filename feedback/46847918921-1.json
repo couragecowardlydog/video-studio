@@ -1,0 +1,313 @@
+{
+  "at": "2026-12-02T09:30:48.856836+00:00",
+  "workflow_run_id": "46847918921",
+  "status": "success",
+  "url": "https://github.com/couragecowardlydog/video-studio/actions/runs/46847918921",
+  "log_excerpt": "9/calm-bed/manifest.json' mode='r' encoding='UTF-8'>\n  cached = [i for i in json.load(open(manifest)) if os.path.exists(i[\"path\"])]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n    music: nothing >= 90s for 'calm documentary bed'; looping a shorter track\n    ! music bed skipped (narration only): Freesound unreachable (HTTP Error 403: Forbidden) and nothing cached for 'calm'\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 403: 'Forbidden'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpxsljjbpi/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 302: 'redirect'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpph8nyn6c/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpxod533fh/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp73q4aewp/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpgzl5ab5m/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpprmkb7i_/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpp_nhmukr/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpihhs5ciy/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpo77qtm23/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpn3biepbm/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp0_uhlpex/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp59azf8km/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:1421: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpd299k47a/evolution/proposals/graphic_weather_radar.md' mode='r' encoding='UTF-8'>\n  text = open(path).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:691: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpzrm8jzep/runs/20261202-143910-2ee5/report.md' mode='r' encoding='UTF-8'>\n  report = open(os.path.join(memory.run_dir(m[\"run_id\"]), \"report.md\")).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n----------------------------------------------------------------------\nRan 369 tests in 16.785s\n\nOK\nok    openai     ok\nok    tavily     ok\nok    pexels     ok\nok    freesound  ok\nok    ffmpeg     \nok    ffprobe    \nok    fonts      LiberationSans-Bold.ttf\nready\n  insights 20261201-133021-d738 24h: 205 plays, 2.8% watched\nautopost: 2/30 posted today; making a reel\nStudio run 20261202-143914-5a89 [lean]  (trace: state/runs/20261202-143914-5a89/trace.jsonl)\n1/11 Pick the story (showrunner)\n    Erin Andrews and Tom Brady\u2019s viral Thanksgiving broadcast moment -> entertainment (surprise), suitability 6/10\n    host Nina Reyes \u2014 Culture & entertainment (playful); playbook entertainment v1 (champion)\n2/11 Evidence pack (researchers + fact desk)\n    5 desks (researcher agents), 20 searches, 18 pages read, 4 cited sources\n    follow-up research 1: follow_up_1_primary_audio, follow_up_1_view_count, follow_up_1_broadcast_context, follow_up_1_viewing\n    12 facts (5 with figures); answers 6/7 viewer questions (unknown: next)\n3/11 Story spine (treatment) (story editor)\n    A brief Tom Brady\u2013Erin Andrews moment from FOX\u2019s Thanksgiving pregame went viral, but Andrews and Charissa Thompson responded with family-and-friends context rather than letting a split-second clip stand in for private meaning.\n    12 beats, ~71s (~171-231 words); 71s: publishable on youtube_shorts, instagram_reels, facebook_reels\n4/11 Script, verified (writer + critic + cold viewer)\n    draft 1: 6.34/10, 0 lint, 0 unsupported, 246 words\n6/11 Voice direction (sound designer)\n7/11 Voice track (narrator)\n    93.6s of narration (treatment estimated 71s); 100s: publishable on youtube_shorts, instagram_reels; outside the upload window for facebook_reels (max 90s) (publish manually or trim in a later edit)\n8/11 Picture edit (director)\n    graphics: map, counter, quote, quote\n9/11 Assemble and render (renderer)\n    state/runs/20261202-143914-5a89/story.json\n10/11 Media QA and thumbnail (qa gates)\n    PASS  media.exists                 None\n    PASS  media.has_video              None\n    PASS  media.has_audio              None\n    PASS  media.audio_level            -17.3\n    PASS  media.silence                0.0\n    FAIL  media.duration               96.07\n    PASS  media.resolution             1080x1920\n    PASS  media.black_frames           0.017\n    PASS  media.narration_alignment    0.984\n    PASS  footage.relevance            5\n11/11 Publish (publicist + Facebook)\n  retrospective: 2 lesson(s) for writer\n\nDELIVERED  cost $0.4247  \nreport: state/runs/20261202-143914-5a89/report.md\n{\"insights\": {\"snapshots\": 1, \"errors\": [], \"matured\": [], \"reviews\": 0}, \"action\": \"ran\", \"run_id\": \"20261202-143914-5a89\", \"status\": \"delivered\", \"posted\": null, \"cost_usd\": 0.424706}\n",
+  "runs": [
+    {
+      "run_id": "20261202-143914-5a89",
+      "started": "2026-12-02T14:39:14",
+      "finished": "2026-12-02T15:00:48",
+      "status": "delivered",
+      "reason": null,
+      "cost_usd": 0.424706,
+      "critic": {
+        "weighted": 6.34,
+        "scores": {
+          "hook": 5,
+          "clarity": 7,
+          "emotional_arc": 6,
+          "value": 7,
+          "novelty": 7,
+          "factuality": 8,
+          "pacing": 5,
+          "cta": 6
+        },
+        "issues": [
+          {
+            "id": "n1",
+            "beat": 1,
+            "criterion": "hook",
+            "severity": "major",
+            "problem": "The opener names the people and the fuss, but withholds the strongest concrete surprise\u2014the 5M+ views\u2014and doesn\u2019t make the viewer\u2019s reason to stop immediate.",
+            "fix": "\u201cErin Andrews\u2019s Thanksgiving knee-pat clip passed five million X views\u2014and she and Charissa Thompson pushed back on the fuss.\u201d"
+          },
+          {
+            "id": "n2",
+            "beat": 10,
+            "criterion": "pacing",
+            "severity": "major",
+            "problem": "The FOX airtime and replay-availability caveat arrive after the story\u2019s turn, interrupting the landing and adding little to this angle. The schedule detail is also less useful after the game has already happened.",
+            "fix": "Cut this beat. If fans need a viewing note, use a short on-screen card rather than reading the replay caveat aloud."
+          },
+          {
+            "id": "n3",
+            "beat": 3,
+            "criterion": "clarity",
+            "severity": "minor",
+            "problem": "\u201cBefore the Eagles played the Cowboys\u201d is slightly imprecise about the timeline: the clip occurred during pregame coverage, while the game itself was later played. The following score beat adds a second piece of context before the story reaches why the clip took off.",
+            "fix": "\u201cOn November 26, during FOX\u2019s Thanksgiving pregame in Arlington, Brady briefly patted Andrews\u2019s knee. The Eagles later beat the Cowboys, 39\u201338.\u201d"
+          }
+        ],
+        "unsupported_claims": [],
+        "lint": [],
+        "strongest_moment": "The turn that Brady also patted Kevin Burkhardt\u2019s knee gives viewers a concrete reason not to treat one brief clip as proof of private intent.",
+        "ship_condition": "Replace the opening with a surprise-led hook and cut the late replay-availability beat so the story lands without a detour."
+      },
+      "gates": [
+        {
+          "gate": "script.lint",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.words",
+          "ok": true,
+          "value": 246,
+          "threshold": null,
+          "severity": "warn",
+          "detail": "no length limit: the story sets its own length"
+        },
+        {
+          "gate": "script.critic_score",
+          "ok": true,
+          "value": 6.34,
+          "threshold": 5.0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.blockers",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.factuality",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.cold_viewer",
+          "ok": true,
+          "value": "A clip of Tom Brady patting Erin Andrews\u2019s knee during FOX\u2019s Thanksgiving pregame show went viral, and Andrews and Charissa Thompson said the moment happened in a friendly, family-like setting rather than proving anything about his intent.",
+          "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+          "severity": "block",
+          "detail": "The script offers a specific view count and firsthand context from Andrews, plus the detail that Brady patted a co-analyst\u2019s knee too, rather than relying only on the viral clip."
+        },
+        {
+          "gate": "script.moderation",
+          "ok": true,
+          "value": [],
+          "threshold": [],
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "track.duration",
+          "ok": false,
+          "value": 93.57,
+          "threshold": [
+            "youtube_shorts",
+            "instagram_reels"
+          ],
+          "severity": "warn",
+          "detail": "100s: publishable on youtube_shorts, instagram_reels; outside the upload window for facebook_reels (max 90s) (publish manually or trim in a later edit)"
+        },
+        {
+          "gate": "media.exists",
+          "ok": true,
+          "value": null,
+          "threshold": null,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "media.has_video",
+          "ok": true,
+          "value": null,
+          "threshold": null,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "media.has_audio",
+          "ok": true,
+          "value": null,
+          "threshold": null,
+          "severity": "block",
+          "detail": "no audio stream: video would ship silent"
+        },
+        {
+          "gate": "media.audio_level",
+          "ok": true,
+          "value": -17.3,
+          "threshold": -40,
+          "severity": "block",
+          "detail": "mean volume (dB)"
+        },
+        {
+          "gate": "media.silence",
+          "ok": true,
+          "value": 0.0,
+          "threshold": 0.35,
+          "severity": "block",
+          "detail": "fraction of runtime below -45 dB"
+        },
+        {
+          "gate": "media.duration",
+          "ok": false,
+          "value": 96.07,
+          "threshold": [
+            "youtube_shorts",
+            "instagram_reels"
+          ],
+          "severity": "warn",
+          "detail": "96s: publishable on youtube_shorts, instagram_reels; outside the upload window for facebook_reels (max 90s) (publish manually or trim in a later edit)"
+        },
+        {
+          "gate": "media.resolution",
+          "ok": true,
+          "value": "1080x1920",
+          "threshold": "1080x1920",
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "media.black_frames",
+          "ok": true,
+          "value": 0.017,
+          "threshold": 0.05,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "media.narration_alignment",
+          "ok": true,
+          "value": 0.984,
+          "threshold": 0.85,
+          "severity": "block",
+          "detail": "share of script words found in the narration audio"
+        },
+        {
+          "gate": "footage.relevance",
+          "ok": true,
+          "value": 5,
+          "threshold": 5,
+          "severity": "warn",
+          "detail": ""
+        }
+      ],
+      "writing_attempts": [
+        {
+          "attempt": 1,
+          "weighted": 6.34,
+          "lint": 0,
+          "unsupported": 0,
+          "scores": {
+            "hook": 5,
+            "clarity": 7,
+            "emotional_arc": 6,
+            "value": 7,
+            "novelty": 7,
+            "factuality": 8,
+            "pacing": 5,
+            "cta": 6
+          },
+          "notes": 3
+        }
+      ],
+      "cold_viewer": {
+        "understood": true,
+        "retell": "A clip of Tom Brady patting Erin Andrews\u2019s knee during FOX\u2019s Thanksgiving pregame show went viral, and Andrews and Charissa Thompson said the moment happened in a friendly, family-like setting rather than proving anything about his intent.",
+        "opening_promise": "The opening identifies the knee-pat clip, the viral reaction, and the women\u2019s response, though it does not name Brady until later.",
+        "ending_payoff": "The ending returns to the clip and explains that a view count cannot establish private intent; Andrews and Thompson\u2019s context is the takeaway.",
+        "confusion": "",
+        "learned": "Andrews said Brady had met her three-year-old son and held him on the field before the broadcast; she described the setting as a \u201cgreat family atmosphere.\u201d",
+        "number": "More than five million views for the clip on X by December 2; this is a view count, not a count of unique people.",
+        "answers": [
+          {
+            "id": "what",
+            "heard": "A clip of Brady briefly patting Andrews\u2019s knee during FOX\u2019s Thanksgiving pregame show went viral. Andrews and Thompson responded to the fuss with personal context and a dismissal of the online reaction."
+          },
+          {
+            "id": "who",
+            "heard": "Tom Brady, Erin Andrews, and Calm Down podcast co-host Charissa Thompson; Andrews also mentioned her son Mack and husband Jarret Stoll. The script says Brady also patted co-analyst Kevin Burkhardt\u2019s knee."
+          },
+          {
+            "id": "why",
+            "heard": "The broadcast clip attracted a large number of views and online discussion, prompting Andrews and Thompson to respond."
+          },
+          {
+            "id": "backstory",
+            "heard": "Before the broadcast, Brady had met Andrews\u2019s three-year-old son and held him on the field. Andrews said Brady was talking with her husband and called Brady \u201cmy brother\u201d; Thompson described those involved as \u201cfamily and friends.\u201d"
+          },
+          {
+            "id": "scale",
+            "heard": "Us Weekly reported more than five million views for the clip on X by December 2, not five million confirmed unique viewers."
+          },
+          {
+            "id": "you",
+            "heard": "The game aired on FOX at 4:30 p.m. Eastern on Thanksgiving. NFL+ Premium generally offers replays, but the script says it does not confirm this particular game is available now."
+          },
+          {
+            "id": "next",
+            "heard": ""
+          }
+        ],
+        "presenter": "Nina Reyes, for Signal and Story.",
+        "worth_following": true,
+        "why": "The script offers a specific view count and firsthand context from Andrews, plus the detail that Brady patted a co-analyst\u2019s knee too, rather than relying only on the viral clip.",
+        "readings": "1/1 clear",
+        "unanswered": [],
+        "unspoken_figures": {}
+      },
+      "retrospective": {
+        "summary": "The video delivered a clear, sourced account with firsthand context, and the cold viewer understood both the clip and the broadcasters\u2019 response. Its quality was held back by a hook that delayed the strongest concrete stake and by low-value schedule and replay details that interrupted the ending and slowed the story\u2019s turn.",
+        "blame": [
+          {
+            "agent": "writer",
+            "failure": "The hook withheld the strongest concrete stake\u2014the reported 5M+ views\u2014so the viewer\u2019s reason to stop was not immediate.",
+            "severity": "major"
+          },
+          {
+            "agent": "writer",
+            "failure": "The script included low-value airtime and replay caveats that interrupted the landing, and used slightly imprecise wording for the pregame timeline.",
+            "severity": "minor"
+          }
+        ],
+        "lessons": [
+          {
+            "id": "L-071969834b",
+            "agent": "writer",
+            "lesson": "For viral-clip stories, put the strongest sourced measure of the clip\u2019s reach in the opening story sentence when it makes the stakes more immediate; keep the required sign-on immediately after that sentence. Here, the hook named the fuss but withheld the reported 5M+ views.",
+            "evidence": "The critic said the opener withheld the clip\u2019s strongest concrete surprise, more than five million views, and did not make the viewer\u2019s reason to stop immediate."
+          },
+          {
+            "id": "L-74304e0b3a",
+            "agent": "writer",
+            "lesson": "Cut broadcast schedule and replay-availability caveats when they do not advance the angle, especially after the story\u2019s turn; keep the timeline precise when locating a pregame moment. Here, the FOX airtime and replay caveat interrupted the landing, and \u201cbefore the Eagles played\u201d blurred the distinction between pregame coverage and the later game.",
+            "evidence": "The critic found the schedule and replay details added little after the game and interrupted the landing, and flagged the timeline wording as slightly imprecise."
+          }
+        ]
+      },
+      "errors": [],
+      "notes": [
+        "showrunner risk: Do not infer romantic or sexual intent from the clip; the headlines do not establish it.",
+        "showrunner risk: Keep the focus on the public responses, not invasive speculation about the people involved.",
+        "showrunner risk: Use verified broadcast footage only if rights permit; otherwise use generic studio or sports-broadcast visuals.",
+        "beat 8: graphic dropped (quote needs 1-1 items (got 2)); kept text",
+        "beat 9: graphic dropped (no template chosen); kept text"
+      ]
+    }
+  ]
+}

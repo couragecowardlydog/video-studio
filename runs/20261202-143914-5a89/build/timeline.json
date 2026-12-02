@@ -1,0 +1,2186 @@
+[
+ {
+  "index": 0,
+  "kind": "hook",
+  "start": 0,
+  "frames": 221,
+  "shots": [
+   {
+    "start": 0,
+    "frames": 28,
+    "queries": [
+     "football pregame broadcast"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-pregame-broadcast/34682828.mp4",
+    "in": 7.183,
+    "speed": 1.0,
+    "luma": 87.7,
+    "query": "football pregame broadcast",
+    "credit": {
+     "author": "Michael",
+     "url": "https://www.pexels.com/video/aerial-night-view-of-football-stadium-34682828/"
+    },
+    "fit": 5,
+    "why": "Night aerial of football field",
+    "judged": "vision",
+    "motion": "loop"
+   },
+   {
+    "start": 28,
+    "frames": 27,
+    "queries": [
+     "stadium sideline camera"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/stadium-sideline-camera/31510089.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 128.0,
+    "query": "stadium sideline camera",
+    "credit": {
+     "author": "O\u011fuzhan \u00c7oban",
+     "url": "https://www.pexels.com/video/exciting-football-goal-celebration-on-field-31510089/"
+    },
+    "fit": 6,
+    "why": "Football players gathered on field",
+    "judged": "vision"
+   },
+   {
+    "start": 55,
+    "frames": 28,
+    "queries": [
+     "football broadcast desk"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-broadcast-desk/7599378.mp4",
+    "in": 9.9,
+    "speed": 1.0,
+    "luma": 79.5,
+    "query": "football broadcast desk",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/women-recording-a-podcast-in-a-studio-7599378/"
+    },
+    "fit": 6,
+    "why": "Woman speaking at a podcast-style desk",
+    "judged": "vision"
+   },
+   {
+    "start": 83,
+    "frames": 27,
+    "queries": [
+     "podcast microphones"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/podcast-microphones/7599978.mp4",
+    "in": 4.15,
+    "speed": 1.0,
+    "luma": 91.1,
+    "query": "podcast microphones",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/women-in-a-recording-studio-looking-at-a-camera-7599978/"
+    },
+    "fit": 5,
+    "why": "Two women talking at podcast microphones",
+    "judged": "vision"
+   },
+   {
+    "start": 110,
+    "frames": 28,
+    "queries": [
+     "football pregame broadcast"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-pregame-broadcast/34682826.mp4",
+    "in": 3.15,
+    "speed": 1.0,
+    "luma": 109.5,
+    "query": "football pregame broadcast",
+    "credit": {
+     "author": "Michael",
+     "url": "https://www.pexels.com/video/aerial-view-of-football-field-at-night-event-34682826/"
+    },
+    "fit": 7,
+    "why": "Aerial view of American football field",
+    "judged": "vision"
+   },
+   {
+    "start": 138,
+    "frames": 28,
+    "queries": [
+     "stadium sideline camera"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/stadium-sideline-camera/30911858.mp4",
+    "in": 8.15,
+    "speed": 1.0,
+    "luma": 84.9,
+    "query": "stadium sideline camera",
+    "credit": {
+     "author": "Raymundo Garcia",
+     "url": "https://www.pexels.com/video/aerial-shot-of-football-practice-on-field-30911858/"
+    },
+    "fit": 6,
+    "why": "Football players and staff on field",
+    "judged": "vision"
+   },
+   {
+    "start": 166,
+    "frames": 27,
+    "queries": [
+     "football broadcast desk"
+    ],
+    "punch": 11,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-broadcast-desk/7599935.mp4",
+    "in": 13.4,
+    "speed": 1.0,
+    "luma": 94.5,
+    "query": "football broadcast desk",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/a-woman-doing-a-podcast-7599935/"
+    },
+    "fit": 6,
+    "why": "Woman seated at microphone, speaking",
+    "judged": "vision"
+   },
+   {
+    "start": 193,
+    "frames": 28,
+    "queries": [
+     "podcast microphones"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/podcast-microphones/7599979.mp4",
+    "in": 6.9,
+    "speed": 1.0,
+    "luma": 100.6,
+    "query": "podcast microphones",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/women-on-a-soundproof-studio-7599979/"
+    },
+    "fit": 5,
+    "why": "Two women seated at podcast microphones",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "A",
+    "s": 0.25,
+    "e": 0.37,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thanksgiving",
+    "s": 0.37,
+    "e": 0.93,
+    "timing": "transcribed"
+   },
+   {
+    "text": "knee-pat",
+    "s": 1.33,
+    "e": 1.55,
+    "timing": "transcribed"
+   },
+   {
+    "text": "clip",
+    "s": 1.55,
+    "e": 1.91,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sparked",
+    "s": 1.91,
+    "e": 2.29,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 2.29,
+    "e": 2.53,
+    "timing": "transcribed"
+   },
+   {
+    "text": "viral",
+    "s": 2.53,
+    "e": 2.91,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fuss\u2014and",
+    "s": 3.73,
+    "e": 3.83,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Erin",
+    "s": 3.83,
+    "e": 3.85,
+    "timing": "estimated"
+   },
+   {
+    "text": "Andrews",
+    "s": 3.85,
+    "e": 4.57,
+    "timing": "estimated"
+   },
+   {
+    "text": "and",
+    "s": 4.57,
+    "e": 4.79,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Charissa",
+    "s": 4.79,
+    "e": 5.15,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thompson",
+    "s": 5.15,
+    "e": 5.53,
+    "timing": "transcribed"
+   },
+   {
+    "text": "had",
+    "s": 5.53,
+    "e": 5.79,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 5.79,
+    "e": 5.95,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pointed",
+    "s": 5.95,
+    "e": 6.21,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "response.",
+    "s": 6.21,
+    "e": 6.87,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 1,
+  "kind": "text",
+  "start": 221,
+  "frames": 90,
+  "shots": [
+   {
+    "start": 221,
+    "frames": 50,
+    "queries": [
+     "podcast microphone studio"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/podcast-microphone-studio/7599374.mp4",
+    "in": 8.15,
+    "speed": 1.0,
+    "luma": 80.4,
+    "query": "podcast microphone studio",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/women-on-a-soundproof-studio-7599374/"
+    },
+    "fit": 8,
+    "why": "Two women in a podcast recording studio",
+    "judged": "vision"
+   },
+   {
+    "start": 271,
+    "frames": 40,
+    "queries": [
+     "sports broadcast headset"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/sports-broadcast-headset/7599925.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 59.2,
+    "query": "sports broadcast headset",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/a-woman-talking-on-the-microphone-7599925/"
+    },
+    "fit": 8,
+    "why": "Woman wearing headset in radio booth",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "I'm",
+    "s": 7.456,
+    "e": 7.721,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Nina",
+    "s": 7.721,
+    "e": 7.901,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Reyes,",
+    "s": 7.901,
+    "e": 8.201,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 8.201,
+    "e": 8.941,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Signal",
+    "s": 8.941,
+    "e": 9.301,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 9.301,
+    "e": 9.541,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Story.",
+    "s": 9.541,
+    "e": 9.861,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 2,
+  "kind": "graphic",
+  "start": 311,
+  "frames": 296,
+  "shots": [
+   {
+    "start": 311,
+    "frames": 296,
+    "queries": null,
+    "punch": null,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Here\u2019s",
+    "s": 10.46,
+    "e": 10.721,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 10.721,
+    "e": 10.821,
+    "timing": "transcribed"
+   },
+   {
+    "text": "context:",
+    "s": 10.821,
+    "e": 11.261,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Brady",
+    "s": 11.802,
+    "e": 12.101,
+    "timing": "estimated"
+   },
+   {
+    "text": "briefly",
+    "s": 12.101,
+    "e": 12.721,
+    "timing": "transcribed"
+   },
+   {
+    "text": "patted",
+    "s": 12.721,
+    "e": 13.141,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Andrews\u2019s",
+    "s": 13.141,
+    "e": 13.661,
+    "timing": "transcribed"
+   },
+   {
+    "text": "knee",
+    "s": 13.821,
+    "e": 14.121,
+    "timing": "transcribed"
+   },
+   {
+    "text": "during",
+    "s": 14.121,
+    "e": 14.421,
+    "timing": "transcribed"
+   },
+   {
+    "text": "FOX\u2019s",
+    "s": 14.421,
+    "e": 14.961,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pregame",
+    "s": 14.961,
+    "e": 15.321,
+    "timing": "transcribed"
+   },
+   {
+    "text": "show",
+    "s": 15.321,
+    "e": 15.661,
+    "timing": "transcribed"
+   },
+   {
+    "text": "before",
+    "s": 16.039,
+    "e": 16.301,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 16.301,
+    "e": 16.521,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Eagles",
+    "s": 16.521,
+    "e": 16.741,
+    "timing": "transcribed"
+   },
+   {
+    "text": "played",
+    "s": 16.741,
+    "e": 17.021,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 17.021,
+    "e": 17.201,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cowboys",
+    "s": 17.201,
+    "e": 17.521,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 17.521,
+    "e": 17.861,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Arlington",
+    "s": 17.861,
+    "e": 18.321,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 18.321,
+    "e": 18.701,
+    "timing": "transcribed"
+   },
+   {
+    "text": "November",
+    "s": 18.701,
+    "e": 19.021,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty-sixth.",
+    "s": 19.021,
+    "e": 19.839,
+    "timing": "estimated"
+   }
+  ]
+ },
+ {
+  "index": 3,
+  "kind": "stat",
+  "start": 607,
+  "frames": 232,
+  "shots": [
+   {
+    "start": 607,
+    "frames": 124,
+    "queries": [
+     "football scoreboard"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-scoreboard/34466881.mp4",
+    "in": 1.15,
+    "speed": 1.0,
+    "luma": 68.5,
+    "query": "football scoreboard",
+    "credit": {
+     "author": "Earth Photart",
+     "url": "https://www.pexels.com/video/exciting-evening-at-a-football-stadium-34466881/"
+    },
+    "fit": 8,
+    "why": "Football stadium with large scoreboard",
+    "judged": "vision"
+   },
+   {
+    "start": 731,
+    "frames": 108,
+    "queries": [
+     "football field stadium"
+    ],
+    "punch": 69,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-field-stadium/20072761.mp4",
+    "in": 14.4,
+    "speed": 1.0,
+    "luma": 121.8,
+    "query": "football field stadium",
+    "credit": {
+     "author": "Advancer Drones",
+     "url": "https://www.pexels.com/video/arizona-state-football-stadium-20072761/"
+    },
+    "fit": 8,
+    "why": "Arizona American football stadium and field",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 20.339,
+    "e": 20.47,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 20.47,
+    "e": 20.71,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ended",
+    "s": 20.71,
+    "e": 21.09,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 21.09,
+    "e": 21.35,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Philadelphia",
+    "s": 21.35,
+    "e": 21.89,
+    "timing": "transcribed"
+   },
+   {
+    "text": "winning",
+    "s": 21.89,
+    "e": 22.33,
+    "timing": "transcribed"
+   },
+   {
+    "text": "thirty-nine",
+    "s": 22.33,
+    "e": 23.01,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 23.01,
+    "e": 23.29,
+    "timing": "transcribed"
+   },
+   {
+    "text": "thirty-eight,",
+    "s": 23.29,
+    "e": 23.81,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 24.459,
+    "e": 24.55,
+    "timing": "estimated"
+   },
+   {
+    "text": "that",
+    "s": 24.55,
+    "e": 24.75,
+    "timing": "transcribed"
+   },
+   {
+    "text": "split-second",
+    "s": 25.09,
+    "e": 25.43,
+    "timing": "transcribed"
+   },
+   {
+    "text": "broadcast",
+    "s": 25.43,
+    "e": 25.91,
+    "timing": "transcribed"
+   },
+   {
+    "text": "moment",
+    "s": 25.91,
+    "e": 26.39,
+    "timing": "transcribed"
+   },
+   {
+    "text": "became",
+    "s": 26.39,
+    "e": 26.71,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 26.71,
+    "e": 26.89,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "own",
+    "s": 26.89,
+    "e": 27.05,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "story.",
+    "s": 27.05,
+    "e": 27.53,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 4,
+  "kind": "graphic",
+  "start": 839,
+  "frames": 269,
+  "shots": [
+   {
+    "start": 839,
+    "frames": 269,
+    "queries": null,
+    "punch": 197,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Us",
+    "s": 28.061,
+    "e": 28.237,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Weekly",
+    "s": 28.237,
+    "e": 28.517,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reported",
+    "s": 28.517,
+    "e": 29.117,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 29.117,
+    "e": 29.377,
+    "timing": "transcribed"
+   },
+   {
+    "text": "than",
+    "s": 29.377,
+    "e": 29.577,
+    "timing": "transcribed"
+   },
+   {
+    "text": "five",
+    "s": 29.577,
+    "e": 29.846,
+    "timing": "estimated"
+   },
+   {
+    "text": "million",
+    "s": 29.846,
+    "e": 30.317,
+    "timing": "estimated"
+   },
+   {
+    "text": "views",
+    "s": 30.317,
+    "e": 30.837,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 30.837,
+    "e": 31.137,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 31.137,
+    "e": 31.257,
+    "timing": "transcribed"
+   },
+   {
+    "text": "clip",
+    "s": 31.257,
+    "e": 31.457,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 31.457,
+    "e": 31.717,
+    "timing": "transcribed"
+   },
+   {
+    "text": "X",
+    "s": 31.717,
+    "e": 31.997,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 31.997,
+    "e": 32.257,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 32.257,
+    "e": 32.537,
+    "timing": "transcribed"
+   },
+   {
+    "text": "second.",
+    "s": 32.537,
+    "e": 33.297,
+    "timing": "transcribed"
+   },
+   {
+    "text": "That\u2019s",
+    "s": 33.557,
+    "e": 33.797,
+    "timing": "transcribed"
+   },
+   {
+    "text": "views,",
+    "s": 33.797,
+    "e": 34.097,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 34.581,
+    "e": 34.757,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "a",
+    "s": 34.757,
+    "e": 34.877,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "confirmed",
+    "s": 34.877,
+    "e": 35.277,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "count",
+    "s": 35.277,
+    "e": 35.637,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "of",
+    "s": 35.637,
+    "e": 35.837,
+    "timing": "transcribed"
+   },
+   {
+    "text": "unique",
+    "s": 35.837,
+    "e": 36.077,
+    "timing": "transcribed"
+   },
+   {
+    "text": "people.",
+    "s": 36.077,
+    "e": 36.517,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 5,
+  "kind": "text",
+  "start": 1108,
+  "frames": 238,
+  "shots": [
+   {
+    "start": 1108,
+    "frames": 67,
+    "queries": [
+     "podcast microphone headphones"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/podcast-microphone-headphones/6953422.mp4",
+    "in": 14.9,
+    "speed": 1.0,
+    "luma": 127.0,
+    "query": "podcast microphone headphones",
+    "credit": {
+     "author": "kaboompics",
+     "url": "https://www.pexels.com/video/a-woman-wearing-headphones-6953422/"
+    },
+    "fit": 8,
+    "why": "Woman speaking into podcast microphone",
+    "judged": "vision"
+   },
+   {
+    "start": 1175,
+    "frames": 91,
+    "queries": [
+     "football field pregame"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-field-pregame/34682835.mp4",
+    "in": 4.4,
+    "speed": 1.0,
+    "luma": 115.4,
+    "query": "football field pregame",
+    "credit": {
+     "author": "Michael",
+     "url": "https://www.pexels.com/video/aerial-view-of-football-field-at-night-34682835/"
+    },
+    "fit": 5,
+    "why": "People gathered on football field",
+    "judged": "vision"
+   },
+   {
+    "start": 1266,
+    "frames": 80,
+    "queries": [
+     "football field family"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-field-family/7844066.mp4",
+    "in": 5.9,
+    "speed": 1.0,
+    "luma": 75.0,
+    "query": "football field family",
+    "credit": {
+     "author": "Kampus Production",
+     "url": "https://www.pexels.com/video/grandfather-playing-football-with-his-grandchildren-7844066/"
+    },
+    "fit": 7,
+    "why": "Adults and child playing soccer together",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "On",
+    "s": 37.024,
+    "e": 37.114,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 37.114,
+    "e": 37.254,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Calm",
+    "s": 37.254,
+    "e": 37.394,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Down",
+    "s": 37.394,
+    "e": 37.634,
+    "timing": "transcribed"
+   },
+   {
+    "text": "podcast,",
+    "s": 37.634,
+    "e": 38.114,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Andrews",
+    "s": 38.657,
+    "e": 38.954,
+    "timing": "estimated"
+   },
+   {
+    "text": "said",
+    "s": 38.954,
+    "e": 39.274,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Brady",
+    "s": 39.274,
+    "e": 39.574,
+    "timing": "transcribed"
+   },
+   {
+    "text": "had",
+    "s": 39.574,
+    "e": 39.814,
+    "timing": "transcribed"
+   },
+   {
+    "text": "just",
+    "s": 39.814,
+    "e": 40.114,
+    "timing": "transcribed"
+   },
+   {
+    "text": "met",
+    "s": 40.114,
+    "e": 40.394,
+    "timing": "transcribed"
+   },
+   {
+    "text": "her",
+    "s": 40.394,
+    "e": 40.574,
+    "timing": "transcribed"
+   },
+   {
+    "text": "three-year-old",
+    "s": 41.014,
+    "e": 41.154,
+    "timing": "transcribed"
+   },
+   {
+    "text": "son,",
+    "s": 41.154,
+    "e": 41.434,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Mack,",
+    "s": 41.434,
+    "e": 41.774,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 42.219,
+    "e": 42.314,
+    "timing": "estimated"
+   },
+   {
+    "text": "held",
+    "s": 42.314,
+    "e": 42.554,
+    "timing": "transcribed"
+   },
+   {
+    "text": "him",
+    "s": 42.554,
+    "e": 42.734,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 42.734,
+    "e": 42.874,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 42.874,
+    "e": 43.014,
+    "timing": "transcribed"
+   },
+   {
+    "text": "field",
+    "s": 43.014,
+    "e": 43.294,
+    "timing": "transcribed"
+   },
+   {
+    "text": "before",
+    "s": 43.294,
+    "e": 43.654,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 43.654,
+    "e": 43.834,
+    "timing": "transcribed"
+   },
+   {
+    "text": "broadcast.",
+    "s": 43.834,
+    "e": 44.234,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 6,
+  "kind": "graphic",
+  "start": 1346,
+  "frames": 201,
+  "shots": [
+   {
+    "start": 1346,
+    "frames": 201,
+    "queries": null,
+    "punch": 146,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "She",
+    "s": 44.951,
+    "e": 45.096,
+    "timing": "transcribed"
+   },
+   {
+    "text": "said",
+    "s": 45.096,
+    "e": 45.316,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Brady",
+    "s": 45.316,
+    "e": 45.616,
+    "timing": "transcribed"
+   },
+   {
+    "text": "was",
+    "s": 45.616,
+    "e": 45.816,
+    "timing": "transcribed"
+   },
+   {
+    "text": "talking",
+    "s": 45.816,
+    "e": 46.136,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 46.136,
+    "e": 46.436,
+    "timing": "transcribed"
+   },
+   {
+    "text": "her",
+    "s": 46.436,
+    "e": 46.636,
+    "timing": "transcribed"
+   },
+   {
+    "text": "husband,",
+    "s": 46.636,
+    "e": 47.036,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Jarret",
+    "s": 47.376,
+    "e": 47.496,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Stoll,",
+    "s": 47.496,
+    "e": 47.956,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 48.384,
+    "e": 48.496,
+    "timing": "estimated"
+   },
+   {
+    "text": "described",
+    "s": 48.496,
+    "e": 48.896,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 48.896,
+    "e": 49.156,
+    "timing": "transcribed"
+   },
+   {
+    "text": "setting",
+    "s": 49.156,
+    "e": 49.396,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 49.396,
+    "e": 49.616,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 49.616,
+    "e": 49.756,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cgreat",
+    "s": 49.756,
+    "e": 50.056,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "family",
+    "s": 50.056,
+    "e": 50.496,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "atmosphere.\u201d",
+    "s": 50.496,
+    "e": 51.036,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 7,
+  "kind": "graphic",
+  "start": 1547,
+  "frames": 59,
+  "shots": [
+   {
+    "start": 1547,
+    "frames": 59,
+    "queries": null,
+    "punch": 26,
+    "clip": null,
+    "credit": null
+   }
+  ],
+  "tokens": [
+   {
+    "text": "She",
+    "s": 51.659,
+    "e": 51.816,
+    "timing": "transcribed"
+   },
+   {
+    "text": "called",
+    "s": 51.816,
+    "e": 52.056,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Brady",
+    "s": 52.056,
+    "e": 52.456,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cmy",
+    "s": 52.456,
+    "e": 52.756,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "brother.\u201d",
+    "s": 52.756,
+    "e": 53.036,
+    "timing": "transcribed",
+    "em": true
+   }
+  ]
+ },
+ {
+  "index": 8,
+  "kind": "text",
+  "start": 1606,
+  "frames": 288,
+  "shots": [
+   {
+    "start": 1606,
+    "frames": 108,
+    "queries": [
+     "podcast microphones studio"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/podcast-microphones-studio/7599978.mp4",
+    "in": 6.4,
+    "speed": 1.0,
+    "luma": 92.5,
+    "query": "podcast microphones studio",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/women-in-a-recording-studio-looking-at-a-camera-7599978/"
+    },
+    "fit": 8,
+    "why": "Two women speaking into microphones at a table",
+    "judged": "vision"
+   },
+   {
+    "start": 1714,
+    "frames": 180,
+    "queries": [
+     "headphones microphone"
+    ],
+    "punch": 2,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/headphones-microphone/6953030.mp4",
+    "in": 20.15,
+    "speed": 1.0,
+    "luma": 121.2,
+    "query": "headphones microphone",
+    "credit": {
+     "author": "kaboompics",
+     "url": "https://www.pexels.com/video/a-woman-recording-and-creating-sounds-6953030/"
+    },
+    "fit": 7,
+    "why": "Woman speaking into microphone wearing headphones",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "Then",
+    "s": 53.639,
+    "e": 53.827,
+    "timing": "transcribed"
+   },
+   {
+    "text": "co-host",
+    "s": 54.127,
+    "e": 54.487,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Charissa",
+    "s": 54.487,
+    "e": 54.807,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thompson",
+    "s": 54.807,
+    "e": 55.227,
+    "timing": "transcribed"
+   },
+   {
+    "text": "brushed",
+    "s": 55.227,
+    "e": 55.587,
+    "timing": "transcribed"
+   },
+   {
+    "text": "off",
+    "s": 55.587,
+    "e": 55.827,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 55.827,
+    "e": 55.987,
+    "timing": "transcribed"
+   },
+   {
+    "text": "online",
+    "s": 55.987,
+    "e": 56.287,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fuss:",
+    "s": 56.287,
+    "e": 56.607,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cEveryone",
+    "s": 57.248,
+    "e": 57.565,
+    "timing": "estimated",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "needs",
+    "s": 57.565,
+    "e": 58.085,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "to",
+    "s": 58.085,
+    "e": 58.345,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "get",
+    "s": 58.345,
+    "e": 58.505,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "a",
+    "s": 58.505,
+    "e": 58.665,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "life,\u201d",
+    "s": 58.665,
+    "e": 58.965,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "she",
+    "s": 59.165,
+    "e": 59.365,
+    "timing": "transcribed"
+   },
+   {
+    "text": "said,",
+    "s": 59.365,
+    "e": 59.645,
+    "timing": "transcribed"
+   },
+   {
+    "text": "describing",
+    "s": 59.986,
+    "e": 60.365,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 60.365,
+    "e": 60.565,
+    "timing": "transcribed"
+   },
+   {
+    "text": "people",
+    "s": 60.565,
+    "e": 60.825,
+    "timing": "transcribed"
+   },
+   {
+    "text": "involved",
+    "s": 60.825,
+    "e": 61.225,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 61.225,
+    "e": 61.545,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cfamily",
+    "s": 61.545,
+    "e": 61.925,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 61.925,
+    "e": 62.225,
+    "timing": "transcribed"
+   },
+   {
+    "text": "friends.\u201d",
+    "s": 62.225,
+    "e": 62.505,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 9,
+  "kind": "text",
+  "start": 1894,
+  "frames": 216,
+  "shots": [
+   {
+    "start": 1894,
+    "frames": 85,
+    "queries": [
+     "sports broadcast desk"
+    ],
+    "punch": 52,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/sports-broadcast-desk/27164127.mp4",
+    "in": 0.65,
+    "speed": 1.0,
+    "luma": 91.8,
+    "query": "sports broadcast desk",
+    "credit": {
+     "author": "WeStarMoney  Rec",
+     "url": "https://www.pexels.com/video/a-camera-man-is-filming-a-concert-in-an-arena-27164127/"
+    },
+    "fit": 7,
+    "why": "Broadcast desks and cameras in stadium",
+    "judged": "vision"
+   },
+   {
+    "start": 1979,
+    "frames": 131,
+    "queries": [
+     "broadcast microphones"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/broadcast-microphones/7599936.mp4",
+    "in": 11.4,
+    "speed": 1.0,
+    "luma": 81.8,
+    "query": "broadcast microphones",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/women-on-a-soundproof-studio-7599936/"
+    },
+    "fit": 5,
+    "why": "Panelists seated at broadcast microphones",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "One",
+    "s": 63.219,
+    "e": 63.446,
+    "timing": "transcribed"
+   },
+   {
+    "text": "detail",
+    "s": 63.446,
+    "e": 63.886,
+    "timing": "transcribed"
+   },
+   {
+    "text": "complicates",
+    "s": 63.886,
+    "e": 64.606,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 64.606,
+    "e": 64.746,
+    "timing": "transcribed"
+   },
+   {
+    "text": "clip-only",
+    "s": 64.906,
+    "e": 65.106,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "reading:",
+    "s": 65.106,
+    "e": 65.526,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Brady",
+    "s": 66.075,
+    "e": 66.322,
+    "timing": "estimated"
+   },
+   {
+    "text": "also",
+    "s": 66.322,
+    "e": 66.722,
+    "timing": "transcribed"
+   },
+   {
+    "text": "patted",
+    "s": 66.722,
+    "e": 67.022,
+    "timing": "transcribed"
+   },
+   {
+    "text": "co-analyst",
+    "s": 67.342,
+    "e": 67.722,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Kevin",
+    "s": 67.722,
+    "e": 68.082,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Burkhardt\u2019s",
+    "s": 68.082,
+    "e": 68.702,
+    "timing": "transcribed"
+   },
+   {
+    "text": "knee",
+    "s": 68.702,
+    "e": 68.842,
+    "timing": "transcribed"
+   },
+   {
+    "text": "during",
+    "s": 68.842,
+    "e": 69.142,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 69.142,
+    "e": 69.342,
+    "timing": "transcribed"
+   },
+   {
+    "text": "broadcast.",
+    "s": 69.342,
+    "e": 69.742,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 10,
+  "kind": "text",
+  "start": 2110,
+  "frames": 320,
+  "shots": [
+   {
+    "start": 2110,
+    "frames": 40,
+    "queries": [
+     "football television broadcast"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-television-broadcast/39402054.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 60.5,
+    "query": "football television broadcast",
+    "credit": {
+     "author": "Kuiyibo Campos",
+     "url": "https://www.pexels.com/video/robotic-camera-setup-in-professional-studio-39402054/"
+    },
+    "fit": 8,
+    "why": "Television broadcast camera operator",
+    "judged": "vision"
+   },
+   {
+    "start": 2150,
+    "frames": 79,
+    "queries": [
+     "football schedule screen"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-schedule-screen/39316840.mp4",
+    "in": 0.4,
+    "speed": 1.0,
+    "luma": 114.3,
+    "query": "football schedule screen",
+    "credit": {
+     "author": "K",
+     "url": "https://www.pexels.com/video/aerial-view-of-college-football-field-with-marching-band-39316840/"
+    },
+    "fit": 7,
+    "why": "Football field diagram with game markings",
+    "judged": "vision"
+   },
+   {
+    "start": 2229,
+    "frames": 101,
+    "queries": [
+     "sports replay listing"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/sports-replay-listing/32469700.mp4",
+    "in": 9.4,
+    "speed": 1.0,
+    "luma": 101.7,
+    "query": "sports replay listing",
+    "credit": {
+     "author": "Magda Ehlers",
+     "url": "https://www.pexels.com/video/thrilling-rugby-match-at-packed-stadium-32469700/"
+    },
+    "fit": 7,
+    "why": "American football game in stadium",
+    "judged": "vision"
+   },
+   {
+    "start": 2330,
+    "frames": 100,
+    "queries": [
+     "football replay screen"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-replay-screen/35103622.mp4",
+    "in": 4.65,
+    "speed": 1.0,
+    "luma": 101.7,
+    "query": "football replay screen",
+    "credit": {
+     "author": "Anna  Chip",
+     "url": "https://www.pexels.com/video/nighttime-football-match-in-lively-stadium-35103622/"
+    },
+    "fit": 8,
+    "why": "Crowd watches football in a stadium",
+    "judged": "vision"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 70.447,
+    "e": 70.562,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 70.562,
+    "e": 70.802,
+    "timing": "transcribed"
+   },
+   {
+    "text": "aired",
+    "s": 70.802,
+    "e": 71.102,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 71.102,
+    "e": 71.322,
+    "timing": "transcribed"
+   },
+   {
+    "text": "FOX",
+    "s": 71.322,
+    "e": 71.522,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 71.522,
+    "e": 71.782,
+    "timing": "transcribed"
+   },
+   {
+    "text": "four-thirty",
+    "s": 71.782,
+    "e": 72.542,
+    "timing": "estimated"
+   },
+   {
+    "text": "p.m.",
+    "s": 72.542,
+    "e": 72.782,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Eastern",
+    "s": 72.842,
+    "e": 73.062,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 73.062,
+    "e": 73.302,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thanksgiving;",
+    "s": 73.302,
+    "e": 73.722,
+    "timing": "transcribed"
+   },
+   {
+    "text": "NFL+",
+    "s": 74.402,
+    "e": 74.702,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Premium",
+    "s": 75.082,
+    "e": 75.382,
+    "timing": "transcribed"
+   },
+   {
+    "text": "offers",
+    "s": 75.382,
+    "e": 75.862,
+    "timing": "transcribed"
+   },
+   {
+    "text": "replays",
+    "s": 75.862,
+    "e": 76.342,
+    "timing": "transcribed"
+   },
+   {
+    "text": "generally,",
+    "s": 76.342,
+    "e": 76.782,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 77.227,
+    "e": 77.302,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 77.302,
+    "e": 77.462,
+    "timing": "transcribed"
+   },
+   {
+    "text": "listing",
+    "s": 77.462,
+    "e": 77.782,
+    "timing": "transcribed"
+   },
+   {
+    "text": "doesn\u2019t",
+    "s": 77.782,
+    "e": 78.202,
+    "timing": "transcribed"
+   },
+   {
+    "text": "confirm",
+    "s": 78.202,
+    "e": 78.542,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 78.542,
+    "e": 78.782,
+    "timing": "transcribed"
+   },
+   {
+    "text": "specific",
+    "s": 78.782,
+    "e": 79.142,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 79.142,
+    "e": 79.422,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 79.422,
+    "e": 79.582,
+    "timing": "transcribed"
+   },
+   {
+    "text": "available",
+    "s": 79.582,
+    "e": 79.862,
+    "timing": "transcribed"
+   },
+   {
+    "text": "now.",
+    "s": 79.862,
+    "e": 80.262,
+    "timing": "transcribed"
+   }
+  ]
+ },
+ {
+  "index": 11,
+  "kind": "end",
+  "start": 2430,
+  "frames": 451,
+  "shots": [
+   {
+    "start": 2430,
+    "frames": 212,
+    "queries": [
+     "football field"
+    ],
+    "punch": 55,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-field/30911858.mp4",
+    "in": 9.15,
+    "speed": 1.0,
+    "luma": 89.0,
+    "query": "football field",
+    "credit": {
+     "author": "Raymundo Garcia",
+     "url": "https://www.pexels.com/video/aerial-shot-of-football-practice-on-field-30911858/"
+    },
+    "fit": 8,
+    "why": "American football players practicing on the field",
+    "judged": "vision"
+   },
+   {
+    "start": 2642,
+    "frames": 52,
+    "queries": [
+     "social media phone"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/social-media-phone/6115066.mp4",
+    "in": 1.4,
+    "speed": 1.0,
+    "luma": 76.1,
+    "query": "social media phone",
+    "credit": {
+     "author": "cottonbro studio",
+     "url": "https://www.pexels.com/video/sales-posting-on-instagram-6115066/"
+    },
+    "fit": 7,
+    "why": "Person browses a social media feed",
+    "judged": "vision"
+   },
+   {
+    "start": 2694,
+    "frames": 187,
+    "queries": [
+     "football field"
+    ],
+    "punch": null,
+    "clip": "/home/runner/work/video-studio/video-studio/media/pexels/football-pregame-broadcast/34682828.mp4",
+    "speed": 1.0,
+    "query": "football pregame broadcast",
+    "credit": {
+     "author": "Michael",
+     "url": "https://www.pexels.com/video/aerial-night-view-of-football-stadium-34682828/"
+    },
+    "luma": 87.7,
+    "fit": 5,
+    "why": "Night aerial of football field",
+    "judged": "vision",
+    "in": 0.95,
+    "motion": "loop"
+   }
+  ],
+  "tokens": [
+   {
+    "text": "The",
+    "s": 81.109,
+    "e": 81.206,
+    "timing": "transcribed"
+   },
+   {
+    "text": "clip",
+    "s": 81.206,
+    "e": 81.386,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 81.386,
+    "e": 81.626,
+    "timing": "transcribed"
+   },
+   {
+    "text": "show",
+    "s": 81.626,
+    "e": 81.846,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 81.846,
+    "e": 82.006,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gesture;",
+    "s": 82.006,
+    "e": 82.266,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 82.791,
+    "e": 82.866,
+    "timing": "estimated"
+   },
+   {
+    "text": "can\u2019t",
+    "s": 82.866,
+    "e": 83.226,
+    "timing": "transcribed",
+    "em": true,
+    "punch": true
+   },
+   {
+    "text": "prove",
+    "s": 83.226,
+    "e": 83.446,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "private",
+    "s": 83.446,
+    "e": 83.806,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "intent.",
+    "s": 83.806,
+    "e": 84.206,
+    "timing": "transcribed",
+    "em": true
+   },
+   {
+    "text": "Andrews",
+    "s": 84.819,
+    "e": 85.146,
+    "timing": "estimated"
+   },
+   {
+    "text": "and",
+    "s": 85.146,
+    "e": 85.386,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thompson",
+    "s": 85.386,
+    "e": 85.706,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gave",
+    "s": 85.706,
+    "e": 86.086,
+    "timing": "transcribed"
+   },
+   {
+    "text": "their",
+    "s": 86.086,
+    "e": 86.326,
+    "timing": "transcribed"
+   },
+   {
+    "text": "context,",
+    "s": 86.326,
+    "e": 86.786,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 87.301,
+    "e": 87.406,
+    "timing": "estimated"
+   },
+   {
+    "text": "that\u2019s",
+    "s": 87.406,
+    "e": 87.706,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 87.706,
+    "e": 87.826,
+    "timing": "transcribed"
+   },
+   {
+    "text": "part",
+    "s": 87.826,
+    "e": 87.986,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 87.986,
+    "e": 88.166,
+    "timing": "estimated"
+   },
+   {
+    "text": "view",
+    "s": 88.166,
+    "e": 88.346,
+    "timing": "transcribed"
+   },
+   {
+    "text": "count",
+    "s": 88.346,
+    "e": 88.606,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can\u2019t",
+    "s": 88.606,
+    "e": 89.026,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tell",
+    "s": 89.026,
+    "e": 89.166,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you.",
+    "s": 89.166,
+    "e": 89.446,
+    "timing": "transcribed"
+   },
+   {
+    "text": "What",
+    "s": 89.907,
+    "e": 90.097,
+    "timing": "estimated"
+   },
+   {
+    "text": "extra",
+    "s": 90.097,
+    "e": 90.517,
+    "timing": "transcribed"
+   },
+   {
+    "text": "context",
+    "s": 90.517,
+    "e": 90.937,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 90.937,
+    "e": 91.197,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 91.197,
+    "e": 91.377,
+    "timing": "transcribed"
+   },
+   {
+    "text": "want",
+    "s": 91.377,
+    "e": 91.657,
+    "timing": "transcribed"
+   },
+   {
+    "text": "before",
+    "s": 91.657,
+    "e": 91.997,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deciding",
+    "s": 91.997,
+    "e": 92.417,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 92.417,
+    "e": 92.617,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 92.617,
+    "e": 92.737,
+    "timing": "transcribed"
+   },
+   {
+    "text": "viral",
+    "s": 92.737,
+    "e": 93.057,
+    "timing": "transcribed"
+   },
+   {
+    "text": "clip",
+    "s": 93.057,
+    "e": 93.277,
+    "timing": "transcribed"
+   },
+   {
+    "text": "means?",
+    "s": 93.277,
+    "e": 93.657,
+    "timing": "transcribed"
+   }
+  ]
+ }
+]

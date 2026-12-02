@@ -1,0 +1,1651 @@
+{
+ "audio": "/home/runner/work/video-studio/video-studio/state/runs/20261202-143914-5a89/build/vo_edit_e5da4ee5242f.wav",
+ "onsets": [
+  0.0,
+  7.206,
+  10.21,
+  20.089,
+  27.811,
+  36.774,
+  44.701,
+  51.409,
+  53.389,
+  62.969,
+  70.197,
+  80.859
+ ],
+ "lines": [
+  [
+   {
+    "text": "A",
+    "s": 0.0,
+    "e": 0.12,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thanksgiving",
+    "s": 0.12,
+    "e": 0.68,
+    "timing": "transcribed"
+   },
+   {
+    "text": "knee-pat",
+    "s": 1.08,
+    "e": 1.3,
+    "timing": "transcribed"
+   },
+   {
+    "text": "clip",
+    "s": 1.3,
+    "e": 1.66,
+    "timing": "transcribed"
+   },
+   {
+    "text": "sparked",
+    "s": 1.66,
+    "e": 2.04,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 2.04,
+    "e": 2.28,
+    "timing": "transcribed"
+   },
+   {
+    "text": "viral",
+    "s": 2.28,
+    "e": 2.66,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fuss\u2014and",
+    "s": 3.48,
+    "e": 3.58,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Erin",
+    "s": 3.58,
+    "e": 3.6,
+    "timing": "estimated"
+   },
+   {
+    "text": "Andrews",
+    "s": 3.6,
+    "e": 4.32,
+    "timing": "estimated"
+   },
+   {
+    "text": "and",
+    "s": 4.32,
+    "e": 4.54,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Charissa",
+    "s": 4.54,
+    "e": 4.9,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thompson",
+    "s": 4.9,
+    "e": 5.28,
+    "timing": "transcribed"
+   },
+   {
+    "text": "had",
+    "s": 5.28,
+    "e": 5.54,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 5.54,
+    "e": 5.7,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pointed",
+    "s": 5.7,
+    "e": 5.96,
+    "timing": "transcribed"
+   },
+   {
+    "text": "response.",
+    "s": 5.96,
+    "e": 6.62,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "I'm",
+    "s": 7.206,
+    "e": 7.471,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Nina",
+    "s": 7.471,
+    "e": 7.651,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Reyes,",
+    "s": 7.651,
+    "e": 7.951,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 7.951,
+    "e": 8.691,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Signal",
+    "s": 8.691,
+    "e": 9.051,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 9.051,
+    "e": 9.291,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Story.",
+    "s": 9.291,
+    "e": 9.611,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Here\u2019s",
+    "s": 10.21,
+    "e": 10.471,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 10.471,
+    "e": 10.571,
+    "timing": "transcribed"
+   },
+   {
+    "text": "context:",
+    "s": 10.571,
+    "e": 11.011,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Brady",
+    "s": 11.552,
+    "e": 11.851,
+    "timing": "estimated"
+   },
+   {
+    "text": "briefly",
+    "s": 11.851,
+    "e": 12.471,
+    "timing": "transcribed"
+   },
+   {
+    "text": "patted",
+    "s": 12.471,
+    "e": 12.891,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Andrews\u2019s",
+    "s": 12.891,
+    "e": 13.411,
+    "timing": "transcribed"
+   },
+   {
+    "text": "knee",
+    "s": 13.571,
+    "e": 13.871,
+    "timing": "transcribed"
+   },
+   {
+    "text": "during",
+    "s": 13.871,
+    "e": 14.171,
+    "timing": "transcribed"
+   },
+   {
+    "text": "FOX\u2019s",
+    "s": 14.171,
+    "e": 14.711,
+    "timing": "transcribed"
+   },
+   {
+    "text": "pregame",
+    "s": 14.711,
+    "e": 15.071,
+    "timing": "transcribed"
+   },
+   {
+    "text": "show",
+    "s": 15.071,
+    "e": 15.411,
+    "timing": "transcribed"
+   },
+   {
+    "text": "before",
+    "s": 15.789,
+    "e": 16.051,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 16.051,
+    "e": 16.271,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Eagles",
+    "s": 16.271,
+    "e": 16.491,
+    "timing": "transcribed"
+   },
+   {
+    "text": "played",
+    "s": 16.491,
+    "e": 16.771,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 16.771,
+    "e": 16.951,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Cowboys",
+    "s": 16.951,
+    "e": 17.271,
+    "timing": "transcribed"
+   },
+   {
+    "text": "in",
+    "s": 17.271,
+    "e": 17.611,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Arlington",
+    "s": 17.611,
+    "e": 18.071,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 18.071,
+    "e": 18.451,
+    "timing": "transcribed"
+   },
+   {
+    "text": "November",
+    "s": 18.451,
+    "e": 18.771,
+    "timing": "transcribed"
+   },
+   {
+    "text": "twenty-sixth.",
+    "s": 18.771,
+    "e": 19.589,
+    "timing": "estimated"
+   }
+  ],
+  [
+   {
+    "text": "The",
+    "s": 20.089,
+    "e": 20.22,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 20.22,
+    "e": 20.46,
+    "timing": "transcribed"
+   },
+   {
+    "text": "ended",
+    "s": 20.46,
+    "e": 20.84,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 20.84,
+    "e": 21.1,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Philadelphia",
+    "s": 21.1,
+    "e": 21.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "winning",
+    "s": 21.64,
+    "e": 22.08,
+    "timing": "transcribed"
+   },
+   {
+    "text": "thirty-nine",
+    "s": 22.08,
+    "e": 22.76,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 22.76,
+    "e": 23.04,
+    "timing": "transcribed"
+   },
+   {
+    "text": "thirty-eight,",
+    "s": 23.04,
+    "e": 23.56,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 24.209,
+    "e": 24.3,
+    "timing": "estimated"
+   },
+   {
+    "text": "that",
+    "s": 24.3,
+    "e": 24.5,
+    "timing": "transcribed"
+   },
+   {
+    "text": "split-second",
+    "s": 24.84,
+    "e": 25.18,
+    "timing": "transcribed"
+   },
+   {
+    "text": "broadcast",
+    "s": 25.18,
+    "e": 25.66,
+    "timing": "transcribed"
+   },
+   {
+    "text": "moment",
+    "s": 25.66,
+    "e": 26.14,
+    "timing": "transcribed"
+   },
+   {
+    "text": "became",
+    "s": 26.14,
+    "e": 26.46,
+    "timing": "transcribed"
+   },
+   {
+    "text": "its",
+    "s": 26.46,
+    "e": 26.64,
+    "timing": "transcribed"
+   },
+   {
+    "text": "own",
+    "s": 26.64,
+    "e": 26.8,
+    "timing": "transcribed"
+   },
+   {
+    "text": "story.",
+    "s": 26.8,
+    "e": 27.28,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Us",
+    "s": 27.811,
+    "e": 27.987,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Weekly",
+    "s": 27.987,
+    "e": 28.267,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reported",
+    "s": 28.267,
+    "e": 28.867,
+    "timing": "transcribed"
+   },
+   {
+    "text": "more",
+    "s": 28.867,
+    "e": 29.127,
+    "timing": "transcribed"
+   },
+   {
+    "text": "than",
+    "s": 29.127,
+    "e": 29.327,
+    "timing": "transcribed"
+   },
+   {
+    "text": "five",
+    "s": 29.327,
+    "e": 29.596,
+    "timing": "estimated"
+   },
+   {
+    "text": "million",
+    "s": 29.596,
+    "e": 30.067,
+    "timing": "estimated"
+   },
+   {
+    "text": "views",
+    "s": 30.067,
+    "e": 30.587,
+    "timing": "transcribed"
+   },
+   {
+    "text": "for",
+    "s": 30.587,
+    "e": 30.887,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 30.887,
+    "e": 31.007,
+    "timing": "transcribed"
+   },
+   {
+    "text": "clip",
+    "s": 31.007,
+    "e": 31.207,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 31.207,
+    "e": 31.467,
+    "timing": "transcribed"
+   },
+   {
+    "text": "X",
+    "s": 31.467,
+    "e": 31.747,
+    "timing": "transcribed"
+   },
+   {
+    "text": "by",
+    "s": 31.747,
+    "e": 32.007,
+    "timing": "transcribed"
+   },
+   {
+    "text": "December",
+    "s": 32.007,
+    "e": 32.287,
+    "timing": "transcribed"
+   },
+   {
+    "text": "second.",
+    "s": 32.287,
+    "e": 33.047,
+    "timing": "transcribed"
+   },
+   {
+    "text": "That\u2019s",
+    "s": 33.307,
+    "e": 33.547,
+    "timing": "transcribed"
+   },
+   {
+    "text": "views,",
+    "s": 33.547,
+    "e": 33.847,
+    "timing": "transcribed"
+   },
+   {
+    "text": "not",
+    "s": 34.331,
+    "e": 34.507,
+    "timing": "estimated"
+   },
+   {
+    "text": "a",
+    "s": 34.507,
+    "e": 34.627,
+    "timing": "transcribed"
+   },
+   {
+    "text": "confirmed",
+    "s": 34.627,
+    "e": 35.027,
+    "timing": "transcribed"
+   },
+   {
+    "text": "count",
+    "s": 35.027,
+    "e": 35.387,
+    "timing": "transcribed"
+   },
+   {
+    "text": "of",
+    "s": 35.387,
+    "e": 35.587,
+    "timing": "transcribed"
+   },
+   {
+    "text": "unique",
+    "s": 35.587,
+    "e": 35.827,
+    "timing": "transcribed"
+   },
+   {
+    "text": "people.",
+    "s": 35.827,
+    "e": 36.267,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "On",
+    "s": 36.774,
+    "e": 36.864,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 36.864,
+    "e": 37.004,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Calm",
+    "s": 37.004,
+    "e": 37.144,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Down",
+    "s": 37.144,
+    "e": 37.384,
+    "timing": "transcribed"
+   },
+   {
+    "text": "podcast,",
+    "s": 37.384,
+    "e": 37.864,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Andrews",
+    "s": 38.407,
+    "e": 38.704,
+    "timing": "estimated"
+   },
+   {
+    "text": "said",
+    "s": 38.704,
+    "e": 39.024,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Brady",
+    "s": 39.024,
+    "e": 39.324,
+    "timing": "transcribed"
+   },
+   {
+    "text": "had",
+    "s": 39.324,
+    "e": 39.564,
+    "timing": "transcribed"
+   },
+   {
+    "text": "just",
+    "s": 39.564,
+    "e": 39.864,
+    "timing": "transcribed"
+   },
+   {
+    "text": "met",
+    "s": 39.864,
+    "e": 40.144,
+    "timing": "transcribed"
+   },
+   {
+    "text": "her",
+    "s": 40.144,
+    "e": 40.324,
+    "timing": "transcribed"
+   },
+   {
+    "text": "three-year-old",
+    "s": 40.764,
+    "e": 40.904,
+    "timing": "transcribed"
+   },
+   {
+    "text": "son,",
+    "s": 40.904,
+    "e": 41.184,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Mack,",
+    "s": 41.184,
+    "e": 41.524,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 41.969,
+    "e": 42.064,
+    "timing": "estimated"
+   },
+   {
+    "text": "held",
+    "s": 42.064,
+    "e": 42.304,
+    "timing": "transcribed"
+   },
+   {
+    "text": "him",
+    "s": 42.304,
+    "e": 42.484,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 42.484,
+    "e": 42.624,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 42.624,
+    "e": 42.764,
+    "timing": "transcribed"
+   },
+   {
+    "text": "field",
+    "s": 42.764,
+    "e": 43.044,
+    "timing": "transcribed"
+   },
+   {
+    "text": "before",
+    "s": 43.044,
+    "e": 43.404,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 43.404,
+    "e": 43.584,
+    "timing": "transcribed"
+   },
+   {
+    "text": "broadcast.",
+    "s": 43.584,
+    "e": 43.984,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "She",
+    "s": 44.701,
+    "e": 44.846,
+    "timing": "transcribed"
+   },
+   {
+    "text": "said",
+    "s": 44.846,
+    "e": 45.066,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Brady",
+    "s": 45.066,
+    "e": 45.366,
+    "timing": "transcribed"
+   },
+   {
+    "text": "was",
+    "s": 45.366,
+    "e": 45.566,
+    "timing": "transcribed"
+   },
+   {
+    "text": "talking",
+    "s": 45.566,
+    "e": 45.886,
+    "timing": "transcribed"
+   },
+   {
+    "text": "with",
+    "s": 45.886,
+    "e": 46.186,
+    "timing": "transcribed"
+   },
+   {
+    "text": "her",
+    "s": 46.186,
+    "e": 46.386,
+    "timing": "transcribed"
+   },
+   {
+    "text": "husband,",
+    "s": 46.386,
+    "e": 46.786,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Jarret",
+    "s": 47.126,
+    "e": 47.246,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Stoll,",
+    "s": 47.246,
+    "e": 47.706,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 48.134,
+    "e": 48.246,
+    "timing": "estimated"
+   },
+   {
+    "text": "described",
+    "s": 48.246,
+    "e": 48.646,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 48.646,
+    "e": 48.906,
+    "timing": "transcribed"
+   },
+   {
+    "text": "setting",
+    "s": 48.906,
+    "e": 49.146,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 49.146,
+    "e": 49.366,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 49.366,
+    "e": 49.506,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cgreat",
+    "s": 49.506,
+    "e": 49.806,
+    "timing": "transcribed"
+   },
+   {
+    "text": "family",
+    "s": 49.806,
+    "e": 50.246,
+    "timing": "transcribed"
+   },
+   {
+    "text": "atmosphere.\u201d",
+    "s": 50.246,
+    "e": 50.786,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "She",
+    "s": 51.409,
+    "e": 51.566,
+    "timing": "transcribed"
+   },
+   {
+    "text": "called",
+    "s": 51.566,
+    "e": 51.806,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Brady",
+    "s": 51.806,
+    "e": 52.206,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cmy",
+    "s": 52.206,
+    "e": 52.506,
+    "timing": "transcribed"
+   },
+   {
+    "text": "brother.\u201d",
+    "s": 52.506,
+    "e": 52.786,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "Then",
+    "s": 53.389,
+    "e": 53.577,
+    "timing": "transcribed"
+   },
+   {
+    "text": "co-host",
+    "s": 53.877,
+    "e": 54.237,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Charissa",
+    "s": 54.237,
+    "e": 54.557,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thompson",
+    "s": 54.557,
+    "e": 54.977,
+    "timing": "transcribed"
+   },
+   {
+    "text": "brushed",
+    "s": 54.977,
+    "e": 55.337,
+    "timing": "transcribed"
+   },
+   {
+    "text": "off",
+    "s": 55.337,
+    "e": 55.577,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 55.577,
+    "e": 55.737,
+    "timing": "transcribed"
+   },
+   {
+    "text": "online",
+    "s": 55.737,
+    "e": 56.037,
+    "timing": "transcribed"
+   },
+   {
+    "text": "fuss:",
+    "s": 56.037,
+    "e": 56.357,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cEveryone",
+    "s": 56.998,
+    "e": 57.315,
+    "timing": "estimated"
+   },
+   {
+    "text": "needs",
+    "s": 57.315,
+    "e": 57.835,
+    "timing": "transcribed"
+   },
+   {
+    "text": "to",
+    "s": 57.835,
+    "e": 58.095,
+    "timing": "transcribed"
+   },
+   {
+    "text": "get",
+    "s": 58.095,
+    "e": 58.255,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 58.255,
+    "e": 58.415,
+    "timing": "transcribed"
+   },
+   {
+    "text": "life,\u201d",
+    "s": 58.415,
+    "e": 58.715,
+    "timing": "transcribed"
+   },
+   {
+    "text": "she",
+    "s": 58.915,
+    "e": 59.115,
+    "timing": "transcribed"
+   },
+   {
+    "text": "said,",
+    "s": 59.115,
+    "e": 59.395,
+    "timing": "transcribed"
+   },
+   {
+    "text": "describing",
+    "s": 59.736,
+    "e": 60.115,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 60.115,
+    "e": 60.315,
+    "timing": "transcribed"
+   },
+   {
+    "text": "people",
+    "s": 60.315,
+    "e": 60.575,
+    "timing": "transcribed"
+   },
+   {
+    "text": "involved",
+    "s": 60.575,
+    "e": 60.975,
+    "timing": "transcribed"
+   },
+   {
+    "text": "as",
+    "s": 60.975,
+    "e": 61.295,
+    "timing": "transcribed"
+   },
+   {
+    "text": "\u201cfamily",
+    "s": 61.295,
+    "e": 61.675,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 61.675,
+    "e": 61.975,
+    "timing": "transcribed"
+   },
+   {
+    "text": "friends.\u201d",
+    "s": 61.975,
+    "e": 62.255,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "One",
+    "s": 62.969,
+    "e": 63.196,
+    "timing": "transcribed"
+   },
+   {
+    "text": "detail",
+    "s": 63.196,
+    "e": 63.636,
+    "timing": "transcribed"
+   },
+   {
+    "text": "complicates",
+    "s": 63.636,
+    "e": 64.356,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 64.356,
+    "e": 64.496,
+    "timing": "transcribed"
+   },
+   {
+    "text": "clip-only",
+    "s": 64.656,
+    "e": 64.856,
+    "timing": "transcribed"
+   },
+   {
+    "text": "reading:",
+    "s": 64.856,
+    "e": 65.276,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Brady",
+    "s": 65.825,
+    "e": 66.072,
+    "timing": "estimated"
+   },
+   {
+    "text": "also",
+    "s": 66.072,
+    "e": 66.472,
+    "timing": "transcribed"
+   },
+   {
+    "text": "patted",
+    "s": 66.472,
+    "e": 66.772,
+    "timing": "transcribed"
+   },
+   {
+    "text": "co-analyst",
+    "s": 67.092,
+    "e": 67.472,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Kevin",
+    "s": 67.472,
+    "e": 67.832,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Burkhardt\u2019s",
+    "s": 67.832,
+    "e": 68.452,
+    "timing": "transcribed"
+   },
+   {
+    "text": "knee",
+    "s": 68.452,
+    "e": 68.592,
+    "timing": "transcribed"
+   },
+   {
+    "text": "during",
+    "s": 68.592,
+    "e": 68.892,
+    "timing": "transcribed"
+   },
+   {
+    "text": "that",
+    "s": 68.892,
+    "e": 69.092,
+    "timing": "transcribed"
+   },
+   {
+    "text": "broadcast.",
+    "s": 69.092,
+    "e": 69.492,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "The",
+    "s": 70.197,
+    "e": 70.312,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 70.312,
+    "e": 70.552,
+    "timing": "transcribed"
+   },
+   {
+    "text": "aired",
+    "s": 70.552,
+    "e": 70.852,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 70.852,
+    "e": 71.072,
+    "timing": "transcribed"
+   },
+   {
+    "text": "FOX",
+    "s": 71.072,
+    "e": 71.272,
+    "timing": "transcribed"
+   },
+   {
+    "text": "at",
+    "s": 71.272,
+    "e": 71.532,
+    "timing": "transcribed"
+   },
+   {
+    "text": "four-thirty",
+    "s": 71.532,
+    "e": 72.292,
+    "timing": "estimated"
+   },
+   {
+    "text": "p.m.",
+    "s": 72.292,
+    "e": 72.532,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Eastern",
+    "s": 72.592,
+    "e": 72.812,
+    "timing": "transcribed"
+   },
+   {
+    "text": "on",
+    "s": 72.812,
+    "e": 73.052,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thanksgiving;",
+    "s": 73.052,
+    "e": 73.472,
+    "timing": "transcribed"
+   },
+   {
+    "text": "NFL+",
+    "s": 74.152,
+    "e": 74.452,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Premium",
+    "s": 74.832,
+    "e": 75.132,
+    "timing": "transcribed"
+   },
+   {
+    "text": "offers",
+    "s": 75.132,
+    "e": 75.612,
+    "timing": "transcribed"
+   },
+   {
+    "text": "replays",
+    "s": 75.612,
+    "e": 76.092,
+    "timing": "transcribed"
+   },
+   {
+    "text": "generally,",
+    "s": 76.092,
+    "e": 76.532,
+    "timing": "transcribed"
+   },
+   {
+    "text": "but",
+    "s": 76.977,
+    "e": 77.052,
+    "timing": "estimated"
+   },
+   {
+    "text": "the",
+    "s": 77.052,
+    "e": 77.212,
+    "timing": "transcribed"
+   },
+   {
+    "text": "listing",
+    "s": 77.212,
+    "e": 77.532,
+    "timing": "transcribed"
+   },
+   {
+    "text": "doesn\u2019t",
+    "s": 77.532,
+    "e": 77.952,
+    "timing": "transcribed"
+   },
+   {
+    "text": "confirm",
+    "s": 77.952,
+    "e": 78.292,
+    "timing": "transcribed"
+   },
+   {
+    "text": "this",
+    "s": 78.292,
+    "e": 78.532,
+    "timing": "transcribed"
+   },
+   {
+    "text": "specific",
+    "s": 78.532,
+    "e": 78.892,
+    "timing": "transcribed"
+   },
+   {
+    "text": "game",
+    "s": 78.892,
+    "e": 79.172,
+    "timing": "transcribed"
+   },
+   {
+    "text": "is",
+    "s": 79.172,
+    "e": 79.332,
+    "timing": "transcribed"
+   },
+   {
+    "text": "available",
+    "s": 79.332,
+    "e": 79.612,
+    "timing": "transcribed"
+   },
+   {
+    "text": "now.",
+    "s": 79.612,
+    "e": 80.012,
+    "timing": "transcribed"
+   }
+  ],
+  [
+   {
+    "text": "The",
+    "s": 80.859,
+    "e": 80.956,
+    "timing": "transcribed"
+   },
+   {
+    "text": "clip",
+    "s": 80.956,
+    "e": 81.136,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can",
+    "s": 81.136,
+    "e": 81.376,
+    "timing": "transcribed"
+   },
+   {
+    "text": "show",
+    "s": 81.376,
+    "e": 81.596,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 81.596,
+    "e": 81.756,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gesture;",
+    "s": 81.756,
+    "e": 82.016,
+    "timing": "transcribed"
+   },
+   {
+    "text": "it",
+    "s": 82.541,
+    "e": 82.616,
+    "timing": "estimated"
+   },
+   {
+    "text": "can\u2019t",
+    "s": 82.616,
+    "e": 82.976,
+    "timing": "transcribed"
+   },
+   {
+    "text": "prove",
+    "s": 82.976,
+    "e": 83.196,
+    "timing": "transcribed"
+   },
+   {
+    "text": "private",
+    "s": 83.196,
+    "e": 83.556,
+    "timing": "transcribed"
+   },
+   {
+    "text": "intent.",
+    "s": 83.556,
+    "e": 83.956,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Andrews",
+    "s": 84.569,
+    "e": 84.896,
+    "timing": "estimated"
+   },
+   {
+    "text": "and",
+    "s": 84.896,
+    "e": 85.136,
+    "timing": "transcribed"
+   },
+   {
+    "text": "Thompson",
+    "s": 85.136,
+    "e": 85.456,
+    "timing": "transcribed"
+   },
+   {
+    "text": "gave",
+    "s": 85.456,
+    "e": 85.836,
+    "timing": "transcribed"
+   },
+   {
+    "text": "their",
+    "s": 85.836,
+    "e": 86.076,
+    "timing": "transcribed"
+   },
+   {
+    "text": "context,",
+    "s": 86.076,
+    "e": 86.536,
+    "timing": "transcribed"
+   },
+   {
+    "text": "and",
+    "s": 87.051,
+    "e": 87.156,
+    "timing": "estimated"
+   },
+   {
+    "text": "that\u2019s",
+    "s": 87.156,
+    "e": 87.456,
+    "timing": "transcribed"
+   },
+   {
+    "text": "the",
+    "s": 87.456,
+    "e": 87.576,
+    "timing": "transcribed"
+   },
+   {
+    "text": "part",
+    "s": 87.576,
+    "e": 87.736,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 87.736,
+    "e": 87.916,
+    "timing": "estimated"
+   },
+   {
+    "text": "view",
+    "s": 87.916,
+    "e": 88.096,
+    "timing": "transcribed"
+   },
+   {
+    "text": "count",
+    "s": 88.096,
+    "e": 88.356,
+    "timing": "transcribed"
+   },
+   {
+    "text": "can\u2019t",
+    "s": 88.356,
+    "e": 88.776,
+    "timing": "transcribed"
+   },
+   {
+    "text": "tell",
+    "s": 88.776,
+    "e": 88.916,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you.",
+    "s": 88.916,
+    "e": 89.196,
+    "timing": "transcribed"
+   },
+   {
+    "text": "What",
+    "s": 89.657,
+    "e": 89.847,
+    "timing": "estimated"
+   },
+   {
+    "text": "extra",
+    "s": 89.847,
+    "e": 90.267,
+    "timing": "transcribed"
+   },
+   {
+    "text": "context",
+    "s": 90.267,
+    "e": 90.687,
+    "timing": "transcribed"
+   },
+   {
+    "text": "would",
+    "s": 90.687,
+    "e": 90.947,
+    "timing": "transcribed"
+   },
+   {
+    "text": "you",
+    "s": 90.947,
+    "e": 91.127,
+    "timing": "transcribed"
+   },
+   {
+    "text": "want",
+    "s": 91.127,
+    "e": 91.407,
+    "timing": "transcribed"
+   },
+   {
+    "text": "before",
+    "s": 91.407,
+    "e": 91.747,
+    "timing": "transcribed"
+   },
+   {
+    "text": "deciding",
+    "s": 91.747,
+    "e": 92.167,
+    "timing": "transcribed"
+   },
+   {
+    "text": "what",
+    "s": 92.167,
+    "e": 92.367,
+    "timing": "transcribed"
+   },
+   {
+    "text": "a",
+    "s": 92.367,
+    "e": 92.487,
+    "timing": "transcribed"
+   },
+   {
+    "text": "viral",
+    "s": 92.487,
+    "e": 92.807,
+    "timing": "transcribed"
+   },
+   {
+    "text": "clip",
+    "s": 92.807,
+    "e": 93.027,
+    "timing": "transcribed"
+   },
+   {
+    "text": "means?",
+    "s": 93.027,
+    "e": 93.407,
+    "timing": "transcribed"
+   }
+  ]
+ ],
+ "speech_end": 93.572,
+ "duration": 94.467,
+ "pauses": [
+  [
+   3.099,
+   3.464
+  ],
+  [
+   6.705,
+   7.205
+  ],
+  [
+   8.133,
+   8.57
+  ],
+  [
+   9.702,
+   10.21
+  ],
+  [
+   11.117,
+   11.552
+  ],
+  [
+   15.444,
+   15.789
+  ],
+  [
+   19.589,
+   20.089
+  ],
+  [
+   23.7,
+   24.209
+  ],
+  [
+   27.311,
+   27.811
+  ],
+  [
+   32.829,
+   33.302
+  ],
+  [
+   34.017,
+   34.331
+  ],
+  [
+   36.274,
+   36.774
+  ],
+  [
+   38.052,
+   38.407
+  ],
+  [
+   41.632,
+   41.969
+  ],
+  [
+   44.201,
+   44.701
+  ],
+  [
+   47.817,
+   48.134
+  ],
+  [
+   50.909,
+   51.409
+  ],
+  [
+   52.89,
+   53.39
+  ],
+  [
+   56.498,
+   56.998
+  ],
+  [
+   59.415,
+   59.736
+  ],
+  [
+   62.469,
+   62.969
+  ],
+  [
+   65.325,
+   65.825
+  ],
+  [
+   69.738,
+   70.197
+  ],
+  [
+   73.623,
+   74.135
+  ],
+  [
+   76.691,
+   76.977
+  ],
+  [
+   80.059,
+   80.859
+  ],
+  [
+   82.156,
+   82.541
+  ],
+  [
+   84.056,
+   84.569
+  ],
+  [
+   86.72,
+   87.051
+  ],
+  [
+   89.157,
+   89.657
+  ],
+  [
+   93.573,
+   94.467
+  ]
+ ],
+ "matched_words": 242,
+ "total_words": 246,
+ "removed": 1.18,
+ "added": 0.14
+}
