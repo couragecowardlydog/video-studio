@@ -73,12 +73,36 @@ class LocalModelTest(unittest.TestCase):
         text = 'Consider {"answer": "example"}. </think>\n{"answer": "545,567"}'
         self.assertEqual(rt._local_json(spec(), schema, text), {"answer": "545,567"})
 
-    def test_empty_invalid_or_incomplete_answers_fail_instead_of_inventing_research(self):
+    def test_empty_answers_fail_instead_of_inventing_research(self):
         from shorts import ai
         schema = {"type": "object", "required": ["answer", "source"], "properties": {}}
-        for text in ("", "I could not find evidence.", '{"answer": "545,567"}', '{"broken":'):
+        for text in ("", "Reasoning only.</think>\n"):
             with self.subTest(text=text), self.assertRaises(ai.AIError):
                 rt._local_json(spec(), schema, text)
+
+    def test_prose_notes_get_one_schema_constrained_finalization_without_researching_again(self):
+        from unittest.mock import patch
+        from shorts import ai
+        schema = {"type": "object", "required": ["answer", "source"], "properties": {}}
+        notes = "The observed figure is 545,567. Source: https://census.gov/test"
+        data = {"answer": "545,567", "source": "https://census.gov/test"}
+        with patch.object(ai, "text") as role:
+            role.return_value.generate.return_value = ai.TextResult(text="", data=data)
+            self.assertEqual(rt._local_json(spec(), schema, notes), data)
+        role.return_value.generate.assert_called_once()
+        args, kwargs = role.return_value.generate.call_args
+        self.assertIn(notes, args[0])
+        self.assertIn("Do not add facts", args[0])
+        self.assertEqual(kwargs["schema"], schema)
+
+    def test_failed_schema_finalization_is_not_accepted(self):
+        from unittest.mock import patch
+        from shorts import ai
+        schema = {"type": "object", "required": ["answer", "source"]}
+        with patch.object(ai, "text") as role:
+            role.return_value.generate.return_value = ai.TextResult(text="", data={"answer": "missing source"})
+            with self.assertRaises(ai.AIError):
+                rt._local_json(spec(), schema, "Some notes with no source")
 
 
 if __name__ == "__main__":

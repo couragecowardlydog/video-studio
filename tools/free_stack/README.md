@@ -2,6 +2,8 @@
 
 This is an isolated feasibility test, **not a replacement for live autopost**.
 The existing production configuration and publishing workflow are unchanged.
+Elapsed time is not an acceptance gate: the priority is a complete usable reel,
+the existing factuality/safety/quality gates, and zero paid inference or search.
 
 | Capability | Candidate | Runs where |
 |---|---|---|
@@ -70,6 +72,12 @@ This does not call `autopost` or `publish`, and does not change production state
 The studio profile explicitly maps every host persona to a Kokoro voice.
 Model failures, incomplete agent answers and QA gates must still stop the run;
 do not lower quality thresholds to obtain a passing demo.
+Local tool loops run without a response-format constraint (setting one prevents
+Ollama from calling tools). If their final notes are prose, one native
+schema-constrained extraction converts those notes to the studio's schema,
+without repeating searches. Empty answers still fail. The existing notebook
+filter rejects URLs never returned by a tool, and the fact desk still checks the
+result; formatting a response does not establish that its claims are true.
 
 ## GitHub CPU tests
 
@@ -79,7 +87,52 @@ no API keys or publishing credentials and upload JSON measurements and service
 logs. The model-server image and actual CPU/memory specifications are recorded.
 There is no cron or chaining.
 
-Standard GitHub-hosted runners for public repositories have no per-minute charge,
-subject to GitHub's usage policies and limits. Private repository minutes, larger
-runners, storage and future service changes can have costs. Neither 30 free reels
-per day nor production-equivalent quality has been established by component tests.
+Standard GitHub-hosted runners for public repositories have no per-minute charge
+for eligible usage. However, the
+[Actions terms](https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features#actions)
+restrict use to software development and testing and prohibit unrelated hosted
+compute. These manual component tests test this application; an ongoing service
+generating 30 videos a day must not be assumed to qualify as free CI. Confirm the
+intended production workload with GitHub before relying on hosted runners.
+Private repository minutes, larger runners, storage and future service changes
+can also have costs. Neither 30 free reels per day nor production-equivalent
+quality has been established by component tests.
+
+## Measured component results
+
+The [isolated CPU run](https://github.com/couragecowardlydog/video-studio/actions/runs/46800077396)
+uses a standard public-repository runner: four logical CPUs (two physical cores),
+AMD EPYC, no GPU (the individual jobs received different EPYC variants).
+
+| Test | Local Mac | GitHub CPU |
+|---|---|---|
+| Search + article reading | 3/3 queries usable; 9/15 pages readable | 3/3 queries usable; 11/15 pages readable |
+| Speech + alignment | 19.7 s audio in 4.2 s, alignment 3.6 s | Same audio in 6.9 s, alignment 6.9 s |
+| Speech transcript match | 98.4% | 98.4% |
+| Embeddings | 768 dimensions; related/unrelated similarity 0.872/0.424 | Same; 0.4 s |
+| Vision smoke test | Red square recognised; 2.7 s | Red square recognised; 32.1 s |
+| Text / research tool test | Schema output and actual tool invocation passed | Both passed; schema call 18.4 s, one-tool agent 98.2 s |
+
+These are component smoke tests, not editorial-quality benchmarks. In particular,
+recognising a coloured shape does not establish reliable footage selection.
+The local text test used Apple GPU acceleration, so its speed does not predict
+runner CPU performance.
+
+The five most recent production ledger runs inspected for this test averaged
+48 text/vision model requests, 285,813 input tokens and 38,763 output tokens each
+(runs `20261202-002324-8ef6` through `20261202-023808-46af`). That is about
+8.6 million input tokens and 1.16 million output tokens for 30 runs. These are
+attempts, not necessarily successfully published reels. A tiny successful model
+call is therefore not evidence that the full daily workload fits a runner.
+
+On the CPU runner, the 4,038-token prompt alone took 244.1 seconds to return a
+77-token answer. Server timings measured 17.9–23.8 input tokens/second and
+4.1–8.8 generated tokens/second. Scaling the production token counts without
+cache reuse suggests several runner-hours per attempt, not a 30-minute cadence.
+This is a rough capacity warning, **not a measured full-reel runtime**: model
+tokenisation, caching, response lengths and vision work differ.
+
+GitHub Models is not an alternative inference subsidy:
+[GitHub documents that the service was retired](https://docs.github.com/en/github-models)
+on July 30, 2026. A successful HTTP status from its former catalog address is not
+proof that a usable inference API remains.
