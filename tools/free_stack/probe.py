@@ -50,6 +50,7 @@ def search():
 def llm():
     from shorts.studio.adapters.openai_agents_runtime import OpenAIAgentsRuntime
     from shorts.studio.ports import AgentSpec, AgentTool
+    from shorts.studio.team.researcher import Notebook, ResearchAgent
     configure(["judge", "research"])
     model = CONFIG["roles"]["judge"]["model"]
     schema = {"type": "object", "additionalProperties": False, "required": ["score", "reason"],
@@ -70,14 +71,18 @@ def llm():
     tool = AgentTool("lookup_fact", "Look up a fact by query",
                      {"type": "object", "additionalProperties": False, "required": ["query"],
                       "properties": {"query": {"type": "string"}}},
-                     lambda a: calls.append(a) or {"result": "Fresno population 545,567 (2020 census), census.gov"})
-    note = {"type": "object", "additionalProperties": False, "required": ["answer", "source"],
-            "properties": {"answer": {"type": "string"}, "source": {"type": "string"}}}
+                     lambda a: calls.append(a) or {
+                         "result": "Synthetic fixture: population is 545,567.",
+                         "url": "https://census.gov/test-fixture"})
+    note = ResearchAgent(Notebook()).schema()
     t = time.time()
     a = OpenAIAgentsRuntime().run(AgentSpec(name="Researcher", role="research", schema_name="note", tools=[tool],
-                                            instructions="Use the lookup_fact tool, then answer.", schema=note,
+                                            instructions="Use the lookup_fact tool, then return cited findings, "
+                                                         "unknown information, and a summary.", schema=note,
                                             max_turns=4), "What is the population of Fresno?")
-    out["tool_agent"] = {"ok": bool(calls) and "545,567" in json.dumps(a.data), "tool_calls": len(calls),
+    findings = a.data.get("findings") or []
+    grounded = bool(findings) and all(f.get("source_url") == "https://census.gov/test-fixture" for f in findings)
+    out["tool_agent"] = {"ok": bool(calls) and grounded and "545,567" in json.dumps(findings), "tool_calls": len(calls),
                          "seconds": round(time.time() - t, 1), "answer": a.data}
     out["ok"] = out["schema_call"]["ok"] and out["tool_agent"]["ok"]
     return out

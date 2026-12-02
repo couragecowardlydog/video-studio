@@ -2,6 +2,12 @@ name: Free pipeline feasibility (isolated)
 
 on:
   workflow_dispatch:
+    inputs:
+      component:
+        description: Component to test
+        type: choice
+        options: [all, search, llm, tts, embed, vision]
+        default: all
 
 permissions:
   contents: read
@@ -13,7 +19,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        probe: [search, llm, tts, embed, vision]
+        probe: ${{ fromJSON(inputs.component == 'all' && '["search","llm","tts","embed","vision"]' || format('["{0}"]', inputs.component)) }}
     env:
       OPENAI_AGENTS_DISABLE_TRACING: "1"
       PYTHONUNBUFFERED: "1"
