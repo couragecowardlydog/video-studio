@@ -1,0 +1,241 @@
+{
+  "at": "2026-12-02T09:51:27.590644+00:00",
+  "workflow_run_id": "46854173891",
+  "status": "failure",
+  "url": "https://github.com/couragecowardlydog/video-studio/actions/runs/46854173891",
+  "log_excerpt": "ResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:32: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmptd72fsjx/calm-bed/2.mp3.part'>\n  open(path + \".part\", \"wb\").write(data)\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:59: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmptd72fsjx/calm-bed/manifest.json' mode='w' encoding='UTF-8'>\n  json.dump(items + [i for i in cached if i[\"id\"] not in seen], open(manifest, \"w\"), indent=1)\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:44: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpa7mrfjjl/calm-bed/manifest.json' mode='r' encoding='UTF-8'>\n  cached = [i for i in json.load(open(manifest)) if os.path.exists(i[\"path\"])]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n    music: nothing >= 90s for 'calm documentary bed'; looping a shorter track\n    ! music bed skipped (narration only): Freesound unreachable (HTTP Error 403: Forbidden) and nothing cached for 'calm'\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 403: 'Forbidden'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpavhmxjm_/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 302: 'redirect'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp78s382_t/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp_55g2qpa/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp9hp16axe/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpj34eo0fr/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4cca60pw/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpvgtp67zs/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7smj13s1/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpl6o3adyq/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpamwagntp/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp3jm08dzk/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpqfb05d7i/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:1421: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpj5ibfnf0/evolution/proposals/graphic_weather_radar.md' mode='r' encoding='UTF-8'>\n  text = open(path).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:691: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp_453kj90/runs/20261202-151707-beab/report.md' mode='r' encoding='UTF-8'>\n  report = open(os.path.join(memory.run_dir(m[\"run_id\"]), \"report.md\")).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n----------------------------------------------------------------------\nRan 369 tests in 13.230s\n\nOK\nok    openai     ok\nok    tavily     ok\nok    pexels     ok\nok    freesound  ok\nok    facebook   Signal & Story\nok    ffmpeg     \nok    ffprobe    \nok    fonts      LiberationSans-Bold.ttf\nready\nautopost: 2/27 posted today; making a reel\nStudio run 20261202-151710-e67d [lean]  (trace: state/runs/20261202-151710-e67d/trace.jsonl)\n1/11 Pick the story (showrunner)\n    California\u2019s lawsuit over alleged gas-price manipulation by Pilot -> explainer (curiosity), suitability 6/10\n    host Maya Chen \u2014 News & explainers (warm); playbook explainer v1 (champion)\n2/11 Evidence pack (researchers + fact desk)\n    5 desks (researcher agents), 22 searches, 39 pages read, 13 cited sources\n    23 facts (15 with figures); answers 7/7 viewer questions\n3/11 Story spine (treatment) (story editor)\n    As the U.S. gas average dips below $3.50, California\u2019s new lawsuit alleges Pilot helped move wholesale prices in a 2023 episode\u2014but neither the falling national average nor the complaint settles what individual drivers paid or whether the allegations are true.\n    13 beats, ~99s (~210-285 words); 99s: publishable on youtube_shorts, instagram_reels; outside the upload window for facebook_reels (max 90s) (publish manually or trim in a later edit)\n4/11 Script, verified (writer + critic + cold viewer)\n    draft 1: 7.51/10, 0 lint, 0 unsupported, 369 words\n6/11 Voice direction (sound designer)\n7/11 Voice track (narrator)\n  retrospective: 3 lesson(s) for writer\n\nFAILED_VOICE  cost $0.3273  the voice track could not be recorded/aligned; see notes\nreport: state/runs/20261202-151710-e67d/report.md\n{\"insights\": {\"snapshots\": 0, \"errors\": [], \"matured\": [], \"reviews\": 0}, \"action\": \"ran\", \"run_id\": \"20261202-151710-e67d\", \"status\": \"failed_voice\", \"posted\": null, \"cost_usd\": 0.327275}\n",
+  "runs": [
+    {
+      "run_id": "20261202-151710-e67d",
+      "started": "2026-12-02T15:17:10",
+      "finished": "2026-12-02T15:21:26",
+      "status": "failed_voice",
+      "reason": "the voice track could not be recorded/aligned; see notes",
+      "cost_usd": 0.327275,
+      "critic": {
+        "weighted": 7.51,
+        "scores": {
+          "hook": 8,
+          "clarity": 7,
+          "emotional_arc": 7,
+          "value": 8,
+          "novelty": 8,
+          "factuality": 8,
+          "pacing": 6,
+          "cta": 7
+        },
+        "issues": [
+          {
+            "id": "n1",
+            "beat": 3,
+            "criterion": "clarity",
+            "severity": "major",
+            "problem": "\u201cWholesale spot market\u201d and \u201cprice benchmark\u201d arrive before the script explains them, so the mechanism is still abstract for a listener hearing this once.",
+            "fix": "Replace with: \u201cAfter supply recovered, California says Pilot and Tartan coordinated bids and purchases in the market where fuel is bought in bulk. The state alleges those trades moved a local wholesale price used as a benchmark.\u201d"
+          },
+          {
+            "id": "n2",
+            "beat": 6,
+            "criterion": "pacing",
+            "severity": "major",
+            "problem": "The scale beat stacks three separate retail/cost claims\u2014prices above $6, over $2 above the national average, and hundreds of millions in costs\u2014without enough separation for listeners to retain the different comparisons.",
+            "fix": "Keep the retail comparison in this beat: \u201cCalifornia says the higher spot prices flowed through wholesale sales to the pump: prices topped $6, and were well over $2 above the national average.\u201d Move the hundreds-of-millions claim to a brief on-screen card or cut it."
+          },
+          {
+            "id": "n3",
+            "beat": 2,
+            "criterion": "pacing",
+            "severity": "minor",
+            "problem": "The Pilot company-scale stat interrupts the route from the lawsuit to the alleged market conduct; the locations and staffing figures add little to understanding the case.",
+            "fix": "Cut the locations and team-members figure. If company scale matters, retain only: \u201cPilot says it supplies 12 billion gallons of fuel a year.\u201d"
+          }
+        ],
+        "unsupported_claims": [],
+        "lint": [],
+        "strongest_moment": "The opening allegation\u2014a single small-volume trade allegedly lifting the day\u2019s gasoline commodity price by more than 43 cents\u2014gives viewers a startling, concrete question immediately, while clearly attributing it to California.",
+        "ship_condition": "Clarify \u201cwholesale spot market\u201d and \u201cprice benchmark\u201d in plain language before relying on those terms; then trim or visually separate the stacked retail and total-cost figures."
+      },
+      "gates": [
+        {
+          "gate": "script.lint",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.words",
+          "ok": true,
+          "value": 369,
+          "threshold": null,
+          "severity": "warn",
+          "detail": "no length limit: the story sets its own length"
+        },
+        {
+          "gate": "script.critic_score",
+          "ok": true,
+          "value": 7.51,
+          "threshold": 5.0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.blockers",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.factuality",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.cold_viewer",
+          "ok": true,
+          "value": "California sued Pilot Travel Centers, its trading arm Tartan Oil, and executives, alleging their fuel trades drove up a Southern California wholesale gasoline benchmark in 2023 and contributed to higher prices; the claims remain unproven.",
+          "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+          "severity": "block",
+          "detail": "The script gives concrete allegations, numbers, the company\u2019s response, and an expert\u2019s caveat while clearly distinguishing claims from proven findings."
+        },
+        {
+          "gate": "script.moderation",
+          "ok": true,
+          "value": [],
+          "threshold": [],
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "track.ok",
+          "ok": false,
+          "value": null,
+          "threshold": null,
+          "severity": "block",
+          "detail": "ting 'and'\n    ! alignment line 3: estimating 'thirty thousand'\n    ! alignment line 4: estimating 'price'\n    ! alignment line 5: estimating 'one dollar and eighty-seven cents'\n    ! Narration error: Narration: VO line 9 has unmatched words ('three dollars and forty-eight cents twenty twenty-three.'); regenerate/correct the narration or verify its transcript before rendering.; skipping narration\n"
+        }
+      ],
+      "writing_attempts": [
+        {
+          "attempt": 1,
+          "weighted": 7.51,
+          "lint": 0,
+          "unsupported": 0,
+          "scores": {
+            "hook": 8,
+            "clarity": 7,
+            "emotional_arc": 7,
+            "value": 8,
+            "novelty": 8,
+            "factuality": 8,
+            "pacing": 6,
+            "cta": 7
+          },
+          "notes": 3
+        }
+      ],
+      "cold_viewer": {
+        "understood": true,
+        "retell": "California sued Pilot Travel Centers, its trading arm Tartan Oil, and executives, alleging their fuel trades drove up a Southern California wholesale gasoline benchmark in 2023 and contributed to higher prices; the claims remain unproven.",
+        "opening_promise": "The opening identifies California\u2019s allegation that one small trade on September 15, 2023, raised its gasoline commodity price by more than 43 cents in a day.",
+        "ending_payoff": "The ending clarifies that the alleged wholesale gap does not mean every driver paid that much extra or is owed a refund, and asks what evidence would prove deliberate manipulation.",
+        "confusion": "",
+        "learned": "California alleges a single small trade increased Tartan\u2019s gasoline inventory value by $12 million, though the state\u2019s claims have not been proven.",
+        "number": "$1.87 per gallon\u2014the alleged peak gap between the Southern California benchmark and the national benchmark.",
+        "answers": [
+          {
+            "id": "what",
+            "heard": "A lawsuit alleging Pilot, its trading arm Tartan Oil, and executives manipulated Southern California wholesale gasoline trading and prices."
+          },
+          {
+            "id": "how",
+            "heard": "California says coordinated bids, offers, and purchases in the wholesale spot market moved a local price benchmark, with higher spot prices flowing into wholesale and then retail prices."
+          },
+          {
+            "id": "why_now",
+            "heard": "California filed suit on December 1. Falling national gas prices are also in the news, but the script says they do not settle what happened in California\u2019s wholesale market in 2023."
+          },
+          {
+            "id": "scale",
+            "heard": "The alleged benchmark gap reached $1.87 per gallon and lasted at least 11 days. California alleges hundreds of millions in total costs but gives no precise total."
+          },
+          {
+            "id": "you",
+            "heard": "The state alleges drivers faced higher prices, but the alleged wholesale gap does not mean every driver paid that much extra or is owed a refund."
+          },
+          {
+            "id": "myth",
+            "heard": "A national pump-price drop does not settle the California case, and the alleged wholesale gap is not the amount every driver necessarily overpaid."
+          },
+          {
+            "id": "next",
+            "heard": "California seeks restitution, recovered profits, fines, and a ten-year trading ban for three employees. Pilot says it will dispute the claims; no ruling or hearing date is reported."
+          }
+        ],
+        "presenter": "Maya Chen, for Signal and Story.",
+        "worth_following": true,
+        "why": "The script gives concrete allegations, numbers, the company\u2019s response, and an expert\u2019s caveat while clearly distinguishing claims from proven findings.",
+        "readings": "1/1 clear",
+        "unanswered": [],
+        "unspoken_figures": {}
+      },
+      "retrospective": {
+        "summary": "The script made the lawsuit understandable and compelling: the cold viewer accurately retold the allegations, understood they were unproven, and found the story worth following. Production failed at the voice-track gate, while the critic also identified jargon and crowded claim-stacking that could make the explanation harder to retain on a single listen.",
+        "blame": [
+          {
+            "agent": "writer",
+            "failure": "Introduced specialized market terms before explaining them, and grouped several different price and cost comparisons into one beat.",
+            "severity": "minor"
+          },
+          {
+            "agent": "writer",
+            "failure": "Included company-scale statistics that interrupted the explanation without helping the viewer understand the alleged conduct.",
+            "severity": "minor"
+          },
+          {
+            "agent": "executive_producer",
+            "failure": "The voice track was not recorded or aligned, leaving the track gate unresolved and the production failed.",
+            "severity": "blocker"
+          }
+        ],
+        "lessons": [
+          {
+            "id": "L-919da8673c",
+            "agent": "writer",
+            "lesson": "Define specialized market terms in plain language before relying on them to explain the alleged mechanism; the critic found \u201cwholesale spot market\u201d and \u201cprice benchmark\u201d abstract when introduced.",
+            "evidence": "The critic said both terms arrived before they were explained, even though the cold viewer ultimately understood the main allegation."
+          },
+          {
+            "id": "L-42a7744540",
+            "agent": "writer",
+            "lesson": "Separate distinct comparisons and cost figures into clearly differentiated beats rather than stacking them in one sentence.",
+            "evidence": "The critic flagged the beat combining pump prices above $6, a gap of over $2 versus the national average, and hundreds of millions in alleged costs as difficult to retain."
+          },
+          {
+            "id": "L-eafc38e313",
+            "agent": "writer",
+            "lesson": "Cut company-scale statistics when they do not clarify the alleged conduct or help the viewer follow the case.",
+            "evidence": "The critic said Pilot\u2019s locations, staffing, and annual fuel volume interrupted the route from the lawsuit to the alleged market conduct and added little to understanding it."
+          }
+        ]
+      },
+      "errors": [
+        {
+          "span": "stage.voice_track",
+          "error": "rate/correct the narration or verify its transcript before rendering.; recording a pickup for line 9\n    ! alignment line 1: estimating 'fifteenth, twenty twenty-three,'\n    ! alignment line 2: estimating 'and'\n    ! alignment line 3: estimating 'thirty thousand'\n    ! alignment line 4: estimating 'price'\n    ! alignment line 5: estimating 'one dollar and eighty-seven cents'\n    ! Narration error: Narration: VO line 9 has unmatched words ('three dollars and forty-eight cents twenty twenty-three.'); regenerate/correct the narration or verify its transcript before rendering.; skipping narration\n"
+        }
+      ],
+      "notes": [
+        "showrunner risk: Describe the manipulation claims as allegations, not established facts.",
+        "showrunner risk: Keep the national price decline distinct from California\u2019s lawsuit; the headlines do not establish a connection between them.",
+        "showrunner risk: The headlines provide little detail on the alleged conduct or its effect on drivers, so avoid explaining a mechanism or promising consumer savings."
+      ]
+    }
+  ]
+}

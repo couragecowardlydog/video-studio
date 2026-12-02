@@ -1,0 +1,2111 @@
+{
+  "run_id": "20261202-151710-e67d",
+  "started": "2026-12-02T15:17:10",
+  "status": "failed_voice",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 369,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.51,
+      "threshold": 5.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "California sued Pilot Travel Centers, its trading arm Tartan Oil, and executives, alleging their fuel trades drove up a Southern California wholesale gasoline benchmark in 2023 and contributed to higher prices; the claims remain unproven.",
+      "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+      "severity": "block",
+      "detail": "The script gives concrete allegations, numbers, the company\u2019s response, and an expert\u2019s caveat while clearly distinguishing claims from proven findings."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "track.ok",
+      "ok": false,
+      "value": null,
+      "threshold": null,
+      "severity": "block",
+      "detail": "ting 'and'\n    ! alignment line 3: estimating 'thirty thousand'\n    ! alignment line 4: estimating 'price'\n    ! alignment line 5: estimating 'one dollar and eighty-seven cents'\n    ! Narration error: Narration: VO line 9 has unmatched words ('three dollars and forty-eight cents twenty twenty-three.'); regenerate/correct the narration or verify its transcript before rendering.; skipping narration\n"
+    }
+  ],
+  "notes": [
+    "showrunner risk: Describe the manipulation claims as allegations, not established facts.",
+    "showrunner risk: Keep the national price decline distinct from California\u2019s lawsuit; the headlines do not establish a connection between them.",
+    "showrunner risk: The headlines provide little detail on the alleged conduct or its effect on drivers, so avoid explaining a mechanism or promising consumer savings."
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "orchestration": "lean",
+  "render": true,
+  "seed": null,
+  "page": null,
+  "brief": {
+    "topic": "California\u2019s lawsuit over alleged gas-price manipulation by Pilot",
+    "archetype": "explainer",
+    "angle": "As gas prices fall below $3.50 nationally, California is pursuing a separate, state-specific case over whether Pilot manipulated prices\u2014showing why a falling average does not settle questions about local pump prices.",
+    "audience_value": "Viewers will understand the difference between a national price trend and allegations in a state lawsuit, without mistaking claims for a court finding.",
+    "emotion": "curiosity",
+    "why_now": "California announced the lawsuit this week, while a separate report says gas prices have fallen below $3.50 for the first time since the early days of the Iran war.",
+    "headline_ids": [
+      0,
+      2,
+      4,
+      9
+    ],
+    "suitability": 6,
+    "risks": [
+      "Describe the manipulation claims as allegations, not established facts.",
+      "Keep the national price decline distinct from California\u2019s lawsuit; the headlines do not establish a connection between them.",
+      "The headlines provide little detail on the alleged conduct or its effect on drivers, so avoid explaining a mechanism or promising consumer savings."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 0,
+      "title": "Gas prices fall below $3.50 for the first time since early days of Iran war - NBC News",
+      "source": "NBC News",
+      "date": "Tue, 01 Dec 2026 20:42:16 GMT",
+      "topic": "gas prices"
+    },
+    {
+      "id": 2,
+      "title": "California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation - California State Portal | CA.gov",
+      "source": "California State Portal | CA.gov",
+      "date": "Tue, 01 Dec 2026 14:06:49 GMT",
+      "topic": "gas prices"
+    },
+    {
+      "id": 4,
+      "title": "California sues Berkshire's Pilot unit for allegedly manipulating gas prices - Reuters",
+      "source": "Reuters",
+      "date": "Tue, 01 Dec 2026 21:30:27 GMT",
+      "topic": "gas prices"
+    },
+    {
+      "id": 9,
+      "title": "California lawsuit accuses Berkshire Hathaway-owned truck stop company of gas price manipulation - KCRA",
+      "source": "KCRA",
+      "date": "Wed, 02 Dec 2026 00:22:00 GMT",
+      "topic": "gas prices"
+    }
+  ],
+  "host": {
+    "name": "Maya Chen",
+    "role": "News & explainers",
+    "voice_persona": "warm",
+    "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+    "voice_id": "marin",
+    "channel": "Signal & Story",
+    "sign_on": {
+      "placement": "after_hook",
+      "line": "I'm Maya Chen, for Signal and Story."
+    }
+  },
+  "playbook": {
+    "archetype": "explainer",
+    "version": 1,
+    "slot": "champion"
+  },
+  "lean": {
+    "steps": {
+      "pick": {
+        "standard_usd": 0.02,
+        "actual_usd": 0.001768,
+        "runs": 1
+      },
+      "evidence": {
+        "standard_usd": 0.3,
+        "actual_usd": 0.246779,
+        "runs": 1
+      },
+      "spine": {
+        "standard_usd": 0.04,
+        "actual_usd": 0.003658,
+        "runs": 1
+      },
+      "script": {
+        "standard_usd": 0.15,
+        "actual_usd": 0.008956,
+        "runs": 1
+      },
+      "sound": {
+        "standard_usd": 0.015,
+        "actual_usd": 0.000968,
+        "runs": 1
+      },
+      "voice": {
+        "standard_usd": 0.0,
+        "actual_usd": 0.064637,
+        "runs": 1
+      }
+    },
+    "andon": [],
+    "acknowledged": []
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: California\u2019s lawsuit over alleged gas-price manipulation by Pilot\nAngle: As gas prices fall below $3.50 nationally, California is pursuing a separate, state-specific case over whether Pilot manipulated prices\u2014showing why a falling average does not settle questions about local pump prices.\nWhy it matters: Viewers will understand the difference between a national price trend and allegations in a state lawsuit, without mistaking claims for a court finding.\nRecent coverage:\n- Gas prices fall below $3.50 for the first time since early days of Iran war - NBC News (NBC News)\n- California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation - California State Portal | CA.gov (California State Portal | CA.gov)\n- California sues Berkshire's Pilot unit for allegedly manipulating gas prices - Reuters (Reuters)\n- California lawsuit accuses Berkshire Hathaway-owned truck stop company of gas price manipulation - KCRA (KCRA)\nThe finished video must answer these viewer questions; find sourced answers to the ones your desk covers:\n- what: What is it, in plain words?\n- how: How does it work?\n- why_now: Why is it in the news now?\n- scale: How big is it - money, people, size? - with every number that shows its size\n- you: What does it mean for me?\n- myth: What do most people get wrong about it? (if the facts allow)\n- next: What happens next? (if the facts allow)\n",
+    "answer": "### Story desk\nCalifornia filed a state lawsuit on December 1, 2026, alleging that Pilot Travel Centers, its trading arm Tartan Oil and executives manipulated wholesale gasoline trading in California in September 2023. The state says the activity pushed the Southern California spot-market differential as high as $1.87 per gallon above the national benchmark; Pilot denies the allegations, and the sources reviewed report no court finding. The case is about alleged state-market conduct, so a decline in a national average does not by itself resolve what happened in California or whether the allegations are true.\n- On December 1, 2026, California\u2019s Department of Financial Protection and Innovation filed a lawsuit in Los Angeles Superior Court against Pilot Travel Centers, its trading subsidiary Tartan Oil, and key executives. (December 1, 2026) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The state alleges Pilot and Tartan used bids, offers and purchases to push California wholesale gasoline prices higher in September 2023; these are allegations in a lawsuit, not a court finding. (September 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- According to the state\u2019s complaint, the trades pushed Southern California\u2019s spot-market differential as high as $1.87 per gallon above the national benchmark. [$1.87 per gallon above the national benchmark] (September 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The complaint says the alleged scheme lasted until Governor Gavin Newsom directed an early switch to winter-blend gasoline, which the state says undercut the price spike. (September 27, 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The complaint says a single small-volume trade on September 15 caused a California gasoline commodity price spike of more than 43 cents per gallon, the largest daily increase year-to-date at that point. [More than 43 cents per gallon] (September 15, 2023) Source: California sues Flying J truck stop chain for manipulating gas prices | Courthouse News Service <https://www.courthousenews.com/california-sues-flying-j-truck-stop-chain-for-manipulating-gas-prices>\n- The Sacramento Bee reported that the September 15 trade increased the value of Tartan\u2019s gasoline inventory by $12 million, according to the lawsuit. [$12 million] (September 15, 2023) Source: Pilot Travel Centers accused of manipulating CA gas prices | Sacramento Bee <https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html>\n- Pilot\u2019s trading arm Tartan Oil was California\u2019s largest gasoline importer in 2023, according to the complaint as reported by Courthouse News Service. [Largest gasoline importer in California] (2023) Source: California sues Flying J truck stop chain for manipulating gas prices | Courthouse News Service <https://www.courthousenews.com/california-sues-flying-j-truck-stop-chain-for-manipulating-gas-prices>\n- Berkshire Hathaway owns Pilot but was not named as a defendant in the lawsuit. (December 1, 2026) Source: California sues Berkshire's Pilot unit for allegedly manipulating gas prices - AOL <https://www.aol.com/articles/california-sues-berkshires-pilot-unit-150058000.html>\n- Pilot denied California\u2019s claims, called them unfounded, inaccurate and misleading, and said it would dispute them in court. (December 1, 2026) Source: Pilot Travel Centers accused of manipulating CA gas prices | Sacramento Bee <https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html>\n- California is seeking to stop alleged manipulative trading, recover illegal profits, obtain restitution, impose civil fines and bar three Pilot and Tartan employees from commodities trading in the state for 10 years. [Three employees; 10 years] (December 1, 2026) Source: California sues Berkshire's Pilot unit for allegedly manipulating gas prices - AOL <https://www.aol.com/articles/california-sues-berkshires-pilot-unit-150058000.html>\n- The lawsuit concerns alleged California wholesale-market conduct in 2023; Reuters reported that the state said prices were pushed higher even while gasoline prices were falling nationwide. (September 2023) Source: California sues Berkshire's Pilot unit for allegedly manipulating gas prices - AOL <https://www.aol.com/articles/california-sues-berkshires-pilot-unit-150058000.html>\nNot found: I could not establish the individual executives\u2019 names or the case docket number from the official state announcement and coverage opened for this desk.; I could not find an exact dollar total for the alleged consumer harm in the opened sources; they describe it as hundreds of millions of dollars.; I could not establish a hearing date, a court ruling, or the current litigation schedule from the sources consulted.\n\n### Context desk\nPilot is a large travel-center and fuel business whose California lawsuit is about alleged wholesale-market activity in September 2023\u2014not a finding about the cause of every high pump price. California alleges coordinated trading raised Southern California\u2019s spot-market differential by as much as $1.87 per gallon; it says a 2023 oversight law enabled the investigation and that an early winter-blend switch later undercut the spike. Meanwhile, the national average fell to about $3.48 on Dec. 1, 2026, while Reuters reported California\u2019s state average at $5.34 that day: different geographic averages and different time frames, so falling national prices do not resolve the case or explain every local price.\n- On Dec. 1, 2026, California\u2019s Department of Financial Protection and Innovation filed a lawsuit against Pilot Travel Centers, its trading arm Tartan Oil, and executives, alleging they manipulated the state\u2019s gasoline market in September 2023. (Dec. 1, 2026) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The complaint alleges Pilot and Tartan bought large volumes of gasoline while expecting West Coast supplies to stay tight, then coordinated bids, offers, and purchases after supply recovered in September 2023. (September 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- California alleges those trades raised Southern California\u2019s wholesale spot-market differential to as much as $1.87 per gallon above the national benchmark, with higher prices spreading into wholesale and retail markets in California and neighboring states. [Up to $1.87 per gallon above the national benchmark] (September 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- California alleges the scheme cost consumers, farmers, and small businesses hundreds of millions of dollars; that is the state\u2019s claim, not a court finding. [Hundreds of millions of dollars] (Filed Dec. 1, 2026; alleged conduct in September 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- Reuters reported that California\u2019s complaint says pump prices rose above $6 per gallon during the alleged 2023 episode. [Above $6 per gallon] (September 2023; reported Dec. 1, 2026) Source: California sues Berkshire's Pilot unit for allegedly manipulating gas prices | Lexington Herald Leader <https://www.kentucky.com/news/business/article318336981.html>\n- On Dec. 1, 2026, NBC News reported the U.S. average gasoline price at about $3.48 per gallon, below $3.50 for the first time since the early days of the Iran war. [About $3.48 per gallon] (Tuesday, Dec. 1, 2026) Source: Gas prices fall below $3.50 for the first time since early days of Iran war - KTVZ <https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war>\n- Reuters reported California\u2019s regular-gas average at $5.34 per gallon on Dec. 1, 2026, citing AAA; that statewide pump-price figure and the national average describe different geographic averages from the same day. [$5.34 per gallon] (Dec. 1, 2026) Source: California sues Berkshire's Pilot unit for allegedly manipulating gas prices | Lexington Herald Leader <https://www.kentucky.com/news/business/article318336981.html>\n- The California suit concerns alleged wholesale-market conduct in 2023, while the $3.48 national figure is a current nationwide pump-price average; the national decline therefore does not decide whether the past California allegations are true. [$3.48 per gallon national average] (Dec. 1, 2026; lawsuit filed Dec. 1, 2026 over alleged 2023 conduct) Source: Gas prices fall below $3.50 for the first time since early days of Iran war - KTVZ <https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war>\n- Pilot says it began in 1958 as a single gas station in Gate City, Virginia, opened its first convenience store in 1976, and its first full-service travel center in 1981. [1 gas station initially; 12 locations by 1965] (1958; 1965; 1976; 1981) Source: Pilot Company History & About Us | Pilot Flying J <https://pilotcompany.com/about-us>\n- Pilot describes itself as a travel-center and energy business, and its current company profile lists more than 900 locations across 43 U.S. states and 5 Canadian provinces, with more than 30,000 team members. [900+ locations; 43 states; 5 Canadian provinces; 30,000+ team members] Source: Pilot Company History & About Us | Pilot Flying J <https://pilotcompany.com/about-us>\n- Pilot says it supplies 12 billion gallons of fuel annually and operates North America\u2019s third-largest fuel-tanker fleet. [12 billion gallons annually; third-largest fleet] Source: Pilot Company History & About Us | Pilot Flying J <https://pilotcompany.com/about-us>\n- California says Pilot controls the Pilot and Flying J retail-station brands, is the largest U.S. operator of travel centers and truck stops, and that Pilot and Tartan were California\u2019s largest gasoline importer in 2023. [Largest U.S. operator; largest California gasoline importer in 2023] (2023) Source: California Sues Berkshire Hathaway Subsidiaries and Key Executives for Scheme to Manipulate Gas Prices and Gouge Californians <https://dfpi.ca.gov/press_release/california-sues-berkshire-hathaway-subsidiaries-and-key-executives-for-scheme-to-manipulate-gas-prices-and-gouge-californians>\n- California says a 2022 episode in which gas prices rose even as crude prices fell led Governor Gavin Newsom to call a special session and sign SB X1-2 with the Legislature in March 2023; the state says the resulting oversight and transparency tools helped produce this lawsuit. [SB X1-2; signed in March 2023] (Fall 2022; March 2023; lawsuit filed Dec. 1, 2026) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- California says an early switch to winter-blend gasoline on Sept. 27, 2023 increased the amount of gasoline that could be made and undercut the alleged price spike. (Sept. 27, 2023) Source: California Sues Berkshire Hathaway Subsidiaries and Key Executives for Scheme to Manipulate Gas Prices and Gouge Californians <https://dfpi.ca.gov/press_release/california-sues-berkshire-hathaway-subsidiaries-and-key-executives-for-scheme-to-manipulate-gas-prices-and-gouge-californians>\n- NBC News attributed the recent national price decline partly to improved supply and a seasonal drop in gasoline demand as Americans tend to drive less in winter. (Dec. 1, 2026) Source: Gas prices fall below $3.50 for the first time since early days of Iran war - KTVZ <https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war>\nNot found: I did not find a court ruling deciding whether Pilot, Tartan, or the named individuals manipulated prices; the sources reviewed describe allegations in a newly filed case.; I did not find a response from Pilot or the named defendants, or a published hearing date, in the pages reviewed.; The sources reviewed do not establish that the lawsuit explains California\u2019s current price difference from the national average, or quantify any individual driver\u2019s potential refund.\n\n### Numbers desk\nCalifornia\u2019s case concerns alleged wholesale-market manipulation in September 2023, not a court-established finding and not the same measure as today\u2019s national pump-price average. The state alleges an 11-day episode, a Southern California spot-market differential of up to $1.87 per gallon above the national benchmark, retail prices above $6, and hundreds of millions of dollars in harm; the exact damages remain unspecified. The available AAA-based report puts the national average at about $3.51 on November 30, while Reuters reports a California average of $5.34 on December 1\u2014figures with different dates and scopes that should not be treated as a direct comparison of the alleged 2023 impact.\n- California filed its lawsuit on December 1, 2026, alleging that Pilot Travel Centers, Tartan Oil and company executives manipulated California\u2019s gasoline market in September 2023; these are allegations, not court findings. [The state described its investigation as three years long.] (December 1, 2026; alleged conduct in September 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The complaint alleges that trading pushed the Southern California wholesale spot-market differential as high as $1.87 per gallon above the national benchmark; this is a spot-market comparison, not a finding that every California driver paid $1.87 more. [$1.87 per gallon] (September 2023; lawsuit filed December 1, 2026) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The complaint says the alleged benchmark manipulation lasted at least 11 days, beginning around September 15, 2023. [At least 11 days] (Beginning on or around September 15, 2023) Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\n- California alleges the resulting retail-price spike took pump prices above $6 per gallon, even while national prices were decreasing. [More than $6 per gallon] (September 2023 alleged scheme; Reuters report published December 1, 2026) Source: California sues Berkshire's Pilot unit for allegedly manipulating gas prices | Lexington Herald Leader <https://www.kentucky.com/news/business/article318336981.html>\n- The state\u2019s summary says the alleged retail prices were well over $2 per gallon above the national average, a different comparison from the $1.87 wholesale spot-market differential. [Well above $2 per gallon more than the national average] (September 2023 alleged scheme; lawsuit filed December 1, 2026) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The state alleges the conduct cost California consumers, governments, nonprofits and small businesses hundreds of millions of dollars, but the complaint excerpt does not give a more precise total. [Hundreds of millions of dollars] (Complaint filed December 1, 2026; alleged harm from conduct beginning September 15, 2023) Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\n- California investigators said one Tartan trade raised the state\u2019s gasoline price by more than 43 cents per gallon\u2014the largest daily increase year-to-date at that point\u2014and increased the value of Pilot\u2019s gasoline inventory by $12 million. [More than $0.43 per gallon; $12 million in inventory value] (September 15, 2023, as described in reporting published December 1, 2026) Source: Pilot Travel Centers accused of manipulating CA gas prices | Sacramento Bee <https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html>\n- Reuters reported that California\u2019s complaint seeks restitution, civil fines and a 10-year in-state commodities-trading ban for three Pilot and Tartan employees; these are requested remedies, not penalties already imposed. [Three employees; 10 years] (December 1, 2026) Source: California sues Berkshire's Pilot unit for allegedly manipulating gas prices | Lexington Herald Leader <https://www.kentucky.com/news/business/article318336981.html>\n- AAA data reported Monday put the U.S. average for regular gasoline at about $3.51 per gallon, 12 cents lower than a week earlier and 69 cents lower than a month earlier. [$3.51 per gallon; down $0.12 in a week and $0.69 in a month] (November 30, 2026) Source: Gas prices approaching $3.50 per gallon: AAA <https://www.kark.com/news/national-news/gas-prices-approaching-3-50-per-gallon-aaa>\n- The same report put the national average for regular gasoline at about $4.56 per gallon on May 7, 2026, giving a dated comparison with the November 30 average. [$4.56 per gallon] (May 7, 2026) Source: Gas prices approaching $3.50 per gallon: AAA <https://www.kark.com/news/national-news/gas-prices-approaching-3-50-per-gallon-aaa>\n- Reuters reported AAA\u2019s December 1 California average for regular gasoline as $5.34 per gallon and Hawaii\u2019s as $5.57; these are state averages reported on a different date from the November 30 national figure. [$5.34 per gallon in California; $5.57 per gallon in Hawaii] (December 1, 2026) Source: California sues Berkshire's Pilot unit for allegedly manipulating gas prices | Lexington Herald Leader <https://www.kentucky.com/news/business/article318336981.html>\nNot found: I could not verify from the pages found that the national average had actually crossed below $3.50 per gallon: the AAA-based report available here gives about $3.51 on November 30. The exact date and value of any later crossing remain unconfirmed.; The state described the alleged harm as hundreds of millions of dollars, but the complaint and reporting opened here do not provide a precise damages total or a per-driver/per-gallon estimate.; I did not find a published count of drivers, businesses, gas stations or gallons affected by the alleged scheme in the California complaint, state summary or Reuters report opened here.\n\n### People desk\nCalifornia\u2019s case is about alleged trading in a state-specific wholesale market in 2023, not a finding about every gas station or every driver. The state says the resulting spot-price spike flowed through wholesale prices to the pump and imposed hundreds of millions of dollars in costs across groups of California consumers and businesses, but the sources reviewed do not document an individual driver\u2019s bill or loss. That distinction matters: a national average falling does not by itself answer what California drivers allegedly faced during this earlier episode.\n- On December 1, 2026, California\u2019s Department of Financial Protection and Innovation filed a lawsuit alleging that Pilot Travel Centers, its trading arm Tartan Oil, and named executives manipulated California\u2019s gasoline market in September 2023; these are allegations, not a court finding. (December 1, 2026) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The complaint alleges that the defendants\u2019 trading pushed Southern California\u2019s spot-market price as much as $1.87 per gallon above the national benchmark, with higher spot prices feeding into wholesale prices and then retail pump prices. [$1.87 per gallon above the national benchmark at the alleged peak] (September 2023) Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\n- As a concrete market example, the complaint says a small-volume trade on September 15, 2023, caused California gasoline prices to rise by more than 43 cents per gallon that day; the state alleges the transaction was made by Tartan on Pilot\u2019s behalf. [More than 43 cents per gallon; the complaint describes the trade as the bare-minimum reportable volume] (September 15, 2023) Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\n- California alleges the conduct raised costs for consumers, farmers, small businesses, governments and nonprofits by hundreds of millions of dollars in total; it does not give a specific loss for an individual driver in the material reviewed. [Hundreds of millions of dollars in alleged aggregate costs] (Alleged conduct beginning September 15, 2023) Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\n- The complaint describes the consumer-price pathway: spot prices influence the wholesale \u201crack\u201d prices paid when tanker trucks are filled, and higher rack prices translate into higher retail pump prices. Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\n- The state says the alleged scheme continued until September 27, 2023, when Governor Gavin Newsom directed an early switch to winter-blend gasoline, which the state says increased supply and undercut the price spike. (September 27, 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- California Business and Consumer Services Secretary Rohit Chopra said the state was suing over what he called conduct that \u201cillegally rip[ped] off California families, farmers, and businesses who paid more at the pump.\u201d (December 1, 2026) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- For an ordinary driver, the state\u2019s allegation is that market manipulation could raise the price paid at the pump in California even when the national price trend is different; the complaint does not establish that a particular viewer paid a particular amount more. (Alleged conduct in September 2023) Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\nNot found: I looked in the California complaint and the state\u2019s announcement for a named individual consumer, a specific family or business with a documented overpayment, or an individual customer\u2019s measured loss; the material reviewed gave group-level alleged costs, not a personal case.; I did not find a quantified per-driver or per-tank cost attributable to the alleged scheme in the pages reviewed.; I did not find a court ruling on the allegations in the sources reviewed; the available material describes a newly filed lawsuit.\n\n### Counter desk\nThe counterpoint is not that the lawsuit has been disproved: it is that the key issue\u2014intent to manipulate\u2014has not been decided, while California\u2019s market structure can make prices unusually responsive to trading and supply changes. California alleges trades raised a wholesale benchmark and thereby affected downstream prices; the striking alleged incentive is that benchmark gains could lift the value of existing fuel inventories even if some trades lost money. The $3.48 national average reported on December 1, 2026, describes a current national trend, not the disputed California market episode from September 2023.\n- California filed a lawsuit on December 1, 2026, alleging that Pilot Travel Centers, its trading subsidiary Tartan Oil and several executives manipulated California\u2019s gasoline market in 2023; the filing is an allegation, not a court finding. (December 1, 2026) Source: California Sues Berkshire Hathaway Subsidiaries and Key Executives for Scheme to Manipulate Gas Prices and Gouge Californians <https://dfpi.ca.gov/press_release/california-sues-berkshire-hathaway-subsidiaries-and-key-executives-for-scheme-to-manipulate-gas-prices-and-gouge-californians>\n- California alleges that trades pushed Southern California\u2019s wholesale spot-market price as much as $1.87 per gallon above a national benchmark; that is a benchmark differential, not a finding that Pilot added $1.87 to every driver\u2019s pump price. [$1.87 per gallon above the national benchmark] (September 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The state\u2019s account says Tartan had bought large volumes of gasoline expecting tight supply, then allegedly used coordinated bids, offers and purchases after supply recovered to move the spot benchmark, which the complaint says feeds into wholesale rack prices and then retail prices. (Beginning September 15, 2023) Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\n- California\u2019s complaint alleges that a single trade on September 15, 2023, moved the gasoline price up by more than 43 cents per gallon and increased the value of Pilot/Tartan\u2019s gasoline inventory by $12 million. [More than $0.43 per gallon; $12 million in alleged inventory-value increase] (September 15, 2023) Source: California sues Flying J truck stop chain for manipulating gas prices | Courthouse News Service <https://www.courthousenews.com/california-sues-flying-j-truck-stop-chain-for-manipulating-gas-prices>\n- The complaint\u2019s non-obvious alleged profit mechanism is that individual market-moving trades could lose money on their own while a higher benchmark increased the value of the company\u2019s other gasoline inventory and incoming cargoes. (December 1, 2026) Source: California Regulator Alleges Berkshire-Owned Pilot Travel Centers Manipulated Oil Market in Lawsuit | Morningstar <https://www.morningstar.com/news/dow-jones/202612016686/california-regulator-alleges-berkshire-owned-pilot-travel-centers-manipulated-oil-market-in-lawsuit>\n- An AP-quoted expert, identified as Flynn, raised an alternative market context: California\u2019s physically tight market and limited refining capacity can make trades move prices, and he questioned whether the reported conduct established intent to manipulate. (December 2, 2026) Source: Pilot Travel Centers drove up gas prices in California, state says | AP News <https://apnews.com/article/california-pilot-truck-stop-gas-gasoline-prices-0fef3c36aa313ea2babf15330ce5c713>\n- There is a tension between the state\u2019s allegation that California was reasonably well supplied during the alleged conduct and the AP-quoted expert\u2019s description of California as a structurally tight, isolated market; that context does not itself prove or disprove the alleged intent. (September 2023) Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\n- Pilot denied California\u2019s claims as unfounded, inaccurate and misleading and said it would challenge them in court. (December 1, 2026) Source: Pilot Travel Centers accused of manipulating CA gas prices | Sacramento Bee <https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html>\n- California says an early switch to winter-blend gasoline increased supply and ended the alleged price spike; the state says the switch was directed on September 27, 2023. (September 27, 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The separate national-price headline reported a U.S. average of $3.48 per gallon on December 1, 2026; that national average concerns a different date and measure from California\u2019s allegations about a wholesale-market episode in 2023. [$3.48 per gallon, U.S. average] (December 1, 2026) Source: Gas prices fall below $3.50 for the first time since early days of Iran war - KTVZ <https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war>\n- Reuters reported that California\u2019s complaint seeks to block the alleged trading, recover profits, obtain restitution, impose civil fines and bar three employees from commodity trading in California for 10 years; Berkshire Hathaway is not a defendant. [Three employees; 10 years] (December 1, 2026) Source: California sues Berkshire\u2019s Pilot unit for allegedly manipulating gas prices By Reuters <https://www.investing.com/news/stock-market-news/california-sues-berkshires-pilot-unit-for-allegedly-manipulating-gas-prices-5059048>\nNot found: I looked at California\u2019s complaint and state announcement and at AP, Reuters-syndicated and Sacramento Bee coverage. In the material reviewed, I found no court ruling or independent adjudication establishing whether manipulation occurred; the state\u2019s claims and Pilot\u2019s denial remain contested.; I found no reported hearing date, case schedule or filed court response in the material reviewed, so the next procedural step is not established here.; The sources reviewed describe consumer harm as hundreds of millions of dollars alleged by California, but do not establish an award or a precise amount owed to an individual driver.; I found no California pump-price average for December 1, 2026, in the sources reviewed; the reported $3.48 figure is a U.S. average and cannot establish what a particular California driver paid.",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "California filed a state lawsuit on December 1, 2026, alleging that Pilot Travel Centers, its trading arm Tartan Oil and executives manipulated wholesale gasoline trading in California in September 2023. The state says the activity pushed the Southern California spot-market differential as high as $1.87 per gallon above the national benchmark; Pilot denies the allegations, and the sources reviewed report no court finding. The case is about alleged state-market conduct, so a decline in a national average does not by itself resolve what happened in California or whether the allegations are true.\n- On December 1, 2026, California\u2019s Department of Financial Protection and Innovation filed a lawsuit in Los Angeles Superior Court against Pilot Travel Centers, its trading subsidiary Tartan Oil, and key executives. (December 1, 2026) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The state alleges Pilot and Tartan used bids, offers and purchases to push California wholesale gasoline prices higher in September 2023; these are allegations in a lawsuit, not a court finding. (September 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- According to the state\u2019s complaint, the trades pushed Southern California\u2019s spot-market differential as high as $1.87 per gallon above the national benchmark. [$1.87 per gallon above the national benchmark] (September 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The complaint says the alleged scheme lasted until Governor Gavin Newsom directed an early switch to winter-blend gasoline, which the state says undercut the price spike. (September 27, 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The complaint says a single small-volume trade on September 15 caused a California gasoline commodity price spike of more than 43 cents per gallon, the largest daily increase year-to-date at that point. [More than 43 cents per gallon] (September 15, 2023) Source: California sues Flying J truck stop chain for manipulating gas prices | Courthouse News Service <https://www.courthousenews.com/california-sues-flying-j-truck-stop-chain-for-manipulating-gas-prices>\n- The Sacramento Bee reported that the September 15 trade increased the value of Tartan\u2019s gasoline inventory by $12 million, according to the lawsuit. [$12 million] (September 15, 2023) Source: Pilot Travel Centers accused of manipulating CA gas prices | Sacramento Bee <https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html>\n- Pilot\u2019s trading arm Tartan Oil was California\u2019s largest gasoline importer in 2023, according to the complaint as reported by Courthouse News Service. [Largest gasoline importer in California] (2023) Source: California sues Flying J truck stop chain for manipulating gas prices | Courthouse News Service <https://www.courthousenews.com/california-sues-flying-j-truck-stop-chain-for-manipulating-gas-prices>\n- Berkshire Hathaway owns Pilot but was not named as a defendant in the lawsuit. (December 1, 2026) Source: California sues Berkshire's Pilot unit for allegedly manipulating gas prices - AOL <https://www.aol.com/articles/california-sues-berkshires-pilot-unit-150058000.html>\n- Pilot denied California\u2019s claims, called them unfounded, inaccurate and misleading, and said it would dispute them in court. (December 1, 2026) Source: Pilot Travel Centers accused of manipulating CA gas prices | Sacramento Bee <https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html>\n- California is seeking to stop alleged manipulative trading, recover illegal profits, obtain restitution, impose civil fines and bar three Pilot and Tartan employees from commodities trading in the state for 10 years. [Three employees; 10 years] (December 1, 2026) Source: California sues Berkshire's Pilot unit for allegedly manipulating gas prices - AOL <https://www.aol.com/articles/california-sues-berkshires-pilot-unit-150058000.html>\n- The lawsuit concerns alleged California wholesale-market conduct in 2023; Reuters reported that the state said prices were pushed higher even while gasoline prices were falling nationwide. (September 2023) Source: California sues Berkshire's Pilot unit for allegedly manipulating gas prices - AOL <https://www.aol.com/articles/california-sues-berkshires-pilot-unit-150058000.html>\nNot found: I could not establish the individual executives\u2019 names or the case docket number from the official state announcement and coverage opened for this desk.; I could not find an exact dollar total for the alleged consumer harm in the opened sources; they describe it as hundreds of millions of dollars.; I could not establish a hearing date, a court ruling, or the current litigation schedule from the sources consulted.",
+        "findings": [
+          {
+            "claim": "On December 1, 2026, California\u2019s Department of Financial Protection and Innovation filed a lawsuit in Los Angeles Superior Court against Pilot Travel Centers, its trading subsidiary Tartan Oil, and key executives.",
+            "figure": "",
+            "source_url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The state alleges Pilot and Tartan used bids, offers and purchases to push California wholesale gasoline prices higher in September 2023; these are allegations in a lawsuit, not a court finding.",
+            "figure": "",
+            "source_url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+            "date": "September 2023"
+          },
+          {
+            "claim": "According to the state\u2019s complaint, the trades pushed Southern California\u2019s spot-market differential as high as $1.87 per gallon above the national benchmark.",
+            "figure": "$1.87 per gallon above the national benchmark",
+            "source_url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+            "date": "September 2023"
+          },
+          {
+            "claim": "The complaint says the alleged scheme lasted until Governor Gavin Newsom directed an early switch to winter-blend gasoline, which the state says undercut the price spike.",
+            "figure": "",
+            "source_url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+            "date": "September 27, 2023"
+          },
+          {
+            "claim": "The complaint says a single small-volume trade on September 15 caused a California gasoline commodity price spike of more than 43 cents per gallon, the largest daily increase year-to-date at that point.",
+            "figure": "More than 43 cents per gallon",
+            "source_url": "https://www.courthousenews.com/california-sues-flying-j-truck-stop-chain-for-manipulating-gas-prices",
+            "date": "September 15, 2023"
+          },
+          {
+            "claim": "The Sacramento Bee reported that the September 15 trade increased the value of Tartan\u2019s gasoline inventory by $12 million, according to the lawsuit.",
+            "figure": "$12 million",
+            "source_url": "https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html",
+            "date": "September 15, 2023"
+          },
+          {
+            "claim": "Pilot\u2019s trading arm Tartan Oil was California\u2019s largest gasoline importer in 2023, according to the complaint as reported by Courthouse News Service.",
+            "figure": "Largest gasoline importer in California",
+            "source_url": "https://www.courthousenews.com/california-sues-flying-j-truck-stop-chain-for-manipulating-gas-prices",
+            "date": "2023"
+          },
+          {
+            "claim": "Berkshire Hathaway owns Pilot but was not named as a defendant in the lawsuit.",
+            "figure": "",
+            "source_url": "https://www.aol.com/articles/california-sues-berkshires-pilot-unit-150058000.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Pilot denied California\u2019s claims, called them unfounded, inaccurate and misleading, and said it would dispute them in court.",
+            "figure": "",
+            "source_url": "https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "California is seeking to stop alleged manipulative trading, recover illegal profits, obtain restitution, impose civil fines and bar three Pilot and Tartan employees from commodities trading in the state for 10 years.",
+            "figure": "Three employees; 10 years",
+            "source_url": "https://www.aol.com/articles/california-sues-berkshires-pilot-unit-150058000.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The lawsuit concerns alleged California wholesale-market conduct in 2023; Reuters reported that the state said prices were pushed higher even while gasoline prices were falling nationwide.",
+            "figure": "",
+            "source_url": "https://www.aol.com/articles/california-sues-berkshires-pilot-unit-150058000.html",
+            "date": "September 2023"
+          }
+        ],
+        "unknown": [
+          "I could not establish the individual executives\u2019 names or the case docket number from the official state announcement and coverage opened for this desk.",
+          "I could not find an exact dollar total for the alleged consumer harm in the opened sources; they describe it as hundreds of millions of dollars.",
+          "I could not establish a hearing date, a court ruling, or the current litigation schedule from the sources consulted."
+        ],
+        "sources": [
+          {
+            "title": "California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California",
+            "url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation"
+          },
+          {
+            "title": "California sues Flying J truck stop chain for manipulating gas prices | Courthouse News Service",
+            "url": "https://www.courthousenews.com/california-sues-flying-j-truck-stop-chain-for-manipulating-gas-prices"
+          },
+          {
+            "title": "Pilot Travel Centers accused of manipulating CA gas prices | Sacramento Bee",
+            "url": "https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html"
+          },
+          {
+            "title": "California sues Berkshire's Pilot unit for allegedly manipulating gas prices - AOL",
+            "url": "https://www.aol.com/articles/california-sues-berkshires-pilot-unit-150058000.html"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "context",
+        "answer": "Pilot is a large travel-center and fuel business whose California lawsuit is about alleged wholesale-market activity in September 2023\u2014not a finding about the cause of every high pump price. California alleges coordinated trading raised Southern California\u2019s spot-market differential by as much as $1.87 per gallon; it says a 2023 oversight law enabled the investigation and that an early winter-blend switch later undercut the spike. Meanwhile, the national average fell to about $3.48 on Dec. 1, 2026, while Reuters reported California\u2019s state average at $5.34 that day: different geographic averages and different time frames, so falling national prices do not resolve the case or explain every local price.\n- On Dec. 1, 2026, California\u2019s Department of Financial Protection and Innovation filed a lawsuit against Pilot Travel Centers, its trading arm Tartan Oil, and executives, alleging they manipulated the state\u2019s gasoline market in September 2023. (Dec. 1, 2026) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The complaint alleges Pilot and Tartan bought large volumes of gasoline while expecting West Coast supplies to stay tight, then coordinated bids, offers, and purchases after supply recovered in September 2023. (September 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- California alleges those trades raised Southern California\u2019s wholesale spot-market differential to as much as $1.87 per gallon above the national benchmark, with higher prices spreading into wholesale and retail markets in California and neighboring states. [Up to $1.87 per gallon above the national benchmark] (September 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- California alleges the scheme cost consumers, farmers, and small businesses hundreds of millions of dollars; that is the state\u2019s claim, not a court finding. [Hundreds of millions of dollars] (Filed Dec. 1, 2026; alleged conduct in September 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- Reuters reported that California\u2019s complaint says pump prices rose above $6 per gallon during the alleged 2023 episode. [Above $6 per gallon] (September 2023; reported Dec. 1, 2026) Source: California sues Berkshire's Pilot unit for allegedly manipulating gas prices | Lexington Herald Leader <https://www.kentucky.com/news/business/article318336981.html>\n- On Dec. 1, 2026, NBC News reported the U.S. average gasoline price at about $3.48 per gallon, below $3.50 for the first time since the early days of the Iran war. [About $3.48 per gallon] (Tuesday, Dec. 1, 2026) Source: Gas prices fall below $3.50 for the first time since early days of Iran war - KTVZ <https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war>\n- Reuters reported California\u2019s regular-gas average at $5.34 per gallon on Dec. 1, 2026, citing AAA; that statewide pump-price figure and the national average describe different geographic averages from the same day. [$5.34 per gallon] (Dec. 1, 2026) Source: California sues Berkshire's Pilot unit for allegedly manipulating gas prices | Lexington Herald Leader <https://www.kentucky.com/news/business/article318336981.html>\n- The California suit concerns alleged wholesale-market conduct in 2023, while the $3.48 national figure is a current nationwide pump-price average; the national decline therefore does not decide whether the past California allegations are true. [$3.48 per gallon national average] (Dec. 1, 2026; lawsuit filed Dec. 1, 2026 over alleged 2023 conduct) Source: Gas prices fall below $3.50 for the first time since early days of Iran war - KTVZ <https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war>\n- Pilot says it began in 1958 as a single gas station in Gate City, Virginia, opened its first convenience store in 1976, and its first full-service travel center in 1981. [1 gas station initially; 12 locations by 1965] (1958; 1965; 1976; 1981) Source: Pilot Company History & About Us | Pilot Flying J <https://pilotcompany.com/about-us>\n- Pilot describes itself as a travel-center and energy business, and its current company profile lists more than 900 locations across 43 U.S. states and 5 Canadian provinces, with more than 30,000 team members. [900+ locations; 43 states; 5 Canadian provinces; 30,000+ team members] Source: Pilot Company History & About Us | Pilot Flying J <https://pilotcompany.com/about-us>\n- Pilot says it supplies 12 billion gallons of fuel annually and operates North America\u2019s third-largest fuel-tanker fleet. [12 billion gallons annually; third-largest fleet] Source: Pilot Company History & About Us | Pilot Flying J <https://pilotcompany.com/about-us>\n- California says Pilot controls the Pilot and Flying J retail-station brands, is the largest U.S. operator of travel centers and truck stops, and that Pilot and Tartan were California\u2019s largest gasoline importer in 2023. [Largest U.S. operator; largest California gasoline importer in 2023] (2023) Source: California Sues Berkshire Hathaway Subsidiaries and Key Executives for Scheme to Manipulate Gas Prices and Gouge Californians <https://dfpi.ca.gov/press_release/california-sues-berkshire-hathaway-subsidiaries-and-key-executives-for-scheme-to-manipulate-gas-prices-and-gouge-californians>\n- California says a 2022 episode in which gas prices rose even as crude prices fell led Governor Gavin Newsom to call a special session and sign SB X1-2 with the Legislature in March 2023; the state says the resulting oversight and transparency tools helped produce this lawsuit. [SB X1-2; signed in March 2023] (Fall 2022; March 2023; lawsuit filed Dec. 1, 2026) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- California says an early switch to winter-blend gasoline on Sept. 27, 2023 increased the amount of gasoline that could be made and undercut the alleged price spike. (Sept. 27, 2023) Source: California Sues Berkshire Hathaway Subsidiaries and Key Executives for Scheme to Manipulate Gas Prices and Gouge Californians <https://dfpi.ca.gov/press_release/california-sues-berkshire-hathaway-subsidiaries-and-key-executives-for-scheme-to-manipulate-gas-prices-and-gouge-californians>\n- NBC News attributed the recent national price decline partly to improved supply and a seasonal drop in gasoline demand as Americans tend to drive less in winter. (Dec. 1, 2026) Source: Gas prices fall below $3.50 for the first time since early days of Iran war - KTVZ <https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war>\nNot found: I did not find a court ruling deciding whether Pilot, Tartan, or the named individuals manipulated prices; the sources reviewed describe allegations in a newly filed case.; I did not find a response from Pilot or the named defendants, or a published hearing date, in the pages reviewed.; The sources reviewed do not establish that the lawsuit explains California\u2019s current price difference from the national average, or quantify any individual driver\u2019s potential refund.",
+        "findings": [
+          {
+            "claim": "On Dec. 1, 2026, California\u2019s Department of Financial Protection and Innovation filed a lawsuit against Pilot Travel Centers, its trading arm Tartan Oil, and executives, alleging they manipulated the state\u2019s gasoline market in September 2023.",
+            "figure": "",
+            "source_url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+            "date": "Dec. 1, 2026"
+          },
+          {
+            "claim": "The complaint alleges Pilot and Tartan bought large volumes of gasoline while expecting West Coast supplies to stay tight, then coordinated bids, offers, and purchases after supply recovered in September 2023.",
+            "figure": "",
+            "source_url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+            "date": "September 2023"
+          },
+          {
+            "claim": "California alleges those trades raised Southern California\u2019s wholesale spot-market differential to as much as $1.87 per gallon above the national benchmark, with higher prices spreading into wholesale and retail markets in California and neighboring states.",
+            "figure": "Up to $1.87 per gallon above the national benchmark",
+            "source_url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+            "date": "September 2023"
+          },
+          {
+            "claim": "California alleges the scheme cost consumers, farmers, and small businesses hundreds of millions of dollars; that is the state\u2019s claim, not a court finding.",
+            "figure": "Hundreds of millions of dollars",
+            "source_url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+            "date": "Filed Dec. 1, 2026; alleged conduct in September 2023"
+          },
+          {
+            "claim": "Reuters reported that California\u2019s complaint says pump prices rose above $6 per gallon during the alleged 2023 episode.",
+            "figure": "Above $6 per gallon",
+            "source_url": "https://www.kentucky.com/news/business/article318336981.html",
+            "date": "September 2023; reported Dec. 1, 2026"
+          },
+          {
+            "claim": "On Dec. 1, 2026, NBC News reported the U.S. average gasoline price at about $3.48 per gallon, below $3.50 for the first time since the early days of the Iran war.",
+            "figure": "About $3.48 per gallon",
+            "source_url": "https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war",
+            "date": "Tuesday, Dec. 1, 2026"
+          },
+          {
+            "claim": "Reuters reported California\u2019s regular-gas average at $5.34 per gallon on Dec. 1, 2026, citing AAA; that statewide pump-price figure and the national average describe different geographic averages from the same day.",
+            "figure": "$5.34 per gallon",
+            "source_url": "https://www.kentucky.com/news/business/article318336981.html",
+            "date": "Dec. 1, 2026"
+          },
+          {
+            "claim": "The California suit concerns alleged wholesale-market conduct in 2023, while the $3.48 national figure is a current nationwide pump-price average; the national decline therefore does not decide whether the past California allegations are true.",
+            "figure": "$3.48 per gallon national average",
+            "source_url": "https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war",
+            "date": "Dec. 1, 2026; lawsuit filed Dec. 1, 2026 over alleged 2023 conduct"
+          },
+          {
+            "claim": "Pilot says it began in 1958 as a single gas station in Gate City, Virginia, opened its first convenience store in 1976, and its first full-service travel center in 1981.",
+            "figure": "1 gas station initially; 12 locations by 1965",
+            "source_url": "https://pilotcompany.com/about-us",
+            "date": "1958; 1965; 1976; 1981"
+          },
+          {
+            "claim": "Pilot describes itself as a travel-center and energy business, and its current company profile lists more than 900 locations across 43 U.S. states and 5 Canadian provinces, with more than 30,000 team members.",
+            "figure": "900+ locations; 43 states; 5 Canadian provinces; 30,000+ team members",
+            "source_url": "https://pilotcompany.com/about-us",
+            "date": ""
+          },
+          {
+            "claim": "Pilot says it supplies 12 billion gallons of fuel annually and operates North America\u2019s third-largest fuel-tanker fleet.",
+            "figure": "12 billion gallons annually; third-largest fleet",
+            "source_url": "https://pilotcompany.com/about-us",
+            "date": ""
+          },
+          {
+            "claim": "California says Pilot controls the Pilot and Flying J retail-station brands, is the largest U.S. operator of travel centers and truck stops, and that Pilot and Tartan were California\u2019s largest gasoline importer in 2023.",
+            "figure": "Largest U.S. operator; largest California gasoline importer in 2023",
+            "source_url": "https://dfpi.ca.gov/press_release/california-sues-berkshire-hathaway-subsidiaries-and-key-executives-for-scheme-to-manipulate-gas-prices-and-gouge-californians",
+            "date": "2023"
+          },
+          {
+            "claim": "California says a 2022 episode in which gas prices rose even as crude prices fell led Governor Gavin Newsom to call a special session and sign SB X1-2 with the Legislature in March 2023; the state says the resulting oversight and transparency tools helped produce this lawsuit.",
+            "figure": "SB X1-2; signed in March 2023",
+            "source_url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+            "date": "Fall 2022; March 2023; lawsuit filed Dec. 1, 2026"
+          },
+          {
+            "claim": "California says an early switch to winter-blend gasoline on Sept. 27, 2023 increased the amount of gasoline that could be made and undercut the alleged price spike.",
+            "figure": "",
+            "source_url": "https://dfpi.ca.gov/press_release/california-sues-berkshire-hathaway-subsidiaries-and-key-executives-for-scheme-to-manipulate-gas-prices-and-gouge-californians",
+            "date": "Sept. 27, 2023"
+          },
+          {
+            "claim": "NBC News attributed the recent national price decline partly to improved supply and a seasonal drop in gasoline demand as Americans tend to drive less in winter.",
+            "figure": "",
+            "source_url": "https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war",
+            "date": "Dec. 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I did not find a court ruling deciding whether Pilot, Tartan, or the named individuals manipulated prices; the sources reviewed describe allegations in a newly filed case.",
+          "I did not find a response from Pilot or the named defendants, or a published hearing date, in the pages reviewed.",
+          "The sources reviewed do not establish that the lawsuit explains California\u2019s current price difference from the national average, or quantify any individual driver\u2019s potential refund."
+        ],
+        "sources": [
+          {
+            "title": "California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California",
+            "url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation"
+          },
+          {
+            "title": "California sues Berkshire's Pilot unit for allegedly manipulating gas prices | Lexington Herald Leader",
+            "url": "https://www.kentucky.com/news/business/article318336981.html"
+          },
+          {
+            "title": "Gas prices fall below $3.50 for the first time since early days of Iran war - KTVZ",
+            "url": "https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war"
+          },
+          {
+            "title": "Pilot Company History & About Us | Pilot Flying J",
+            "url": "https://pilotcompany.com/about-us"
+          },
+          {
+            "title": "California Sues Berkshire Hathaway Subsidiaries and Key Executives for Scheme to Manipulate Gas Prices and Gouge Californians",
+            "url": "https://dfpi.ca.gov/press_release/california-sues-berkshire-hathaway-subsidiaries-and-key-executives-for-scheme-to-manipulate-gas-prices-and-gouge-californians"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "numbers",
+        "answer": "California\u2019s case concerns alleged wholesale-market manipulation in September 2023, not a court-established finding and not the same measure as today\u2019s national pump-price average. The state alleges an 11-day episode, a Southern California spot-market differential of up to $1.87 per gallon above the national benchmark, retail prices above $6, and hundreds of millions of dollars in harm; the exact damages remain unspecified. The available AAA-based report puts the national average at about $3.51 on November 30, while Reuters reports a California average of $5.34 on December 1\u2014figures with different dates and scopes that should not be treated as a direct comparison of the alleged 2023 impact.\n- California filed its lawsuit on December 1, 2026, alleging that Pilot Travel Centers, Tartan Oil and company executives manipulated California\u2019s gasoline market in September 2023; these are allegations, not court findings. [The state described its investigation as three years long.] (December 1, 2026; alleged conduct in September 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The complaint alleges that trading pushed the Southern California wholesale spot-market differential as high as $1.87 per gallon above the national benchmark; this is a spot-market comparison, not a finding that every California driver paid $1.87 more. [$1.87 per gallon] (September 2023; lawsuit filed December 1, 2026) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The complaint says the alleged benchmark manipulation lasted at least 11 days, beginning around September 15, 2023. [At least 11 days] (Beginning on or around September 15, 2023) Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\n- California alleges the resulting retail-price spike took pump prices above $6 per gallon, even while national prices were decreasing. [More than $6 per gallon] (September 2023 alleged scheme; Reuters report published December 1, 2026) Source: California sues Berkshire's Pilot unit for allegedly manipulating gas prices | Lexington Herald Leader <https://www.kentucky.com/news/business/article318336981.html>\n- The state\u2019s summary says the alleged retail prices were well over $2 per gallon above the national average, a different comparison from the $1.87 wholesale spot-market differential. [Well above $2 per gallon more than the national average] (September 2023 alleged scheme; lawsuit filed December 1, 2026) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The state alleges the conduct cost California consumers, governments, nonprofits and small businesses hundreds of millions of dollars, but the complaint excerpt does not give a more precise total. [Hundreds of millions of dollars] (Complaint filed December 1, 2026; alleged harm from conduct beginning September 15, 2023) Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\n- California investigators said one Tartan trade raised the state\u2019s gasoline price by more than 43 cents per gallon\u2014the largest daily increase year-to-date at that point\u2014and increased the value of Pilot\u2019s gasoline inventory by $12 million. [More than $0.43 per gallon; $12 million in inventory value] (September 15, 2023, as described in reporting published December 1, 2026) Source: Pilot Travel Centers accused of manipulating CA gas prices | Sacramento Bee <https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html>\n- Reuters reported that California\u2019s complaint seeks restitution, civil fines and a 10-year in-state commodities-trading ban for three Pilot and Tartan employees; these are requested remedies, not penalties already imposed. [Three employees; 10 years] (December 1, 2026) Source: California sues Berkshire's Pilot unit for allegedly manipulating gas prices | Lexington Herald Leader <https://www.kentucky.com/news/business/article318336981.html>\n- AAA data reported Monday put the U.S. average for regular gasoline at about $3.51 per gallon, 12 cents lower than a week earlier and 69 cents lower than a month earlier. [$3.51 per gallon; down $0.12 in a week and $0.69 in a month] (November 30, 2026) Source: Gas prices approaching $3.50 per gallon: AAA <https://www.kark.com/news/national-news/gas-prices-approaching-3-50-per-gallon-aaa>\n- The same report put the national average for regular gasoline at about $4.56 per gallon on May 7, 2026, giving a dated comparison with the November 30 average. [$4.56 per gallon] (May 7, 2026) Source: Gas prices approaching $3.50 per gallon: AAA <https://www.kark.com/news/national-news/gas-prices-approaching-3-50-per-gallon-aaa>\n- Reuters reported AAA\u2019s December 1 California average for regular gasoline as $5.34 per gallon and Hawaii\u2019s as $5.57; these are state averages reported on a different date from the November 30 national figure. [$5.34 per gallon in California; $5.57 per gallon in Hawaii] (December 1, 2026) Source: California sues Berkshire's Pilot unit for allegedly manipulating gas prices | Lexington Herald Leader <https://www.kentucky.com/news/business/article318336981.html>\nNot found: I could not verify from the pages found that the national average had actually crossed below $3.50 per gallon: the AAA-based report available here gives about $3.51 on November 30. The exact date and value of any later crossing remain unconfirmed.; The state described the alleged harm as hundreds of millions of dollars, but the complaint and reporting opened here do not provide a precise damages total or a per-driver/per-gallon estimate.; I did not find a published count of drivers, businesses, gas stations or gallons affected by the alleged scheme in the California complaint, state summary or Reuters report opened here.",
+        "findings": [
+          {
+            "claim": "California filed its lawsuit on December 1, 2026, alleging that Pilot Travel Centers, Tartan Oil and company executives manipulated California\u2019s gasoline market in September 2023; these are allegations, not court findings.",
+            "figure": "The state described its investigation as three years long.",
+            "source_url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+            "date": "December 1, 2026; alleged conduct in September 2023"
+          },
+          {
+            "claim": "The complaint alleges that trading pushed the Southern California wholesale spot-market differential as high as $1.87 per gallon above the national benchmark; this is a spot-market comparison, not a finding that every California driver paid $1.87 more.",
+            "figure": "$1.87 per gallon",
+            "source_url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+            "date": "September 2023; lawsuit filed December 1, 2026"
+          },
+          {
+            "claim": "The complaint says the alleged benchmark manipulation lasted at least 11 days, beginning around September 15, 2023.",
+            "figure": "At least 11 days",
+            "source_url": "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+            "date": "Beginning on or around September 15, 2023"
+          },
+          {
+            "claim": "California alleges the resulting retail-price spike took pump prices above $6 per gallon, even while national prices were decreasing.",
+            "figure": "More than $6 per gallon",
+            "source_url": "https://www.kentucky.com/news/business/article318336981.html",
+            "date": "September 2023 alleged scheme; Reuters report published December 1, 2026"
+          },
+          {
+            "claim": "The state\u2019s summary says the alleged retail prices were well over $2 per gallon above the national average, a different comparison from the $1.87 wholesale spot-market differential.",
+            "figure": "Well above $2 per gallon more than the national average",
+            "source_url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+            "date": "September 2023 alleged scheme; lawsuit filed December 1, 2026"
+          },
+          {
+            "claim": "The state alleges the conduct cost California consumers, governments, nonprofits and small businesses hundreds of millions of dollars, but the complaint excerpt does not give a more precise total.",
+            "figure": "Hundreds of millions of dollars",
+            "source_url": "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+            "date": "Complaint filed December 1, 2026; alleged harm from conduct beginning September 15, 2023"
+          },
+          {
+            "claim": "California investigators said one Tartan trade raised the state\u2019s gasoline price by more than 43 cents per gallon\u2014the largest daily increase year-to-date at that point\u2014and increased the value of Pilot\u2019s gasoline inventory by $12 million.",
+            "figure": "More than $0.43 per gallon; $12 million in inventory value",
+            "source_url": "https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html",
+            "date": "September 15, 2023, as described in reporting published December 1, 2026"
+          },
+          {
+            "claim": "Reuters reported that California\u2019s complaint seeks restitution, civil fines and a 10-year in-state commodities-trading ban for three Pilot and Tartan employees; these are requested remedies, not penalties already imposed.",
+            "figure": "Three employees; 10 years",
+            "source_url": "https://www.kentucky.com/news/business/article318336981.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "AAA data reported Monday put the U.S. average for regular gasoline at about $3.51 per gallon, 12 cents lower than a week earlier and 69 cents lower than a month earlier.",
+            "figure": "$3.51 per gallon; down $0.12 in a week and $0.69 in a month",
+            "source_url": "https://www.kark.com/news/national-news/gas-prices-approaching-3-50-per-gallon-aaa",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "The same report put the national average for regular gasoline at about $4.56 per gallon on May 7, 2026, giving a dated comparison with the November 30 average.",
+            "figure": "$4.56 per gallon",
+            "source_url": "https://www.kark.com/news/national-news/gas-prices-approaching-3-50-per-gallon-aaa",
+            "date": "May 7, 2026"
+          },
+          {
+            "claim": "Reuters reported AAA\u2019s December 1 California average for regular gasoline as $5.34 per gallon and Hawaii\u2019s as $5.57; these are state averages reported on a different date from the November 30 national figure.",
+            "figure": "$5.34 per gallon in California; $5.57 per gallon in Hawaii",
+            "source_url": "https://www.kentucky.com/news/business/article318336981.html",
+            "date": "December 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I could not verify from the pages found that the national average had actually crossed below $3.50 per gallon: the AAA-based report available here gives about $3.51 on November 30. The exact date and value of any later crossing remain unconfirmed.",
+          "The state described the alleged harm as hundreds of millions of dollars, but the complaint and reporting opened here do not provide a precise damages total or a per-driver/per-gallon estimate.",
+          "I did not find a published count of drivers, businesses, gas stations or gallons affected by the alleged scheme in the California complaint, state summary or Reuters report opened here."
+        ],
+        "sources": [
+          {
+            "title": "California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California",
+            "url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation"
+          },
+          {
+            "title": "California Department of Financial Protection and Innovation-Complaint",
+            "url": "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf"
+          },
+          {
+            "title": "California sues Berkshire's Pilot unit for allegedly manipulating gas prices | Lexington Herald Leader",
+            "url": "https://www.kentucky.com/news/business/article318336981.html"
+          },
+          {
+            "title": "Pilot Travel Centers accused of manipulating CA gas prices | Sacramento Bee",
+            "url": "https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html"
+          },
+          {
+            "title": "Gas prices approaching $3.50 per gallon: AAA",
+            "url": "https://www.kark.com/news/national-news/gas-prices-approaching-3-50-per-gallon-aaa"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "people",
+        "answer": "California\u2019s case is about alleged trading in a state-specific wholesale market in 2023, not a finding about every gas station or every driver. The state says the resulting spot-price spike flowed through wholesale prices to the pump and imposed hundreds of millions of dollars in costs across groups of California consumers and businesses, but the sources reviewed do not document an individual driver\u2019s bill or loss. That distinction matters: a national average falling does not by itself answer what California drivers allegedly faced during this earlier episode.\n- On December 1, 2026, California\u2019s Department of Financial Protection and Innovation filed a lawsuit alleging that Pilot Travel Centers, its trading arm Tartan Oil, and named executives manipulated California\u2019s gasoline market in September 2023; these are allegations, not a court finding. (December 1, 2026) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The complaint alleges that the defendants\u2019 trading pushed Southern California\u2019s spot-market price as much as $1.87 per gallon above the national benchmark, with higher spot prices feeding into wholesale prices and then retail pump prices. [$1.87 per gallon above the national benchmark at the alleged peak] (September 2023) Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\n- As a concrete market example, the complaint says a small-volume trade on September 15, 2023, caused California gasoline prices to rise by more than 43 cents per gallon that day; the state alleges the transaction was made by Tartan on Pilot\u2019s behalf. [More than 43 cents per gallon; the complaint describes the trade as the bare-minimum reportable volume] (September 15, 2023) Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\n- California alleges the conduct raised costs for consumers, farmers, small businesses, governments and nonprofits by hundreds of millions of dollars in total; it does not give a specific loss for an individual driver in the material reviewed. [Hundreds of millions of dollars in alleged aggregate costs] (Alleged conduct beginning September 15, 2023) Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\n- The complaint describes the consumer-price pathway: spot prices influence the wholesale \u201crack\u201d prices paid when tanker trucks are filled, and higher rack prices translate into higher retail pump prices. Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\n- The state says the alleged scheme continued until September 27, 2023, when Governor Gavin Newsom directed an early switch to winter-blend gasoline, which the state says increased supply and undercut the price spike. (September 27, 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- California Business and Consumer Services Secretary Rohit Chopra said the state was suing over what he called conduct that \u201cillegally rip[ped] off California families, farmers, and businesses who paid more at the pump.\u201d (December 1, 2026) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- For an ordinary driver, the state\u2019s allegation is that market manipulation could raise the price paid at the pump in California even when the national price trend is different; the complaint does not establish that a particular viewer paid a particular amount more. (Alleged conduct in September 2023) Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\nNot found: I looked in the California complaint and the state\u2019s announcement for a named individual consumer, a specific family or business with a documented overpayment, or an individual customer\u2019s measured loss; the material reviewed gave group-level alleged costs, not a personal case.; I did not find a quantified per-driver or per-tank cost attributable to the alleged scheme in the pages reviewed.; I did not find a court ruling on the allegations in the sources reviewed; the available material describes a newly filed lawsuit.",
+        "findings": [
+          {
+            "claim": "On December 1, 2026, California\u2019s Department of Financial Protection and Innovation filed a lawsuit alleging that Pilot Travel Centers, its trading arm Tartan Oil, and named executives manipulated California\u2019s gasoline market in September 2023; these are allegations, not a court finding.",
+            "figure": "",
+            "source_url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The complaint alleges that the defendants\u2019 trading pushed Southern California\u2019s spot-market price as much as $1.87 per gallon above the national benchmark, with higher spot prices feeding into wholesale prices and then retail pump prices.",
+            "figure": "$1.87 per gallon above the national benchmark at the alleged peak",
+            "source_url": "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+            "date": "September 2023"
+          },
+          {
+            "claim": "As a concrete market example, the complaint says a small-volume trade on September 15, 2023, caused California gasoline prices to rise by more than 43 cents per gallon that day; the state alleges the transaction was made by Tartan on Pilot\u2019s behalf.",
+            "figure": "More than 43 cents per gallon; the complaint describes the trade as the bare-minimum reportable volume",
+            "source_url": "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+            "date": "September 15, 2023"
+          },
+          {
+            "claim": "California alleges the conduct raised costs for consumers, farmers, small businesses, governments and nonprofits by hundreds of millions of dollars in total; it does not give a specific loss for an individual driver in the material reviewed.",
+            "figure": "Hundreds of millions of dollars in alleged aggregate costs",
+            "source_url": "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+            "date": "Alleged conduct beginning September 15, 2023"
+          },
+          {
+            "claim": "The complaint describes the consumer-price pathway: spot prices influence the wholesale \u201crack\u201d prices paid when tanker trucks are filled, and higher rack prices translate into higher retail pump prices.",
+            "figure": "",
+            "source_url": "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+            "date": ""
+          },
+          {
+            "claim": "The state says the alleged scheme continued until September 27, 2023, when Governor Gavin Newsom directed an early switch to winter-blend gasoline, which the state says increased supply and undercut the price spike.",
+            "figure": "",
+            "source_url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+            "date": "September 27, 2023"
+          },
+          {
+            "claim": "California Business and Consumer Services Secretary Rohit Chopra said the state was suing over what he called conduct that \u201cillegally rip[ped] off California families, farmers, and businesses who paid more at the pump.\u201d",
+            "figure": "",
+            "source_url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "For an ordinary driver, the state\u2019s allegation is that market manipulation could raise the price paid at the pump in California even when the national price trend is different; the complaint does not establish that a particular viewer paid a particular amount more.",
+            "figure": "",
+            "source_url": "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+            "date": "Alleged conduct in September 2023"
+          }
+        ],
+        "unknown": [
+          "I looked in the California complaint and the state\u2019s announcement for a named individual consumer, a specific family or business with a documented overpayment, or an individual customer\u2019s measured loss; the material reviewed gave group-level alleged costs, not a personal case.",
+          "I did not find a quantified per-driver or per-tank cost attributable to the alleged scheme in the pages reviewed.",
+          "I did not find a court ruling on the allegations in the sources reviewed; the available material describes a newly filed lawsuit."
+        ],
+        "sources": [
+          {
+            "title": "California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California",
+            "url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation"
+          },
+          {
+            "title": "California Department of Financial Protection and Innovation-Complaint",
+            "url": "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "counter",
+        "answer": "The counterpoint is not that the lawsuit has been disproved: it is that the key issue\u2014intent to manipulate\u2014has not been decided, while California\u2019s market structure can make prices unusually responsive to trading and supply changes. California alleges trades raised a wholesale benchmark and thereby affected downstream prices; the striking alleged incentive is that benchmark gains could lift the value of existing fuel inventories even if some trades lost money. The $3.48 national average reported on December 1, 2026, describes a current national trend, not the disputed California market episode from September 2023.\n- California filed a lawsuit on December 1, 2026, alleging that Pilot Travel Centers, its trading subsidiary Tartan Oil and several executives manipulated California\u2019s gasoline market in 2023; the filing is an allegation, not a court finding. (December 1, 2026) Source: California Sues Berkshire Hathaway Subsidiaries and Key Executives for Scheme to Manipulate Gas Prices and Gouge Californians <https://dfpi.ca.gov/press_release/california-sues-berkshire-hathaway-subsidiaries-and-key-executives-for-scheme-to-manipulate-gas-prices-and-gouge-californians>\n- California alleges that trades pushed Southern California\u2019s wholesale spot-market price as much as $1.87 per gallon above a national benchmark; that is a benchmark differential, not a finding that Pilot added $1.87 to every driver\u2019s pump price. [$1.87 per gallon above the national benchmark] (September 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The state\u2019s account says Tartan had bought large volumes of gasoline expecting tight supply, then allegedly used coordinated bids, offers and purchases after supply recovered to move the spot benchmark, which the complaint says feeds into wholesale rack prices and then retail prices. (Beginning September 15, 2023) Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\n- California\u2019s complaint alleges that a single trade on September 15, 2023, moved the gasoline price up by more than 43 cents per gallon and increased the value of Pilot/Tartan\u2019s gasoline inventory by $12 million. [More than $0.43 per gallon; $12 million in alleged inventory-value increase] (September 15, 2023) Source: California sues Flying J truck stop chain for manipulating gas prices | Courthouse News Service <https://www.courthousenews.com/california-sues-flying-j-truck-stop-chain-for-manipulating-gas-prices>\n- The complaint\u2019s non-obvious alleged profit mechanism is that individual market-moving trades could lose money on their own while a higher benchmark increased the value of the company\u2019s other gasoline inventory and incoming cargoes. (December 1, 2026) Source: California Regulator Alleges Berkshire-Owned Pilot Travel Centers Manipulated Oil Market in Lawsuit | Morningstar <https://www.morningstar.com/news/dow-jones/202612016686/california-regulator-alleges-berkshire-owned-pilot-travel-centers-manipulated-oil-market-in-lawsuit>\n- An AP-quoted expert, identified as Flynn, raised an alternative market context: California\u2019s physically tight market and limited refining capacity can make trades move prices, and he questioned whether the reported conduct established intent to manipulate. (December 2, 2026) Source: Pilot Travel Centers drove up gas prices in California, state says | AP News <https://apnews.com/article/california-pilot-truck-stop-gas-gasoline-prices-0fef3c36aa313ea2babf15330ce5c713>\n- There is a tension between the state\u2019s allegation that California was reasonably well supplied during the alleged conduct and the AP-quoted expert\u2019s description of California as a structurally tight, isolated market; that context does not itself prove or disprove the alleged intent. (September 2023) Source: California Department of Financial Protection and Innovation-Complaint <https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf>\n- Pilot denied California\u2019s claims as unfounded, inaccurate and misleading and said it would challenge them in court. (December 1, 2026) Source: Pilot Travel Centers accused of manipulating CA gas prices | Sacramento Bee <https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html>\n- California says an early switch to winter-blend gasoline increased supply and ended the alleged price spike; the state says the switch was directed on September 27, 2023. (September 27, 2023) Source: California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California <https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation>\n- The separate national-price headline reported a U.S. average of $3.48 per gallon on December 1, 2026; that national average concerns a different date and measure from California\u2019s allegations about a wholesale-market episode in 2023. [$3.48 per gallon, U.S. average] (December 1, 2026) Source: Gas prices fall below $3.50 for the first time since early days of Iran war - KTVZ <https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war>\n- Reuters reported that California\u2019s complaint seeks to block the alleged trading, recover profits, obtain restitution, impose civil fines and bar three employees from commodity trading in California for 10 years; Berkshire Hathaway is not a defendant. [Three employees; 10 years] (December 1, 2026) Source: California sues Berkshire\u2019s Pilot unit for allegedly manipulating gas prices By Reuters <https://www.investing.com/news/stock-market-news/california-sues-berkshires-pilot-unit-for-allegedly-manipulating-gas-prices-5059048>\nNot found: I looked at California\u2019s complaint and state announcement and at AP, Reuters-syndicated and Sacramento Bee coverage. In the material reviewed, I found no court ruling or independent adjudication establishing whether manipulation occurred; the state\u2019s claims and Pilot\u2019s denial remain contested.; I found no reported hearing date, case schedule or filed court response in the material reviewed, so the next procedural step is not established here.; The sources reviewed describe consumer harm as hundreds of millions of dollars alleged by California, but do not establish an award or a precise amount owed to an individual driver.; I found no California pump-price average for December 1, 2026, in the sources reviewed; the reported $3.48 figure is a U.S. average and cannot establish what a particular California driver paid.",
+        "findings": [
+          {
+            "claim": "California filed a lawsuit on December 1, 2026, alleging that Pilot Travel Centers, its trading subsidiary Tartan Oil and several executives manipulated California\u2019s gasoline market in 2023; the filing is an allegation, not a court finding.",
+            "figure": "",
+            "source_url": "https://dfpi.ca.gov/press_release/california-sues-berkshire-hathaway-subsidiaries-and-key-executives-for-scheme-to-manipulate-gas-prices-and-gouge-californians",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "California alleges that trades pushed Southern California\u2019s wholesale spot-market price as much as $1.87 per gallon above a national benchmark; that is a benchmark differential, not a finding that Pilot added $1.87 to every driver\u2019s pump price.",
+            "figure": "$1.87 per gallon above the national benchmark",
+            "source_url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+            "date": "September 2023"
+          },
+          {
+            "claim": "The state\u2019s account says Tartan had bought large volumes of gasoline expecting tight supply, then allegedly used coordinated bids, offers and purchases after supply recovered to move the spot benchmark, which the complaint says feeds into wholesale rack prices and then retail prices.",
+            "figure": "",
+            "source_url": "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+            "date": "Beginning September 15, 2023"
+          },
+          {
+            "claim": "California\u2019s complaint alleges that a single trade on September 15, 2023, moved the gasoline price up by more than 43 cents per gallon and increased the value of Pilot/Tartan\u2019s gasoline inventory by $12 million.",
+            "figure": "More than $0.43 per gallon; $12 million in alleged inventory-value increase",
+            "source_url": "https://www.courthousenews.com/california-sues-flying-j-truck-stop-chain-for-manipulating-gas-prices",
+            "date": "September 15, 2023"
+          },
+          {
+            "claim": "The complaint\u2019s non-obvious alleged profit mechanism is that individual market-moving trades could lose money on their own while a higher benchmark increased the value of the company\u2019s other gasoline inventory and incoming cargoes.",
+            "figure": "",
+            "source_url": "https://www.morningstar.com/news/dow-jones/202612016686/california-regulator-alleges-berkshire-owned-pilot-travel-centers-manipulated-oil-market-in-lawsuit",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "An AP-quoted expert, identified as Flynn, raised an alternative market context: California\u2019s physically tight market and limited refining capacity can make trades move prices, and he questioned whether the reported conduct established intent to manipulate.",
+            "figure": "",
+            "source_url": "https://apnews.com/article/california-pilot-truck-stop-gas-gasoline-prices-0fef3c36aa313ea2babf15330ce5c713",
+            "date": "December 2, 2026"
+          },
+          {
+            "claim": "There is a tension between the state\u2019s allegation that California was reasonably well supplied during the alleged conduct and the AP-quoted expert\u2019s description of California as a structurally tight, isolated market; that context does not itself prove or disprove the alleged intent.",
+            "figure": "",
+            "source_url": "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+            "date": "September 2023"
+          },
+          {
+            "claim": "Pilot denied California\u2019s claims as unfounded, inaccurate and misleading and said it would challenge them in court.",
+            "figure": "",
+            "source_url": "https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "California says an early switch to winter-blend gasoline increased supply and ended the alleged price spike; the state says the switch was directed on September 27, 2023.",
+            "figure": "",
+            "source_url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+            "date": "September 27, 2023"
+          },
+          {
+            "claim": "The separate national-price headline reported a U.S. average of $3.48 per gallon on December 1, 2026; that national average concerns a different date and measure from California\u2019s allegations about a wholesale-market episode in 2023.",
+            "figure": "$3.48 per gallon, U.S. average",
+            "source_url": "https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Reuters reported that California\u2019s complaint seeks to block the alleged trading, recover profits, obtain restitution, impose civil fines and bar three employees from commodity trading in California for 10 years; Berkshire Hathaway is not a defendant.",
+            "figure": "Three employees; 10 years",
+            "source_url": "https://www.investing.com/news/stock-market-news/california-sues-berkshires-pilot-unit-for-allegedly-manipulating-gas-prices-5059048",
+            "date": "December 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I looked at California\u2019s complaint and state announcement and at AP, Reuters-syndicated and Sacramento Bee coverage. In the material reviewed, I found no court ruling or independent adjudication establishing whether manipulation occurred; the state\u2019s claims and Pilot\u2019s denial remain contested.",
+          "I found no reported hearing date, case schedule or filed court response in the material reviewed, so the next procedural step is not established here.",
+          "The sources reviewed describe consumer harm as hundreds of millions of dollars alleged by California, but do not establish an award or a precise amount owed to an individual driver.",
+          "I found no California pump-price average for December 1, 2026, in the sources reviewed; the reported $3.48 figure is a U.S. average and cannot establish what a particular California driver paid."
+        ],
+        "sources": [
+          {
+            "title": "California Sues Berkshire Hathaway Subsidiaries and Key Executives for Scheme to Manipulate Gas Prices and Gouge Californians",
+            "url": "https://dfpi.ca.gov/press_release/california-sues-berkshire-hathaway-subsidiaries-and-key-executives-for-scheme-to-manipulate-gas-prices-and-gouge-californians"
+          },
+          {
+            "title": "California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California",
+            "url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation"
+          },
+          {
+            "title": "California Department of Financial Protection and Innovation-Complaint",
+            "url": "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf"
+          },
+          {
+            "title": "California sues Flying J truck stop chain for manipulating gas prices | Courthouse News Service",
+            "url": "https://www.courthousenews.com/california-sues-flying-j-truck-stop-chain-for-manipulating-gas-prices"
+          },
+          {
+            "title": "California Regulator Alleges Berkshire-Owned Pilot Travel Centers Manipulated Oil Market in Lawsuit | Morningstar",
+            "url": "https://www.morningstar.com/news/dow-jones/202612016686/california-regulator-alleges-berkshire-owned-pilot-travel-centers-manipulated-oil-market-in-lawsuit"
+          },
+          {
+            "title": "Pilot Travel Centers drove up gas prices in California, state says | AP News",
+            "url": "https://apnews.com/article/california-pilot-truck-stop-gas-gasoline-prices-0fef3c36aa313ea2babf15330ce5c713"
+          },
+          {
+            "title": "Pilot Travel Centers accused of manipulating CA gas prices | Sacramento Bee",
+            "url": "https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html"
+          },
+          {
+            "title": "Gas prices fall below $3.50 for the first time since early days of Iran war - KTVZ",
+            "url": "https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war"
+          },
+          {
+            "title": "California sues Berkshire\u2019s Pilot unit for allegedly manipulating gas prices By Reuters",
+            "url": "https://www.investing.com/news/stock-market-news/california-sues-berkshires-pilot-unit-for-allegedly-manipulating-gas-prices-5059048"
+          }
+        ],
+        "dropped_uncited": 0
+      }
+    ],
+    "sources": [
+      {
+        "title": "California sues Berkshire Hathaway subsidiaries, alleging widespread gas price manipulation | Governor of California",
+        "url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation"
+      },
+      {
+        "title": "California sues Flying J truck stop chain for manipulating gas prices | Courthouse News Service",
+        "url": "https://www.courthousenews.com/california-sues-flying-j-truck-stop-chain-for-manipulating-gas-prices"
+      },
+      {
+        "title": "Pilot Travel Centers accused of manipulating CA gas prices | Sacramento Bee",
+        "url": "https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html"
+      },
+      {
+        "title": "California sues Berkshire's Pilot unit for allegedly manipulating gas prices - AOL",
+        "url": "https://www.aol.com/articles/california-sues-berkshires-pilot-unit-150058000.html"
+      },
+      {
+        "title": "California sues Berkshire's Pilot unit for allegedly manipulating gas prices | Lexington Herald Leader",
+        "url": "https://www.kentucky.com/news/business/article318336981.html"
+      },
+      {
+        "title": "Gas prices fall below $3.50 for the first time since early days of Iran war - KTVZ",
+        "url": "https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war"
+      },
+      {
+        "title": "Pilot Company History & About Us | Pilot Flying J",
+        "url": "https://pilotcompany.com/about-us"
+      },
+      {
+        "title": "California Sues Berkshire Hathaway Subsidiaries and Key Executives for Scheme to Manipulate Gas Prices and Gouge Californians",
+        "url": "https://dfpi.ca.gov/press_release/california-sues-berkshire-hathaway-subsidiaries-and-key-executives-for-scheme-to-manipulate-gas-prices-and-gouge-californians"
+      },
+      {
+        "title": "California Department of Financial Protection and Innovation-Complaint",
+        "url": "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf"
+      },
+      {
+        "title": "Gas prices approaching $3.50 per gallon: AAA",
+        "url": "https://www.kark.com/news/national-news/gas-prices-approaching-3-50-per-gallon-aaa"
+      },
+      {
+        "title": "California Regulator Alleges Berkshire-Owned Pilot Travel Centers Manipulated Oil Market in Lawsuit | Morningstar",
+        "url": "https://www.morningstar.com/news/dow-jones/202612016686/california-regulator-alleges-berkshire-owned-pilot-travel-centers-manipulated-oil-market-in-lawsuit"
+      },
+      {
+        "title": "Pilot Travel Centers drove up gas prices in California, state says | AP News",
+        "url": "https://apnews.com/article/california-pilot-truck-stop-gas-gasoline-prices-0fef3c36aa313ea2babf15330ce5c713"
+      },
+      {
+        "title": "California sues Berkshire\u2019s Pilot unit for allegedly manipulating gas prices By Reuters",
+        "url": "https://www.investing.com/news/stock-market-news/california-sues-berkshires-pilot-unit-for-allegedly-manipulating-gas-prices-5059048"
+      }
+    ],
+    "searches": [
+      "California lawsuit Pilot gas price manipulation complaint damages number gallons price impact 2026",
+      "gas prices fall below $3.50 first time early days Iran war national average date number AAA November 2026",
+      "Reuters California sues Berkshire Pilot manipulating gas prices lawsuit figures number California stations 2026",
+      "California sues Berkshire Pilot unit allegedly manipulating gas prices Reuters consumer Californians lawsuit quote",
+      "California Pilot gas price manipulation lawsuit real example consumer harmed price station named",
+      "California v Pilot Flying J complaint gas price manipulation Attorney General December 2026",
+      "California gas price manipulation Pilot lawsuit named expert official quote consumers drivers impact",
+      "site:ca.gov California sues Pilot gas price manipulation affected consumers lawsuit December 2026",
+      "Reuters California sues Berkshire Pilot gas price manipulation lawsuit date allegations",
+      "Pilot Flying J company history founded locations travel centers official company about 2026",
+      "California gas price manipulation Pilot lawsuit complaint docket court filing",
+      "NBC gas prices fall below $3.50 first time early days Iran war December 2026 national average",
+      "California official lawsuit Pilot gas price manipulation complaint filed date California state portal",
+      "Reuters California sues Berkshire's Pilot unit allegedly manipulating gas prices lawsuit details 2026",
+      "California gas price manipulation Pilot lawsuit 2026 complaint prior history refinery supply gas prices attorney general",
+      "Reuters California sues Berkshire Pilot manipulating gas prices response lawsuit November 2026",
+      "California Pilot gas price manipulation lawsuit Pilot response November 2026 court filing",
+      "site:ca.gov California sues Berkshire Hathaway subsidiaries alleged widespread gas price manipulation Pilot figures lawsuit November 2026",
+      "site:ca.gov California sues Pilot gas price manipulation lawsuit November 2026 complaint",
+      "site:ca.gov California sues Berkshire Hathaway subsidiaries Pilot gas price manipulation December 2026 lawsuit",
+      "Pilot Flying J California gas price manipulation expert analysis wholesale market lawsuit economics California 2026",
+      "US national gas prices below $3.50 December 2026 Iran war AAA average"
+    ],
+    "pages_read": [
+      "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+      "https://dfpi.ca.gov/press_release/california-sues-berkshire-hathaway-subsidiaries-and-key-executives-for-scheme-to-manipulate-gas-prices-and-gouge-californians",
+      "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+      "https://www.investing.com/news/stock-market-news/california-sues-berkshire-hathaway-units-over-alleged-2023-gas-price-manipulation-5059134",
+      "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+      "https://www.aol.com/articles/california-sues-berkshires-pilot-unit-150058000.html",
+      "https://www.courthousenews.com/california-sues-flying-j-truck-stop-chain-for-manipulating-gas-prices",
+      "https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html",
+      "https://www.thecentersquare.com/california/article_eb74dabf-6d3f-491f-9940-b0a307d5d227.html",
+      "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+      "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+      "https://www.kark.com/news/national-news/gas-prices-approaching-3-50-per-gallon-aaa",
+      "https://www.kentucky.com/news/business/article318336981.html",
+      "https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html",
+      "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+      "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+      "https://dfpi.ca.gov/press_release/california-sues-berkshire-hathaway-subsidiaries-and-key-executives-for-scheme-to-manipulate-gas-prices-and-gouge-californians",
+      "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+      "https://dfpi.ca.gov/press_release/california-sues-berkshire-hathaway-subsidiaries-and-key-executives-for-scheme-to-manipulate-gas-prices-and-gouge-californians",
+      "https://apnews.com/article/california-pilot-truck-stop-gas-gasoline-prices-0fef3c36aa313ea2babf15330ce5c713",
+      "https://www.investing.com/news/stock-market-news/california-sues-berkshires-pilot-unit-for-allegedly-manipulating-gas-prices-5059048",
+      "https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war",
+      "https://dfpi.ca.gov/press_release/california-sues-berkshire-hathaway-subsidiaries-and-key-executives-for-scheme-to-manipulate-gas-prices-and-gouge-californians",
+      "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+      "https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war",
+      "https://pilotcompany.com/about-us",
+      "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47C15N:0-california-sues-berkshire-s-pilot-unit-for-allegedly-manipulating-gas-prices",
+      "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+      "https://dfpi.ca.gov/press_release/california-sues-berkshire-hathaway-subsidiaries-and-key-executives-for-scheme-to-manipulate-gas-prices-and-gouge-californians",
+      "https://pilotcompany.com/about-us",
+      "https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war",
+      "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+      "https://apnews.com/article/california-pilot-truck-stop-gas-gasoline-prices-0fef3c36aa313ea2babf15330ce5c713",
+      "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+      "https://www.investing.com/news/stock-market-news/california-sues-berkshires-pilot-unit-for-allegedly-manipulating-gas-prices-5059048",
+      "https://www.courthousenews.com/california-sues-flying-j-truck-stop-chain-for-manipulating-gas-prices",
+      "https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html",
+      "https://www.morningstar.com/news/dow-jones/202612016686/california-regulator-alleges-berkshire-owned-pilot-travel-centers-manipulated-oil-market-in-lawsuit",
+      "https://www.kentucky.com/news/business/article318336981.html"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "California\u2019s Department of Financial Protection and Innovation filed a lawsuit in Los Angeles Superior Court on December 1, 2026, against Pilot Travel Centers, its trading arm Tartan Oil, and executives.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Governor of California",
+          "url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+          "date": "December 1, 2026",
+          "confidence": "confirmed",
+          "id": "F1"
+        },
+        {
+          "claim": "The lawsuit alleges that Pilot and Tartan manipulated California wholesale gasoline trading in September 2023; no court finding establishing the allegations was reported in the sources reviewed.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Governor of California",
+          "url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+          "date": "September 2023; lawsuit filed December 1, 2026",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "According to California\u2019s complaint, Pilot and Tartan bought large volumes while expecting West Coast supplies to remain tight, then allegedly coordinated bids, offers, and purchases after supply recovered.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "California Department of Financial Protection and Innovation",
+          "url": "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+          "date": "Beginning September 15, 2023",
+          "confidence": "reported",
+          "id": "F3"
+        },
+        {
+          "claim": "The complaint alleges the trading pushed Southern California\u2019s wholesale spot-market differential as high as $1.87 per gallon above the national benchmark; that is not a finding that every driver paid that much more.",
+          "figure": "$1.87 per gallon",
+          "comparison": "Above the national benchmark",
+          "kind": "number",
+          "source": "Governor of California",
+          "url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+          "date": "September 2023",
+          "confidence": "reported",
+          "id": "F4"
+        },
+        {
+          "claim": "The complaint alleges benchmark manipulation lasted at least 11 days, beginning around September 15, 2023.",
+          "figure": "At least 11 days",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "California Department of Financial Protection and Innovation",
+          "url": "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+          "date": "Beginning on or around September 15, 2023",
+          "confidence": "reported",
+          "id": "F5"
+        },
+        {
+          "claim": "The complaint alleges a single small-volume trade on September 15, 2023, caused California\u2019s gasoline commodity price to rise by more than 43 cents per gallon that day.",
+          "figure": "More than 43 cents per gallon",
+          "comparison": "The complaint describes it as the largest daily increase year-to-date at that point",
+          "kind": "number",
+          "source": "Sacramento Bee",
+          "url": "https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html",
+          "date": "September 15, 2023",
+          "confidence": "reported",
+          "id": "F6"
+        },
+        {
+          "claim": "According to the lawsuit as reported by the Sacramento Bee, the September 15 trade increased the value of Tartan\u2019s gasoline inventory by $12 million.",
+          "figure": "$12 million",
+          "comparison": "",
+          "kind": "number",
+          "source": "Sacramento Bee",
+          "url": "https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html",
+          "date": "September 15, 2023",
+          "confidence": "reported",
+          "id": "F7"
+        },
+        {
+          "claim": "California alleges higher spot prices flowed into wholesale and retail prices, and that pump prices during the episode rose above $6 per gallon.",
+          "figure": "Above $6 per gallon",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "Lexington Herald Leader",
+          "url": "https://www.kentucky.com/news/business/article318336981.html",
+          "date": "September 2023; reported December 1, 2026",
+          "confidence": "reported",
+          "id": "F8"
+        },
+        {
+          "claim": "California\u2019s complaint says the alleged episode put retail prices well over $2 per gallon above the national average; this is a separate comparison from the $1.87 wholesale spot-market differential.",
+          "figure": "Well over $2 per gallon",
+          "comparison": "Above the national average, according to the state\u2019s complaint",
+          "kind": "number",
+          "source": "Governor of California",
+          "url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+          "date": "September 2023",
+          "confidence": "reported",
+          "id": "F9"
+        },
+        {
+          "claim": "California alleges the conduct cost consumers, farmers, small businesses, governments, and nonprofits hundreds of millions of dollars in total, but the sources reviewed do not give a precise total.",
+          "figure": "Hundreds of millions of dollars",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "California Department of Financial Protection and Innovation",
+          "url": "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+          "date": "Complaint filed December 1, 2026; alleged conduct beginning September 2023",
+          "confidence": "reported",
+          "id": "F10"
+        },
+        {
+          "claim": "California says the alleged spike was undercut on September 27, 2023, when Governor Gavin Newsom directed an early switch to winter-blend gasoline, which the state says increased supply.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Governor of California",
+          "url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+          "date": "September 27, 2023",
+          "confidence": "reported",
+          "id": "F11"
+        },
+        {
+          "claim": "Pilot denied California\u2019s claims, called them unfounded, inaccurate, and misleading, and said it would dispute them in court.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "Sacramento Bee",
+          "url": "https://www.sacbee.com/news/politics-government/capitol-alert/article318340449.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F12"
+        },
+        {
+          "claim": "California is seeking to stop the alleged trading, recover profits, obtain restitution, impose civil fines, and bar three Pilot and Tartan employees from commodities trading in the state for 10 years; these are requested remedies, not penalties imposed.",
+          "figure": "Three employees; 10 years",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "Lexington Herald Leader",
+          "url": "https://www.kentucky.com/news/business/article318336981.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F13"
+        },
+        {
+          "claim": "The state says a 2022 episode of rising gas prices despite falling crude prices led to SB X1-2, signed in March 2023, and that the resulting oversight and transparency tools helped produce this lawsuit.",
+          "figure": "SB X1-2",
+          "comparison": "",
+          "kind": "context",
+          "source": "Governor of California",
+          "url": "https://www.gov.ca.gov/2026/12/01/california-sues-berkshire-hathaway-subsidiaries-alleging-widespread-gas-price-manipulation",
+          "date": "Fall 2022; March 2023; lawsuit filed December 1, 2026",
+          "confidence": "reported",
+          "id": "F14"
+        },
+        {
+          "claim": "Pilot describes itself as a travel-center and energy business with more than 900 locations across 43 U.S. states and five Canadian provinces, and more than 30,000 team members.",
+          "figure": "900+ locations; 43 states; 5 provinces; 30,000+ team members",
+          "comparison": "",
+          "kind": "context",
+          "source": "Pilot Flying J",
+          "url": "https://pilotcompany.com/about-us",
+          "date": "As listed on the company profile",
+          "confidence": "reported",
+          "id": "F15"
+        },
+        {
+          "claim": "Pilot says it supplies 12 billion gallons of fuel annually and operates North America\u2019s third-largest fuel-tanker fleet.",
+          "figure": "12 billion gallons annually; third-largest fleet",
+          "comparison": "",
+          "kind": "number",
+          "source": "Pilot Flying J",
+          "url": "https://pilotcompany.com/about-us",
+          "date": "As listed on the company profile",
+          "confidence": "reported",
+          "id": "F16"
+        },
+        {
+          "claim": "California\u2019s lawsuit concerns alleged wholesale-market conduct in 2023, while a separate report put the U.S. regular-gas pump-price average at about $3.48 per gallon on December 1, 2026.",
+          "figure": "$3.48 per gallon",
+          "comparison": "Below $3.50 per gallon",
+          "kind": "context",
+          "source": "KTVZ",
+          "url": "https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F17"
+        },
+        {
+          "claim": "A separate AAA-based report put the U.S. regular-gas average at about $3.51 per gallon on November 30, down 12 cents in a week and 69 cents in a month.",
+          "figure": "$3.51 per gallon; down $0.12 in a week and $0.69 in a month",
+          "comparison": "",
+          "kind": "number",
+          "source": "KARK",
+          "url": "https://www.kark.com/news/national-news/gas-prices-approaching-3-50-per-gallon-aaa",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F18"
+        },
+        {
+          "claim": "The same AAA-based report put the U.S. regular-gas average at about $4.56 per gallon on May 7, 2026.",
+          "figure": "$4.56 per gallon",
+          "comparison": "Compared with about $3.51 per gallon on November 30, 2026",
+          "kind": "number",
+          "source": "KARK",
+          "url": "https://www.kark.com/news/national-news/gas-prices-approaching-3-50-per-gallon-aaa",
+          "date": "May 7, 2026",
+          "confidence": "reported",
+          "id": "F19"
+        },
+        {
+          "claim": "Reuters reported AAA state averages on December 1, 2026, of $5.34 per gallon in California and $5.57 in Hawaii; these are not directly matched to the November 30 national figure.",
+          "figure": "$5.34 per gallon in California; $5.57 per gallon in Hawaii",
+          "comparison": "",
+          "kind": "number",
+          "source": "Lexington Herald Leader",
+          "url": "https://www.kentucky.com/news/business/article318336981.html",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F20"
+        },
+        {
+          "claim": "NBC News attributed the recent national gas-price decline partly to improved supply and a seasonal drop in demand as Americans tend to drive less in winter.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "KTVZ",
+          "url": "https://ktvz.com/news/2026/12/01/gas-prices-fall-below-3-50-for-the-first-time-since-early-days-of-iran-war",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F21"
+        },
+        {
+          "claim": "An AP-quoted expert said California\u2019s physically tight market and limited refining capacity can make prices responsive to trades, and questioned whether the reported conduct established intent to manipulate.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "AP News",
+          "url": "https://apnews.com/article/california-pilot-truck-stop-gas-gasoline-prices-0fef3c36aa313ea2babf15330ce5c713",
+          "date": "December 2, 2026",
+          "confidence": "reported",
+          "id": "F22"
+        },
+        {
+          "claim": "The sources reviewed do not quantify a particular driver\u2019s overpayment or establish that this lawsuit explains California\u2019s current price difference from the national average.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "California Department of Financial Protection and Innovation",
+          "url": "https://dfpi.ca.gov/wp-content/uploads/2026/12/Civil-Action-Pilot-Travel-Centers-LLC-Complaint.pdf",
+          "date": "Sources reviewed through December 2, 2026",
+          "confidence": "reported",
+          "id": "F23"
+        }
+      ],
+      "answers": [
+        {
+          "id": "what",
+          "answer": "It is California\u2019s newly filed lawsuit alleging that Pilot and its trading arm Tartan manipulated the state\u2019s wholesale gasoline market in September 2023; the allegations have not been established by a court.",
+          "fact_ids": [
+            "F1",
+            "F2"
+          ]
+        },
+        {
+          "id": "how",
+          "answer": "California alleges that after supply recovered, Pilot and Tartan coordinated bids, offers, and purchases to move a wholesale spot-market benchmark, which the complaint says can feed into wholesale rack prices and then pump prices.",
+          "fact_ids": [
+            "F3",
+            "F4",
+            "F8"
+          ]
+        },
+        {
+          "id": "why_now",
+          "answer": "California filed the case on December 1, 2026, as a separate report put the U.S. gas average at about $3.48 per gallon, below $3.50; the national trend does not decide what happened in California in 2023.",
+          "fact_ids": [
+            "F1",
+            "F2",
+            "F17"
+          ]
+        },
+        {
+          "id": "scale",
+          "answer": "California alleges a wholesale differential as high as $1.87 per gallon, an episode lasting at least 11 days, pump prices above $6 and well over $2 above the national average, and hundreds of millions of dollars in total costs; separately, Pilot says it has more than 900 locations, more than 30,000 team members, and supplies 12 billion gallons of fuel annually.",
+          "fact_ids": [
+            "F4",
+            "F5",
+            "F8",
+            "F9",
+            "F10",
+            "F15",
+            "F16"
+          ]
+        },
+        {
+          "id": "you",
+          "answer": "The case concerns a past California market episode, but the sources do not establish that a particular driver paid a specific amount more or is owed a refund.",
+          "fact_ids": [
+            "F10",
+            "F23"
+          ]
+        },
+        {
+          "id": "myth",
+          "answer": "A falling national average does not mean California\u2019s 2023 allegations have been resolved, and the alleged $1.87 wholesale benchmark differential is not a finding that every driver paid $1.87 more.",
+          "fact_ids": [
+            "F4",
+            "F17"
+          ]
+        },
+        {
+          "id": "next",
+          "answer": "California is asking the court for restitution, civil fines, recovery of profits, and a 10-year in-state commodities-trading ban for three employees, but the sources reviewed report no ruling or hearing date.",
+          "fact_ids": [
+            "F13"
+          ]
+        }
+      ],
+      "connections": [
+        "F3 -> F4: California alleges coordinated trading moved the wholesale spot-market differential.",
+        "F4 -> F8: The complaint says higher spot prices flowed into wholesale and retail prices.",
+        "F8 -> F10: California attributes aggregate consumer and business costs to the alleged price effects, but the total is not precise.",
+        "F11 -> F2: The state says an early winter-blend switch undercut the alleged 2023 spike before the lawsuit was filed years later.",
+        "F14 -> F1: California says oversight tools created after the 2022 price episode helped produce the investigation and lawsuit.",
+        "F17 -> F2: The national average is a different place, measure, and time from the alleged California wholesale conduct, so its decline does not resolve the case.",
+        "F19 -> F17: Improved supply and seasonal demand are reported explanations for the recent national decline, separate from the alleged 2023 California trading."
+      ],
+      "surprise": "California alleges that one small-volume trade on September 15, 2023, raised that day\u2019s gasoline commodity price by more than 43 cents per gallon.",
+      "human_stake": "California alleges that consumers and several kinds of businesses collectively faced hundreds of millions of dollars in costs, but the sources do not document a particular driver\u2019s overpayment or a per-driver refund.",
+      "viewer_relevance": "A falling national average can coexist with higher prices in a particular state, and the lawsuit concerns an alleged past wholesale-market episode\u2014not a finding about every current pump price or driver.",
+      "open_questions": [
+        "Did Pilot, Tartan, or the executives manipulate prices? The sources reviewed report allegations and Pilot\u2019s denial, but no court finding.",
+        "What is the exact total alleged harm, and how much, if anything, did an individual driver or business pay because of the alleged conduct?",
+        "What hearing date or litigation schedule will the court set?",
+        "What was California\u2019s statewide pump-price average on December 1, 2026? The sources reviewed provide a U.S. average and state averages, but do not establish California\u2019s same-day figure in the cited coverage."
+      ],
+      "visual_world": [
+        "A gasoline price display at a roadside station",
+        "A fuel tanker filling at a wholesale loading rack",
+        "Gasoline storage tanks and refinery equipment",
+        "A wholesale fuel-trading desk with bids and offers on screens",
+        "A printed civil complaint and court filing papers",
+        "A state office building exterior and a courthouse entrance",
+        "A gasoline blend label or fuel-delivery paperwork marked for winter blend",
+        "A calendar showing September 15 and September 27, 2023",
+        "A map showing Southern California and the national benchmark as separate scopes"
+      ],
+      "follow_up": [
+        {
+          "desk": "damages",
+          "task": "Check the full complaint, any amended filings, and court records for a precise damages calculation, a per-gallon or per-driver estimate, and the methodology behind the alleged hundreds of millions of dollars."
+        },
+        {
+          "desk": "national_prices",
+          "task": "Verify the December 1 U.S. average and the claim that it crossed below $3.50 using the underlying AAA or other cited price series; reconcile it with the AAA-based November 30 report of about $3.51."
+        },
+        {
+          "desk": "california_prices",
+          "task": "Find the AAA California regular-gas average for December 1, 2026, and confirm its date and measure so it can be compared with the national average without mixing periods."
+        },
+        {
+          "desk": "market_mechanism",
+          "task": "Have an independent gasoline-market expert explain how California spot-market benchmarks relate to rack and retail prices, and assess the state\u2019s trading allegations against the complaint and available market data."
+        },
+        {
+          "desk": "court_status",
+          "task": "Check Los Angeles Superior Court docket records for the case number, named defendants, any filed response, and the next scheduled court event."
+        }
+      ]
+    }
+  },
+  "research_rounds": 0,
+  "treatment": {
+    "logline": "As the U.S. gas average dips below $3.50, California\u2019s new lawsuit alleges Pilot helped move wholesale prices in a 2023 episode\u2014but neither the falling national average nor the complaint settles what individual drivers paid or whether the allegations are true.",
+    "central_question": "What does California allege Pilot did in 2023, and does today\u2019s lower national average tell us whether it happened?",
+    "surprise": "California alleges that one small-volume trade on September 15, 2023, raised that day\u2019s gasoline commodity price by more than 43 cents per gallon.",
+    "viewer_stakes": "The case concerns a past market episode, but the available sources do not establish what any particular driver paid because of it or whether that driver is owed a refund.",
+    "subscribe_promise": "We trace how an alleged wholesale-market move could reach pump prices, separate claims from findings, and show why a national average can\u2019t answer a state-specific question.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "California alleges one small Pilot-linked trade moved its gasoline price up more than 43 cents in a day.",
+        "fact_ids": [
+          "F6"
+        ],
+        "answers": [],
+        "seconds": 4.0,
+        "visual": "A gasoline price display, then a simple stat card: \u201cAlleged daily increase: 43+\u00a2/gallon.\u201d"
+      },
+      {
+        "purpose": "setup",
+        "point": "The state filed suit on December 1 against Pilot, its trading arm Tartan Oil, and executives over alleged September 2023 conduct; no court finding has established the claims, and Maya Chen signs on.",
+        "fact_ids": [
+          "F1",
+          "F2"
+        ],
+        "answers": [
+          "what",
+          "why_now"
+        ],
+        "seconds": 8.0,
+        "visual": "Civil complaint on a desk beside a Los Angeles courthouse exterior; on-screen date: \u201cFiled Dec. 1, 2026.\u201d"
+      },
+      {
+        "purpose": "setup",
+        "point": "Pilot says it supplies 12 billion gallons of fuel a year and has more than 900 locations and 30,000 team members, giving a sense of the scale of the company named in the case.",
+        "fact_ids": [
+          "F15",
+          "F16"
+        ],
+        "answers": [
+          "scale"
+        ],
+        "seconds": 6.0,
+        "visual": "A fuel tanker filling at a loading rack; stat cards for annual gallons, locations, and team members."
+      },
+      {
+        "purpose": "evidence",
+        "point": "California alleges that after West Coast supply recovered, Pilot and Tartan coordinated bids, offers, and purchases in the wholesale spot market\u2014the trading that the state says moved a price benchmark.",
+        "fact_ids": [
+          "F3",
+          "F4"
+        ],
+        "answers": [
+          "how"
+        ],
+        "seconds": 9.0,
+        "visual": "A trading screen with bids and offers, then a map separating Southern California from the national benchmark."
+      },
+      {
+        "purpose": "escalation",
+        "point": "The complaint alleges the wholesale differential reached $1.87 per gallon above the national benchmark and that the alleged benchmark manipulation lasted at least 11 days.",
+        "fact_ids": [
+          "F4",
+          "F5"
+        ],
+        "answers": [
+          "scale"
+        ],
+        "seconds": 7.0,
+        "visual": "Stat cards: \u201cUp to $1.87/gal above benchmark\u201d and \u201cAt least 11 days\u201d; label both \u201cAlleged.\u201d"
+      },
+      {
+        "purpose": "rehook",
+        "point": "The state\u2019s complaint describes the 43-cent move as the result of a single small-volume trade and says it increased the value of Tartan\u2019s gasoline inventory by $12 million.",
+        "fact_ids": [
+          "F6",
+          "F7"
+        ],
+        "answers": [
+          "scale"
+        ],
+        "seconds": 7.0,
+        "visual": "Calendar marked September 15, 2023; a small trade marker appears beside a $12 million stat card labeled \u201cComplaint\u2019s allegation.\u201d"
+      },
+      {
+        "purpose": "evidence",
+        "point": "California says higher spot prices flowed into wholesale and then retail prices, alleging pump prices went above $6 and retail prices were well over $2 above the national average.",
+        "fact_ids": [
+          "F8",
+          "F9"
+        ],
+        "answers": [
+          "how",
+          "scale"
+        ],
+        "seconds": 8.0,
+        "visual": "A simple flow graphic: \u201cspot market \u2192 wholesale \u2192 pump,\u201d followed by the two alleged retail-price comparisons."
+      },
+      {
+        "purpose": "setup",
+        "point": "The state says a 2022 episode led to a 2023 oversight law, whose transparency tools helped produce the investigation and lawsuit filed years later.",
+        "fact_ids": [
+          "F14",
+          "F1"
+        ],
+        "answers": [],
+        "seconds": 7.0,
+        "visual": "Timeline card: \u201c2022 price episode \u2192 SB X1-2, March 2023 \u2192 lawsuit, December 2026.\u201d"
+      },
+      {
+        "purpose": "escalation",
+        "point": "California attributes hundreds of millions of dollars in total costs to the alleged price effects, but the sources reviewed give no precise total.",
+        "fact_ids": [
+          "F8",
+          "F10"
+        ],
+        "answers": [
+          "scale",
+          "you"
+        ],
+        "seconds": 6.0,
+        "visual": "Consumers, farmers, and small businesses represented by simple icons beside \u201cHundreds of millions alleged; precise total not given.\u201d"
+      },
+      {
+        "purpose": "turn",
+        "point": "Pilot calls the claims unfounded, inaccurate, and misleading and says it will dispute them; an AP-quoted expert also questions whether the reported trading establishes intent, noting California\u2019s tight market can respond to trades.",
+        "fact_ids": [
+          "F12",
+          "F22"
+        ],
+        "answers": [
+          "what"
+        ],
+        "seconds": 10.0,
+        "visual": "Split card: Pilot\u2019s denial on one side; refinery equipment and a trading screen on the other, with a caption attributing the market point to an AP-quoted expert."
+      },
+      {
+        "purpose": "turn",
+        "point": "Separately, a report put the U.S. regular-gas average at about $3.48 on December 1, partly attributing the decline to improved supply and lower winter driving demand; that national pump-price figure is not the California wholesale market or the 2023 episode.",
+        "fact_ids": [
+          "F17",
+          "F21",
+          "F2"
+        ],
+        "answers": [
+          "why_now",
+          "myth"
+        ],
+        "seconds": 10.0,
+        "visual": "A U.S. average price card reading \u201c$3.48/gal\u201d; alongside it, a separate Southern California/2023 card, with no connecting arrow."
+      },
+      {
+        "purpose": "payoff",
+        "point": "So the alleged $1.87 wholesale differential is not proof that every driver paid $1.87 more, and the sources do not establish an individual overpayment or refund; California is requesting restitution, recovered profits, fines, and a 10-year trading ban for three employees, but no ruling or hearing date is reported.",
+        "fact_ids": [
+          "F4",
+          "F13",
+          "F23"
+        ],
+        "answers": [
+          "myth",
+          "you",
+          "next"
+        ],
+        "seconds": 12.0,
+        "visual": "A court filing beside a stat card: \u201cRequested remedies\u2014not imposed penalties\u201d; finish on a blank court-calendar card marked \u201cNo hearing date reported.\u201d"
+      },
+      {
+        "purpose": "question",
+        "point": "What evidence would convince you that a wholesale trade moved pump prices deliberately, rather than simply reflecting a tight market?",
+        "fact_ids": [
+          "F3",
+          "F22"
+        ],
+        "answers": [],
+        "seconds": 5.0,
+        "visual": "Trading screen fades to a pump-price display, leaving the question on screen."
+      }
+    ],
+    "runtime_reason": "At about 99 seconds, the story needs room to explain the wholesale-to-pump-price chain, distinguish several different price comparisons, and make clear that allegations, denials, and requested remedies are not court findings.",
+    "runtime_s": 99,
+    "notes": []
+  },
+  "target_duration_s": 99,
+  "script": {
+    "title": "What California\u2019s Gas Lawsuit Actually Alleges",
+    "description": "California\u2019s lawsuit concerns alleged wholesale-market trading in 2023\u2014not the separate drop in the national gas average. Here\u2019s what the state claims, what Pilot says, and what the case does not establish. Sources: California Governor\u2019s Office, California DFPI, Sacramento Bee, AP, KTVZ. #GasPrices #California #Business #Explainer",
+    "narration": "California alleges a single small-volume trade on September fifteenth, twenty twenty-three, pushed its gasoline commodity price up more than forty-three cents in one day. I'm Maya Chen, for Signal and Story. California filed suit December first against Pilot Travel Centers, its trading arm Tartan Oil, and executives; no court has found the claims true. Pilot says it supplies twelve billion gallons of fuel a year, with more than nine hundred locations and thirty thousand team members. Here\u2019s the alleged mechanism: after supply recovered, Pilot and Tartan coordinated bids, offers, and purchases in Southern California\u2019s wholesale spot market, where the state says their trading moved a local price benchmark. The complaint alleges that benchmark rose as high as one dollar and eighty-seven cents a gallon above the national benchmark, and that the alleged manipulation lasted at least eleven days. Then comes the striking detail: California says one small trade lifted the day\u2019s price by more than forty-three cents and increased Tartan\u2019s gasoline inventory value by twelve million dollars. California alleges those higher spot prices flowed into wholesale and then retail prices: pumps topped six dollars, while retail prices were well over two dollars above the national average. The state alleges hundreds of millions in total costs, but gives no precise total. Pilot calls the claims unfounded, inaccurate, and misleading, and says it will dispute them. An expert quoted by the AP says California\u2019s tight market can respond to trades, and questions whether the evidence proves intent. So why is this beside news of falling gas prices? A separate report put the U.S. average at about three dollars and forty-eight cents on December first, partly because supply improved and winter driving demand eased. That national pump average doesn\u2019t settle what happened in California\u2019s wholesale market in twenty twenty-three. California asks for restitution, recovered profits, fines, and a ten-year trading ban for three employees. Those are requests, not penalties; no ruling or hearing date is reported. The takeaway: a national price drop doesn\u2019t resolve this state case, and the alleged one-dollar-and-eighty-seven-cent wholesale gap doesn\u2019t mean every driver paid that much extra or is owed a refund. What evidence would convince you the trading was deliberate, not just a response to tight supply?",
+    "beats": [
+      {
+        "kind": "hook",
+        "section": "hook",
+        "vo": "California alleges a single small-volume trade on September fifteenth, twenty twenty-three, pushed its gasoline commodity price up more than forty-three cents in one day.",
+        "text": "One trade. More than 43 cents.",
+        "kicker": "CALIFORNIA ALLEGATION",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "gas station price sign close up",
+          "gas pump display",
+          "fuel price numbers"
+        ],
+        "emphasis": [
+          "more than forty-three cents"
+        ],
+        "fact_ids": [
+          "F6"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "context",
+        "vo": "I'm Maya Chen, for Signal and Story. California filed suit December first against Pilot Travel Centers, its trading arm Tartan Oil, and executives; no court has found the claims true.",
+        "text": "A lawsuit over 2023 trading",
+        "kicker": "FILED DECEMBER 1",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "court filing papers close up",
+          "courthouse exterior",
+          "fuel tanker highway"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F1",
+          "F2"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "context",
+        "vo": "Pilot says it supplies twelve billion gallons of fuel a year, with more than nine hundred locations and thirty thousand team members.",
+        "text": "",
+        "kicker": "PILOT SAYS",
+        "value": "12B gallons \u2022 900+ locations \u2022 30K+ team",
+        "value_cue": "twelve billion gallons of fuel a year, with more than nine hundred locations and thirty thousand team members",
+        "label": "Company-reported scale",
+        "source": "Pilot Flying J",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "fuel tanker loading rack",
+          "truck stop fuel pumps",
+          "fuel storage tanks"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F15",
+          "F16"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "evidence",
+        "vo": "Here\u2019s the alleged mechanism: after supply recovered, Pilot and Tartan coordinated bids, offers, and purchases in Southern California\u2019s wholesale spot market, where the state says their trading moved a local price benchmark.",
+        "text": "How the alleged market move worked",
+        "kicker": "THE STATE\u2019S CLAIM",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "commodity trading screen",
+          "oil refinery storage tanks",
+          "Southern California fuel terminal"
+        ],
+        "emphasis": [
+          "after supply recovered"
+        ],
+        "fact_ids": [
+          "F3"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "evidence",
+        "vo": "The complaint alleges that benchmark rose as high as one dollar and eighty-seven cents a gallon above the national benchmark, and that the alleged manipulation lasted at least eleven days.",
+        "text": "",
+        "kicker": "ALLEGED IN 2023",
+        "value": "$1.87/gal \u2022 11+ days",
+        "value_cue": "one dollar and eighty-seven cents a gallon above the national benchmark, and that the alleged manipulation lasted at least eleven days",
+        "label": "Wholesale differential \u2022 alleged duration",
+        "source": "California Governor\u2019s Office; California DFPI complaint",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "gasoline trading desk screen",
+          "fuel market chart",
+          "Southern California fuel storage"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F4",
+          "F5"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "rehook",
+        "vo": "Then comes the striking detail: California says one small trade lifted the day\u2019s price by more than forty-three cents and increased Tartan\u2019s gasoline inventory value by twelve million dollars.",
+        "text": "",
+        "kicker": "COMPLAINT\u2019S ALLEGATION",
+        "value": "43\u00a2+ in a day \u2022 $12M inventory value",
+        "value_cue": "more than forty-three cents and increased Tartan\u2019s gasoline inventory value by twelve million dollars",
+        "label": "Alleged effect of one trade",
+        "source": "Sacramento Bee",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "fuel market calendar date",
+          "gasoline storage tanks",
+          "commodity price chart"
+        ],
+        "emphasis": [
+          "one small trade"
+        ],
+        "fact_ids": [
+          "F6",
+          "F7"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "evidence",
+        "vo": "California alleges those higher spot prices flowed into wholesale and then retail prices: pumps topped six dollars, while retail prices were well over two dollars above the national average. The state alleges hundreds of millions in total costs, but gives no precise total.",
+        "text": "",
+        "kicker": "CALIFORNIA\u2019S ALLEGATIONS",
+        "value": "$6+/gal \u2022 $2+ above average",
+        "value_cue": "pumps topped six dollars, while retail prices were well over two dollars above the national average",
+        "label": "Alleged retail prices in the episode",
+        "source": "California Governor\u2019s Office; Lexington Herald Leader",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "gas pump price display",
+          "fuel tanker unloading at station",
+          "gas station price sign"
+        ],
+        "emphasis": [
+          "flowed into wholesale and then retail prices"
+        ],
+        "fact_ids": [
+          "F8",
+          "F9",
+          "F10"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "turn",
+        "vo": "Pilot calls the claims unfounded, inaccurate, and misleading, and says it will dispute them. An expert quoted by the AP says California\u2019s tight market can respond to trades, and questions whether the evidence proves intent.",
+        "text": "Allegations disputed; intent questioned",
+        "kicker": "THE OTHER SIDE",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "refinery equipment close up",
+          "commodity trading screen",
+          "court document on desk"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F12",
+          "F22"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "context",
+        "vo": "So why is this beside news of falling gas prices? A separate report put the U.S. average at about three dollars and forty-eight cents on December first, partly because supply improved and winter driving demand eased. That national pump average doesn\u2019t settle what happened in California\u2019s wholesale market in twenty twenty-three.",
+        "text": "",
+        "kicker": "A DIFFERENT MEASURE",
+        "value": "$3.48/gal",
+        "value_cue": "about three dollars and forty-eight cents",
+        "label": "U.S. regular-gas average, Dec. 1",
+        "source": "KTVZ, citing NBC News",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "national gas price sign",
+          "winter driving highway",
+          "gas station pump close up"
+        ],
+        "emphasis": [
+          "doesn\u2019t settle what happened"
+        ],
+        "fact_ids": [
+          "F17",
+          "F21",
+          "F2"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "payoff",
+        "vo": "California asks for restitution, recovered profits, fines, and a ten-year trading ban for three employees. Those are requests, not penalties; no ruling or hearing date is reported.",
+        "text": "Requested remedies, not penalties",
+        "kicker": "WHAT HAPPENS NEXT",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "court filing papers",
+          "empty courthouse hallway",
+          "legal calendar close up"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F13"
+        ]
+      },
+      {
+        "kind": "end",
+        "section": "ending",
+        "vo": "The takeaway: a national price drop doesn\u2019t resolve this state case, and the alleged one-dollar-and-eighty-seven-cent wholesale gap doesn\u2019t mean every driver paid that much extra or is owed a refund. What evidence would convince you the trading was deliberate, not just a response to tight supply?",
+        "text": "What would prove deliberate price-moving?",
+        "kicker": "THE OPEN QUESTION",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "gas pump display and trading screen",
+          "fuel market chart close up",
+          "gas station price sign"
+        ],
+        "emphasis": [
+          "doesn\u2019t mean every driver paid that much extra"
+        ],
+        "fact_ids": [
+          "F4",
+          "F23",
+          "F22"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "clarity": 7,
+      "emotional_arc": 7,
+      "value": 8,
+      "novelty": 8,
+      "factuality": 8,
+      "pacing": 6,
+      "cta": 7
+    },
+    "issues": [
+      {
+        "id": "n1",
+        "beat": 3,
+        "criterion": "clarity",
+        "severity": "major",
+        "problem": "\u201cWholesale spot market\u201d and \u201cprice benchmark\u201d arrive before the script explains them, so the mechanism is still abstract for a listener hearing this once.",
+        "fix": "Replace with: \u201cAfter supply recovered, California says Pilot and Tartan coordinated bids and purchases in the market where fuel is bought in bulk. The state alleges those trades moved a local wholesale price used as a benchmark.\u201d"
+      },
+      {
+        "id": "n2",
+        "beat": 6,
+        "criterion": "pacing",
+        "severity": "major",
+        "problem": "The scale beat stacks three separate retail/cost claims\u2014prices above $6, over $2 above the national average, and hundreds of millions in costs\u2014without enough separation for listeners to retain the different comparisons.",
+        "fix": "Keep the retail comparison in this beat: \u201cCalifornia says the higher spot prices flowed through wholesale sales to the pump: prices topped $6, and were well over $2 above the national average.\u201d Move the hundreds-of-millions claim to a brief on-screen card or cut it."
+      },
+      {
+        "id": "n3",
+        "beat": 2,
+        "criterion": "pacing",
+        "severity": "minor",
+        "problem": "The Pilot company-scale stat interrupts the route from the lawsuit to the alleged market conduct; the locations and staffing figures add little to understanding the case.",
+        "fix": "Cut the locations and team-members figure. If company scale matters, retain only: \u201cPilot says it supplies 12 billion gallons of fuel a year.\u201d"
+      }
+    ],
+    "rulings": [],
+    "unsupported_claims": [],
+    "strongest_moment": "The opening allegation\u2014a single small-volume trade allegedly lifting the day\u2019s gasoline commodity price by more than 43 cents\u2014gives viewers a startling, concrete question immediately, while clearly attributing it to California.",
+    "ship_condition": "Clarify \u201cwholesale spot market\u201d and \u201cprice benchmark\u201d in plain language before relying on those terms; then trim or visually separate the stacked retail and total-cost figures.",
+    "summary": "A well-researched, distinctive explainer that clearly separates California\u2019s 2023 allegations from the current national price average, includes Pilot\u2019s denial and an expert\u2019s complication, and avoids promising individual refunds. The 43-cent hook works. The main drag is comprehension and pacing in the market-mechanism passage and the dense retail-price beat; make those easier to hear once, and it is close to publishable.",
+    "weighted": 7.51,
+    "lint": [],
+    "verdict": "ok"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 7.51,
+      "lint": 0,
+      "unsupported": 0,
+      "scores": {
+        "hook": 8,
+        "clarity": 7,
+        "emotional_arc": 7,
+        "value": 8,
+        "novelty": 8,
+        "factuality": 8,
+        "pacing": 6,
+        "cta": 7
+      },
+      "notes": 3
+    }
+  ],
+  "negotiation": {
+    "result": "consensus",
+    "revisions": 0,
+    "arbitration": null,
+    "transcript": []
+  },
+  "cold_viewer": {
+    "understood": true,
+    "retell": "California sued Pilot Travel Centers, its trading arm Tartan Oil, and executives, alleging their fuel trades drove up a Southern California wholesale gasoline benchmark in 2023 and contributed to higher prices; the claims remain unproven.",
+    "opening_promise": "The opening identifies California\u2019s allegation that one small trade on September 15, 2023, raised its gasoline commodity price by more than 43 cents in a day.",
+    "ending_payoff": "The ending clarifies that the alleged wholesale gap does not mean every driver paid that much extra or is owed a refund, and asks what evidence would prove deliberate manipulation.",
+    "confusion": "",
+    "learned": "California alleges a single small trade increased Tartan\u2019s gasoline inventory value by $12 million, though the state\u2019s claims have not been proven.",
+    "number": "$1.87 per gallon\u2014the alleged peak gap between the Southern California benchmark and the national benchmark.",
+    "answers": [
+      {
+        "id": "what",
+        "heard": "A lawsuit alleging Pilot, its trading arm Tartan Oil, and executives manipulated Southern California wholesale gasoline trading and prices."
+      },
+      {
+        "id": "how",
+        "heard": "California says coordinated bids, offers, and purchases in the wholesale spot market moved a local price benchmark, with higher spot prices flowing into wholesale and then retail prices."
+      },
+      {
+        "id": "why_now",
+        "heard": "California filed suit on December 1. Falling national gas prices are also in the news, but the script says they do not settle what happened in California\u2019s wholesale market in 2023."
+      },
+      {
+        "id": "scale",
+        "heard": "The alleged benchmark gap reached $1.87 per gallon and lasted at least 11 days. California alleges hundreds of millions in total costs but gives no precise total."
+      },
+      {
+        "id": "you",
+        "heard": "The state alleges drivers faced higher prices, but the alleged wholesale gap does not mean every driver paid that much extra or is owed a refund."
+      },
+      {
+        "id": "myth",
+        "heard": "A national pump-price drop does not settle the California case, and the alleged wholesale gap is not the amount every driver necessarily overpaid."
+      },
+      {
+        "id": "next",
+        "heard": "California seeks restitution, recovered profits, fines, and a ten-year trading ban for three employees. Pilot says it will dispute the claims; no ruling or hearing date is reported."
+      }
+    ],
+    "presenter": "Maya Chen, for Signal and Story.",
+    "worth_following": true,
+    "why": "The script gives concrete allegations, numbers, the company\u2019s response, and an expert\u2019s caveat while clearly distinguishing claims from proven findings.",
+    "readings": "1/1 clear",
+    "unanswered": [],
+    "unspoken_figures": {}
+  },
+  "sound_plan": {
+    "voice_persona": "warm",
+    "direction": {
+      "character": "Maya Chen: a curious, clear-eyed correspondent explaining a complicated case to one interested viewer.",
+      "affect": "Warm and inquisitive, with measured seriousness around the allegations; never imply they are proven.",
+      "tone": "Conversational and precise, not a generic news-announcer read.",
+      "pacing": "Measured overall, with a little more urgency on the specific figures and a slower, cooler turn when Pilot's response and the expert's doubts enter.",
+      "emotional_arc": "Open with quiet surprise at the alleged single-trade price jump; build through the complaint's claims; turn to skepticism and competing interpretations; end on a clear distinction and an open question.",
+      "emphasis": "Stress key contrasts and carefully qualified figures. Keep attribution audible: these are claims California alleges, not court findings.",
+      "breath_and_pauses": "Take brief natural breaths between clauses. Give the opening figure room to land, pause lightly before the turn, and leave a short space before the final question."
+    },
+    "delivery": {
+      "0": {
+        "emotion": "quiet disbelief",
+        "pace": "measured",
+        "stress": [
+          "single small-volume trade",
+          "forty-three cents"
+        ],
+        "note": "Let the alleged one-day jump register without sounding sensational."
+      },
+      "1": {
+        "emotion": "welcoming, careful",
+        "pace": "conversational",
+        "stress": [
+          "filed suit",
+          "no court has found"
+        ],
+        "note": "Make the sign-on warm, then land the legal caveat plainly."
+      },
+      "2": {
+        "emotion": "matter-of-fact curiosity",
+        "pace": "conversational",
+        "stress": [
+          "twelve billion gallons",
+          "thirty thousand"
+        ],
+        "note": "Keep the company scale factual, not promotional."
+      },
+      "3": {
+        "emotion": "focused explanation",
+        "pace": "measured",
+        "stress": [
+          "alleged mechanism",
+          "local price benchmark"
+        ],
+        "note": "Clarify the sequence; give the wholesale-market phrase a little space."
+      },
+      "4": {
+        "emotion": "cautious surprise",
+        "pace": "measured",
+        "stress": [
+          "one dollar and eighty-seven cents",
+          "eleven days"
+        ],
+        "note": "Emphasize the numbers while keeping the complaint attribution clear."
+      },
+      "5": {
+        "emotion": "struck by the detail",
+        "pace": "conversational",
+        "stress": [
+          "one small trade",
+          "twelve million dollars"
+        ],
+        "note": "Build gently to the inventory figure; avoid a dramatic reveal voice."
+      },
+      "6": {
+        "emotion": "serious concern",
+        "pace": "measured",
+        "stress": [
+          "California alleges",
+          "no precise total"
+        ],
+        "note": "Keep the retail-price claims distinct from the alleged total costs."
+      },
+      "7": {
+        "emotion": "cooler, balanced skepticism",
+        "pace": "measured",
+        "stress": [
+          "will dispute them",
+          "proves intent"
+        ],
+        "note": "Mark the turn with a brief pause; give both the company's response and the expert's reservation equal weight."
+      },
+      "8": {
+        "emotion": "clarifying reassurance",
+        "pace": "conversational",
+        "stress": [
+          "separate report"
+        ],
+        "note": "Make the distinction between the national average and the California case unmistakable."
+      },
+      "9": {
+        "emotion": "precise and restrained",
+        "pace": "measured",
+        "stress": [
+          "requests, not penalties",
+          "no ruling"
+        ],
+        "note": "Separate requested remedies from outcomes with a clean pause."
+      },
+      "10": {
+        "emotion": "thoughtful invitation",
+        "pace": "conversational",
+        "stress": [
+          "deliberate"
+        ],
+        "note": "Summarize without overstating the gap, then let the question feel genuinely open."
+      }
+    },
+    "music_query": "minimal documentary pulse",
+    "music_gain_db": -18.0,
+    "drop_at_turn": true,
+    "max_pause": 0.6,
+    "sfx": {
+      "whoosh": "soft transition whoosh",
+      "hit": "subtle muted hit",
+      "riser": "low restrained riser",
+      "drop": "soft sub drop"
+    },
+    "by_kind": {
+      "headline": "whoosh"
+    },
+    "voice_id": "marin",
+    "voice_instructions": "Character: Maya Chen: a curious, clear-eyed correspondent explaining a complicated case to one interested viewer.\nAffect: Warm and inquisitive, with measured seriousness around the allegations; never imply they are proven.\nTone: Conversational and precise, not a generic news-announcer read.\nPacing: Measured overall, with a little more urgency on the specific figures and a slower, cooler turn when Pilot's response and the expert's doubts enter.\nEmotional arc: Open with quiet surprise at the alleged single-trade price jump; build through the complaint's claims; turn to skepticism and competing interpretations; end on a clear distinction and an open question.\nEmphasis: Stress key contrasts and carefully qualified figures. Keep attribution audible: these are claims California alleges, not court findings.\nBreath and pauses: Take brief natural breaths between clauses. Give the opening figure room to land, pause lightly before the turn, and leave a short space before the final question.",
+    "host": {
+      "name": "Maya Chen",
+      "role": "News & explainers",
+      "voice_persona": "warm",
+      "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+      "voice_id": "marin",
+      "channel": "Signal & Story",
+      "sign_on": {
+        "placement": "after_hook",
+        "line": "I'm Maya Chen, for Signal and Story."
+      }
+    }
+  },
+  "reason": "the voice track could not be recorded/aligned; see notes",
+  "retrospective": {
+    "summary": "The script made the lawsuit understandable and compelling: the cold viewer accurately retold the allegations, understood they were unproven, and found the story worth following. Production failed at the voice-track gate, while the critic also identified jargon and crowded claim-stacking that could make the explanation harder to retain on a single listen.",
+    "blame": [
+      {
+        "agent": "writer",
+        "failure": "Introduced specialized market terms before explaining them, and grouped several different price and cost comparisons into one beat.",
+        "severity": "minor"
+      },
+      {
+        "agent": "writer",
+        "failure": "Included company-scale statistics that interrupted the explanation without helping the viewer understand the alleged conduct.",
+        "severity": "minor"
+      },
+      {
+        "agent": "executive_producer",
+        "failure": "The voice track was not recorded or aligned, leaving the track gate unresolved and the production failed.",
+        "severity": "blocker"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "L-919da8673c",
+        "agent": "writer",
+        "lesson": "Define specialized market terms in plain language before relying on them to explain the alleged mechanism; the critic found \u201cwholesale spot market\u201d and \u201cprice benchmark\u201d abstract when introduced.",
+        "evidence": "The critic said both terms arrived before they were explained, even though the cold viewer ultimately understood the main allegation."
+      },
+      {
+        "id": "L-42a7744540",
+        "agent": "writer",
+        "lesson": "Separate distinct comparisons and cost figures into clearly differentiated beats rather than stacking them in one sentence.",
+        "evidence": "The critic flagged the beat combining pump prices above $6, a gap of over $2 versus the national average, and hundreds of millions in alleged costs as difficult to retain."
+      },
+      {
+        "id": "L-eafc38e313",
+        "agent": "writer",
+        "lesson": "Cut company-scale statistics when they do not clarify the alleged conduct or help the viewer follow the case.",
+        "evidence": "The critic said Pilot\u2019s locations, staffing, and annual fuel volume interrupted the route from the lawsuit to the alleged market conduct and added little to understanding it."
+      }
+    ]
+  },
+  "agent_versions": {
+    "cold_viewer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "cold_viewer@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "showrunner": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "sound": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "sound@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor@explainer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer@explainer": {
+      "version": 1,
+      "slot": "champion"
+    }
+  },
+  "lessons_shown": {
+    "sound": [
+      "L-de08383e67"
+    ],
+    "story_editor": [
+      "L-82abb3a8e5",
+      "L-82ebe9cd95",
+      "L-90fa6210b2",
+      "L-ae2e67928b"
+    ],
+    "writer": [
+      "L-4724ae06f2",
+      "L-ce986c52e5",
+      "L-d96f967d72",
+      "L-eaae640ba2"
+    ]
+  },
+  "eval_case": "20261202-151710-e67d",
+  "finished": "2026-12-02T15:21:26",
+  "cost_usd": 0.327275,
+  "cost_by_stage": {
+    "showrunner": 0.001768,
+    "research": 0.243121,
+    "fact_desk": 0.003658,
+    "treatment": 0.003658,
+    "writing": 0.008568,
+    "script_qa": 0.000388,
+    "sound": 0.000968,
+    "voice_track": 0.064637,
+    "overhead": 2e-06,
+    "retrospective": 0.000507
+  },
+  "ai_calls": 46,
+  "model_requests": 69,
+  "rework": {
+    "script_repairs": 0,
+    "voice_takes": 1,
+    "renders": 0,
+    "direction_runs": 0,
+    "follow_up_research": 0,
+    "template_builds": 0,
+    "writer_runs": 1,
+    "critic_runs": 1
+  },
+  "export_errors": [],
+  "errors": [
+    {
+      "span": "stage.voice_track",
+      "error": "rate/correct the narration or verify its transcript before rendering.; recording a pickup for line 9\n    ! alignment line 1: estimating 'fifteenth, twenty twenty-three,'\n    ! alignment line 2: estimating 'and'\n    ! alignment line 3: estimating 'thirty thousand'\n    ! alignment line 4: estimating 'price'\n    ! alignment line 5: estimating 'one dollar and eighty-seven cents'\n    ! Narration error: Narration: VO line 9 has unmatched words ('three dollars and forty-eight cents twenty twenty-three.'); regenerate/correct the narration or verify its transcript before rendering.; skipping narration\n"
+    }
+  ]
+}
