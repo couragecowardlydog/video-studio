@@ -1,0 +1,1771 @@
+{
+  "run_id": "20261202-180630-1519",
+  "started": "2026-12-02T18:06:31",
+  "status": "rejected_script",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": false,
+      "value": 2,
+      "threshold": 0,
+      "severity": "block",
+      "detail": "beat 1: empty vo; beat 6: write numbers as words in vo ('But Click2Houston\u2019s fifteen percent mean...')"
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 220,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.78,
+      "threshold": 5.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "A cold front could bring severe storms and flooding to the Houston area Thursday, and the 15% figure describes regional risk near a point\u2014not the chance of a storm at every address.",
+      "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+      "severity": "block",
+      "detail": "It gives a concrete explanation of what the 15% risk measures, along with rainfall estimates, affected areas, hazards, and practical travel advice."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    }
+  ],
+  "notes": [
+    "showrunner risk: Present severe weather as a possibility, not a certainty; forecasts can change.",
+    "showrunner risk: The headlines do not provide precise timing, affected neighborhoods or expected severity, so don\u2019t invent them.",
+    "showrunner risk: Use illustrative storm footage only; don\u2019t imply it shows current conditions in Houston.",
+    "script received one bounded quality repair before the final comprehension check"
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "orchestration": "lean",
+  "render": true,
+  "seed": null,
+  "page": null,
+  "brief": {
+    "topic": "Houston\u2019s Thursday storm threat",
+    "archetype": "alert_panic",
+    "angle": "Wednesday\u2019s mild, breezy weather is the contrast: Houston\u2019s storm concern is for Thursday, when reports flag possible downpours and damaging-weather risks.",
+    "audience_value": "A calm understanding that the threat is forecast\u2014not guaranteed\u2014and a reason to check updated local alerts and plan for possible commute disruptions.",
+    "emotion": "concern",
+    "why_now": "Houston-area outlets are reporting a storm threat for Thursday, Dec. 3, including possible heavy rain, gusty winds, hail and an isolated tornado risk.",
+    "headline_ids": [
+      20,
+      21,
+      23,
+      24,
+      29
+    ],
+    "suitability": 7,
+    "risks": [
+      "Present severe weather as a possibility, not a certainty; forecasts can change.",
+      "The headlines do not provide precise timing, affected neighborhoods or expected severity, so don\u2019t invent them.",
+      "Use illustrative storm footage only; don\u2019t imply it shows current conditions in Houston."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 20,
+      "title": "Houston severe weather threat Thursday: Tracking a storm system moving across the country - Click2Houston",
+      "source": "Click2Houston",
+      "date": "Tue, 01 Dec 2026 21:53:34 GMT",
+      "topic": "weather houston"
+    },
+    {
+      "id": 21,
+      "title": "Severe weather risk in Houston: What storm threats are coming this week? - Houston Chronicle",
+      "source": "Houston Chronicle",
+      "date": "Wed, 02 Dec 2026 10:03:24 GMT",
+      "topic": "weather houston"
+    },
+    {
+      "id": 23,
+      "title": "Houston faces the threat of storms Thursday ahead of an unusually warm weekend - Space City Weather",
+      "source": "Space City Weather",
+      "date": "Wed, 02 Dec 2026 11:24:58 GMT",
+      "topic": "weather houston"
+    },
+    {
+      "id": 24,
+      "title": "Weather Impact Alert: Heavy downpours could disrupt Houston-area commutes Thursday | What to expect - KHOU",
+      "source": "KHOU",
+      "date": "Mon, 30 Nov 2026 21:40:18 GMT",
+      "topic": "weather houston"
+    },
+    {
+      "id": 29,
+      "title": "Houston weather: Thursday storms could bring gusty winds, hail and isolated tornado risk - KHOU",
+      "source": "KHOU",
+      "date": "Wed, 02 Dec 2026 00:41:18 GMT",
+      "topic": "weather houston"
+    }
+  ],
+  "host": {
+    "name": "Maya Chen",
+    "role": "News & explainers",
+    "voice_persona": "warm",
+    "character": "a curious, clear-eyed correspondent who makes complicated news understandable",
+    "voice_id": "marin",
+    "channel": "Signal & Story",
+    "sign_on": {
+      "placement": "after_hook",
+      "line": "I'm Maya Chen, for Signal and Story."
+    }
+  },
+  "playbook": {
+    "archetype": "alert_panic",
+    "version": 1,
+    "slot": "champion"
+  },
+  "lean": {
+    "steps": {
+      "pick": {
+        "standard_usd": 0.02,
+        "actual_usd": 0.001274,
+        "runs": 1
+      },
+      "evidence": {
+        "standard_usd": 0.3,
+        "actual_usd": 0.258406,
+        "runs": 1
+      },
+      "spine": {
+        "standard_usd": 0.04,
+        "actual_usd": 0.00375,
+        "runs": 1
+      },
+      "script": {
+        "standard_usd": 0.15,
+        "actual_usd": 0.020853,
+        "runs": 1
+      }
+    },
+    "andon": [],
+    "acknowledged": []
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: Houston\u2019s Thursday storm threat\nAngle: Wednesday\u2019s mild, breezy weather is the contrast: Houston\u2019s storm concern is for Thursday, when reports flag possible downpours and damaging-weather risks.\nWhy it matters: A calm understanding that the threat is forecast\u2014not guaranteed\u2014and a reason to check updated local alerts and plan for possible commute disruptions.\nRecent coverage:\n- Houston severe weather threat Thursday: Tracking a storm system moving across the country - Click2Houston (Click2Houston)\n- Severe weather risk in Houston: What storm threats are coming this week? - Houston Chronicle (Houston Chronicle)\n- Houston faces the threat of storms Thursday ahead of an unusually warm weekend - Space City Weather (Space City Weather)\n- Weather Impact Alert: Heavy downpours could disrupt Houston-area commutes Thursday | What to expect - KHOU (KHOU)\n- Houston weather: Thursday storms could bring gusty winds, hail and isolated tornado risk - KHOU (KHOU)\nThe finished video must answer these viewer questions; find sourced answers to the ones your desk covers:\n- risk: What exactly is the risk?\n- who: Who is at risk, and where?\n- size: How likely or how big is it, in real numbers? - with every number that shows its size\n- why: Why is this happening now?\n- you: What should I actually do?\n- myth: What part of the panic is overblown or wrong? (if the facts allow)\n- next: What happens next, and what is still unknown? (if the facts allow)\n",
+    "answer": "### Story desk\nThe story is a forecast, not a report of storms already occurring: a cold front is expected to bring showers and thunderstorms to the Houston-Galveston region Thursday, with the threat potentially continuing into early Friday. The cited report describes a broad Slight Risk and possible damaging winds, a few tornadoes, and heavy rain, but says the timing and strength remain uncertain. The opened sources did not establish precise local odds or a Houston-area arrival time, so viewers should check updated local forecasts and alerts rather than treat severe weather as guaranteed.\n- A report published Tuesday, December 1, said the National Weather Service expected showers and thunderstorms ahead of and along a cold front moving through the Houston-Galveston region on Thursday, December 3. (December 1, 2026) Source: NWS warns Clear Lake area of severe storms Thursday <https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k>\n- The forecast allowed for strong to severe storms and locally heavy rain from Thursday into early Friday, December 4, while noting that the timing and strength were still uncertain. (December 1, 2026) Source: NWS warns Clear Lake area of severe storms Thursday <https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k>\n- For Thursday, the NWS point forecast cited for Webster called for showers and breezy conditions, with showers and a chance of thunderstorms Thursday night. [High near 79\u00b0F Thursday; low around 66\u00b0F Thursday night] (December 3, 2026) Source: NWS warns Clear Lake area of severe storms Thursday <https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k>\n- The report said the Storm Prediction Center had placed parts of east Texas into the Lower Mississippi Valley in a Slight Risk area for Thursday severe thunderstorms. [Day 3 outlook; Slight Risk] (Early Tuesday, December 1, 2026) Source: NWS warns Clear Lake area of severe storms Thursday <https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k>\n- The reported primary severe-weather hazards were damaging winds and a few tornadoes, with the report also warning of locally heavy rainfall. (December 1, 2026) Source: NWS warns Clear Lake area of severe storms Thursday <https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k>\n- The report attributed the setup to humid air over east Texas and the Lower Mississippi Valley beneath strengthening winds aloft, ahead of an approaching cold front; it said uncertainty about surface instability would affect storm strength. (December 1, 2026) Source: NWS warns Clear Lake area of severe storms Thursday <https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k>\nNot found: I could not verify from an opened Houston-area official forecast the precise Wednesday, December 2, conditions or obtain a Houston-specific Thursday storm-arrival window; the NWS pages opened in this search did not provide that forecast detail.; I could not find a numeric probability of severe storms, a specific rainfall total, or a precise area-by-area estimate of who would see the strongest storms in the opened material. The report describes a broad Slight Risk and says timing and storm strength remain uncertain.; Thursday, December 3, was still in the future at the time of this brief, so whether storms occurred and what impacts resulted were not yet known. The original SPC outlook itself was not opened; the Slight Risk and hazard details here are reported by Greater Clear Lake News as coming from the SPC.\n\n### Context desk\nHouston is a large, low-lying Gulf Coastal Plain city, and the forecast setup connects the mild, humid Wednesday to Thursday's approaching storm system: Gulf moisture and stronger winds aloft could help storms develop, but severe weather is not certain. Coverage placed the higher severe-storm risk north and east of the city and listed damaging winds, hail, downpours and an isolated tornado as possibilities; exact timing and local impacts remained unresolved. The area's December history shows that severe storms can occur in the cool season, while the practical advice is to check updated alerts, allow extra travel time and never drive through floodwater.\n- Houston sits on the flat Gulf Coastal Plain in southeastern Texas, with bayous crossing the city; Galveston is about 50 miles (80 km) southeast, and Houston is about 55 feet (17 meters) above sea level. [50 miles (80 km); about 55 feet (17 meters)] Source: Houston | Geography, History, Weather, & Points of Interest | Britannica <https://www.britannica.com/place/Houston>\n- Houston was founded on August 30, 1836, near Buffalo Bayou, and the city lists its size as 665 square miles. [August 30, 1836; 665 square miles] Source: City of Houston eGovernment Center > Facts and Figures <https://www.houstontx.gov/abouthouston/houstonfacts.html>\n- Britannica reports Houston's population as 2,304,580 at the 2020 census and its area as 601 square miles. [2,304,580 people (2020); 601 square miles] (2020) Source: Houston | Geography, History, Weather, & Points of Interest | Britannica <https://www.britannica.com/place/Houston>\n- The City of Houston and Britannica give different city-area figures, and the sources reviewed do not explain the difference. [665 square miles (City of Houston); 601 square miles (Britannica)] Source: City of Houston eGovernment Center > Facts and Figures <https://www.houstontx.gov/abouthouston/houstonfacts.html>\n- Wednesday, Dec. 2, was forecast to be mild and breezy in Houston, with highs near 78\u00b0F, southeast winds of 5\u201310 mph increasing to 10\u201315 mph, and gusts up to 25 mph. [78\u00b0F; winds 5\u201310 mph, increasing to 10\u201315 mph; gusts up to 25 mph] (Wednesday, Dec. 2, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- The forecast contrast was expected to build as humid air flowed onshore from the Gulf and a storm system moving across the central United States brought moisture back into Southeast Texas. (Thursday, Dec. 3, 2026 forecast) Source: Weather Impact Alert: Strong thunderstorms possible in Houston Thursday and Thursday night | khou.com <https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203>\n- Space City Weather said stronger southeast winds on Wednesday would increase moisture levels ahead of Thursday's rain, while an upper-level system moving east from the western United States was expected to reach the Houston region. (Wednesday, Dec. 2 and Thursday, Dec. 3, 2026 forecast) Source: Storms possible on Thursday along with widespread showers <https://spacecityweather.com/storms-possible-on-thursday-along-with-widespread-showers>\n- For Thursday, Dec. 3, scattered showers and thunderstorms were forecast from Thursday into the overnight period, with a few storms possibly becoming strong or severe. (Thursday, Dec. 3, 2026 forecast) Source: Weather Impact Alert: Strong thunderstorms possible in Houston Thursday and Thursday night | khou.com <https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203>\n- Forecast hazards included damaging winds, hail, heavy downpours that could pond on roads, and a possible isolated tornado; these were risks, not guaranteed impacts. (Thursday, Dec. 3, 2026 forecast) Source: Weather Impact Alert: Strong thunderstorms possible in Houston Thursday and Thursday night | khou.com <https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203>\n- Coverage placed a Level 2 of 5 severe-storm risk in areas north and east of Houston, while also describing a slight risk for Southeast Texas; areas north of Interstate 10 were singled out as having a better chance of stronger storms. [Level 2 of 5] (Wednesday, Dec. 2, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- The exact storm timing and how much energy storms could use were still uncertain; forecasters said stronger storms would be more possible if they developed during the warmer part of the day. (Forecast published Nov. 30, 2026) Source: Weather Impact Alert: Strong thunderstorms possible in Houston Thursday and Thursday night | khou.com <https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203>\n- KHOU advised allowing extra time for travel and having a reliable way to receive severe-weather alerts, including overnight; it warned viewers never to drive into water over a road. (Forecast published Nov. 30, 2026) Source: Weather Impact Alert: Strong thunderstorms possible in Houston Thursday and Thursday night | khou.com <https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203>\n- Houston has had damaging December severe weather before: the National Weather Service says a Dec. 23, 2002 combination of abundant low-level moisture, a strong upper-level storm system and a warm front produced nearly 50 severe-weather events across southeast Texas. [Nearly 50 severe-weather events] (Dec. 23, 2002) Source: December Severe Weather Events <https://www.weather.gov/hgx/severe_events_december>\n- The National Weather Service also records a Dec. 25, 2012 severe-storm episode in which a storm produced an EF-3 tornado near Pennington in Trinity County and thunderstorm winds estimated as high as 75 mph damaged areas including near Splendora and Kingwood. [EF-3; wind gusts estimated as high as 75 mph] (Dec. 25, 2012) Source: December Severe Weather Events <https://www.weather.gov/hgx/severe_events_december>\n- A Texas weather outlet described the current setup as a cool-season storm pattern and linked its expectation of more such setups this winter to El Ni\u00f1o, but that is the outlet's seasonal assessment rather than evidence of a long-term climate trend. (Dec. 1, 2026) Source: Severe storms Thursday for East Texas, another round Saturday <https://texasstormchasers.com/forecast/texas-weather-roundup-2026-12-01-shorts-weather-east-texas-severe-thursday>\nNot found: I looked in the local forecast coverage and the National Weather Service material returned in these searches but did not find a confirmed, point-specific probability that a severe storm would affect Houston. The risk-category label is not the same as an individual resident's odds.; The reviewed material did not establish a final storm arrival time, exact rainfall total, or which Houston-area neighborhoods would experience the strongest impacts; forecasters said timing and storm energy remained uncertain.; I did not find a sourced long-term climate trend explaining this particular storm threat. The seasonal El Ni\u00f1o connection was an outlet's forecast framing, not an attribution finding.\n\n### Numbers desk\nThe figures support a forecast of wet, potentially disruptive weather, not a certainty that every Houston location will get severe storms: Space City Weather put most-area rainfall at about half an inch to an inch, while KHOU and the Chronicle described the severe threats as possible and geographically stronger north or east of Houston. The Chronicle\u2019s comparison says Wednesday\u2019s possible 78\u00b0F high would be 10\u00b0F above normal, setting up the mild-weather contrast. The cited reports do not establish exact Thursday storm probabilities, hail size, or wind-damage speeds for Houston; viewers should check updated local alerts and allow for possible commute impacts.\n- Space City Weather forecast that most of the Houston region would receive 0.5 to 1.0 inch of rain Thursday, with higher totals more likely inland. [0.5\u20131.0 inch of rain across most of the region] (Thursday, Dec. 3, 2026; publication date not shown) Source: Storms possible on Thursday along with widespread showers <https://spacecityweather.com/storms-possible-on-thursday-along-with-widespread-showers/>\n- The Houston Chronicle reported that areas along and east of Interstate 45 faced a low-end excessive-rainfall risk on Thursday. [Level 1 of 4] (Published Dec. 2, 2026; forecast for Thursday, Dec. 3, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- A Nov. 30 report said the National Weather Service outlook gave Houston at least a 15% chance of severe weather Thursday. [At least 15% chance of severe weather] (Published Nov. 30, 2026; outlook for Thursday, Dec. 3, 2026) Source: Meteorologist warns about 'storm of the week' as storm forecast for Southern California could extend as far as east as Mississippi <https://www.rocketcitynow.com/article/news/nation-world/excessive-rainfall-storm-of-the-week-los-angeles/507-075c208c-1d90-4d92-97b6-c89d2d22ab84>\n- The Chronicle forecast Houston\u2019s Wednesday high could reach 78\u00b0F, which it said was 10\u00b0F warmer than normal for Dec. 2. [78\u00b0F; 10\u00b0F above normal] (Published Dec. 2, 2026; forecast for Wednesday, Dec. 2, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- The Chronicle forecast Wednesday afternoon wind gusts could reach 25 mph. [Gusts up to 25 mph] (Published Dec. 2, 2026; forecast for Wednesday, Dec. 2, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- Space City Weather forecast Wednesday highs in the mid-to-upper 70s and afternoon wind gusts possibly reaching 25 mph. [Mid-to-upper 70s; gusts up to 25 mph] (Wednesday before the Thursday storm; publication date not shown) Source: Storms possible on Thursday along with widespread showers <https://spacecityweather.com/storms-possible-on-thursday-along-with-widespread-showers/>\n- The Chronicle forecast Thursday\u2019s Houston temperature could reach 81\u00b0F, with southerly winds of 10 to 15 mph and gusts up to 30 mph. [81\u00b0F; winds 10\u201315 mph; gusts up to 30 mph] (Published Dec. 2, 2026; forecast for Thursday, Dec. 3, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- The Chronicle forecast Thursday night\u2019s low could be 65\u00b0F. [65\u00b0F] (Published Dec. 2, 2026; forecast for Thursday night, Dec. 3, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- KHOU said Friday\u2019s rain chance was expected to drop to 30% after Thursday\u2019s storms. [30% rain chance] (Published Nov. 30, 2026; forecast for Friday, Dec. 4, 2026) Source: Weather Impact Alert: Strong thunderstorms possible in Houston Thursday and Thursday night | khou.com <https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203>\nNot found: I could not verify the Houston-area severe-weather probability or risk category directly against a Storm Prediction Center outlook page in the sources available in this search. The 15% figure above is as reported by Rocket City Now, not independently confirmed here from the SPC.; The sources opened did not give a numerical hail size, damaging-wind speed, tornado probability, or Houston-specific probability of heavy rain for Thursday. They describe those hazards qualitatively.; I found no cited ordinary-person comparison for the forecast 0.5\u20131.0 inch of rain in these sources. The Chronicle does provide a temperature comparison: Wednesday\u2019s possible 78\u00b0F high was reported as 10\u00b0F above normal.\n\n### People desk\nThe reported people-facing risk is not a confirmed impact: it is possible flooding and hazardous driving that could disrupt the Thursday evening or Friday morning commute, alongside a forecast risk of damaging winds, hail, or an isolated tornado. The 15% figure is a probability of severe weather within 25 miles of a point in the highlighted area, not a guarantee that a storm will hit any particular person or neighborhood. The sources reviewed did not document an individual case or include a named expert quote; viewers should treat the timing and local effects as unsettled and check updated local alerts before travel.\n- Click2Houston reported that the Storm Prediction Center had placed much of Southeast Texas in a Thursday severe-weather risk area, with a 15% probability of severe weather occurring within 25 miles of any point in the highlighted area. [15% probability within 25 miles of any given point] (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\n- The reported potential hazards included damaging wind gusts, large hail and isolated tornadoes; the article said the threats\u2019 extent and intensity were not yet clear. (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\n- For residents, the concrete concern reported was that heavy downpours could cause street flooding and difficult driving, potentially affecting Thursday\u2019s evening commute and Friday morning\u2019s commute. (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\n- Click2Houston identified Thursday afternoon and evening as a possible severe-weather window, while warning storms could continue into Friday morning and that timing could change. (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\n- The forecast explanation was a storm system approaching from near California and an accompanying cold front, with southerly winds bringing warm, moisture-rich Gulf air into Southeast Texas. [The system was reported to be more than 1,000 miles away] (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\n- Space City Weather forecast widespread rain Thursday and Thursday night, while describing severe hazards as speculative rather than certain. [Estimated rainfall of 0.5 to 1 inch for most of the region] Source: As 'severe' drought lingers over part of the Houston region ... <https://spacecityweather.com/as-severe-drought-lingers-over-part-of-the-houston-region-some-rain-is-on-the-horizon/>\n- Click2Houston said forecast models differed on how quickly the system would move through the region, so the threat could arrive earlier Thursday or extend into Friday if the front slowed or stalled. (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\nNot found: I looked for a documented individual, household, workplace, school, or community already affected by this particular storm threat. The Click2Houston and Space City Weather pages opened describe a forecast threat, not a documented impact or case.; I looked for a quote from a named meteorologist or official in the opened coverage. The relevant passages give forecast information but do not provide a named expert quotation.; The opened sources do not quantify how many people, roads, workplaces, or commutes could be affected, or provide a specific flooded road, closure, or confirmed commute disruption.; The Space City Weather page text available here does not state its publication date, so I cannot assign one from the source.\n\n### Counter desk\nThe reporting supports a real but conditional Thursday severe-weather concern: the outlook\u2019s 15% is an area-based probability, not a promise of storms at a particular Houston address, and the listed hazards include wind, hail, isolated tornadoes and locally heavy rain. The non-obvious contrast is that Wednesday\u2019s mild, increasingly humid Gulf-influenced weather is part of the setup for the approaching front, while expected capping and modest instability offer reasons not to treat every storm scenario as certain. Timing\u2014and whether impacts stretch into Friday\u2014remained unsettled in the sources reviewed, so viewers should check updated local forecasts and alerts before travel.\n- The Storm Prediction Center\u2019s outlook placed much of Southeast Texas in a 15% severe-weather probability area for Thursday, defined as the chance of severe weather occurring within 25 miles of a point in the highlighted area\u2014not a 15% chance that every Houston location will be hit. [15% within 25 miles of a point] (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\n- The reported severe-storm hazards are damaging wind gusts, large hail and isolated or brief tornadoes; locally heavy rain could also cause street flooding if high rain rates persist, especially in urban and low-lying areas. (December 2, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- The National Weather Service forecast cited by the Chronicle said storms could form ahead of the cold front late Thursday morning into the afternoon, with the environment more supportive of strong to severe storms in the afternoon and evening. (December 2, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- Forecast timing remained unsettled: Click2Houston reported differences among models, with a faster system potentially bringing storms earlier Thursday and a slower or stalled front potentially extending the threat into Friday. (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\n- The storm setup described in the reporting involves Gulf moisture flowing north ahead of an approaching system and cold front, which can help fuel storms; Click2Houston said temperatures were expected to reach the upper 70s Wednesday as humidity increased. [Upper 70s Wednesday] (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\n- Wednesday was forecast to be mild, with a high possibly reaching 78\u00b0F, southeast winds strengthening to 10\u201315 mph in the afternoon and gusts up to 25 mph; the Chronicle said 78\u00b0F would be 10\u00b0F above normal for December 2 in Houston. [78\u00b0F; 10\u201315 mph winds; gusts up to 25 mph; 10\u00b0F above normal] (December 2, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- The outlook text said capping was expected to limit surface-based storm development on Wednesday, although elevated storms could develop late that night in parts of Texas; it described the forecast instability as relatively modest. (November 29, 2026) Source: Outlook for Thursday, December 3 | Severe Weather Outlook <https://www.severeweatheroutlook.com/2026-12-03>\n- The outlook listed a 15% area for Thursday, but said predictability was too low to assign probabilities for Friday, when some severe threat might continue in parts of the Southeast. [15% Thursday; no Friday probability assigned] (November 29, 2026) Source: Outlook for Thursday, December 3 | Severe Weather Outlook <https://www.severeweatheroutlook.com/2026-12-03>\nNot found: I did not find a specific rainfall-total forecast, flood-probability figure, or quantified hail, wind, or tornado probabilities in the pages reviewed (Click2Houston, Houston Chronicle, and the outlook text).; The reviewed sources do not specify which Houston-area counties or neighborhoods face the greatest risk, or give a precise storm arrival time for individual locations.; I found forecast-model timing uncertainty, but not a clearly documented disagreement between named forecasters or agencies about whether storms would occur.",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "The story is a forecast, not a report of storms already occurring: a cold front is expected to bring showers and thunderstorms to the Houston-Galveston region Thursday, with the threat potentially continuing into early Friday. The cited report describes a broad Slight Risk and possible damaging winds, a few tornadoes, and heavy rain, but says the timing and strength remain uncertain. The opened sources did not establish precise local odds or a Houston-area arrival time, so viewers should check updated local forecasts and alerts rather than treat severe weather as guaranteed.\n- A report published Tuesday, December 1, said the National Weather Service expected showers and thunderstorms ahead of and along a cold front moving through the Houston-Galveston region on Thursday, December 3. (December 1, 2026) Source: NWS warns Clear Lake area of severe storms Thursday <https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k>\n- The forecast allowed for strong to severe storms and locally heavy rain from Thursday into early Friday, December 4, while noting that the timing and strength were still uncertain. (December 1, 2026) Source: NWS warns Clear Lake area of severe storms Thursday <https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k>\n- For Thursday, the NWS point forecast cited for Webster called for showers and breezy conditions, with showers and a chance of thunderstorms Thursday night. [High near 79\u00b0F Thursday; low around 66\u00b0F Thursday night] (December 3, 2026) Source: NWS warns Clear Lake area of severe storms Thursday <https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k>\n- The report said the Storm Prediction Center had placed parts of east Texas into the Lower Mississippi Valley in a Slight Risk area for Thursday severe thunderstorms. [Day 3 outlook; Slight Risk] (Early Tuesday, December 1, 2026) Source: NWS warns Clear Lake area of severe storms Thursday <https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k>\n- The reported primary severe-weather hazards were damaging winds and a few tornadoes, with the report also warning of locally heavy rainfall. (December 1, 2026) Source: NWS warns Clear Lake area of severe storms Thursday <https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k>\n- The report attributed the setup to humid air over east Texas and the Lower Mississippi Valley beneath strengthening winds aloft, ahead of an approaching cold front; it said uncertainty about surface instability would affect storm strength. (December 1, 2026) Source: NWS warns Clear Lake area of severe storms Thursday <https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k>\nNot found: I could not verify from an opened Houston-area official forecast the precise Wednesday, December 2, conditions or obtain a Houston-specific Thursday storm-arrival window; the NWS pages opened in this search did not provide that forecast detail.; I could not find a numeric probability of severe storms, a specific rainfall total, or a precise area-by-area estimate of who would see the strongest storms in the opened material. The report describes a broad Slight Risk and says timing and storm strength remain uncertain.; Thursday, December 3, was still in the future at the time of this brief, so whether storms occurred and what impacts resulted were not yet known. The original SPC outlook itself was not opened; the Slight Risk and hazard details here are reported by Greater Clear Lake News as coming from the SPC.",
+        "findings": [
+          {
+            "claim": "A report published Tuesday, December 1, said the National Weather Service expected showers and thunderstorms ahead of and along a cold front moving through the Houston-Galveston region on Thursday, December 3.",
+            "figure": "",
+            "source_url": "https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The forecast allowed for strong to severe storms and locally heavy rain from Thursday into early Friday, December 4, while noting that the timing and strength were still uncertain.",
+            "figure": "",
+            "source_url": "https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "For Thursday, the NWS point forecast cited for Webster called for showers and breezy conditions, with showers and a chance of thunderstorms Thursday night.",
+            "figure": "High near 79\u00b0F Thursday; low around 66\u00b0F Thursday night",
+            "source_url": "https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k",
+            "date": "December 3, 2026"
+          },
+          {
+            "claim": "The report said the Storm Prediction Center had placed parts of east Texas into the Lower Mississippi Valley in a Slight Risk area for Thursday severe thunderstorms.",
+            "figure": "Day 3 outlook; Slight Risk",
+            "source_url": "https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k",
+            "date": "Early Tuesday, December 1, 2026"
+          },
+          {
+            "claim": "The reported primary severe-weather hazards were damaging winds and a few tornadoes, with the report also warning of locally heavy rainfall.",
+            "figure": "",
+            "source_url": "https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The report attributed the setup to humid air over east Texas and the Lower Mississippi Valley beneath strengthening winds aloft, ahead of an approaching cold front; it said uncertainty about surface instability would affect storm strength.",
+            "figure": "",
+            "source_url": "https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k",
+            "date": "December 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I could not verify from an opened Houston-area official forecast the precise Wednesday, December 2, conditions or obtain a Houston-specific Thursday storm-arrival window; the NWS pages opened in this search did not provide that forecast detail.",
+          "I could not find a numeric probability of severe storms, a specific rainfall total, or a precise area-by-area estimate of who would see the strongest storms in the opened material. The report describes a broad Slight Risk and says timing and storm strength remain uncertain.",
+          "Thursday, December 3, was still in the future at the time of this brief, so whether storms occurred and what impacts resulted were not yet known. The original SPC outlook itself was not opened; the Slight Risk and hazard details here are reported by Greater Clear Lake News as coming from the SPC."
+        ],
+        "sources": [
+          {
+            "title": "NWS warns Clear Lake area of severe storms Thursday",
+            "url": "https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "context",
+        "answer": "Houston is a large, low-lying Gulf Coastal Plain city, and the forecast setup connects the mild, humid Wednesday to Thursday's approaching storm system: Gulf moisture and stronger winds aloft could help storms develop, but severe weather is not certain. Coverage placed the higher severe-storm risk north and east of the city and listed damaging winds, hail, downpours and an isolated tornado as possibilities; exact timing and local impacts remained unresolved. The area's December history shows that severe storms can occur in the cool season, while the practical advice is to check updated alerts, allow extra travel time and never drive through floodwater.\n- Houston sits on the flat Gulf Coastal Plain in southeastern Texas, with bayous crossing the city; Galveston is about 50 miles (80 km) southeast, and Houston is about 55 feet (17 meters) above sea level. [50 miles (80 km); about 55 feet (17 meters)] Source: Houston | Geography, History, Weather, & Points of Interest | Britannica <https://www.britannica.com/place/Houston>\n- Houston was founded on August 30, 1836, near Buffalo Bayou, and the city lists its size as 665 square miles. [August 30, 1836; 665 square miles] Source: City of Houston eGovernment Center > Facts and Figures <https://www.houstontx.gov/abouthouston/houstonfacts.html>\n- Britannica reports Houston's population as 2,304,580 at the 2020 census and its area as 601 square miles. [2,304,580 people (2020); 601 square miles] (2020) Source: Houston | Geography, History, Weather, & Points of Interest | Britannica <https://www.britannica.com/place/Houston>\n- The City of Houston and Britannica give different city-area figures, and the sources reviewed do not explain the difference. [665 square miles (City of Houston); 601 square miles (Britannica)] Source: City of Houston eGovernment Center > Facts and Figures <https://www.houstontx.gov/abouthouston/houstonfacts.html>\n- Wednesday, Dec. 2, was forecast to be mild and breezy in Houston, with highs near 78\u00b0F, southeast winds of 5\u201310 mph increasing to 10\u201315 mph, and gusts up to 25 mph. [78\u00b0F; winds 5\u201310 mph, increasing to 10\u201315 mph; gusts up to 25 mph] (Wednesday, Dec. 2, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- The forecast contrast was expected to build as humid air flowed onshore from the Gulf and a storm system moving across the central United States brought moisture back into Southeast Texas. (Thursday, Dec. 3, 2026 forecast) Source: Weather Impact Alert: Strong thunderstorms possible in Houston Thursday and Thursday night | khou.com <https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203>\n- Space City Weather said stronger southeast winds on Wednesday would increase moisture levels ahead of Thursday's rain, while an upper-level system moving east from the western United States was expected to reach the Houston region. (Wednesday, Dec. 2 and Thursday, Dec. 3, 2026 forecast) Source: Storms possible on Thursday along with widespread showers <https://spacecityweather.com/storms-possible-on-thursday-along-with-widespread-showers>\n- For Thursday, Dec. 3, scattered showers and thunderstorms were forecast from Thursday into the overnight period, with a few storms possibly becoming strong or severe. (Thursday, Dec. 3, 2026 forecast) Source: Weather Impact Alert: Strong thunderstorms possible in Houston Thursday and Thursday night | khou.com <https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203>\n- Forecast hazards included damaging winds, hail, heavy downpours that could pond on roads, and a possible isolated tornado; these were risks, not guaranteed impacts. (Thursday, Dec. 3, 2026 forecast) Source: Weather Impact Alert: Strong thunderstorms possible in Houston Thursday and Thursday night | khou.com <https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203>\n- Coverage placed a Level 2 of 5 severe-storm risk in areas north and east of Houston, while also describing a slight risk for Southeast Texas; areas north of Interstate 10 were singled out as having a better chance of stronger storms. [Level 2 of 5] (Wednesday, Dec. 2, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- The exact storm timing and how much energy storms could use were still uncertain; forecasters said stronger storms would be more possible if they developed during the warmer part of the day. (Forecast published Nov. 30, 2026) Source: Weather Impact Alert: Strong thunderstorms possible in Houston Thursday and Thursday night | khou.com <https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203>\n- KHOU advised allowing extra time for travel and having a reliable way to receive severe-weather alerts, including overnight; it warned viewers never to drive into water over a road. (Forecast published Nov. 30, 2026) Source: Weather Impact Alert: Strong thunderstorms possible in Houston Thursday and Thursday night | khou.com <https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203>\n- Houston has had damaging December severe weather before: the National Weather Service says a Dec. 23, 2002 combination of abundant low-level moisture, a strong upper-level storm system and a warm front produced nearly 50 severe-weather events across southeast Texas. [Nearly 50 severe-weather events] (Dec. 23, 2002) Source: December Severe Weather Events <https://www.weather.gov/hgx/severe_events_december>\n- The National Weather Service also records a Dec. 25, 2012 severe-storm episode in which a storm produced an EF-3 tornado near Pennington in Trinity County and thunderstorm winds estimated as high as 75 mph damaged areas including near Splendora and Kingwood. [EF-3; wind gusts estimated as high as 75 mph] (Dec. 25, 2012) Source: December Severe Weather Events <https://www.weather.gov/hgx/severe_events_december>\n- A Texas weather outlet described the current setup as a cool-season storm pattern and linked its expectation of more such setups this winter to El Ni\u00f1o, but that is the outlet's seasonal assessment rather than evidence of a long-term climate trend. (Dec. 1, 2026) Source: Severe storms Thursday for East Texas, another round Saturday <https://texasstormchasers.com/forecast/texas-weather-roundup-2026-12-01-shorts-weather-east-texas-severe-thursday>\nNot found: I looked in the local forecast coverage and the National Weather Service material returned in these searches but did not find a confirmed, point-specific probability that a severe storm would affect Houston. The risk-category label is not the same as an individual resident's odds.; The reviewed material did not establish a final storm arrival time, exact rainfall total, or which Houston-area neighborhoods would experience the strongest impacts; forecasters said timing and storm energy remained uncertain.; I did not find a sourced long-term climate trend explaining this particular storm threat. The seasonal El Ni\u00f1o connection was an outlet's forecast framing, not an attribution finding.",
+        "findings": [
+          {
+            "claim": "Houston sits on the flat Gulf Coastal Plain in southeastern Texas, with bayous crossing the city; Galveston is about 50 miles (80 km) southeast, and Houston is about 55 feet (17 meters) above sea level.",
+            "figure": "50 miles (80 km); about 55 feet (17 meters)",
+            "source_url": "https://www.britannica.com/place/Houston",
+            "date": ""
+          },
+          {
+            "claim": "Houston was founded on August 30, 1836, near Buffalo Bayou, and the city lists its size as 665 square miles.",
+            "figure": "August 30, 1836; 665 square miles",
+            "source_url": "https://www.houstontx.gov/abouthouston/houstonfacts.html",
+            "date": ""
+          },
+          {
+            "claim": "Britannica reports Houston's population as 2,304,580 at the 2020 census and its area as 601 square miles.",
+            "figure": "2,304,580 people (2020); 601 square miles",
+            "source_url": "https://www.britannica.com/place/Houston",
+            "date": "2020"
+          },
+          {
+            "claim": "The City of Houston and Britannica give different city-area figures, and the sources reviewed do not explain the difference.",
+            "figure": "665 square miles (City of Houston); 601 square miles (Britannica)",
+            "source_url": "https://www.houstontx.gov/abouthouston/houstonfacts.html",
+            "date": ""
+          },
+          {
+            "claim": "Wednesday, Dec. 2, was forecast to be mild and breezy in Houston, with highs near 78\u00b0F, southeast winds of 5\u201310 mph increasing to 10\u201315 mph, and gusts up to 25 mph.",
+            "figure": "78\u00b0F; winds 5\u201310 mph, increasing to 10\u201315 mph; gusts up to 25 mph",
+            "source_url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+            "date": "Wednesday, Dec. 2, 2026"
+          },
+          {
+            "claim": "The forecast contrast was expected to build as humid air flowed onshore from the Gulf and a storm system moving across the central United States brought moisture back into Southeast Texas.",
+            "figure": "",
+            "source_url": "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+            "date": "Thursday, Dec. 3, 2026 forecast"
+          },
+          {
+            "claim": "Space City Weather said stronger southeast winds on Wednesday would increase moisture levels ahead of Thursday's rain, while an upper-level system moving east from the western United States was expected to reach the Houston region.",
+            "figure": "",
+            "source_url": "https://spacecityweather.com/storms-possible-on-thursday-along-with-widespread-showers",
+            "date": "Wednesday, Dec. 2 and Thursday, Dec. 3, 2026 forecast"
+          },
+          {
+            "claim": "For Thursday, Dec. 3, scattered showers and thunderstorms were forecast from Thursday into the overnight period, with a few storms possibly becoming strong or severe.",
+            "figure": "",
+            "source_url": "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+            "date": "Thursday, Dec. 3, 2026 forecast"
+          },
+          {
+            "claim": "Forecast hazards included damaging winds, hail, heavy downpours that could pond on roads, and a possible isolated tornado; these were risks, not guaranteed impacts.",
+            "figure": "",
+            "source_url": "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+            "date": "Thursday, Dec. 3, 2026 forecast"
+          },
+          {
+            "claim": "Coverage placed a Level 2 of 5 severe-storm risk in areas north and east of Houston, while also describing a slight risk for Southeast Texas; areas north of Interstate 10 were singled out as having a better chance of stronger storms.",
+            "figure": "Level 2 of 5",
+            "source_url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+            "date": "Wednesday, Dec. 2, 2026"
+          },
+          {
+            "claim": "The exact storm timing and how much energy storms could use were still uncertain; forecasters said stronger storms would be more possible if they developed during the warmer part of the day.",
+            "figure": "",
+            "source_url": "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+            "date": "Forecast published Nov. 30, 2026"
+          },
+          {
+            "claim": "KHOU advised allowing extra time for travel and having a reliable way to receive severe-weather alerts, including overnight; it warned viewers never to drive into water over a road.",
+            "figure": "",
+            "source_url": "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+            "date": "Forecast published Nov. 30, 2026"
+          },
+          {
+            "claim": "Houston has had damaging December severe weather before: the National Weather Service says a Dec. 23, 2002 combination of abundant low-level moisture, a strong upper-level storm system and a warm front produced nearly 50 severe-weather events across southeast Texas.",
+            "figure": "Nearly 50 severe-weather events",
+            "source_url": "https://www.weather.gov/hgx/severe_events_december",
+            "date": "Dec. 23, 2002"
+          },
+          {
+            "claim": "The National Weather Service also records a Dec. 25, 2012 severe-storm episode in which a storm produced an EF-3 tornado near Pennington in Trinity County and thunderstorm winds estimated as high as 75 mph damaged areas including near Splendora and Kingwood.",
+            "figure": "EF-3; wind gusts estimated as high as 75 mph",
+            "source_url": "https://www.weather.gov/hgx/severe_events_december",
+            "date": "Dec. 25, 2012"
+          },
+          {
+            "claim": "A Texas weather outlet described the current setup as a cool-season storm pattern and linked its expectation of more such setups this winter to El Ni\u00f1o, but that is the outlet's seasonal assessment rather than evidence of a long-term climate trend.",
+            "figure": "",
+            "source_url": "https://texasstormchasers.com/forecast/texas-weather-roundup-2026-12-01-shorts-weather-east-texas-severe-thursday",
+            "date": "Dec. 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I looked in the local forecast coverage and the National Weather Service material returned in these searches but did not find a confirmed, point-specific probability that a severe storm would affect Houston. The risk-category label is not the same as an individual resident's odds.",
+          "The reviewed material did not establish a final storm arrival time, exact rainfall total, or which Houston-area neighborhoods would experience the strongest impacts; forecasters said timing and storm energy remained uncertain.",
+          "I did not find a sourced long-term climate trend explaining this particular storm threat. The seasonal El Ni\u00f1o connection was an outlet's forecast framing, not an attribution finding."
+        ],
+        "sources": [
+          {
+            "title": "Houston | Geography, History, Weather, & Points of Interest | Britannica",
+            "url": "https://www.britannica.com/place/Houston"
+          },
+          {
+            "title": "City of Houston eGovernment Center > Facts and Figures",
+            "url": "https://www.houstontx.gov/abouthouston/houstonfacts.html"
+          },
+          {
+            "title": "Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle",
+            "url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php"
+          },
+          {
+            "title": "Weather Impact Alert: Strong thunderstorms possible in Houston Thursday and Thursday night | khou.com",
+            "url": "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203"
+          },
+          {
+            "title": "Storms possible on Thursday along with widespread showers",
+            "url": "https://spacecityweather.com/storms-possible-on-thursday-along-with-widespread-showers"
+          },
+          {
+            "title": "December Severe Weather Events",
+            "url": "https://www.weather.gov/hgx/severe_events_december"
+          },
+          {
+            "title": "Severe storms Thursday for East Texas, another round Saturday",
+            "url": "https://texasstormchasers.com/forecast/texas-weather-roundup-2026-12-01-shorts-weather-east-texas-severe-thursday"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "numbers",
+        "answer": "The figures support a forecast of wet, potentially disruptive weather, not a certainty that every Houston location will get severe storms: Space City Weather put most-area rainfall at about half an inch to an inch, while KHOU and the Chronicle described the severe threats as possible and geographically stronger north or east of Houston. The Chronicle\u2019s comparison says Wednesday\u2019s possible 78\u00b0F high would be 10\u00b0F above normal, setting up the mild-weather contrast. The cited reports do not establish exact Thursday storm probabilities, hail size, or wind-damage speeds for Houston; viewers should check updated local alerts and allow for possible commute impacts.\n- Space City Weather forecast that most of the Houston region would receive 0.5 to 1.0 inch of rain Thursday, with higher totals more likely inland. [0.5\u20131.0 inch of rain across most of the region] (Thursday, Dec. 3, 2026; publication date not shown) Source: Storms possible on Thursday along with widespread showers <https://spacecityweather.com/storms-possible-on-thursday-along-with-widespread-showers/>\n- The Houston Chronicle reported that areas along and east of Interstate 45 faced a low-end excessive-rainfall risk on Thursday. [Level 1 of 4] (Published Dec. 2, 2026; forecast for Thursday, Dec. 3, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- A Nov. 30 report said the National Weather Service outlook gave Houston at least a 15% chance of severe weather Thursday. [At least 15% chance of severe weather] (Published Nov. 30, 2026; outlook for Thursday, Dec. 3, 2026) Source: Meteorologist warns about 'storm of the week' as storm forecast for Southern California could extend as far as east as Mississippi <https://www.rocketcitynow.com/article/news/nation-world/excessive-rainfall-storm-of-the-week-los-angeles/507-075c208c-1d90-4d92-97b6-c89d2d22ab84>\n- The Chronicle forecast Houston\u2019s Wednesday high could reach 78\u00b0F, which it said was 10\u00b0F warmer than normal for Dec. 2. [78\u00b0F; 10\u00b0F above normal] (Published Dec. 2, 2026; forecast for Wednesday, Dec. 2, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- The Chronicle forecast Wednesday afternoon wind gusts could reach 25 mph. [Gusts up to 25 mph] (Published Dec. 2, 2026; forecast for Wednesday, Dec. 2, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- Space City Weather forecast Wednesday highs in the mid-to-upper 70s and afternoon wind gusts possibly reaching 25 mph. [Mid-to-upper 70s; gusts up to 25 mph] (Wednesday before the Thursday storm; publication date not shown) Source: Storms possible on Thursday along with widespread showers <https://spacecityweather.com/storms-possible-on-thursday-along-with-widespread-showers/>\n- The Chronicle forecast Thursday\u2019s Houston temperature could reach 81\u00b0F, with southerly winds of 10 to 15 mph and gusts up to 30 mph. [81\u00b0F; winds 10\u201315 mph; gusts up to 30 mph] (Published Dec. 2, 2026; forecast for Thursday, Dec. 3, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- The Chronicle forecast Thursday night\u2019s low could be 65\u00b0F. [65\u00b0F] (Published Dec. 2, 2026; forecast for Thursday night, Dec. 3, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- KHOU said Friday\u2019s rain chance was expected to drop to 30% after Thursday\u2019s storms. [30% rain chance] (Published Nov. 30, 2026; forecast for Friday, Dec. 4, 2026) Source: Weather Impact Alert: Strong thunderstorms possible in Houston Thursday and Thursday night | khou.com <https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203>\nNot found: I could not verify the Houston-area severe-weather probability or risk category directly against a Storm Prediction Center outlook page in the sources available in this search. The 15% figure above is as reported by Rocket City Now, not independently confirmed here from the SPC.; The sources opened did not give a numerical hail size, damaging-wind speed, tornado probability, or Houston-specific probability of heavy rain for Thursday. They describe those hazards qualitatively.; I found no cited ordinary-person comparison for the forecast 0.5\u20131.0 inch of rain in these sources. The Chronicle does provide a temperature comparison: Wednesday\u2019s possible 78\u00b0F high was reported as 10\u00b0F above normal.",
+        "findings": [
+          {
+            "claim": "Space City Weather forecast that most of the Houston region would receive 0.5 to 1.0 inch of rain Thursday, with higher totals more likely inland.",
+            "figure": "0.5\u20131.0 inch of rain across most of the region",
+            "source_url": "https://spacecityweather.com/storms-possible-on-thursday-along-with-widespread-showers/",
+            "date": "Thursday, Dec. 3, 2026; publication date not shown"
+          },
+          {
+            "claim": "The Houston Chronicle reported that areas along and east of Interstate 45 faced a low-end excessive-rainfall risk on Thursday.",
+            "figure": "Level 1 of 4",
+            "source_url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+            "date": "Published Dec. 2, 2026; forecast for Thursday, Dec. 3, 2026"
+          },
+          {
+            "claim": "A Nov. 30 report said the National Weather Service outlook gave Houston at least a 15% chance of severe weather Thursday.",
+            "figure": "At least 15% chance of severe weather",
+            "source_url": "https://www.rocketcitynow.com/article/news/nation-world/excessive-rainfall-storm-of-the-week-los-angeles/507-075c208c-1d90-4d92-97b6-c89d2d22ab84",
+            "date": "Published Nov. 30, 2026; outlook for Thursday, Dec. 3, 2026"
+          },
+          {
+            "claim": "The Chronicle forecast Houston\u2019s Wednesday high could reach 78\u00b0F, which it said was 10\u00b0F warmer than normal for Dec. 2.",
+            "figure": "78\u00b0F; 10\u00b0F above normal",
+            "source_url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+            "date": "Published Dec. 2, 2026; forecast for Wednesday, Dec. 2, 2026"
+          },
+          {
+            "claim": "The Chronicle forecast Wednesday afternoon wind gusts could reach 25 mph.",
+            "figure": "Gusts up to 25 mph",
+            "source_url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+            "date": "Published Dec. 2, 2026; forecast for Wednesday, Dec. 2, 2026"
+          },
+          {
+            "claim": "Space City Weather forecast Wednesday highs in the mid-to-upper 70s and afternoon wind gusts possibly reaching 25 mph.",
+            "figure": "Mid-to-upper 70s; gusts up to 25 mph",
+            "source_url": "https://spacecityweather.com/storms-possible-on-thursday-along-with-widespread-showers/",
+            "date": "Wednesday before the Thursday storm; publication date not shown"
+          },
+          {
+            "claim": "The Chronicle forecast Thursday\u2019s Houston temperature could reach 81\u00b0F, with southerly winds of 10 to 15 mph and gusts up to 30 mph.",
+            "figure": "81\u00b0F; winds 10\u201315 mph; gusts up to 30 mph",
+            "source_url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+            "date": "Published Dec. 2, 2026; forecast for Thursday, Dec. 3, 2026"
+          },
+          {
+            "claim": "The Chronicle forecast Thursday night\u2019s low could be 65\u00b0F.",
+            "figure": "65\u00b0F",
+            "source_url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+            "date": "Published Dec. 2, 2026; forecast for Thursday night, Dec. 3, 2026"
+          },
+          {
+            "claim": "KHOU said Friday\u2019s rain chance was expected to drop to 30% after Thursday\u2019s storms.",
+            "figure": "30% rain chance",
+            "source_url": "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+            "date": "Published Nov. 30, 2026; forecast for Friday, Dec. 4, 2026"
+          }
+        ],
+        "unknown": [
+          "I could not verify the Houston-area severe-weather probability or risk category directly against a Storm Prediction Center outlook page in the sources available in this search. The 15% figure above is as reported by Rocket City Now, not independently confirmed here from the SPC.",
+          "The sources opened did not give a numerical hail size, damaging-wind speed, tornado probability, or Houston-specific probability of heavy rain for Thursday. They describe those hazards qualitatively.",
+          "I found no cited ordinary-person comparison for the forecast 0.5\u20131.0 inch of rain in these sources. The Chronicle does provide a temperature comparison: Wednesday\u2019s possible 78\u00b0F high was reported as 10\u00b0F above normal."
+        ],
+        "sources": [
+          {
+            "title": "Storms possible on Thursday along with widespread showers",
+            "url": "https://spacecityweather.com/storms-possible-on-thursday-along-with-widespread-showers/"
+          },
+          {
+            "title": "Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle",
+            "url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php"
+          },
+          {
+            "title": "Meteorologist warns about 'storm of the week' as storm forecast for Southern California could extend as far as east as Mississippi",
+            "url": "https://www.rocketcitynow.com/article/news/nation-world/excessive-rainfall-storm-of-the-week-los-angeles/507-075c208c-1d90-4d92-97b6-c89d2d22ab84"
+          },
+          {
+            "title": "Weather Impact Alert: Strong thunderstorms possible in Houston Thursday and Thursday night | khou.com",
+            "url": "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "people",
+        "answer": "The reported people-facing risk is not a confirmed impact: it is possible flooding and hazardous driving that could disrupt the Thursday evening or Friday morning commute, alongside a forecast risk of damaging winds, hail, or an isolated tornado. The 15% figure is a probability of severe weather within 25 miles of a point in the highlighted area, not a guarantee that a storm will hit any particular person or neighborhood. The sources reviewed did not document an individual case or include a named expert quote; viewers should treat the timing and local effects as unsettled and check updated local alerts before travel.\n- Click2Houston reported that the Storm Prediction Center had placed much of Southeast Texas in a Thursday severe-weather risk area, with a 15% probability of severe weather occurring within 25 miles of any point in the highlighted area. [15% probability within 25 miles of any given point] (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\n- The reported potential hazards included damaging wind gusts, large hail and isolated tornadoes; the article said the threats\u2019 extent and intensity were not yet clear. (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\n- For residents, the concrete concern reported was that heavy downpours could cause street flooding and difficult driving, potentially affecting Thursday\u2019s evening commute and Friday morning\u2019s commute. (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\n- Click2Houston identified Thursday afternoon and evening as a possible severe-weather window, while warning storms could continue into Friday morning and that timing could change. (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\n- The forecast explanation was a storm system approaching from near California and an accompanying cold front, with southerly winds bringing warm, moisture-rich Gulf air into Southeast Texas. [The system was reported to be more than 1,000 miles away] (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\n- Space City Weather forecast widespread rain Thursday and Thursday night, while describing severe hazards as speculative rather than certain. [Estimated rainfall of 0.5 to 1 inch for most of the region] Source: As 'severe' drought lingers over part of the Houston region ... <https://spacecityweather.com/as-severe-drought-lingers-over-part-of-the-houston-region-some-rain-is-on-the-horizon/>\n- Click2Houston said forecast models differed on how quickly the system would move through the region, so the threat could arrive earlier Thursday or extend into Friday if the front slowed or stalled. (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\nNot found: I looked for a documented individual, household, workplace, school, or community already affected by this particular storm threat. The Click2Houston and Space City Weather pages opened describe a forecast threat, not a documented impact or case.; I looked for a quote from a named meteorologist or official in the opened coverage. The relevant passages give forecast information but do not provide a named expert quotation.; The opened sources do not quantify how many people, roads, workplaces, or commutes could be affected, or provide a specific flooded road, closure, or confirmed commute disruption.; The Space City Weather page text available here does not state its publication date, so I cannot assign one from the source.",
+        "findings": [
+          {
+            "claim": "Click2Houston reported that the Storm Prediction Center had placed much of Southeast Texas in a Thursday severe-weather risk area, with a 15% probability of severe weather occurring within 25 miles of any point in the highlighted area.",
+            "figure": "15% probability within 25 miles of any given point",
+            "source_url": "https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "The reported potential hazards included damaging wind gusts, large hail and isolated tornadoes; the article said the threats\u2019 extent and intensity were not yet clear.",
+            "figure": "",
+            "source_url": "https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "For residents, the concrete concern reported was that heavy downpours could cause street flooding and difficult driving, potentially affecting Thursday\u2019s evening commute and Friday morning\u2019s commute.",
+            "figure": "",
+            "source_url": "https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "Click2Houston identified Thursday afternoon and evening as a possible severe-weather window, while warning storms could continue into Friday morning and that timing could change.",
+            "figure": "",
+            "source_url": "https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "The forecast explanation was a storm system approaching from near California and an accompanying cold front, with southerly winds bringing warm, moisture-rich Gulf air into Southeast Texas.",
+            "figure": "The system was reported to be more than 1,000 miles away",
+            "source_url": "https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "Space City Weather forecast widespread rain Thursday and Thursday night, while describing severe hazards as speculative rather than certain.",
+            "figure": "Estimated rainfall of 0.5 to 1 inch for most of the region",
+            "source_url": "https://spacecityweather.com/as-severe-drought-lingers-over-part-of-the-houston-region-some-rain-is-on-the-horizon/",
+            "date": ""
+          },
+          {
+            "claim": "Click2Houston said forecast models differed on how quickly the system would move through the region, so the threat could arrive earlier Thursday or extend into Friday if the front slowed or stalled.",
+            "figure": "",
+            "source_url": "https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country",
+            "date": "November 30, 2026"
+          }
+        ],
+        "unknown": [
+          "I looked for a documented individual, household, workplace, school, or community already affected by this particular storm threat. The Click2Houston and Space City Weather pages opened describe a forecast threat, not a documented impact or case.",
+          "I looked for a quote from a named meteorologist or official in the opened coverage. The relevant passages give forecast information but do not provide a named expert quotation.",
+          "The opened sources do not quantify how many people, roads, workplaces, or commutes could be affected, or provide a specific flooded road, closure, or confirmed commute disruption.",
+          "The Space City Weather page text available here does not state its publication date, so I cannot assign one from the source."
+        ],
+        "sources": [
+          {
+            "title": "Houston severe weather threat Thursday: Tracking a storm system moving across the country",
+            "url": "https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country"
+          },
+          {
+            "title": "As 'severe' drought lingers over part of the Houston region ...",
+            "url": "https://spacecityweather.com/as-severe-drought-lingers-over-part-of-the-houston-region-some-rain-is-on-the-horizon/"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "counter",
+        "answer": "The reporting supports a real but conditional Thursday severe-weather concern: the outlook\u2019s 15% is an area-based probability, not a promise of storms at a particular Houston address, and the listed hazards include wind, hail, isolated tornadoes and locally heavy rain. The non-obvious contrast is that Wednesday\u2019s mild, increasingly humid Gulf-influenced weather is part of the setup for the approaching front, while expected capping and modest instability offer reasons not to treat every storm scenario as certain. Timing\u2014and whether impacts stretch into Friday\u2014remained unsettled in the sources reviewed, so viewers should check updated local forecasts and alerts before travel.\n- The Storm Prediction Center\u2019s outlook placed much of Southeast Texas in a 15% severe-weather probability area for Thursday, defined as the chance of severe weather occurring within 25 miles of a point in the highlighted area\u2014not a 15% chance that every Houston location will be hit. [15% within 25 miles of a point] (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\n- The reported severe-storm hazards are damaging wind gusts, large hail and isolated or brief tornadoes; locally heavy rain could also cause street flooding if high rain rates persist, especially in urban and low-lying areas. (December 2, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- The National Weather Service forecast cited by the Chronicle said storms could form ahead of the cold front late Thursday morning into the afternoon, with the environment more supportive of strong to severe storms in the afternoon and evening. (December 2, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- Forecast timing remained unsettled: Click2Houston reported differences among models, with a faster system potentially bringing storms earlier Thursday and a slower or stalled front potentially extending the threat into Friday. (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\n- The storm setup described in the reporting involves Gulf moisture flowing north ahead of an approaching system and cold front, which can help fuel storms; Click2Houston said temperatures were expected to reach the upper 70s Wednesday as humidity increased. [Upper 70s Wednesday] (November 30, 2026) Source: Houston severe weather threat Thursday: Tracking a storm system moving across the country <https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country>\n- Wednesday was forecast to be mild, with a high possibly reaching 78\u00b0F, southeast winds strengthening to 10\u201315 mph in the afternoon and gusts up to 25 mph; the Chronicle said 78\u00b0F would be 10\u00b0F above normal for December 2 in Houston. [78\u00b0F; 10\u201315 mph winds; gusts up to 25 mph; 10\u00b0F above normal] (December 2, 2026) Source: Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle <https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php>\n- The outlook text said capping was expected to limit surface-based storm development on Wednesday, although elevated storms could develop late that night in parts of Texas; it described the forecast instability as relatively modest. (November 29, 2026) Source: Outlook for Thursday, December 3 | Severe Weather Outlook <https://www.severeweatheroutlook.com/2026-12-03>\n- The outlook listed a 15% area for Thursday, but said predictability was too low to assign probabilities for Friday, when some severe threat might continue in parts of the Southeast. [15% Thursday; no Friday probability assigned] (November 29, 2026) Source: Outlook for Thursday, December 3 | Severe Weather Outlook <https://www.severeweatheroutlook.com/2026-12-03>\nNot found: I did not find a specific rainfall-total forecast, flood-probability figure, or quantified hail, wind, or tornado probabilities in the pages reviewed (Click2Houston, Houston Chronicle, and the outlook text).; The reviewed sources do not specify which Houston-area counties or neighborhoods face the greatest risk, or give a precise storm arrival time for individual locations.; I found forecast-model timing uncertainty, but not a clearly documented disagreement between named forecasters or agencies about whether storms would occur.",
+        "findings": [
+          {
+            "claim": "The Storm Prediction Center\u2019s outlook placed much of Southeast Texas in a 15% severe-weather probability area for Thursday, defined as the chance of severe weather occurring within 25 miles of a point in the highlighted area\u2014not a 15% chance that every Houston location will be hit.",
+            "figure": "15% within 25 miles of a point",
+            "source_url": "https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "The reported severe-storm hazards are damaging wind gusts, large hail and isolated or brief tornadoes; locally heavy rain could also cause street flooding if high rain rates persist, especially in urban and low-lying areas.",
+            "figure": "",
+            "source_url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+            "date": "December 2, 2026"
+          },
+          {
+            "claim": "The National Weather Service forecast cited by the Chronicle said storms could form ahead of the cold front late Thursday morning into the afternoon, with the environment more supportive of strong to severe storms in the afternoon and evening.",
+            "figure": "",
+            "source_url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+            "date": "December 2, 2026"
+          },
+          {
+            "claim": "Forecast timing remained unsettled: Click2Houston reported differences among models, with a faster system potentially bringing storms earlier Thursday and a slower or stalled front potentially extending the threat into Friday.",
+            "figure": "",
+            "source_url": "https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "The storm setup described in the reporting involves Gulf moisture flowing north ahead of an approaching system and cold front, which can help fuel storms; Click2Houston said temperatures were expected to reach the upper 70s Wednesday as humidity increased.",
+            "figure": "Upper 70s Wednesday",
+            "source_url": "https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country",
+            "date": "November 30, 2026"
+          },
+          {
+            "claim": "Wednesday was forecast to be mild, with a high possibly reaching 78\u00b0F, southeast winds strengthening to 10\u201315 mph in the afternoon and gusts up to 25 mph; the Chronicle said 78\u00b0F would be 10\u00b0F above normal for December 2 in Houston.",
+            "figure": "78\u00b0F; 10\u201315 mph winds; gusts up to 25 mph; 10\u00b0F above normal",
+            "source_url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+            "date": "December 2, 2026"
+          },
+          {
+            "claim": "The outlook text said capping was expected to limit surface-based storm development on Wednesday, although elevated storms could develop late that night in parts of Texas; it described the forecast instability as relatively modest.",
+            "figure": "",
+            "source_url": "https://www.severeweatheroutlook.com/2026-12-03",
+            "date": "November 29, 2026"
+          },
+          {
+            "claim": "The outlook listed a 15% area for Thursday, but said predictability was too low to assign probabilities for Friday, when some severe threat might continue in parts of the Southeast.",
+            "figure": "15% Thursday; no Friday probability assigned",
+            "source_url": "https://www.severeweatheroutlook.com/2026-12-03",
+            "date": "November 29, 2026"
+          }
+        ],
+        "unknown": [
+          "I did not find a specific rainfall-total forecast, flood-probability figure, or quantified hail, wind, or tornado probabilities in the pages reviewed (Click2Houston, Houston Chronicle, and the outlook text).",
+          "The reviewed sources do not specify which Houston-area counties or neighborhoods face the greatest risk, or give a precise storm arrival time for individual locations.",
+          "I found forecast-model timing uncertainty, but not a clearly documented disagreement between named forecasters or agencies about whether storms would occur."
+        ],
+        "sources": [
+          {
+            "title": "Houston severe weather threat Thursday: Tracking a storm system moving across the country",
+            "url": "https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country"
+          },
+          {
+            "title": "Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle",
+            "url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php"
+          },
+          {
+            "title": "Outlook for Thursday, December 3 | Severe Weather Outlook",
+            "url": "https://www.severeweatheroutlook.com/2026-12-03"
+          }
+        ],
+        "dropped_uncited": 0
+      }
+    ],
+    "sources": [
+      {
+        "title": "NWS warns Clear Lake area of severe storms Thursday",
+        "url": "https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k"
+      },
+      {
+        "title": "Houston | Geography, History, Weather, & Points of Interest | Britannica",
+        "url": "https://www.britannica.com/place/Houston"
+      },
+      {
+        "title": "City of Houston eGovernment Center > Facts and Figures",
+        "url": "https://www.houstontx.gov/abouthouston/houstonfacts.html"
+      },
+      {
+        "title": "Severe weather risk in Houston emerges this week. What storm threats are coming? - Houston Chronicle",
+        "url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php"
+      },
+      {
+        "title": "Weather Impact Alert: Strong thunderstorms possible in Houston Thursday and Thursday night | khou.com",
+        "url": "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203"
+      },
+      {
+        "title": "Storms possible on Thursday along with widespread showers",
+        "url": "https://spacecityweather.com/storms-possible-on-thursday-along-with-widespread-showers"
+      },
+      {
+        "title": "December Severe Weather Events",
+        "url": "https://www.weather.gov/hgx/severe_events_december"
+      },
+      {
+        "title": "Severe storms Thursday for East Texas, another round Saturday",
+        "url": "https://texasstormchasers.com/forecast/texas-weather-roundup-2026-12-01-shorts-weather-east-texas-severe-thursday"
+      },
+      {
+        "title": "Storms possible on Thursday along with widespread showers",
+        "url": "https://spacecityweather.com/storms-possible-on-thursday-along-with-widespread-showers/"
+      },
+      {
+        "title": "Meteorologist warns about 'storm of the week' as storm forecast for Southern California could extend as far as east as Mississippi",
+        "url": "https://www.rocketcitynow.com/article/news/nation-world/excessive-rainfall-storm-of-the-week-los-angeles/507-075c208c-1d90-4d92-97b6-c89d2d22ab84"
+      },
+      {
+        "title": "Houston severe weather threat Thursday: Tracking a storm system moving across the country",
+        "url": "https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country"
+      },
+      {
+        "title": "As 'severe' drought lingers over part of the Houston region ...",
+        "url": "https://spacecityweather.com/as-severe-drought-lingers-over-part-of-the-houston-region-some-rain-is-on-the-horizon/"
+      },
+      {
+        "title": "Outlook for Thursday, December 3 | Severe Weather Outlook",
+        "url": "https://www.severeweatheroutlook.com/2026-12-03"
+      }
+    ],
+    "searches": [
+      "site:weather.gov Houston Thursday storms December 3 2026 forecast storm prediction center",
+      "Houston Thursday December 3 2026 storms forecast severe weather SPC outlook",
+      "Houston Thursday storms Wednesday mild breezy Thursday December 3 2026 forecast NWS Houston",
+      "Houston storm Thursday December 3 2026 downpours damaging weather uncertainty forecast NWS",
+      "Houston Thursday storms December 3 2026 KHOU commute heavy downpours",
+      "site:click2houston.com Houston severe weather threat Thursday tracking storm system Thursday",
+      "site:khou.com Houston Thursday storms gusty winds hail isolated tornado risk heavy downpours commute",
+      "Houston city official location area founded population Gulf of Mexico geography climate official",
+      "Houston severe weather history December tornadoes climate Gulf moisture seasonal severe storms NOAA Texas",
+      "Houston Thursday December 3 2026 Storm Prediction Center outlook risk area probability",
+      "site:weather.gov/hgx December 3 2026 Houston Thursday storms forecast",
+      "Houston Thursday December 3 2026 storms forecast NWS Houston severe weather Thursday",
+      "Houston severe weather threat Thursday Dec 3 2026 downpours damaging weather cause cold front storm system",
+      "site:spacecityweather.com Houston storms Thursday December 3 2026 forecast",
+      "site:spacecityweather.com Houston storms Thursday warm weekend Wednesday breezy",
+      "Houston Thursday Dec 3 2026 storm risk rainfall probability SPC outlook numbers",
+      "KHOU Houston Thursday storms gusty winds hail isolated tornado risk December 3 2026 numbers",
+      "Houston Thursday storm threat commute rainfall expected inches probability December 3 2026 NWS",
+      "Houston storms Thursday December 3 2026 commute expert quote people affected flood advisory",
+      "site:click2houston.com Houston severe weather Thursday December 3 2026 storm threat",
+      "site:khou.com Houston Thursday storms downpours commute December 3 2026 Weather Impact Alert",
+      "site:spacecityweather.com Houston Thursday storms December 3 2026 rainfall inches forecast",
+      "site:spacecityweather.com Houston storms Thursday unusually warm weekend December 2026"
+    ],
+    "pages_read": [
+      "https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country",
+      "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+      "https://www.severeweatheroutlook.com/2026-12-03",
+      "https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k",
+      "https://www.weather.gov/hgx/severe/events/forecasts",
+      "https://www.weather.gov/hgx",
+      "https://www.chron.com/weather/article/severe-storms-hail-cold-front-texas-forecast-22557366.php",
+      "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+      "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+      "https://spacecityweather.com/storms-possible-on-thursday-along-with-widespread-showers",
+      "https://www.weather.gov/hgx/severe_events_december",
+      "https://www.severeweatheroutlook.com/2026-12-03",
+      "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+      "https://spacecityweather.com/storms-possible-on-thursday-along-with-widespread-showers/",
+      "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+      "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+      "https://www.rocketcitynow.com/article/news/nation-world/excessive-rainfall-storm-of-the-week-los-angeles/507-075c208c-1d90-4d92-97b6-c89d2d22ab84",
+      "https://www.houstontx.gov/abouthouston/houstonfacts.html",
+      "https://www.weather.gov/hgx/severe_events_december",
+      "https://www.tshaonline.org/handbook/entries/houston-tx",
+      "https://texasstormchasers.com/forecast/texas-weather-roundup-2026-12-01-shorts-weather-east-texas-severe-thursday",
+      "https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country",
+      "https://www.click2houston.com/weather/2026/12/01/houston-weather-outlook-sunshine-warmer-temperatures-and-a-stormy-thursday-ahead",
+      "https://spacecityweather.com/as-severe-drought-lingers-over-part-of-the-houston-region-some-rain-is-on-the-horizon/",
+      "https://spacecityweather.com/2026/11/",
+      "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+      "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+      "https://www.britannica.com/place/Houston",
+      "https://www.weather.gov/hgx/severe_events_december"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "A cold front was forecast to bring showers and thunderstorms to the Houston-Galveston region on Thursday, December 3, 2026.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Greater Clear Lake News",
+          "url": "https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F1"
+        },
+        {
+          "claim": "The forecast allowed for locally heavy rain and strong or severe storms from Thursday into early Friday, December 4, but said timing and storm strength were uncertain.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Greater Clear Lake News",
+          "url": "https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "The reported setup was humid air over east Texas and the Lower Mississippi Valley beneath strengthening winds aloft, ahead of an approaching cold front; uncertainty about surface instability could affect storm strength.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Greater Clear Lake News",
+          "url": "https://greaterclearlakenews.com/articles/nws-warns-clear-lake-area-of-severe-storms-thursday-mx4ji10k",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F3"
+        },
+        {
+          "claim": "A forecast cited by the Houston Chronicle put Wednesday's Houston high near 78\u00b0F, which it said was 10\u00b0F above normal for December 2.",
+          "figure": "78\u00b0F; 10\u00b0F above normal",
+          "comparison": "10\u00b0F above normal",
+          "kind": "number",
+          "source": "Houston Chronicle",
+          "url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+          "date": "December 2, 2026 forecast",
+          "confidence": "reported",
+          "id": "F4"
+        },
+        {
+          "claim": "Wednesday's Houston forecast included southeast winds strengthening to 10\u201315 mph, with gusts up to 25 mph.",
+          "figure": "10\u201315 mph; gusts up to 25 mph",
+          "comparison": "",
+          "kind": "number",
+          "source": "Houston Chronicle",
+          "url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+          "date": "December 2, 2026 forecast",
+          "confidence": "reported",
+          "id": "F5"
+        },
+        {
+          "claim": "The Houston Chronicle forecast a Level 2 of 5 severe-storm risk in areas north and east of Houston, and said areas north of Interstate 10 had a better chance of stronger storms.",
+          "figure": "Level 2 of 5",
+          "comparison": "",
+          "kind": "number",
+          "source": "Houston Chronicle",
+          "url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+          "date": "December 2, 2026",
+          "confidence": "reported",
+          "id": "F6"
+        },
+        {
+          "claim": "Click2Houston reported a 15% probability of severe weather within 25 miles of any point in the highlighted Southeast Texas risk area; that is not a 15% chance of a storm at every Houston address.",
+          "figure": "15%",
+          "comparison": "Within 25 miles of a point in the highlighted area",
+          "kind": "number",
+          "source": "Click2Houston",
+          "url": "https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F7"
+        },
+        {
+          "claim": "The reported possible severe-weather hazards included damaging winds, large hail and isolated tornadoes, as well as locally heavy rain.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "KHOU",
+          "url": "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+          "date": "Forecast for Thursday, December 3, 2026",
+          "confidence": "reported",
+          "id": "F8"
+        },
+        {
+          "claim": "Space City Weather forecast 0.5 to 1.0 inch of rain across most of the Houston region on Thursday, with higher totals more likely inland.",
+          "figure": "0.5\u20131.0 inch",
+          "comparison": "Across most of the region; higher totals more likely inland",
+          "kind": "number",
+          "source": "Space City Weather",
+          "url": "https://spacecityweather.com/storms-possible-on-thursday-along-with-widespread-showers/",
+          "date": "Forecast for Thursday, December 3, 2026",
+          "confidence": "estimate",
+          "id": "F9"
+        },
+        {
+          "claim": "The Houston Chronicle reported a Level 1 of 4 excessive-rainfall risk along and east of Interstate 45.",
+          "figure": "Level 1 of 4",
+          "comparison": "",
+          "kind": "number",
+          "source": "Houston Chronicle",
+          "url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+          "date": "Forecast for Thursday, December 3, 2026",
+          "confidence": "reported",
+          "id": "F10"
+        },
+        {
+          "claim": "The Houston Chronicle reported that storms could form ahead of the cold front late Thursday morning into the afternoon, with the environment more supportive of strong or severe storms in the afternoon and evening.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Houston Chronicle",
+          "url": "https://www.houstonchronicle.com/news/houston-weather/forecast/article/wednesday-mild-then-severe-weather-risk-thursday-22558218.php",
+          "date": "December 2, 2026",
+          "confidence": "reported",
+          "id": "F11"
+        },
+        {
+          "claim": "Click2Houston reported that heavy downpours could cause street flooding and difficult driving, potentially affecting Thursday's evening and Friday morning commutes.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "Click2Houston",
+          "url": "https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F12"
+        },
+        {
+          "claim": "KHOU advised viewers to allow extra travel time, have a reliable way to receive severe-weather alerts, including overnight, and never drive through water over a road.",
+          "figure": "",
+          "comparison": "",
+          "kind": "consequence",
+          "source": "KHOU",
+          "url": "https://www.khou.com/article/weather/weather-impact-houston-forecast/285-c8c0be06-0753-42b0-a4b9-d5863effb203",
+          "date": "Forecast published November 30, 2026",
+          "confidence": "reported",
+          "id": "F13"
+        },
+        {
+          "claim": "Click2Houston reported that forecast models differed on how quickly the system would move, so storms could arrive earlier Thursday or the threat could extend into Friday if the front slowed or stalled.",
+          "figure": "",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Click2Houston",
+          "url": "https://www.click2houston.com/weather/2026/11/30/houston-severe-weather-threat-thursday-tracking-a-storm-system-moving-across-the-country",
+          "date": "November 30, 2026",
+          "confidence": "reported",
+          "id": "F14"
+        },
+        {
+          "claim": "The reviewed reports did not establish a precise neighborhood-level forecast, a specific Houston-area storm arrival time, or a numeric probability that severe weather would affect a particular address.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "",
+          "url": "",
+          "date": "As of December 2, 2026",
+          "confidence": "reported",
+          "id": "F15"
+        }
+      ],
+      "answers": [
+        {
+          "id": "risk",
+          "answer": "The risk is that Thursday's approaching cold front may bring heavy rain and severe storms, including damaging winds, large hail or an isolated tornado, with downpours potentially flooding streets and making driving difficult.",
+          "fact_ids": [
+            "F1",
+            "F2",
+            "F8",
+            "F12"
+          ]
+        },
+        {
+          "id": "who",
+          "answer": "The forecast covers the Houston-Galveston region, with a higher chance of stronger storms reported north and east of Houston, especially north of Interstate 10, and a low-end excessive-rainfall risk along and east of Interstate 45.",
+          "fact_ids": [
+            "F1",
+            "F6",
+            "F10"
+          ]
+        },
+        {
+          "id": "size",
+          "answer": "Click2Houston reported a 15% severe-weather probability within 25 miles of a point in the highlighted risk area, Space City Weather forecast 0.5\u20131.0 inch of rain across most of the region, and Houston was placed in a Level 2 of 5 storm risk north and east of the city, with a Level 1 of 4 excessive-rainfall risk along and east of Interstate 45.",
+          "fact_ids": [
+            "F6",
+            "F7",
+            "F9",
+            "F10"
+          ]
+        },
+        {
+          "id": "why",
+          "answer": "The forecast setup is humid air and strengthening winds aloft ahead of an approaching cold front, with moisture flowing north from the Gulf as the storm system approaches.",
+          "fact_ids": [
+            "F3"
+          ]
+        },
+        {
+          "id": "you",
+          "answer": "Check updated local forecasts and alerts, keep a reliable way to receive warnings, allow extra travel time, and never drive through water over a road.",
+          "fact_ids": [
+            "F13"
+          ]
+        },
+        {
+          "id": "myth",
+          "answer": "The forecast is a risk, not a guarantee: the reported 15% figure applies within 25 miles of a point in the highlighted area, not to every Houston address, and timing and local impacts remain uncertain.",
+          "fact_ids": [
+            "F2",
+            "F7",
+            "F15"
+          ]
+        },
+        {
+          "id": "next",
+          "answer": "Storms were forecast for Thursday, possibly continuing into early Friday, but their exact timing, strength and neighborhood-level impacts remained uncertain; whether they occurred and caused impacts was not yet known.",
+          "fact_ids": [
+            "F2",
+            "F11",
+            "F14",
+            "F15"
+          ]
+        }
+      ],
+      "connections": [
+        "F3 -> F1: humid air, stronger winds aloft and the approaching front are the reported setup for Thursday's showers and thunderstorms.",
+        "F4 -> F3: the forecasted mild Wednesday and strengthening southeast winds accompany the moisture increase ahead of the storm system.",
+        "F8 -> F12: the forecasted downpours create the reported possibility of street flooding and difficult driving.",
+        "F11 -> F12: the possible Thursday afternoon and evening storm period overlaps the commute windows identified as potentially disruptive."
+      ],
+      "surprise": "The reported 15% severe-weather probability is measured within 25 miles of a point in the highlighted area; it is not a 15% chance that a storm will hit every Houston address.",
+      "human_stake": "A person driving during Thursday's evening or Friday morning commute could face heavy downpours, street flooding and difficult driving, though no impacts were confirmed in the notes.",
+      "viewer_relevance": "The forecast could affect travel and safety in the Houston area on Thursday, so checking updated alerts and allowing extra travel time may help viewers respond to changing conditions.",
+      "open_questions": [
+        "What exact storm arrival time and neighborhood-level impacts will the updated Houston-area forecast show?",
+        "Will storms occur, and what impacts, if any, will they cause?"
+      ],
+      "visual_world": [
+        "A weather forecast map showing the Houston-Galveston region",
+        "A cold front advancing on a regional forecast map",
+        "Gulf water and humid air moving inland",
+        "Wind moving trees and flags",
+        "Rain falling on a Houston street",
+        "Water collecting along a roadway",
+        "Cars slowing on a wet road",
+        "A phone displaying a severe-weather alert",
+        "A driver checking a travel route before leaving"
+      ],
+      "follow_up": [
+        {
+          "desk": "forecast_update",
+          "task": "Check the latest National Weather Service Houston-Galveston forecast, Storm Prediction Center outlook, and local alerts for updated timing, risk areas, rainfall estimates and any change in the severe-weather probability."
+        },
+        {
+          "desk": "source_verify",
+          "task": "Locate the original Storm Prediction Center outlook and verify the reported 15% risk-area figure, its definition and the Houston-area risk placement against the primary outlook."
+        }
+      ]
+    }
+  },
+  "research_rounds": 0,
+  "treatment": {
+    "logline": "As Houston enjoys a mild Wednesday, a cold front could bring Thursday storms and commute hazards\u2014but the much-cited 15% risk is not the odds for every address.",
+    "central_question": "What does Houston\u2019s 15% Thursday severe-weather figure actually mean, and what should locals do to prepare?",
+    "surprise": "The 15% figure describes severe weather within 25 miles of a point in the highlighted risk area; it is not a 15% chance of a storm at every Houston address.",
+    "viewer_stakes": "Thursday downpours could flood streets and make driving difficult, so Houston-area viewers may need to adjust travel plans and keep alerts within reach.",
+    "subscribe_promise": "Signal & Story separates forecast risk from certainty, explains what the numbers actually measure, and turns them into practical steps.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "Houston\u2019s Thursday outlook puts severe-weather risk at 15% within 25 miles.",
+        "fact_ids": [
+          "F7"
+        ],
+        "answers": [],
+        "seconds": 4.0,
+        "visual": "Houston-area forecast map with the highlighted risk area and a prominent \u201c15% / within 25 miles\u201d stat card."
+      },
+      {
+        "purpose": "setup",
+        "point": "I'm Maya Chen, for Signal and Story.",
+        "fact_ids": [],
+        "answers": [],
+        "seconds": 3.0,
+        "visual": "Maya on camera; small Houston-Galveston region map remains on screen."
+      },
+      {
+        "purpose": "setup",
+        "point": "Wednesday is forecast near 78\u00b0F\u201410\u00b0F above normal\u2014with southeast wind gusts up to 25 mph, but Thursday is the concern.",
+        "fact_ids": [
+          "F4",
+          "F5"
+        ],
+        "answers": [],
+        "seconds": 7.0,
+        "visual": "Mild-weather Houston street shot, then a stat card: \u201c78\u00b0F / 10\u00b0F above normal / gusts up to 25 mph.\u201d"
+      },
+      {
+        "purpose": "evidence",
+        "point": "A cold front approaching humid air beneath strengthening winds aloft is the reported storm setup, while uncertain surface instability could affect storm strength.",
+        "fact_ids": [
+          "F1",
+          "F3"
+        ],
+        "answers": [
+          "why"
+        ],
+        "seconds": 6.0,
+        "visual": "Regional forecast map showing a cold front approaching; animated arrows indicate wind and humid air, labeled as an illustration."
+      },
+      {
+        "purpose": "evidence",
+        "point": "The Houston Chronicle places a Level 2-of-5 severe-storm risk north and east of Houston, with stronger storms more likely north of I-10.",
+        "fact_ids": [
+          "F6"
+        ],
+        "answers": [
+          "who",
+          "size"
+        ],
+        "seconds": 7.0,
+        "visual": "Houston-area map with north/east risk shading, I-10 marked, and a \u201cLevel 2 of 5\u201d card; source on screen."
+      },
+      {
+        "purpose": "escalation",
+        "point": "Space City Weather forecasts 0.5\u20131.0 inch of rain across most of the region, while the excessive-rainfall risk is Level 1 of 4 along and east of I-45.",
+        "fact_ids": [
+          "F9",
+          "F10"
+        ],
+        "answers": [
+          "who",
+          "size"
+        ],
+        "seconds": 7.0,
+        "visual": "Rainfall estimate card beside a Houston map marking I-45 and the low-end rainfall-risk area; sources on screen."
+      },
+      {
+        "purpose": "rehook",
+        "point": "But that 15% is easy to misread: Click2Houston describes severe weather within 25 miles of a point in the highlighted area\u2014not a 15% chance at every address.",
+        "fact_ids": [
+          "F7"
+        ],
+        "answers": [
+          "size",
+          "myth"
+        ],
+        "seconds": 9.0,
+        "visual": "A shaded risk-area map with a 25-mile radius graphic around a point; text contrasts \u201crisk-area measure\u201d with \u201cnot each address.\u201d"
+      },
+      {
+        "purpose": "escalation",
+        "point": "Possible hazards include damaging winds, large hail, isolated tornadoes and heavy downpours, which could flood streets and make driving difficult.",
+        "fact_ids": [
+          "F8",
+          "F12"
+        ],
+        "answers": [
+          "risk"
+        ],
+        "seconds": 6.0,
+        "visual": "Clearly illustrative clips of rain on a Houston street, water collecting by a roadway, and cars slowing on a wet road."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Storms could form from late Thursday morning into the afternoon, with stronger-storm conditions more supportive in the afternoon and evening\u2014overlapping commute concerns.",
+        "fact_ids": [
+          "F11",
+          "F12"
+        ],
+        "answers": [
+          "risk",
+          "next"
+        ],
+        "seconds": 7.0,
+        "visual": "Simple Thursday timeline highlighting late morning, afternoon and evening; commute icons appear beneath the afternoon/evening window."
+      },
+      {
+        "purpose": "turn",
+        "point": "Models differ on the system\u2019s speed, so storms could arrive earlier Thursday or the threat could last into Friday; exact arrival times and neighborhood impacts remain unknown.",
+        "fact_ids": [
+          "F2",
+          "F14",
+          "F15"
+        ],
+        "answers": [
+          "myth",
+          "next"
+        ],
+        "seconds": 6.0,
+        "visual": "Two forecast-timeline paths, one moving faster and one slower, with \u201ctiming and local impacts uncertain\u201d on screen."
+      },
+      {
+        "purpose": "takeaway",
+        "point": "Check updated local forecasts and alerts, allow extra travel time, keep a reliable way to receive warnings\u2014including overnight\u2014and never drive through water over a road.",
+        "fact_ids": [
+          "F13"
+        ],
+        "answers": [
+          "you"
+        ],
+        "seconds": 7.0,
+        "visual": "A phone displaying a severe-weather alert, followed by a driver checking a route and a clear \u201cNever drive through floodwater\u201d card."
+      },
+      {
+        "purpose": "question",
+        "point": "If Thursday\u2019s forecast shifts, what would change your commute plan first: an alert, heavy rain, or both?",
+        "fact_ids": [],
+        "answers": [],
+        "seconds": 3.0,
+        "visual": "Maya on camera beside the Houston-area map; the question appears as on-screen text."
+      }
+    ],
+    "runtime_reason": "At about 69 seconds, the story has room to explain the setup, distinguish regional risk figures from address-level odds, cover commute hazards and uncertainty, and give one clear safety action.",
+    "runtime_s": 72,
+    "notes": []
+  },
+  "target_duration_s": 72,
+  "script": {
+    "title": "What Houston\u2019s 15% Storm Risk Actually Means",
+    "description": "Houston\u2019s Thursday forecast includes possible storms, but the 15% figure is not the chance of a storm at every address. Check updated local alerts and plan for possible travel disruptions. Sources: Click2Houston, Houston Chronicle, Space City Weather, KHOU. #HoustonWeather #SevereWeather #WeatherAlert #Houston",
+    "narration": "Houston\u2019s Thursday outlook has a fifteen percent severe-weather risk\u2014but that number is easy to misread. I'm Maya Chen, for Signal and Story. Wednesday\u2019s high is near seventy-eight, ten above normal. A cold front meets humid air beneath stronger winds aloft, setting up possible Thursday storms. The Houston Chronicle puts a level two-of-five risk north and east of Houston; stronger storms are more likely north of Interstate ten. Most of the region could get half an inch to an inch of rain; the low-end excessive-rain risk is level one of four along and east of Interstate forty-five. But Click2Houston\u2019s fifteen percent means severe weather within twenty-five miles of a point in the highlighted area\u2014not a fifteen percent chance of a storm at every address. Damaging winds, large hail, isolated tornadoes and downpours could flood streets and make driving difficult. Storms could form late Thursday morning into the afternoon; stronger storms are more supported in the afternoon and evening, overlapping commute concerns. Models differ on speed, so storms could arrive earlier or last into early Friday; exact timing and neighborhood impacts remain uncertain. KHOU advises checking local alerts, allowing extra travel time, keeping warnings available overnight, and never driving through water over a road. That\u2019s regional risk, not a guarantee. What changes your commute plan first: an alert, heavy rain, or both?",
+    "beats": [
+      {
+        "kind": "hook",
+        "section": "hook",
+        "vo": "Houston\u2019s Thursday outlook has a fifteen percent severe-weather risk\u2014but that number is easy to misread. I'm Maya Chen, for Signal and Story.",
+        "text": "What Does 15% Actually Mean?",
+        "kicker": "THURSDAY OUTLOOK",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "Houston weather forecast map",
+          "storm clouds over city"
+        ],
+        "emphasis": [
+          "easy to misread"
+        ],
+        "fact_ids": [
+          "F7"
+        ]
+      },
+      {
+        "kind": "title",
+        "section": null,
+        "vo": "",
+        "text": "What Houston\u2019s 15% Storm Risk Means",
+        "kicker": "",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [],
+        "emphasis": [],
+        "fact_ids": []
+      },
+      {
+        "kind": "stat",
+        "section": "context",
+        "vo": "Wednesday\u2019s high is near seventy-eight, ten above normal.",
+        "text": "",
+        "kicker": "WEDNESDAY",
+        "value": "78\u00b0F | 10\u00b0 above normal",
+        "value_cue": "seventy-eight, ten above normal",
+        "label": "Houston forecast high",
+        "source": "Houston Chronicle",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "Houston mild weather street",
+          "Houston weather forecast map"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F4"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "evidence",
+        "vo": "A cold front meets humid air beneath stronger winds aloft, setting up possible Thursday storms.",
+        "text": "",
+        "kicker": "",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "cold front weather map",
+          "humid air moving inland",
+          "wind blowing trees"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F1",
+          "F3"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "evidence",
+        "vo": "The Houston Chronicle puts a level two-of-five risk north and east of Houston; stronger storms are more likely north of Interstate ten.",
+        "text": "",
+        "kicker": "SEVERE-STORM RISK",
+        "value": "2 of 5",
+        "value_cue": "level two-of-five",
+        "label": "North and east of Houston; stronger storms more likely north of I-10",
+        "source": "Houston Chronicle",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "Houston severe weather risk map",
+          "Interstate 10 map Houston"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F6"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "evidence",
+        "vo": "Most of the region could get half an inch to an inch of rain; the low-end excessive-rain risk is level one of four along and east of Interstate forty-five.",
+        "text": "",
+        "kicker": "RAIN FORECAST",
+        "value": "0.5\u20131.0 in | 1 of 4",
+        "value_cue": "half an inch to an inch of rain; the low-end excessive-rain risk is level one of four",
+        "label": "Rain across most of the region; excessive-rain risk along and east of I-45",
+        "source": "Space City Weather; Houston Chronicle",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "Houston rainfall forecast map",
+          "rain falling on city street"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F9",
+          "F10"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "rehook",
+        "vo": "But Click2Houston\u2019s fifteen percent means severe weather within twenty-five miles of a point in the highlighted area\u2014not a fifteen percent chance of a storm at every address.",
+        "text": "",
+        "kicker": "WHAT 15% MEANS",
+        "value": "15%",
+        "value_cue": "fifteen percent",
+        "label": "Within 25 miles of a point in the highlighted area\u2014not at every address",
+        "source": "Click2Houston",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "weather risk map shaded area",
+          "map radius circle graphic"
+        ],
+        "emphasis": [
+          "not a fifteen percent chance"
+        ],
+        "fact_ids": [
+          "F7"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "payoff",
+        "vo": "Damaging winds, large hail, isolated tornadoes and downpours could flood streets and make driving difficult.",
+        "text": "",
+        "kicker": "",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "heavy rain on city street",
+          "cars slowing on wet road",
+          "water pooling beside roadway"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F8",
+          "F12"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "evidence",
+        "vo": "Storms could form late Thursday morning into the afternoon; stronger storms are more supported in the afternoon and evening, overlapping commute concerns.",
+        "text": "",
+        "kicker": "",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "weather forecast timeline graphic",
+          "rainy evening commute traffic"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F11",
+          "F12"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "turn",
+        "vo": "Models differ on speed, so storms could arrive earlier or last into early Friday; exact timing and neighborhood impacts remain uncertain.",
+        "text": "",
+        "kicker": "",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "forecast model map animation",
+          "Houston neighborhood map"
+        ],
+        "emphasis": [
+          "remain uncertain"
+        ],
+        "fact_ids": [
+          "F2",
+          "F14",
+          "F15"
+        ]
+      },
+      {
+        "kind": "headline",
+        "section": "payoff",
+        "vo": "KHOU advises checking local alerts, allowing extra travel time, keeping warnings available overnight, and never driving through water over a road.",
+        "text": "Plan ahead; never drive through water",
+        "kicker": "PRACTICAL TRAVEL ADVICE",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "KHOU",
+        "date": "Nov 30, 2026",
+        "highlight": "never drive",
+        "highlight_cue": "never driving",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "phone severe weather alert",
+          "driver checking route",
+          "flooded road warning"
+        ],
+        "emphasis": [
+          "never driving through water"
+        ],
+        "fact_ids": [
+          "F13"
+        ]
+      },
+      {
+        "kind": "end",
+        "section": "ending",
+        "vo": "That\u2019s regional risk, not a guarantee. What changes your commute plan first: an alert, heavy rain, or both?",
+        "text": "What Changes Your Commute Plan?",
+        "kicker": "YOUR PLAN",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "Houston traffic in rain",
+          "weather alert on phone"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F7",
+          "F15"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "clarity": 8,
+      "emotional_arc": 7,
+      "value": 8,
+      "novelty": 8,
+      "factuality": 8,
+      "pacing": 7,
+      "cta": 7
+    },
+    "issues": [
+      {
+        "id": "n2",
+        "beat": 3,
+        "criterion": "clarity",
+        "severity": "minor",
+        "problem": "The line says the cold front \u201cmeets\u201d humid air beneath stronger winds aloft, which makes the forecast setup sound more immediate and definite than the reported setup ahead of an approaching front. The script later correctly says storms are only possible.",
+        "fix": "\u201cAhead of an approaching cold front, humid air beneath strengthening winds aloft sets up possible Thursday storms.\u201d"
+      },
+      {
+        "id": "n3",
+        "beat": 10,
+        "criterion": "pacing",
+        "severity": "minor",
+        "problem": "\u201cThat\u2019s regional risk, not a guarantee\u201d repeats the key correction already made in the 15% explanation and uncertainty turn, just before the closing question.",
+        "fix": "Cut that sentence and go straight from the practical advice to: \u201cWhat changes your commute plan first: an alert, heavy rain, or both?\u201d"
+      }
+    ],
+    "rulings": [
+      {
+        "id": "n1",
+        "decision": "concede",
+        "reason": "The revision connects the rainfall figures to where they apply and clarifies that the excessive-rainfall risk is low-end, addressing the earlier concern about a bare list."
+      }
+    ],
+    "unsupported_claims": [],
+    "strongest_moment": "The hook quickly names Houston, Thursday, and the 15% figure, then promises to explain why that number is easy to misread.",
+    "ship_condition": "Revise the cold-front setup line so it describes the reported forecast conditions without implying the front is already meeting the humid air.",
+    "summary": "A strong, useful regional forecast explainer: the 15%-within-25-miles clarification is a real takeaway, and the risk, timing, uncertainty, and driving advice are all present. The added forecast context makes the middle more legible, though the figure sequence still slows the pace slightly and the final reassurance repeats an earlier point.",
+    "weighted": 7.78,
+    "lint": [
+      "beat 1: empty vo",
+      "beat 6: write numbers as words in vo ('But Click2Houston\u2019s fifteen percent mean...')"
+    ],
+    "verdict": "revise"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 7.66,
+      "lint": 3,
+      "unsupported": 0,
+      "scores": {
+        "hook": 8,
+        "clarity": 7,
+        "emotional_arc": 7,
+        "value": 8,
+        "novelty": 8,
+        "factuality": 8,
+        "pacing": 7,
+        "cta": 7
+      },
+      "notes": 1
+    },
+    {
+      "attempt": 2,
+      "weighted": 7.78,
+      "lint": 2,
+      "unsupported": 0,
+      "scores": {
+        "hook": 8,
+        "clarity": 8,
+        "emotional_arc": 7,
+        "value": 8,
+        "novelty": 8,
+        "factuality": 8,
+        "pacing": 7,
+        "cta": 7
+      },
+      "notes": 2,
+      "quality_repair": true
+    }
+  ],
+  "negotiation": {
+    "result": "exhausted",
+    "revisions": 0,
+    "arbitration": null,
+    "transcript": [
+      {
+        "round": 1,
+        "gain": 0,
+        "angle": "Wednesday\u2019s mild weather is a contrast to Thursday\u2019s forecast: storms could bring downpours and commute hazards, but the 15% figure describes risk across a highlighted area\u2014not the odds at every Houston address.",
+        "quality_repair": true,
+        "responses": [
+          {
+            "id": "lint1",
+            "decision": "accept",
+            "reason": "Added the opening narration to the hook beat."
+          },
+          {
+            "id": "lint2",
+            "decision": "accept",
+            "reason": "All numbers spoken in the narration are written as words."
+          },
+          {
+            "id": "lint3",
+            "decision": "accept",
+            "reason": "The host introduces herself immediately after the hook sentence."
+          },
+          {
+            "id": "n1",
+            "decision": "accept",
+            "reason": "Connected the regional storm-risk and rainfall figures to where they apply, then clarified that the excessive-rainfall risk is low-end."
+          }
+        ],
+        "rulings": [
+          {
+            "id": "n1",
+            "decision": "concede",
+            "reason": "The revision connects the rainfall figures to where they apply and clarifies that the excessive-rainfall risk is low-end, addressing the earlier concern about a bare list."
+          }
+        ]
+      }
+    ]
+  },
+  "cold_viewer": {
+    "understood": true,
+    "retell": "A cold front could bring severe storms and flooding to the Houston area Thursday, and the 15% figure describes regional risk near a point\u2014not the chance of a storm at every address.",
+    "opening_promise": "The opening identifies Houston\u2019s Thursday severe-weather risk and promises to explain why the 15% figure can be misread.",
+    "ending_payoff": "The ending clarifies that regional risk is not a guarantee and asks what would first change a viewer\u2019s commute plan.",
+    "confusion": "",
+    "learned": "The 15% figure means severe weather within 25 miles of a point in the highlighted area, not a 15% chance of a storm at every address.",
+    "number": "15% \u2014 severe weather within 25 miles of a point in the highlighted area.",
+    "answers": [
+      {
+        "id": "risk",
+        "heard": "Damaging winds, large hail, isolated tornadoes, and downpours that could flood streets and make driving difficult."
+      },
+      {
+        "id": "who",
+        "heard": "People in the Houston region, especially north and east of Houston, with stronger storms more likely north of Interstate 10."
+      },
+      {
+        "id": "size",
+        "heard": "The script gives a level two-of-five severe-weather risk and explains that 15% means severe weather within 25 miles of a point in the highlighted area. Most of the region could get half an inch to an inch of rain; the excessive-rain risk is level one of four along and east of Interstate 45."
+      },
+      {
+        "id": "why",
+        "heard": "A cold front is meeting humid air beneath stronger winds aloft."
+      },
+      {
+        "id": "you",
+        "heard": "Check local alerts, allow extra travel time, keep warnings available overnight, and never drive through water over a road."
+      },
+      {
+        "id": "myth",
+        "heard": "The 15% is not a 15% chance of a storm at every address; it describes severe weather within 25 miles of a point in the highlighted area."
+      },
+      {
+        "id": "next",
+        "heard": "Storms could form from late Thursday morning into the afternoon, with stronger storms more supported in the afternoon and evening. They could arrive earlier or last into early Friday; exact timing and neighborhood impacts remain uncertain."
+      }
+    ],
+    "presenter": "Maya Chen, for Signal and Story.",
+    "worth_following": true,
+    "why": "It gives a concrete explanation of what the 15% risk measures, along with rainfall estimates, affected areas, hazards, and practical travel advice.",
+    "readings": "1/1 clear",
+    "unanswered": [],
+    "unspoken_figures": {}
+  },
+  "reason": "script.lint=2",
+  "retrospective": {
+    "summary": "The script was informative and the cold viewer understood both the Thursday threat and what the 15% figure meant. But it was rejected because it failed the lint gate, and the writer made the forecast setup sound more definite than the reporting while repeating the uncertainty correction near the close.",
+    "blame": [
+      {
+        "agent": "writer",
+        "failure": "The script failed lint and was rejected, despite the house rule requiring a lint pass before recording.",
+        "severity": "blocker"
+      },
+      {
+        "agent": "writer",
+        "failure": "The \u201ccold front meets\u201d wording overstated the immediacy and certainty of the reported forecast setup.",
+        "severity": "minor"
+      },
+      {
+        "agent": "writer",
+        "failure": "The closing regional-risk disclaimer repeated an earlier correction instead of adding new value.",
+        "severity": "minor"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "L-ee6c03cf81",
+        "agent": "writer",
+        "lesson": "Before recording, run the script through lint and resolve every flagged issue; a strong, understandable script still cannot ship if it fails the required gate.",
+        "evidence": "The run was rejected with script.lint=2, and lint was the only failed quality gate."
+      },
+      {
+        "id": "L-3c96b9f22d",
+        "agent": "writer",
+        "lesson": "For an alert forecast, describe the reported setup as a possibility ahead of an approaching front; avoid wording that makes the ingredients sound as though they have already met or that storms are certain.",
+        "evidence": "The critic said \u201cmeets\u201d made the setup sound more immediate and definite than the reported conditions, even though the script later said storms were only possible."
+      },
+      {
+        "id": "L-bed6eed977",
+        "agent": "writer",
+        "lesson": "After explaining an uncertainty or risk metric once, use the closing beat for a distinct takeaway or question rather than repeating the same qualification.",
+        "evidence": "The critic noted that \u201cThat\u2019s regional risk, not a guarantee\u201d repeated the correction already made in the 15% explanation and uncertainty turn just before the closing question."
+      }
+    ]
+  },
+  "agent_versions": {
+    "cold_viewer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "cold_viewer@alert_panic": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic@alert_panic": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk@alert_panic": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher@alert_panic": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective@alert_panic": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "showrunner": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor@alert_panic": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer@alert_panic": {
+      "version": 1,
+      "slot": "champion"
+    }
+  },
+  "lessons_shown": {
+    "fact_desk": [
+      "L-cb31f8c8e9"
+    ],
+    "story_editor": [
+      "L-02d277aea1",
+      "L-05f3dc71da",
+      "L-98e8192eda",
+      "L-ae2e67928b"
+    ],
+    "writer": [
+      "L-2d23e086dd",
+      "L-3dd02b2ef3",
+      "L-e7275c73e7",
+      "L-f87762baf5"
+    ]
+  },
+  "eval_case": "20261202-180630-1519",
+  "finished": "2026-12-02T18:11:09",
+  "cost_usd": 0.284821,
+  "cost_by_stage": {
+    "showrunner": 0.001274,
+    "research": 0.255774,
+    "fact_desk": 0.002632,
+    "treatment": 0.00375,
+    "writing": 0.012516,
+    "script_qa": 0.000382,
+    "script_repair": 0.007955,
+    "overhead": 2e-06,
+    "retrospective": 0.000536
+  },
+  "ai_calls": 48,
+  "model_requests": 70,
+  "rework": {
+    "script_repairs": 1,
+    "voice_takes": 0,
+    "renders": 0,
+    "direction_runs": 0,
+    "follow_up_research": 0,
+    "template_builds": 0,
+    "writer_runs": 2,
+    "critic_runs": 2
+  },
+  "export_errors": [],
+  "errors": []
+}

@@ -1,0 +1,242 @@
+{
+  "at": "2026-12-02T12:41:09.978539+00:00",
+  "workflow_run_id": "46882528525",
+  "status": "failure",
+  "url": "https://github.com/couragecowardlydog/video-studio/actions/runs/46882528525",
+  "log_excerpt": "    web: rendered route_map (3 frames)\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:44: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7k_233d0/calm-bed/manifest.json' mode='r' encoding='UTF-8'>\n  cached = [i for i in json.load(open(manifest)) if os.path.exists(i[\"path\"])]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:32: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmp7k_233d0/calm-bed/2.mp3.part'>\n  open(path + \".part\", \"wb\").write(data)\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:59: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp7k_233d0/calm-bed/manifest.json' mode='w' encoding='UTF-8'>\n  json.dump(items + [i for i in cached if i[\"id\"] not in seen], open(manifest, \"w\"), indent=1)\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:44: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpssya9ysy/calm-bed/manifest.json' mode='r' encoding='UTF-8'>\n  cached = [i for i in json.load(open(manifest)) if os.path.exists(i[\"path\"])]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n    music: nothing >= 90s for 'calm documentary bed'; looping a shorter track\n    ! music bed skipped (narration only): Freesound unreachable (HTTP Error 403: Forbidden) and nothing cached for 'calm'\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 403: 'Forbidden'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpgf_wrx0t/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 302: 'redirect'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp61tr0k4q/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpgk1tnrj6/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpwvq1iwty/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmprxtfkya6/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpgttzx6sp/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpao91bfw4/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpkbf22w5d/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpu7shcqc9/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpkanwj87v/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjx5fbyoh/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpyhxgyikl/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:1421: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpb6taoj1_/evolution/proposals/graphic_weather_radar.md' mode='r' encoding='UTF-8'>\n  text = open(path).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:691: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpjzqmrexc/runs/20261202-180626-8897/report.md' mode='r' encoding='UTF-8'>\n  report = open(os.path.join(memory.run_dir(m[\"run_id\"]), \"report.md\")).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n----------------------------------------------------------------------\nRan 369 tests in 16.051s\n\nOK\nok    openai     ok\nok    tavily     ok\nok    pexels     ok\nok    freesound  ok\nok    facebook   Signal & Story\nok    ffmpeg     \nok    ffprobe    \nok    fonts      LiberationSans-Bold.ttf\nready\nautopost: 3/27 posted today; making a reel\nStudio run 20261202-180630-1519 [lean]  (trace: state/runs/20261202-180630-1519/trace.jsonl)\n1/11 Pick the story (showrunner)\n    Houston\u2019s Thursday storm threat -> alert_panic (concern), suitability 7/10\n    host Maya Chen \u2014 News & explainers (warm); playbook alert_panic v1 (champion)\n2/11 Evidence pack (researchers + fact desk)\n    5 desks (researcher agents), 23 searches, 29 pages read, 13 cited sources\n    15 facts (6 with figures); answers 7/7 viewer questions\n3/11 Story spine (treatment) (story editor)\n    As Houston enjoys a mild Wednesday, a cold front could bring Thursday storms and commute hazards\u2014but the much-cited 15% risk is not the odds for every address.\n    12 beats, ~72s (~148-200 words); 72s: publishable on youtube_shorts, instagram_reels, facebook_reels\n4/11 Script, verified (writer + critic + cold viewer)\n    draft 1: 7.66/10, 3 lint, 0 unsupported, 201 words\n  retrospective: 3 lesson(s) for writer\n\nREJECTED_SCRIPT  cost $0.2848  script.lint=2\nreport: state/runs/20261202-180630-1519/report.md\n{\"insights\": {\"snapshots\": 0, \"errors\": [], \"matured\": [], \"reviews\": 0}, \"action\": \"ran\", \"run_id\": \"20261202-180630-1519\", \"status\": \"rejected_script\", \"posted\": null, \"cost_usd\": 0.284821}\n",
+  "runs": [
+    {
+      "run_id": "20261202-180630-1519",
+      "started": "2026-12-02T18:06:31",
+      "finished": "2026-12-02T18:11:09",
+      "status": "rejected_script",
+      "reason": "script.lint=2",
+      "cost_usd": 0.284821,
+      "critic": {
+        "weighted": 7.78,
+        "scores": {
+          "hook": 8,
+          "clarity": 8,
+          "emotional_arc": 7,
+          "value": 8,
+          "novelty": 8,
+          "factuality": 8,
+          "pacing": 7,
+          "cta": 7
+        },
+        "issues": [
+          {
+            "id": "n2",
+            "beat": 3,
+            "criterion": "clarity",
+            "severity": "minor",
+            "problem": "The line says the cold front \u201cmeets\u201d humid air beneath stronger winds aloft, which makes the forecast setup sound more immediate and definite than the reported setup ahead of an approaching front. The script later correctly says storms are only possible.",
+            "fix": "\u201cAhead of an approaching cold front, humid air beneath strengthening winds aloft sets up possible Thursday storms.\u201d"
+          },
+          {
+            "id": "n3",
+            "beat": 10,
+            "criterion": "pacing",
+            "severity": "minor",
+            "problem": "\u201cThat\u2019s regional risk, not a guarantee\u201d repeats the key correction already made in the 15% explanation and uncertainty turn, just before the closing question.",
+            "fix": "Cut that sentence and go straight from the practical advice to: \u201cWhat changes your commute plan first: an alert, heavy rain, or both?\u201d"
+          }
+        ],
+        "unsupported_claims": [],
+        "lint": [
+          "beat 1: empty vo",
+          "beat 6: write numbers as words in vo ('But Click2Houston\u2019s fifteen percent mean...')"
+        ],
+        "strongest_moment": "The hook quickly names Houston, Thursday, and the 15% figure, then promises to explain why that number is easy to misread.",
+        "ship_condition": "Revise the cold-front setup line so it describes the reported forecast conditions without implying the front is already meeting the humid air."
+      },
+      "gates": [
+        {
+          "gate": "script.lint",
+          "ok": false,
+          "value": 2,
+          "threshold": 0,
+          "severity": "block",
+          "detail": "beat 1: empty vo; beat 6: write numbers as words in vo ('But Click2Houston\u2019s fifteen percent mean...')"
+        },
+        {
+          "gate": "script.words",
+          "ok": true,
+          "value": 220,
+          "threshold": null,
+          "severity": "warn",
+          "detail": "no length limit: the story sets its own length"
+        },
+        {
+          "gate": "script.critic_score",
+          "ok": true,
+          "value": 7.78,
+          "threshold": 5.0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.blockers",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.factuality",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.cold_viewer",
+          "ok": true,
+          "value": "A cold front could bring severe storms and flooding to the Houston area Thursday, and the 15% figure describes regional risk near a point\u2014not the chance of a storm at every address.",
+          "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+          "severity": "block",
+          "detail": "It gives a concrete explanation of what the 15% risk measures, along with rainfall estimates, affected areas, hazards, and practical travel advice."
+        },
+        {
+          "gate": "script.moderation",
+          "ok": true,
+          "value": [],
+          "threshold": [],
+          "severity": "block",
+          "detail": ""
+        }
+      ],
+      "writing_attempts": [
+        {
+          "attempt": 1,
+          "weighted": 7.66,
+          "lint": 3,
+          "unsupported": 0,
+          "scores": {
+            "hook": 8,
+            "clarity": 7,
+            "emotional_arc": 7,
+            "value": 8,
+            "novelty": 8,
+            "factuality": 8,
+            "pacing": 7,
+            "cta": 7
+          },
+          "notes": 1
+        },
+        {
+          "attempt": 2,
+          "weighted": 7.78,
+          "lint": 2,
+          "unsupported": 0,
+          "scores": {
+            "hook": 8,
+            "clarity": 8,
+            "emotional_arc": 7,
+            "value": 8,
+            "novelty": 8,
+            "factuality": 8,
+            "pacing": 7,
+            "cta": 7
+          },
+          "notes": 2,
+          "quality_repair": true
+        }
+      ],
+      "cold_viewer": {
+        "understood": true,
+        "retell": "A cold front could bring severe storms and flooding to the Houston area Thursday, and the 15% figure describes regional risk near a point\u2014not the chance of a storm at every address.",
+        "opening_promise": "The opening identifies Houston\u2019s Thursday severe-weather risk and promises to explain why the 15% figure can be misread.",
+        "ending_payoff": "The ending clarifies that regional risk is not a guarantee and asks what would first change a viewer\u2019s commute plan.",
+        "confusion": "",
+        "learned": "The 15% figure means severe weather within 25 miles of a point in the highlighted area, not a 15% chance of a storm at every address.",
+        "number": "15% \u2014 severe weather within 25 miles of a point in the highlighted area.",
+        "answers": [
+          {
+            "id": "risk",
+            "heard": "Damaging winds, large hail, isolated tornadoes, and downpours that could flood streets and make driving difficult."
+          },
+          {
+            "id": "who",
+            "heard": "People in the Houston region, especially north and east of Houston, with stronger storms more likely north of Interstate 10."
+          },
+          {
+            "id": "size",
+            "heard": "The script gives a level two-of-five severe-weather risk and explains that 15% means severe weather within 25 miles of a point in the highlighted area. Most of the region could get half an inch to an inch of rain; the excessive-rain risk is level one of four along and east of Interstate 45."
+          },
+          {
+            "id": "why",
+            "heard": "A cold front is meeting humid air beneath stronger winds aloft."
+          },
+          {
+            "id": "you",
+            "heard": "Check local alerts, allow extra travel time, keep warnings available overnight, and never drive through water over a road."
+          },
+          {
+            "id": "myth",
+            "heard": "The 15% is not a 15% chance of a storm at every address; it describes severe weather within 25 miles of a point in the highlighted area."
+          },
+          {
+            "id": "next",
+            "heard": "Storms could form from late Thursday morning into the afternoon, with stronger storms more supported in the afternoon and evening. They could arrive earlier or last into early Friday; exact timing and neighborhood impacts remain uncertain."
+          }
+        ],
+        "presenter": "Maya Chen, for Signal and Story.",
+        "worth_following": true,
+        "why": "It gives a concrete explanation of what the 15% risk measures, along with rainfall estimates, affected areas, hazards, and practical travel advice.",
+        "readings": "1/1 clear",
+        "unanswered": [],
+        "unspoken_figures": {}
+      },
+      "retrospective": {
+        "summary": "The script was informative and the cold viewer understood both the Thursday threat and what the 15% figure meant. But it was rejected because it failed the lint gate, and the writer made the forecast setup sound more definite than the reporting while repeating the uncertainty correction near the close.",
+        "blame": [
+          {
+            "agent": "writer",
+            "failure": "The script failed lint and was rejected, despite the house rule requiring a lint pass before recording.",
+            "severity": "blocker"
+          },
+          {
+            "agent": "writer",
+            "failure": "The \u201ccold front meets\u201d wording overstated the immediacy and certainty of the reported forecast setup.",
+            "severity": "minor"
+          },
+          {
+            "agent": "writer",
+            "failure": "The closing regional-risk disclaimer repeated an earlier correction instead of adding new value.",
+            "severity": "minor"
+          }
+        ],
+        "lessons": [
+          {
+            "id": "L-ee6c03cf81",
+            "agent": "writer",
+            "lesson": "Before recording, run the script through lint and resolve every flagged issue; a strong, understandable script still cannot ship if it fails the required gate.",
+            "evidence": "The run was rejected with script.lint=2, and lint was the only failed quality gate."
+          },
+          {
+            "id": "L-3c96b9f22d",
+            "agent": "writer",
+            "lesson": "For an alert forecast, describe the reported setup as a possibility ahead of an approaching front; avoid wording that makes the ingredients sound as though they have already met or that storms are certain.",
+            "evidence": "The critic said \u201cmeets\u201d made the setup sound more immediate and definite than the reported conditions, even though the script later said storms were only possible."
+          },
+          {
+            "id": "L-bed6eed977",
+            "agent": "writer",
+            "lesson": "After explaining an uncertainty or risk metric once, use the closing beat for a distinct takeaway or question rather than repeating the same qualification.",
+            "evidence": "The critic noted that \u201cThat\u2019s regional risk, not a guarantee\u201d repeated the correction already made in the 15% explanation and uncertainty turn just before the closing question."
+          }
+        ]
+      },
+      "errors": [],
+      "notes": [
+        "showrunner risk: Present severe weather as a possibility, not a certainty; forecasts can change.",
+        "showrunner risk: The headlines do not provide precise timing, affected neighborhoods or expected severity, so don\u2019t invent them.",
+        "showrunner risk: Use illustrative storm footage only; don\u2019t imply it shows current conditions in Houston.",
+        "script received one bounded quality repair before the final comprehension check"
+      ]
+    }
+  ]
+}
