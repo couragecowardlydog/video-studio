@@ -38,6 +38,9 @@ jobs:
       llm_model: ${{ inputs.model }}
     secrets:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
+      FREESOUND_CLIENT_ID: ${{ secrets.FREESOUND_CLIENT_ID }}
 
   script:
     needs: evidence
@@ -51,6 +54,9 @@ jobs:
       llm_model: ${{ inputs.model }}
     secrets:
       OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
+      FREESOUND_CLIENT_ID: ${{ secrets.FREESOUND_CLIENT_ID }}
 
   production:
     needs: script
