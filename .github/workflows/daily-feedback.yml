@@ -1,0 +1,64 @@
+name: Daily studio feedback
+
+on:
+  schedule:
+    - cron: "15 1 * * *"  # 06:45 Asia/Kolkata, previous local day
+  workflow_dispatch:
+    inputs:
+      date:
+        description: "Report day (YYYY-MM-DD, Asia/Kolkata; empty = yesterday)"
+        required: false
+        type: string
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: daily-studio-feedback
+  cancel-in-progress: false
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: studio-state
+          path: state
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.14"
+      - name: Aggregate yesterday's evidence (no dependencies, no AI calls)
+        id: feedback
+        env:
+          REPORT_DATE: ${{ inputs.date }}
+          REDACTION_SECRETS: ${{ toJSON(secrets) }}
+        run: |
+          args=(--state state --output build/daily-feedback)
+          if [ -n "$REPORT_DATE" ]; then args+=(--date "$REPORT_DATE"); fi
+          python -m shorts.studio.feedback daily "${args[@]}"
+          cat build/daily-feedback.md >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: daily-feedback-${{ steps.feedback.outputs.date }}
+          path: build/daily-feedback*
+          if-no-files-found: error
+          retention-days: 30
+      - name: Publish one reusable instruction issue per day (reports only)
+        if: steps.feedback.outputs.has_feedback == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPORT_DATE: ${{ steps.feedback.outputs.date }}
+        run: |
+          title="Studio feedback: $REPORT_DATE"
+          issue=$(gh issue list --repo "$GITHUB_REPOSITORY" --state all --search "\"$title\" in:title" \
+            --json number,title --jq ".[] | select(.title == \"$title\") | .number" | head -1)
+          if [ -n "$issue" ]; then
+            gh issue edit "$issue" --repo "$GITHUB_REPOSITORY" --body-file build/daily-feedback-instructions.md
+          else
+            gh issue create --repo "$GITHUB_REPOSITORY" --title "$title" \
+              --body-file build/daily-feedback-instructions.md
+          fi

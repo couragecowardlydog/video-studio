@@ -661,6 +661,19 @@ class WritersRoomTest(StudioTestBase):
             scores["factuality"] = factuality
         return {**answers()["review"], "scores": scores, **extra}
 
+    def test_lower_unattended_score_bar_ships_clean_scripts_but_keeps_hard_gates(self):
+        self.configure(min_critic_score=5, max_revisions=0)
+        for score, claims, status in ((4, [], "rejected_script"), (5, [], "delivered"),
+                                      (5, ["invented claim"], "rejected_script")):
+            with self.subTest(score=score, claims=claims):
+                FakeAI.answers, FakeAI.calls = answers(), []
+                FakeAI.answers["review"] = self.review(score, unsupported_claims=claims)
+                m = self.run_crew()
+                self.assertEqual(m["status"], status, m.get("reason"))
+                self.assertNotIn("revision", FakeAI.calls)
+                if claims:
+                    self.assertIn("script.factuality", memory.runs()[-1]["gates_failed"])
+
     def test_writer_pushes_back_critic_concedes_and_they_reach_consensus(self):
         note = {"id": "n1", "beat": 3, "criterion": "hook", "severity": "major", "problem": "drop the outlet name",
                 "fix": "say 'forty percent cheaper' without Bloomberg"}

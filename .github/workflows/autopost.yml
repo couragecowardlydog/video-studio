@@ -22,6 +22,7 @@
 #             US_EDITIONS=false turns the daily editions off (default on)
 #             STUDIO_PAGE (optional page slug)
 #             AUTOPOST_PAUSED=true stops scheduled reels (analytics still sync; a manual run still makes one)
+#             MIN_CRITIC_SCORE (default 5) changes only the unattended score gate, not hard safety gates.
 #
 # The studio's memory (run records, analytics, lessons, agent craft) lives on the `studio-state` branch
 # (small JSON/text only; videos are not kept there) and is committed back after every pass.
@@ -50,6 +51,10 @@ on:
         description: "Keep going: start the next pass ~30 minutes after this one began"
         type: boolean
         default: true
+      checks_only:
+        description: "Run tests and free connection checks only; never generate or publish a reel"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -111,11 +116,15 @@ jobs:
           key: whisper-${{ runner.os }}-v1
 
       - name: Tests (free; a broken build never spends AI credits)
-        run: python -m unittest discover -s tests -q
+        run: |
+          mkdir -p build
+          set -o pipefail
+          python -m unittest discover -s tests -q 2>&1 | tee build/pipeline.log
 
       - name: Point the studio at the state branch
         env:
           BUDGET: ${{ vars.DAILY_BUDGET_USD || '10' }}
+          MIN_CRITIC_SCORE: ${{ vars.MIN_CRITIC_SCORE || '5' }}
         run: |
           mkdir -p state/runs state/evolution state/build
           # lean line: a preflight before any spend, and a broken run resumes with its paid-for steps kept.
@@ -127,6 +136,7 @@ jobs:
                     "overrides": {"learning": {"retrospective": true}, "agent_tools": {"enabled": true}}}}
           JSON
           python -c 'import json; json.load(open("studio.json"))'
+          python -c 'import json, os; c = json.load(open("studio.json")); score = float(os.environ["MIN_CRITIC_SCORE"]); assert 0 <= score <= 10, "MIN_CRITIC_SCORE must be between 0 and 10"; c["min_critic_score"] = score; json.dump(c, open("studio.json", "w"), indent=1)'
           python -c 'import json, os; c = json.load(open("ai.json")); c.update(daily_budget_usd=float(os.environ["BUDGET"]), ledger="state/build/ai_usage.jsonl"); json.dump(c, open("ai.ci.json", "w"), indent=1)'
 
       - name: Check connections (one free call per integration; a bad key stops here, before any spend)
@@ -138,9 +148,12 @@ jobs:
           META_PAGE_ID: ${{ secrets.META_PAGE_ID }}
           META_PAGE_TOKEN: ${{ secrets.META_PAGE_TOKEN }}
           PUBLISH: ${{ github.event_name != 'workflow_dispatch' || inputs.publish }}
-        run: python -m shorts.studio check $([ "$PUBLISH" = "true" ] || echo --no-publish)
+        run: |
+          set -o pipefail
+          python -m shorts.studio check $([ "$PUBLISH" = "true" ] || echo --no-publish) 2>&1 | tee -a build/pipeline.log
 
       - name: Autopost
+        if: ${{ !inputs.checks_only }}
         env:
           AI_CONFIG: ai.ci.json
           OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
@@ -168,7 +181,30 @@ jobs:
           if [ "$PUBLISH" != "true" ]; then args+=(--no-publish); fi
           if [ "$EDITIONS" != "false" ] && [ "$PUBLISH" = "true" ]; then args+=(--editions); fi
           if [ "$EDITION" != "auto" ]; then args+=(--edition "$EDITION"); fi
-          python -m shorts.studio autopost "${args[@]}"
+          set -o pipefail
+          python -m shorts.studio autopost "${args[@]}" 2>&1 | tee -a build/pipeline.log
+
+      - name: Publish structured feedback (including failed tests and scripts)
+        if: always()
+        env:
+          PASS_STATUS: ${{ job.status }}
+          REDACTION_SECRETS: ${{ toJSON(secrets) }}
+        run: |
+          python -m shorts.studio.feedback publish --state state --since "$PASS_START" \
+            --log build/pipeline.log --output "state/feedback/${{ github.run_id }}-${{ github.run_attempt }}.json" \
+            --markdown build/feedback.md
+          cat build/feedback.md >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep feedback for 30 days
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: feedback-${{ github.run_id }}-${{ github.run_attempt }}
+          path: |
+            state/feedback/${{ github.run_id }}-${{ github.run_attempt }}.json
+            build/feedback.md
+          if-no-files-found: error
+          retention-days: 30
 
       - name: Save studio state
         if: always()
@@ -195,7 +231,7 @@ jobs:
           retention-days: 7
 
       - name: Next pass (~30 minutes after this one began)
-        if: ${{ !cancelled() && vars.AUTOPOST_PAUSED != 'true' && (github.event_name == 'schedule' || (inputs.publish && inputs.chain)) }}
+        if: ${{ success() && !inputs.checks_only && vars.AUTOPOST_PAUSED != 'true' && (github.event_name == 'schedule' || (inputs.publish && inputs.chain)) }}
         env:
           GH_TOKEN: ${{ github.token }}
         run: |

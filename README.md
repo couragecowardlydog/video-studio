@@ -99,6 +99,31 @@ plus ffmpeg and fonts; run it locally too), uses the lean line (a preflight
 checks keys, renderer and fonts before any AI call), and resumes a run that broke midway (up to twice) with its
 finished, paid-for steps kept instead of starting a new reel.
 
+Unattended runs use `MIN_CRITIC_SCORE` (repository variable, default **5/10**); local studio runs retain
+their existing 7/10 default. Factuality, blocker notes, comprehension, moderation and media gates are
+unchanged. Failed jobs no longer dispatch their own successor; the cron remains a backup trigger.
+For a free end-to-end workflow check, manually enable `checks_only`: tests and connection checks run,
+but generation, publishing and successor dispatch are skipped even if `publish`/`chain` are selected.
+
+**Feedback, without extra AI spend:** every pass publishes a `feedback-<workflow-id>-<attempt>` artifact
+(30 days), a job summary, and structured JSON under `feedback/` on `studio-state`, even when tests fail
+before a video exists. Exports include critic criteria/notes, attempted scores, failed gates, cold-viewer
+feedback, retrospective lessons, cumulative run costs and credential-redacted log excerpts.
+The [daily feedback workflow](.github/workflows/daily-feedback.yml) runs at **06:45 Asia/Kolkata**, aggregates
+the previous local calendar day, and creates/updates one `Studio feedback: YYYY-MM-DD` issue with a reusable
+do/don't repair prompt. Its full JSON/Markdown/instruction packet is retained as a 30-day artifact.
+Use its manual `date` input to backfill a day (older runs have manifests but no exported CI log excerpts).
+It requires Issues enabled and workflow `issues: write`, but no API keys, Copilot subscription or AI calls.
+It is **reports only**: no automatic code changes, agent assignment or merges. A future repair agent should
+open tested PRs for review, not weaken hard gates or re-run paid production. This improves instructions/code;
+it does not fine-tune model weights. Existing per-run retrospective lessons still inform subsequent scripts.
+
+To aggregate an existing state checkout locally (no dependencies or network calls):
+
+```bash
+python -m shorts.studio.feedback daily --state state --date 2026-12-01 --output build/daily-feedback
+```
+
 **Daily US editions** (`shorts/studio/editions.py`, on unless `US_EDITIONS=false`): three fixed-time videos, New
 York time with daylight saving handled: **07:00 Morning Briefing** (75-90 s: what affects your day - money, work,
 travel, safety) and **20:00 Evening Briefing** (75-90 s: what changed today, what to watch

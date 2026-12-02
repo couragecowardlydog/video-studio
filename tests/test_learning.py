@@ -406,8 +406,14 @@ class AudienceToolsTest(AudienceData):
         self.assertEqual(self.call("past_post_copy", page="")["posts"][0]["title"], "Title s3")
 
     def test_refresh_insights_reports_cached_reads_and_hides_platform_errors(self):
-        out = self.call("refresh_insights", run_id="s1")
+        from unittest import mock
+        from shorts.studio import insights
+        now = POSTED + datetime.timedelta(hours=30, minutes=10)
+        with mock.patch.object(insights.datetime, "datetime", wraps=datetime.datetime) as clock:
+            clock.now.return_value = now
+            out = self.call("refresh_insights", run_id="s1")
         self.assertTrue(out["cached"])
+        self.assertEqual(FakeInsights.asked.count("101"), 1)
         self.assertIn("not a published post", self.call("refresh_insights", run_id="zz")["error"])
 
     def test_no_tool_result_ever_contains_a_credential(self):
