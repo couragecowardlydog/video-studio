@@ -1,0 +1,1752 @@
+{
+  "run_id": "20261202-151102-3221",
+  "started": "2026-12-02T15:11:03",
+  "status": "rejected_script",
+  "region": "US",
+  "requested_topic": null,
+  "requested_archetype": null,
+  "gates": [
+    {
+      "gate": "script.lint",
+      "ok": false,
+      "value": 2,
+      "threshold": 0,
+      "severity": "block",
+      "detail": "beat 2: write numbers as words in vo ('The original Snowfall finished its six-s...'); beat 7: write numbers as words in vo ('It\u2019s planned for eight episodes, the sam...')"
+    },
+    {
+      "gate": "script.words",
+      "ok": true,
+      "value": 188,
+      "threshold": null,
+      "severity": "warn",
+      "detail": "no length limit: the story sets its own length"
+    },
+    {
+      "gate": "script.critic_score",
+      "ok": true,
+      "value": 7.54,
+      "threshold": 5.0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.blockers",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.factuality",
+      "ok": true,
+      "value": 0,
+      "threshold": 0,
+      "severity": "block",
+      "detail": ""
+    },
+    {
+      "gate": "script.cold_viewer",
+      "ok": true,
+      "value": "FX renewed The Drop, a Snowfall spin-off following Wanda Bell and Leon Simmons in early-1990s Los Angeles, for a second season, while Snowfall itself remains finished.",
+      "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+      "severity": "block",
+      "detail": "It gives a useful viewing metric and its limitation, plus the episode count and expected release window, beyond a generic renewal headline."
+    },
+    {
+      "gate": "script.moderation",
+      "ok": true,
+      "value": [],
+      "threshold": [],
+      "severity": "block",
+      "detail": ""
+    }
+  ],
+  "notes": [
+    "showrunner risk: Keep the story focused on the renewal; the headlines provide little information about the plot, cast, or production.",
+    "showrunner risk: Do not imply a premiere date or episode count; those details are not established by the selected headlines.",
+    "script received one bounded quality repair before the final comprehension check"
+  ],
+  "runtime": "openai_agents",
+  "exporters_skipped": [],
+  "orchestration": "lean",
+  "render": true,
+  "seed": null,
+  "page": null,
+  "brief": {
+    "topic": "The Drop: A Snowfall Saga renewed for season 2",
+    "archetype": "entertainment",
+    "angle": "The renewal is for The Drop, the Snowfall spin-off\u2014not a new season of the original series\u2014so the franchise\u2019s continuation is happening through its offshoot.",
+    "audience_value": "Viewers get a clear distinction between the original Snowfall and the show FX and Hulu have renewed, without mistaking the announcement for a revival.",
+    "emotion": "surprise",
+    "why_now": "Multiple outlets reported the FX and Hulu renewal on December 1\u20132, 2026.",
+    "headline_ids": [
+      20,
+      21,
+      22,
+      23,
+      25,
+      28
+    ],
+    "suitability": 7,
+    "risks": [
+      "Keep the story focused on the renewal; the headlines provide little information about the plot, cast, or production.",
+      "Do not imply a premiere date or episode count; those details are not established by the selected headlines."
+    ],
+    "ticker": "",
+    "skip": false
+  },
+  "headlines": [
+    {
+      "id": 20,
+      "title": "\u2018The Drop: A Snowfall Saga\u2019 Renewed For Season 2 At FX - Deadline",
+      "source": "Deadline",
+      "date": "Tue, 01 Dec 2026 21:00:00 GMT",
+      "topic": "snowfall"
+    },
+    {
+      "id": 21,
+      "title": "\u2018Snowfall\u2019 Spinoff \u2018The Drop\u2019 Renewed for Season 2 at FX, Hulu - Variety",
+      "source": "Variety",
+      "date": "Tue, 01 Dec 2026 21:00:00 GMT",
+      "topic": "snowfall"
+    },
+    {
+      "id": 22,
+      "title": "FX, Hulu renew \u2018The Drop: A Snowfall Saga\u2019 for season two - TheGrio",
+      "source": "TheGrio",
+      "date": "Wed, 02 Dec 2026 02:40:44 GMT",
+      "topic": "snowfall"
+    },
+    {
+      "id": 23,
+      "title": "\u2018The Drop: A Snowfall Saga\u2019 Renewed for Season 2 - TV Insider",
+      "source": "TV Insider",
+      "date": "Wed, 02 Dec 2026 06:55:25 GMT",
+      "topic": "snowfall"
+    },
+    {
+      "id": 25,
+      "title": "\u2018The Drop: A Snowfall Saga\u2019 Renewed for Second Season at FX - The Hollywood Reporter",
+      "source": "The Hollywood Reporter",
+      "date": "Tue, 01 Dec 2026 21:12:56 GMT",
+      "topic": "snowfall"
+    },
+    {
+      "id": 28,
+      "title": "Snowfall Spin-Off The Drop Renewed For Season 2 At FX - TVLine",
+      "source": "TVLine",
+      "date": "Tue, 01 Dec 2026 21:45:44 GMT",
+      "topic": "snowfall"
+    }
+  ],
+  "host": {
+    "name": "Nina Reyes",
+    "role": "Culture & entertainment",
+    "voice_persona": "playful",
+    "character": "a witty culture correspondent with sharp taste and genuine warmth",
+    "voice_id": "coral",
+    "channel": "Signal & Story",
+    "sign_on": {
+      "placement": "after_hook",
+      "line": "I'm Nina Reyes, for Signal and Story."
+    }
+  },
+  "playbook": {
+    "archetype": "entertainment",
+    "version": 1,
+    "slot": "champion"
+  },
+  "lean": {
+    "steps": {
+      "pick": {
+        "standard_usd": 0.02,
+        "actual_usd": 0.002128,
+        "runs": 1
+      },
+      "evidence": {
+        "standard_usd": 0.3,
+        "actual_usd": 0.268283,
+        "runs": 1
+      },
+      "spine": {
+        "standard_usd": 0.04,
+        "actual_usd": 0.003042,
+        "runs": 1
+      },
+      "script": {
+        "standard_usd": 0.15,
+        "actual_usd": 0.012544,
+        "runs": 1
+      }
+    },
+    "andon": [],
+    "acknowledged": []
+  },
+  "research": {
+    "query": "Research for a short documentary video for US viewers.\nTopic: The Drop: A Snowfall Saga renewed for season 2\nAngle: The renewal is for The Drop, the Snowfall spin-off\u2014not a new season of the original series\u2014so the franchise\u2019s continuation is happening through its offshoot.\nWhy it matters: Viewers get a clear distinction between the original Snowfall and the show FX and Hulu have renewed, without mistaking the announcement for a revival.\nRecent coverage:\n- \u2018The Drop: A Snowfall Saga\u2019 Renewed For Season 2 At FX - Deadline (Deadline)\n- \u2018Snowfall\u2019 Spinoff \u2018The Drop\u2019 Renewed for Season 2 at FX, Hulu - Variety (Variety)\n- FX, Hulu renew \u2018The Drop: A Snowfall Saga\u2019 for season two - TheGrio (TheGrio)\n- \u2018The Drop: A Snowfall Saga\u2019 Renewed for Season 2 - TV Insider (TV Insider)\n- \u2018The Drop: A Snowfall Saga\u2019 Renewed for Second Season at FX - The Hollywood Reporter (The Hollywood Reporter)\n- Snowfall Spin-Off The Drop Renewed For Season 2 At FX - TVLine (TVLine)\nThe finished video must answer these viewer questions; find sourced answers to the ones your desk covers:\n- what: What is it, and what happened?\n- who: Who is involved?\n- why: Why are people talking about it right now?\n- backstory: What is the background a newcomer needs?\n- scale: Which number shows how big this is (box office, views, sales)? - with every number that shows its size\n- you: What does it mean for fans - when, where, how to watch?\n- next: What happens next? (if the facts allow)\n",
+    "answer": "### Story desk\nFX renewed The Drop: A Snowfall Saga\u2014not the original Snowfall\u2014for an eight-episode second season, announced December 1, 2026. The spin-off follows returning Snowfall characters Wanda and Leon into early-1990s West Coast hip-hop; season two is planned for FX and Hulu in 2027, with no exact premiere date announced. The original Snowfall had already finished its six-season run, so the franchise\u2019s continuation described in this announcement is through its offshoot.\n- FX announced on December 1, 2026, that it had renewed The Drop: A Snowfall Saga for a second season. (December 1, 2026) Source: Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com <http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01>\n- The renewal is for The Drop: A Snowfall Saga, which Deadline and TVLine identify as a Snowfall spin-off\u2014not a new season of the original Snowfall. (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- The second season is planned as an eight-episode season, with its premiere described as coming next year on FX and Hulu. [8 episodes] (December 1, 2026) Source: Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com <http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01>\n- Because FX's announcement was made in December 2026, its \u201cnext year\u201d premiere wording points to 2027, but the announcement gives no specific date. [2027] (December 1, 2026) Source: Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com <http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01>\n- The Drop was created by Malcolm Spellman and follows Snowfall characters Wanda Bell, played by Gail Bean, and Leon Simmons, played by Isaiah John. (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- The spin-off moves Wanda and Leon into early-1990s Los Angeles and the emerging West Coast hip-hop scene; FX says season two will continue from season one and explore tensions between artists, labels and others around them. (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- TVLine reports that the original Snowfall completed a six-season run on FX about three years before its December 2026 report, providing the franchise background for this spin-off renewal. [6 seasons] (December 1, 2026) Source: The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX <https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off>\n- FX said The Drop\u2019s first-season finale had 23% more views than its season debut, comparing each episode\u2019s views after one day of global streaming. [23% increase in views; one-day global streaming comparison] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- TVLine says The Drop\u2019s first season had eight episodes and premiered in September, three years after Snowfall wrapped its six-season run. [8 episodes] (December 1, 2026) Source: The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX <https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off>\nNot found: I could not find a specific calendar premiere date for season two in the FX announcement or the Deadline and TVLine reports; they say only that it is expected next year on FX and Hulu.; I could not find an absolute viewership total for The Drop in the FX announcement or the coverage reviewed. FX\u2019s reported audience figure is a relative 23% increase in one-day global views from the season debut to the finale.\n\n### Context desk\nSnowfall\u2019s original six-season story concluded; the new renewal is for its offshoot, The Drop, which follows Snowfall characters Wanda and Leon into 1990s Los Angeles and the rise of West Coast rap. The connection is both narrative and historical: FX describes the crack epidemic\u2019s fallout as feeding a new music scene, shifting the franchise\u2019s continuation to a different era and story rather than announcing a revival of the original show. FX has ordered eight more episodes for 2027 on FX and Hulu, but has not announced a specific premiere date.\n- FX announced on December 1, 2026, that it had renewed The Drop: A Snowfall Saga for a second season. [Season 2] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- The renewal is for The Drop, which FX and Variety describe as a Snowfall spinoff, not a new season of the original series. (December 1, 2026) Source: 'Snowfall' Spinoff 'The Drop' Renewed for Season 2 at FX, Hulu <https://variety.com/2026/tv/news/snowfall-spinoff-the-drop-renewed-season-2-fx-hulu-1236962404>\n- Snowfall had a completed six-season story, while the renewed offshoot carries on through characters from that series. [Six seasons] Source: With \u2018Snowfall,\u2019 John Singleton\u2019s final gift to us was his greatest - Andscape <https://andscape.com/features/john-singletons-snowfall-series-finale>\n- The original Snowfall explored the beginnings of the 1980s cocaine business in South Central Los Angeles and ended Franklin Saint\u2019s story. [1980s (setting decade)] Source: 'Snowfall' Finale: How Damson Idris Ad-Libbed Its Tearjerking Ending <https://variety.com/2023/tv/news/snowfall-series-finale-damson-idris-interview-1235590663>\n- The Drop is set in 1990s Los Angeles, where the fallout from the crack epidemic helps fuel the rise of West Coast rap. [1990s (setting decade)] (2026-08-17 (official trailer publication date)) Source: The Drop: A Snowfall Saga | Official Trailer | Gail Bean, Isaiah John | FX <https://www.youtube.com/watch?v=3Yy_6OaAk3Q>\n- The leads are Snowfall characters Wanda Bell and Leon Simmons, played by Gail Bean and Isaiah John, and Malcolm Spellman created The Drop. (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- The first season premiered on FX and Hulu on September 8, 2026, and its eight episodes were released weekly. [8 episodes] (September 8, 2026) Source: 'The Drop: A Snowfall Saga': Premiere Date, Trailer, Cast, Plot, Episodes, and More <https://www.tvinsider.com/1267722/the-drop-a-snowfall-saga-cast-premiere-date-trailer-details>\n- The second season is ordered for eight episodes. [8 episodes] (December 1, 2026) Source: Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com <http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01>\n- FX says Season 2 will continue from Season 1 and focus further on West Coast rap\u2019s rise and tensions among artists, labels and others involved. (December 1, 2026) Source: Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com <http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01>\n- FX says Season 2 is set to premiere next year on FX and Hulu. [2027 (year announced)] (December 1, 2026) Source: Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com <http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01>\n- FX\u2019s renewal coverage reported that the Season 1 finale\u2019s first-day global streaming views were up compared with the Season 1 debut. [23% increase in views after 1 day of streaming globally, versus the season debut] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- Deadline reported that Season 1 had a 100% Rotten Tomatoes critics score. [100% Rotten Tomatoes critics score] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- FX\u2019s official trailer page displayed 22,056,532 views; the page does not state when that count was recorded. [22,056,532 views] (2026-08-17 (trailer publication date; view-count date not stated)) Source: The Drop: A Snowfall Saga | Official Trailer | Gail Bean, Isaiah John | FX <https://www.youtube.com/watch?v=3Yy_6OaAk3Q>\n- FX\u2019s show page lists the full season as available through Hulu. Source: FX\u2019s The Drop: A Snowfall Saga <https://www.fxnetworks.com/shows/the-drop>\nNot found: I looked at FX\u2019s renewal announcement, Deadline, Variety and the FX show page; they do not give an exact Season 2 premiere date, only that it is expected in 2027.; Those renewal sources do not specify which Season 1 cast members will return for Season 2.; I found no total audience figure for Season 1 in the sources checked; the reported 23% is a comparison between the finale and debut after one day of global streaming, not a raw viewer count.; The official trailer page displays a view count but does not say when that count was measured.\n\n### Numbers desk\nThe numbers describe a renewal of the Snowfall offshoot: season two is set for eight episodes, matching season one, rather than being a new season of the original series. FX reported a 23% first-day streaming-view increase from premiere to finale, and TV Insider reported a week at No. 1 on Disney+\u2019s U.S. TV chart. Neither figure provides an absolute audience total, and FX had not released cross-platform viewing numbers.\n- FX renewed The Drop: A Snowfall Saga\u2014not the original Snowfall\u2014for an eight-episode second season, planned for FX and Hulu in 2027. [8 episodes] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- The Drop\u2019s first season also had eight episodes, so the announced second season is the same length as its first. [8 episodes] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed for Season 2 at FX <https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297>\n- FX reported that the first-season finale drew 23% more global streaming views than the series premiere when each episode\u2019s first day of streaming was compared. [23% increase] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- The first season had a 100% Rotten Tomatoes critics\u2019 score when Deadline reported the renewal. [100% critics\u2019 score] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- TV Insider reported that The Drop reached No. 1 on Disney+\u2019s U.S. TV chart and remained there for seven consecutive days. [No. 1 for 7 consecutive days] (September 13\u201319, 2026) Source: 'The Drop: A Snowfall Saga' Season 2: Updates, Casting, Premiere Date, Renewal News, More <https://www.tvinsider.com/1299474/the-drop-a-snowfall-saga-season-2-premiere-date-episodes-plot-cast-updates-more>\n- FX had not released cross-platform viewing totals for The Drop, so the reported 23% comparison does not reveal how many people watched. (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed for Season 2 at FX <https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297>\nNot found: I looked at FX\u2019s renewal announcement as reproduced by The Futon Critic and the renewal coverage from Deadline, Variety and The Hollywood Reporter; I did not find published raw view counts, ratings totals, production budget, revenue or a season-to-season audience comparison.; The 100% Rotten Tomatoes figure is reported without a critic-review count in the renewal coverage, so the size of the review sample is unknown.\n\n### People desk\nThe renewal continues the Snowfall franchise through its offshoot: The Drop, centered on Wanda and Leon\u2019s move into the 1990s West Coast rap scene, rather than a revival of the original series. The people most directly identified in the reporting are the cast and production team; Bean publicly welcomed the news, while FX executive Nick Grad described audience engagement as a reason for continuing it. Viewers can expect eight episodes on FX and Hulu in 2027, but the reporting does not establish audience size, a precise launch date or a concrete financial or other real-world effect on viewers.\n- FX renewed The Drop: A Snowfall Saga for a second season; the announcement is about the spin-off, not a new season of the original Snowfall. (Dec. 1, 2026) Source: The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX <https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off>\n- The renewal affects the spin-off\u2019s cast and creative team: the series follows Snowfall actors Gail Bean as Wanda and Isaiah John as Leon, and Malcolm Spellman created it and is an executive producer. (Dec. 1, 2026) Source: The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX <https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off>\n- Gail Bean, who plays Wanda, posted after the renewal, \u201cLA \u2026 we\u2019re back!!!!!\u201d (Dec. 2, 2026) Source: Big Bean on Instagram: \"Proof Of Favor. . Dear LA, my entire career is a love letter to you! I\u2019m just a girl from Stone Moun\u2026\" <https://www.instagram.com/p/DgbN5GjmEt6>\n- FX entertainment president Nick Grad said the show had built \u201ca loyal fanbase that stayed engaged through the finale and is ready for more\u201d; this is the named official\u2019s explanation of the renewal, not an independently reported audience measurement. (Dec. 1, 2026) Source: The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX <https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off>\n- The second season is expected to premiere in 2027 on FX and Hulu, so viewers have a year and platforms but no specific premiere date in the cited report. [2027] (Dec. 1, 2026) Source: The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX <https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off>\n- Season 2 is planned for eight episodes, the same episode count as the spin-off\u2019s first season. [8 episodes in Season 2; 8 episodes in Season 1] (Dec. 1, 2026) Source: 'Snowfall' Spinoff 'The Drop' Renewed for Season 2 at FX, Hulu <https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/snowfall-spinoff-drop-renewed-season-210000976.html>\n- The spin-off moves the story from the world of crack-cocaine dealing to 1990s Los Angeles\u2019s rising West Coast rap scene, following Wanda and Leon; Snowfall had already concluded its six-season run before The Drop premiered. [6 seasons] Source: The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX <https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off>\n- FX says the new season will pick up where Season 1 ended and explore the rise of 1990s West Coast rap and tensions among artists, labels and others involved. (Dec. 1, 2026) Source: The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX <https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off>\nNot found: I looked at the renewal coverage opened from TVLine, CBR and Variety (via Yahoo), plus Gail Bean\u2019s post. Those sources did not provide a verified viewership or ratings total for The Drop; the eight-episode season count is not an audience-size measure.; The cited coverage gives no specific Season 2 premiere date, only 2027.; For the people desk\u2019s request for a real-world case involving an ordinary viewer, or a documented effect on viewers\u2019 money, time, health or safety, I found no such example in the opened renewal coverage. It also gives no new viewing price or other cost.\n\n### Counter desk\nThe renewal is for the Snowfall offshoot The Drop, which follows Wanda and Leon into the early-1990s hip-hop world; the original Snowfall had already completed its six-season FX run in 2023. Season 2 is set for eight episodes on FX and Hulu next year, but no exact date is announced. The headline audience evidence is limited: FX reported a 23% day-one streaming-view increase from premiere to finale, while the coverage says it has not released cross-platform viewing totals.\n- FX renewed The Drop: A Snowfall Saga\u2014not the original Snowfall\u2014for a second season. [Season 2] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- FX said Season 2 will have eight episodes and premiere next year on FX and Hulu. [8 episodes; next year] (December 1, 2026) Source: Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com <http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01>\n- The Drop follows Snowfall characters Wanda Bell and Leon Simmons, played by Gail Bean and Isaiah John, into the early-1990s West Coast hip-hop scene. [Early 1990s] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- The original Snowfall ran on FX for six seasons, from 2017 to 2023. [6 seasons; 2017\u20132023] (2017\u20132023) Source: FX, Hulu renew 'The Drop: A Snowfall Saga' for season two <https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/fx-hulu-renew-drop-snowfall-023637335.html>\n- FX says Season 2 picks up where Season 1 ended and will explore the rise of 1990s West Coast rap and tensions among artists, labels and others caught in the industry. [1990s] (December 1, 2026) Source: Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com <http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01>\n- FX reported that the Season 1 finale drew 23% more views than the premiere after one day of global streaming, but that is a relative increase, not a published audience total. [23% increase; views after 1 day of streaming globally] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- The Hollywood Reporter reported that FX had not released cross-platform viewing numbers for The Drop, leaving the size of its audience undisclosed in the coverage reviewed. (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed for Season 2 at FX <https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297>\n- Deadline reported that Season 1 had a 100% Rotten Tomatoes score from critics, which is a critics\u2019 score rather than a measure of viewership. [100% critics\u2019 score] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- Showrunner Malcolm Spellman told The Hollywood Reporter after Season 1\u2019s finale that he has a multi-year plan for the show, though that does not confirm any season beyond the one FX has renewed. [Multi-year plan] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed for Season 2 at FX <https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297>\n- Blex Media reported that all eight Season 1 episodes were available on Hulu and on Hulu within Disney+ bundles for U.S. subscribers. [8 episodes] (December 1, 2026) Source: FX Renews 'Snowfall' Spin-Off 'The Drop: A Snowfall Saga' for Season 2 <https://blexmedia.com/fx-renews-snowfall-spin-off-the-drop-a-snowfall-saga-for-season-2>\nNot found: The exact Season 2 premiere date was not stated in the FX announcement or the Deadline, Variety and Hollywood Reporter coverage reviewed; they only say it is due next year.; FX did not publish a cross-platform total audience figure in the Hollywood Reporter report, and the other renewal coverage reviewed gives no raw view count to accompany the reported 23% finale increase.; No independently sourced expert disagreement surfaced in the announcement and trade coverage reviewed; the renewal rationale quoted there comes from FX executive Nick Grad, not an independent audience analysis.; The sources reviewed do not confirm whether FX has ordered a Season 3; Spellman\u2019s reported multi-year plan is not a network commitment.",
+    "desks": [
+      {
+        "desk": "story",
+        "answer": "FX renewed The Drop: A Snowfall Saga\u2014not the original Snowfall\u2014for an eight-episode second season, announced December 1, 2026. The spin-off follows returning Snowfall characters Wanda and Leon into early-1990s West Coast hip-hop; season two is planned for FX and Hulu in 2027, with no exact premiere date announced. The original Snowfall had already finished its six-season run, so the franchise\u2019s continuation described in this announcement is through its offshoot.\n- FX announced on December 1, 2026, that it had renewed The Drop: A Snowfall Saga for a second season. (December 1, 2026) Source: Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com <http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01>\n- The renewal is for The Drop: A Snowfall Saga, which Deadline and TVLine identify as a Snowfall spin-off\u2014not a new season of the original Snowfall. (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- The second season is planned as an eight-episode season, with its premiere described as coming next year on FX and Hulu. [8 episodes] (December 1, 2026) Source: Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com <http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01>\n- Because FX's announcement was made in December 2026, its \u201cnext year\u201d premiere wording points to 2027, but the announcement gives no specific date. [2027] (December 1, 2026) Source: Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com <http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01>\n- The Drop was created by Malcolm Spellman and follows Snowfall characters Wanda Bell, played by Gail Bean, and Leon Simmons, played by Isaiah John. (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- The spin-off moves Wanda and Leon into early-1990s Los Angeles and the emerging West Coast hip-hop scene; FX says season two will continue from season one and explore tensions between artists, labels and others around them. (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- TVLine reports that the original Snowfall completed a six-season run on FX about three years before its December 2026 report, providing the franchise background for this spin-off renewal. [6 seasons] (December 1, 2026) Source: The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX <https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off>\n- FX said The Drop\u2019s first-season finale had 23% more views than its season debut, comparing each episode\u2019s views after one day of global streaming. [23% increase in views; one-day global streaming comparison] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- TVLine says The Drop\u2019s first season had eight episodes and premiered in September, three years after Snowfall wrapped its six-season run. [8 episodes] (December 1, 2026) Source: The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX <https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off>\nNot found: I could not find a specific calendar premiere date for season two in the FX announcement or the Deadline and TVLine reports; they say only that it is expected next year on FX and Hulu.; I could not find an absolute viewership total for The Drop in the FX announcement or the coverage reviewed. FX\u2019s reported audience figure is a relative 23% increase in one-day global views from the season debut to the finale.",
+        "findings": [
+          {
+            "claim": "FX announced on December 1, 2026, that it had renewed The Drop: A Snowfall Saga for a second season.",
+            "figure": "",
+            "source_url": "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The renewal is for The Drop: A Snowfall Saga, which Deadline and TVLine identify as a Snowfall spin-off\u2014not a new season of the original Snowfall.",
+            "figure": "",
+            "source_url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The second season is planned as an eight-episode season, with its premiere described as coming next year on FX and Hulu.",
+            "figure": "8 episodes",
+            "source_url": "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Because FX's announcement was made in December 2026, its \u201cnext year\u201d premiere wording points to 2027, but the announcement gives no specific date.",
+            "figure": "2027",
+            "source_url": "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The Drop was created by Malcolm Spellman and follows Snowfall characters Wanda Bell, played by Gail Bean, and Leon Simmons, played by Isaiah John.",
+            "figure": "",
+            "source_url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The spin-off moves Wanda and Leon into early-1990s Los Angeles and the emerging West Coast hip-hop scene; FX says season two will continue from season one and explore tensions between artists, labels and others around them.",
+            "figure": "",
+            "source_url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "TVLine reports that the original Snowfall completed a six-season run on FX about three years before its December 2026 report, providing the franchise background for this spin-off renewal.",
+            "figure": "6 seasons",
+            "source_url": "https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "FX said The Drop\u2019s first-season finale had 23% more views than its season debut, comparing each episode\u2019s views after one day of global streaming.",
+            "figure": "23% increase in views; one-day global streaming comparison",
+            "source_url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "TVLine says The Drop\u2019s first season had eight episodes and premiered in September, three years after Snowfall wrapped its six-season run.",
+            "figure": "8 episodes",
+            "source_url": "https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off",
+            "date": "December 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I could not find a specific calendar premiere date for season two in the FX announcement or the Deadline and TVLine reports; they say only that it is expected next year on FX and Hulu.",
+          "I could not find an absolute viewership total for The Drop in the FX announcement or the coverage reviewed. FX\u2019s reported audience figure is a relative 23% increase in one-day global views from the season debut to the finale."
+        ],
+        "sources": [
+          {
+            "title": "Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com",
+            "url": "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01"
+          },
+          {
+            "title": "'The Drop: A Snowfall Saga' Renewed For Season 2 At FX",
+            "url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585"
+          },
+          {
+            "title": "The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX",
+            "url": "https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "context",
+        "answer": "Snowfall\u2019s original six-season story concluded; the new renewal is for its offshoot, The Drop, which follows Snowfall characters Wanda and Leon into 1990s Los Angeles and the rise of West Coast rap. The connection is both narrative and historical: FX describes the crack epidemic\u2019s fallout as feeding a new music scene, shifting the franchise\u2019s continuation to a different era and story rather than announcing a revival of the original show. FX has ordered eight more episodes for 2027 on FX and Hulu, but has not announced a specific premiere date.\n- FX announced on December 1, 2026, that it had renewed The Drop: A Snowfall Saga for a second season. [Season 2] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- The renewal is for The Drop, which FX and Variety describe as a Snowfall spinoff, not a new season of the original series. (December 1, 2026) Source: 'Snowfall' Spinoff 'The Drop' Renewed for Season 2 at FX, Hulu <https://variety.com/2026/tv/news/snowfall-spinoff-the-drop-renewed-season-2-fx-hulu-1236962404>\n- Snowfall had a completed six-season story, while the renewed offshoot carries on through characters from that series. [Six seasons] Source: With \u2018Snowfall,\u2019 John Singleton\u2019s final gift to us was his greatest - Andscape <https://andscape.com/features/john-singletons-snowfall-series-finale>\n- The original Snowfall explored the beginnings of the 1980s cocaine business in South Central Los Angeles and ended Franklin Saint\u2019s story. [1980s (setting decade)] Source: 'Snowfall' Finale: How Damson Idris Ad-Libbed Its Tearjerking Ending <https://variety.com/2023/tv/news/snowfall-series-finale-damson-idris-interview-1235590663>\n- The Drop is set in 1990s Los Angeles, where the fallout from the crack epidemic helps fuel the rise of West Coast rap. [1990s (setting decade)] (2026-08-17 (official trailer publication date)) Source: The Drop: A Snowfall Saga | Official Trailer | Gail Bean, Isaiah John | FX <https://www.youtube.com/watch?v=3Yy_6OaAk3Q>\n- The leads are Snowfall characters Wanda Bell and Leon Simmons, played by Gail Bean and Isaiah John, and Malcolm Spellman created The Drop. (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- The first season premiered on FX and Hulu on September 8, 2026, and its eight episodes were released weekly. [8 episodes] (September 8, 2026) Source: 'The Drop: A Snowfall Saga': Premiere Date, Trailer, Cast, Plot, Episodes, and More <https://www.tvinsider.com/1267722/the-drop-a-snowfall-saga-cast-premiere-date-trailer-details>\n- The second season is ordered for eight episodes. [8 episodes] (December 1, 2026) Source: Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com <http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01>\n- FX says Season 2 will continue from Season 1 and focus further on West Coast rap\u2019s rise and tensions among artists, labels and others involved. (December 1, 2026) Source: Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com <http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01>\n- FX says Season 2 is set to premiere next year on FX and Hulu. [2027 (year announced)] (December 1, 2026) Source: Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com <http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01>\n- FX\u2019s renewal coverage reported that the Season 1 finale\u2019s first-day global streaming views were up compared with the Season 1 debut. [23% increase in views after 1 day of streaming globally, versus the season debut] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- Deadline reported that Season 1 had a 100% Rotten Tomatoes critics score. [100% Rotten Tomatoes critics score] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- FX\u2019s official trailer page displayed 22,056,532 views; the page does not state when that count was recorded. [22,056,532 views] (2026-08-17 (trailer publication date; view-count date not stated)) Source: The Drop: A Snowfall Saga | Official Trailer | Gail Bean, Isaiah John | FX <https://www.youtube.com/watch?v=3Yy_6OaAk3Q>\n- FX\u2019s show page lists the full season as available through Hulu. Source: FX\u2019s The Drop: A Snowfall Saga <https://www.fxnetworks.com/shows/the-drop>\nNot found: I looked at FX\u2019s renewal announcement, Deadline, Variety and the FX show page; they do not give an exact Season 2 premiere date, only that it is expected in 2027.; Those renewal sources do not specify which Season 1 cast members will return for Season 2.; I found no total audience figure for Season 1 in the sources checked; the reported 23% is a comparison between the finale and debut after one day of global streaming, not a raw viewer count.; The official trailer page displays a view count but does not say when that count was measured.",
+        "findings": [
+          {
+            "claim": "FX announced on December 1, 2026, that it had renewed The Drop: A Snowfall Saga for a second season.",
+            "figure": "Season 2",
+            "source_url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The renewal is for The Drop, which FX and Variety describe as a Snowfall spinoff, not a new season of the original series.",
+            "figure": "",
+            "source_url": "https://variety.com/2026/tv/news/snowfall-spinoff-the-drop-renewed-season-2-fx-hulu-1236962404",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Snowfall had a completed six-season story, while the renewed offshoot carries on through characters from that series.",
+            "figure": "Six seasons",
+            "source_url": "https://andscape.com/features/john-singletons-snowfall-series-finale",
+            "date": ""
+          },
+          {
+            "claim": "The original Snowfall explored the beginnings of the 1980s cocaine business in South Central Los Angeles and ended Franklin Saint\u2019s story.",
+            "figure": "1980s (setting decade)",
+            "source_url": "https://variety.com/2023/tv/news/snowfall-series-finale-damson-idris-interview-1235590663",
+            "date": ""
+          },
+          {
+            "claim": "The Drop is set in 1990s Los Angeles, where the fallout from the crack epidemic helps fuel the rise of West Coast rap.",
+            "figure": "1990s (setting decade)",
+            "source_url": "https://www.youtube.com/watch?v=3Yy_6OaAk3Q",
+            "date": "2026-08-17 (official trailer publication date)"
+          },
+          {
+            "claim": "The leads are Snowfall characters Wanda Bell and Leon Simmons, played by Gail Bean and Isaiah John, and Malcolm Spellman created The Drop.",
+            "figure": "",
+            "source_url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The first season premiered on FX and Hulu on September 8, 2026, and its eight episodes were released weekly.",
+            "figure": "8 episodes",
+            "source_url": "https://www.tvinsider.com/1267722/the-drop-a-snowfall-saga-cast-premiere-date-trailer-details",
+            "date": "September 8, 2026"
+          },
+          {
+            "claim": "The second season is ordered for eight episodes.",
+            "figure": "8 episodes",
+            "source_url": "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "FX says Season 2 will continue from Season 1 and focus further on West Coast rap\u2019s rise and tensions among artists, labels and others involved.",
+            "figure": "",
+            "source_url": "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "FX says Season 2 is set to premiere next year on FX and Hulu.",
+            "figure": "2027 (year announced)",
+            "source_url": "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "FX\u2019s renewal coverage reported that the Season 1 finale\u2019s first-day global streaming views were up compared with the Season 1 debut.",
+            "figure": "23% increase in views after 1 day of streaming globally, versus the season debut",
+            "source_url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Deadline reported that Season 1 had a 100% Rotten Tomatoes critics score.",
+            "figure": "100% Rotten Tomatoes critics score",
+            "source_url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "FX\u2019s official trailer page displayed 22,056,532 views; the page does not state when that count was recorded.",
+            "figure": "22,056,532 views",
+            "source_url": "https://www.youtube.com/watch?v=3Yy_6OaAk3Q",
+            "date": "2026-08-17 (trailer publication date; view-count date not stated)"
+          },
+          {
+            "claim": "FX\u2019s show page lists the full season as available through Hulu.",
+            "figure": "",
+            "source_url": "https://www.fxnetworks.com/shows/the-drop",
+            "date": ""
+          }
+        ],
+        "unknown": [
+          "I looked at FX\u2019s renewal announcement, Deadline, Variety and the FX show page; they do not give an exact Season 2 premiere date, only that it is expected in 2027.",
+          "Those renewal sources do not specify which Season 1 cast members will return for Season 2.",
+          "I found no total audience figure for Season 1 in the sources checked; the reported 23% is a comparison between the finale and debut after one day of global streaming, not a raw viewer count.",
+          "The official trailer page displays a view count but does not say when that count was measured."
+        ],
+        "sources": [
+          {
+            "title": "'The Drop: A Snowfall Saga' Renewed For Season 2 At FX",
+            "url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585"
+          },
+          {
+            "title": "'Snowfall' Spinoff 'The Drop' Renewed for Season 2 at FX, Hulu",
+            "url": "https://variety.com/2026/tv/news/snowfall-spinoff-the-drop-renewed-season-2-fx-hulu-1236962404"
+          },
+          {
+            "title": "With \u2018Snowfall,\u2019 John Singleton\u2019s final gift to us was his greatest - Andscape",
+            "url": "https://andscape.com/features/john-singletons-snowfall-series-finale"
+          },
+          {
+            "title": "'Snowfall' Finale: How Damson Idris Ad-Libbed Its Tearjerking Ending",
+            "url": "https://variety.com/2023/tv/news/snowfall-series-finale-damson-idris-interview-1235590663"
+          },
+          {
+            "title": "The Drop: A Snowfall Saga | Official Trailer | Gail Bean, Isaiah John | FX",
+            "url": "https://www.youtube.com/watch?v=3Yy_6OaAk3Q"
+          },
+          {
+            "title": "'The Drop: A Snowfall Saga': Premiere Date, Trailer, Cast, Plot, Episodes, and More",
+            "url": "https://www.tvinsider.com/1267722/the-drop-a-snowfall-saga-cast-premiere-date-trailer-details"
+          },
+          {
+            "title": "Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com",
+            "url": "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01"
+          },
+          {
+            "title": "FX\u2019s The Drop: A Snowfall Saga",
+            "url": "https://www.fxnetworks.com/shows/the-drop"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "numbers",
+        "answer": "The numbers describe a renewal of the Snowfall offshoot: season two is set for eight episodes, matching season one, rather than being a new season of the original series. FX reported a 23% first-day streaming-view increase from premiere to finale, and TV Insider reported a week at No. 1 on Disney+\u2019s U.S. TV chart. Neither figure provides an absolute audience total, and FX had not released cross-platform viewing numbers.\n- FX renewed The Drop: A Snowfall Saga\u2014not the original Snowfall\u2014for an eight-episode second season, planned for FX and Hulu in 2027. [8 episodes] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- The Drop\u2019s first season also had eight episodes, so the announced second season is the same length as its first. [8 episodes] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed for Season 2 at FX <https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297>\n- FX reported that the first-season finale drew 23% more global streaming views than the series premiere when each episode\u2019s first day of streaming was compared. [23% increase] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- The first season had a 100% Rotten Tomatoes critics\u2019 score when Deadline reported the renewal. [100% critics\u2019 score] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- TV Insider reported that The Drop reached No. 1 on Disney+\u2019s U.S. TV chart and remained there for seven consecutive days. [No. 1 for 7 consecutive days] (September 13\u201319, 2026) Source: 'The Drop: A Snowfall Saga' Season 2: Updates, Casting, Premiere Date, Renewal News, More <https://www.tvinsider.com/1299474/the-drop-a-snowfall-saga-season-2-premiere-date-episodes-plot-cast-updates-more>\n- FX had not released cross-platform viewing totals for The Drop, so the reported 23% comparison does not reveal how many people watched. (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed for Season 2 at FX <https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297>\nNot found: I looked at FX\u2019s renewal announcement as reproduced by The Futon Critic and the renewal coverage from Deadline, Variety and The Hollywood Reporter; I did not find published raw view counts, ratings totals, production budget, revenue or a season-to-season audience comparison.; The 100% Rotten Tomatoes figure is reported without a critic-review count in the renewal coverage, so the size of the review sample is unknown.",
+        "findings": [
+          {
+            "claim": "FX renewed The Drop: A Snowfall Saga\u2014not the original Snowfall\u2014for an eight-episode second season, planned for FX and Hulu in 2027.",
+            "figure": "8 episodes",
+            "source_url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The Drop\u2019s first season also had eight episodes, so the announced second season is the same length as its first.",
+            "figure": "8 episodes",
+            "source_url": "https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "FX reported that the first-season finale drew 23% more global streaming views than the series premiere when each episode\u2019s first day of streaming was compared.",
+            "figure": "23% increase",
+            "source_url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The first season had a 100% Rotten Tomatoes critics\u2019 score when Deadline reported the renewal.",
+            "figure": "100% critics\u2019 score",
+            "source_url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "TV Insider reported that The Drop reached No. 1 on Disney+\u2019s U.S. TV chart and remained there for seven consecutive days.",
+            "figure": "No. 1 for 7 consecutive days",
+            "source_url": "https://www.tvinsider.com/1299474/the-drop-a-snowfall-saga-season-2-premiere-date-episodes-plot-cast-updates-more",
+            "date": "September 13\u201319, 2026"
+          },
+          {
+            "claim": "FX had not released cross-platform viewing totals for The Drop, so the reported 23% comparison does not reveal how many people watched.",
+            "figure": "",
+            "source_url": "https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297",
+            "date": "December 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I looked at FX\u2019s renewal announcement as reproduced by The Futon Critic and the renewal coverage from Deadline, Variety and The Hollywood Reporter; I did not find published raw view counts, ratings totals, production budget, revenue or a season-to-season audience comparison.",
+          "The 100% Rotten Tomatoes figure is reported without a critic-review count in the renewal coverage, so the size of the review sample is unknown."
+        ],
+        "sources": [
+          {
+            "title": "'The Drop: A Snowfall Saga' Renewed For Season 2 At FX",
+            "url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585"
+          },
+          {
+            "title": "'The Drop: A Snowfall Saga' Renewed for Season 2 at FX",
+            "url": "https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297"
+          },
+          {
+            "title": "'The Drop: A Snowfall Saga' Season 2: Updates, Casting, Premiere Date, Renewal News, More",
+            "url": "https://www.tvinsider.com/1299474/the-drop-a-snowfall-saga-season-2-premiere-date-episodes-plot-cast-updates-more"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "people",
+        "answer": "The renewal continues the Snowfall franchise through its offshoot: The Drop, centered on Wanda and Leon\u2019s move into the 1990s West Coast rap scene, rather than a revival of the original series. The people most directly identified in the reporting are the cast and production team; Bean publicly welcomed the news, while FX executive Nick Grad described audience engagement as a reason for continuing it. Viewers can expect eight episodes on FX and Hulu in 2027, but the reporting does not establish audience size, a precise launch date or a concrete financial or other real-world effect on viewers.\n- FX renewed The Drop: A Snowfall Saga for a second season; the announcement is about the spin-off, not a new season of the original Snowfall. (Dec. 1, 2026) Source: The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX <https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off>\n- The renewal affects the spin-off\u2019s cast and creative team: the series follows Snowfall actors Gail Bean as Wanda and Isaiah John as Leon, and Malcolm Spellman created it and is an executive producer. (Dec. 1, 2026) Source: The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX <https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off>\n- Gail Bean, who plays Wanda, posted after the renewal, \u201cLA \u2026 we\u2019re back!!!!!\u201d (Dec. 2, 2026) Source: Big Bean on Instagram: \"Proof Of Favor. . Dear LA, my entire career is a love letter to you! I\u2019m just a girl from Stone Moun\u2026\" <https://www.instagram.com/p/DgbN5GjmEt6>\n- FX entertainment president Nick Grad said the show had built \u201ca loyal fanbase that stayed engaged through the finale and is ready for more\u201d; this is the named official\u2019s explanation of the renewal, not an independently reported audience measurement. (Dec. 1, 2026) Source: The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX <https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off>\n- The second season is expected to premiere in 2027 on FX and Hulu, so viewers have a year and platforms but no specific premiere date in the cited report. [2027] (Dec. 1, 2026) Source: The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX <https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off>\n- Season 2 is planned for eight episodes, the same episode count as the spin-off\u2019s first season. [8 episodes in Season 2; 8 episodes in Season 1] (Dec. 1, 2026) Source: 'Snowfall' Spinoff 'The Drop' Renewed for Season 2 at FX, Hulu <https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/snowfall-spinoff-drop-renewed-season-210000976.html>\n- The spin-off moves the story from the world of crack-cocaine dealing to 1990s Los Angeles\u2019s rising West Coast rap scene, following Wanda and Leon; Snowfall had already concluded its six-season run before The Drop premiered. [6 seasons] Source: The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX <https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off>\n- FX says the new season will pick up where Season 1 ended and explore the rise of 1990s West Coast rap and tensions among artists, labels and others involved. (Dec. 1, 2026) Source: The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX <https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off>\nNot found: I looked at the renewal coverage opened from TVLine, CBR and Variety (via Yahoo), plus Gail Bean\u2019s post. Those sources did not provide a verified viewership or ratings total for The Drop; the eight-episode season count is not an audience-size measure.; The cited coverage gives no specific Season 2 premiere date, only 2027.; For the people desk\u2019s request for a real-world case involving an ordinary viewer, or a documented effect on viewers\u2019 money, time, health or safety, I found no such example in the opened renewal coverage. It also gives no new viewing price or other cost.",
+        "findings": [
+          {
+            "claim": "FX renewed The Drop: A Snowfall Saga for a second season; the announcement is about the spin-off, not a new season of the original Snowfall.",
+            "figure": "",
+            "source_url": "https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off",
+            "date": "Dec. 1, 2026"
+          },
+          {
+            "claim": "The renewal affects the spin-off\u2019s cast and creative team: the series follows Snowfall actors Gail Bean as Wanda and Isaiah John as Leon, and Malcolm Spellman created it and is an executive producer.",
+            "figure": "",
+            "source_url": "https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off",
+            "date": "Dec. 1, 2026"
+          },
+          {
+            "claim": "Gail Bean, who plays Wanda, posted after the renewal, \u201cLA \u2026 we\u2019re back!!!!!\u201d",
+            "figure": "",
+            "source_url": "https://www.instagram.com/p/DgbN5GjmEt6",
+            "date": "Dec. 2, 2026"
+          },
+          {
+            "claim": "FX entertainment president Nick Grad said the show had built \u201ca loyal fanbase that stayed engaged through the finale and is ready for more\u201d; this is the named official\u2019s explanation of the renewal, not an independently reported audience measurement.",
+            "figure": "",
+            "source_url": "https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off",
+            "date": "Dec. 1, 2026"
+          },
+          {
+            "claim": "The second season is expected to premiere in 2027 on FX and Hulu, so viewers have a year and platforms but no specific premiere date in the cited report.",
+            "figure": "2027",
+            "source_url": "https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off",
+            "date": "Dec. 1, 2026"
+          },
+          {
+            "claim": "Season 2 is planned for eight episodes, the same episode count as the spin-off\u2019s first season.",
+            "figure": "8 episodes in Season 2; 8 episodes in Season 1",
+            "source_url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/snowfall-spinoff-drop-renewed-season-210000976.html",
+            "date": "Dec. 1, 2026"
+          },
+          {
+            "claim": "The spin-off moves the story from the world of crack-cocaine dealing to 1990s Los Angeles\u2019s rising West Coast rap scene, following Wanda and Leon; Snowfall had already concluded its six-season run before The Drop premiered.",
+            "figure": "6 seasons",
+            "source_url": "https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off",
+            "date": ""
+          },
+          {
+            "claim": "FX says the new season will pick up where Season 1 ended and explore the rise of 1990s West Coast rap and tensions among artists, labels and others involved.",
+            "figure": "",
+            "source_url": "https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off",
+            "date": "Dec. 1, 2026"
+          }
+        ],
+        "unknown": [
+          "I looked at the renewal coverage opened from TVLine, CBR and Variety (via Yahoo), plus Gail Bean\u2019s post. Those sources did not provide a verified viewership or ratings total for The Drop; the eight-episode season count is not an audience-size measure.",
+          "The cited coverage gives no specific Season 2 premiere date, only 2027.",
+          "For the people desk\u2019s request for a real-world case involving an ordinary viewer, or a documented effect on viewers\u2019 money, time, health or safety, I found no such example in the opened renewal coverage. It also gives no new viewing price or other cost."
+        ],
+        "sources": [
+          {
+            "title": "The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX",
+            "url": "https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off"
+          },
+          {
+            "title": "Big Bean on Instagram: \"Proof Of Favor. . Dear LA, my entire career is a love letter to you! I\u2019m just a girl from Stone Moun\u2026\"",
+            "url": "https://www.instagram.com/p/DgbN5GjmEt6"
+          },
+          {
+            "title": "'Snowfall' Spinoff 'The Drop' Renewed for Season 2 at FX, Hulu",
+            "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/snowfall-spinoff-drop-renewed-season-210000976.html"
+          }
+        ],
+        "dropped_uncited": 0
+      },
+      {
+        "desk": "counter",
+        "answer": "The renewal is for the Snowfall offshoot The Drop, which follows Wanda and Leon into the early-1990s hip-hop world; the original Snowfall had already completed its six-season FX run in 2023. Season 2 is set for eight episodes on FX and Hulu next year, but no exact date is announced. The headline audience evidence is limited: FX reported a 23% day-one streaming-view increase from premiere to finale, while the coverage says it has not released cross-platform viewing totals.\n- FX renewed The Drop: A Snowfall Saga\u2014not the original Snowfall\u2014for a second season. [Season 2] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- FX said Season 2 will have eight episodes and premiere next year on FX and Hulu. [8 episodes; next year] (December 1, 2026) Source: Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com <http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01>\n- The Drop follows Snowfall characters Wanda Bell and Leon Simmons, played by Gail Bean and Isaiah John, into the early-1990s West Coast hip-hop scene. [Early 1990s] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- The original Snowfall ran on FX for six seasons, from 2017 to 2023. [6 seasons; 2017\u20132023] (2017\u20132023) Source: FX, Hulu renew 'The Drop: A Snowfall Saga' for season two <https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/fx-hulu-renew-drop-snowfall-023637335.html>\n- FX says Season 2 picks up where Season 1 ended and will explore the rise of 1990s West Coast rap and tensions among artists, labels and others caught in the industry. [1990s] (December 1, 2026) Source: Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com <http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01>\n- FX reported that the Season 1 finale drew 23% more views than the premiere after one day of global streaming, but that is a relative increase, not a published audience total. [23% increase; views after 1 day of streaming globally] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- The Hollywood Reporter reported that FX had not released cross-platform viewing numbers for The Drop, leaving the size of its audience undisclosed in the coverage reviewed. (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed for Season 2 at FX <https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297>\n- Deadline reported that Season 1 had a 100% Rotten Tomatoes score from critics, which is a critics\u2019 score rather than a measure of viewership. [100% critics\u2019 score] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed For Season 2 At FX <https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585>\n- Showrunner Malcolm Spellman told The Hollywood Reporter after Season 1\u2019s finale that he has a multi-year plan for the show, though that does not confirm any season beyond the one FX has renewed. [Multi-year plan] (December 1, 2026) Source: 'The Drop: A Snowfall Saga' Renewed for Season 2 at FX <https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297>\n- Blex Media reported that all eight Season 1 episodes were available on Hulu and on Hulu within Disney+ bundles for U.S. subscribers. [8 episodes] (December 1, 2026) Source: FX Renews 'Snowfall' Spin-Off 'The Drop: A Snowfall Saga' for Season 2 <https://blexmedia.com/fx-renews-snowfall-spin-off-the-drop-a-snowfall-saga-for-season-2>\nNot found: The exact Season 2 premiere date was not stated in the FX announcement or the Deadline, Variety and Hollywood Reporter coverage reviewed; they only say it is due next year.; FX did not publish a cross-platform total audience figure in the Hollywood Reporter report, and the other renewal coverage reviewed gives no raw view count to accompany the reported 23% finale increase.; No independently sourced expert disagreement surfaced in the announcement and trade coverage reviewed; the renewal rationale quoted there comes from FX executive Nick Grad, not an independent audience analysis.; The sources reviewed do not confirm whether FX has ordered a Season 3; Spellman\u2019s reported multi-year plan is not a network commitment.",
+        "findings": [
+          {
+            "claim": "FX renewed The Drop: A Snowfall Saga\u2014not the original Snowfall\u2014for a second season.",
+            "figure": "Season 2",
+            "source_url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "FX said Season 2 will have eight episodes and premiere next year on FX and Hulu.",
+            "figure": "8 episodes; next year",
+            "source_url": "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The Drop follows Snowfall characters Wanda Bell and Leon Simmons, played by Gail Bean and Isaiah John, into the early-1990s West Coast hip-hop scene.",
+            "figure": "Early 1990s",
+            "source_url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The original Snowfall ran on FX for six seasons, from 2017 to 2023.",
+            "figure": "6 seasons; 2017\u20132023",
+            "source_url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/fx-hulu-renew-drop-snowfall-023637335.html",
+            "date": "2017\u20132023"
+          },
+          {
+            "claim": "FX says Season 2 picks up where Season 1 ended and will explore the rise of 1990s West Coast rap and tensions among artists, labels and others caught in the industry.",
+            "figure": "1990s",
+            "source_url": "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "FX reported that the Season 1 finale drew 23% more views than the premiere after one day of global streaming, but that is a relative increase, not a published audience total.",
+            "figure": "23% increase; views after 1 day of streaming globally",
+            "source_url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "The Hollywood Reporter reported that FX had not released cross-platform viewing numbers for The Drop, leaving the size of its audience undisclosed in the coverage reviewed.",
+            "figure": "",
+            "source_url": "https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Deadline reported that Season 1 had a 100% Rotten Tomatoes score from critics, which is a critics\u2019 score rather than a measure of viewership.",
+            "figure": "100% critics\u2019 score",
+            "source_url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Showrunner Malcolm Spellman told The Hollywood Reporter after Season 1\u2019s finale that he has a multi-year plan for the show, though that does not confirm any season beyond the one FX has renewed.",
+            "figure": "Multi-year plan",
+            "source_url": "https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297",
+            "date": "December 1, 2026"
+          },
+          {
+            "claim": "Blex Media reported that all eight Season 1 episodes were available on Hulu and on Hulu within Disney+ bundles for U.S. subscribers.",
+            "figure": "8 episodes",
+            "source_url": "https://blexmedia.com/fx-renews-snowfall-spin-off-the-drop-a-snowfall-saga-for-season-2",
+            "date": "December 1, 2026"
+          }
+        ],
+        "unknown": [
+          "The exact Season 2 premiere date was not stated in the FX announcement or the Deadline, Variety and Hollywood Reporter coverage reviewed; they only say it is due next year.",
+          "FX did not publish a cross-platform total audience figure in the Hollywood Reporter report, and the other renewal coverage reviewed gives no raw view count to accompany the reported 23% finale increase.",
+          "No independently sourced expert disagreement surfaced in the announcement and trade coverage reviewed; the renewal rationale quoted there comes from FX executive Nick Grad, not an independent audience analysis.",
+          "The sources reviewed do not confirm whether FX has ordered a Season 3; Spellman\u2019s reported multi-year plan is not a network commitment."
+        ],
+        "sources": [
+          {
+            "title": "'The Drop: A Snowfall Saga' Renewed For Season 2 At FX",
+            "url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585"
+          },
+          {
+            "title": "Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com",
+            "url": "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01"
+          },
+          {
+            "title": "FX, Hulu renew 'The Drop: A Snowfall Saga' for season two",
+            "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/fx-hulu-renew-drop-snowfall-023637335.html"
+          },
+          {
+            "title": "'The Drop: A Snowfall Saga' Renewed for Season 2 at FX",
+            "url": "https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297"
+          },
+          {
+            "title": "FX Renews 'Snowfall' Spin-Off 'The Drop: A Snowfall Saga' for Season 2",
+            "url": "https://blexmedia.com/fx-renews-snowfall-spin-off-the-drop-a-snowfall-saga-for-season-2"
+          }
+        ],
+        "dropped_uncited": 0
+      }
+    ],
+    "sources": [
+      {
+        "title": "Breaking News - FX's \"The Drop: A Snowfall Saga\" Renewed for Second Season on FX and Hulu | TheFutonCritic.com",
+        "url": "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01"
+      },
+      {
+        "title": "'The Drop: A Snowfall Saga' Renewed For Season 2 At FX",
+        "url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585"
+      },
+      {
+        "title": "The Drop Renewed: Snowfall Spin-Off Gets Season 2 At FX",
+        "url": "https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off"
+      },
+      {
+        "title": "'Snowfall' Spinoff 'The Drop' Renewed for Season 2 at FX, Hulu",
+        "url": "https://variety.com/2026/tv/news/snowfall-spinoff-the-drop-renewed-season-2-fx-hulu-1236962404"
+      },
+      {
+        "title": "With \u2018Snowfall,\u2019 John Singleton\u2019s final gift to us was his greatest - Andscape",
+        "url": "https://andscape.com/features/john-singletons-snowfall-series-finale"
+      },
+      {
+        "title": "'Snowfall' Finale: How Damson Idris Ad-Libbed Its Tearjerking Ending",
+        "url": "https://variety.com/2023/tv/news/snowfall-series-finale-damson-idris-interview-1235590663"
+      },
+      {
+        "title": "The Drop: A Snowfall Saga | Official Trailer | Gail Bean, Isaiah John | FX",
+        "url": "https://www.youtube.com/watch?v=3Yy_6OaAk3Q"
+      },
+      {
+        "title": "'The Drop: A Snowfall Saga': Premiere Date, Trailer, Cast, Plot, Episodes, and More",
+        "url": "https://www.tvinsider.com/1267722/the-drop-a-snowfall-saga-cast-premiere-date-trailer-details"
+      },
+      {
+        "title": "FX\u2019s The Drop: A Snowfall Saga",
+        "url": "https://www.fxnetworks.com/shows/the-drop"
+      },
+      {
+        "title": "'The Drop: A Snowfall Saga' Renewed for Season 2 at FX",
+        "url": "https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297"
+      },
+      {
+        "title": "'The Drop: A Snowfall Saga' Season 2: Updates, Casting, Premiere Date, Renewal News, More",
+        "url": "https://www.tvinsider.com/1299474/the-drop-a-snowfall-saga-season-2-premiere-date-episodes-plot-cast-updates-more"
+      },
+      {
+        "title": "Big Bean on Instagram: \"Proof Of Favor. . Dear LA, my entire career is a love letter to you! I\u2019m just a girl from Stone Moun\u2026\"",
+        "url": "https://www.instagram.com/p/DgbN5GjmEt6"
+      },
+      {
+        "title": "'Snowfall' Spinoff 'The Drop' Renewed for Season 2 at FX, Hulu",
+        "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/snowfall-spinoff-drop-renewed-season-210000976.html"
+      },
+      {
+        "title": "FX, Hulu renew 'The Drop: A Snowfall Saga' for season two",
+        "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/fx-hulu-renew-drop-snowfall-023637335.html"
+      },
+      {
+        "title": "FX Renews 'Snowfall' Spin-Off 'The Drop: A Snowfall Saga' for Season 2",
+        "url": "https://blexmedia.com/fx-renews-snowfall-spin-off-the-drop-a-snowfall-saga-for-season-2"
+      }
+    ],
+    "searches": [
+      "FX Snowfall series ended 2023 final season official The Drop spin off premiere season 1",
+      "The Drop A Snowfall Saga ratings viewership audience season one FX Hulu data",
+      "Variety Snowfall spinoff The Drop renewed season 2 FX Hulu December 2026",
+      "The Drop Snowfall Saga season 2 renewal what season 2 means Snowfall original ended FX official",
+      "FX official The Drop A Snowfall Saga renewed season 2 announcement date",
+      "Deadline The Drop A Snowfall Saga renewed season 2 FX December 2026 details ratings",
+      "Deadline The Drop A Snowfall Saga renewed season 2 FX date season one renewal",
+      "FX official The Drop A Snowfall Saga renewed season 2 December 2026",
+      "FX Snowfall series finale ended six seasons 2023 official FX John Singleton Los Angeles story",
+      "The Drop A Snowfall Saga season 2 release date cast creator renewal FX December 2026 Variety",
+      "The Drop A Snowfall Saga renewed season 2 FX official announcement cast quote December 2026",
+      "Variety Snowfall spinoff The Drop renewed season 2 FX Hulu November December 2026",
+      "The Drop A Snowfall Saga season 2 renewal quote creator cast viewers Hulu FX",
+      "FX The Drop A Snowfall Saga renewed season 2 official FX press release December 2026",
+      "Deadline The Drop A Snowfall Saga Renewed For Season 2 At FX",
+      "The Drop A Snowfall Saga FX Hulu premiere cast plot setting season one official FX",
+      "The Drop Snowfall spinoff announced sequel set after Snowfall South Central Los Angeles story creator",
+      "The Drop A Snowfall Saga season 2 renewal Deadline Snowfall spinoff series details date",
+      "The Drop Snowfall Saga season two renewal ratings viewers audience FX Hulu 2026",
+      "The Drop A Snowfall Saga season 1 episode count premiere date 2026 FX official",
+      "The Drop A Snowfall Saga renewed season 2 FX official audience numbers October 2026",
+      "Deadline The Drop A Snowfall Saga renewed season 2 FX number episodes audience ratings 2026",
+      "FX The Drop A Snowfall Saga season 2 renewal press release November 2026"
+    ],
+    "pages_read": [
+      "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01",
+      "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+      "https://www.hollywoodreporter.com/tv/tv-features/snowfall-spinoff-the-drop-season-2-season-1-finale-explained-1236741601",
+      "https://www.fxnetworks.com/shows/the-drop",
+      "https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off",
+      "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01",
+      "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+      "https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297",
+      "https://variety.com/2026/tv/news/snowfall-spinoff-the-drop-renewed-season-2-fx-hulu-1236962404",
+      "https://blexmedia.com/fx-renews-snowfall-spin-off-the-drop-a-snowfall-saga-for-season-2",
+      "https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off",
+      "https://www.cbr.com/fx-renews-the-drop-a-snowfall-saga-season-2",
+      "https://www.laughingplace.com/disney-entertainment/fx-the-drop-s2",
+      "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/snowfall-spinoff-drop-renewed-season-210000976.html",
+      "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01",
+      "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+      "https://variety.com/2026/tv/news/snowfall-spinoff-the-drop-renewed-season-2-fx-hulu-1236962404",
+      "https://www.fxnetworks.com/shows/the-drop",
+      "https://variety.com/2023/tv/news/snowfall-series-finale-damson-idris-interview-1235590663",
+      "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+      "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01",
+      "https://variety.com/2026/tv/news/snowfall-spinoff-the-drop-renewed-season-2-fx-hulu-1236962404",
+      "https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297",
+      "https://www.tvinsider.com/1299474/the-drop-a-snowfall-saga-season-2-premiere-date-episodes-plot-cast-updates-more",
+      "https://www.instagram.com/p/DgbN5GjmEt6",
+      "https://www.youtube.com/watch?v=3Yy_6OaAk3Q",
+      "https://andscape.com/features/john-singletons-snowfall-series-finale",
+      "https://www.tvinsider.com/1267722/the-drop-a-snowfall-saga-cast-premiere-date-trailer-details",
+      "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/fx-hulu-renew-drop-snowfall-023637335.html",
+      "https://blexmedia.com/fx-renews-snowfall-spin-off-the-drop-a-snowfall-saga-for-season-2"
+    ],
+    "failed_desks": [],
+    "dossier": {
+      "facts": [
+        {
+          "claim": "FX renewed The Drop: A Snowfall Saga for a second season on December 1, 2026.",
+          "figure": "Season 2",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "The Futon Critic",
+          "url": "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F1"
+        },
+        {
+          "claim": "The renewal is for The Drop, a Snowfall spin-off, not for a new season of the original Snowfall.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F2"
+        },
+        {
+          "claim": "The original Snowfall completed a six-season run on FX.",
+          "figure": "6 seasons",
+          "comparison": "",
+          "kind": "context",
+          "source": "TVLine",
+          "url": "https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F3"
+        },
+        {
+          "claim": "Snowfall ran from 2017 to 2023.",
+          "figure": "2017\u20132023",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "Yahoo Entertainment",
+          "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/fx-hulu-renew-drop-snowfall-023637335.html",
+          "date": "2017\u20132023",
+          "confidence": "reported",
+          "id": "F4"
+        },
+        {
+          "claim": "The Drop follows Snowfall characters Wanda Bell and Leon Simmons, played by Gail Bean and Isaiah John.",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F5"
+        },
+        {
+          "claim": "The Drop places Wanda and Leon in early-1990s Los Angeles and the emerging West Coast hip-hop scene.",
+          "figure": "Early 1990s",
+          "comparison": "",
+          "kind": "context",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F6"
+        },
+        {
+          "claim": "The second season is planned for eight episodes.",
+          "figure": "8 episodes",
+          "comparison": "",
+          "kind": "number",
+          "source": "The Futon Critic",
+          "url": "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F7"
+        },
+        {
+          "claim": "The first season also had eight episodes, matching the planned length of season two.",
+          "figure": "8 episodes",
+          "comparison": "Season two is the same length as season one.",
+          "kind": "number",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F8"
+        },
+        {
+          "claim": "Season two is expected to premiere in 2027 on FX and Hulu, but no specific premiere date was announced in the cited reports.",
+          "figure": "2027",
+          "comparison": "",
+          "kind": "timeline",
+          "source": "The Futon Critic",
+          "url": "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F9"
+        },
+        {
+          "claim": "FX says season two will pick up after season one and explore the rise of West Coast rap and tensions among artists, labels and others in the industry.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "The Futon Critic",
+          "url": "http://www.thefutoncritic.com/news/2026/12/01/fxs-the-drop-a-snowfall-saga-renewed-for-second-season-on-fx-and-hulu-463512/20261201fx01",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F10"
+        },
+        {
+          "claim": "FX reported that the first-season finale had 23% more global streaming views than the season debut, comparing each episode's first day of streaming.",
+          "figure": "23%",
+          "comparison": "The finale's first-day global streaming views versus the debut's first-day views.",
+          "kind": "number",
+          "source": "Deadline",
+          "url": "https://deadline.com/2026/12/the-drop-a-snowfall-saga-renewed-season-2-fx-1237237585",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F11"
+        },
+        {
+          "claim": "The reported 23% increase does not provide an absolute audience total; the coverage says FX had not released cross-platform viewing figures.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "The Hollywood Reporter",
+          "url": "https://www.hollywoodreporter.com/tv/tv-news/the-drop-snowfall-saga-renewed-season-2-fx-1236766297",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F12"
+        },
+        {
+          "claim": "FX entertainment president Nick Grad said the show had built an engaged fanbase and that viewers were ready for more; this is FX's stated rationale, not an independent audience measurement.",
+          "figure": "",
+          "comparison": "",
+          "kind": "context",
+          "source": "TVLine",
+          "url": "https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F13"
+        },
+        {
+          "claim": "Gail Bean, who plays Wanda, posted after the renewal, \u201cLA \u2026 we\u2019re back!!!!!\u201d",
+          "figure": "",
+          "comparison": "",
+          "kind": "human",
+          "source": "Instagram",
+          "url": "https://www.instagram.com/p/DgbN5GjmEt6",
+          "date": "December 2, 2026",
+          "confidence": "reported",
+          "id": "F14"
+        },
+        {
+          "claim": "The sources reviewed do not identify which season-one cast members will return for season two.",
+          "figure": "",
+          "comparison": "",
+          "kind": "counter",
+          "source": "TVLine",
+          "url": "https://www.tvline.com/2332987/the-drop-renewed-season-2-fx-snowfall-spin-off",
+          "date": "December 1, 2026",
+          "confidence": "reported",
+          "id": "F15"
+        }
+      ],
+      "answers": [
+        {
+          "id": "what",
+          "answer": "FX renewed The Drop: A Snowfall Saga, the Snowfall spin-off following Wanda and Leon in early-1990s Los Angeles, for an eight-episode second season.",
+          "fact_ids": [
+            "F1",
+            "F2",
+            "F5",
+            "F6",
+            "F7"
+          ]
+        },
+        {
+          "id": "who",
+          "answer": "FX renewed the spin-off, which follows Wanda Bell and Leon Simmons, played by Gail Bean and Isaiah John.",
+          "fact_ids": [
+            "F1",
+            "F5"
+          ]
+        },
+        {
+          "id": "why",
+          "answer": "The renewal was announced on December 1, 2026, and FX cited an engaged fanbase, while reporting also noted a 23% rise in first-day global streaming views from the debut to the finale.",
+          "fact_ids": [
+            "F1",
+            "F10",
+            "F12"
+          ]
+        },
+        {
+          "id": "backstory",
+          "answer": "The original Snowfall finished its six-season FX run in 2023, and The Drop continues the franchise through its characters Wanda and Leon rather than reviving the original series.",
+          "fact_ids": [
+            "F2",
+            "F3",
+            "F4",
+            "F5"
+          ]
+        },
+        {
+          "id": "scale",
+          "answer": "Season two is planned for eight episodes, the same length as season one; the only audience-size indicator reported here is a 23% first-day view increase from the debut to the finale, not a total viewer count.",
+          "fact_ids": [
+            "F7",
+            "F8",
+            "F10",
+            "F11"
+          ]
+        },
+        {
+          "id": "you",
+          "answer": "Season two is expected in 2027 on FX and Hulu, but no exact premiere date has been announced.",
+          "fact_ids": [
+            "F9"
+          ]
+        },
+        {
+          "id": "next",
+          "answer": "Season two is planned for eight episodes in 2027 on FX and Hulu and is expected to continue from season one, focusing on West Coast rap and industry tensions.",
+          "fact_ids": [
+            "F7",
+            "F9",
+            "F10"
+          ]
+        }
+      ],
+      "connections": [
+        "F3 -> F2: because the original Snowfall completed its run, this renewal continues the franchise through its spin-off rather than a new original-series season.",
+        "F5 -> F6: Wanda and Leon are the returning Snowfall characters whose story moves into the early-1990s West Coast hip-hop scene.",
+        "F10 -> F9: the announced next chapter continues from season one into the development and tensions of the West Coast rap scene."
+      ],
+      "surprise": "The renewed show is not a new season of Snowfall: it is an eight-episode second season of its spin-off, The Drop.",
+      "human_stake": "The renewal gives fans another planned eight episodes featuring the spin-off's story, but the sources identify no specific cost, time, health or safety effect for an ordinary viewer.",
+      "viewer_relevance": "Viewers who saw the renewal headline may mistake it for a Snowfall revival; the announcement is for its spin-off, with season two expected on FX and Hulu in 2027.",
+      "open_questions": [
+        "What is the exact season-two premiere date?",
+        "Which season-one cast members will return for season two?",
+        "How many people watched The Drop? The cited coverage gives no absolute audience total."
+      ],
+      "visual_world": [
+        "A television showing a series title card",
+        "A streaming episode list on a screen",
+        "An empty television studio set",
+        "A sound mixing console in a post-production room",
+        "A script with episode pages on a table",
+        "A record player turning a vinyl record",
+        "A microphone in a recording booth",
+        "A Los Angeles street with period-style cars",
+        "A calendar marked 2027"
+      ],
+      "follow_up": [
+        {
+          "desk": "premiere_date",
+          "task": "Check FX and Hulu press releases and official show pages for an exact season-two premiere date when it is announced."
+        },
+        {
+          "desk": "casting",
+          "task": "Check FX casting announcements and interviews with the production team or cast for confirmed season-two returnees."
+        },
+        {
+          "desk": "audience",
+          "task": "Seek an absolute audience total and platform-by-platform viewing figures from FX or Hulu, and clarify the methodology behind the reported 23% first-day comparison."
+        }
+      ]
+    }
+  },
+  "research_rounds": 0,
+  "treatment": {
+    "logline": "FX has renewed The Drop, the Snowfall spin-off, for season two\u2014not revived Snowfall itself\u2014giving fans a new chapter while the original series stays finished.",
+    "central_question": "Is FX bringing back Snowfall, or continuing its story through The Drop?",
+    "surprise": "The renewal is for an eight-episode second season of the spin-off, not a new season of the original series.",
+    "viewer_stakes": "Snowfall fans get another planned eight episodes, but should not mistake the announcement for an original-series revival; The Drop season two is expected on FX and Hulu in 2027.",
+    "subscribe_promise": "A headline can blur a revival and a spin-off; this story separates them and puts the reported 23% viewing bump in context rather than pretending it is an audience total.",
+    "beats": [
+      {
+        "purpose": "hook",
+        "point": "FX renewed Snowfall spin-off The Drop for season two: eight episodes, but not a new Snowfall season.",
+        "fact_ids": [
+          "F1",
+          "F2",
+          "F7"
+        ],
+        "answers": [
+          "what",
+          "backstory"
+        ],
+        "seconds": 4.0,
+        "visual": "The Drop title card beside a Snowfall title card, with an eight-episode stat card."
+      },
+      {
+        "purpose": "setup",
+        "point": "Snowfall ended its six-season FX run in 2023; The Drop follows Wanda Bell and Leon Simmons, played by Gail Bean and Isaiah John, in early-1990s Los Angeles, then Nina gives her sign-on: \u201cI'm Nina Reyes, for Signal and Story.\u201d",
+        "fact_ids": [
+          "F2",
+          "F3",
+          "F4",
+          "F5",
+          "F6"
+        ],
+        "answers": [
+          "what",
+          "who",
+          "backstory"
+        ],
+        "seconds": 11.0,
+        "visual": "Snowfall and The Drop title cards, then a Los Angeles street with period-style cars."
+      },
+      {
+        "purpose": "stakes",
+        "point": "So the franchise continues through Wanda and Leon's offshoot, not by restarting the finished original.",
+        "fact_ids": [
+          "F2",
+          "F3",
+          "F5"
+        ],
+        "answers": [
+          "backstory"
+        ],
+        "seconds": 4.0,
+        "visual": "A Snowfall title card fades to The Drop title card."
+      },
+      {
+        "purpose": "evidence",
+        "point": "Announced December 1, FX cited an engaged fanbase, while the finale's first-day global streaming views were reported 23% above the debut's.",
+        "fact_ids": [
+          "F1",
+          "F11",
+          "F13"
+        ],
+        "answers": [
+          "why",
+          "scale"
+        ],
+        "seconds": 6.0,
+        "visual": "Headline card dated December 1, followed by a stat card: \u201cFinale vs. debut: +23% first-day global streams.\u201d"
+      },
+      {
+        "purpose": "rehook",
+        "point": "But that eye-catching percentage comes with an important asterisk.",
+        "fact_ids": [
+          "F11",
+          "F12"
+        ],
+        "answers": [
+          "scale"
+        ],
+        "seconds": 3.0,
+        "visual": "The 23% stat card stays on screen as an asterisk appears."
+      },
+      {
+        "purpose": "turn",
+        "point": "It compares each episode's first streaming day, not total viewers; FX has not released an absolute cross-platform audience count.",
+        "fact_ids": [
+          "F11",
+          "F12"
+        ],
+        "answers": [
+          "scale"
+        ],
+        "seconds": 8.0,
+        "visual": "A simple debut-versus-finale comparison graphic, with \u201ctotal audience: not reported\u201d beneath it."
+      },
+      {
+        "purpose": "escalation",
+        "point": "Season two is planned for eight episodes, matching season one, and FX says it will pick up after that season amid rising West Coast rap and industry tensions.",
+        "fact_ids": [
+          "F7",
+          "F8",
+          "F10"
+        ],
+        "answers": [
+          "what",
+          "scale",
+          "next"
+        ],
+        "seconds": 6.0,
+        "visual": "An eight-page episode-list graphic beside a spinning record and a microphone."
+      },
+      {
+        "purpose": "payoff",
+        "point": "The next chapter is expected in 2027 on FX and Hulu, but no exact premiere date has been announced.",
+        "fact_ids": [
+          "F9",
+          "F10"
+        ],
+        "answers": [
+          "you",
+          "next"
+        ],
+        "seconds": 5.0,
+        "visual": "A calendar marked 2027 beside FX and Hulu title cards."
+      },
+      {
+        "purpose": "takeaway",
+        "point": "Read this as a franchise baton pass through The Drop, not a Snowfall revival.",
+        "fact_ids": [
+          "F2",
+          "F3",
+          "F5"
+        ],
+        "answers": [
+          "backstory"
+        ],
+        "seconds": 4.0,
+        "visual": "The Drop title card foregrounded, with the original Snowfall card behind it."
+      },
+      {
+        "purpose": "question",
+        "point": "Would you rather follow the spin-off, or see Snowfall itself return?",
+        "fact_ids": [
+          "F2",
+          "F3"
+        ],
+        "answers": [],
+        "seconds": 4.0,
+        "visual": "A split-screen poll card: \u201cContinue the spin-off\u201d versus \u201cRevive Snowfall.\u201d"
+      }
+    ],
+    "runtime_reason": "At 55 seconds, the story has room to distinguish the spin-off from the original, explain the renewal and episode count, and give the 23% figure its essential audience-total caveat.",
+    "runtime_s": 55,
+    "notes": []
+  },
+  "target_duration_s": 55,
+  "script": {
+    "title": "Snowfall\u2019s Spin-Off Is Back, Not Snowfall",
+    "description": "FX renewed The Drop: A Snowfall Saga, not the original Snowfall. The 23% figure compares first-day streams, not total viewers. Sources: Deadline, TVLine, The Futon Critic, The Hollywood Reporter. #Snowfall #TheDrop #FX #TVNews",
+    "narration": "FX renewed Snowfall\u2019s spin-off, The Drop\u2014not Snowfall itself. I'm Nina Reyes, for Signal and Story. That means a second season for The Drop: A Snowfall Saga, not a new Snowfall season. The original Snowfall finished its six-season run on FX in 2023, so the franchise continues through Wanda Bell and Leon Simmons. The Drop follows them, played by Gail Bean and Isaiah John, in early-nineties Los Angeles. FX pointed to an engaged fanbase, and the finale had twenty-three percent more global streaming views than the debut, comparing each episode\u2019s first day. But that twenty-three percent has an asterisk. It compares those episodes\u2019 first streaming days, not total viewers; FX hasn\u2019t released cross-platform viewing figures. Season two picks up after the first, as West Coast rap rises and tensions build among artists, labels and others in the industry. It\u2019s planned for eight episodes, the same as season one, and is expected in 2027 on FX and Hulu, though no exact premiere date has been announced. So this is a new chapter for The Drop, not Snowfall\u2019s return. Would you rather follow the spin-off, or see the original come back?",
+    "beats": [
+      {
+        "kind": "hook",
+        "section": "hook",
+        "vo": "FX renewed Snowfall\u2019s spin-off, The Drop\u2014not Snowfall itself.",
+        "text": "Snowfall\u2019s Spin-Off Is Back",
+        "kicker": "NOT A REVIVAL",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "television drama title card",
+          "streaming series screen",
+          "TV remote close up"
+        ],
+        "emphasis": [
+          "not Snowfall itself"
+        ],
+        "fact_ids": [
+          "F1",
+          "F2"
+        ]
+      },
+      {
+        "kind": "headline",
+        "section": "context",
+        "vo": "I'm Nina Reyes, for Signal and Story. That means a second season for The Drop: A Snowfall Saga, not a new Snowfall season.",
+        "text": "The Drop renewed for season two",
+        "kicker": "THE RENEWAL",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "TVLine",
+        "date": "Dec 1, 2026",
+        "highlight": "The Drop",
+        "highlight_cue": "The Drop",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "television series title card",
+          "streaming episode list screen",
+          "TV studio lights"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F1",
+          "F2"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "context",
+        "vo": "The original Snowfall finished its six-season run on FX in 2023, so the franchise continues through Wanda Bell and Leon Simmons. The Drop follows them, played by Gail Bean and Isaiah John, in early-nineties Los Angeles.",
+        "text": "The story continues through Wanda and Leon",
+        "kicker": "THE CONNECTION",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "Los Angeles street vintage cars",
+          "1990s city street",
+          "vinyl record player turning"
+        ],
+        "emphasis": [
+          "six-season run"
+        ],
+        "fact_ids": [
+          "F2",
+          "F3",
+          "F4",
+          "F5",
+          "F6"
+        ]
+      },
+      {
+        "kind": "stat",
+        "section": "evidence",
+        "vo": "FX pointed to an engaged fanbase, and the finale had twenty-three percent more global streaming views than the debut, comparing each episode\u2019s first day.",
+        "text": "",
+        "kicker": "FIRST-DAY STREAMS",
+        "value": "23%",
+        "value_cue": "twenty-three percent",
+        "label": "Finale vs. debut, global streaming views",
+        "source": "Deadline",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "streaming screen close up",
+          "episode list on television",
+          "viewing data chart"
+        ],
+        "emphasis": [
+          "twenty-three percent"
+        ],
+        "fact_ids": [
+          "F11",
+          "F13"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "rehook",
+        "vo": "But that twenty-three percent has an asterisk.",
+        "text": "A closer look at that 23%",
+        "kicker": "THE CATCH",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "percentage chart close up",
+          "streaming data graphic",
+          "television screen numbers"
+        ],
+        "emphasis": [
+          "has an asterisk"
+        ],
+        "fact_ids": [
+          "F11",
+          "F12"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "turn",
+        "vo": "It compares those episodes\u2019 first streaming days, not total viewers; FX hasn\u2019t released cross-platform viewing figures.",
+        "text": "First-day comparison, not total viewers",
+        "kicker": "WHAT IT MEANS",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": true,
+        "queries": [
+          "simple comparison chart",
+          "television data graphic",
+          "empty studio set"
+        ],
+        "emphasis": [
+          "not total viewers"
+        ],
+        "fact_ids": [
+          "F11",
+          "F12"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "payoff",
+        "vo": "Season two picks up after the first, as West Coast rap rises and tensions build among artists, labels and others in the industry.",
+        "text": "The next chapter follows West Coast rap",
+        "kicker": "WHAT\u2019S NEXT",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "microphone recording booth",
+          "vinyl record player",
+          "music studio mixing console"
+        ],
+        "emphasis": [],
+        "fact_ids": [
+          "F10"
+        ]
+      },
+      {
+        "kind": "text",
+        "section": "payoff",
+        "vo": "It\u2019s planned for eight episodes, the same as season one, and is expected in 2027 on FX and Hulu, though no exact premiere date has been announced.",
+        "text": "Eight episodes. Expected in 2027.",
+        "kicker": "SEASON TWO",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "script pages on table",
+          "calendar marked 2027",
+          "streaming app on television"
+        ],
+        "emphasis": [
+          "eight episodes"
+        ],
+        "fact_ids": [
+          "F7",
+          "F8",
+          "F9"
+        ]
+      },
+      {
+        "kind": "end",
+        "section": "ending",
+        "vo": "So this is a new chapter for The Drop, not Snowfall\u2019s return. Would you rather follow the spin-off, or see the original come back?",
+        "text": "Continue the spin-off or revive Snowfall?",
+        "kicker": "YOUR CALL",
+        "value": "",
+        "value_cue": "",
+        "label": "",
+        "source": "",
+        "date": "",
+        "highlight": "",
+        "highlight_cue": "",
+        "cta": "",
+        "cta_cue": "",
+        "turn": false,
+        "queries": [
+          "split screen television",
+          "streaming series title cards",
+          "TV remote on couch"
+        ],
+        "emphasis": [
+          "not Snowfall\u2019s return"
+        ],
+        "fact_ids": [
+          "F2",
+          "F3",
+          "F5"
+        ]
+      }
+    ]
+  },
+  "review": {
+    "scores": {
+      "hook": 8,
+      "clarity": 8,
+      "emotional_arc": 6,
+      "value": 7,
+      "novelty": 7,
+      "factuality": 8,
+      "pacing": 8,
+      "cta": 7
+    },
+    "issues": [
+      {
+        "id": "n3",
+        "beat": 6,
+        "criterion": "pacing",
+        "severity": "minor",
+        "problem": "The 23% beat already says it compares each episode\u2019s first day; the next beat repeats that same detail before adding the useful audience-total caveat.",
+        "fix": "Trim to: \u201cThat\u2019s not a total audience count; FX hasn\u2019t released cross-platform viewing figures.\u201d"
+      }
+    ],
+    "rulings": [
+      {
+        "id": "n1",
+        "decision": "concede",
+        "reason": "The revised hook names the renewal and immediately clarifies that it is the spin-off, not Snowfall itself."
+      },
+      {
+        "id": "n2",
+        "decision": "concede",
+        "reason": "The 23% figure now comes before the plot preview, and the re-hook leads into its audience-count caveat."
+      }
+    ],
+    "unsupported_claims": [],
+    "strongest_moment": "\u201cFX renewed Snowfall\u2019s spin-off, The Drop\u2014not Snowfall itself.\u201d It puts the key distinction up front in a clean, concrete hook.",
+    "ship_condition": "Trim the repeated first-day comparison in the turn beat, keeping the concise caveat about the missing total audience figures.",
+    "summary": "The revision fixes the hook and evidence ordering, and gives viewers a useful distinction between a first-day streaming comparison and an audience total. The story is clear and well sourced, though the explanation of the 23% figure repeats itself, and the emotional arc remains more informative than dramatic.",
+    "weighted": 7.54,
+    "lint": [
+      "beat 2: write numbers as words in vo ('The original Snowfall finished its six-s...')",
+      "beat 7: write numbers as words in vo ('It\u2019s planned for eight episodes, the sam...')"
+    ],
+    "verdict": "revise"
+  },
+  "writing_attempts": [
+    {
+      "attempt": 1,
+      "weighted": 7.2,
+      "lint": 2,
+      "unsupported": 0,
+      "scores": {
+        "hook": 7,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 7,
+        "novelty": 7,
+        "factuality": 8,
+        "pacing": 7,
+        "cta": 7
+      },
+      "notes": 2
+    },
+    {
+      "attempt": 2,
+      "weighted": 7.54,
+      "lint": 2,
+      "unsupported": 0,
+      "scores": {
+        "hook": 8,
+        "clarity": 8,
+        "emotional_arc": 6,
+        "value": 7,
+        "novelty": 7,
+        "factuality": 8,
+        "pacing": 8,
+        "cta": 7
+      },
+      "notes": 1,
+      "quality_repair": true
+    }
+  ],
+  "negotiation": {
+    "result": "exhausted",
+    "revisions": 0,
+    "arbitration": null,
+    "transcript": [
+      {
+        "round": 1,
+        "gain": 0,
+        "angle": "FX renewed The Drop, the Snowfall spin-off\u2014not the original series\u2014so the franchise continues through its offshoot, with another planned season for fans.",
+        "quality_repair": true,
+        "responses": [
+          {
+            "id": "lint1",
+            "decision": "accept",
+            "reason": "The revised spoken narration spells out \u201csix\u201d in the original-series context."
+          },
+          {
+            "id": "lint2",
+            "decision": "accept",
+            "reason": "The revised spoken narration spells out \u201ceight\u201d for the episode count."
+          },
+          {
+            "id": "n1",
+            "decision": "accept",
+            "reason": "The hook now states the renewal and the spin-off-versus-original distinction immediately."
+          },
+          {
+            "id": "n2",
+            "decision": "accept",
+            "reason": "The 23% comparison now comes before the plot preview, with a rehook leading directly into its audience-count caveat."
+          }
+        ],
+        "rulings": [
+          {
+            "id": "n1",
+            "decision": "concede",
+            "reason": "The revised hook names the renewal and immediately clarifies that it is the spin-off, not Snowfall itself."
+          },
+          {
+            "id": "n2",
+            "decision": "concede",
+            "reason": "The 23% figure now comes before the plot preview, and the re-hook leads into its audience-count caveat."
+          }
+        ]
+      }
+    ]
+  },
+  "cold_viewer": {
+    "understood": true,
+    "retell": "FX renewed The Drop, a Snowfall spin-off following Wanda Bell and Leon Simmons in early-1990s Los Angeles, for a second season, while Snowfall itself remains finished.",
+    "opening_promise": "The opening clearly says FX renewed The Drop, not Snowfall itself.",
+    "ending_payoff": "The ending reinforces that distinction: this is a new chapter for The Drop, not Snowfall\u2019s return.",
+    "confusion": "",
+    "learned": "The finale\u2019s first streaming day had 23% more global streaming views than the debut\u2019s first streaming day; FX has not released cross-platform viewing figures.",
+    "number": "Eight episodes planned for season two.",
+    "answers": [
+      {
+        "id": "what",
+        "heard": "FX renewed The Drop: A Snowfall Saga for a second season, rather than renewing Snowfall."
+      },
+      {
+        "id": "who",
+        "heard": "The Drop follows Wanda Bell and Leon Simmons, played by Gail Bean and Isaiah John; FX renewed the series."
+      },
+      {
+        "id": "why",
+        "heard": "The script says FX pointed to an engaged fanbase and notes the finale\u2019s first-day streaming views were 23% higher than the debut\u2019s."
+      },
+      {
+        "id": "backstory",
+        "heard": "Snowfall ended its six-season run on FX in 2023. The spin-off follows Wanda and Leon in early-1990s Los Angeles."
+      },
+      {
+        "id": "scale",
+        "heard": "Season two is planned for eight episodes."
+      },
+      {
+        "id": "you",
+        "heard": "It is expected in 2027 on FX and Hulu, but no exact premiere date has been announced."
+      },
+      {
+        "id": "next",
+        "heard": "Season two follows the first season, with West Coast rap rising and tensions building among artists, labels, and others in the industry."
+      }
+    ],
+    "presenter": "Nina Reyes, for Signal and Story.",
+    "worth_following": true,
+    "why": "It gives a useful viewing metric and its limitation, plus the episode count and expected release window, beyond a generic renewal headline.",
+    "readings": "1/1 clear",
+    "unanswered": [],
+    "unspoken_figures": {}
+  },
+  "reason": "script.lint=2",
+  "retrospective": {
+    "summary": "The script\u2019s clear spin-off-versus-original contrast and useful viewing metric made the story understandable and worth following. But it was rejected at the lint gate before recording, and the critic also identified a repeated explanation of the metric that added no new value.",
+    "blame": [
+      {
+        "agent": "writer",
+        "failure": "The script did not pass the required lint gate and was rejected before recording.",
+        "severity": "major"
+      },
+      {
+        "agent": "writer",
+        "failure": "Repeated the first-day comparison across adjacent beats before delivering the useful audience-total caveat.",
+        "severity": "minor"
+      }
+    ],
+    "lessons": [
+      {
+        "id": "L-b8dd4cb571",
+        "agent": "writer",
+        "lesson": "After a beat explains what a statistic compares, make the next beat add a distinct caveat or implication without repeating that comparison.",
+        "evidence": "The critic noted that the 23% beat already said it compared each episode\u2019s first day, and the next beat repeated that detail before adding the cross-platform viewing caveat."
+      }
+    ]
+  },
+  "agent_versions": {
+    "cold_viewer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "cold_viewer@entertainment": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "critic@entertainment": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "fact_desk@entertainment": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "researcher@entertainment": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "retrospective@entertainment": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "showrunner": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "story_editor@entertainment": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer": {
+      "version": 1,
+      "slot": "champion"
+    },
+    "writer@entertainment": {
+      "version": 1,
+      "slot": "champion"
+    }
+  },
+  "lessons_shown": {
+    "story_editor": [
+      "L-02d277aea1",
+      "L-05f3dc71da",
+      "L-24805e2f82",
+      "L-98e8192eda"
+    ],
+    "writer": [
+      "L-071969834b",
+      "L-74304e0b3a",
+      "L-c307cb7667",
+      "L-e7275c73e7"
+    ]
+  },
+  "eval_case": "20261202-151102-3221",
+  "finished": "2026-12-02T15:14:14",
+  "cost_usd": 0.286652,
+  "cost_by_stage": {
+    "showrunner": 0.002128,
+    "research": 0.266034,
+    "fact_desk": 0.002249,
+    "treatment": 0.003042,
+    "writing": 0.005917,
+    "script_qa": 0.000319,
+    "script_repair": 0.006308,
+    "overhead": 1e-06,
+    "retrospective": 0.000654
+  },
+  "ai_calls": 49,
+  "model_requests": 69,
+  "rework": {
+    "script_repairs": 1,
+    "voice_takes": 0,
+    "renders": 0,
+    "direction_runs": 0,
+    "follow_up_research": 0,
+    "template_builds": 0,
+    "writer_runs": 2,
+    "critic_runs": 2
+  },
+  "export_errors": [],
+  "errors": []
+}
