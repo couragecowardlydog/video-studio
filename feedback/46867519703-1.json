@@ -1,0 +1,227 @@
+{
+  "at": "2026-12-02T11:10:05.366879+00:00",
+  "workflow_run_id": "46867519703",
+  "status": "failure",
+  "url": "https://github.com/couragecowardlydog/video-studio/actions/runs/46867519703",
+  "log_excerpt": "file <_io.TextIOWrapper name='/tmp/tmp26o1pbm6/calm-bed/manifest.json' mode='r' encoding='UTF-8'>\n  cached = [i for i in json.load(open(manifest)) if os.path.exists(i[\"path\"])]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:32: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmp26o1pbm6/calm-bed/2.mp3.part'>\n  open(path + \".part\", \"wb\").write(data)\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:59: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp26o1pbm6/calm-bed/manifest.json' mode='w' encoding='UTF-8'>\n  json.dump(items + [i for i in cached if i[\"id\"] not in seen], open(manifest, \"w\"), indent=1)\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:44: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4mz9dysy/calm-bed/manifest.json' mode='r' encoding='UTF-8'>\n  cached = [i for i in json.load(open(manifest)) if os.path.exists(i[\"path\"])]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n    music: nothing >= 90s for 'calm documentary bed'; looping a shorter track\n    ! music bed skipped (narration only): Freesound unreachable (HTTP Error 403: Forbidden) and nothing cached for 'calm'\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 403: 'Forbidden'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpw5fb23qu/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 302: 'redirect'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpio727565/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpsnn2czmk/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpb3s46g_o/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpcjut4_pl/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpzh8ajpmv/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp37310k1i/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpluhp_70_/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6_mtxkse/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpasqcn9rt/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp_mk3tse_/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmppnru47gy/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:1421: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpm67dbdwe/evolution/proposals/graphic_weather_radar.md' mode='r' encoding='UTF-8'>\n  text = open(path).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:691: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpfu3j79sk/runs/20261202-163539-62fc/report.md' mode='r' encoding='UTF-8'>\n  report = open(os.path.join(memory.run_dir(m[\"run_id\"]), \"report.md\")).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n----------------------------------------------------------------------\nRan 369 tests in 16.140s\n\nOK\nok    openai     ok\nok    tavily     ok\nok    pexels     ok\nok    freesound  ok\nok    facebook   Signal & Story\nok    ffmpeg     \nok    ffprobe    \nok    fonts      LiberationSans-Bold.ttf\nready\nautopost: 3/27 posted today; making a reel\nStudio run 20261202-163543-8781 [lean]  (trace: state/runs/20261202-163543-8781/trace.jsonl)\n1/11 Pick the story (showrunner)\n    GTA VI\u2019s map and future updates -> entertainment (curiosity), suitability 8/10\n    host Nina Reyes \u2014 Culture & entertainment (playful); playbook entertainment v1 (champion)\n2/11 Evidence pack (researchers + fact desk)\n    5 desks (researcher agents), 20 searches, 31 pages read, 16 cited sources\n    22 facts (13 with figures); answers 7/7 viewer questions\n3/11 Story spine (treatment) (story editor)\n    GTA VI\u2019s Florida-sized world may have room for future content, but Rockstar\u2019s reported design options are no promise of expansions\u2014and the discoveries players are still making suggest the map already has plenty to explore.\n    12 beats, ~74s (~178-241 words); 74s: publishable on youtube_shorts, instagram_reels, facebook_reels\n4/11 Script, verified (writer + critic + cold viewer)\n    draft 1: 7.15/10, 0 lint, 0 unsupported, 301 words\n6/11 Voice direction (sound designer)\n7/11 Voice track (narrator)\n\nFAILED_VOICE  cost $0.3025  the voice track could not be recorded/aligned; see notes\nreport: state/runs/20261202-163543-8781/report.md\n{\"insights\": {\"snapshots\": 0, \"errors\": [], \"matured\": [], \"reviews\": 0}, \"action\": \"ran\", \"run_id\": \"20261202-163543-8781\", \"status\": \"failed_voice\", \"posted\": null, \"cost_usd\": 0.302482}\n",
+  "runs": [
+    {
+      "run_id": "20261202-163543-8781",
+      "started": "2026-12-02T16:35:44",
+      "finished": "2026-12-02T16:40:04",
+      "status": "failed_voice",
+      "reason": "the voice track could not be recorded/aligned; see notes",
+      "cost_usd": 0.302482,
+      "critic": {
+        "weighted": 7.15,
+        "scores": {
+          "hook": 7,
+          "clarity": 7,
+          "emotional_arc": 6,
+          "value": 8,
+          "novelty": 8,
+          "factuality": 8,
+          "pacing": 6,
+          "cta": 7
+        },
+        "issues": [
+          {
+            "id": "n1",
+            "beat": 8,
+            "criterion": "pacing",
+            "severity": "major",
+            "problem": "The availability and November 30 patch details arrive late and interrupt the central reveal; the patch is only loosely connected to the question of future map content.",
+            "fix": "Cut the availability sentence, and tighten the update line to: \u201cThe November 30 update fixed bugs and performance problems\u2014not the map.\u201d Keep it only if the timely patch is important to the story."
+          },
+          {
+            "id": "n2",
+            "beat": 4,
+            "criterion": "clarity",
+            "severity": "minor",
+            "problem": "\u201cThat\u2019s animal types, not a verified count of distinct species\u201d sounds like a spoken research caveat and briefly pulls viewers out of the story.",
+            "fix": "Say: \u201cIGN counts 170 animal types\u2014including more than 60 birds and 30 land mammals.\u201d Put the distinction between \u201ctypes\u201d and \u201cspecies\u201d in the on-screen label."
+          },
+          {
+            "id": "n3",
+            "beat": 0,
+            "criterion": "hook",
+            "severity": "minor",
+            "problem": "The 130-hour zoo discovery is a strong image, but the opening does not immediately establish why it matters: this is GTA VI\u2019s vast world, not a zoo story.",
+            "fix": "Try: \u201cAfter 130 hours in GTA VI, one reporter still hadn\u2019t visited its zoo\u2014one clue to how much of Leonida is left to find.\u201d"
+          }
+        ],
+        "unsupported_claims": [],
+        "lint": [],
+        "strongest_moment": "The contrast between the reporter still finding optional discoveries after finishing the game and Rockstar\u2019s \u201coption, not a promise\u201d on future use gives the story both its surprise and its useful caveat.",
+        "ship_condition": "Cut or substantially shorten the platform availability and patch passage so the ending stays focused on what the map\u2019s reserved spaces do\u2014and do not\u2014mean."
+      },
+      "gates": [
+        {
+          "gate": "script.lint",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.words",
+          "ok": true,
+          "value": 301,
+          "threshold": null,
+          "severity": "warn",
+          "detail": "no length limit: the story sets its own length"
+        },
+        {
+          "gate": "script.critic_score",
+          "ok": true,
+          "value": 7.15,
+          "threshold": 5.0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.blockers",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.factuality",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.cold_viewer",
+          "ok": true,
+          "value": "GTA VI\u2019s huge, detail-rich Leonida rewards exploration, but Rockstar has not confirmed that its inaccessible areas will become future content.",
+          "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+          "severity": "block",
+          "detail": "It offers concrete map and wildlife figures, specific examples of small discoveries, and a clear distinction between possible future use of areas and a confirmed expansion."
+        },
+        {
+          "gate": "script.moderation",
+          "ok": true,
+          "value": [],
+          "threshold": [],
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "track.ok",
+          "ok": false,
+          "value": null,
+          "threshold": null,
+          "severity": "block",
+          "detail": "enty fifteen.'); regenerate/correct the narration or verify its transcript before rendering.; recording a pickup for line 3\n    ! alignment line 1: estimating 'VI, one'\n    ! alignment line 2: estimating 'Five\u2019s Two\u2019s'\n    ! Narration error: Narration: VO line 3 has unmatched words ('twenty fifteen.'); regenerate/correct the narration or verify its transcript before rendering.; skipping narration\n"
+        }
+      ],
+      "writing_attempts": [
+        {
+          "attempt": 1,
+          "weighted": 7.15,
+          "lint": 0,
+          "unsupported": 0,
+          "scores": {
+            "hook": 7,
+            "clarity": 7,
+            "emotional_arc": 6,
+            "value": 8,
+            "novelty": 8,
+            "factuality": 8,
+            "pacing": 6,
+            "cta": 7
+          },
+          "notes": 3
+        }
+      ],
+      "cold_viewer": {
+        "understood": true,
+        "retell": "GTA VI\u2019s huge, detail-rich Leonida rewards exploration, but Rockstar has not confirmed that its inaccessible areas will become future content.",
+        "opening_promise": "The opening uses a Kotaku reporter\u2019s 130-plus hours without visiting the zoo to tease how much there is to explore in GTA VI.",
+        "ending_payoff": "The ending clarifies that the evidence supports a world full of things to discover, not a confirmed expansion plan, and asks whether closed areas should eventually open.",
+        "confusion": "",
+        "learned": "You can buy treats for neighborhood pets, listen to the radio with purchased headphones, and scan magazines to unlock hairstyles.",
+        "number": "Leonida\u2019s map is twice the size of GTA V\u2019s map, according to IGN.",
+        "answers": [
+          {
+            "id": "what",
+            "heard": "GTA VI has a large, detail-filled fictional Florida setting called Leonida, with areas that keep rewarding exploration; Rockstar has not confirmed plans to expand or open its inaccessible areas."
+          },
+          {
+            "id": "who",
+            "heard": "Rockstar and its staff, including producer Rob Nelson and design vice president Stephen Donkin, are discussed alongside reports from IGN, Kotaku, and The Verge."
+          },
+          {
+            "id": "why",
+            "heard": "The video discusses how much there is to discover in GTA VI and whether some areas might be used for future content."
+          },
+          {
+            "id": "backstory",
+            "heard": "Rockstar started with Leonida and sent a small research group to Florida in 2015. IGN\u2019s preview report lists six regions and 170 animal types."
+          },
+          {
+            "id": "scale",
+            "heard": "IGN says Leonida\u2019s map is twice the size of GTA V\u2019s and three times the playable area of Red Dead Redemption 2."
+          },
+          {
+            "id": "you",
+            "heard": "GTA VI became available worldwide on PlayStation 5 and Xbox Series X and S on November 19. The November 30 update addressed bugs and performance problems, not map areas."
+          },
+          {
+            "id": "next",
+            "heard": "No future content was named; story DLC is uncertain, and an online mode is only presumed in reporting."
+          }
+        ],
+        "presenter": "Nina Reyes, for Signal and Story.",
+        "worth_following": true,
+        "why": "It offers concrete map and wildlife figures, specific examples of small discoveries, and a clear distinction between possible future use of areas and a confirmed expansion.",
+        "readings": "1/1 clear",
+        "unanswered": [],
+        "unspoken_figures": {}
+      },
+      "retrospective": {
+        "summary": "The script offered a clear, engaging picture of GTA VI\u2019s detail-rich world, and the cold viewer understood the distinction between possible future use of map areas and a confirmed expansion. But the late availability and patch details distracted from that central question, and the production failed because the voice track could not be recorded or aligned.",
+        "blame": [
+          {
+            "agent": "executive_producer",
+            "failure": "The required voice-track check failed (track.ok=None), leaving the video in failed_voice status; no producer decision or cost is recorded to explain or mitigate the failure.",
+            "severity": "blocker"
+          },
+          {
+            "agent": "writer",
+            "failure": "The availability and November 30 patch details arrive late and are only loosely connected to the future-content question, interrupting the central reveal.",
+            "severity": "minor"
+          },
+          {
+            "agent": "writer",
+            "failure": "The opening uses the striking zoo discovery before establishing that the story is about GTA VI\u2019s world, so the image\u2019s relevance is not immediate.",
+            "severity": "minor"
+          },
+          {
+            "agent": "writer",
+            "failure": "The spoken clarification about animal types versus verified species briefly interrupts the story\u2019s flow.",
+            "severity": "minor"
+          }
+        ],
+        "lessons": []
+      },
+      "errors": [
+        {
+          "span": "stage.voice_track",
+          "error": "gpt-realtime-2.1-mini, voice=coral, 1 directed lines)\n    ! alignment line 1: estimating 'VI, one'\n    ! alignment line 2: estimating 'Five\u2019s Two\u2019s'\n    ! Narration: VO line 3 has unmatched words ('twenty fifteen.'); regenerate/correct the narration or verify its transcript before rendering.; recording a pickup for line 3\n    ! alignment line 1: estimating 'VI, one'\n    ! alignment line 2: estimating 'Five\u2019s Two\u2019s'\n    ! Narration error: Narration: VO line 3 has unmatched words ('twenty fifteen.'); regenerate/correct the narration or verify its transcript before rendering.; skipping narration\n"
+        }
+      ],
+      "notes": [
+        "showrunner risk: Attribute the future-update design to Rockstar as reported; do not invent what those updates will contain or when they will arrive.",
+        "showrunner risk: Treat the 170-species figure and ongoing discoveries as claims in the cited headlines, not independently verified details.",
+        "showrunner risk: Avoid spoilers and do not imply that the game\u2019s map or update plans are confirmed beyond what the headlines say."
+      ]
+    }
+  ]
+}
