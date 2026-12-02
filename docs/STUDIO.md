@@ -370,21 +370,23 @@ downloads a headless Chrome unless a system Chrome is found).
 ## Models: right model for the job, at the right price
 
 Each crew member uses an `ai.json` role, so the model behind it is a config change. These are the
-defaults, measured on live runs in November 2026 (prices per 1M input/output tokens):
+defaults (prices per 1M input/output tokens). Since December 2026 every text role runs on `gpt-6-luna`, the
+cheapest current model, to keep a reel near $0.29 until the pages monetize. Each row names the model it replaced; switching back is one
+`ai.json` edit away:
 
 | Role | Model | Used by | Why |
 |---|---|---|---|
-| `editorial` | `gpt-6.2-sol` medium ($2/$10) | showrunner, producer | One high-leverage call each: topic, angle, ship/kill. ~$0.015 per run. |
-| `creative` | `gpt-6.1-terra` medium ($1/$5) | writer | Bake-off below: same quality as Sol/Astra at 1/2–1/5 the cost. |
-| `judge` | `gpt-6.2-sol` low ($2/$10) | critic, evolver | A different model from the writer (limits self-preference). Agreed with an Astra judge within ~0.3 at 1/4 the cost. |
-| `craft` | `gpt-6.1-terra` low ($1/$5) | director, sound designer | Rule-heavy structured plans that need taste (voice direction, shot choice). Terra is also the visual-reasoning tier, for a future frame-level visual QA. |
+| `editorial` | `gpt-6-luna` medium ($0.10/$0.50) | showrunner, producer | Topic, angle, ship/kill. Was `gpt-6.2-sol`; moved to the cheapest model until the pages monetize. |
+| `creative` | `gpt-6-luna` medium | writer | Was `gpt-6.1-terra`. The script gates (lint, factuality, moderation, critic floor, cold viewer) still decide what ships. |
+| `judge` | `gpt-6-luna` low | critic, evolver | Was `gpt-6.2-sol`. Now the same model as the writer, so watch for self-preference in the critic scores. |
+| `craft` | `gpt-6-luna` low | director, sound designer | Was `gpt-6.1-terra`. |
 | `code` | `gpt-6.2-sol` medium | engineer | OpenAI's recommended tier for bug fixes in an existing codebase. |
 | `vision` | `gpt-6-luna` low, detail high ($0.10/$0.50) | footage judge | Scores stock-clip preview frames per shot, ~$0.0005 a shot. In a 12-shot test it re-scored itself within ±0.8 and picked the same top clip as Terra at 1/7 the price. |
 | `fast` | `gpt-6-luna` low ($0.10/$0.50) | utilities | Small, repeatable jobs. |
 | `research` | `gpt-6-luna` medium ($0.10/$0.50) | researcher agents | Plans queries, reads pages, writes cited findings. Most input is cached page text, so a desk's reasoning costs ~$0.01. |
 | `search` | Tavily `basic` (1 credit, $0.008) | researchers' `web_search` / `read_pages` tools | A search engine built for agents: ranked pages with the matched passage; extraction is 1 credit per 5 pages. |
 | `search_hosted` | OpenAI hosted web search, `gpt-6-luna` | `researcher.mode: "hosted"`, fallback engine | A model writes a cited answer per desk; used when tools can't run or Tavily is unavailable. |
-| `smart` | `gpt-6.2-sol` medium | legacy `python -m shorts --auto` | Replaces `gpt-5`. |
+| `smart` | `gpt-6-luna` medium | legacy `python -m shorts --auto` | Replaces `gpt-5`. |
 | `speech` | `gpt-realtime-2.1-mini` | narration | See "Voice" above. |
 | `image` | `gpt-image-2.6-flare` medium | thumbnail | ~$0.035 per thumbnail. |
 | `cold_viewer` | `gpt-6-luna` low | comprehension QA | Reads only the spoken script and must retell it before any render spend. |

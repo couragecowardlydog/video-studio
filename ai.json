@@ -6,16 +6,16 @@
   },
   "roles": {
     "fast":      {"provider": "openai", "model": "gpt-6-luna", "reasoning": "low"},
-    "smart":     {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "medium"},
+    "smart":     {"provider": "openai", "model": "gpt-6-luna", "reasoning": "medium"},
     "embed":     {"provider": "openai", "model": "text-embedding-3-small"},
     "speech":    {"provider": "openai", "model": "gpt-realtime-2.1-mini"},
     "search":    {"provider": "tavily", "model": "basic", "max_calls_per_run": 60, "cache_hours": 12},
     "search_hosted": {"provider": "openai", "model": "gpt-6-luna", "max_calls_per_run": 6, "cache_hours": 12},
     "research":  {"provider": "openai", "model": "gpt-6-luna", "reasoning": "medium"},
-    "creative":  {"provider": "openai", "model": "gpt-6.1-terra", "reasoning": "medium"},
-    "judge":     {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "low"},
-    "editorial": {"provider": "openai", "model": "gpt-6.2-sol", "reasoning": "medium"},
-    "craft":     {"provider": "openai", "model": "gpt-6.1-terra", "reasoning": "low"},
+    "creative":  {"provider": "openai", "model": "gpt-6-luna", "reasoning": "medium"},
+    "judge":     {"provider": "openai", "model": "gpt-6-luna", "reasoning": "low"},
+    "editorial": {"provider": "openai", "model": "gpt-6-luna", "reasoning": "medium"},
+    "craft":     {"provider": "openai", "model": "gpt-6-luna", "reasoning": "low"},
     "vision":    {"provider": "openai", "model": "gpt-6-luna", "reasoning": "low", "detail": "high"}
   }
 }
