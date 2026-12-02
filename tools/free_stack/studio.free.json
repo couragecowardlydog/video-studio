@@ -5,6 +5,7 @@
   "options": {"jsonl": {"path": "build/free-stack/metrics.jsonl"}},
   "orchestration": "lean",
   "thumbnail": false,
+  "publish": {"enabled": false},
   "voices": {
     "kokoro": {
       "authoritative": "am_michael",

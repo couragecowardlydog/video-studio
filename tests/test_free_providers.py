@@ -167,6 +167,7 @@ class FreeConfigTest(unittest.TestCase):
                     self.assertGreaterEqual(lean["researcher"][key], full["researcher"][key], key)
                 self.assertTrue(lean["researcher"]["fact_desk_dispatch"])
                 self.assertEqual(lean["min_critic_score"], full["min_critic_score"])   # quality bar unchanged
+            self.assertFalse(cfg["publish"]["enabled"])          # feasibility reels are reviewed, never posted
         finally:
             plugins.configure()
         with open(registry._path("ai.free.json")) as f:

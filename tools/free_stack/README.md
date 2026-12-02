@@ -98,6 +98,34 @@ Private repository minutes, larger runners, storage and future service changes
 can also have costs. Neither 30 free reels per day nor production-equivalent
 quality has been established by component tests.
 
+## GitHub full reel (chained slices, does not publish)
+
+Run **Free reel (isolated, never publishes)** manually. A hosted job stops at 6 h,
+and one qwen3:14b reel on a 4-vCPU runner needs more than that (about 150k input
+and 22k output tokens through the script, measured locally), so the lean line is cut at step
+boundaries and each slice runs on a fresh runner:
+
+| job | lean steps | needs |
+|---|---|---|
+| `evidence` | pick, evidence (research desks, fact desk, follow-ups) | SearXNG, LLM |
+| `script` | spine, script (writer/critic rounds, cold viewer) | LLM |
+| `production` | sound, voice, visuals, render, media QA | LLM, vision, Kokoro, ffmpeg |
+| `overflow` | only after an interrupted `production`: the rest | same |
+
+- Each slice is one reusable workflow (`free-reel-slice.yml`): it starts or `resume`s the
+  run with `--stop-after`, and uploads `build/free-stack/` as the artifact the next slice restores.
+- Every slice runs under `timeout -s INT`: at its budget the run saves its board and manifest
+  (`interrupted`) and the next slice resumes it; finished steps are never redone.
+  An interrupted step restarts from its beginning.
+- Model pulls start first and overlap Python/system setup; models live on the runner's `/mnt` disk.
+- Slices receive only the moderation key and the free footage/music keys; publishing is disabled
+  in `studio.free.json` and no Facebook credentials are passed. A non-free text role fails the job.
+- Each job summary lists minutes and tokens per stage, the measurement the next optimisation needs.
+
+Not yet split: the five research desks run inside one job, queued on one CPU model
+server. Running each desk as a matrix job on its own runner (and merging their notebooks before
+the fact desk) is the next step if `evidence` dominates the wall clock.
+
 ## Measured component results
 
 The [isolated CPU run](https://github.com/couragecowardlydog/video-studio/actions/runs/46800077396)

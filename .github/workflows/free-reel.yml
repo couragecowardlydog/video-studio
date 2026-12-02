@@ -1,0 +1,85 @@
+name: Free reel (isolated, never publishes)
+
+# A whole reel on the zero-API-cost stack, across chained runner jobs (free-reel-slice.yml):
+#   1 evidence    pick + research + fact desk          (search + LLM; the heaviest slice)
+#   2 script      treatment + writer/critic + cold viewer (LLM)
+#   3 production  sound, voice, picture edit, render, media QA (LLM + vision + Kokoro + ffmpeg)
+#   4 overflow    only if a slice was interrupted at its time limit: resumes the board to the end
+# Each slice is a fresh runner (16 GB, 4 vCPU); the run folder travels between them as an artifact.
+# Manual only: production autopost is unchanged and this never receives publishing credentials.
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: Topic (empty = the showrunner picks from today's trends)
+        type: string
+        default: ""
+      model:
+        description: Local text model for every text role
+        type: choice
+        options: [qwen3:14b, qwen3:8b]
+        default: qwen3:14b
+
+permissions:
+  contents: read
+
+concurrency:
+  group: free-reel
+  cancel-in-progress: false
+
+jobs:
+  evidence:
+    uses: ./.github/workflows/free-reel-slice.yml
+    with:
+      slice: evidence
+      stop_after: evidence
+      topic: ${{ inputs.topic }}
+      llm_model: ${{ inputs.model }}
+    secrets:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+
+  script:
+    needs: evidence
+    if: ${{ !cancelled() && contains(fromJSON('["paused","interrupted"]'), needs.evidence.outputs.status) }}
+    uses: ./.github/workflows/free-reel-slice.yml
+    with:
+      slice: script
+      stop_after: script
+      run_id: ${{ needs.evidence.outputs.run_id }}
+      state_artifact: ${{ needs.evidence.outputs.artifact }}
+      llm_model: ${{ inputs.model }}
+    secrets:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+
+  production:
+    needs: script
+    if: ${{ !cancelled() && contains(fromJSON('["paused","interrupted"]'), needs.script.outputs.status) }}
+    uses: ./.github/workflows/free-reel-slice.yml
+    with:
+      slice: production
+      run_id: ${{ needs.script.outputs.run_id }}
+      state_artifact: ${{ needs.script.outputs.artifact }}
+      llm_model: ${{ inputs.model }}
+      vision: true
+    secrets:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
+      FREESOUND_CLIENT_ID: ${{ secrets.FREESOUND_CLIENT_ID }}
+
+  overflow:
+    needs: production
+    if: ${{ !cancelled() && needs.production.outputs.status == 'interrupted' }}
+    uses: ./.github/workflows/free-reel-slice.yml
+    with:
+      slice: overflow
+      run_id: ${{ needs.production.outputs.run_id }}
+      state_artifact: ${{ needs.production.outputs.artifact }}
+      llm_model: ${{ inputs.model }}
+      vision: true
+    secrets:
+      OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+      PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+      FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
+      FREESOUND_CLIENT_ID: ${{ secrets.FREESOUND_CLIENT_ID }}

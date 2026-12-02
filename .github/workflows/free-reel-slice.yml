@@ -1,0 +1,234 @@
+name: Free reel slice (reusable)
+
+# One runner job = one slice of the lean line. A slice starts a run (or resumes one from the previous
+# slice's state artifact), pauses after `stop_after`, and uploads the run folder for the next slice.
+# Hosted jobs stop at 6 h, so the line is cut at step boundaries; a slice that hits its own time limit
+# is interrupted (SIGINT) and saves its finished steps, and the next slice resumes from there.
+
+on:
+  workflow_call:
+    inputs:
+      slice:
+        type: string
+        required: true
+      stop_after:
+        description: Lean step to pause after (empty = run to the end)
+        type: string
+        default: ""
+      run_id:
+        type: string
+        default: ""
+      state_artifact:
+        type: string
+        default: ""
+      topic:
+        type: string
+        default: ""
+      llm_model:
+        type: string
+        default: qwen3:14b
+      vision:
+        description: Pull the vision model and the render toolchain
+        type: boolean
+        default: false
+      minutes:
+        description: Work budget before the slice is interrupted and handed on
+        type: number
+        default: 320
+    secrets:
+      OPENAI_API_KEY:
+        required: false
+      PEXELS_API_KEY:
+        required: false
+      FREESOUND_API_KEY:
+        required: false
+      FREESOUND_CLIENT_ID:
+        required: false
+    outputs:
+      run_id:
+        value: ${{ jobs.slice.outputs.run_id }}
+      status:
+        value: ${{ jobs.slice.outputs.status }}
+      artifact:
+        value: ${{ jobs.slice.outputs.artifact }}
+
+permissions:
+  contents: read
+
+jobs:
+  slice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    outputs:
+      run_id: ${{ steps.result.outputs.run_id }}
+      status: ${{ steps.result.outputs.status }}
+      artifact: ${{ steps.result.outputs.artifact }}
+    env:
+      OPENAI_AGENTS_DISABLE_TRACING: "1"
+      PYTHONUNBUFFERED: "1"
+      PYTHONWARNINGS: ignore
+      STUDIO_CONFIG: tools/free_stack/studio.free.json
+      AI_CONFIG: build/ai.free.ci.json
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      # Models start pulling first: the largest download overlaps the Python and system setup.
+      - name: Start model server and search (models on the runner's large /mnt disk)
+        env:
+          LLM: ${{ inputs.llm_model }}
+          VISION: ${{ inputs.vision }}
+        run: |
+          sudo mkdir -p /mnt/ollama && sudo chmod 777 /mnt/ollama
+          docker run -d --name free-model -p 127.0.0.1:11434:11434 -v /mnt/ollama:/root/.ollama \
+            -e OLLAMA_NUM_PARALLEL=1 -e OLLAMA_CONTEXT_LENGTH=16384 -e OLLAMA_KEEP_ALIVE=6h ollama/ollama:latest
+          docker run -d --name free-search -p 127.0.0.1:8080:8080 \
+            -v "$PWD/tools/search_benchmark/searxng.yml:/etc/searxng/settings.yml:ro" searxng/searxng:latest
+          for i in $(seq 1 60); do curl -fsS http://localhost:11434/api/version >/dev/null && break; sleep 2; done
+          models="$LLM nomic-embed-text"
+          [ "$VISION" = "true" ] && models="$models qwen2.5vl:3b"
+          (for m in $models; do docker exec free-model ollama pull "$m" >/dev/null || exit 1; done
+           echo done) > /tmp/pull.log 2>&1 &
+          echo $! > /tmp/pull.pid
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: requirements-free.txt
+
+      - uses: actions/setup-node@v4
+        if: inputs.vision
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: shorts/graphics/web/package-lock.json
+
+      - name: System and Python packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak-ng fonts-liberation fonts-dejavu-core >/dev/null
+          pip install -q -r requirements-free.txt
+
+      - name: Web graphics lane (optional; the pipeline falls back without it)
+        if: inputs.vision
+        continue-on-error: true
+        working-directory: shorts/graphics/web
+        run: npm ci --no-audit --no-fund
+
+      - name: Voice and speech-alignment model cache
+        if: inputs.vision
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/kokoro
+            ~/.cache/huggingface
+          key: free-voice-${{ runner.os }}-v1
+
+      - name: Restore the run from the previous slice
+        if: inputs.state_artifact != ''
+        uses: actions/download-artifact@v4
+        with:
+          name: ${{ inputs.state_artifact }}
+          path: build/free-stack
+
+      - name: Free AI profile for this slice (no paid roles; checked)
+        env:
+          LLM: ${{ inputs.llm_model }}
+        run: |
+          python - <<'PY'
+          import json, os
+          c = json.load(open("ai.free.json"))
+          for role in c["roles"].values():
+              if role["model"] == "qwen3:14b":
+                  role["model"] = os.environ["LLM"]
+          paid = [r for r, s in c["roles"].items() if s["provider"] in ("openai", "tavily") and r != "moderation"]
+          assert not paid, f"paid roles in the free profile: {paid}"
+          json.dump(c, open(os.environ["AI_CONFIG"], "w"), indent=1)
+          PY
+
+      - name: Wait for the models
+        run: |
+          while kill -0 "$(cat /tmp/pull.pid)" 2>/dev/null; do sleep 5; done
+          grep -qx done /tmp/pull.log || { cat /tmp/pull.log; exit 1; }
+          curl -fsS http://localhost:8080/healthz
+          docker exec free-model ollama list
+          mkdir -p build/free-stack
+          { lscpu | grep -E '^(Model name|CPU\(s\))'; free -h; df -h / /mnt; } | tee build/free-stack/runner.txt
+
+      - name: Run the slice (interrupted at its time budget; never publishes)
+        env:
+          SLICE: ${{ inputs.slice }}
+          RUN_ID: ${{ inputs.run_id }}
+          STOP_AFTER: ${{ inputs.stop_after }}
+          TOPIC: ${{ inputs.topic }}
+          MINUTES: ${{ inputs.minutes }}
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          FREESOUND_API_KEY: ${{ secrets.FREESOUND_API_KEY }}
+          FREESOUND_CLIENT_ID: ${{ secrets.FREESOUND_CLIENT_ID }}
+        run: |
+          if [ -n "$RUN_ID" ]; then cmd=(resume "$RUN_ID"); else cmd=(run --mode lean); fi
+          if [ -z "$RUN_ID" ] && [ -n "$TOPIC" ]; then cmd+=(--topic "$TOPIC"); fi
+          if [ -n "$STOP_AFTER" ]; then cmd+=(--stop-after "$STOP_AFTER"); fi
+          echo "slice $SLICE: python -m shorts.studio ${cmd[*]}"
+          # SIGINT lets the run save its board and manifest; KILL only if it cannot stop within 10 min
+          timeout -s INT -k 10m "${MINUTES}m" python -m shorts.studio "${cmd[@]}" || echo "exit code $?"
+
+      - name: Result
+        id: result
+        if: always()
+        env:
+          RUN_ID: ${{ inputs.run_id }}
+          SLICE: ${{ inputs.slice }}
+        run: |
+          python - <<'PY'
+          import collections, glob, json, os
+          run_id = os.environ["RUN_ID"]
+          if not run_id:
+              found = sorted(glob.glob("build/free-stack/runs/*/trace.jsonl"), key=os.path.getmtime)
+              run_id = os.path.basename(os.path.dirname(found[-1])) if found else ""
+          path = f"build/free-stack/runs/{run_id}/run.json"
+          m = json.load(open(path)) if run_id and os.path.exists(path) else {}
+          status = m.get("status", "missing")
+          spans = collections.OrderedDict()
+          trace = f"build/free-stack/runs/{run_id}/trace.jsonl"
+          for line in open(trace) if os.path.exists(trace) else []:
+              d = json.loads(line)
+              if d["name"].startswith("stage."):
+                  s = spans.setdefault(d["name"], [0.0, 0, 0])
+                  s[0] += d["duration_s"]; s[1] += d["tokens"]["input"]; s[2] += d["tokens"]["output"]
+          artifact = f"free-reel-{os.environ['GITHUB_RUN_ID']}-{os.environ['SLICE']}"
+          with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+              f.write(f"run_id={run_id}\nstatus={status}\nartifact={artifact}\n")
+          rows = "\n".join(f"| {k} | {v[0] / 60:.1f} | {v[1]:,} | {v[2]:,} |" for k, v in spans.items())
+          with open(os.environ["GITHUB_STEP_SUMMARY"], "a") as f:
+              f.write(f"### Slice `{os.environ['SLICE']}`: run `{run_id}` -> **{status}**\n\n"
+                      f"{m.get('reason', '')}\n\nCost: ${m.get('cost_usd', 0):.4f}\n\n"
+                      f"| stage | minutes | input tok | output tok |\n|---|---|---|---|\n{rows}\n")
+          print(run_id, status, m.get("reason", ""))
+          PY
+
+      - name: Hand the run to the next slice
+        if: always() && steps.result.outputs.run_id != ''
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ steps.result.outputs.artifact }}
+          path: build/free-stack/
+          retention-days: 7
+          overwrite: true
+
+      - name: Model server log
+        if: always()
+        run: docker logs free-model 2>&1 | tail -n 40 || true
+
+      - name: Fail on a stopped line (a pause or an interrupt is a hand-over, not a failure)
+        if: always()
+        env:
+          STATUS: ${{ steps.result.outputs.status }}
+        run: |
+          case "$STATUS" in
+            paused|interrupted|delivered|planned) exit 0 ;;
+            *) echo "line stopped: $STATUS"; exit 1 ;;
+          esac
