@@ -5,17 +5,17 @@ import os
 import sys
 
 from ..core import load_env
-from . import crew, economics, engineer, evolve, memory, pages, playbook, plugins
+from . import crew, economics, engineer, evolve, lean, memory, pages, playbook, plugins
 
 
 def _cmd_run(a):
     try:
         m = crew.run(topic=a.topic, archetype=a.archetype, render=not a.no_render, region=a.region, seed=a.seed,
-                     mode=a.mode, page=a.page)
-    except pages.PageError as e:
+                     mode=a.mode, page=a.page, stop_after=a.stop_after)
+    except (pages.PageError, ValueError) as e:
         print(e)
         return 1
-    return 0 if m["status"] in ("delivered", "planned") else 1
+    return 0 if m["status"] in ("delivered", "planned", "paused") else 1
 
 
 def _cmd_report(a):
@@ -285,11 +285,11 @@ def _cmd_adopt(a):
 def _cmd_resume(a):
     try:
         m = crew.resume(a.run_id, approve=a.cmd == "approve", reject=getattr(a, "note", None) if a.cmd == "reject" else None,
-                        acknowledge=getattr(a, "cont", False))
+                        acknowledge=getattr(a, "cont", False), stop_after=getattr(a, "stop_after", None))
     except ValueError as e:
         print(e)
         return 1
-    return 0 if m["status"] in ("delivered", "planned", "awaiting_approval") else 1
+    return 0 if m["status"] in ("delivered", "planned", "awaiting_approval", "paused") else 1
 
 
 def _cmd_lab(a):
@@ -358,6 +358,9 @@ def main(argv=None):
                    help="scripted: fixed stage order; autonomous: an executive producer agent runs the newsroom; "
                         "lean: the standard-work line (one pass per step, script approval, no mid-video building) "
                         "(default: the `orchestration` config)")
+    stop = dict(choices=lean.SLICE_POINTS, help="lean: pause after this step so another process (a CI job) resumes "
+                                                "the run from its board")
+    r.add_argument("--stop-after", **stop)
     r.set_defaults(fn=_cmd_run)
     ap = sub.add_parser("approve", help="approve a lean run's script: record the voice, cut, render and QA it")
     ap.add_argument("run_id")
@@ -369,6 +372,7 @@ def main(argv=None):
     rm = sub.add_parser("resume", help="carry a lean run on after a failure or a cost andon (finished steps are kept)")
     rm.add_argument("run_id")
     rm.add_argument("--continue", dest="cont", action="store_true", help="acknowledge a cost andon")
+    rm.add_argument("--stop-after", **stop)
     rm.set_defaults(fn=_cmd_resume)
     pb = sub.add_parser("publish", help="post a delivered run's video (title, description, hashtags, place) or preview it")
     pb.add_argument("run_id")

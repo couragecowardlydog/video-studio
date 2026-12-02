@@ -56,6 +56,8 @@ STEPS = (
          "never stops the line: a failed post is recorded and retried with `publish <run_id>`"),
 )
 BY_ID = {s.id: s for s in STEPS}
+# where a run may pause on purpose so another process (a CI job) resumes it from the board
+SLICE_POINTS = tuple(s.id for s in STEPS if s.id not in ("approval", "publish"))
 
 
 def settings():
@@ -113,9 +115,10 @@ def review_text(room):
 class Line:
     """Runs the steps in order against one Newsroom, skipping what is already done."""
 
-    def __init__(self, room, log=print):
+    def __init__(self, room, log=print, stop_after=None):
         self.room, self.log = room, log
         self.cfg = settings()
+        self.stop_after = stop_after
 
     # -- step bookkeeping ---------------------------------------------------------------------------------
     def pending(self, step):
@@ -248,6 +251,7 @@ class Line:
             if step.id == "voice" and not room.render_on:
                 continue
             if not self.pending(step):
+                self._pause_at(step)
                 continue
             self.log(f"{n}/{total} {step.title} ({step.owner})")
             before = room.tracer.cost_usd
@@ -263,4 +267,9 @@ class Line:
             if step.id == "render" and not room.render_on:
                 room.m["status"] = "planned"
                 return
+            self._pause_at(step)
         room.m["status"] = "delivered"
+
+    def _pause_at(self, step):
+        if step.id == self.stop_after:
+            raise RunAborted("paused", f"stopped after {step.title}; `resume {self.room.m['run_id']}` carries on")

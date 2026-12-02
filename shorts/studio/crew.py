@@ -28,16 +28,23 @@ __all__ = ["RunAborted", "publish_run", "resume", "run"]
 
 
 def run(topic=None, archetype=None, render=True, region=None, seed=None, log=print, mode=None, page=None,
-        edition=None):
+        edition=None, stop_after=None):
     """mode: "scripted", "autonomous" or "lean" (default: the `orchestration` config).
     page: a page slug (pages.py); the run works under that page's channel, host, beat, region and credentials.
-    edition: {"slug", "date"} of a daily edition (editions.py); its beat, searches and runtime lie over the page's."""
+    edition: {"slug", "date"} of a daily edition (editions.py); its beat, searches and runtime lie over the page's.
+    stop_after: a lean step id; the run pauses after it (status "paused") and `resume` carries it on."""
     with pages.activate(page), editions.activate(edition):
-        return _run(topic or editions.topic(edition), archetype, render, region, seed, log, mode)
+        return _run(topic or editions.topic(edition), archetype, render, region, seed, log, mode, stop_after)
 
 
-def _run(topic, archetype, render, region, seed, log, mode):
+def _check_stop(stop_after, mode):
+    if stop_after and (mode != "lean" or stop_after not in lean.SLICE_POINTS):
+        raise ValueError(f"stop_after needs a lean run and one of {', '.join(lean.SLICE_POINTS)}")
+
+
+def _run(topic, archetype, render, region, seed, log, mode, stop_after=None):
     mode = mode or plugins.config()["orchestration"]
+    _check_stop(stop_after, mode)
     region = region or plugins.config()["region"]
     from .. import runs
     run_id = runs.new_id()
@@ -56,7 +63,7 @@ def _run(topic, archetype, render, region, seed, log, mode):
         with telemetry.Tracer(run_dir, run_id, exporters, metadata={"region": region, "topic": topic or "",
                                                                    "orchestration": mode}) as tracer:
             room = Newsroom(tracer, m, topic, archetype, render, region, random.Random(seed), log)
-            _conduct(room, tracer, m, mode, ctx, log)
+            _conduct(room, tracer, m, mode, ctx, log, stop_after=stop_after)
         return _finish(tracer, m, run_dir, log)
 
 
@@ -92,10 +99,11 @@ def _profile(mode):
     return plugins.overlay(lean.overrides()) if mode == "lean" else contextlib.nullcontext()
 
 
-WAITING = ("awaiting_approval", "andon_cost")      # a lean run paused on purpose, not finished
+# a lean run paused on purpose (or stopped by its job's time limit), not finished: `resume` carries it on
+WAITING = ("awaiting_approval", "andon_cost", "paused", "interrupted")
 
 
-def _conduct(room, tracer, m, mode, ctx, log, before=None):
+def _conduct(room, tracer, m, mode, ctx, log, before=None, stop_after=None):
     """Run the orchestration against the room, then learn from the outcome. `before(room)` runs inside the run span."""
     try:
         with tracer.span("run"):
@@ -105,13 +113,15 @@ def _conduct(room, tracer, m, mode, ctx, log, before=None):
                 from .newsroom import autonomous
                 autonomous.produce(room)
             elif mode == "lean":
-                lean.Line(room, log).run()
+                lean.Line(room, log, stop_after).run()
             else:
                 _stages(room)
     except RunAborted as e:
         m.update(status=e.status, reason=e.reason)
     except ai.BudgetExceeded as e:
         m.update(status="over_budget", reason=str(e))
+    except KeyboardInterrupt:
+        m.update(status="interrupted", reason="the process was interrupted; finished steps are kept on the board")
     except Exception as e:
         m.update(status="error", reason=f"{type(e).__name__}: {e}")
     if m["status"] == "running":
@@ -128,7 +138,7 @@ def _conduct(room, tracer, m, mode, ctx, log, before=None):
             m["notes"].append(f"eval case not frozen: {str(e)[:160]}")
 
 
-def resume(run_id, approve=False, reject=None, acknowledge=False, log=print):
+def resume(run_id, approve=False, reject=None, acknowledge=False, log=print, stop_after=None):
     """Carry a lean run on from its saved board: after the script is approved (or rejected with a note), after a
     technical failure, or after the owner reviewed a cost andon. Finished steps are not redone; a recorded
     narration take comes back from the run's cache."""
@@ -137,11 +147,12 @@ def resume(run_id, approve=False, reject=None, acknowledge=False, log=print):
         raise ValueError(f"{run_id} is not a lean run that can be resumed")
     if m["status"] in ("delivered", "planned"):
         raise ValueError(f"{run_id} is already {m['status']}")
+    _check_stop(stop_after, "lean")
     with pages.activate(m.get("page")), editions.activate(m.get("edition")):
-        return _resume(m, run_id, approve, reject, acknowledge, log)
+        return _resume(m, run_id, approve, reject, acknowledge, log, stop_after)
 
 
-def _resume(m, run_id, approve, reject, acknowledge, log):
+def _resume(m, run_id, approve, reject, acknowledge, log, stop_after=None):
     state = lean.state(m)
     if m["status"] == "andon_cost":
         if not acknowledge:
@@ -169,7 +180,7 @@ def _resume(m, run_id, approve, reject, acknowledge, log):
             room = Newsroom(tracer, m, m.get("requested_topic"), m.get("requested_archetype"), m.get("render", True),
                             m["region"], random.Random(m.get("seed")), log, board=board)
             before = (lambda r: (r.revise([reject]), r.script_qa(repair=False))) if reject else None
-            _conduct(room, tracer, m, "lean", ctx, log, before=before)
+            _conduct(room, tracer, m, "lean", ctx, log, before=before, stop_after=stop_after)
         return _finish(tracer, m, run_dir, log)
 
 

@@ -920,6 +920,38 @@ class LeanLineTest(StudioTestBase):
         self.assertIn("FAKE_PREFLIGHT_KEY missing", m["reason"])
         self.assertEqual((FakeAI.calls, m["cost_usd"]), ([], 0))
 
+    def test_stop_after_splits_the_line_into_resumable_slices(self):
+        """CI runs one slice per job: each pauses after its last step and the next job resumes the board."""
+        self.configure(lean={"approve_script": False})
+        m = crew.run(log=lambda *_: None, seed=1, mode="lean", stop_after="evidence")
+        self.assertEqual(m["status"], "paused", m.get("reason"))
+        self.assertEqual(list(m["lean"]["steps"]), ["pick", "evidence"])
+        self.assertEqual([r for r in memory.runs() if r["run_id"] == m["run_id"]], [])     # not finished yet
+        self.assertNotIn("retrospective", FakeAI.calls)
+        m = crew.resume(m["run_id"], stop_after="script", log=lambda *_: None)
+        self.assertEqual(m["status"], "paused", m.get("reason"))
+        self.assertEqual(list(m["lean"]["steps"]), ["pick", "evidence", "spine", "script"])
+        self.assertEqual((FakeNarrator.stories, FakeRenderer.calls), ([], 0))
+        done = crew.resume(m["run_id"], log=lambda *_: None)
+        self.assertEqual(done["status"], "delivered", done.get("reason"))
+        self.assertTrue(all(s["runs"] == 1 for s in done["lean"]["steps"].values()))   # no step was redone
+        self.assertEqual(len([r for r in memory.runs() if r["run_id"] == m["run_id"]]), 1)
+        with self.assertRaises(ValueError):
+            crew.run(log=lambda *_: None, mode="lean", stop_after="nonsense")
+
+    def test_an_interrupted_job_saves_the_run_so_the_next_job_resumes_it(self):
+        """CI sends SIGINT at its time limit: the finished steps are kept, not lost with the process."""
+        self.configure(lean={"approve_script": False})
+        with mock.patch.object(stages.Newsroom, "treatment", side_effect=KeyboardInterrupt):
+            m = self.lean_run()
+        self.assertEqual(m["status"], "interrupted", m.get("reason"))
+        self.assertEqual(memory.manifest(m["run_id"])["status"], "interrupted")
+        self.assertNotIn("retrospective", FakeAI.calls)
+        asked = len(FakeAI.calls)
+        done = crew.resume(m["run_id"], log=lambda *_: None)
+        self.assertEqual(done["status"], "delivered", done.get("reason"))
+        self.assertNotIn("dossier", FakeAI.calls[asked:])                       # the evidence was kept
+
     def test_a_failed_voice_take_resumes_at_the_voice_without_rewriting_anything(self):
         self.configure(lean={"approve_script": False})
         FakeNarrator.ok = False
