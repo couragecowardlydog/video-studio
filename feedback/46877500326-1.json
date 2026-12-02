@@ -1,0 +1,252 @@
+{
+  "at": "2026-12-02T12:11:05.207431+00:00",
+  "workflow_run_id": "46877500326",
+  "status": "failure",
+  "url": "https://github.com/couragecowardlydog/video-studio/actions/runs/46877500326",
+  "log_excerpt": " mode='r' encoding='UTF-8'>\n  cached = [i for i in json.load(open(manifest)) if os.path.exists(i[\"path\"])]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:32: ResourceWarning: unclosed file <_io.BufferedWriter name='/tmp/tmpkojjydiv/calm-bed/2.mp3.part'>\n  open(path + \".part\", \"wb\").write(data)\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:59: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpkojjydiv/calm-bed/manifest.json' mode='w' encoding='UTF-8'>\n  json.dump(items + [i for i in cached if i[\"id\"] not in seen], open(manifest, \"w\"), indent=1)\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/providers/freesound.py:44: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp0skd2f79/calm-bed/manifest.json' mode='r' encoding='UTF-8'>\n  cached = [i for i in json.load(open(manifest)) if os.path.exists(i[\"path\"])]\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n    music: nothing >= 90s for 'calm documentary bed'; looping a shorter track\n    ! music bed skipped (narration only): Freesound unreachable (HTTP Error 403: Forbidden) and nothing cached for 'calm'\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n2026-12-02: 2 run(s), 1 pipeline failure(s); no AI calls\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 403: 'Forbidden'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpdmsj2m84/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/opt/hostedtoolcache/Python/3.14.10/x64/lib/python3.14/tempfile.py:538: ResourceWarning: Implicitly cleaning up <HTTPError 302: 'redirect'>\n  _warnings.warn(self.warn_message, ResourceWarning)\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmplgw8o70p/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpi53i_aay/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpo_l9r7bl/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp4x7wjys_/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp50lfkopd/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpxa2fgoyk/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp6wj9rlgi/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpig40kxgd/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp_3qng379/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmp8_k6d6nt/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/shorts/studio/adapters/jsonl_metrics.py:30: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpffgnjyya/metrics.jsonl' mode='r' encoding='UTF-8'>\n  for line in open(path):\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:1421: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmpkb0z76cy/evolution/proposals/graphic_weather_radar.md' mode='r' encoding='UTF-8'>\n  text = open(path).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n/home/runner/work/video-studio/video-studio/tests/test_studio.py:691: ResourceWarning: unclosed file <_io.TextIOWrapper name='/tmp/tmprnwgorfd/runs/20261202-173604-c37e/report.md' mode='r' encoding='UTF-8'>\n  report = open(os.path.join(memory.run_dir(m[\"run_id\"]), \"report.md\")).read()\nResourceWarning: Enable tracemalloc to get the object allocation traceback\n----------------------------------------------------------------------\nRan 369 tests in 16.423s\n\nOK\nok    openai     ok\nok    tavily     ok\nok    pexels     ok\nok    freesound  ok\nok    facebook   Signal & Story\nok    ffmpeg     \nok    ffprobe    \nok    fonts      LiberationSans-Bold.ttf\nready\nautopost: Morning Briefing (us-morning); making a reel\nStudio run 20261202-173609-0faa [lean]  (trace: state/runs/20261202-173609-0faa/trace.jsonl)\n1/11 Pick the story (showrunner)\n    U.S. mortgage rates climb for a third straight day -> explainer (concern), suitability 8/10\n    host Maya Chen \u2014 News & explainers (warm); playbook explainer v1 (champion)\n2/11 Evidence pack (researchers + fact desk)\n    5 desks (researcher agents), 20 searches, 24 pages read, 13 cited sources\n    22 facts (15 with figures); answers 6/7 viewer questions (unknown: next)\n3/11 Story spine (treatment) (story editor)\n    U.S. mortgage rates are reported higher for a third straight day, but national averages and daily headlines cannot tell a borrower what a lender will offer them.\n    13 beats, ~89s (~189-256 words); 89s: publishable on youtube_shorts, instagram_reels, facebook_reels\n4/11 Script, verified (writer + critic + cold viewer)\n    draft 1: 6.68/10, 2 lint, 0 unsupported, 303 words\n6/11 Voice direction (sound designer)\n7/11 Voice track (narrator)\n  retrospective: 3 lesson(s) for sound, writer\n\nFAILED_VOICE  cost $0.2966  the voice track could not be recorded/aligned; see notes\nreport: state/runs/20261202-173609-0faa/report.md\n{\"insights\": {\"snapshots\": 0, \"errors\": [], \"matured\": [], \"reviews\": 0}, \"action\": \"ran\", \"run_id\": \"20261202-173609-0faa\", \"status\": \"failed_voice\", \"posted\": null, \"cost_usd\": 0.296575, \"edition\": {\"slug\": \"us-morning\", \"date\": \"2026-12-02\"}}\n",
+  "runs": [
+    {
+      "run_id": "20261202-173609-0faa",
+      "started": "2026-12-02T17:36:10",
+      "finished": "2026-12-02T17:41:04",
+      "status": "failed_voice",
+      "reason": "the voice track could not be recorded/aligned; see notes",
+      "cost_usd": 0.296575,
+      "critic": {
+        "weighted": 7.51,
+        "scores": {
+          "hook": 8,
+          "clarity": 7,
+          "emotional_arc": 7,
+          "value": 8,
+          "novelty": 8,
+          "factuality": 8,
+          "pacing": 6,
+          "cta": 7
+        },
+        "issues": [
+          {
+            "id": "n1",
+            "beat": 9,
+            "criterion": "pacing",
+            "severity": "major",
+            "problem": "The three quick hits are now clearly separated, but they still take up a substantial stretch after the mortgage payoff before the promised \u201cwhat to watch today\u201d close. That delays the practical ending and breaks the lead story\u2019s momentum.",
+            "fix": "Make the quick hits a very brisk, visually distinct interlude, then return immediately to the mortgage watch point; trim any extra transition language."
+          },
+          {
+            "id": "n2",
+            "beat": 1,
+            "criterion": "clarity",
+            "severity": "minor",
+            "problem": "The hook leads with the strong contrast, but it uses \u201cbasis points\u201d before explaining the term. The inline conversions help, though the first sentence is figure-heavy for a one-listen opening.",
+            "fix": "Simplify the spoken hook: \u201cYahoo\u2019s 30-year purchase-rate average rose 0.11 percentage points in a day\u2014but was still 0.02 points below the week before.\u201d"
+          }
+        ],
+        "unsupported_claims": [],
+        "lint": [],
+        "strongest_moment": "The opening\u2019s daily-up, weekly-down contrast is a concrete, counterintuitive hook that immediately demonstrates why a rate headline can mislead when its comparison window is unclear.",
+        "ship_condition": "Simplify the hook\u2019s spoken number language and keep the quick-hit interlude brisk enough that the practical mortgage watch point still lands as the ending, not as an afterthought."
+      },
+      "gates": [
+        {
+          "gate": "script.lint",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.words",
+          "ok": true,
+          "value": 292,
+          "threshold": null,
+          "severity": "warn",
+          "detail": "no length limit: the story sets its own length"
+        },
+        {
+          "gate": "script.critic_score",
+          "ok": true,
+          "value": 7.51,
+          "threshold": 5.0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.blockers",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.factuality",
+          "ok": true,
+          "value": 0,
+          "threshold": 0,
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "script.cold_viewer",
+          "ok": true,
+          "value": "Mortgage-rate reports showed different daily and weekly movements, so borrowers should check the loan type, timing, and local lender offer rather than assume a national average is their rate.",
+          "threshold": "plain retell + clear hook + resolved ending + a number with scale + the viewer's questions answered with their numbers",
+          "severity": "block",
+          "detail": "The script is clear about why reported averages differ and adds concrete rate figures and a payment illustration, though its ending is practical rather than a forecast."
+        },
+        {
+          "gate": "script.moderation",
+          "ok": true,
+          "value": [],
+          "threshold": [],
+          "severity": "block",
+          "detail": ""
+        },
+        {
+          "gate": "track.ok",
+          "ok": false,
+          "value": null,
+          "threshold": null,
+          "severity": "block",
+          "detail": "    TTS (openai:gpt-realtime-2.1-mini, voice=marin, 13 directed lines)\n    ! Narration error: Narration: VO line 5 has unmatched words ('hundred-thousand-dollar, illustration, not your offer.'); regenerate/correct the narration or verify its transcript before rendering.; skipping narration\n"
+        }
+      ],
+      "writing_attempts": [
+        {
+          "attempt": 1,
+          "weighted": 6.68,
+          "lint": 2,
+          "unsupported": 0,
+          "scores": {
+            "hook": 6,
+            "clarity": 7,
+            "emotional_arc": 6,
+            "value": 7,
+            "novelty": 7,
+            "factuality": 8,
+            "pacing": 5,
+            "cta": 6
+          },
+          "notes": 4
+        },
+        {
+          "attempt": 2,
+          "weighted": 7.51,
+          "lint": 0,
+          "unsupported": 0,
+          "scores": {
+            "hook": 8,
+            "clarity": 7,
+            "emotional_arc": 7,
+            "value": 8,
+            "novelty": 8,
+            "factuality": 8,
+            "pacing": 6,
+            "cta": 7
+          },
+          "notes": 2,
+          "quality_repair": true
+        }
+      ],
+      "cold_viewer": {
+        "understood": true,
+        "retell": "Mortgage-rate reports showed different daily and weekly movements, so borrowers should check the loan type, timing, and local lender offer rather than assume a national average is their rate.",
+        "opening_promise": "The opening promises a look at a one-day rise in Yahoo Finance\u2019s 30-year purchase-rate average and how it compares with the prior week.",
+        "ending_payoff": "The ending gives a specific takeaway: check the loan type and data time on a local rate table, and compare actual lender offers.",
+        "confusion": "",
+        "learned": "Yahoo Finance\u2019s 30-year refinance average rose 21 basis points over the week, while its purchase average rose 11 basis points in one day but remained two basis points below the prior week.",
+        "number": "Fortune\u2019s 30-year conventional mortgage average was 7.259%, compared with 7.131% a week earlier.",
+        "answers": [
+          {
+            "id": "what",
+            "heard": "The story is about reported mortgage-rate averages and how they vary by tracker, loan type, and time period."
+          },
+          {
+            "id": "how",
+            "heard": "The script says trackers separate purchase from refinance and compare different time windows; national averages are not a borrower\u2019s personal quote."
+          },
+          {
+            "id": "why_now",
+            "heard": "Forbes described mortgage rates climbing for a third straight day."
+          },
+          {
+            "id": "scale",
+            "heard": "Fortune\u2019s national 30-year conventional average was 7.259%, about 13 basis points above the prior week. A $100,000 loan at 7.17% was illustrated at about $677 monthly for principal and interest."
+          },
+          {
+            "id": "you",
+            "heard": "A national average is not your offer; check the loan type and data time on a local rate table, and compare the lender\u2019s actual offer."
+          },
+          {
+            "id": "myth",
+            "heard": "A rate headline does not tell you the rate you\u2019ll be offered; daily and weekly averages can disagree, and a national figure is not a local quote."
+          },
+          {
+            "id": "next",
+            "heard": "Check a local rate table for the loan type and data time, then compare lenders\u2019 actual offers."
+          }
+        ],
+        "presenter": "Maya Chen, for Signal and Story.",
+        "worth_following": true,
+        "why": "The script is clear about why reported averages differ and adds concrete rate figures and a payment illustration, though its ending is practical rather than a forecast.",
+        "readings": "1/1 clear",
+        "unanswered": [],
+        "unspoken_figures": {}
+      },
+      "retrospective": {
+        "summary": "The script delivered a useful, understandable explanation, and the cold viewer could retell its main point. The production failed because the voice track could not be recorded or aligned; the critic also found that unrelated headlines delayed the practical close and that the opening was figure-heavy.",
+        "blame": [
+          {
+            "agent": "sound",
+            "failure": "The voice track could not be recorded or aligned, causing the voice-track gate to fail and the production to end in `failed_voice`.",
+            "severity": "blocker"
+          },
+          {
+            "agent": "writer",
+            "failure": "Three unrelated quick hits delayed the practical close and disrupted the lead story\u2019s momentum.",
+            "severity": "minor"
+          },
+          {
+            "agent": "writer",
+            "failure": "The opening sentence was figure-heavy and used \u201cbasis points\u201d before explaining the term.",
+            "severity": "minor"
+          }
+        ],
+        "lessons": [
+          {
+            "id": "L-6a9b045a87",
+            "agent": "sound",
+            "lesson": "Test voice recording and alignment on a short sample before recording the full script; if the track fails, isolate the cause before retrying.",
+            "evidence": "The run ended with status `failed_voice` because the voice track could not be recorded/aligned, and the voice-track gate failed (`track.ok=None`)."
+          },
+          {
+            "id": "L-da75a71957",
+            "agent": "writer",
+            "lesson": "After an explainer\u2019s practical payoff, cut unrelated quick hits unless they clearly serve the story; they can delay the promised close and break momentum.",
+            "evidence": "The critic said three unrelated quick hits took up a substantial stretch after the mortgage payoff and delayed the \u201cwhat to watch today\u201d ending."
+          },
+          {
+            "id": "L-7ae9df1125",
+            "agent": "writer",
+            "lesson": "When a hook depends on a technical rate term, make the first sentence easy to absorb aloud: state the plain-language contrast before introducing figures or jargon.",
+            "evidence": "The critic found the hook strong but said \u201cbasis points\u201d appeared before explanation and the first sentence was figure-heavy for a one-listen opening."
+          }
+        ]
+      },
+      "errors": [
+        {
+          "span": "stage.voice_track",
+          "error": "    TTS (openai:gpt-realtime-2.1-mini, voice=marin, 13 directed lines)\n    ! Narration error: Narration: VO line 5 has unmatched words ('hundred-thousand-dollar, illustration, not your offer.'); regenerate/correct the narration or verify its transcript before rendering.; skipping narration\n"
+        }
+      ],
+      "notes": [
+        "showrunner risk: Do not state a specific current rate; the Dec. 2 headlines provided do not give one.",
+        "showrunner risk: Do not imply every borrower\u2019s rate rose by the same amount or offer personal financial advice.",
+        "showrunner risk: Keep New York and refinance-rate coverage distinct from broader mortgage-rate movement.",
+        "script received one bounded quality repair before the final comprehension check"
+      ]
+    }
+  ]
+}
