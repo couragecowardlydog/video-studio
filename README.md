@@ -112,6 +112,9 @@ feedback, retrospective lessons, cumulative run costs and credential-redacted lo
 The [daily feedback workflow](.github/workflows/daily-feedback.yml) runs at **06:45 Asia/Kolkata**, aggregates
 the previous local calendar day, and creates/updates one `Studio feedback: YYYY-MM-DD` issue with a reusable
 do/don't repair prompt. Its full JSON/Markdown/instruction packet is retained as a 30-day artifact.
+Because this repository's cron has been unreliable, publishing passes also dispatch the daily report
+once after 06:45, recording a receipt on `studio-state`; duplicate cron/manual reports update the same issue.
+Receipts record dispatch, not completion: manually rerun a failed daily report.
 Use its manual `date` input to backfill a day (older runs have manifests but no exported CI log excerpts).
 It requires Issues enabled and workflow `issues: write`, but no API keys, Copilot subscription or AI calls.
 It is **reports only**: no automatic code changes, agent assignment or merges. A future repair agent should

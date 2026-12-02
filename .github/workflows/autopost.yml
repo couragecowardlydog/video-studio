@@ -213,6 +213,20 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
+      - name: Daily report fallback (once a day if GitHub cron does not fire)
+        if: ${{ !cancelled() && !inputs.checks_only && (github.event_name == 'schedule' || inputs.publish) }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          # A dispatch receipt, not a completion claim; a failed report can be rerun manually.
+          if [ "$(date +%H%M)" -lt 645 ]; then exit 0; fi
+          day=$(date -d yesterday +%F)
+          receipt="state/feedback/.daily-$day"
+          if [ -f "$receipt" ]; then exit 0; fi
+          gh workflow run daily-feedback.yml -R "$GITHUB_REPOSITORY" --ref main -f date="$day"
+          mkdir -p state/feedback
+          date -Iseconds > "$receipt"
+
       - name: Save studio state
         if: always()
         working-directory: state
